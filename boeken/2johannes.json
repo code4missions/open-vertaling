@@ -1,0 +1,550 @@
+{
+    "book": {
+        "slug": "2johannes",
+        "name": "2 Johannes",
+        "testament": "NT",
+        "order": 79
+    },
+    "intro": "Deze zendbrief, en ook de volgende, zijn niet algemeen (hoewel ze onder de algemene gerekend worden), maar geschreven aan particuliere personen, zoals uit de opschriften blijkt. Vroeger is door sommigen aan deze brieven getwijfeld, of ze ook door de apostel Johannes geschreven zijn. Zie Eusebius, Hist. Eccl. boek 3, hoofdstuk 22. Maar dat is ten onrechte, omdat de stijl en de inhoud volkomen overeenkomen met de eerste zendbrief van Johannes. 1 Na het opschrift en de groet vermaant hij een eerbare gelovige vrouw en haar kinderen, 5 tot standvastigheid in de liefde en tot het onderhouden van Gods geboden. 7 en waarschuwt hen voor de verleiders. 8 hen vermanend dat zij zich voor hen in acht nemen, om niet verleid te worden. 10 en daarom dat zij met hen geen gemeenschap houden, om niet schuldig te worden aan hun zonden. 12 Hij besluit ten slotte met een verklaring waarom hij niet uitvoeriger aan hen schrijft, namelijk omdat hij hoopte zelf bij hen te komen. 13 en groet deze vrouw namens de kinderen van haar zuster.",
+    "chapters": [
+        {
+            "chapter": 1,
+            "summary": null,
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Groet aan de uitverkoren vrouw"
+                },
+                {
+                    "verse": 4,
+                    "title": "Wandelen in waarheid en liefde"
+                },
+                {
+                    "verse": 7,
+                    "title": "Waarschuwing tegen verleiders"
+                },
+                {
+                    "verse": 12,
+                    "title": "Slotgroet"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De ouderling aan de uitverkoren vrouw en aan haar kinderen, die ik in waarheid liefheb, en niet alleen ik, maar ook allen, die de waarheid gekend hebben;",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup> De ouderling aan de<sup class=\"note-marker\" data-note=\"2\">2</sup> uitverkoren<sup class=\"note-marker\" data-note=\"3\">3</sup> vrouw en aan haar kinderen,<sup class=\"note-marker\" data-note=\"4\">4</sup> die ik<sup class=\"note-marker\" data-note=\"5\">5</sup> in waarheid liefheb, en niet alleen ik, maar ook<sup class=\"note-marker\" data-note=\"6\">6</sup> allen, die<sup class=\"note-marker\" data-note=\"7\">7</sup> de waarheid gekend hebben;",
+                    "sv1888": "De ouderling aan de uitverkoren vrouwe en aan haar kinderen, die ik in waarheid liefheb, en niet alleen ik, maar ook allen, die de waarheid gekend hebben;",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "1 ouderling aan de: Zo noemt zich de apostel Johannes, òf vanwege zijn ambt, zoals ook Petrus, 1 Petr. 5:1, òf vanwege zijn hoge ouderdom; alsof hij zei: de oude.",
+                            "sv1888": "1 ouderling aan de: Zo noemt zich de apostel Johannes, òf vanwege zijn ambt, gelijk ook Petrus, 1 Petr. 5:1, òf vanwege zijn hogen ouderdom; alsof hij zeide: de oude. 1 Petrus 5:1: De ouderlingen, die onder u zijn, vermaan ik, die een medeouderling, en getuige des lijdens van Christus ben, en deelachtig der heerlijkheid, die geopenbaard zal worden:"
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "Zo noemt hij haar naar het oordeel van de liefde, waarnaar allen die Christus belijden, voor uitverkorenen moeten gehouden worden. Zie dergelijke vers 13; Filipp. 4:3; 1 Thess. 1:4; 2 Thess. 2:13; 1 Petr. 1:2.",
+                            "sv1888": "Zo noemt hij haar naar het oordeel der liefde, naar welke allen die Christus belijden, voor uitverkorenen moeten behouden worden. Zie dergelijke vers 13; Filipp. 4:3; 1 Thess. 1:4; 2 Thess. 2:13; 1 Petr. 1:2. 2 Johannes 1:13: U groeten de kinderen van uw zuster, de uitverkorene. Amen. Filippensen 4:3: En ik bid ook u, gij mijn oprechte metgezel, wees dezen vrouwen behulpzaam, die met mij gestreden hebben in het Evangelie, ook met Clemens, en de andere mijn medearbeiders, welker namen zijn in het boek des levens. 1 Thessalonicensen 1:4: Wetende, geliefde broeders, uw verkiezing van God; 2 Thessalonicensen 2:13: Maar wij zijn schuldig altijd God te danken over u, broeders, die van den Heere bemind zijt, dat u God van den beginne verkoren heeft tot zaligheid, in heiligmaking des Geestes, en geloof der waarheid; 1 Petrus 1:2: Den uitverkorenen naar de voorkennis van God den Vader, in de heiligmaking des Geestes, tot gehoorzaamheid en besprenging des bloeds van Jezus Christus; genade en vrede zij u vermenigvuldigd."
+                        },
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "3 vrouw en aan: Grieks Kyria; dat is, Herin, zoals ook vers 5; waardoor aangeduid wordt niet één van het vrouwelijk geslacht alleen, maar een voortreffelijke, aanzienlijke, machtige vrouw.",
+                            "sv1888": "3 vrouwe en aan: Grieks Kyria; dat is, Herin, gelijk ook vers 5; waardoor aangeduid wordt niet een van het vrouwelijk geslacht alleen, maar een voortreffelijke, aanzienlijke, machtige vrouw. 2 Johannes 1:5: En nu bid ik u, uitverkoren vrouwe, niet als u schrijvende een nieuw gebod, maar hetgeen wij gehad hebben van den beginne, namelijk dat wij elkander liefhebben."
+                        },
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "4 die ik: Namelijk zo de moeder als de kinderen, zoals uit het Griekse woord blijkt.",
+                            "sv1888": "4 die ik: Namelijk zo de moeder als de kinderen, gelijk uit het Griekse woord blijkt."
+                        },
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "5 in waarheid liefheb: Dat is, oprecht, zoals 1 Joh. 3:18.",
+                            "sv1888": "5 in waarheid liefheb: Dat is, oprecht, gelijk 1 Joh. 3:18. 1 Johannes 3:18: Mijn kinderkens, laat ons niet liefhebben met den woorde, noch met de tong, maar met de daad en waarheid."
+                        },
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "6 allen, die: Namelijk die in die plaats wonen en u kennen.",
+                            "sv1888": "6 allen, die: Namelijk die in die plaats wonen en u kennen."
+                        },
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "7 de waarheid gekend: Dat is, de ware leer van het heilige Evangelie. Zie 2 Tim. 2:25; 1 Joh. 2:21, en 1 Joh. 3:19.",
+                            "sv1888": "7 de waarheid gekend: Dat is, de ware leer van het heilige Evangelie. Zie 2 Tim. 2:25; 1 Joh. 2:21, en 1 Joh. 3:19. 2 Timotheüs 2:25: Met zachtmoedigheid onderwijzende degenen, die tegenstaan; of hun God te eniger tijd bekering gave tot erkentenis der waarheid; 1 Johannes 2:21: Ik heb u niet geschreven, omdat gij de waarheid niet weet, maar omdat gij die weet, en omdat geen leugen uit de waarheid is. 1 Johannes 3:19: En hieraan kennen wij, dat wij uit de waarheid zijn, en wij zullen onze harten verzekeren voor Hem."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Vanwege de waarheid, die in ons blijft, en met ons zal zijn in eeuwigheid:",
+                    "html": "<sup class=\"note-marker\" data-note=\"8\">8</sup> Vanwege de waarheid, die<sup class=\"note-marker\" data-note=\"9\">9</sup> in ons blijft, en met ons zal zijn in eeuwigheid:",
+                    "sv1888": "Om der waarheid wil, die in ons blijft, en met ons zal zijn in der eeuwigheid:",
+                    "notes": [
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "8 Vanwege de waarheid: Namelijk heb ik hen lief, omdat zij deze aangenomen hebben, belijden en beleven.",
+                            "sv1888": "8 Om der waarheid wil: Namelijk heb ik haar lief, dewijl zij deze aangenomen hebben, belijden en beleven."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "9 in ons blijft: Namelijk door de genade en naar de beloften van God, dat Hij ons daarin altijd zal bewaren. Zie Matt. 24:24; Joh. 10:28; Filipp. 1:6; 1 Petr. 1:5; 1 Joh. 5:4, 5:5.",
+                            "sv1888": "9 in ons blijft: Namelijk door de genade en naar de beloften van God, dat Hij ons in deze altijd zal bewaren. Zie Matth. 24:24; Joh. 10:28; Filipp. 1:6; 1 Petr. 1:5; 1 Joh. 5:4, 5:5. Mattheüs 24:24: Want er zullen valse christussen en valse profeten opstaan, en zullen grote tekenen en wonderheden doen, alzo dat zij (indien het mogelijk ware) ook de uitverkorenen zouden verleiden. Johannes 10:28: En Ik geef hun het eeuwige leven; en zij zullen niet verloren gaan in der eeuwigheid, en niemand zal dezelve uit Mijn hand rukken. Filippensen 1:6: Vertrouwende ditzelve, dat Hij, Die in u een goed werk begonnen heeft, dat voleindigen zal tot op den dag van Jezus Christus; 1 Petrus 1:5: Die in de kracht Gods bewaard wordt door het geloof tot de zaligheid, die bereid is, om geopenbaard te worden in den laatsten tijd. 1 Johannes 5:4: Want al wat uit God geboren is, overwint de wereld; en dit is de overwinning, die de wereld overwint, namelijk ons geloof. 1 Johannes 5:5: Wie is het, die de wereld overwint, dan die gelooft, dat Jezus is de Zoon van God?"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "Genade, barmhartigheid, vrede zij met u van God de Vader, en van de Heere Jezus Christus, de Zoon van de Vader, in waarheid en liefde.",
+                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup> Genade, barmhartigheid, vrede<sup class=\"note-marker\" data-note=\"11\">11</sup> zij met u van God de Vader, en van de Heere Jezus Christus, de Zoon van de<sup class=\"note-marker\" data-note=\"12\">12</sup> Vader, in waarheid en liefde.",
+                    "sv1888": "Genade, barmhartigheid, vrede zij met ulieden van God den Vader, en van den Heere Jezus Christus, den Zoon des Vaders, in waarheid en liefde.",
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "Zie dergelijke groet 1 Tim. 1:2.",
+                            "sv1888": "Zie dergelijke groetenis 1 Tim. 1:2. 1 Timotheüs 1:2: Aan Timotheüs, mijn oprechten zoon in het geloof; genade, barmhartigheid, vrede zij u van God, onzen Vader, en Christus Jezus, onzen Heere."
+                        },
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "11 zij met u: Grieks zal zijn.",
+                            "sv1888": "11 zij met u: Grieks zal zijn."
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "12 in waarheid en liefde: Dat is, tot versterking en vermeerdering van de kennis van de waarheid en van de liefde. Of met waarheid en liefde.",
+                            "sv1888": "12 in waarheid en liefde: Dat is, tot versterking en vermeerdering van de kennis der waarheid en van de liefde. Of met waarheid en liefde."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik ben zeer verblijd geweest, dat ik van uw kinderen gevonden heb, die in de waarheid wandelen, zoals wij een gebod ontvangen hebben van de Vader.",
+                    "html": "Ik ben zeer verblijd geweest, dat ik<sup class=\"note-marker\" data-note=\"13\">13</sup> van uw kinderen gevonden heb, die<sup class=\"note-marker\" data-note=\"14\">14</sup> in de waarheid wandelen, zoals wij een gebod ontvangen hebben<sup class=\"note-marker\" data-note=\"15\">15</sup> van de Vader.",
+                    "sv1888": "Ik ben zeer verblijd geweest, dat ik van uw kinderen gevonden heb, die in de waarheid wandelen, gelijk wij een gebod ontvangen hebben van den Vader.",
+                    "notes": [
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "13 van uw kinderen: Dat is, sommigen van uw kinderen.",
+                            "sv1888": "13 van uw kinderen: Dat is, sommigen van uw kinderen."
+                        },
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "14 in de waarheid: Dat is, de ware leer van het Evangelie belijden, en hun leven daarnaar aanstellen, volgens de geboden van God.",
+                            "sv1888": "14 in de waarheid: Dat is, de ware leer van het Evangelie belijden, en hun leven daarnaar aanstellen, volgens de geboden Gods."
+                        },
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "15 van de Vader: Namelijk door de Zoon; Joh. 15:15.",
+                            "sv1888": "15 van den Vader: Namelijk door den Zoon; Joh. 15:15. Johannes 15:15: Ik heet u niet meer dienstknechten; want de dienstknecht weet niet, wat zijn heer doet; maar Ik heb u vrienden genoemd; want al wat Ik van Mijn Vader gehoord heb, dat heb Ik u bekend gemaakt."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "En nu bid ik u, uitverkoren vrouw, niet alsof ik u een nieuw gebod schreef, maar wat wij gehad hebben van het begin, namelijk dat wij elkaar liefhebben.",
+                    "html": "En nu bid ik u, uitverkoren vrouw,<sup class=\"note-marker\" data-note=\"a\">a</sup> niet alsof ik u<sup class=\"note-marker\" data-note=\"16\">16</sup> een nieuw gebod schreef, maar wat wij gehad hebben van het begin,<sup class=\"note-marker\" data-note=\"b\">b</sup> namelijk dat wij elkaar liefhebben.",
+                    "sv1888": "En nu bid ik u, uitverkoren vrouwe, niet als u schrijvende een nieuw gebod, maar hetgeen wij gehad hebben van den beginne, namelijk dat wij elkander liefhebben.",
+                    "notes": [
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "16 een nieuw gebod: Zie de aantekeningen op 1 Joh. 2:7, 2:8.",
+                            "sv1888": "16 een nieuw gebod: Zie de aantekeningen op 1 Joh. 2:7, 2:8. 1 Johannes 2:7: Broeders! Ik schrijf u geen nieuw gebod, maar een oud gebod, dat gij van den beginne gehad hebt; dit oud gebod is het woord, dat gij van den beginne gehoord hebt. 1 Johannes 2:8: Wederom schrijf ik u een nieuw gebod: hetgeen waarachtig is in Hem, zij ook in u waarachtig; want de duisternis gaat voorbij, en het waarachtige licht schijnt nu."
+                        },
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "1 Joh. 2:7.",
+                            "sv1888": "1 Joh. 2:7. 1 Johannes 2:7: Broeders! Ik schrijf u geen nieuw gebod, maar een oud gebod, dat gij van den beginne gehad hebt; dit oud gebod is het woord, dat gij van den beginne gehoord hebt."
+                        },
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "Joh. 13:34; Joh. 15:12; Efez. 5:2; 1 Thes. 4:9; 1 Petr. 4:8; 1 Joh. 3:23; 1 Joh. 4:21.",
+                            "sv1888": "Joh. 13:34; Joh. 15:12; Efez. 5:2; 1 Thes. 4:9; 1 Petr. 4:8; 1 Joh. 3:23; 1 Joh. 4:21. Johannes 13:34: Een nieuw gebod geef Ik u, dat gij elkander liefhebt; gelijk Ik u liefgehad heb, dat ook gij elkander liefhebt. Johannes 15:12: Dit is Mijn gebod, dat gij elkander liefhebt, gelijkerwijs Ik u liefgehad heb. Efeziërs 5:2: En wandelt in de liefde, gelijkerwijs ook Christus ons liefgehad heeft, en Zichzelven voor ons heeft overgegeven tot een offerande en een slachtoffer, Gode tot een welriekenden reuk. 1 Thessalonicensen 4:9: Van de broederlijke liefde nu hebt gij niet van node, dat ik u schrijve; want gij zelven zijt van God geleerd om elkander lief te hebben. 1 Petrus 4:8: Maar vooral hebt vurige liefde tot elkander; want de liefde zal menigte van zonden bedekken. 1 Johannes 3:23: En dit is Zijn gebod, dat wij geloven in den Naam van Zijn Zoon Jezus Christus, en elkander liefhebben, gelijk Hij ons een gebod gegeven heeft. 1 Johannes 4:21: En dit gebod hebben wij van Hem, namelijk dat die God liefheeft, ook zijn broeder liefhebbe."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "a",
+                            "book": "1johannes",
+                            "chapter": 2,
+                            "verse": 7,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "johannes",
+                            "chapter": 13,
+                            "verse": 34,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "johannes",
+                            "chapter": 15,
+                            "verse": 12,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "efeziers",
+                            "chapter": 5,
+                            "verse": 2,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "1tessalonicensen",
+                            "chapter": 4,
+                            "verse": 9,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "1petrus",
+                            "chapter": 4,
+                            "verse": 8,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "1johannes",
+                            "chapter": 3,
+                            "verse": 23,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "1johannes",
+                            "chapter": 4,
+                            "verse": 21,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "En dit is de liefde, dat wij wandelen naar Zijn geboden. Dit is het gebod, zoals u van het begin gehoord hebt, dat u daarin zou wandelen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup> En<sup class=\"note-marker\" data-note=\"17\">17</sup> dit is de liefde, dat wij wandelen naar Zijn geboden. Dit is het gebod, zoals u<sup class=\"note-marker\" data-note=\"18\">18</sup> van het begin gehoord hebt, dat u<sup class=\"note-marker\" data-note=\"19\">19</sup> daarin zou wandelen.",
+                    "sv1888": "En dit is de liefde, dat wij wandelen naar Zijn geboden. Dit is het gebod, gelijk gijlieden van den beginne gehoord hebt, dat gij in hetzelve zoudt wandelen.",
+                    "notes": [
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "17 dit is de liefde: Dat is, hierin bestaat de rechte liefde van God en van de naaste; of hiermee wordt zij betoond.",
+                            "sv1888": "17 dit is de liefde: Dat is, hierin bestaat de rechte liefde Gods en des naasten; of hiermede wordt zij betoond."
+                        },
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "18 van het begin: Als u de leer van het Evangelie eerst is gepredikt; 1 Joh. 2:7.",
+                            "sv1888": "18 van den beginne: Als u de leer van het Evangelie eerst is gepredikt; 1 Joh. 2:7. 1 Johannes 2:7: Broeders! Ik schrijf u geen nieuw gebod, maar een oud gebod, dat gij van den beginne gehad hebt; dit oud gebod is het woord, dat gij van den beginne gehoord hebt."
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "19 daarin zou: Dat is, zo uw leven daarnaar aanstellen.",
+                            "sv1888": "19 in hetzelve zoudt: Dat is, zo uw leven daarnaar aanstellen."
+                        },
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "Joh. 15:10.",
+                            "sv1888": "Joh. 15:10. Johannes 15:10: Indien gij Mijn geboden bewaart, zo zult gij in Mijn liefde blijven; gelijkerwijs Ik de geboden Mijns Vaders bewaard heb, en blijf in Zijn liefde."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "c",
+                            "book": "johannes",
+                            "chapter": 15,
+                            "verse": 10,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "Want er zijn vele verleiders in de wereld gekomen, die niet belijden, dat Jezus Christus in het vlees gekomen is. Deze is de verleider en de antichrist.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup> Want er zijn vele verleiders in de wereld gekomen,<sup class=\"note-marker\" data-note=\"20\">20</sup> die niet belijden,<sup class=\"note-marker\" data-note=\"21\">21</sup> dat Jezus Christus in het vlees gekomen is. Deze is de verleider en<sup class=\"note-marker\" data-note=\"22\">22</sup> de antichrist.",
+                    "sv1888": "Want er zijn vele verleiders in de wereld gekomen, die niet belijden, dat Jezus Christus in het vlees gekomen is. Deze is de verleider en de antichrist.",
+                    "notes": [
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "20 die niet belijden: Zie de aantekeningen 1 Joh. 2:22, en 1 Joh. 4:2.",
+                            "sv1888": "20 die niet belijden: Zie de aantekeningen 1 Joh. 2:22, en 1 Joh. 4:2. 1 Johannes 2:22: Wie is de leugenaar, dan die loochent, dat Jezus is de Christus? Deze is de antichrist, die den Vader en den Zoon loochent. 1 Johannes 4:2: Hieraan kent gij den Geest van God: alle geest, die belijdt, dat Jezus Christus in het vlees gekomen is, die is uit God;"
+                        },
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "21 dat Jezus Christus: Grieks Jezus Christus in het vlees komende. Zie dergelijke wijze van spreken 1 Joh. 4:2.",
+                            "sv1888": "21 dat Jezus Christus: Grieks Jezus Christus in het vlees komende. Zie dergelijke wijze van spreken 1 Joh. 4:2. 1 Johannes 4:2: Hieraan kent gij den Geest van God: alle geest, die belijdt, dat Jezus Christus in het vlees gekomen is, die is uit God;"
+                        },
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "22 de antichrist: Zie 1 Joh. 4:3.",
+                            "sv1888": "22 de antichrist: Zie 1 Joh. 4:3. 1 Johannes 4:3: En alle geest, die niet belijdt, dat Jezus Christus in het vlees gekomen is, die is uit God niet; maar dit is de geest van den antichrist, welken geest gij gehoord hebt, dat komen zal, en is nu alrede in de wereld."
+                        },
+                        {
+                            "marker": "d",
+                            "kind": "crossref",
+                            "text": "Matt. 24:5; idem v. 24; 2 Petr. 2:1; 1 Joh. 4:1.",
+                            "sv1888": "Matth. 24:5; idem v. 24; 2 Petr. 2:1; 1 Joh. 4:1. Mattheüs 24:5: Want velen zullen komen onder Mijn Naam, zeggende: Ik ben de Christus; en zij zullen velen verleiden. Mattheüs 24:24: Want er zullen valse christussen en valse profeten opstaan, en zullen grote tekenen en wonderheden doen, alzo dat zij (indien het mogelijk ware) ook de uitverkorenen zouden verleiden. 2 Petrus 2:1: En er zijn ook valse profeten onder het volk geweest, gelijk ook onder u valse leraars zijn zullen, die verderfelijke ketterijen bedektelijk invoeren zullen, ook den Heere, Die hen gekocht heeft, verloochenende, en een haastig verderf over zichzelven brengende; 1 Johannes 4:1: Geliefden, gelooft niet een iegelijken geest, maar beproeft de geesten, of zij uit God zijn; want vele valse profeten zijn uitgegaan in de wereld."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "d",
+                            "book": "mattheus",
+                            "chapter": 24,
+                            "verse": 5,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "mattheus",
+                            "chapter": 24,
+                            "verse": 24,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "2petrus",
+                            "chapter": 2,
+                            "verse": 1,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "1johannes",
+                            "chapter": 4,
+                            "verse": 1,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "Zie toe voor uzelf, dat wij niet verliezen, wat wij gewerkt hebben, maar een vol loon mogen ontvangen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup> Zie toe voor uzelf,<sup class=\"note-marker\" data-note=\"24\">24</sup> dat wij niet verliezen, wat wij gewerkt hebben, maar een<sup class=\"note-marker\" data-note=\"25\">25</sup> vol<sup class=\"note-marker\" data-note=\"26\">26</sup> loon mogen ontvangen.",
+                    "sv1888": "Ziet toe voor uzelven, dat wij niet verliezen, hetgeen wij gearbeid hebben, maar een vol loon mogen ontvangen.",
+                    "notes": [
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "23 Zie toe voor uzelf: Dat is, heb acht op uw eigen zaligheid, waarvan u zou vervallen, zo u zich door hen laat verleiden. Zie Hand. 20:28.",
+                            "sv1888": "23 Ziet toe voor uzelven: Dat is, hebt acht op uw eigen zaligheid, waarvan gij zoudt vervallen, zo gij u door hen laat verleiden. Zie Hand. 20:28. Handelingen 20:28: Zo hebt dan acht op uzelven, en op de gehele kudde, over dewelke u de Heilige Geest tot opzieners gesteld heeft, om de Gemeente Gods te weiden, welke Hij verkregen heeft door Zijn eigen bloed."
+                        },
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "24 dat wij niet verliezen: Dat is, opdat wij, namelijk apostelen, die u tot de kennis van de waarheid gebracht hebben, de vrucht van onze arbeid aan u niet verliezen; of dat u, [zoals anderen lezen] namelijk die de ware leer eens aangenomen hebt en daarnaar uw leven hebt aangesteld, de vrucht van uw belijdenis en wandel, die het eeuwige leven is, niet verliest, door verleiding tot afval gebracht.",
+                            "sv1888": "24 dat wij niet verliezen: Dat is, opdat wij, namelijk apostelen, die u tot de kennis der waarheid gebracht hebben, de vrucht van onzen arbeid aan u niet verliezen; of dat gij, [gelijk anderen lezen] namelijk die de ware leer eens aangenomen hebt en naar deze uw belijdenis en wandel, welke is het eeuwige leven, niet verliest, door verleiding tot afval gebracht."
+                        },
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "Dat is, overvloedig.",
+                            "sv1888": "Dat is, overvloedig."
+                        },
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "26 loon mogen ontvangen: Namelijk wij apostelen van onze arbeid, als die aan u niet vergeefs zal aangewend zijn. Zie Filipp. 4:1; 1 Thess. 2:19; of u gelovigen, als u tegen de verleiding standvastig blijft bij de ware leer van het Evangelie.",
+                            "sv1888": "26 loon mogen ontvangen: Namelijk wij apostelen van onzen arbied, als die aan u niet vergeefs zal aangewend zijn. Zie Filipp. 4:1; 1 Thess. 2:19; of gij gelovigen, als gij tegen de verleiding standvastig blijft bij de ware leer van het Evangelie. Filippensen 4:1: Zo dan, mijn geliefde en zeer gewenste broeders, mijn blijdschap en kroon, staat alzo in den Heere, geliefden! 1 Thessalonicensen 2:19: Want welke is onze hoop, of blijdschap, of kroon des roems? Zijt gij die ook niet voor onzen Heere Jezus Christus in Zijn toekomst?"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Een ieder die overtreedt, en niet blijft in de leer van Christus, die heeft God niet; die in de leer van Christus blijft, deze heeft zowel de Vader als de Zoon.",
+                    "html": "Een ieder<sup class=\"note-marker\" data-note=\"27\">27</sup> die overtreedt, en niet blijft in de leer van<sup class=\"note-marker\" data-note=\"28\">28</sup> Christus, die heeft God niet; die in de leer van Christus blijft, deze<sup class=\"note-marker\" data-note=\"29\">29</sup> heeft zowel de Vader als de Zoon.",
+                    "sv1888": "Een iegelijk, die overtreedt, en niet blijft in de leer van Christus, die heeft God niet; die in de leer van Christus blijft, deze heeft beiden den Vader en den Zoon.",
+                    "notes": [
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "27 die overtreedt: Namelijk door afvallen van de leer van het Evangelie, zoals de volgende woorden verklaren.",
+                            "sv1888": "27 die overtreedt: Namelijk door afvallen van de leer van het Evangelie, gelijk de volgende woorden verklaren."
+                        },
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "28 die heeft God niet: Dat is, die heeft geen gemeenschap met God.",
+                            "sv1888": "28 die heeft God niet: Dat is, die heeft geen gemeenschap met God."
+                        },
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "29 heeft zowel de Vader: Dat is, heeft gemeenschap met beiden. Zie 1 Joh. 1:3.",
+                            "sv1888": "29 heeft beiden den Vader: Dat is, heeft gemeenschap met beiden. Zie 1 Joh. 1:3. 1 Johannes 1:3: Hetgeen wij dan gezien en gehoord hebben, dat verkondigen wij u, opdat ook gij met ons gemeenschap zoudt hebben, en deze onze gemeenschap ook zij met den Vader, en met Zijn Zoon Jezus Christus."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "Als iemand tot u komt, en deze leer niet brengt, ontvang hem niet in huis, en zeg tot hem niet: Wees gegroet.",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup> Als iemand<sup class=\"note-marker\" data-note=\"30\">30</sup> tot u komt, en<sup class=\"note-marker\" data-note=\"31\">31</sup> deze leer niet<sup class=\"note-marker\" data-note=\"32\">32</sup> brengt,<sup class=\"note-marker\" data-note=\"33\">33</sup> ontvang hem niet in huis, en zeg tot hem niet:<sup class=\"note-marker\" data-note=\"34\">34</sup> <span class=\"direct-speech\"><i>Wees gegroet.</i></span>",
+                    "sv1888": "Indien iemand tot ulieden komt, en deze leer niet brengt, ontvangt hem niet in huis, en zegt tot hem niet: Zijt gegroet.",
+                    "notes": [
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "30 tot u komt: Namelijk in uw huis, of anders om u te leren en te onderwijzen.",
+                            "sv1888": "30 tot ulieden komt: Namelijk in uw huis, of anderszins om u te leren en te onderwijzen."
+                        },
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "31 deze leer niet: Namelijk dat Jezus Christus in het vlees gekomen is, vers 7, en die wij apostelen u geleerd hebben.",
+                            "sv1888": "31 deze leer niet: Namelijk dat Jezus Christus in het vlees gekomen is, vers 7, en die wij apostelen u geleerd hebben. 2 Johannes 1:7: Want er zijn vele verleiders in de wereld gekomen, die niet belijden, dat Jezus Christus in het vlees gekomen is. Deze is de verleider en de antichrist."
+                        },
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "Dat is, leert en voorstelt.",
+                            "sv1888": "Dat is, leert en voorstelt."
+                        },
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "33 ontvang hem niet: Dat is houd met hem geen broederlijke gemeenschap of nauwe omgang.",
+                            "sv1888": "33 ontvangt hem niet: Dat is houdt met hem geen broederlijke gemeenschap of nauwen omgang."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "34 Wees gegroet: Grieks chairein; dat is, blij zijn. Zie de aantekeningen Jak. 1:1.",
+                            "sv1888": "34 Zijt gegroet: Grieks chairein; dat is, blijde zin. Zie de aantekeningen Jak. 1:1. Jakobus 1:1: Jakobus, een dienstknecht van God en van den Heere Jezus Christus; aan de twaalf stammen, die in de verstrooiing zijn: zaligheid."
+                        },
+                        {
+                            "marker": "e",
+                            "kind": "crossref",
+                            "text": "Rom. 16:17; 2 Tim. 3:5; Titus 3:10.",
+                            "sv1888": "Rom. 16:17; 2 Tim. 3:5; Titus 3:10. Romeinen 16:17: En ik bid u, broeders, neemt acht op degenen, die tweedracht en ergernissen aanrichten tegen de leer, die gij van ons geleerd hebt; en wijkt af van dezelve. 2 Timotheüs 3:5: Hebbende een gedaante van godzaligheid, maar die de kracht derzelve verloochend hebben. Heb ook een afkeer van deze. Titus 3:10: Verwerp een kettersen mens na de eerste en tweede vermaning;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "e",
+                            "book": "romeinen",
+                            "chapter": 16,
+                            "verse": 17,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "e",
+                            "book": "2timotheus",
+                            "chapter": 3,
+                            "verse": 5,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "e",
+                            "book": "titus",
+                            "chapter": 3,
+                            "verse": 10,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "Want die tot hem zegt: Wees gegroet, die heeft gemeenschap aan zijn boze werken.",
+                    "html": "Want die tot hem zegt: <span class=\"direct-speech\"><i>Wees gegroet,<sup class=\"note-marker\" data-note=\"35\">35</sup></i></span> die heeft gemeenschap aan zijn<sup class=\"note-marker\" data-note=\"36\">36</sup> boze werken.",
+                    "sv1888": "Want die tot hem zegt: Zijt gegroet, die heeft gemeenschap aan zijn boze werken.",
+                    "notes": [
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "35 die heeft gemeenschap: Dat is, die hoort zijn valse leer, waardoor hij de mensen verleidt, en stelt zichzelf in gevaar om door hem ook verleid te worden, en geeft anderen ergernis, alsof hij de valse leer toestond, daar hij zulke gemeenschap houdt met de valse leraars.",
+                            "sv1888": "35 die heeft gemeenschap: Dat is, die hoort zijn valse leer, waardoor hij de mensen verleidt, en stelt zichzelf in gevaar om door hem ook verleid te worden, en geeft anderen ergernis, alsof hij de valse leer toestond, daar hij zulke gemeenschap houdt met de valse leraars."
+                        },
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "36 boze werken: Namelijk die hij doet in het verleiden van de mensen van de ware leer.",
+                            "sv1888": "36 boze werken: Namelijk die hij doet in het verleiden der mensen van de ware leer."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik heb veel aan u te schrijven, maar ik heb niet gewild door papier en inkt; maar ik hoop tot u te komen, en mond tot mond met u te spreken, opdat onze blijdschap volkomen mag zijn.",
+                    "html": "Ik heb<sup class=\"note-marker\" data-note=\"37\">37</sup> veel aan u te schrijven, maar ik heb niet gewild<sup class=\"note-marker\" data-note=\"38\">38</sup> door papier en inkt; maar ik hoop tot u te komen, en<sup class=\"note-marker\" data-note=\"39\">39</sup> mond tot mond met u te spreken, opdat<sup class=\"note-marker\" data-note=\"40\">40</sup> onze blijdschap<sup class=\"note-marker\" data-note=\"41\">41</sup> volkomen mag zijn.",
+                    "sv1888": "Ik heb veel aan ulieden te schrijven, doch ik heb niet gewild door papier en inkt; maar ik hoop tot ulieden te komen, en mond tot mond met u te spreken, opdat onze blijdschap volkomen moge zijn.",
+                    "notes": [
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "37 veel aan u: Namelijk wat deze zaken betreft.",
+                            "sv1888": "37 veel aan ulieden: Namelijk aangaande deze zaken."
+                        },
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "38 door papier en inkt: Dat is, door een brief, die met inkt op het papier geschreven wordt. Dit zegt hij niet, omdat hij enige zaken, wat de zaligheid betreft, gehad heeft, die hij aan het papier niet zou hebben willen vertrouwen; want al die zaken heeft hij in zijn Evangelie genoegzaam beschreven, Joh. 20:31; maar omdat hij hoopte haast bij haar te komen, en haar die zaken mondeling zou verklaren.",
+                            "sv1888": "38 door papier en inkt: Dat is, door een brief, die met inkt op het papier geschreven wordt. Dit zegt hij niet, omdat hij enige zaken, de zaligheid aangaande, gehad heeft, die hij het papier niet zou hebben willen vertrouwen; want al die zaken heeft hij in zijn Evangelie genoegzaam beschreven, Joh. 20:31; maar omdat hij hoopte haast bij haar te komen, en haar die zaken mondeling zou verklaren. Johannes 20:31: Maar deze zijn geschreven, opdat gij gelooft, dat Jezus is de Christus, de Zone Gods; en opdat gij, gelovende, het leven hebt in Zijn Naam."
+                        },
+                        {
+                            "marker": "39",
+                            "kind": "explanatory",
+                            "text": "39 mond tot mond: Dat is, bij u tegenwoordig.",
+                            "sv1888": "39 mond tot mond: Dat is, bij u tegenwoordig zijnde."
+                        },
+                        {
+                            "marker": "40",
+                            "kind": "explanatory",
+                            "text": "40 onze blijdschap: Namelijk die ontstaan zal uit mijn aanwezigheid.",
+                            "sv1888": "40 onze blijdschap: Namelijk die ontstaan zal uit mijn tegenwoordigheid."
+                        },
+                        {
+                            "marker": "41",
+                            "kind": "explanatory",
+                            "text": "41 volkomen mag zijn: Grieks vervuld; dat is, overvloedig.",
+                            "sv1888": "41 volkomen moge zijn: Grieks vervuld; dat is, overvloedig."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "U groeten de kinderen van uw zuster, de uitverkorene. Amen.",
+                    "html": "U groeten de kinderen van uw zuster,<sup class=\"note-marker\" data-note=\"42\">42</sup> de uitverkorene. Amen.",
+                    "sv1888": "U groeten de kinderen van uw zuster, de uitverkorene. Amen.",
+                    "notes": [
+                        {
+                            "marker": "42",
+                            "kind": "explanatory",
+                            "text": "42 de uitverkorene: Zie vers 1.",
+                            "sv1888": "42 de uitverkorene: Zie vers 1. 2 Johannes 1:1: De ouderling aan de uitverkoren vrouwe en aan haar kinderen, die ik in waarheid liefheb, en niet alleen ik, maar ook allen, die de waarheid gekend hebben;"
+                        }
+                    ],
+                    "references": []
+                }
+            ]
+        }
+    ]
+}

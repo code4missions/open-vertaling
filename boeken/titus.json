@@ -1,0 +1,2350 @@
+{
+    "book": {
+        "slug": "titus",
+        "name": "Titus",
+        "testament": "NT",
+        "order": 72
+    },
+    "intro": "Titus, geboren uit Griekse of heidense ouders (Gal. 2:3), is na zijn bekering tot het geloof een trouwe metgezel van Paulus geweest op zijn reizen, en werd ingezet voor de dienst van het Woord (2 Kor. 2:12 en 8:23). Hij werd naar Korinthe gezonden om een collecte te verzamelen voor de gelovigen in Judea (2 Kor. 7:14 en 8:6, 16, 23 en 12:18), naar Dalmatië (2 Tim. 4:10), en naar het eiland Kreta om de gemeenten daar te voorzien van getrouwe leraren (Hoofdstuk 1 vers 5). Met dat doel schrijft hij deze zendbrief aan hem, waarin hij, na de gebruikelijke groet in de vier eerste verzen, eerst aanwijst hoe de leraren en opzieners van de gemeenten moeten zijn wat hun leven en leer betreft, en welke gaven zij moeten hebben. Omdat er op dat eiland vele slechte mensen en vele verleiders waren, die enkele Joodse fabels en het onderscheid van spijzen verbreidden, vermaant hij hem dezen scherp te bestraffen en de mond te snoeren, Hoofdstuk 1. Daarna vermaant hij Titus, omdat velen de leer van het Evangelie misbruikten tot bandeloosheid, om zowel in het algemeen alle soorten mensen te onderwijzen, ouden en jongen, mannen en vrouwen, ouders en kinderen, als in het bijzonder de gelovige dienstknechten, hoe zij zich behoren te gedragen, en dat hij hun zelf met een goed voorbeeld voorgaat. Hij leert dat de leer van het Evangelie en van de genade die ons door Christus geschonken is, ons geopenbaard is, niet om ons aanleiding te geven tot bandeloosheid, maar om ons tot alle deugden aan te sporen, Hoofdstuk 2. En omdat sommigen ook de leer van de vrijheid, waarin Christus ons gesteld heeft, misbruikten tot weerspannigheid, vermaant hij hem in het derde hoofdstuk de gelovigen ook voortdurend voor te houden dat zij de overheden moeten gehoorzamen en zich behoorlijk moeten gedragen. Met dat doel wijst hij erop hoe wij voor onze bekering waren, en hoe Christus ons daarvan verlost en zalig gemaakt heeft, niet naar de verdienste van onze werken, maar uit genade, en wel met dit doel, dat wij goede werken zouden doen. Hij vermaant hem ook alle dwaze vragen, twisten en ketterse mensen te ontvluchten. En nadat hij hem nog enkele bijzondere zaken heeft opgedragen, besluit hij de zendbrief met de gebruikelijke groet.",
+    "chapters": [
+        {
+            "chapter": 1,
+            "summary": "1 Na het opschrift van de brief, waarin Paulus de waardigheid van zijn apostelschap beschrijft. 5 verklaart hij met welk doel hij Titus op het eiland Kreta gelaten had. 6 En beschrijft de hoedanigheden en gaven die vereist worden in een goede leraar of opziener. 10 Vermaant hem de holle praters en verleiders tegen te staan en hun de mond te stoppen. 12 en, omdat de Kretenzen slechte mensen waren naar het getuigenis van een van hun eigen dichters, dat hij hen scherp bestraft. 14 en hen vermaant Joodse fabels en menselijke instellingen te ontvluchten. 15 voornamelijk over het onderscheid van de spijzen. 16 en beschrijft de geveinsdheid van deze verleiders, om die beter te mijden.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Groet aan Titus"
+                },
+                {
+                    "verse": 5,
+                    "title": "Eisen voor ouderlingen en opzieners"
+                },
+                {
+                    "verse": 10,
+                    "title": "Het weerleggen van dwaalleraars op Kreta"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Paulus, een dienaar van God, en een apostel van Jezus Christus, naar het geloof van de uitverkorenen van God, en de kennis van de waarheid, die naar de godzaligheid is;",
+                    "html": "Paulus,<sup class=\"note-marker\" data-note=\"1\">1</sup> een dienaar van God, en een apostel van Jezus<sup class=\"note-marker\" data-note=\"2\">2</sup> Christus, naar het geloof van de uitverkorenen van God, en<sup class=\"note-marker\" data-note=\"3\">3</sup> de kennis van de<sup class=\"note-marker\" data-note=\"4\">4</sup> waarheid, die naar de godzaligheid is;",
+                    "sv1888": "Paulus, een dienstknecht Gods, en een apostel van Jezus Christus, naar het geloof der uitverkorenen Gods, en de kennis der waarheid, die naar de godzaligheid is;",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "Zie Rom. 1:1; Filipp. 1:1; Jak. 1:1; 2 Petr. 1:1; Jud. 1:1; Openb. 1:1.",
+                            "sv1888": "Zie Rom. 1:1; Filipp. 1:1; Jak. 1:1; 2 Petr. 1:1; Jud. 1:1; Openb. 1:1. Romeinen 1:1: Paulus, een dienstknecht van Jezus Christus, een geroepen apostel, afgezonderd tot het Evangelie van God, Filippensen 1:1: Paulus en Timotheüs, dienstknechten van Jezus Christus, al den heiligen in Christus Jezus, die te Filippi zijn, met de opzieners en diakenen: Jakobus 1:1: Jakobus, een dienstknecht van God en van den Heere Jezus Christus; aan de twaalf stammen, die in de verstrooiing zijn: zaligheid. 2 Petrus 1:1: Simeon Petrus, een dienstknecht en apostel van Jezus Christus, aan degenen, die even dierbaar geloof met ons verkregen hebben, door de rechtvaardigheid van onzen God en Zaligmaker, Jezus Christus; Judas 1:1: Judas, een dienstknecht van Jezus Christus, en broeder van Jakobus, aan de geroepenen, die door God den Vader geheiligd zijn, en door Jezus Christus bewaard: Openbaring 1:1: De openbaring van Jezus Christus, die God hem gegeven heeft, om Zijn dienstknechten te tonen de dingen, die haast geschieden moeten; en die Hij door Zijn engel gezonden, en Zijn dienstknecht Johannes te kennen gegeven heeft;"
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "Dat is, die dezelfde leer predikt, die de uitverkorenen van God van alle tijden geloofd hebben. Of die het Evangelie predikt, waardoor alleen de uitverkorenen van God tot het zaligmakend geloof gebracht worden; zoals Rom. 1:5; 2 Tim. 1:1.",
+                            "sv1888": "Dat is, predikende dezelfde leer, die de uitverkorenen Gods van alle tijden geloofd hebben. Of het Evangelie predikende, waardoor alleen de uitverkorenen Gods tot het zaligmakend geloof gebracht worden; gelijk Rom. 1:5; 2 Tim. 1:1. Romeinen 1:5: (Door Welken wij hebben ontvangen genade en het apostelschap, tot gehoorzaamheid des geloofs onder al de heidenen, voor Zijn Naam; 2 Timotheüs 1:1: Paulus, een apostel van Jezus Christus, door den wil van God, naar de belofte des levens, dat in Christus Jezus is,"
+                        },
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "Zo wordt het geloof genoemd, omdat zonder kennis van de waarheid van het Evangelie geen zaligmakend geloof kan zijn. Zie Jes. 53:11; Joh. 17:3; Kol. 1:9, 1:10; 1 Tim. 2:4; Hebr. 10:26; 1 Joh. 4:16.",
+                            "sv1888": "Zo wordt het geloof genoemd, omdat zonder kennis der waarheid ven het Evangelie geen zaligmakend geloof kan zijn. Zie Jes. 53:11; Joh. 17:3; Kol. 1:9, 1:10; 1 Tim. 2:4; Hebr. 10:26; 1 Joh. 4:16. Jesaja 53:11: Om den arbeid Zijner ziel zal Hij het zien, en verzadigd worden; door Zijn kennis zal Mijn Knecht, de Rechtvaardige, velen rechtvaardig maken, want Hij zal hun ongerechtigheden dragen. Johannes 17:3: En dit is het eeuwige leven, dat zij U kennen, den enigen waarachtigen God, en Jezus Christus, Dien Gij gezonden hebt. Kolossensen 1:9: Waarom ook wij, van dien dag af dat wij het gehoord hebben, niet ophouden voor u te bidden en te begeren, dat gij moogt vervuld worden met de kennis van Zijn wil, in alle wijsheid en geestelijk verstand; Kolossensen 1:10: Opdat gij moogt wandelen waardiglijk den Heere, tot alle behagelijkheid, in alle goede werken vrucht dragende, en wassende in de kennis van God; 1 Timotheüs 2:4: Welke wil, dat alle mensen zalig worden, en tot kennis der waarheid komen. Hebreeën 10:26: Want zo wij willens zondigen, nadat wij de kennis der waarheid ontvangen hebben, zo blijft er geen slachtoffer meer over voor de zonden; 1 Johannes 4:16: En wij hebben gekend en geloofd de liefde, die God tot ons heeft. God is liefde; en die in de liefde blijft, blijft in God, en God in hem. Johannes 4:16: Jezus zeide tot haar: Ga heen, roep uw man, en kom hier."
+                        },
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "Dat is, die zo is, dat zij niet alleen geweten, maar ook door oefening van ware godzaligheid in het werk gesteld moet worden, en die de ware godzaligheid voorschrijft, eist, en daartoe de mensen verwekt en brengt. Zie 1 Tim. 6:3.",
+                            "sv1888": "Dat is, die zodanig is, dat zij niet alleen geweten, maar ook door oefening van ware godzaligheid in het werk gesteld moet worden, en die de ware godzaligheid voorschrijft, eist, en daartoe de mensen verwekt en brengt. Zie 1 Tim. 6:3. 1 Timotheüs 6:3: Indien iemand een andere leer leert, en niet overeenkomt met de gezonde woorden van onzen Heere Jezus Christus, en met de leer, die naar de godzaligheid is,"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "In de hoop van het eeuwige leven, die God, Die niet liegen kan, beloofd heeft, voor de tijden van de eeuwen, maar geopenbaard heeft op Zijn tijd;",
+                    "html": "<sup class=\"note-marker\" data-note=\"5\">5</sup> In de hoop van het eeuwige leven,<sup class=\"note-marker\" data-note=\"6\">6</sup> die God,<sup class=\"note-marker\" data-note=\"a\">a</sup> Die niet liegen kan, beloofd heeft,<sup class=\"note-marker\" data-note=\"7\">7</sup><sup class=\"note-marker\" data-note=\"b\">b</sup> voor de tijden van de eeuwen, maar<sup class=\"note-marker\" data-note=\"8\">8</sup> geopenbaard heeft<sup class=\"note-marker\" data-note=\"9\">9</sup> op Zijn tijd;",
+                    "sv1888": "In de hoop des eeuwigen levens, welke God, Die niet liegen kan, beloofd heeft, voor de tijden der eeuwen, maar geopenbaard heeft te Zijner tijd;",
+                    "notes": [
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "5 In de hoop: Of, tot de hoop, op de hoop; die door deze leer in de harten van de gelovigen gewerkt wordt en bevestigd; Rom. 5:4, 5:5.",
+                            "sv1888": "5 In de hoop: Of, tot de hoop, op de hoop; die door deze leer in de harten der gelovigen gewrocht wordt en bevestigd; Rom. 5:4, 5:5. Romeinen 5:4: En de lijdzaamheid bevinding, en de bevinding hoop; Romeinen 5:5: En de hoop beschaamt niet, omdat de liefde Gods in onze harten uitgestort is door den Heiligen Geest, Die ons is gegeven."
+                        },
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "6 die God: Namelijk waarheid.",
+                            "sv1888": "6 welke God: Namelijk waarheid."
+                        },
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "7 voor de tijden: Grieks, voor de eeuwige tijden; dat is, van het begin van de wereld, voordat men eeuwen begon te tellen. Zie Gen. 3:15; Rom. 16:25, 16:26.",
+                            "sv1888": "7 voor de tijden: Grieks, voor de eeuwige tijden; dat is, van het begin der wereld, eer men eeuwen begon te tellen. Zie Gen. 3:15; Rom. 16:25, 16:26. Genesis 3:15: En Ik zal vijandschap zetten tussen u en tussen deze vrouw, en tussen uw zaad en tussen haar zaad; datzelve zal u den kop vermorzelen, en gij zult het de verzenen vermorzelen. Romeinen 16:25: Hem nu, Die machtig is u te bevestigen, naar mijn Evangelie en de prediking van Jezus Christus, naar de openbaring der verborgenheid, die van de tijden der eeuwen verzwegen is geweest; Romeinen 16:26: Maar nu geopenbaard is, en door de profetische Schriften, naar het bevel des eeuwigen Gods, tot gehoorzaamheid des geloofs, onder al de heidenen bekend is gemaakt;"
+                        },
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "8 geopenbaard heeft: Namelijk klaar, zonder deksel van schaduwen en voorbeelden, en onder alle volken. Anderen voegen deze woorden bij het volgende vers 3 en zetten het over: Maar heeft geopenbaard op Zijn tijd Zijn Woord, door, enz.",
+                            "sv1888": "8 geopenbaard heeft: Namelijk klaar, zonder deksel van schaduwen en voorbeelden, en onder alle volken. Anderen voegen deze woorden bij het volgende vers 3 en zetten het over: Maar heeft geopenbaard te Zijner tijd Zijn Woord, door, enz. Titus 1:3: Namelijk Zijn Woord, door de prediking, die mij toebetrouwd is, naar het bevel van God, onze Zaligmaker; aan Titus, mijn oprechten zoon, naar het gemeen geloof:"
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "9 op Zijn tijd: Dat is, in de volheid van de tijd, Gal. 4:4; namelijk die God bestemd had om Zijn Zoon in de wereld te zenden.",
+                            "sv1888": "9 te Zijner tijd: Dat is, in de volheid des tijds, Gal. 4:4; namelijk dien God bestemd had om Zijn Zoon in de wereld te zenden. Galaten 4:4: Maar wanneer de volheid des tijds gekomen is, heeft God Zijn Zoon uitgezonden, geworden uit een vrouw, geworden onder de wet;"
+                        },
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "Num. 23:19; 2 Tim. 2:13.",
+                            "sv1888": "Num. 23:19; 2 Tim. 2:13. Numeri 23:19: God is geen man, dat Hij liegen zou, noch eens mensen kind, dat het Hem berouwen zou; zou Hij het zeggen, en niet doen, of spreken, en niet bestendig maken? 2 Timotheüs 2:13: Indien wij ontrouw zijn, Hij blijft getrouw; Hij kan Zichzelven niet verloochenen."
+                        },
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "Rom. 16:25; Efez. 1:9; Efez. 3:9; Kolos. 1:26; 1 Petr. 1:20.",
+                            "sv1888": "Rom. 16:25; Efez. 1:9; Efez. 3:9; Kolos. 1:26; 1 Petr. 1:20. Romeinen 16:25: Hem nu, Die machtig is u te bevestigen, naar mijn Evangelie en de prediking van Jezus Christus, naar de openbaring der verborgenheid, die van de tijden der eeuwen verzwegen is geweest; Efeziërs 1:9: Ons bekend gemaakt hebbende de verborgenheid van Zijn wil, naar Zijn welbehagen, hetwelk Hij voorgenomen had in Zichzelven. Efeziërs 3:9: En allen te verlichten, dat zij mogen verstaan, welke de gemeenschap der verborgenheid zij, die van alle eeuwen verborgen is geweest in God, Welke alle dingen geschapen heeft door Jezus Christus; Kolossensen 1:26: Namelijk de verborgenheid, die verborgen is geweest van alle eeuwen en van alle geslachten, maar nu geopenbaard is aan Zijn heiligen; 1 Petrus 1:20: Dewelke wel voorgekend is geweest voor de grondlegging der wereld, maar geopenbaard is in deze laatste tijden om uwentwil,"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "a",
+                            "book": "numeri",
+                            "chapter": 23,
+                            "verse": 19,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "a",
+                            "book": "2timotheus",
+                            "chapter": 2,
+                            "verse": 13,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "romeinen",
+                            "chapter": 16,
+                            "verse": 25,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "efeziers",
+                            "chapter": 1,
+                            "verse": 9,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "efeziers",
+                            "chapter": 3,
+                            "verse": 9,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "kolossenzen",
+                            "chapter": 1,
+                            "verse": 26,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "1petrus",
+                            "chapter": 1,
+                            "verse": 20,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "Namelijk Zijn Woord, door de prediking, die mij toebetrouwd is, naar het bevel van God, onze Zaligmaker; aan Titus, mijn oprechte zoon, naar het gemeenschappelijk geloof:",
+                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup> Namelijk Zijn<sup class=\"note-marker\" data-note=\"11\">11</sup> Woord, door de prediking,<sup class=\"note-marker\" data-note=\"c\">c</sup> die mij toebetrouwd is,<sup class=\"note-marker\" data-note=\"12\">12</sup> naar het bevel van God, onze<sup class=\"note-marker\" data-note=\"d\">d</sup> Zaligmaker; aan<sup class=\"note-marker\" data-note=\"13\">13</sup> Titus, mijn oprechte zoon, naar<sup class=\"note-marker\" data-note=\"14\">14</sup> het gemeenschappelijk geloof:",
+                    "sv1888": "Namelijk Zijn Woord, door de prediking, die mij toebetrouwd is, naar het bevel van God, onze Zaligmaker; aan Titus, mijn oprechten zoon, naar het gemeen geloof:",
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "10 Zijn Woord: Namelijk van het Evangelie, waarvan de prediking mij toevertrouwd is.",
+                            "sv1888": "10 Zijn woord: Namelijk des Evangelies, welks prediking mij toevertrouwd is."
+                        },
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "11 door de prediking: Grieks, in de prediking (κήρυγμα).",
+                            "sv1888": "11 door de prediking: Grieks, in de prediking (κήρυγμα)."
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "12 naar het bevel: Zie 1 Tim. 1:1.",
+                            "sv1888": "12 naar het bevel: Zie 1 Tim. 1;1."
+                        },
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "13 mijn oprechte zoon: Zie hiervan ook 1 Tim. 1:2.",
+                            "sv1888": "13 mijn oprechte zoon: Zie hiervan ook 1 Tim. 1;2."
+                        },
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "14 het gemeenschappelijk geloof: Dat is, dat ons beiden en alle uitverkorenen gemeenschappelijk is; waarmee hij te kennen geeft, dat hij niet zijn natuurlijke zoon is, maar geestelijke. Zie de aantekening bij 1 Tim. 1:2. Filip. 2:5.",
+                            "sv1888": "14 het gemeen geloof: Dat is, dat ons beiden en allen uit verkorenen gemeen is; waarmede hij te kennen geeft, dat hij niet zijn natuurlijke zoon is, maar geestelijke. Zie de aantekening bij 1 Tim. 1:2. Filip. 2:5. 1 Timotheüs 1:2: Aan Timotheüs, mijn oprechten zoon in het geloof; genade, barmhartigheid, vrede zij u van God, onzen Vader, en Christus Jezus, onzen Heere."
+                        },
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "Hand. 20:24; Galat. 1:1.",
+                            "sv1888": "Hand. 20:24; Galat. 1:1. Handelingen 20:24: Maar ik acht op geen ding, noch houde mijn leven dierbaar voor mijzelven, opdat ik mijn loop met blijdschap mag volbrengen, en den dienst, welken ik, van den Heere Jezus ontvangen heb, om te betuigen het Evangelie der genade Gods. Galaten 1:1: Paulus, een apostel, geroepen niet van mensen, noch door een mens, maar door Jezus Christus, en God den Vader, Die Hem uit de doden opgewekt heeft,"
+                        },
+                        {
+                            "marker": "d",
+                            "kind": "crossref",
+                            "text": "2 Kor. 2:12; 2 Kor. 7:14; 2 Kor. 8:6; idem 8:16; Galat. 2:3.",
+                            "sv1888": "2 Kor. 2:12; 2 Kor. 7:14; 2 Kor. 8:6; idem 8:16; Galat. 2:3. 2 Korinthiërs 2:12: Voorts, als ik te Troas kwam, om het Evangelie van Christus te prediken, en als mij een deur geopend was in den Heere, zo heb ik geen rust gehad voor mijn geest, omdat ik Titus, mijn broeder, niet vond; 2 Korinthiërs 7:14: Want indien ik iets bij hem over u geroemd heb, zo ben ik niet beschaamd geworden; maar gelijk wij alles met waarheid tot u gesproken hebben, alzo is ook onze roem, dien ik bij Titus geroemd heb, waarheid geworden. 2 Korinthiërs 8:6: Alzo dat wij Titus vermaanden, dat, gelijk hij te voren begonnen had, hij ook alzo nog deze gave bij u voleinden zou. 2 Korinthiërs 8:16: Doch Gode zij dank, Die dezelfde naarstigheid voor u in het hart van Titus gegeven heeft; Galaten 2:3: Maar ook Titus, die met mij was, een Griek zijnde, werd niet genoodzaakt zich te laten besnijden."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "c",
+                            "book": "handelingen",
+                            "chapter": 20,
+                            "verse": 24,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "c",
+                            "book": "galaten",
+                            "chapter": 1,
+                            "verse": 1,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "2korinthiers",
+                            "chapter": 2,
+                            "verse": 12,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "2korinthiers",
+                            "chapter": 7,
+                            "verse": 14,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "2korinthiers",
+                            "chapter": 8,
+                            "verse": 6,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "2korinthiers",
+                            "chapter": 8,
+                            "verse": 16,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "galaten",
+                            "chapter": 2,
+                            "verse": 3,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "Genade, barmhartigheid, vrede zij u van God de Vader, en de Heere Jezus Christus, onze Zaligmaker.",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup> Genade, barmhartigheid, vrede zij u van God de Vader, en de Heere Jezus Christus, onze Zaligmaker.",
+                    "sv1888": "Genade, barmhartigheid, vrede zij u van God den Vader, en den Heere Jezus Christus, onzen Zaligmaker.",
+                    "notes": [
+                        {
+                            "marker": "e",
+                            "kind": "crossref",
+                            "text": "Efez. 1:2; Kolos. 1:2; 2 Tim. 1:2; 1 Petr. 1:2.",
+                            "sv1888": "Efez. 1:2; Kolos. 1:2; 2 Tim. 1:2; 1 Petr. 1:2. Efeziërs 1:2: Genade zij u en vrede van God, onzen Vader, en den Heere Jezus Christus. Kolossensen 1:2: Den heiligen en gelovigen broederen in Christus, die te Kolosse zijn; genade zij u en vrede van God, onzen Vader, en den Heere Jezus Christus. 2 Timotheüs 1:2: Aan Timotheüs, mijn geliefden zoon: genade, barmhartigheid, vrede zij u van God den Vader, en Christus Jezus, onzen Heere. 1 Petrus 1:2: Den uitverkorenen naar de voorkennis van God den Vader, in de heiligmaking des Geestes, tot gehoorzaamheid en besprenging des bloeds van Jezus Christus; genade en vrede zij u vermenigvuldigd."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "e",
+                            "book": "efeziers",
+                            "chapter": 1,
+                            "verse": 2,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "e",
+                            "book": "kolossenzen",
+                            "chapter": 1,
+                            "verse": 2,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "e",
+                            "book": "2timotheus",
+                            "chapter": 1,
+                            "verse": 2,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "e",
+                            "book": "1petrus",
+                            "chapter": 1,
+                            "verse": 2,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "Om die oorzaak heb ik u op Kreta achtergelaten, opdat u, wat nog ontbrak, verder zou terechtbrengen, en dat u van stad tot stad zou ouderlingen aanstellen, zoals ik u bevolen heb:",
+                    "html": "Om die oorzaak heb ik u op<sup class=\"note-marker\" data-note=\"15\">15</sup> Kreta achtergelaten, opdat u,<sup class=\"note-marker\" data-note=\"16\">16</sup> wat nog ontbrak, verder zou<sup class=\"note-marker\" data-note=\"17\">17</sup> terechtbrengen,<sup class=\"note-marker\" data-note=\"f\">f</sup> en dat u van stad tot stad zou<sup class=\"note-marker\" data-note=\"18\">18</sup> ouderlingen aanstellen,<sup class=\"note-marker\" data-note=\"19\">19</sup> zoals ik u<sup class=\"note-marker\" data-note=\"20\">20</sup> bevolen heb:",
+                    "sv1888": "Om die oorzaak heb ik u te Kreta gelaten, opdat gij, hetgeen nog ontbrak, voorts zoudt te recht brengen, en dat gij van stad tot stad zoudt ouderlingen stellen, gelijk ik u bevolen heb:",
+                    "notes": [
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "Dat is, een eiland in de Middellandse zee, nu genoemd Kandia. Zie van dit eiland Hand. 2:11, en Hand. 27:7, 27:12. Het is een groot eiland, en had vroeger honderd steden.",
+                            "sv1888": "Dat is, een eiland in de Middellandse zee, nu genoemd Kandia. Zie van dit eiland Hand. 2:11, en Hand. 27:7, 27:12. Het is een groot eiland, en had eertijds honderd steden. Handelingen 2:11: Kretenzen en Arabieren, wij horen hen in onze talen de grote werken Gods spreken. Handelingen 27:7: En als wij vele dagen langzaam voortvoeren, en nauwelijks tegenover Knidus gekomen waren, overmits het ons de wind niet toeliet, zo voeren wij onder Kreta heen, tegenover Salmone. Handelingen 27:12: En alzo de haven ongelegen was om te overwinteren, vond het meerderdeel geraden ook van daar te varen, of zij enigszins te Fenix konden aankomen om te overwinteren, zijnde een haven in Kreta, strekkende tegen het zuidwesten en tegen het noordwesten."
+                        },
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "16 wat nog ontbrak: Grieks, wat nog gelaten is; namelijk ongedaan.",
+                            "sv1888": "16 hetgeen nog ontbrak: Grieks, hetgeen nog gelaten is; namelijk ongedaan."
+                        },
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "17 terechtbrengen: Niet wat kwalijk gedaan was te verbeteren, zoals sommigen uitleggen, maar verder vervullen wat tot stichting van de gemeente nodig, nog overgebleven is te verzorgen.",
+                            "sv1888": "17 te recht brengen: Niet hetgeen kwalijk gedaan was te verbeteren, gelijk sommigen uitleggen, maar voorts vervullen wat tot stichting der gemeente nodig, nog overgebleven is te verzorgen."
+                        },
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "Namelijk die in het woord arbeiden, dat is, leraars, 1 Tim. 5:17, zie Filip. 1:7 ook bisschoppen, of, opzieners genoemd worden; waaruit blijkt, dat door ouderlingen en opzieners hier dezelfde bediening aangeduid wordt. Zie Hand. 20:17, 20:28; Filipp. 1:1; 1 Tim. 5:17; 1 Petr. 5:1, 5:2.",
+                            "sv1888": "Namelijk die in het woord arbeiden, dat is, leraars, 1 Tim. 5:17, zie Filip. 1:7 ook bisschoppen, of, opzieners genoemd worden; waaruit blijkt, dat door ouderlingen en opzieners hier enerlei bediening aangeduid wordt. Zie Hand. 20:17, 20:28; Filipp. 1:1; 1 Tim. 5:17; 1 Petr. 5:1, 5:2. 1 Timotheüs 5:17: Dat de ouderlingen, die wel regeren, dubbele eer waardig geacht worden, voornamelijk die arbeiden in het Woord en de leer. Handelingen 20:17: Maar hij zond van Milete naar Efeze, en hij ontbood de ouderlingen der Gemeente. Handelingen 20:28: Zo hebt dan acht op uzelven, en op de gehele kudde, over dewelke u de Heilige Geest tot opzieners gesteld heeft, om de Gemeente Gods te weiden, welke Hij verkregen heeft door Zijn eigen bloed. Filippensen 1:1: Paulus en Timotheüs, dienstknechten van Jezus Christus, al den heiligen in Christus Jezus, die te Filippi zijn, met de opzieners en diakenen: 1 Timotheüs 5:17: Dat de ouderlingen, die wel regeren, dubbele eer waardig geacht worden, voornamelijk die arbeiden in het Woord en de leer. 1 Petrus 5:1: De ouderlingen, die onder u zijn, vermaan ik, die een medeouderling, en getuige des lijdens van Christus ben, en deelachtig der heerlijkheid, die geopenbaard zal worden: 1 Petrus 5:2: Weidt de kudde Gods, die onder u is, hebbende opzicht daarover, niet uit bedwang, maar gewilliglijk; noch om vuil gewin, maar met een volvaardig gemoed;"
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "19 zoals ik u: Dat is, niet op uw eigen gezag en goedvinden alleen, maar naar de orde, die ik u voorgeschreven en zelf gehouden heb. Zie van deze orde Hand. 14:23; 1 Tim. 4:14.",
+                            "sv1888": "19 gelijk ik u: Dat is, niet op uw eigen gezag en goedvinden alleen, maar naar de orde, die ik u voorgeschreven en zelf gehouden heb. Zie van deze orde Hand. 14:23; 1 Tim. 4:14. Handelingen 14:23: En als zij in elke Gemeente, met opsteken der handen, ouderlingen verkoren hadden, gebeden hebbende met vasten, bevalen zij hen den Heere, in Welken zij geloofd hadden. 1 Timotheüs 4:14: Verzuim de gave niet, die in u is, die u gegeven is door de profetie, met oplegging der handen des ouderlingschaps."
+                        },
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "20 bevolen heb: Grieks, verordend heb.",
+                            "sv1888": "20 bevolen heb: Grieks, verordineerd heb."
+                        },
+                        {
+                            "marker": "f",
+                            "kind": "crossref",
+                            "text": "2 Tim. 2:2.",
+                            "sv1888": "2 Tim. 2:2. 2 Timotheüs 2:2: En hetgeen gij van mij gehoord hebt onder vele getuigen, betrouw dat aan getrouwe mensen, welke bekwaam zullen zijn om ook anderen te leren."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "f",
+                            "book": "2timotheus",
+                            "chapter": 2,
+                            "verse": 2,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "Als iemand onberispelijk is, een man met één vrouw, en gelovige kinderen heeft, die niet te beschuldigen zijn van overdadigheid, of ongehoorzaam zijn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup> Als iemand<sup class=\"note-marker\" data-note=\"21\">21</sup> onberispelijk is,<sup class=\"note-marker\" data-note=\"22\">22</sup> een man met één vrouw, en gelovige kinderen heeft, die niet te beschuldigen zijn van overdadigheid, of ongehoorzaam zijn.",
+                    "sv1888": "Indien iemand onberispelijk is, ener vrouwe man, gelovige kinderen hebbende, die niet te beschuldigen zijn van overdadigheid, of ongehoorzaam zijn.",
+                    "notes": [
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "Grieks, onschuldig, onberispelijk. Zie 1 Tim. 3:10.",
+                            "sv1888": "Grieks, onbeschuldiglijk, onbestraffelijk. Zie 1 Tim. 3:10. 1 Timotheüs 3:10: En dat deze ook eerst beproefd worden, en dat zij daarna dienen, zo zij onbestraffelijk zijn."
+                        },
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "22 een man met één vrouw: Zie hiervan de aantekening bij 1 Tim. 3:2.",
+                            "sv1888": "22 ener vrouwe man: Zie hiervan de aantekening bij 1 Tim. 3;2."
+                        },
+                        {
+                            "marker": "g",
+                            "kind": "crossref",
+                            "text": "1 Tim. 3:2.",
+                            "sv1888": "1 Tim. 3:2. 1 Timotheüs 3:2: Een opziener dan moet onberispelijk zijn, ener vrouwe man, wakker, matig, eerbaar, gaarne herbergende, bekwaam om te leren;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "g",
+                            "book": "1timotheus",
+                            "chapter": 3,
+                            "verse": 2,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "Want een opziener moet onberispelijk zijn, als een huisverzorger van God, niet eigenzinnig, niet genegen tot boosheid, niet genegen tot de wijn, geen vechtersbaas, geen zoeker van oneerlijke winst;",
+                    "html": "Want<sup class=\"note-marker\" data-note=\"23\">23</sup> een opziener moet onberispelijk zijn,<sup class=\"note-marker\" data-note=\"h\">h</sup> als een huisverzorger van God,<sup class=\"note-marker\" data-note=\"24\">24</sup> niet eigenzinnig, niet genegen tot boosheid,<sup class=\"note-marker\" data-note=\"i\">i</sup> niet genegen tot de wijn, geen vechtersbaas,<sup class=\"note-marker\" data-note=\"k\">k</sup> geen zoeker van oneerlijke winst;",
+                    "sv1888": "Want een opziener moet onberispelijk zijn, als een huisverzorger Gods, niet eigenzinnig, niet genegen tot toornigheid, niet genegen tot den wijn, geen smijter, geen vuil-gewinzoeker;",
+                    "notes": [
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "23 een opziener: Grieks, episcopos (ἐπίσκοπον); van welk woord zie Hand. 20:28; Filipp. 1:1; 1 Tim. 3:1.",
+                            "sv1888": "23 een opziener: Grieks, episcopos (ἐπίσκοπον); van welk woord zie Hand. 20:28; Filipp. 1:1; 1 Tim. 3:1. Handelingen 20:28: Zo hebt dan acht op uzelven, en op de gehele kudde, over dewelke u de Heilige Geest tot opzieners gesteld heeft, om de Gemeente Gods te weiden, welke Hij verkregen heeft door Zijn eigen bloed. Filippensen 1:1: Paulus en Timotheüs, dienstknechten van Jezus Christus, al den heiligen in Christus Jezus, die te Filippi zijn, met de opzieners en diakenen: 1 Timotheüs 3:1: Dit is een getrouw woord: zo iemand tot eens opzieners ambt lust heeft, die begeert een treffelijk werk."
+                        },
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "24 niet eigenzinnig: Of, niet eigendunkend, zichzelf behagend; dat is, die zijn hoofd alleen volgen wil, en vermetel het gevoelen van anderen verwerpt en die voor niemand wil wijken.",
+                            "sv1888": "24 niet eigenzinnig: Of, niet eigendunkend, zichzelf behagende; dat is, die zijn hoofd alleen volgen wil, en stout het gevoelen van anderen verwerpt en die voor niemand wil wijken."
+                        },
+                        {
+                            "marker": "h",
+                            "kind": "crossref",
+                            "text": "Matt. 24:45; 1 Kor. 4:1; 1 Tim. 3:15.",
+                            "sv1888": "Matth. 24:45; 1 Kor. 4:1; 1 Tim. 3:15. Mattheüs 24:45: Wie is dan de getrouwe en voorzichtige dienstknecht, denwelken zijn heer over zijn dienstboden gesteld heeft, om hunlieder hun voedsel te geven ter rechter tijd? 1 Korinthiërs 4:1: Alzo houde ons een ieder mens, als dienaars van Christus, en uitdelers der verborgenheden Gods. 1 Timotheüs 3:15: Maar zo ik vertoef, opdat gij moogt weten, hoe men in het huis Gods moet verkeren, hetwelk is de Gemeente des levenden Gods, een pilaar en vastigheid der waarheid."
+                        },
+                        {
+                            "marker": "i",
+                            "kind": "crossref",
+                            "text": "Lev. 10:9; Efez. 5:18.",
+                            "sv1888": "Levit. 10:9; Efez. 5:18. Leviticus 10:9: Wijn en sterken drank zult gij niet drinken, gij, noch uw zonen met u, als gij gaan zult in de tent der samenkomst, opdat gij niet sterft; het zij een eeuwige inzetting onder uw geslachten; Efeziërs 5:18: En wordt niet dronken in wijn, waarin overdaad is, maar wordt vervuld met den Geest;"
+                        },
+                        {
+                            "marker": "k",
+                            "kind": "crossref",
+                            "text": "1 Tim. 3:3; 1 Petr. 5:2.",
+                            "sv1888": "1 Tim. 3:3; 1 Petr. 5:2. 1 Timotheüs 3:3: Niet genegen tot den wijn, geen smijter, geen vuil-gewinzoeker; maar bescheiden, geen vechter, niet geldgierig. 1 Petrus 5:2: Weidt de kudde Gods, die onder u is, hebbende opzicht daarover, niet uit bedwang, maar gewilliglijk; noch om vuil gewin, maar met een volvaardig gemoed;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "h",
+                            "book": "mattheus",
+                            "chapter": 24,
+                            "verse": 45,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "h",
+                            "book": "1korinthiers",
+                            "chapter": 4,
+                            "verse": 1,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "h",
+                            "book": "1timotheus",
+                            "chapter": 3,
+                            "verse": 15,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "i",
+                            "book": "leviticus",
+                            "chapter": 10,
+                            "verse": 9,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "i",
+                            "book": "efeziers",
+                            "chapter": 5,
+                            "verse": 18,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "k",
+                            "book": "1timotheus",
+                            "chapter": 3,
+                            "verse": 3,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "k",
+                            "book": "1petrus",
+                            "chapter": 5,
+                            "verse": 2,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar die graag herbergt, die de goeden liefheeft, matig, rechtvaardig, heilig, rein;",
+                    "html": "Maar die<sup class=\"note-marker\" data-note=\"l\">l</sup> graag herbergt, die<sup class=\"note-marker\" data-note=\"25\">25</sup> de goeden liefheeft,<sup class=\"note-marker\" data-note=\"26\">26</sup> matig, rechtvaardig, heilig, rein;",
+                    "sv1888": "Maar die gaarne herbergt, die de goeden liefheeft, matig, rechtvaardig, heilig, kuis;",
+                    "notes": [
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "25 de goeden liefheeft: Of, het goede.",
+                            "sv1888": "25 de goeden liefheeft: Of, het goede."
+                        },
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "Of, voorzichtig.",
+                            "sv1888": "Of, voorzichtig."
+                        },
+                        {
+                            "marker": "l",
+                            "kind": "crossref",
+                            "text": "1 Tim. 3:2.",
+                            "sv1888": "1 Tim. 3:2. 1 Timotheüs 3:2: Een opziener dan moet onberispelijk zijn, ener vrouwe man, wakker, matig, eerbaar, gaarne herbergende, bekwaam om te leren;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "l",
+                            "book": "1timotheus",
+                            "chapter": 3,
+                            "verse": 2,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "Die vasthoudt aan het getrouwe woord, dat naar de leer is, opdat hij machtig is, zowel om te vermanen door de gezonde leer, als om de tegensprekers te weerleggen.",
+                    "html": "Die vasthoudt aan<sup class=\"note-marker\" data-note=\"27\">27</sup> het getrouwe woord, dat<sup class=\"note-marker\" data-note=\"28\">28</sup> naar de leer is, opdat hij machtig is, zowel om te vermanen door de gezonde leer, als om de tegensprekers<sup class=\"note-marker\" data-note=\"29\">29</sup> te weerleggen.",
+                    "sv1888": "Die vasthoudt aan het getrouwe woord, dat naar de leer is, opdat hij machtig zij, beide om te vermanen door de gezonde leer, en om de tegensprekers te wederleggen.",
+                    "notes": [
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "27 het getrouwe woord: Of, het woord dat geloofwaardig is, en met geloof wordt aangenomen.",
+                            "sv1888": "27 het getrouwe woord: Of, het woord dat geloofwaardig is, en met geloof wordt aangenomen."
+                        },
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "28 naar de leer is: Dat is, naar de zuivere leer van het heilig Evangelie. Zie Joh. 7:17; Rom. 16:17.",
+                            "sv1888": "28 naar de leer is: Dat is, naar de zuivere leer des heiligen Evangelies. Zie Joh. 7:17; Rom. 16:17. Johannes 7:17: Zo iemand wil Deszelfs wil doen, die zal van deze leer bekennen, of zij uit God is, dan of Ik van Mijzelven spreek. Romeinen 16:17: En ik bid u, broeders, neemt acht op degenen, die tweedracht en ergernissen aanrichten tegen de leer, die gij van ons geleerd hebt; en wijkt af van dezelve."
+                        },
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "29 te weerleggen: Dat is, met bondige redenen uit de Schrift te overtuigen van hun dwalingen.",
+                            "sv1888": "29 te wederleggen: Dat is, met bondige redenen uit de Schrift te overtuigen van hunne dwalingen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "Want er zijn ook vele ongeregelden, ijdelheidsprekers en misleiders, in het bijzonder die uit de besnijdenis zijn;",
+                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup> Want er zijn ook vele<sup class=\"note-marker\" data-note=\"30\">30</sup> ongeregelden,<sup class=\"note-marker\" data-note=\"31\">31</sup> ijdelheidsprekers en misleiders, in het bijzonder<sup class=\"note-marker\" data-note=\"32\">32</sup> die uit de besnijdenis zijn;",
+                    "sv1888": "Want er zijn ook vele ongeregelden, ijdelheidsprekers en verleiders van zinnen, inzonderheid die uit de besnijdenis zijn;",
+                    "notes": [
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "Dat is, die zich aan geen orde willen onderwerpen. Zie 1 Tim. 1:9.",
+                            "sv1888": "Dat is, die zich aan gene orde willen onderwerpen. Zie 1 Tim. 1:9. 1 Timotheüs 1:9: En hij dit weet, dat den rechtvaardigen de wet niet is gezet, maar den onrechtvaardigen en den halsstarrigen, den goddelozen en den zondaren, den onheiligen en den ongoddelijken, den vadermoorders en den moedermoorders, den doodslagers,"
+                        },
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "Zie van dit woord 1 Tim. 1:6.",
+                            "sv1888": "Zie van dit woord 1 Tim. 1:6. 1 Timotheüs 1:6: Van dewelke sommigen afgeweken zijnde, zich gewend hebben tot ijdelspreking;"
+                        },
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "32 die uit de besnijdenis: Dat is, die Joden zijn, Hand. 11:2; Rom. 3:30; Gal. 2:12; Kol. 4:11, die allerhardst dreven op de onderhouding van de wet, en deze met het Evangelie vermengden. Dat in Kreta veel Joden waren, blijkt uit Hand. 2:11.",
+                            "sv1888": "32 die uit de besnijdenis: Dat is, die Joden zijn, Hand. 11:2; Rom. 3:30; Gal. 2:12; Kol. 4:11, die allerhardst dreven op de onderhouding der wet, en deze met het Evangelie vermengden. Dat in Kreta veel Joden waren, blijkt uit Hand. 2:11. Handelingen 11:2: En toen Petrus opgegaan was naar Jeruzalem, twistten tegen hem degenen, die uit de besnijdenis waren, Romeinen 3:30: Nademaal Hij een enig God is, Die de besnijdenis rechtvaardigen zal uit het geloof, en de voorhuid door het geloof. Galaten 2:12: Want eer sommigen van Jakobus gekomen waren, at hij mede met de heidenen; maar toen zij gekomen waren, onttrok hij zich en scheidde zichzelven af, vrezende degenen, die uit de besnijdenis waren. Kolossensen 4:11: En Jezus, gezegd Justus, welke uit de besnijdenis zijn; deze alleen zijn mijn medearbeiders in het Koninkrijk Gods, die mij een vertroosting geweest zijn. Handelingen 2:11: Kretenzen en Arabieren, wij horen hen in onze talen de grote werken Gods spreken."
+                        },
+                        {
+                            "marker": "m",
+                            "kind": "crossref",
+                            "text": "Hand. 15:1.",
+                            "sv1888": "Hand. 15:1. Handelingen 15:1: En sommigen, die afgekomen waren van Judea, leerden de broederen, zeggende: Indien gij niet besneden wordt naar de wijze van Mozes, zo kunt gij niet zalig worden."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "m",
+                            "book": "handelingen",
+                            "chapter": 15,
+                            "verse": 1,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "Wie men moet de mond stoppen, die hele huizen verwarren, en leren wat niet behoort, om schandelijke winst.",
+                    "html": "Wie men moet<sup class=\"note-marker\" data-note=\"33\">33</sup> de mond stoppen, die hele<sup class=\"note-marker\" data-note=\"34\">34</sup><sup class=\"note-marker\" data-note=\"n\">n</sup> huizen<sup class=\"note-marker\" data-note=\"35\">35</sup> verwarren, en leren wat niet behoort, om schandelijke winst.",
+                    "sv1888": "Welken men moet den mond stoppen, die gehele huizen verkeren, lerende wat niet behoort, om vuil gewins wil.",
+                    "notes": [
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "33 de mond stoppen: Namelijk met weerlegging van hun valse leringen en lasteringen. Zie vers 9, en Matt. 22:34.",
+                            "sv1888": "33 den mond stoppen: Namelijk met wederlegging van hunne valse leringen en lasteringen. Zie vers 9, en Matth. 22:34. Titus 1:9: Die vasthoudt aan het getrouwe woord, dat naar de leer is, opdat hij machtig zij, beide om te vermanen door de gezonde leer, en om de tegensprekers te wederleggen. Mattheüs 22:34: En den Farizeën, gehoord hebbende, dat Hij den Sadduceën den mond gestopt had, zijn te zamen bijeenvergaderd."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "Dat is, huisgezinnen, zoals Luk. 10:5, Hand. 16:15 en 18:8, 1 Kor. 1:16, 1 Tim. 3:4 en 5:4, 2 Tim. 1:16.",
+                            "sv1888": "Dat is, huisgezinnen, gelijk Luk. 10:5, Hand. 16:15 en 18:8, 1 Kor. 1:16, 1 Tim. 3:4 en 5:4, 2 Tim. 1:16. Lukas 10:5: En in wat huis gij zult ingaan, zegt eerst: Vrede zij dezen huize! Handelingen 16:15: En als zij gedoopt was, en haar huis, bad zij ons, zeggende: Indien gij hebt geoordeeld, dat ik den Heere getrouw ben, zo komt in mijn huis, en blijft er. En zij dwong ons. Handelingen 18:8: En Crispus, de overste der synagoge, geloofde aan den Heere met geheel zijn huis; en velen van de Korinthiërs, hem horende, geloofden, en werden gedoopt. 1 Korinthiërs 1:16: Doch ik heb ook het huisgezin van Stefanus gedoopt; voorts weet ik niet, of ik iemand anders gedoopt heb. 1 Timotheüs 3:4: Die zijn eigen huis wel regeert, zijn kinderen in onderdanigheid houdende, met alle stemmigheid; 1 Timotheüs 5:4: Maar zo enige weduwe kinderen heeft, of kindskinderen, dat die leren eerst aan hun eigen huis godzaligheid oefenen, en den voorouderen wedervergelding doen; want dat is goed en aangenaam voor God. 2 Timotheüs 1:16: De Heere geve den huize van Onesiforus barmhartigheid; want hij heeft mij dikmaals verkwikt, en heeft zich mijner keten niet geschaamd."
+                        },
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "Of, omkeren; dat is, van het rechte geloof afkeren en in het verderf brengen.",
+                            "sv1888": "Of, omkeren; dat is, van het rechte geloof afkeren en in het verderf geloof afkeren en in het verderf brengen."
+                        },
+                        {
+                            "marker": "n",
+                            "kind": "crossref",
+                            "text": "Matt. 23:14; 2 Tim. 3:6.",
+                            "sv1888": "Matth. 23:14; 2 Tim. 3:6. Mattheüs 23:14: Wee u, gij Schriftgeleerden en Farizeën, gij geveinsden, want gij eet de huizen der weduwen op, en dat onder den schijn van lang te bidden; daarom zult gij te zwaarder oordeel ontvangen. 2 Timotheüs 3:6: Want van dezen zijn het, die in de huizen insluipen, en nemen de vrouwkens gevangen, die met zonden geladen zijn, en door menigerlei begeerlijkheden gedreven worden;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "n",
+                            "book": "mattheus",
+                            "chapter": 23,
+                            "verse": 14,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "n",
+                            "book": "2timotheus",
+                            "chapter": 3,
+                            "verse": 6,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "Eén uit hen, hun eigen profeet, heeft gezegd: De Kretensen zijn altijd leugenachtig, kwade beesten, luilakken.",
+                    "html": "<sup class=\"note-marker\" data-note=\"36\">36</sup> Eén uit hen, hun eigen<sup class=\"note-marker\" data-note=\"37\">37</sup> profeet, heeft gezegd: <span class=\"direct-speech\"><i>De Kretensen zijn altijd leugenachtig, kwade beesten,<sup class=\"note-marker\" data-note=\"38\">38</sup> luilakken.</i></span>",
+                    "sv1888": "Een uit hen, zijnde hun eigen profeet, heeft gezegd: De Kretensen zijn altijd leugenachtig, kwade beesten, luie buiken.",
+                    "notes": [
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "36 Eén uit hen: Dat is, één uit de Kretensen, die in Kreta geboren is, namelijk Epimenides, zoals ook het eerst bij Calimachus nog te lezen is.",
+                            "sv1888": "36 Een uit hen: Dat is, een uit de Kretensen, die in Kreta geboren is, namelijk Epimenides, gelijk ook het eerst bij Calimachus nog te lezen is."
+                        },
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "Dat is, poëet, of dichter. Want de heidenen hielden hun poëten bijna in dezelfde achting, als de Joden hun profeten, en geloofden, hoewel verkeerd, dat deze enige Goddelijke ingevingen hadden; waarom zij ook Vates, dat is profeten genoemd worden. Elders noemt hij zulken ook poëten; Hand. 17:28.",
+                            "sv1888": "Dat is, poëet, of dichter. Want de heidenen hielden hunne poëten bijna in dezelfde achting, als de Joden hunne profeten, en geloofden, hoewel verkeerd, dat deze enige Goddelijke ingevingen hadden; waarom zij ook Vates, dat is profeten genoemd worden. Elders noemt hij zulken ook poëten; Hand. 17:28. Handelingen 17:28: Want in Hem leven wij, en bewegen ons, en zijn wij; gelijk ook enigen van uw poëten gezegd hebben: Want wij zijn ook Zijn geslacht."
+                        },
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "38 luilakken: Dat is, vraatachtige en luie mensen.",
+                            "sv1888": "38 luie buiken: Dat is, vraatachtige en luie mensen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "Deze getuigenis is waar. Daarom bestraf hen scherp, opdat zij gezond mogen zijn in het geloof.",
+                    "html": "Deze getuigenis<sup class=\"note-marker\" data-note=\"39\">39</sup> is waar.<sup class=\"note-marker\" data-note=\"40\">40</sup> Daarom bestraf<sup class=\"note-marker\" data-note=\"41\">41</sup> hen scherp, opdat zij gezond mogen zijn in het geloof.",
+                    "sv1888": "Deze getuigenis is waar. Daarom bestraf hen scherpelijk, opdat zij gezond mogen zijn in het geloof.",
+                    "notes": [
+                        {
+                            "marker": "39",
+                            "kind": "explanatory",
+                            "text": "39 is waar: Namelijk van de grootste hoop van de Kretensen, die zulke mensen zijn.",
+                            "sv1888": "39 is waar: Namelijk van den grootsten hoop der Kretensen, die zodanige lieden zijn."
+                        },
+                        {
+                            "marker": "40",
+                            "kind": "explanatory",
+                            "text": "40 Daarom bestraf hen: Grieks, om welker oorzaak wille.",
+                            "sv1888": "40 Daarom bestraf hen: Grieks, om welker oorzaak wille."
+                        },
+                        {
+                            "marker": "41",
+                            "kind": "explanatory",
+                            "text": "Of streng. Grieks, afsnijdelijk; zoals Rom. 11:22; 2 Kor. 13:10; een gelijkenis genomen van de geneeskundigen, die het verstorven vlees afsnijden.",
+                            "sv1888": "Of streng. Grieks, afsnijdelijk; gelijk Rom. 11:22; 2 Kor. 13:10; ene gelijkenis genomen van de geneeskundigen, die het verstorven vlees afsnijden. Romeinen 11:22: Zie dan de goedertierenheid en de strengheid van God; de strengheid wel over degenen, die gevallen zijn, maar de goedertierenheid over u, indien gij in de goedertierenheid blijft; anderszins zult ook gij afgehouwen worden. 2 Korinthiërs 13:10: Daarom schrijf ik, afwezende, deze dingen, opdat ik niet, tegenwoordig zijnde, strengheid zou gebruiken, naar de macht, die mij de Heere gegeven heeft tot opbouwing, en niet tot nederwerping."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "En zich niet begeven tot Joodse fabelen, en geboden van de mensen, die hen van de waarheid afkeren.",
+                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup> En zich niet begeven tot<sup class=\"note-marker\" data-note=\"42\">42</sup> Joodse fabelen, en geboden van de mensen,<sup class=\"note-marker\" data-note=\"43\">43</sup> die hen van de waarheid afkeren.",
+                    "sv1888": "En zich niet begeven tot Joodse fabelen, en geboden der mensen, die hen van de waarheid afkeren.",
+                    "notes": [
+                        {
+                            "marker": "42",
+                            "kind": "explanatory",
+                            "text": "42 Joodse fabelen: Zie hiervan de aantekening bij 1 Tim. 1:4, en 1 Tim. 4:7.",
+                            "sv1888": "42 Joodse fabelen: Zie hiervan de aantekening bij 1 Tim. 1:4, en 1 Tim. 4:7. 1 Timotheüs 1:4: Noch zich te begeven tot fabelen en oneindelijke geslachtsrekeningen, welke meer twist vragen voortbrengen dan stichting Gods, die in het geloof is. 1 Timotheüs 4:7: Maar verwerp de ongoddelijke en oudwijfse fabelen; en oefen uzelven tot godzaligheid."
+                        },
+                        {
+                            "marker": "43",
+                            "kind": "explanatory",
+                            "text": "43 die hen van: Of die de waarheid afkeren.",
+                            "sv1888": "43 die hen van: Of die de waarheid afkeren."
+                        },
+                        {
+                            "marker": "o",
+                            "kind": "crossref",
+                            "text": "Jes. 29:13; Matt. 15:9; Kolos. 2:22; 1 Tim. 1:4; 1 Tim. 4:7; 1 Tim. 6:20.",
+                            "sv1888": "Jes. 29:13; Matth. 15:9; Kolos. 2:22; 1 Tim. 1:4; 1 Tim. 4:7; 1 Tim. 6:20. Jesaja 29:13: Want de Heere heeft gezegd: Daarom dat dit volk tot Mij nadert met zijn mond, en zij Mij met hun lippen eren, doch hun hart verre van Mij doen; en hun vreze, waarmede zij Mij vrezen, mensengeboden zijn, die hun geleerd zijn; Mattheüs 15:9: Doch tevergeefs eren zij Mij, lerende leringen, die geboden van mensen zijn. Kolossensen 2:22: Welke dingen alle verderven door het gebruik, ingevoerd naar de geboden en leringen der mensen; 1 Timotheüs 1:4: Noch zich te begeven tot fabelen en oneindelijke geslachtsrekeningen, welke meer twist vragen voortbrengen dan stichting Gods, die in het geloof is. 1 Timotheüs 4:7: Maar verwerp de ongoddelijke en oudwijfse fabelen; en oefen uzelven tot godzaligheid. 1 Timotheüs 6:20: O Timotheüs, bewaar het pand u toebetrouwd, een afkeer hebbende van het ongoddelijk ijdel-roepen, en van de tegenstellingen der valselijk genaamde wetenschap;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "o",
+                            "book": "jesaja",
+                            "chapter": 29,
+                            "verse": 13,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "o",
+                            "book": "mattheus",
+                            "chapter": 15,
+                            "verse": 9,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "o",
+                            "book": "kolossenzen",
+                            "chapter": 2,
+                            "verse": 22,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "o",
+                            "book": "1timotheus",
+                            "chapter": 1,
+                            "verse": 4,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "o",
+                            "book": "1timotheus",
+                            "chapter": 4,
+                            "verse": 7,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "o",
+                            "book": "1timotheus",
+                            "chapter": 6,
+                            "verse": 20,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "Alle dingen zijn wel rein voor de reinen, maar voor de bevlekten en ongelovigen is geen ding rein, maar zowel hun verstand als geweten zijn bevlekt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"44\">44</sup><sup class=\"note-marker\" data-note=\"p\">p</sup> Alle dingen zijn wel<sup class=\"note-marker\" data-note=\"45\">45</sup> rein voor<sup class=\"note-marker\" data-note=\"46\">46</sup> de reinen,<sup class=\"note-marker\" data-note=\"q\">q</sup> maar voor<sup class=\"note-marker\" data-note=\"47\">47</sup> de bevlekten en ongelovigen<sup class=\"note-marker\" data-note=\"48\">48</sup> <span class=\"ov-added\">is</span> geen ding rein, maar zowel<sup class=\"note-marker\" data-note=\"49\">49</sup> hun verstand als geweten zijn bevlekt.",
+                    "sv1888": "Alle dingen zijn wel rein den reinen, maar den bevlekten en ongelovigen is geen ding rein, maar beide hun verstand en geweten zijn bevlekt.",
+                    "notes": [
+                        {
+                            "marker": "44",
+                            "kind": "explanatory",
+                            "text": "44 Alle dingen: Dat is, allerlei spijzen. Want de Joden dreven, dat men in het Nieuwe Testament nog onderhouden moest het onderscheid van de spijzen, in het Oude Testament bevolen: Lev. 11.",
+                            "sv1888": "44 Alle dingen: Dat is, allerlei spijzen. Want de Joden dreven, dat men in het Nieuwe Testament nog onderhouden moest het onderscheid der spijzen, in het Nieuwe Testament nog onderhouden moest het onderscheid der spijzen, in het Oude Testament bevolen: Lev. 11."
+                        },
+                        {
+                            "marker": "45",
+                            "kind": "explanatory",
+                            "text": "Dat is, geoorloofd te eten. Zie 1 Tim. 4:3.",
+                            "sv1888": "Dat is, geoorloofd te eten. Zie 1 Tim. 4:3. 1 Timotheüs 4:3: Verbiedende te huwelijken, gebiedende van spijzen te onthouden, die God geschapen heeft, tot nuttiging met dankzegging, voor de gelovigen, en die de waarheid hebben bekend."
+                        },
+                        {
+                            "marker": "46",
+                            "kind": "explanatory",
+                            "text": "46 de reinen: Dat is, de gelovigen, van wie de harten door het geloof gereinigd zijn; Hand. 15:9.",
+                            "sv1888": "46 den reinen: Dat is, den gelovigen, wier harten door het geloof gereinigd zijn; Hand. 15:9. Handelingen 15:9: En heeft geen onderscheid gemaakt tussen ons en hen, gereinigd hebbende hun harten door het geloof."
+                        },
+                        {
+                            "marker": "47",
+                            "kind": "explanatory",
+                            "text": "47 de bevlekten: Dat is, van wie de harten door het geloof nog niet gereinigd zijn, zoals het volgende woord ongelovigen nader verklaart.",
+                            "sv1888": "47 den bevlekten: Dat is, wier harten door het geloof nog niet gereinigd zijn, gelijk het volgende woord ongelovigen nader verklaart."
+                        },
+                        {
+                            "marker": "48",
+                            "kind": "explanatory",
+                            "text": "48 is geen ding rein: Dat is, gebruiken geen voedsel rein, zo het behoort. Of geen onthouden van enig voedsel kan hen rein maken.",
+                            "sv1888": "48 is geen ding rein: Dat is, gebruiken geen spijs rein, zo het behoort. Of geen onthouden van enige spijs kan hun rein maken."
+                        },
+                        {
+                            "marker": "49",
+                            "kind": "explanatory",
+                            "text": "49 hun verstand: Dat is, de onreinheid is niet gelegen in het uiterlijk onthouden van enig voedsel; maar is inwendig in de ziel van de mens en in de krachten daarvan, die in de ongelovigen alle onrein en met zonden besmet zijn, hoezeer zij zich van enige spijzen zouden mogen onthouden. Zie Matt. 15:11.",
+                            "sv1888": "49 hun verstand: Dat is, de onreinheid is niet gelegen in het uiterlijk onthouden van enige spijs; maar is inwendig in de ziel des mensen en in de krachten daarvan, die in de gelovigen allen onrein en met zonden besmet zijn, hoezeer zij zich van enige spijzen zouden mogen onthouden. Zie Matth. 15:11. Mattheüs 15:11: Hetgeen ten monde ingaat, ontreinigt den mens niet; maar hetgeen ten monde uitgaat, dat ontreinigt den mens."
+                        },
+                        {
+                            "marker": "p",
+                            "kind": "crossref",
+                            "text": "Matt. 15:11; Hand. 10:15; Rom. 14:20.",
+                            "sv1888": "Matth. 15:11; Hand. 10:15; Rom. 14:20. Mattheüs 15:11: Hetgeen ten monde ingaat, ontreinigt den mens niet; maar hetgeen ten monde uitgaat, dat ontreinigt den mens. Handelingen 10:15: En een stem geschiedde wederom ten tweeden male tot hem: Hetgeen God gereinigd heeft, zult gij niet gemeen maken. Romeinen 14:20: Verbreek het werk van God niet om der spijze wil. Alle dingen zijn wel rein; maar het is kwaad den mens, die met aanstoot eet."
+                        },
+                        {
+                            "marker": "q",
+                            "kind": "crossref",
+                            "text": "Matt. 23:25; Rom. 14:23.",
+                            "sv1888": "Matth. 23:25; Rom. 14:23. Mattheüs 23:25: Wee u, gij Schriftgeleerden en Farizeën, gij geveinsden, want gij reinigt het buitenste des drinkbekers, en des schotels, maar van binnen zijn zij vol van roof en onmatigheid. Romeinen 14:23: Maar die twijfelt, indien hij eet, is veroordeeld, omdat hij niet uit het geloof eet. En al wat uit het geloof niet is, dat is zonde."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "p",
+                            "book": "mattheus",
+                            "chapter": 15,
+                            "verse": 11,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "p",
+                            "book": "handelingen",
+                            "chapter": 10,
+                            "verse": 15,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "p",
+                            "book": "romeinen",
+                            "chapter": 14,
+                            "verse": 20,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "q",
+                            "book": "mattheus",
+                            "chapter": 23,
+                            "verse": 25,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "q",
+                            "book": "romeinen",
+                            "chapter": 14,
+                            "verse": 23,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "Zij belijden, dat zij God kennen, maar zij verloochenen Hem met de werken, zo zij gruwelijk zijn en ongehoorzaam, en tot elk goed werk ongeschikt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"50\">50</sup> Zij<sup class=\"note-marker\" data-note=\"51\">51</sup> belijden,<sup class=\"note-marker\" data-note=\"52\">52</sup> dat zij God kennen, maar zij verloochenen<sup class=\"note-marker\" data-note=\"53\">53</sup> Hem met de werken, zo zij<sup class=\"note-marker\" data-note=\"54\">54</sup> gruwelijk zijn en<sup class=\"note-marker\" data-note=\"55\">55</sup> ongehoorzaam, en tot elk goed werk<sup class=\"note-marker\" data-note=\"56\">56</sup> ongeschikt.",
+                    "sv1888": "Zij belijden, dat zij God kennen, maar zij verloochenen Hem met de werken, alzo zij gruwelijk zijn en ongehoorzaam, en tot alle goed werk ongeschikt.",
+                    "notes": [
+                        {
+                            "marker": "50",
+                            "kind": "explanatory",
+                            "text": "Namelijk deze verleiders en drijvers van het onderscheid van de spijzen.",
+                            "sv1888": "Namelijk deze verleiders en drijvers van het onderscheid der spijzen."
+                        },
+                        {
+                            "marker": "51",
+                            "kind": "explanatory",
+                            "text": "Namelijk met de mond en uiterlijke schijn.",
+                            "sv1888": "Namelijk met den mond en uiterlijken schijn."
+                        },
+                        {
+                            "marker": "52",
+                            "kind": "explanatory",
+                            "text": "52 dat zij God kennen: Dat is, dat zij de ware religie en godsdienst oefenen.",
+                            "sv1888": "52 dat zij God kennen: Dat is, dat zij de ware religie en godsdienst oefenen."
+                        },
+                        {
+                            "marker": "53",
+                            "kind": "explanatory",
+                            "text": "53 met de werken: Namelijk die kwaad en tegen de ware religie strijdig zijn, zoals in het volgende verklaard wordt.",
+                            "sv1888": "53 met de werken: Namelijk die kwaad en tegen de ware religie strijdig zijn, gelijk in het volgende verklaard wordt."
+                        },
+                        {
+                            "marker": "54",
+                            "kind": "explanatory",
+                            "text": "54 gruwelijk zijn: Dat is, niet alleen geringe, maar ook lelijke en gruwelijke zonden bedrijven. Zie Job 15:16; Ps. 14:3.",
+                            "sv1888": "54 gruwelijk zijn: Dat is, niet alleen geringe, maar ook leeflijke en gruwelijke zonden bedrijven. Zie Job 15:16; Ps. 14:3. Job 15:16: Hoeveel te meer is een man gruwelijk en stinkende, die het onrecht indrinkt als water? Psalmen 14:3: Zij zijn allen afgeweken, te zamen zijn zij stinkende geworden; er is niemand, die goed doet, ook niet een."
+                        },
+                        {
+                            "marker": "55",
+                            "kind": "explanatory",
+                            "text": "Dat is, die de waarheid geen plaats willen geven, of die zich niet willen laten bewegen, om deze te geloven en aan te nemen.",
+                            "sv1888": "Dat is, die de waarheid geen plaats willen geven, of die zich niet willen laten bewegen, om deze te geloven en aan te nemen."
+                        },
+                        {
+                            "marker": "56",
+                            "kind": "explanatory",
+                            "text": "Grieks, verwerpelijk, of, afgekeurd; dat is, die, omdat zij geen goede werken voortbrengen, met recht afgekeurd worden, dat zij geen oprechte gelovigen zijn, maar verwerpelijk.",
+                            "sv1888": "Grieks, verwerpelijk, of, afgekeurd; dat is, die, omdat zij gene goede werken voortbrengen, met recht afgekeurd worden, dat zij gene oprechte gelovigen zijn, maar verwerpelijk."
+                        }
+                    ],
+                    "references": []
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "summary": "1 De apostel vermaant Titus de gezonde leer juist voor te stellen en te onderwijzen, 2 de oude mannen, 3 en de oude vrouwen, 4 en door hen de jonge vrouwen, 6 en de jonge mannen, hoe zij zich behoren te gedragen, en hen daartoe te vermanen, zowel met woorden, 7 als ook met zijn eigen voorbeeld, in wandel en in leer. 9 Daarna ook de gelovige dienstknechten, hoe zij zich moeten gedragen. 11 En voegt daarbij redenen die ieder tot godzaligheid en tot alle christelijke deugden behoren te bewegen, ontleend zowel aan het doel waartoe God ons zijn evangelie geopenbaard heeft, 13 als aan de hoop van de vergelding bij de komst van Christus. 14 en aan de grootheid, vrucht en het doel van de weldaden van Christus aan ons bewezen. 15 willende dat hij dit ernstig aandringt en inprent.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Onderwijs voor oud en jong"
+                },
+                {
+                    "verse": 9,
+                    "title": "De vermaning aan dienstknechten"
+                },
+                {
+                    "verse": 11,
+                    "title": "De zaligmakende genade die opvoedt"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Maar u, spreek wat de gezonde leer past.",
+                    "html": "Maar<sup class=\"note-marker\" data-note=\"1\">1</sup> u, spreek wat<sup class=\"note-marker\" data-note=\"2\">2</sup> de gezonde leer past.",
+                    "sv1888": "Doch gij, spreek hetgeen der gezonde leer betaamt.",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "1 u, spreek: Namelijk doe niet zoals deze verleiders, maar laat als een getrouw leraar zulke fabelen, lichtzinnige woorden en geboden van mensen na, en predik de leer van het Evangelie zuiver.",
+                            "sv1888": "1 gij, spreek: Namelijk doe niet gelijk deze verleiders, maar als een getrouw leraar, nalatende zulke fabelen, ijdele woorden en geboden van mensen, predik de leer des Evangelies zuiver."
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "2 de gezonde leer: Zie 1 Tim. 1:10, en 1 Tim. 6:3.",
+                            "sv1888": "2 der gezonde leer: Zie 1 Tim. 1:10, en 1 Tim. 6:3. 1 Timotheüs 1:10: Den hoereerders, dien, die bij mannen liggen, den mensendieven, den leugenaars, den meinedigen, en zo er iets anders tegen de gezonde leer is; 1 Timotheüs 6:3: Indien iemand een andere leer leert, en niet overeenkomt met de gezonde woorden van onzen Heere Jezus Christus, en met de leer, die naar de godzaligheid is,"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Dat de oude mannen nuchter zijn, stemmig, voorzichtig, gezond in het geloof, in de liefde, in de volharding.",
+                    "html": "Dat de oude mannen nuchter zijn,<sup class=\"note-marker\" data-note=\"3\">3</sup> stemmig,<sup class=\"note-marker\" data-note=\"4\">4</sup> voorzichtig, gezond in het geloof, in de liefde, in de volharding.",
+                    "sv1888": "Dat de oude mannen nuchter zijn, stemmig, voorzichtig, gezond in het geloof, in de liefde, in de lijdzaamheid.",
+                    "notes": [
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "Of, statig, deftig, eerbaar.",
+                            "sv1888": "Of, statig, deftig, eerbaar."
+                        },
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "Of, matig.",
+                            "sv1888": "Of, matig."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "De oude vrouwen ook, dat zij in haar gedrag zijn, zoals de heiligen past, dat zij geen kwaadsprekers zijn, zich niet tot veel wijn begeven, maar leraressen zijn van het goede;",
+                    "html": "De oude vrouwen ook,<sup class=\"note-marker\" data-note=\"a\">a</sup> dat zij in<sup class=\"note-marker\" data-note=\"5\">5</sup> haar gedrag zijn, zoals de heiligen past, dat<sup class=\"note-marker\" data-note=\"b\">b</sup> zij geen kwaadsprekers zijn,<sup class=\"note-marker\" data-note=\"6\">6</sup> zich niet tot veel wijn begeven, maar leraressen zijn van het goede;",
+                    "sv1888": "De oude vrouwen insgelijks, dat zij in haar dracht zijn, gelijk den heiligen betaamt, dat zij geen lasteressen zijn, zich niet tot veel wijns begevende, maar leraressen zijn van het goede;",
+                    "notes": [
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "5 haar gedrag: Grieks, gestalte; namelijk zowel in kleding als in hun hele wandel.",
+                            "sv1888": "5 haar dracht: Grieks, gestaltenis; namelijk zowel in kleding als in hun gehelen wandel."
+                        },
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "6 zich niet tot: Grieks, haar niet tot slavinnen van veel wijn makende.",
+                            "sv1888": "6 zich niet tot: Grieks, haar niet tot slavinnen van veel wijn makende."
+                        },
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "1 Tim. 2:9; 1 Petr. 3:3.",
+                            "sv1888": "1 Tim. 2:9; 1 Petr. 3:3. 1 Timotheüs 2:9: Desgelijks ook, dat de vrouwen, in een eerbaar gewaad, met schaamte en matigheid zichzelven versieren, niet in vlechtingen des haars, of goud, of paarlen, of kostelijke kleding; 1 Petrus 3:3: Welker versiersel zij, niet hetgeen uiterlijk is, bestaande in het vlechten des haars, en omhangen van goud, of van klederen aan te trekken;"
+                        },
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "1 Tim. 5:13.",
+                            "sv1888": "1 Tim. 5:13. 1 Timotheüs 5:13: En meteen ook leren zij ledig omgaan bij de huizen; en zijn niet alleen ledig, maar ook klapachtig, en ijdele dingen doende, sprekende, hetgeen niet betaamt."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "a",
+                            "book": "1timotheus",
+                            "chapter": 2,
+                            "verse": 9,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "a",
+                            "book": "1petrus",
+                            "chapter": 3,
+                            "verse": 3,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "1timotheus",
+                            "chapter": 5,
+                            "verse": 13,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "Opdat zij de jonge vrouwen leren voorzichtig te zijn, haar mannen lief te hebben, haar kinderen lief te hebben;",
+                    "html": "Opdat<sup class=\"note-marker\" data-note=\"7\">7</sup> zij de jonge vrouwen<sup class=\"note-marker\" data-note=\"8\">8</sup> leren voorzichtig te zijn, haar mannen lief te hebben, haar kinderen lief te hebben;",
+                    "sv1888": "Opdat zij de jonge vrouwen leren voorzichtig te zijn, haar mannen lief te hebben, haar kinderen lief te hebben;",
+                    "notes": [
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "7 zij de jonge: Namelijk de oude vrouwen, waardoor de jonge vrouwen beter en met minder opspraak kunnen onderwezen worden dan door de mannen, namelijk in het bijzonder. Want openlijk in de gemeente te leren is de vrouwen verboden; 1 Kor. 14:34; 1 Tim. 2:12.",
+                            "sv1888": "7 zij de jonge: Namelijk de oude vrouwen, waardoor de jonge vrouwen beter en met minder opspraak kunnen onderwezen worden dan door de mannen, namelijk in het bijzonder. Want openlijk in de gemeente te leren is de vrouwen verboden; 1 Kor. 14:34; 1 Tim. 2:12. 1 Korinthiërs 14:34: Dat uw vrouwen in de Gemeenten zwijgen; want het is haar niet toegelaten te spreken, maar bevolen onderworpen te zijn, gelijk ook de wet zegt. 1 Timotheüs 2:12: Doch ik laat de vrouw niet toe, dat zij lere, noch over den man heerse, maar wil, dat zij in stilheid zij."
+                        },
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "8 voorzichtig te zijn: Of, matig, zoals in vers 5.",
+                            "sv1888": "8 voorzichtig te zijn: Of, matig, gelijk in vers 5. Titus 2:5: Matig te zijn, kuis te zijn, het huis te bewaren, goed te zijn, haar eigen mannen onderdanig te zijn, opdat het Woord Gods niet gelasterd worde."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Matig te zijn, rein te zijn, het huis te bewaren, goed te zijn, haar eigen mannen onderdanig te zijn, opdat het Woord van God niet gelasterd wordt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"9\">9</sup> Matig te zijn, rein te zijn,<sup class=\"note-marker\" data-note=\"10\">10</sup> het huis te bewaren,<sup class=\"note-marker\" data-note=\"11\">11</sup> goed te zijn,<sup class=\"note-marker\" data-note=\"c\">c</sup> haar eigen mannen onderdanig te zijn, opdat het Woord van God<sup class=\"note-marker\" data-note=\"12\">12</sup> niet gelasterd wordt.",
+                    "sv1888": "Matig te zijn, kuis te zijn, het huis te bewaren, goed te zijn, haar eigen mannen onderdanig te zijn, opdat het Woord Gods niet gelasterd worde.",
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "10 het huis te bewaren: Dat is, niet leeg om te lopen bij de huizen, zoals 1 Tim. 5:13; maar bij huis te blijven.",
+                            "sv1888": "10 het huis te bewaren: Dat is, niet ledig om te lopen bij de huizen, gelijk 1 Tim. 5:13; maar bij huis te blijven. 1 Timotheüs 5:13: En meteen ook leren zij ledig omgaan bij de huizen; en zijn niet alleen ledig, maar ook klapachtig, en ijdele dingen doende, sprekende, hetgeen niet betaamt."
+                        },
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "11 goed te zijn: Dat is, goedertieren en goedaardig.",
+                            "sv1888": "11 goed te zijn: Dat is, goedertieren en goedaardig."
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "12 niet gelasterd wordt: Namelijk zoals gewoon was te gebeuren door de vijanden van de waarheid, die uit het kwade leven van degenen, die Gods woord aangenomen hebben, oorzaak nemen, om het woord zelf te lasteren, alsof dit het kwade leven zou voorstaan; Rom. 2:24.",
+                            "sv1888": "12 niet gelasterd worde: Namelijk gelijk placht te geschieden door de vijanden der waarheid, die uit het kwade leven dergenen, die Gods woord aangenomen hebben, oorzaak nemen, om het woord zelf te lasteren, alsof dit het kwade leven zou voorstaan; Rom. 2:24. Romeinen 2:24: Want de Naam van God wordt om uwentwil gelasterd onder de heidenen, gelijk geschreven is."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "9 Matig te zijn: Of, voorzichtig.",
+                            "sv1888": "9 Matig te zijn: Of, voorzichtig."
+                        },
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "Gen. 3:16; 1 Kor. 14:34; Efez. 5:22; Kolos. 3:18; 1 Petr. 3:1.",
+                            "sv1888": "Gen. 3:16; 1 Kor. 14:34; Efez. 5:22; Kolos. 3:18; 1 Petr. 3:1. Genesis 3:16: Tot de vrouw zeide Hij: Ik zal zeer vermenigvuldigen uw smart, namelijk uwer dracht; met smart zult gij kinderen baren; en tot uw man zal uw begeerte zijn, en hij zal over u heerschappij hebben. 1 Korinthiërs 14:34: Dat uw vrouwen in de Gemeenten zwijgen; want het is haar niet toegelaten te spreken, maar bevolen onderworpen te zijn, gelijk ook de wet zegt. Efeziërs 5:22: Gij vrouwen, weest aan uw eigen mannen onderdanig, gelijk aan den Heere; Kolossensen 3:18: Gij vrouwen, zijt uw eigen mannen onderdanig, gelijk het betaamt in den Heere. 1 Petrus 3:1: Desgelijks gij vrouwen, zijt uw eigenen mannen onderdanig; opdat ook, zo enigen den Woorde ongehoorzaam zijn, zij door den wandel der vrouwen zonder Woord mogen gewonnen worden;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "c",
+                            "book": "genesis",
+                            "chapter": 3,
+                            "verse": 16,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "c",
+                            "book": "1korinthiers",
+                            "chapter": 14,
+                            "verse": 34,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "c",
+                            "book": "efeziers",
+                            "chapter": 5,
+                            "verse": 22,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "c",
+                            "book": "kolossenzen",
+                            "chapter": 3,
+                            "verse": 18,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "c",
+                            "book": "1petrus",
+                            "chapter": 3,
+                            "verse": 1,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "Vermaan de jonge mannen ook, dat zij matig zijn.",
+                    "html": "Vermaan de jonge mannen ook, dat zij<sup class=\"note-marker\" data-note=\"13\">13</sup> matig zijn.",
+                    "sv1888": "Vermaan den jongen mannen insgelijks, dat zij matig zijn.",
+                    "notes": [
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "13 matig zijn: Of, voorzichtig; zoals vers 2, 2:4.",
+                            "sv1888": "13 matig zijn: Of, voorzichtig; gelijk vers 2, 2:4. Titus 2:2: Dat de oude mannen nuchter zijn, stemmig, voorzichtig, gezond in het geloof, in de liefde, in de lijdzaamheid. Titus 2:4: Opdat zij de jonge vrouwen leren voorzichtig te zijn, haar mannen lief te hebben, haar kinderen lief te hebben;"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "Betoon uzelf in alles een voorbeeld van goede werken, betoon in de leer onvervalstheid, deftigheid, oprechtheid;",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup> Betoon uzelf in alles een voorbeeld van goede werken,<sup class=\"note-marker\" data-note=\"14\">14</sup> betoon in de leer<sup class=\"note-marker\" data-note=\"15\">15</sup> onvervalstheid,<sup class=\"note-marker\" data-note=\"16\">16</sup> deftigheid, oprechtheid;",
+                    "sv1888": "Betoon uzelven in alles een voorbeeld van goede werken, betoon in de leer onvervalstheid, deftigheid, oprechtheid;",
+                    "notes": [
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "14 in de leer: Dat is, in het voorstellen en prediken van de Evangelische leer.",
+                            "sv1888": "14 in de leer: Dat is, in het voorstellen en prediken van de Evangelische leer."
+                        },
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "Grieks, onverdorvenheid; dat is, zonder er enige valse leer bij te mengen, of instellingen van de mensen, waardoor de zuivere leer bedorven en vervalst wordt.",
+                            "sv1888": "Grieks, onverdorvenheid; dat is, zonder er enige valse leer bij te mengen, of instellingen der mensen, waardoor de zuivere leer bedorven en vervalst wordt."
+                        },
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "Of, gestadigheid. Het eerste gaat de leer zelf aan, en dit de manier waarop deze moet voorgesteld worden.",
+                            "sv1888": "Of, gestadigheid. Het eerste gaat de leer zelf aan, en dit de manier waarop deze moet voorgesteld worden."
+                        },
+                        {
+                            "marker": "d",
+                            "kind": "crossref",
+                            "text": "1 Tim. 4:12; 1 Petr. 5:3.",
+                            "sv1888": "1 Tim. 4:12; 1 Petr. 5:3. 1 Timotheüs 4:12: Niemand verachte uw jonkheid, maar zijt een voorbeeld der gelovigen in woord, in wandel, in liefde, in den geest, in geloof, in reinheid. 1 Petrus 5:3: Noch als heerschappij voerende over het erfdeel des Heeren, maar als voorbeelden der kudde geworden zijnde."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "d",
+                            "book": "1timotheus",
+                            "chapter": 4,
+                            "verse": 12,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "1petrus",
+                            "chapter": 5,
+                            "verse": 3,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "Het woord gezond en onverwerpelijk, opdat degene, die daartegen is, beschaamd wordt, en niets kwaads heeft van u te zeggen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup> Het woord gezond en<sup class=\"note-marker\" data-note=\"18\">18</sup> onverwerpelijk,<sup class=\"note-marker\" data-note=\"e\">e</sup> opdat degene,<sup class=\"note-marker\" data-note=\"19\">19</sup> die daartegen is,<sup class=\"note-marker\" data-note=\"20\">20</sup> beschaamd wordt, en niets kwaads heeft van<sup class=\"note-marker\" data-note=\"21\">21</sup> u te<sup class=\"note-marker\" data-note=\"22\">22</sup> zeggen.",
+                    "sv1888": "Het woord gezond en onverwerpelijk, opdat degene, die daartegen is, beschaamd worde, en niets kwaads hebbe van ulieden te zeggen.",
+                    "notes": [
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "17 Het woord gezond: Zie 1 Tim. 1:10, en 1 Tim. 6:3; 2 Tim. 1:13, en 2 Tim. 4:3; Tit. 1:9, 1:13; namelijk wat u openlijk zult prediken, of in het bijzonder zult gebruiken bij de mensen.",
+                            "sv1888": "17 Het woord gezond: Zie 1 Tim. 1:10, en 1 Tim. 6:3; 2 Tim. 1:13, en 2 Tim. 4:3; Tit. 1:9, 1:13; namelijk hetgeen gij openlijk zult prediken, of in het bijzonder zult gebruiken bij de mensen. 1 Timotheüs 1:10: Den hoereerders, dien, die bij mannen liggen, den mensendieven, den leugenaars, den meinedigen, en zo er iets anders tegen de gezonde leer is; 1 Timotheüs 6:3: Indien iemand een andere leer leert, en niet overeenkomt met de gezonde woorden van onzen Heere Jezus Christus, en met de leer, die naar de godzaligheid is, 2 Timotheüs 1:13: Houd het voorbeeld der gezonde woorden, die gij van mij gehoord hebt, in geloof en liefde, die in Christus Jezus is. 2 Timotheüs 4:3: Want er zal een tijd zijn, wanneer zij de gezonde leer niet zullen verdragen; maar kittelachtig zijnde van gehoor, zullen zij zichzelven leraars opgaderen, naar hun eigen begeerlijkheden; Titus 1:9: Die vasthoudt aan het getrouwe woord, dat naar de leer is, opdat hij machtig zij, beide om te vermanen door de gezonde leer, en om de tegensprekers te wederleggen. Titus 1:13: Deze getuigenis is waar. Daarom bestraf hen scherpelijk, opdat zij gezond mogen zijn in het geloof."
+                        },
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "Of, onberispelijk, onverdoemelijk, onverachtelijk; dat zowel van het woord als van de persoon van Titus kan verstaan worden.",
+                            "sv1888": "Of, onbestraffelijk, onverdoemelijk, onverachtelijk; hetwelk zowel van het woord als van den persoon van Titus kan verstaan worden."
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "19 die daartegen is: Dat is, die nog vreemd en een vijand is van de evangelische leer.",
+                            "sv1888": "19 die daartegen is: Dat is, die nog vreemd en een vijand is van de evangelische leer."
+                        },
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "20 beschaamd wordt: Namelijk in zijn lasteringen tegen de leer of leraars van het Evangelie.",
+                            "sv1888": "20 beschaamd worde: Namelijk in zijn lasteringen tegen de leer of leraars des Evangelies."
+                        },
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "Anderen lezen onze mensen; namelijk onze dienaren van het Evangelie.",
+                            "sv1888": "Anderen lezen onze lieden; namelijk onze Dienaars des Evangelies."
+                        },
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "22 te zeggen: Namelijk met waarheid.",
+                            "sv1888": "22 te zeggen: Namelijk met waarheid."
+                        },
+                        {
+                            "marker": "e",
+                            "kind": "crossref",
+                            "text": "1 Petr. 2:12; idem 2:15; 1 Petr. 3:16.",
+                            "sv1888": "1 Petr. 2:12; idem 2:15; 1 Petr. 3:16. 1 Petrus 2:12: En houdt uw wandel eerlijk onder de heidenen; opdat in hetgeen zij kwalijk van u spreken, als van kwaaddoeners, zij uit de goede werken, die zij in u zien, God verheerlijken mogen in den dag der bezoeking. 1 Petrus 2:15: Want alzo is het de wil van God, dat gij, weldoende, den mond stopt aan de onwetendheid der dwaze mensen; 1 Petrus 3:16: En hebt een goed geweten, opdat in hetgeen zij kwalijk van u spreken, als van kwaaddoeners, zij beschaamd mogen worden, die uw goeden wandel in Christus lasteren."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "e",
+                            "book": "1petrus",
+                            "chapter": 2,
+                            "verse": 12,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "e",
+                            "book": "1petrus",
+                            "chapter": 2,
+                            "verse": 15,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "e",
+                            "book": "1petrus",
+                            "chapter": 3,
+                            "verse": 16,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "Vermaan de dienaren, dat zij hun eigen heren onderdanig zijn, dat zij in alles welbehaaglijk zijn, niet tegensprekend;",
+                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup> Vermaan de dienaren, dat zij hun eigen heren onderdanig zijn, dat<sup class=\"note-marker\" data-note=\"23\">23</sup> zij in alles welbehaaglijk zijn, niet<sup class=\"note-marker\" data-note=\"24\">24</sup> tegensprekend;",
+                    "sv1888": "Vermaan den dienstknechten, dat zij hun eigen heren onderdanig zijn, dat zij in alles welbehagelijk zijn, niet tegensprekende;",
+                    "notes": [
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "23 in alles: Namelijk dat niet strijdt tegen de bevelen van de opperste Heer Jezus Christus. Zie Hand. 4:19, en Hand. 5:29, en de aantekening bij Kol. 3:18, 3:22.",
+                            "sv1888": "23 in alles: Namelijk dat niet strijdt tegen de bevelen van den oppersten Heere Jezus Christus. Zie Hand. 4:19, en Hand. 5:29, en de aantekening bij Kol. 3:18, 3:22. Handelingen 4:19: Maar Petrus en Johannes, antwoordende, zeiden tot hen: Oordeelt gij, of het recht is voor God, ulieden meer te horen dan God. Handelingen 5:29: Maar Petrus en de apostelen antwoordden, en zeiden: Men moet Gode meer gehoorzaam zijn, dan den mensen. Kolossensen 3:18: Gij vrouwen, zijt uw eigen mannen onderdanig, gelijk het betaamt in den Heere. Kolossensen 3:22: Gij dienstknechten, zijt in alles gehoorzaam uw heren naar het vlees, niet met ogendiensten als mensenbehagers, maar met eenvoudigheid des harten, vrezende God."
+                        },
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "Namelijk tegen de bevelen of bestraffingen van de heren.",
+                            "sv1888": "Namelijk tegen de bevelen of bestraffingen der heren."
+                        },
+                        {
+                            "marker": "f",
+                            "kind": "crossref",
+                            "text": "Efez. 6:5; Kolos. 3:22; 1 Tim. 6:1; idem v. 2; 1 Petr. 2:18.",
+                            "sv1888": "Efez. 6:5; Kolos. 3:22; 1 Tim. 6:1; idem v. 2; 1 Petr. 2:18. Efeziërs 6:5: Gij dienstknechten, zijt gehoorzaam uw heren naar het vlees, met vreze en beven, in eenvoudigheid uws harten, gelijk als aan Christus; Kolossensen 3:22: Gij dienstknechten, zijt in alles gehoorzaam uw heren naar het vlees, niet met ogendiensten als mensenbehagers, maar met eenvoudigheid des harten, vrezende God. 1 Timotheüs 6:1: De dienstknechten, zovelen als er onder het juk zijn, zullen hun heren alle eer waardig achten, opdat de Naam van God, en de leer niet gelasterd worde. 1 Timotheüs 6:2: En die gelovige heren hebben, zullen hen niet verachten, omdat zij broeders zijn; maar zullen hen te meer dienen, omdat zij gelovig en geliefd zijn, als die deze weldaad mede deelachtig zijn. Leer en vermaan deze dingen. 1 Petrus 2:18: Gij huisknechten, zijt met alle vreze onderdanig den heren, niet alleen den goeden en bescheidenen, maar ook den harden."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "f",
+                            "book": "efeziers",
+                            "chapter": 6,
+                            "verse": 5,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "kolossenzen",
+                            "chapter": 3,
+                            "verse": 22,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "1timotheus",
+                            "chapter": 6,
+                            "verse": 1,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "1timotheus",
+                            "chapter": 6,
+                            "verse": 2,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "1petrus",
+                            "chapter": 2,
+                            "verse": 18,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "Niet onttrekken, maar alle goede trouw bewijzen; opdat zij de leer van God, onze Zaligmaker, in alles mogen versieren.",
+                    "html": "Niet<sup class=\"note-marker\" data-note=\"25\">25</sup> onttrekken, maar alle goede trouw bewijzen; opdat zij<sup class=\"note-marker\" data-note=\"26\">26</sup> de leer van God, onze Zaligmaker, in alles<sup class=\"note-marker\" data-note=\"27\">27</sup> mogen versieren.",
+                    "sv1888": "Niet onttrekkende, maar alle goede trouw bewijzende; opdat zij de leer van God, onzen Zaligmaker, in alles mogen versieren.",
+                    "notes": [
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "Dat is, in het geheim met listigheid en sluipend iets van de goederen van de heren tot zich trekken. Zie van dit woord Hand. 5:2, 5:3.",
+                            "sv1888": "Dat is, heimelijk met listigheid en steelsgewijze iets van de goederen der heren tot zich trekkende. Zie van dit woord Hand. 5:2, 5:3. Handelingen 5:2: En onttrok van den prijs, ook met medeweten zijner vrouw; en bracht een zeker deel, en legde dat aan de voeten der apostelen. Handelingen 5:3: En Petrus zeide: Ananias, waarom heeft de satan uw hart vervuld, dat gij den Heiligen Geest liegen zoudt, en onttrekken van den prijs des lands?"
+                        },
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "26 de leer van God: Namelijk die dat gebiedt en die zij aangenomen hebben en belijden.",
+                            "sv1888": "26 de leer van God: Namelijk die zulks gebiedt en die zij aangenomen hebben en belijden."
+                        },
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "27 mogen versieren: Dat gebeurt, als zij deze in het werk stellen en in alles volgen.",
+                            "sv1888": "27 mogen versieren: Hetwelk geschiedt, als zij deze in het werk stellen en in alles volgen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "Want de zaligmakende genade van God is verschenen aan alle mensen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"28\">28</sup> Want<sup class=\"note-marker\" data-note=\"29\">29</sup> de zaligmakende genade van God<sup class=\"note-marker\" data-note=\"30\">30</sup> is verschenen<sup class=\"note-marker\" data-note=\"31\">31</sup> aan alle mensen.",
+                    "sv1888": "Want de zaligmakende genade Gods is verschenen aan alle mensen.",
+                    "notes": [
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "De apostel geeft nu reden, waarom Titus allerlei soort van mensen, ouden en jongen, en zelfs ook de slaven of dienaren, moet vermanen, dat zij zich godzalig gedragen.",
+                            "sv1888": "De apostel geeft nu reden, waarom Titus allerlei soort van mensen, ouden en jongen, en zelfs ook de slaven of dienstknechten, moet vermanen, dat zij zich godzalig gedragen."
+                        },
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "29 de zaligmakende: Dat is, de leer van de genade van God ons door Christus bewezen en in het Evangelie vervat.",
+                            "sv1888": "29 de zaligmakende: Dat is, de leer van de genade Gods ons door Christus bewezen en in het Evangelie vervat."
+                        },
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "30 is verschenen: Namelijk als een licht in de duisternis van de schaduwen van het Oude Testament, en de onwetendheid van het heidendom; Jes. 42:7, 42:16; Hand. 26:18; Ef. 5:8; 1 Petr. 2:9; 1 Joh. 2:8.",
+                            "sv1888": "30 is verschenen: Namelijk als een licht in de duisternis der schaduwen van het Oude Testament, en de onwetendheid des heidendoms; Jes. 42:7, 42:16; Hand. 26:18; Ef. 5:8; 1 Petr. 2:9; 1 Joh. 2:8. Jesaja 42:7: Om te openen de blinde ogen, om de gebondenen uit te voeren uit de gevangenis, en uit het gevangenhuis, die in duisternis zitten. Jesaja 42:16: En Ik zal de blinden leiden door den weg, dien zij niet geweten hebben, Ik zal ze doen treden door de paden, die zij niet geweten hebben; Ik zal de duisternis voor hun aangezicht ten licht maken, en het kromme tot recht; deze dingen zal Ik hun doen, en Ik zal hen niet verlaten. Handelingen 26:18: Om hun ogen te openen, en hen te bekeren van de duisternis tot het licht, en van de macht des satans tot God; opdat zij vergeving der zonden ontvangen, en een erfdeel onder de geheiligden, door het geloof in Mij. Efeziërs 5:8: Want gij waart eertijds duisternis, maar nu zijt gij licht in den Heere; wandelt als kinderen des lichts. 1 Petrus 2:9: Maar gij zijt een uitverkoren geslacht, een koninklijk priesterdom, een heilig volk, een verkregen volk; opdat gij zoudt verkondigen de deugden Desgenen, Die u uit de duisternis geroepen heeft tot Zijn wonderbaar licht; 1 Johannes 2:8: Wederom schrijf ik u een nieuw gebod: hetgeen waarachtig is in Hem, zij ook in u waarachtig; want de duisternis gaat voorbij, en het waarachtige licht schijnt nu."
+                        },
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "31 alle mensen: Dat is, allerlei soorten van mensen, mannen, vrouwen, ouden, jongen, vrijen en dienstbaren, zoals uit het voorgaande blijkt. Zie dergelijke 1 Tim. 2:1, 2:2, 2:4. Sommigen voegen de woorden alle mensen bij het woord zaligmakende, in deze zin: De genade van God alle mensen zaligmakende is verschenen.",
+                            "sv1888": "31 alle mensen: Dat is, allerlei soorten van mensen, mannen, vrouwen, ouden, jongen, vrijen en dienstbaren, gelijk uit het voorgaande blijkt. Zie dergelijke 1 Tim. 2:1, 2:2, 2:4. Sommigen voegen de woorden alle mensen bij het woord zaligmakende, in deze zin: De genade Gods alle mensen zaligmakende is verschenen. 1 Timotheüs 2:1: Ik vermaan dan voor alle dingen, dat gedaan worden smekingen, gebeden, voorbiddingen, dankzeggingen, voor alle mensen; 1 Timotheüs 2:2: Voor koningen, en allen, die in hoogheid zijn; opdat wij een gerust en stil leven leiden mogen in alle godzaligheid en eerbaarheid. 1 Timotheüs 2:4: Welke wil, dat alle mensen zalig worden, en tot kennis der waarheid komen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "En onderwijst ons, dat wij de goddeloosheid en de wereldse begeerlijkheden verzaken, en matig en rechtvaardig, en godzalig leven zouden in deze tegenwoordige wereld;",
+                    "html": "En onderwijst ons,<sup class=\"note-marker\" data-note=\"g\">g</sup> dat wij de goddeloosheid en<sup class=\"note-marker\" data-note=\"h\">h</sup> de<sup class=\"note-marker\" data-note=\"32\">32</sup> wereldse begeerlijkheden<sup class=\"note-marker\" data-note=\"33\">33</sup> verzaken, en<sup class=\"note-marker\" data-note=\"34\">34</sup> matig en<sup class=\"note-marker\" data-note=\"35\">35</sup> rechtvaardig, en<sup class=\"note-marker\" data-note=\"36\">36</sup> godzalig leven zouden in deze tegenwoordige<sup class=\"note-marker\" data-note=\"37\">37</sup> wereld;",
+                    "sv1888": "En onderwijst ons, dat wij, de goddeloosheid en de wereldse begeerlijkheden verzakende, matig en rechtvaardig, en godzalig leven zouden in deze tegenwoordige wereld;",
+                    "notes": [
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "32 de wereldse begeerlijkheden: Dat is, die in de wereldse en onwedergeboren mensen gevonden worden en heersen, en beschreven worden 1 Petr. 4:3; 1 Joh. 2:16.",
+                            "sv1888": "32 de wereldse begeerlijkheden: Dat is, die in de wereldse en onwedergeborene mensen gevonden worden en heersen, en beschreven worden 1 Petr. 4:3; 1 Joh. 2:16. 1 Petrus 4:3: Want het is ons genoeg, dat wij den voorgaande tijd des levens der heidenen wil volbracht hebben, en gewandeld hebben in ontuchtigheden, begeerlijkheden, wijnzuiperijen, brasserijen, drinkerijen en gruwelijke afgoderijen; 1 Johannes 2:16: Want al wat in de wereld is, namelijk de begeerlijkheid des vleses, en de begeerlijkheid der ogen, en de grootsheid des levens, is niet uit den Vader, maar is uit de wereld."
+                        },
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "Zie Matt. 16:24.",
+                            "sv1888": "Zie Matth. 16:24. Mattheüs 16:24: Toen zeide Jezus tot Zijn discipelen: Zo iemand achter Mij wil komen, die verloochene zichzelven, en neme zijn kruis op, en volge Mij."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "Namelijk ten aanzien van onszelf.",
+                            "sv1888": "Namelijk ten aanzien van onszelf."
+                        },
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "Namelijk ten aanzien van onze naaste.",
+                            "sv1888": "Namelijk ten aanzien van onzen naaste."
+                        },
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "36 godzalig leven: Namelijk ten aanzien van God.",
+                            "sv1888": "36 godzalig leven: Namelijk ten aanzien van God."
+                        },
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "Grieks, eeuw.",
+                            "sv1888": "Grieks, eeuw."
+                        },
+                        {
+                            "marker": "g",
+                            "kind": "crossref",
+                            "text": "Efez. 1:4; Kolos. 1:22; 2 Tim. 1:9.",
+                            "sv1888": "Efez. 1:4; Kolos. 1:22; 2 Tim. 1:9. Efeziërs 1:4: Gelijk Hij ons uitverkoren heeft in Hem, voor de grondlegging der wereld, opdat wij zouden heilig en onberispelijk zijn voor Hem in de liefde; Kolossensen 1:22: In het lichaam Zijns vleses, door den dood, opdat Hij u zou heilig en onberispelijk en onbeschuldiglijk voor Zich stellen; 2 Timotheüs 1:9: Die ons heeft zalig gemaakt, en geroepen met een heilige roeping; niet naar onze werken, maar naar Zijn eigen voornemen en genade, die ons gegeven is in Christus Jezus, voor de tijden der eeuwen;"
+                        },
+                        {
+                            "marker": "h",
+                            "kind": "crossref",
+                            "text": "1 Joh. 2:16.",
+                            "sv1888": "1 Joh. 2:16. 1 Johannes 2:16: Want al wat in de wereld is, namelijk de begeerlijkheid des vleses, en de begeerlijkheid der ogen, en de grootsheid des levens, is niet uit den Vader, maar is uit de wereld."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "g",
+                            "book": "efeziers",
+                            "chapter": 1,
+                            "verse": 4,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "g",
+                            "book": "kolossenzen",
+                            "chapter": 1,
+                            "verse": 22,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "g",
+                            "book": "2timotheus",
+                            "chapter": 1,
+                            "verse": 9,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "h",
+                            "book": "1johannes",
+                            "chapter": 2,
+                            "verse": 16,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "En verwachten de zalige hoop en verschijning van de heerlijkheid van de grote God en onze Zaligmaker Jezus Christus;",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup> En verwachten<sup class=\"note-marker\" data-note=\"38\">38</sup> de zalige hoop en<sup class=\"note-marker\" data-note=\"39\">39</sup> verschijning<sup class=\"note-marker\" data-note=\"40\">40</sup> van de<sup class=\"note-marker\" data-note=\"41\">41</sup> heerlijkheid van de grote God en onze Zaligmaker Jezus Christus;",
+                    "sv1888": "Verwachtende de zalige hoop en verschijning der heerlijkheid van den groten God en onzen Zaligmaker Jezus Christus;",
+                    "notes": [
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "38 de zalige hoop: Dat is, de zaligheid die de gelovigen hopen.",
+                            "sv1888": "38 de zalige hoop: Dat is, de zaligheid die de gelovigen hopen."
+                        },
+                        {
+                            "marker": "39",
+                            "kind": "explanatory",
+                            "text": "Namelijk om te oordelen de levenden en de doden. Want zo wordt dit woord doorgaans genomen. Zie 2 Thess. 2:8; 1 Tim. 6:14; 2 Tim. 4:1, 4:8.",
+                            "sv1888": "Namelijk om te oordelen de levenden en de doden. Want alzo wordt dit woord doorgaans genomen. Zie 2 Thess. 2:8; 1 Tim. 6:14; 2 Tim. 4:1, 4:8. 2 Thessalonicensen 2:8: En alsdan zal de ongerechtige geopenbaard worden, denwelken de Heere verdoen zal door den Geest Zijns monds, en te niet maken door de verschijning Zijner toekomst; 1 Timotheüs 6:14: Dat gij dit gebod houdt, onbevlekt en onberispelijk, tot op de verschijning van onzen Heere Jezus Christus; 2 Timotheüs 4:1: Ik betuig dan voor God en den Heere Jezus Christus, Die de levenden en doden oordelen zal in Zijn verschijning en in Zijn Koninkrijk: 2 Timotheüs 4:8: Voorts is mij weggelegd de kroon der rechtvaardigheid, welke mij de Heere, de rechtvaardige Rechter, in dien dag geven zal; en niet alleen mij, maar ook allen, die Zijn verschijning liefgehad hebben."
+                        },
+                        {
+                            "marker": "40",
+                            "kind": "explanatory",
+                            "text": "40 van de heerlijkheid: Want deze verschijning zal met grote heerlijkheid gebeuren. Zie Matt. 16:27, en Matt. 19:28, en Matt. 24:30, en Matt. 25:31; 1 Petr. 4:13.",
+                            "sv1888": "40 der heerlijkheid: Want deze verschijning zal met grote heerlijkheid geschieden. Zie Matth. 16:27, en Matth. 19:28, en Matth. 24:30, en Matth. 25:31; 1 Petr. 4:13. Mattheüs 16:27: Want de Zoon des mensen zal komen in de heerlijkheid Zijns Vaders, met Zijn engelen, en alsdan zal Hij een iegelijk vergelden naar zijn doen. Mattheüs 19:28: En Jezus zeide tot hen: Voorwaar, Ik zeg u, dat gij, die Mij gevolgd zijt, in de wedergeboorte, wanneer de Zoon des mensen zal gezeten zijn op den troon Zijner heerlijkheid, dat gij ook zult zitten op twaalf tronen, oordelende de twaalf geslachten Israëls. Mattheüs 24:30: En alsdan zal in den hemel verschijnen het teken van den Zoon des mensen; en dan zullen al de geslachten der aarde wenen, en zullen den Zoon des mensen zien, komende op de wolken des hemels, met grote kracht en heerlijkheid. Mattheüs 25:31: En wanneer de Zoon des mensen komen zal in Zijn heerlijkheid, en al de heilige engelen met Hem, dan zal Hij zitten op den troon Zijner heerlijkheid. 1 Petrus 4:13: Maar gelijk gij gemeenschap hebt aan het lijden van Christus, alzo verblijdt u; opdat gij ook in de openbaring Zijner heerlijkheid u moogt verblijden en verheugen."
+                        },
+                        {
+                            "marker": "41",
+                            "kind": "explanatory",
+                            "text": "41 van de grote God: Dat is, Jezus Christus onze grote God en Zaligmaker, want beide titels worden Jezus Christus hier toegeschreven, zoals blijkt daar hier van Zijn heerlijke verschijning tot het oordeel gesproken wordt, zoals de samenvoeging van de Griekse woorden uitwijst.",
+                            "sv1888": "41 van den groten God: Dat is, Jezus Christus onze grote God en Zaligmaker, want beide titels worden Jezus Christus hier toegeschreven, gelijk blijkt daar hier van Zijn heerlijke verschijning ten oordeel gesproken wordt, gelijk de samenvoeging der Griekse woorden uitwijst."
+                        },
+                        {
+                            "marker": "i",
+                            "kind": "crossref",
+                            "text": "1 Kor. 1:7; Filip. 3:20.",
+                            "sv1888": "1 Kor. 1:7; Filip. 3:20. 1 Korinthiërs 1:7: Alzo dat het u aan gene gave ontbreekt, verwachtende de openbaring van onzen Heere Jezus Christus. Filippensen 3:20: Maar onze wandel is in de hemelen, waaruit wij ook den Zaligmaker verwachten, namelijk den Heere Jezus Christus;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "i",
+                            "book": "1korinthiers",
+                            "chapter": 1,
+                            "verse": 7,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "i",
+                            "book": "filippenzen",
+                            "chapter": 3,
+                            "verse": 20,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "Die Zichzelf voor ons gegeven heeft, opdat Hij ons zou verlossen van alle ongerechtigheid, en Zichzelf een eigen volk zou reinigen, ijverig in goede werken.",
+                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup> Die Zichzelf voor ons<sup class=\"note-marker\" data-note=\"42\">42</sup> gegeven heeft,<sup class=\"note-marker\" data-note=\"43\">43</sup> opdat Hij ons zou verlossen van alle ongerechtigheid, en Zichzelf<sup class=\"note-marker\" data-note=\"44\">44</sup> een eigen volk zou<sup class=\"note-marker\" data-note=\"45\">45</sup> reinigen,<sup class=\"note-marker\" data-note=\"l\">l</sup> ijverig in goede werken.",
+                    "sv1888": "Die Zichzelven voor ons gegeven heeft, opdat Hij ons zou verlossen van alle ongerechtigheid, en Zichzelven een eigen volk zou reinigen, ijverig in goede werken.",
+                    "notes": [
+                        {
+                            "marker": "42",
+                            "kind": "explanatory",
+                            "text": "42 gegeven heeft: Namelijk in de dood.",
+                            "sv1888": "42 gegeven heeft: Namelijk in den dood."
+                        },
+                        {
+                            "marker": "43",
+                            "kind": "explanatory",
+                            "text": "43 opdat Hij ons: Dat is, niet alleen om ons met God te verzoenen door een volkomen betaling voor onze zonden door Zijn bloed, Ef. 1:7; 1 Petr. 1:18; 1 Joh. 1:7; Openb. 5:9; maar ook om ons door Zijn Geest van de wedergeboorte te verlossen van de heerschappij van de zonde en ongerechtigheid; Rom. 6:3, enz; Gal. 5:24; Kol. 2:11, 2:12; 1 Petr. 4:1, 4:2.",
+                            "sv1888": "43 opdat Hij ons: Dat is, niet alleen om ons met God te verzoenen door een volkomen betaling voor onze zonden door Zijn bloed, Ef. 1:7; 1 Petr. 1:18; 1 Joh. 1:7; Openb. 5:9; maar ook om ons door Zijn Geest der wedergeboorte te verlossen van de heerschappij der zonde en ongerechtigheid; Rom. 6:3, enz; Gal. 5:24; Kol. 2:11, 2:12; 1 Petr. 4:1, 4:2. Efeziërs 1:7: In Welken wij hebben de verlossing door Zijn bloed, namelijk de vergeving der misdaden, naar den rijkdom Zijner genade, 1 Petrus 1:18: Wetende dat gij niet door vergankelijke dingen, zilver of goud, verlost zijt uit uw ijdele wandeling, die u van de vaderen overgeleverd is; 1 Johannes 1:7: Maar indien wij in het licht wandelen, gelijk Hij in het licht is, zo hebben wij gemeenschap met elkander, en het bloed van Jezus Christus, Zijn Zoon, reinigt ons van alle zonde. Openbaring 5:9: En zij zongen een nieuw lied, zeggende: Gij zijt waardig dat boek te nemen, en zijn zegelen te openen; want Gij zijt geslacht, en hebt ons Gode gekocht met Uw bloed, uit alle geslacht, en taal, en volk, en natie; Romeinen 6:3: Of weet gij niet, dat zovelen als wij in Christus Jezus gedoopt zijn, wij in Zijn dood gedoopt zijn? Galaten 5:24: Maar die van Christus zijn, hebben het vlees gekruist met de bewegingen en begeerlijkheden. Kolossensen 2:11: In Welken gij ook besneden zijt met een besnijdenis, die zonder handen geschiedt, in de uittrekking van het lichaam der zonden des vleses, door de besnijdenis van Christus; Kolossensen 2:12: Zijnde met Hem begraven in den doop, in welken gij ook met Hem opgewekt zijt door het geloof der werking Gods, Die Hem uit de doden opgewekt heeft. 1 Petrus 4:1: Dewijl dan Christus voor ons in het vlees geleden heeft, zo wapent gij u ook met dezelfde gedachte, namelijk dat wie in het vlees geleden heeft, die heeft opgehouden van de zonde; 1 Petrus 4:2: Om nu niet meer naar de begeerlijkheden der mensen, maar naar den wil van God, den tijd, die overig is in het vlees, te leven."
+                        },
+                        {
+                            "marker": "44",
+                            "kind": "explanatory",
+                            "text": "44 een eigen volk: Grieks, periousion (περιούσιον), met welk woord de Griekse overzetters van het Oude Testament het Hebr. woord Segullah, Ex. 19:5, verklaren en eigenlijk betekent dat als wat bijzonders, uitnemend, en kostelijk weggelegd wordt om te bewaren.",
+                            "sv1888": "44 een eigen volk: Grieks, periousion (περιούσιον), met welk woord de Griekse overzetters des Ouden Testaments het Hebr. woord Segullah, Exod. 19:5, verklaren en eigenlijk betekent dat als wat bijzonders, uitnemend, en kostelijk weggelegd wordt om te bewaren. Exodus 19:5: Nu dan, indien gij naarstiglijk Mijner stem zult gehoorzamen, en Mijn verbond houden, zo zult gij Mijn eigendom zijn uit alle volken, want de ganse aarde is Mijn;"
+                        },
+                        {
+                            "marker": "45",
+                            "kind": "explanatory",
+                            "text": "Namelijk door Zijn Geest, waardoor, als door rein water, de gelovigen van de vuiligheden van de zonden gereinigd en tot een volk van God afgezonderd worden. Zie Ez. 36:25, 36:26.",
+                            "sv1888": "Namelijk door Zijn Geest, waardoor, als door rein water, de gelovigen van de vuiligheden der zonden gereinigd en tot een volk Gods afgezonderd worden. Zie Ezech. 36:25, 36:26. Ezechiël 36:25: Dan zal Ik rein water op u sprengen, en gij zult rein worden; van al uw onreinigheden en van al uw drekgoden zal Ik u reinigen. Ezechiël 36:26: En Ik zal u een nieuw hart geven, en zal een nieuwen geest geven in het binnenste van u; en Ik zal het stenen hart uit uw vlees wegnemen, en zal u een vlesen hart geven."
+                        },
+                        {
+                            "marker": "k",
+                            "kind": "crossref",
+                            "text": "Galat. 1:4; Galat. 2:20; Efez. 5:2; Hebr. 9:14.",
+                            "sv1888": "Galat. 1:4; Galat. 2:20; Efez. 5:2; Hebr. 9:14. Galaten 1:4: Die Zichzelven gegeven heeft voor onze zonden, opdat Hij ons trekken zou uit deze tegenwoordige boze wereld, naar den wil van onzen God en Vader; Galaten 2:20: Ik ben met Christus gekruist; en ik leef, doch niet meer ik, maar Christus leeft in mij; en hetgeen ik nu in het vlees leef, dat leef ik door het geloof des Zoons van God, Die mij liefgehad heeft, en Zichzelven voor mij overgegeven heeft. Efeziërs 5:2: En wandelt in de liefde, gelijkerwijs ook Christus ons liefgehad heeft, en Zichzelven voor ons heeft overgegeven tot een offerande en een slachtoffer, Gode tot een welriekenden reuk. Hebreeën 9:14: Hoeveel te meer zal het bloed van Christus, Die door den eeuwigen Geest Zichzelven Gode onstraffelijk opgeofferd heeft, uw geweten reinigen van dode werken, om den levenden God te dienen?"
+                        },
+                        {
+                            "marker": "l",
+                            "kind": "crossref",
+                            "text": "Efez. 2:10.",
+                            "sv1888": "Efez. 2:10. Efeziërs 2:10: Want wij zijn Zijn maaksel, geschapen in Christus Jezus tot goede werken, welke God voorbereid heeft, opdat wij in dezelve zouden wandelen."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "k",
+                            "book": "galaten",
+                            "chapter": 1,
+                            "verse": 4,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "k",
+                            "book": "galaten",
+                            "chapter": 2,
+                            "verse": 20,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "k",
+                            "book": "efeziers",
+                            "chapter": 5,
+                            "verse": 2,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "k",
+                            "book": "hebreeen",
+                            "chapter": 9,
+                            "verse": 14,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "l",
+                            "book": "efeziers",
+                            "chapter": 2,
+                            "verse": 10,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "Spreek dit, en vermaan, en bestraf met alle ernst. Dat niemand u verachte.",
+                    "html": "Spreek dit, en vermaan, en bestraf met alle<sup class=\"note-marker\" data-note=\"46\">46</sup> ernst.<sup class=\"note-marker\" data-note=\"m\">m</sup> Dat niemand u verachte.",
+                    "sv1888": "Spreek dit, en vermaan, en bestraf met allen ernst. Dat niemand u verachte.",
+                    "notes": [
+                        {
+                            "marker": "46",
+                            "kind": "explanatory",
+                            "text": "Grieks, bevel, gezag. Zie van dit woord Rom. 16:26; 1 Kor. 7:6, 7:25; 2 Kor. 8:8. Dat is, toon in het leren, dat u spreekt als een gezant van God, van wie u de bevelen met ernst moet voordragen.",
+                            "sv1888": "Grieks, bevel, gezag. Zie van dit woord Rom. 16:26; 1 Kor. 7:6, 7:25; 2 Kor. 8:8. Dat is, toon in het leren, dat gij spreekt als een gezant Gods, wiens bevelen gij met ernst moet voordragen. Romeinen 16:26: Maar nu geopenbaard is, en door de profetische Schriften, naar het bevel des eeuwigen Gods, tot gehoorzaamheid des geloofs, onder al de heidenen bekend is gemaakt; 1 Korinthiërs 7:6: Doch dit zeg ik uit toelating, niet uit bevel. 1 Korinthiërs 7:25: Aangaande de maagden nu, heb ik geen bevel des Heeren; maar ik zeg mijn gevoelen, als die barmhartigheid van den Heere gekregen heb, om getrouw te zijn. 2 Korinthiërs 8:8: Ik zeg dit niet als gebiedende, maar als door de naarstigheid van anderen ook de oprechtheid uwer liefde beproevende."
+                        },
+                        {
+                            "marker": "m",
+                            "kind": "crossref",
+                            "text": "1 Tim. 4:12.",
+                            "sv1888": "1 Tim. 4:12. 1 Timotheüs 4:12: Niemand verachte uw jonkheid, maar zijt een voorbeeld der gelovigen in woord, in wandel, in liefde, in den geest, in geloof, in reinheid."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "m",
+                            "book": "1timotheus",
+                            "chapter": 4,
+                            "verse": 12,
+                            "verseEnd": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "summary": "1 Hij vermaant Titus zijn toehoorders te willen inprenten dat zij de overheden gehoorzaam zijn. 2 Niet lasteren en twisten, maar tegen alle mensen zachtmoedigheid gebruiken. 3 daartoe de verdorven staat voorstellend waarin zij voor hun bekering geweest zijn. 4 en op welke wijze en met welk doel zij daaruit door Christus verlost zijn. 8 Dat hij hen ernstig vermaant goede werken voor te staan. 9 Dat hij alle dwaze vragen en twisten verwerpt. 10 en de ketterse mensen mijdt. 12 Draagt hem op tot hem te komen te Nikopolis. 13 Zenas te begeleiden en verzorgen. 14 Dat de gelovigen geleerd worden goede werken voor te staan. 15 en besluit de brief met de gebruikelijke groeten.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Onderdanigheid en zachtmoedigheid"
+                },
+                {
+                    "verse": 4,
+                    "title": "Behoud door barmhartigheid en wedergeboorte"
+                },
+                {
+                    "verse": 9,
+                    "title": "Twisten mijden en laatste opdrachten"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Vermaan hen, dat zij aan de overheden en machten onderdanig zijn, dat zij hun gehoorzaam zijn, dat zij tot elk goed werk bereid zijn;",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup><sup class=\"note-marker\" data-note=\"a\">a</sup> Vermaan<sup class=\"note-marker\" data-note=\"2\">2</sup> hen, dat zij<sup class=\"note-marker\" data-note=\"3\">3</sup> aan de overheden en machten onderdanig zijn, dat zij hun gehoorzaam zijn, dat<sup class=\"note-marker\" data-note=\"4\">4</sup> zij tot elk goed werk bereid zijn;",
+                    "sv1888": "Vermaan hen, dat zij aan de overheden en machten onderdanig zijn, dat zij hun gehoorzaam zijn, dat zij tot alle goed werk bereid zijn;",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "Grieks, breng hen in gedachtenis.",
+                            "sv1888": "Grieks, breng hen in gedachtenis."
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "Namelijk de Kretensen, uw toehoorders.",
+                            "sv1888": "Namelijk de Kretensen, uwe toehoorders."
+                        },
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "3 de overheden: Namelijk hoe die ook zijn, niet alleen de gelovigen, zoals zij toen meest allen nog waren.",
+                            "sv1888": "3 de overheden: Namelijk hoedanig die ook zijn, niet alleen den gelovigen, gelijk zij toen meest allen nog waren."
+                        },
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "4 tot elk goed werk: Namelijk, zowel wat hun van de overheden belast wordt en tegen Gods woord niet strijdt, als ook in het algemeen, zoals de volgende vermaningen meebrengen.",
+                            "sv1888": "4 tot alle goed werk: Namelijk, zowel wat hun van de overheden belast wordt en tegen Gods woord niet strijdt, als ook in het algemeen, gelijk de volgende vermaningen medebrengen."
+                        },
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "Rom. 13:1; 1 Petr. 2:13.",
+                            "sv1888": "Rom. 13:1; 1 Petr. 2:13. Romeinen 13:1: Alle ziel zij den machten, over haar gesteld, onderworpen; want er is geen macht dan van God, en de machten, die er zijn, die zijn van God geordineerd. 1 Petrus 2:13: Zijt dan alle menselijke ordening onderdanig, om des Heeren wil; hetzij den koning, als de opperste macht hebbende;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "a",
+                            "book": "romeinen",
+                            "chapter": 13,
+                            "verse": 1,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "a",
+                            "book": "1petrus",
+                            "chapter": 2,
+                            "verse": 13,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "Dat zij niemand lasteren, geen vechters zijn, maar bescheiden zijn, en alle zachtmoedigheid bewijzen tegenover alle mensen.",
+                    "html": "Dat zij niemand lasteren,<sup class=\"note-marker\" data-note=\"5\">5</sup> geen vechters zijn,<sup class=\"note-marker\" data-note=\"b\">b</sup> maar bescheiden zijn,<sup class=\"note-marker\" data-note=\"c\">c</sup> en alle zachtmoedigheid bewijzen tegenover alle mensen.",
+                    "sv1888": "Dat zij niemand lasteren, geen vechters zijn, maar bescheiden zijn, alle zachtmoedigheid bewijzende jegens alle mensen.",
+                    "notes": [
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "5 geen vechters zijn: Namelijk, met woorden of ook anders.",
+                            "sv1888": "5 geen vechters zijn: Namelijk, met woorden of ook anderszins."
+                        },
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "Filip. 4:5.",
+                            "sv1888": "Filip. 4:5. Filippensen 4:5: Uw bescheidenheid zij allen mensen bekend. De Heere is nabij."
+                        },
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "2 Tim. 2:24; idem v. 25.",
+                            "sv1888": "2 Tim. 2:24; idem v. 25. 2 Timotheüs 2:24: En een dienstknecht des Heeren moet niet twisten, maar vriendelijk zijn jegens allen, bekwaam om te leren, en die de kwaden kan verdragen; 2 Timotheüs 2:25: Met zachtmoedigheid onderwijzende degenen, die tegenstaan; of hun God te eniger tijd bekering gave tot erkentenis der waarheid;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "b",
+                            "book": "filippenzen",
+                            "chapter": 4,
+                            "verse": 5,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "c",
+                            "book": "2timotheus",
+                            "chapter": 2,
+                            "verse": 24,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "c",
+                            "book": "2timotheus",
+                            "chapter": 2,
+                            "verse": 25,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "Want ook wij waren vroeger onwijs, ongehoorzaam, dwalend, wij dienden menigerlei begeerlijkheden en hartstochten, leefden in boosheid en afgunst, waren hatelijk, en haatten elkaar.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup> Want ook wij waren<sup class=\"note-marker\" data-note=\"6\">6</sup> vroeger onwijs, ongehoorzaam, dwalend, wij dienden menigerlei begeerlijkheden en hartstochten, leefden in boosheid en afgunst, waren hatelijk, en haatten elkaar.",
+                    "sv1888": "Want ook wij waren eertijds onwijs, ongehoorzaam, dwalende, menigerlei begeerlijkheden en wellusten dienende, in boosheid en nijdigheid levende, hatelijk zijnde, en elkander hatende.",
+                    "notes": [
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "6 vroeger onwijs: Namelijk voor onze bekering tot Christus, in geestelijke zaken wat de zaligheid betreft; zie 1 Kor. 2:14; Ef. 4:17, 4:18.",
+                            "sv1888": "6 eertijds onwijs: Namelijk voor onze bekering tot Christus, in geestelijke zaken de zaligheid aangaande; zie 1 Kor. 2:14; Ef. 4:17, 4:18. 1 Korinthiërs 2:14: Maar de natuurlijke mens begrijpt niet de dingen, die des Geestes Gods zijn; want zij zijn hem dwaasheid, en hij kan ze niet verstaan, omdat zij geestelijk onderscheiden worden. Efeziërs 4:17: Ik zeg dan dit, en betuig het in den Heere, dat gij niet meer wandelt, gelijk als de andere heidenen wandelen in de ijdelheid huns gemoeds. Efeziërs 4:18: Verduisterd in het verstand, vervreemd zijnde van het leven Gods, door de onwetendheid, die in hen is, door de verharding huns harten;"
+                        },
+                        {
+                            "marker": "d",
+                            "kind": "crossref",
+                            "text": "1 Kor. 6:11; Efez. 2:1; Kolos. 3:7; 1 Petr. 4:3.",
+                            "sv1888": "1 Kor. 6:11; Efez. 2:1; Kolos. 3:7; 1 Petr. 4:3. 1 Korinthiërs 6:11: En dit waart gij sommigen; maar gij zijt afgewassen, maar gij zijt geheiligd, maar gij zijt gerechtvaardigd, in den Naam van den Heere Jezus, en door den Geest onzes Gods; Efeziërs 2:1: En u heeft Hij mede levend gemaakt, daar gij dood waart door de misdaden en de zonden; Kolossensen 3:7: In dewelke ook gij eertijds hebt gewandeld, toen gij in dezelve leefdet. 1 Petrus 4:3: Want het is ons genoeg, dat wij den voorgaande tijd des levens der heidenen wil volbracht hebben, en gewandeld hebben in ontuchtigheden, begeerlijkheden, wijnzuiperijen, brasserijen, drinkerijen en gruwelijke afgoderijen;"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "d",
+                            "book": "1korinthiers",
+                            "chapter": 6,
+                            "verse": 11,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "efeziers",
+                            "chapter": 2,
+                            "verse": 1,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "kolossenzen",
+                            "chapter": 3,
+                            "verse": 7,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "1petrus",
+                            "chapter": 4,
+                            "verse": 3,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "Maar wanneer de goedertierenheid van God, onze Zaligmaker, en Zijn liefde tot de mensen verschenen is,",
+                    "html": "Maar wanneer<sup class=\"note-marker\" data-note=\"7\">7</sup> de goedertierenheid van God, onze Zaligmaker, en Zijn liefde tot de mensen<sup class=\"note-marker\" data-note=\"8\">8</sup> verschenen is,",
+                    "sv1888": "Maar wanneer de goedertierenheid van God, onzen Zaligmaker, en Zijn liefde tot de mensen verschenen is,",
+                    "notes": [
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "7 de goedertierenheid: Namelijk die de eerste oorzaak is van onze zaligheid, waardoor God bewogen is om ons deze mee te delen. Zie Joh. 3:16; Rom. 5:8; 1 Joh. 4:9.",
+                            "sv1888": "7 de goedertierenheid: Namelijk die de eerste oorzaak is van onze zaligheid, waardoor God bewogen is om ons deze mede te delen. Zie Joh. 3:16; Rom. 5:8; 1 Joh. 4:9. Johannes 3:16: Want alzo lief heeft God de wereld gehad, dat Hij Zijn eniggeboren Zoon gegeven heeft, opdat een iegelijk die in Hem gelooft, niet verderve, maar het eeuwige leven hebbe. Romeinen 5:8: Maar God bevestigt Zijn liefde jegens ons, dat Christus voor ons gestorven is, als wij nog zondaars waren. 1 Johannes 4:9: Hierin is de liefde Gods jegens ons geopenbaard, dat God Zijn eniggeboren Zoon gezonden heeft in de wereld, opdat wij zouden leven door Hem."
+                        },
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "8 verschenen is: Namelijk door de prediking van het Evangelie, zoals Tit. 2:11.",
+                            "sv1888": "8 verschenen is: Namelijk door de prediking des Evangelies, gelijk Tit. 2:11. Titus 2:11: Want de zaligmakende genade Gods is verschenen aan alle mensen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Heeft Hij ons zalig gemaakt, niet uit de werken van de rechtvaardigheid, die wij gedaan hadden, maar naar Zijn barmhartigheid, door het bad van de wedergeboorte en vernieuwing van de Heilige Geest;",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup> Heeft Hij ons zalig gemaakt,<sup class=\"note-marker\" data-note=\"f\">f</sup> niet<sup class=\"note-marker\" data-note=\"9\">9</sup> uit de werken<sup class=\"note-marker\" data-note=\"10\">10</sup> van de<sup class=\"note-marker\" data-note=\"11\">11</sup> rechtvaardigheid, die wij gedaan hadden,<sup class=\"note-marker\" data-note=\"g\">g</sup> maar naar Zijn barmhartigheid,<sup class=\"note-marker\" data-note=\"12\">12</sup> door het bad van de wedergeboorte en vernieuwing van de Heilige Geest;",
+                    "sv1888": "Heeft Hij ons zalig gemaakt, niet uit de werken der rechtvaardigheid, die wij gedaan hadden, maar naar Zijn barmhartigheid, door het bad der wedergeboorte en vernieuwing des Heiligen Geestes;",
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "10 van de rechtvaardigheid: Grieks, die in de rechtvaardigheid zijn (δικαιοσύνη); dat is, die gedaan zijn naar de wet van God, die de regel is van alle rechtvaardigheid; zodat hier klaar uitgesloten worden alle goede werken, gedaan niet alleen naar de wet van de ceremoniën, maar ook naar de wet van de zeden of de tien geboden.",
+                            "sv1888": "10 der rechtvaardigheid: Grieks, die in de rechtvaardigheid zijn (δικαιοσύνη); dat is, die gedaan zijn naar de wet Gods, die de regel is van alle rechtvaardigheid; zodat hier klaar uitgesloten worden alle goede werken, gedaan niet alleen naar de wet der ceremoniën, maar ook naar de wet der zeden of de tien geboden."
+                        },
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "11 die wij gedaan hadden: Namelijk niet alleen voor onze bekering en rechtvaardigmaking, alsof wij ons door deze daartoe zouden bereid hebben, maar ook die na de bekering zijn gedaan, zodat tegen deze werken niet gesteld worden de werken na de bekering, maar de barmhartigheid van God, die alle werken uitsluit; Rom. 9:16, en Rom. 11:6.",
+                            "sv1888": "11 die wij gedaan hadden: Namelijk niet alleen voor onze bekering en rechtvaardigmaking, alsof wij ons door deze daartoe zouden bereid hebben, maar ook die na de bekering zijn gedaan, zodat tegen deze werken niet gesteld worden de werken na de bekering, maar de barmhartigheid Gods, die alle werken uitsluit; Rom. 9:16, en Rom. 11:6. Romeinen 9:16: Zo is het dan niet desgenen, die wil, noch desgenen, die loopt, maar des ontfermenden Gods. Romeinen 11:6: En indien het door genade is, zo is het niet meer uit de werken; anderszins is de genade geen genade meer; en indien het is uit de werken, zo is het geen genade meer; anderszins is het werk geen werk meer."
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "12 door het bad: Dat is, door de wedergeboorte en vernieuwing van de Heilige Geest, die als een waterbad is, waardoor de vuiligheden van onze zonden gewassen en gereinigd worden, Ez. 36:25, 36:26, 36:27, waarvan het waterbad van de doop een teken en zegel is. Zie dergelijke wijze van spreken Rom. 4:11.",
+                            "sv1888": "12 door het bad: Dat is, door de wedergeboorte en vernieuwing des Heilige Geestes, die als een waterbad is, waardoor de vuiligheden onzer zonden gewassen en gereinigd worden, Ezech. 36:25, 36:26, 36:27, waarvan het waterbad des doops een teken en zegel is. Zie dergelijke wijze van spreken Rom. 4:11. Ezechiël 36:25: Dan zal Ik rein water op u sprengen, en gij zult rein worden; van al uw onreinigheden en van al uw drekgoden zal Ik u reinigen. Ezechiël 36:26: En Ik zal u een nieuw hart geven, en zal een nieuwen geest geven in het binnenste van u; en Ik zal het stenen hart uit uw vlees wegnemen, en zal u een vlesen hart geven. Ezechiël 36:27: En Ik zal Mijn Geest geven in het binnenste van u; en Ik zal maken, dat gij in Mijn inzettingen zult wandelen, en Mijn rechten zult bewaren en doen. Romeinen 4:11: En hij heeft het teken der besnijdenis ontvangen tot een zegel der rechtvaardigheid des geloofs, die hem in de voorhuid was toegerekend: opdat hij zou zijn een vader van allen, die geloven in de voorhuid zijnde, ten einde ook hun de rechtvaardigheid toegerekend worde;"
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "9 uit de werken: Namelijk als oorzaken die de zaligheid zouden verdienen of waard zijn.",
+                            "sv1888": "9 uit de werken: Namelijk als oorzaken die de zaligheid zouden verdienen of waardig zijn."
+                        },
+                        {
+                            "marker": "e",
+                            "kind": "crossref",
+                            "text": "Efez. 1:4; 2 Tim. 1:9.",
+                            "sv1888": "Efez. 1:4; 2 Tim. 1:9. Efeziërs 1:4: Gelijk Hij ons uitverkoren heeft in Hem, voor de grondlegging der wereld, opdat wij zouden heilig en onberispelijk zijn voor Hem in de liefde; 2 Timotheüs 1:9: Die ons heeft zalig gemaakt, en geroepen met een heilige roeping; niet naar onze werken, maar naar Zijn eigen voornemen en genade, die ons gegeven is in Christus Jezus, voor de tijden der eeuwen;"
+                        },
+                        {
+                            "marker": "f",
+                            "kind": "crossref",
+                            "text": "Rom. 3:20; idem 3:28; Rom. 4:2; idem 4:6; Rom. 9:11; Rom. 11:6; Galat. 2:16; Efez. 2:9.",
+                            "sv1888": "Rom. 3:20; idem 3:28; Rom. 4:2; idem 4:6; Rom. 9:11; Rom. 11:6; Galat. 2:16; Efez. 2:9. Romeinen 3:20: Daarom zal uit de werken der wet geen vlees gerechtvaardigd worden, voor Hem; want door de wet is de kennis der zonde. Romeinen 3:28: Wij besluiten dan, dat de mens door het geloof gerechtvaardigd wordt, zonder de werken der wet. Romeinen 4:2: Want indien Abraham uit de werken gerechtvaardigd is, zo heeft hij roem, maar niet bij God. Romeinen 4:6: Gelijk ook David den mens zalig spreekt, welken God de rechtvaardigheid toerekent zonder werken; Romeinen 9:11: Want als de kinderen nog niet geboren waren, noch iets goeds of kwaads gedaan hadden, opdat het voornemen Gods, dat naar de verkiezing is, vast bleve, niet uit de werken, maar uit den Roepende; Romeinen 11:6: En indien het door genade is, zo is het niet meer uit de werken; anderszins is de genade geen genade meer; en indien het is uit de werken, zo is het geen genade meer; anderszins is het werk geen werk meer. Galaten 2:16: Doch wetende, dat de mens niet gerechtvaardigd wordt uit de werken der wet, maar door het geloof van Jezus Christus, zo hebben wij ook in Christus Jezus geloofd, opdat wij zouden gerechtvaardigd worden uit het geloof van Christus, en niet uit de werken der wet; daarom dat uit de werken der wet geen vlees zal gerechtvaardigd worden. Efeziërs 2:9: Niet uit de werken, opdat niemand roeme."
+                        },
+                        {
+                            "marker": "g",
+                            "kind": "crossref",
+                            "text": "Hand. 15:11; Efez. 2:4.",
+                            "sv1888": "Hand. 15:11; Efez. 2:4. Handelingen 15:11: Maar wij geloven, door de genade van den Heere Jezus Christus, zalig te worden, op zulke wijze als ook zij. Efeziërs 2:4: Maar God, Die rijk is in barmhartigheid door Zijn grote liefde, waarmede Hij ons liefgehad heeft,"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "e",
+                            "book": "efeziers",
+                            "chapter": 1,
+                            "verse": 4,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "e",
+                            "book": "2timotheus",
+                            "chapter": 1,
+                            "verse": 9,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "romeinen",
+                            "chapter": 3,
+                            "verse": 20,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "romeinen",
+                            "chapter": 3,
+                            "verse": 28,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "romeinen",
+                            "chapter": 4,
+                            "verse": 2,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "romeinen",
+                            "chapter": 4,
+                            "verse": 6,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "romeinen",
+                            "chapter": 9,
+                            "verse": 11,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "romeinen",
+                            "chapter": 11,
+                            "verse": 6,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "galaten",
+                            "chapter": 2,
+                            "verse": 16,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "efeziers",
+                            "chapter": 2,
+                            "verse": 9,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "g",
+                            "book": "handelingen",
+                            "chapter": 15,
+                            "verse": 11,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "g",
+                            "book": "efeziers",
+                            "chapter": 2,
+                            "verse": 4,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "Die Hij over ons rijk heeft uitgegoten door Jezus Christus, onze Zaligmaker;",
+                    "html": "<sup class=\"note-marker\" data-note=\"13\">13</sup><sup class=\"note-marker\" data-note=\"h\">h</sup> Die Hij over ons rijk heeft<sup class=\"note-marker\" data-note=\"14\">14</sup> uitgegoten door Jezus Christus, onze Zaligmaker;",
+                    "sv1888": "Denwelken Hij over ons rijkelijk heeft uitgegoten door Jezus Christus, onzen Zaligmaker;",
+                    "notes": [
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "13 Die Hij: Namelijk de Heilige Geest.",
+                            "sv1888": "13 Denwelken Hij: Namelijk Heilige Geest."
+                        },
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "Dat is, overvloedig medegedeeld. Hij blijft bij de gelijkenis van het water. Zie dergelijke Jes. 44:3; Ez. 36:25 en Ez. 39:19; Joel 2:28; Zach. 12:10; Hand. 2:17, en Hand. 10:45.",
+                            "sv1888": "Dat is, overvloedig medegedeeld. Hij blijft bij de gelijkenis van het water. Zie dergelijke Jes. 44:3; Ezech. 36:25 en Ezech. 39:19; Joel 2:28; Zach. 12:10; Hand. 2:17, en Hand. 10:45. Jesaja 44:3: Want Ik zal water gieten op de dorstigen, en stromen op het droge; Ik zal Mijn Geest op uw zaad gieten, en Mijn zegen op uw nakomelingen. Ezechiël 36:25: Dan zal Ik rein water op u sprengen, en gij zult rein worden; van al uw onreinigheden en van al uw drekgoden zal Ik u reinigen. Ezechiël 39:19: En gij zult het vette eten tot verzadiging toe, en bloed drinken tot dronkenschap toe; van Mijn slachtoffer, dat Ik voor u geslacht heb. Joël 2:28: En daarna zal het geschieden, dat Ik Mijn Geest zal uitgieten over alle vlees, en uw zonen en uw dochteren zullen profeteren; uw ouden zullen dromen dromen, uw jongelingen zullen gezichten zien; Zacharia 12:10: Doch over het huis Davids, en over de inwoners van Jeruzalem, zal Ik uitstorten den Geest der genade en der gebeden; en zij zullen Mij aanschouwen, Dien zij doorstoken hebben, en zij zullen over Hem rouwklagen, als met de rouwklage over een enigen zoon; en zij zullen over Hem bitterlijk kermen, gelijk men bitterlijk kermt over een eerstgeborene. Handelingen 2:17: En het zal zijn in de laatste dagen, (zegt God) Ik zal uitstorten van Mijn Geest op alle vlees; en uw zonen en uw dochters zullen profeteren, en uw jongelingen zullen gezichten zien, en uw ouden zullen dromen dromen. Handelingen 10:45: En de gelovigen, die uit de besnijdenis waren, zovelen als met Petrus gekomen waren, ontzetten zich, dat de gave des Heiligen Geestes ook op de heidenen uitgestort werd."
+                        },
+                        {
+                            "marker": "h",
+                            "kind": "crossref",
+                            "text": "Ez. 36:25.",
+                            "sv1888": "Ezech. 36:25. Ezechiël 36:25: Dan zal Ik rein water op u sprengen, en gij zult rein worden; van al uw onreinigheden en van al uw drekgoden zal Ik u reinigen."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "h",
+                            "book": "ezechiel",
+                            "chapter": 36,
+                            "verse": 25,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "Opdat wij, gerechtvaardigd door Zijn genade, erfgenamen zouden worden naar de hoop van het eeuwige leven.",
+                    "html": "Opdat wij,<sup class=\"note-marker\" data-note=\"15\">15</sup> gerechtvaardigd door Zijn genade, erfgenamen zouden worden<sup class=\"note-marker\" data-note=\"16\">16</sup> naar de hoop van het eeuwige leven.",
+                    "sv1888": "Opdat wij, gerechtvaardigd zijnde door Zijn genade, erfgenamen zouden worden naar de hope des eeuwigen levens.",
+                    "notes": [
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "Dat is, vrijgesproken in het oordeel van God, door toerekening van de gerechtigheid van Christus en vergeving van de zonden.",
+                            "sv1888": "Dat is, vrijgesproken in het oordeel Gods, door toerekening der gerechtigheid van Christus en vergeving der zonden."
+                        },
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "16 naar de hoop: Dat is, van het eeuwige leven, waarop de gelovigen hopen, zoals Tit. 1:2.",
+                            "sv1888": "16 naar de hope: Dat is, des eeuwigen levens, waarop de gelovigen hopen, gelijk Tit. 1:2. Titus 1:2: In de hoop des eeuwigen levens, welke God, Die niet liegen kan, beloofd heeft, voor de tijden der eeuwen, maar geopenbaard heeft te Zijner tijd;"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "Dit is een getrouw woord, en deze dingen wil ik, dat u ernstig bevestigt, opdat degenen, die aan God geloven, zorg dragen, om goede werken voor te staan; deze dingen zijn het, die goed en nuttig zijn voor de mensen.",
+                    "html": "Dit <span class=\"ov-added\">is</span><sup class=\"note-marker\" data-note=\"17\">17</sup> een getrouw woord, en deze dingen wil ik, dat u<sup class=\"note-marker\" data-note=\"18\">18</sup> ernstig bevestigt, opdat degenen, die aan God geloven, zorg dragen,<sup class=\"note-marker\" data-note=\"19\">19</sup> om goede werken voor te staan; deze dingen zijn het, die goed en<sup class=\"note-marker\" data-note=\"20\">20</sup> nuttig zijn voor de mensen.",
+                    "sv1888": "Dit is een getrouw woord, en deze dingen wil ik, dat gij ernstelijk bevestigt, opdat degenen, die aan God geloven, zorg dragen, om goede werken voor te staan; deze dingen zijn het, die goed en nuttig zijn den mensen.",
+                    "notes": [
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "17 een getrouw woord: Zie 1 Tim. 1:15; 2 Tim. 2:11.",
+                            "sv1888": "17 een getrouw woord: Zie 1 Tim. 1:15; 2 Tim. 2:11. 1 Timotheüs 1:15: Dit is een getrouw woord, en alle aanneming waardig, dat Christus Jezus in de wereld gekomen is, om de zondaren zalig te maken, van welke ik de voornaamste ben. 2 Timotheüs 2:11: Dit is een getrouw woord; want indien wij met Hem gestorven zijn, zo zullen wij ook met Hem leven;"
+                        },
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "18 ernstig bevestigt: Dat is, met vaste en bondige redenen uit de Schrift de toehoorders inscherpt, dat zij dat vast geloven en ijverig betrachten.",
+                            "sv1888": "18 ernstelijk bevestigt: Dat is, met vaste en bondige redenen uit de Schrift den toehoorders in scherpe, dat zij zulks vast geloven en naarstig betrachten."
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "19 om goede werken: Dat is, om hen daarin vooral te oefenen, en met goede voorbeelden voor te gaan.",
+                            "sv1888": "19 om goede werken: Dat is, om hen daarin vooral te oefenen, en met goede voorbeelden voor te gaan."
+                        },
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "20 nuttig zijn: Namelijk daar God deze uit genade zal vergelden.",
+                            "sv1888": "20 nuttig zijn: Namelijk daar God deze uit genade zal vergelden."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Maar wedersta de dwaze vragen en geslachtsrekeningen, en twistingen, en strijdingen over de wet; want zij zijn onnut en ijdel.",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup> Maar wedersta de dwaze vragen en geslachtsrekeningen, en twistingen, en strijdingen over de wet; want zij zijn onnut en ijdel.",
+                    "sv1888": "Maar wedersta de dwaze vragen en geslachtsrekeningen, en twistingen, en strijdingen over de wet; want zij zijn onnut en ijdel.",
+                    "notes": [
+                        {
+                            "marker": "i",
+                            "kind": "crossref",
+                            "text": "1 Tim. 1:4; 1 Tim. 4:7; 1 Tim. 6:20; Titus 1:14.",
+                            "sv1888": "1 Tim. 1:4; 1 Tim. 4:7; 1 Tim. 6:20; Titus 1:14. 1 Timotheüs 1:4: Noch zich te begeven tot fabelen en oneindelijke geslachtsrekeningen, welke meer twist vragen voortbrengen dan stichting Gods, die in het geloof is. 1 Timotheüs 4:7: Maar verwerp de ongoddelijke en oudwijfse fabelen; en oefen uzelven tot godzaligheid. 1 Timotheüs 6:20: O Timotheüs, bewaar het pand u toebetrouwd, een afkeer hebbende van het ongoddelijk ijdel-roepen, en van de tegenstellingen der valselijk genaamde wetenschap; Titus 1:14: En zich niet begeven tot Joodse fabelen, en geboden der mensen, die hen van de waarheid afkeren."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "i",
+                            "book": "1timotheus",
+                            "chapter": 1,
+                            "verse": 4,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "i",
+                            "book": "1timotheus",
+                            "chapter": 4,
+                            "verse": 7,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "i",
+                            "book": "1timotheus",
+                            "chapter": 6,
+                            "verse": 20,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "i",
+                            "book": "titus",
+                            "chapter": 1,
+                            "verse": 14,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "Verwerp een ketterse mens na de eerste en tweede terechtwijzing;",
+                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup> Verwerp een<sup class=\"note-marker\" data-note=\"21\">21</sup> ketterse mens<sup class=\"note-marker\" data-note=\"22\">22</sup> na<sup class=\"note-marker\" data-note=\"23\">23</sup> de eerste en tweede terechtwijzing;",
+                    "sv1888": "Verwerp een kettersen mens na de eerste en tweede vermaning;",
+                    "notes": [
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "Of, mijd, schuw; dat is, heb met hem niets gemeen, laat hem heengaan, zonder met hem meer te twisten, en het heilige voor zulke honden te werpen, Matt. 7:6; laat hem niet blijven in de uiterlijke gemeenschap van de Kerk.",
+                            "sv1888": "Of, mijd, schuw; dat is, heb met hem niets gemeen, laat hem heengaan, zonder met hem meer te twisten, en het heilige voor zulke honden te werpen, Matth. 7:6; laat hem niet blijven in de uiterlijke gemeenschap der Kerk. Mattheüs 7:6: Geeft het heilige den honden niet, noch werpt uw paarlen voor de zwijnen; opdat zij niet te eniger tijd dezelve met hun voeten vertreden, en zich omkerende, u verscheuren."
+                        },
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "22 ketterse mens: Dat is, die valse leer hardnekkig drijft en voorstaat, tot verontrusting en scheuring van de gemeente. Zie van dit woord Hand. 5:17, en Hand. 15:5; 1 Kor. 11:19.",
+                            "sv1888": "22 kettersen mens: Dat is, die valse leer hardnekkig drijft en voorstaat, tot verontrusting en scheuring der gemeente. Zie van dit woord Hand. 5:17, en Hand. 15:5; 1 Kor. 11:19. Handelingen 5:17: En de hogepriester stond op, en allen, die met hem waren (welke was de sekte der Sadduceën), en werden vervuld met nijdigheid; Handelingen 15:5: Maar, zeiden zij, er zijn sommigen opgestaan van die van de sekte der Farizeën, die gelovig zijn geworden, zeggende, dat men hen moet besnijden, en gebieden de wet van Mozes te onderhouden. 1 Korinthiërs 11:19: Want er moeten ook ketterijen onder u zijn, opdat degenen, die oprecht zijn, openbaar mogen worden onder u."
+                        },
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "23 na de eerste: Namelijk aan hem gedaan door de gemeente tot afstand van zijn dwalingen en scheurmakingen; zie Matt. 18:17.",
+                            "sv1888": "23 na de eerste: Namelijk aan hem gedaan door de gemeente tot afstand van zijn dwalingen en scheurmakingen; zie Matth. 18:17. Mattheüs 18:17: En indien hij denzelven geen gehoor geeft; zo zeg het der gemeente; en indien hij ook der gemeente geen gehoor geeft, zo zij hij u als de heiden en de tollenaar."
+                        },
+                        {
+                            "marker": "k",
+                            "kind": "crossref",
+                            "text": "Matt. 18:17; Rom. 16:17; 2 Thes. 3:6; 2 Tim. 3:5; 2 Joh. v. 10.",
+                            "sv1888": "Matth. 18:17; Rom. 16:17; 2 Thes. 3:6; 2 Tim. 3:5; 2 Joh. v. 10. Mattheüs 18:17: En indien hij denzelven geen gehoor geeft; zo zeg het der gemeente; en indien hij ook der gemeente geen gehoor geeft, zo zij hij u als de heiden en de tollenaar. Romeinen 16:17: En ik bid u, broeders, neemt acht op degenen, die tweedracht en ergernissen aanrichten tegen de leer, die gij van ons geleerd hebt; en wijkt af van dezelve. 2 Thessalonicensen 3:6: En wij bevelen u, broeders, in den Naam van onzen Heere Jezus Christus, dat gij u onttrekt van een iegelijk broeder, die ongeregeld wandelt, en niet naar de inzetting, die hij van ons ontvangen heeft. 2 Timotheüs 3:5: Hebbende een gedaante van godzaligheid, maar die de kracht derzelve verloochend hebben. Heb ook een afkeer van deze. 2 Johannes 1:10: Indien iemand tot ulieden komt, en deze leer niet brengt, ontvangt hem niet in huis, en zegt tot hem niet: Zijt gegroet."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "k",
+                            "book": "mattheus",
+                            "chapter": 18,
+                            "verse": 17,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "k",
+                            "book": "romeinen",
+                            "chapter": 16,
+                            "verse": 17,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "k",
+                            "book": "2tessalonicensen",
+                            "chapter": 3,
+                            "verse": 6,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "k",
+                            "book": "2timotheus",
+                            "chapter": 3,
+                            "verse": 5,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "k",
+                            "book": "2johannes",
+                            "chapter": 1,
+                            "verse": 10,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "Omdat u weet, dat zo iemand verkeerd is, en zondigt, en bij zichzelf veroordeeld is.",
+                    "html": "Omdat u weet, dat zo iemand<sup class=\"note-marker\" data-note=\"24\">24</sup> verkeerd is, en<sup class=\"note-marker\" data-note=\"25\">25</sup> zondigt,<sup class=\"note-marker\" data-note=\"26\">26</sup> en bij zichzelf veroordeeld is.",
+                    "sv1888": "Wetende, dat de zodanige verkeerd is, en zondigt, zijnde bij zichzelf veroordeeld.",
+                    "notes": [
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "24 verkeerd is: Namelijk zoals een huis dat ten gronde toe afgebroken en omgekeerd is.",
+                            "sv1888": "24 verkeerd is: Namelijk gelijk een huis dat ten gronde toe afgebroken en omgekeerd is."
+                        },
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "Namelijk moedwillig en zwaar.",
+                            "sv1888": "Namelijk moedwillig en zwaar."
+                        },
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "26 bij zichzelf: Dat is, in zijn eigen gemoed overtuigd dat hij zich tegen de waarheid stelt.",
+                            "sv1888": "26 zijnde bij zichzelven: Dat is, in zijn eigen gemoed overtuigd dat hij zich tegen de waarheid stelt."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "Als ik Artemas tot u zal zenden, of Tychikus, zo doe uw best om tot mij te komen te Nikopolis; want daar heb ik voorgenomen te overwinteren.",
+                    "html": "Als ik Artemas tot u zal zenden, of<sup class=\"note-marker\" data-note=\"l\">l</sup> Tychikus, zo doe uw best om tot mij te komen<sup class=\"note-marker\" data-note=\"27\">27</sup> te Nikopolis; want<sup class=\"note-marker\" data-note=\"28\">28</sup> daar heb ik<sup class=\"note-marker\" data-note=\"29\">29</sup> voorgenomen te overwinteren.",
+                    "sv1888": "Als ik Artemas tot u zal zenden, of Tychikus, zo benaarstig u tot mij te komen te Nikopolis; want aldaar heb ik voorgenomen te overwinteren.",
+                    "notes": [
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "27 te Nikopolis: Er zijn verscheidene steden geweest van deze naam, waarom sommigen menen, dat hier verstaan wordt Nikopolis in Thracië gelegen, niet ver van Filippi; anderen Nikopolis in Epirus, gebouwd door Augustus, ter gedachtenis van de overwinning, die hij daar ter zee gehad heeft over Antonius, nu genoemd Prevesia.",
+                            "sv1888": "27 te Nikopolis: Er zijn verscheidene steden geweest van dezen naam, waarom sommigen menen, dat hier verstaan wordt Nikopolis in Thracië gelegen, niet ver van Filippi; anderen Nikopolis in Epirus, gebouwd door Augustus, ter gedachtenis van de overwinning, die hij daar ter zee gehad heeft over Antonius, nu genaamd Prevesia."
+                        },
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "28 daar heb ik: Zo schijnt dan deze brief niet geschreven te zijn te Nikopolis, zoals het onderschrift meldt.",
+                            "sv1888": "28 aldaar heb ik: Zo schijnt dan deze brief niet geschreven te zijn te Nikopolis, gelijk onderschrift meldt."
+                        },
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "Grieks, geoordeeld; dat is, besloten.",
+                            "sv1888": "Grieks, geoordeeld; dat is, besloten."
+                        },
+                        {
+                            "marker": "l",
+                            "kind": "crossref",
+                            "text": "Hand. 20:4; Efez. 6:21; 2 Tim. 4:12.",
+                            "sv1888": "Hand. 20:4; Efez. 6:21; 2 Tim. 4:12. Handelingen 20:4: En hem vergezelschapte tot in Azië Sopater van Berea; en van de Thessalonicensen Aristarchus en Sekundus; en Gajus van Derbe, en Timotheüs en van die van Azië Tychikus en Trofimus. Efeziërs 6:21: En opdat ook gij moogt weten hetgeen mij aangaat; en wat ik doe, dat alles zal u Tychikus, de geliefde broeder en getrouwe dienaar in den Heere, bekend maken; 2 Timotheüs 4:12: Maar Tychikus heb ik naar Efeze gezonden."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "l",
+                            "book": "handelingen",
+                            "chapter": 20,
+                            "verse": 4,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "l",
+                            "book": "efeziers",
+                            "chapter": 6,
+                            "verse": 21,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "l",
+                            "book": "2timotheus",
+                            "chapter": 4,
+                            "verse": 12,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "Geleid Zenas, de wetgeleerde, en Apollos zorgvuldig, opdat hun niets ontbreekt.",
+                    "html": "Geleid<sup class=\"note-marker\" data-note=\"30\">30</sup> Zenas, de wetgeleerde, en<sup class=\"note-marker\" data-note=\"m\">m</sup> Apollos<sup class=\"note-marker\" data-note=\"31\">31</sup> zorgvuldig, opdat hun<sup class=\"note-marker\" data-note=\"32\">32</sup> niets ontbreekt.",
+                    "sv1888": "Geleid Zenas, den wetgeleerde, en Apollos zorgvuldiglijk, opdat hun niets ontbreke.",
+                    "notes": [
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "30 de wetgeleerde: Zo werden genoemd die in de wet van Mozes ervaren waren, en deze het volk uitlegden. Zie Matt. 22:35; Luk. 7:30, en Luk. 10:25, en Luk. 11:45, en Luk. 14:3.",
+                            "sv1888": "30 den wetgeleerde: Zo werden genoemd die in de wet van Mozes ervaren waren, en deze het volk uitlegden. Zie Matth. 22:35; Luk. 7:30, en Luk. 10:25, en Luk. 11:45, en Luk. 14;3. Mattheüs 22:35: En een uit hen, zijnde een wetgeleerde, heeft gevraagd, Hem verzoekende, en zeggende: Lukas 7:30: Maar de Farizeën en de wetgeleerden hebben den raad Gods tegen zichzelven verworpen, van hem niet gedoopt zijnde. Lukas 10:25: En ziet, een zeker wetgeleerde stond op, Hem verzoekende, en zeggende: Meester, wat doende zal ik het eeuwige leven beërven? Lukas 11:45: En een van de wetgeleerden, antwoordende, zeide tot Hem: Meester! als Gij deze dingen zegt, zo doet Gij ook ons smaadheid aan."
+                        },
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "Grieks, ijverig.",
+                            "sv1888": "Grieks, naarstig."
+                        },
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "32 niets ontbreekt: Dat is, geen reisgeld en andere behoefte tot de reis nodig.",
+                            "sv1888": "32 niets ontbreke: Dat is, geen reisgeld en andere nooddruft tot de reis nodig."
+                        },
+                        {
+                            "marker": "m",
+                            "kind": "crossref",
+                            "text": "Hand. 18:24; 1 Kor. 1:12.",
+                            "sv1888": "Hand. 18:24; 1 Kor. 1:12. Handelingen 18:24: En een zeker Jood, met name Apollos, van geboorte een Alexandriër, een welsprekend man, kwam te Efeze, machtig zijnde in de Schriften. 1 Korinthiërs 1:12: En dit zeg ik, dat een iegelijk van u zegt: Ik ben van Paulus, en ik van Apollos; en ik van Cefas; en ik van Christus."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "m",
+                            "book": "handelingen",
+                            "chapter": 18,
+                            "verse": 24,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "m",
+                            "book": "1korinthiers",
+                            "chapter": 1,
+                            "verse": 12,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "En dat ook de onzen leren, goede werken voor te staan tot nodig gebruik, opdat zij niet onvruchtbaar zijn.",
+                    "html": "En dat ook<sup class=\"note-marker\" data-note=\"33\">33</sup> de onzen leren,<sup class=\"note-marker\" data-note=\"34\">34</sup> goede werken voor te staan<sup class=\"note-marker\" data-note=\"35\">35</sup> tot nodig gebruik, opdat zij niet<sup class=\"note-marker\" data-note=\"36\">36</sup> onvruchtbaar zijn.",
+                    "sv1888": "En dat ook de onzen leren, goede werken voor te staan tot nodig gebruik, opdat zij niet onvruchtbaar zijn.",
+                    "notes": [
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "33 de onzen leren: Dat is, de leraars zelf, die van onze roeping en orde zijn.",
+                            "sv1888": "33 de onzen leren: Dat is, de leraars zelf, die van onze roeping en orde zijn."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "34 goede werken: Dit kan verstaan worden, òf in het algemeen van alle goede werken, òf, in het bijzonder van de werken van de goeddadigheid tegenover de behoeftigen, zoals de volgende woorden schijnen mee te brengen.",
+                            "sv1888": "34 goede werken: Dit kan verstaan worden, òf in het algemeen van alle goede werken, òf, in het bijzonder van de werken der goeddadigheid jegens de behoeftigen, gelijk de volgende woorden schijnen mede te brengen."
+                        },
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "35 tot nodig gebruik: Of, tot behoefte die nodig is.",
+                            "sv1888": "35 tot nodig gebruik: Of, tot nooddruft die nodig is."
+                        },
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "36 onvruchtbaar zijn: Namelijk in het voortbrengen van de vruchten van het geloof en van de liefde.",
+                            "sv1888": "36 onvruchtbaar zijn: Namelijk in het voortbrengen van de vruchten des geloofs en der liefde."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "Die met mij zijn, groeten u allen. Groet ze, die ons liefhebben in het geloof. De genade zij met u allen. Amen.",
+                    "html": "Die met mij zijn, groeten u allen. Groet ze, die ons liefhebben in<sup class=\"note-marker\" data-note=\"37\">37</sup> het geloof. De genade zij met<sup class=\"note-marker\" data-note=\"38\">38</sup> u allen. Amen.",
+                    "sv1888": "Die met mij zijn, groeten u allen. Groet ze, die ons liefhebben in het geloof. De genade zij met u allen. Amen.",
+                    "notes": [
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "37 in het geloof: Dat is, met zulke liefde als het christelijk geloof vereist. Of omwille van het algemene geloof.",
+                            "sv1888": "37 in het geloof: Dat is, met zulke liefde als het christelijkgeloof vereist. Of om des algemenen geloofs wil."
+                        },
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "38 u allen: Namelijk met alle gelovigen die bij u zijn.",
+                            "sv1888": "38 u allen: Namelijk met alle gelovigen die bij u zijn."
+                        }
+                    ],
+                    "references": []
+                }
+            ]
+        }
+    ]
+}

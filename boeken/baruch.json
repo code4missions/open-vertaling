@@ -1,0 +1,1847 @@
+{
+    "book": {
+        "slug": "baruch",
+        "name": "Baruch",
+        "testament": "AP",
+        "order": 46
+    },
+    "intro": "1 Baruch schrijft een boek in Babylonië. 3 En hij leest het voor aan koning Jechonja en aan het volk. 5 Toen zij dit hoorden, weenden zij en vastten. 6 De Joden zenden geld naar Jeruzalem 10 om te offeren. 11 Zij vermanen hen te bidden voor Nebukadnezar 14 en dit boek te lezen 15 en hun zonden te belijden.",
+    "chapters": [
+        {
+            "chapter": 1,
+            "summary": "1 Baruch schrijft een boek in Babylonië, 3 en leest het voor aan koning Jechonja en aan het volk, 5 dat, terwijl het dit hoort, weent en vast. 6 De Joden zenden geld naar Jeruzalem, 10 om te offeren. 11 Vermanen hen te bidden voor Nebukadnezar, 14 en dit boek te lezen, 15 en hun zonden te belijden.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Baruchs brief uit Babel en de schuldbelijdenis"
+                },
+                {
+                    "verse": 15,
+                    "title": "Belijdenis van Israëls zonden"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "DIT zijn de redenen van het boek, die Baruch, de zoon van Neria, de zoon van Mahasia, de zoon van Zedekia, de zoon van Asadia, de zoon van Chelkia, geschreven heeft in Babylonië.",
+                    "html": "DIT zijn de redenen van het boek, die Baruch, de zoon van Neria, de zoon van Mahasia, de zoon van Zedekia, de zoon van Asadia, de zoon van Chelkia, geschreven heeft in Babylonië.",
+                    "sv1888": "DIT zijn de redenen van het boek, die Baruch, de zoon van Neria, de zoon Mahasia, de zoon van Zedekia, de zoon Asadia, de zoon van Chelkia, geschreven heeft in Babylonië.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "In het vijfde jaar, de zevende dag van de maand, op die tijd, waarin de Chaldeeën Jeruzalem ingenomen, en het met vuur verbrand hebben.",
+                    "html": "In het vijfde jaar, de zevende dag van de maand, op die tijd, waarin de Chaldeeën Jeruzalem ingenomen, en het met vuur verbrand hebben.",
+                    "sv1888": "In het vijfde jaar, de zevende dag der maand, op die tijd, in welke de Chaldeeën Jeruzalem ingenomen, en het met vuur verbrand hebben.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "En Baruch las de redenen van dit boek voor de oren van Jechonia, de zoon van Jojakim, de koning van Juda;",
+                    "html": "En Baruch las de redenen van dit boek voor de oren van Jechonia, de zoon van Jojakim, de koning van Juda;",
+                    "sv1888": "En Baruch las de redenen van dit boek voor de oren van Jechonia, de zoon van Jojakim, de koning van Juda;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "En voor de oren van het hele volk, dat tot dat boek kwam; en voor de oren van de machtigen, en van de zonen van de koningen; en voor de oren van de oudsten, en voor de oren van het hele volk, van de kleinen tot de groten, voor allen die woonden in Babylonië bij de rivier Sud.",
+                    "html": "En voor de oren van het hele volk, dat tot dat boek kwam; en voor de oren van de machtigen, en van de zonen van de koningen; en voor de oren van de oudsten, en voor de oren van het hele volk, van de kleinen tot de groten, voor allen die woonden in Babylonië bij de rivier Sud.",
+                    "sv1888": "En voor de oren van het ganse volk, hetwelk tot dat boek kwam; en voor de oren der machtigen, en van de zonen der koningen; en voor de oren der oudsten, en voor de oren van het ganse volk, van de kleinen tot de groten, voor allen die woonden in Babylonië bij de rivier Sud.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "En zij huilden en vastten, en baden tot de Heere;",
+                    "html": "En zij huilden en vastten, en baden tot de Heere;",
+                    "sv1888": "En zij weenden en vastten, en baden tot de Here;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "En zij verzamelden geld, naar dat een ieders hand kon dragen.",
+                    "html": "En zij verzamelden geld, naar dat een ieders hand kon dragen.",
+                    "sv1888": "En zij verzamelden geld, naar dat een ieders hand vermocht.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "En zij zonden het naar Jeruzalem, aan Jojakim, de zoon van Chelkia, de zoon van Salom, de priester; en aan de priesters, en aan al het volk, dat met hem te Jeruzalem gevonden werd;",
+                    "html": "En zij zonden het naar Jeruzalem, aan Jojakim, de zoon van Chelkia, de zoon van Salom, de priester; en aan de priesters, en aan al het volk, dat met hem te Jeruzalem gevonden werd;",
+                    "sv1888": "En zij zonden het naar Jeruzalem, aan Jojakim, de zoon van Chelkia, de zoon van Salom, de priester; en aan de priesters, en aan al het volk, dat met hem te Jeruzalem gevonden werd;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "Wanneer hij de voorwerpen van het huis van de Heere ontvangen had, die uit de tempel weggevoerd waren; om die terug te brengen in het land Juda, op de tiende dag van de maand Sivan; namelijk de zilveren voorwerpen, die Zedekia, de zoon van Josia, de koning van Juda, gemaakt had.",
+                    "html": "Wanneer hij de voorwerpen van het huis van de Heere ontvangen had, die uit de tempel weggevoerd waren; om die terug te brengen in het land Juda, op de tiende dag van de maand Sivan; namelijk de zilveren voorwerpen, die Zedekia, de zoon van Josia, de koning van Juda, gemaakt had.",
+                    "sv1888": "Wanneer hij de vaten van het huis des Heren ontvangen had, die uit de tempel weggevoerd waren; om die weder te brengen in het land Juda, op de tiende dag der Maand Sivan; namelijk de zilveren vaten, die Zedekia, de zoon van Josia, de koning van Juda, gemaakt had.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Nadat Nabuchodonosor, de koning te Babel, van Jeruzalem weggevoerd had, Jechonia en de oversten, en de gevangenen, en de machtigen, en het volk van het land, en het naar Babel gebracht had.",
+                    "html": "Nadat Nabuchodonosor, de koning te Babel, van Jeruzalem weggevoerd had, Jechonia en de oversten, en de gevangenen, en de machtigen, en het volk van het land, en het naar Babel gebracht had.",
+                    "sv1888": "Nadat Nabuchodonosor, de koning te Babel, van Jeruzalem weggevoerd had, Jechonia en de oversten, en de gevangenen, en de machtigen, en het volk van het land, en het naar Babel gebracht had.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "En zij zeiden: Zie, wij zenden u geld over; koop met dit geld brandoffer, en zondoffer, en wierook, en bereid voedseloffer, en offer op het altaar van de Heere onze God.",
+                    "html": "En zij zeiden: <span class=\"direct-speech\"><i>Zie, wij zenden u geld over; koop met dit geld brandoffer, en zondoffer, en wierook, en bereid voedseloffer, en offer op het altaar van de Heere onze God.</i></span>",
+                    "sv1888": "En zij zeiden: Ziet wij zenden u geld over; koopt met dit geld brandoffer, en zondoffer, en wierook, en bereidt spijsoffer, en offert op het altaar van de Here onze God.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "En bid voor het leven van Nabuchodonosor, de koning van Babel, en om het leven van Balthazar, zijn zoon; opdat hun dagen zijn mogen zoals de dagen van de hemel op de aarde.",
+                    "html": "<span class=\"direct-speech\"><i>En bid voor het leven van Nabuchodonosor, de koning van Babel, en om het leven van Balthazar, zijn zoon; opdat hun dagen zijn mogen zoals de dagen van de hemel op de aarde.</i></span>",
+                    "sv1888": "En bidt voor het leven van Nabuchodonosor, de koning van Babel, en om het leven van Balthazar, zijn zoon; opdat hun dagen zijn mogen gelijk de dagen des hemels op de aarde.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "Zo zal de Heere ons sterkte geven, en zal onze ogen verlichten, en wij zullen leven onder de schaduw van Nabuchodonosor, de koning te Babel, en onder de schaduw van Balthazar, zijn zoon, en zullen hen vele dagen dienen, en genade voor hen vinden.",
+                    "html": "<span class=\"direct-speech\"><i>Zo zal de Heere ons sterkte geven, en zal onze ogen verlichten, en wij zullen leven onder de schaduw van Nabuchodonosor, de koning te Babel, en onder de schaduw van Balthazar, zijn zoon, en zullen hen vele dagen dienen, en genade voor hen vinden.</i></span>",
+                    "sv1888": "Zo zal de Here ons sterkte geven, en zal onze ogen ver lichten, en wij zullen leven onder de schaduw van Nabuchodo nosor, de koning te Babel, en onder de schaduw van Balthazar, zijn zoon, en zullen hen vele dagen dienen, en genade voor hen vinden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "Bid ook voor ons, tot de Heere onze God, want wij hebben tegen de Heere onze God gezondigd, en de toorn van de Heere en Zijn gramschap is van ons niet afgewend tot op deze dag.",
+                    "html": "<span class=\"direct-speech\"><i>Bid ook voor ons, tot de Heere onze God, want wij hebben tegen de Heere onze God gezondigd, en de toorn van de Heere en Zijn gramschap is van ons niet afgewend tot op deze dag.</i></span>",
+                    "sv1888": "Bidt ook voor ons, tot de Here onze God, want wij hebben tegen de Here onze God gezondigd, en des Heren toorn en zijn gramschap is van ons niet afgewend tot op deze dag.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "En u zult dit boek lezen, dat wij tot u gezonden hebben, om in het huis van de Heere openlijk voor te lezen, op de feestdag en op het juiste tijdstip.",
+                    "html": "<span class=\"direct-speech\"><i>En u zult dit boek lezen, dat wij tot u gezonden hebben, om in het huis van de Heere openlijk voor te lezen, op de feestdag en op het juiste tijdstip.</i></span>",
+                    "sv1888": "En gij zult dit boek lezen, hetwelk wij tot u gezonden hebben, om in het huis des Heren openlijk voor te lezen, op, de feestdag en op de dagen des bekwamen tijds.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "En spreek zo: Bij de Heere onze God is gerechtigheid, maar bij ons is schaamte van het aangezicht, zoals het op deze dag gaat de mannen van Juda, en de inwoners van Jeruzalem:",
+                    "html": "<span class=\"direct-speech\"><i>En spreek zo: <span class=\"direct-speech\"><i>Bij de Heere onze God is gerechtigheid, maar bij ons is schaamte van het aangezicht, zoals het op deze dag gaat de mannen van Juda, en de inwoners van Jeruzalem:</i></span></i></span>",
+                    "sv1888": "En spreekt aldus: Bij de Here onze God is gerechtigheid, maar bij ons is schaamte des aangezichts, gelijk het te dezen dage gaat de mannen van Juda, en de inwoners van Jeruzalem:",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 16,
+                    "text": "En onze koningen, en onze oversten, en onze priesters, en onze profeten, en onze vaders;",
+                    "html": "<span class=\"direct-speech\"><i>En onze koningen, en onze oversten, en onze priesters, en onze profeten, en onze vaders;</i></span>",
+                    "sv1888": "En onze koningen, en onze oversten, en onze priesters, en onze profeten, en onze vaders;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 17,
+                    "text": "Vanwege de zonden, die wij voor de Heere begaan hebben;",
+                    "html": "<span class=\"direct-speech\"><i>Vanwege de zonden, die wij voor de Heere begaan hebben;</i></span>",
+                    "sv1888": "Om der zonden wil, die wij voor de Here begaan hebben;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 18,
+                    "text": "En wij zijn Hem ongehoorzaam geweest, en hebben de stem van de Heere onze God niet gehoord, om te wandelen naar de bevelen van de Heere, die Hij voor ons aangezicht gegeven had.",
+                    "html": "<span class=\"direct-speech\"><i>En wij zijn Hem ongehoorzaam geweest, en hebben de stem van de Heere onze God niet gehoord, om te wandelen naar de bevelen van de Heere, die Hij voor ons aangezicht gegeven had.</i></span>",
+                    "sv1888": "En wij zijn hem ongehoorzaam geweest, en hebben de stem des Heren onzes Gods niet gehoord, om te wandelen naar de bevelen des Heren, die hij voor ons aangezicht gegeven had.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 19,
+                    "text": "Van de dag af, op welke de Heere onze vaders uit Egypteland geleid heeft, tot op deze dag toe, zijn wij ongehoorzaam geweest tegen de Heere onze God, en zijn snel geweest om Zijn stem niet te horen.",
+                    "html": "<span class=\"direct-speech\"><i>Van de dag af, op welke de Heere onze vaders uit Egypteland geleid heeft, tot op deze dag toe, zijn wij ongehoorzaam geweest tegen de Heere onze God, en zijn snel geweest om Zijn stem niet te horen.</i></span>",
+                    "sv1888": "Van de dag af, op welke de Here onze vaderen uit Egypte land geleid heeft, tot op deze dag toe, zijn wij ongehoorzaam geweest tegen de Here onze God, en zijn snel geweest om zijn stem niet te horen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 20,
+                    "text": "En aan ons zijn gekleefd de ellenden, en de vervloeking, die de Heere bestemd had door Mozes, Zijn knecht, op de dag, waarop Hij onze vaders uitgeleid heeft uit het land van Egypte, om ons te geven een land dat vloeide van melk en honing, zoals het op deze dag is.",
+                    "html": "<span class=\"direct-speech\"><i>En aan ons zijn gekleefd de ellenden, en de vervloeking, die de Heere bestemd had door Mozes, Zijn knecht, op de dag, waarop Hij onze vaders uitgeleid heeft uit het land van Egypte, om ons te geven een land dat vloeide van melk en honing, zoals het op deze dag is.</i></span>",
+                    "sv1888": "En aan ons zijn gekleefd de ellenden, en de vervloeking, welke de Here verordineerd had door Mozes, zijn knecht, op de dag, waarop hij onze vaderen uitgeleid heeft uit het land van Egypte, om ons te geven een land dat vloeide van melk en honig, gelijk het op deze dag is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 21,
+                    "text": "En wij hebben de stem van de Heere onze God niet gehoord, naar al de woorden van de profeten, die Hij tot ons heeft gezonden.",
+                    "html": "<span class=\"direct-speech\"><i>En wij hebben de stem van de Heere onze God niet gehoord, naar al de woorden van de profeten, die Hij tot ons heeft gezonden.</i></span>",
+                    "sv1888": "En wij hebben de stem des Heren onzes Gods niet gehoord, naar al de woorden der profeten, die hij tot ons heeft gezonden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 22,
+                    "text": "Maar een ieder van ons is voortgegaan, in de gedachten van zijn boos hart, om aan andere goden te offeren, en kwaad te doen voor de ogen van de Heere onze God.",
+                    "html": "<span class=\"direct-speech\"><i>Maar een ieder van ons is voortgegaan, in de gedachten van zijn boos hart, om aan andere goden te offeren, en kwaad te doen voor de ogen van de Heere onze God.</i></span>",
+                    "sv1888": "Maar een ieder van ons is voortgegaan, in de gedachten van zijn boos hart, om andere goden te offeren, en kwaad te doen voor de ogen des Heren onzes Gods.",
+                    "notes": [],
+                    "references": []
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "summary": "1 De Joden in Babylonië belijden dat zij om hun zonden weggevoerd zijn, 11 en bidden om genade, 31 steunend op de beloften van God en op Zijn verbond met de voorvaderen opgericht.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het oordeel volgens de wet van Mozes voltrokken"
+                },
+                {
+                    "verse": 11,
+                    "title": "Gebed om ontferming en herstel"
+                },
+                {
+                    "verse": 27,
+                    "title": "Belofte van terugkeer en een eeuwig verbond"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "EN de Heere heeft Zijn Woord bevestigd, dat Hij over ons gesproken had, en over onze rechters, die Israël gericht hebben, en over onze koningen, en over onze oversten, en over de mannen van Israël en Juda.",
+                    "html": "<span class=\"direct-speech\"><i>EN de Heere heeft Zijn Woord bevestigd, dat Hij over ons gesproken had, en over onze rechters, die Israël gericht hebben, en over onze koningen, en over onze oversten, en over de mannen van Israël en Juda.</i></span>",
+                    "sv1888": "EN de Here heeft zijn woord bevestigd, dat hij over ons gesproken had, en over onze rechters, die Israël gericht hebben, en over onze koningen, en over onze oversten, en over de mannen van Israël en Juda.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Dat Hij over ons grote ellende liet komen, zoals Hij niet heeft gedaan onder de hele hemel, zoals Hij gedaan heeft te Jeruzalem, naar dat geschreven is in de wet van Mozes;",
+                    "html": "<span class=\"direct-speech\"><i>Dat Hij over ons grote ellende liet komen, zoals Hij niet heeft gedaan onder de hele hemel, zoals Hij gedaan heeft te Jeruzalem, naar dat geschreven is in de wet van Mozes;</i></span>",
+                    "sv1888": "Dat hij over ons grote ellende liet komen, hoedanige hij niet heeft gedaan onder de ganse hemel, gelijk hij gedaan heeft te Jeruzalem, naar dat geschreven is in de wet van Mozes;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "Zodat wij eten zouden, de één het vlees van zijn zoon, en de ander het vlees van zijn dochter.",
+                    "html": "<span class=\"direct-speech\"><i>Zodat wij eten zouden, de één het vlees van zijn zoon, en de ander het vlees van zijn dochter.</i></span>",
+                    "sv1888": "Zodat wij eten zouden, de een het vlees van zijn zoon, en de ander het vlees van zijn dochter.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij heeft hen overgegeven om knechten te zijn in al de koninkrijken, die rondom ons liggen; tot een versmaadheid en verwoesting onder alle volken die rondom ons zijn, waaronder de Heere hen verstrooid heeft.",
+                    "html": "<span class=\"direct-speech\"><i>Hij heeft hen overgegeven om knechten te zijn in al de koninkrijken, die rondom ons liggen; tot een versmaadheid en verwoesting onder alle volken die rondom ons zijn, waaronder de Heere hen verstrooid heeft.</i></span>",
+                    "sv1888": "Hij heeft hen overgegeven om knechten te zijn in al de koninkrijken, die rondom ons liggen; tot een versmaadheid en verwoesting onder alle volken die rondom ons zijn, waaronder hen de Here verstrooid heeft.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Zij zijn ten onder gekomen, en niet boven; omdat wij ons verzondigd hebben aan de Heere onze God, zodat wij Zijn stem niet hebben gehoord.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zijn ten onder gekomen, en niet boven; omdat wij ons verzondigd hebben aan de Heere onze God, zodat wij Zijn stem niet hebben gehoord.</i></span>",
+                    "sv1888": "Zij zijn ten onder gekomen, en niet boven; omdat wij ons verzondigd hebben aan de Here onze God, zodat wij zijn stem niet hebben gehoord.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "Bij de Heere onze God is de rechtvaardigheid, maar bij ons en onze vaders de schaamte van de aangezichten, zoals deze dag zelf uitwijst.",
+                    "html": "<span class=\"direct-speech\"><i>Bij de Heere onze God is de rechtvaardigheid, maar bij ons en onze vaders de schaamte van de aangezichten, zoals deze dag zelf uitwijst.</i></span>",
+                    "sv1888": "Bij de Here onze God is de rechtvaardigheid, maar bij ons en onze vaderen de schaamte der aangezichten, gelijk deze, dag zelf uitwijst.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "Al wat de Heere over ons gesproken heeft, dat kwaad is over ons gekomen.",
+                    "html": "<span class=\"direct-speech\"><i>Al wat de Heere over ons gesproken heeft, dat kwaad is over ons gekomen.</i></span>",
+                    "sv1888": "Al wat de Here over ons gesproken heeft, dat kwaad is over ons gekomen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "En wij hebben het aangezicht van de Heere niet gesmeekt, dat zich een ieder zou afgekeerd hebben van de gedachten van zijn boze hart.",
+                    "html": "<span class=\"direct-speech\"><i>En wij hebben het aangezicht van de Heere niet gesmeekt, dat zich een ieder zou afgekeerd hebben van de gedachten van zijn boze hart.</i></span>",
+                    "sv1888": "En wij hebben het aanschijn des Heren niet gesmeekt, dat zich een ieder zou afgekeerd hebben van de gedachten zijns bozen harten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "En de Heere is wakker geweest in de straffen, en de Heere heeft die over ons gebracht, want de Heere is rechtvaardig in al Zijn werken, die Hij ons heeft geboden.",
+                    "html": "<span class=\"direct-speech\"><i>En de Heere is wakker geweest in de straffen, en de Heere heeft die over ons gebracht, want de Heere is rechtvaardig in al Zijn werken, die Hij ons heeft geboden.</i></span>",
+                    "sv1888": "En de Here is wakker geweest in de straffen, en de Here heeft die over ons gebracht, want de Here is rechtvaardig in al zijn werken, die hij ons heeft geboden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "Maar wij hoorden Zijn stem niet, om te wandelen in de bevelen van de Heere, die Hij gegeven had voor ons aangezicht.",
+                    "html": "<span class=\"direct-speech\"><i>Maar wij hoorden Zijn stem niet, om te wandelen in de bevelen van de Heere, die Hij gegeven had voor ons aangezicht.</i></span>",
+                    "sv1888": "Maar wij hoorden zijn stem niet, om te wandelen in de bevelen des Heren, die hij gegeven had voor ons aangezicht.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "En nu Heere, U God van Israël, die Uw volk uit Egypteland geleid hebt met sterke hand, en met tekenen, en met wonderen, en met grote kracht, en met hoge arm, en hebt U een naam gemaakt, zoals deze dag uitwijst.",
+                    "html": "<span class=\"direct-speech\"><i>En nu Heere, U God van Israël, die Uw volk uit Egypteland geleid hebt met sterke hand, en met tekenen, en met wonderen, en met grote kracht, en met hoge arm, en hebt U een naam gemaakt, zoals deze dag uitwijst.</i></span>",
+                    "sv1888": "En nu Here, gij God van Israël, die uw volk uit Egypteland geleid hebt met sterke hand, en met tekenen, en met wonderen, en met grote kracht, en met hoge arm, en hebt u een naam gemaakt, gelijk deze dag uitwijst.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "Wij hebben gezondigd, wij zijn goddeloos geweest, wij hebben onrecht gedaan, Heere onze God, tegen al Uw voorschriften.",
+                    "html": "<span class=\"direct-speech\"><i>Wij hebben gezondigd, wij zijn goddeloos geweest, wij hebben onrecht gedaan, Heere onze God, tegen al Uw voorschriften.</i></span>",
+                    "sv1888": "Wij hebben gezondigd, wij zijn goddeloos geweest, wij heb ben onrecht gedaan, Here onze God, tegen al uw inzettingen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "Laat Uw toorn van ons keren, want wij zijn weinigen overgebleven onder de heidenen, waarheen U ons verstrooid hebt.",
+                    "html": "<span class=\"direct-speech\"><i>Laat Uw toorn van ons keren, want wij zijn weinigen overgebleven onder de heidenen, waarheen U ons verstrooid hebt.</i></span>",
+                    "sv1888": "Laat uw toorn van ons keren, want wij zijn weinigen over gebleven onder de heidenen, waarheen gij ons verstrooid hebt.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "Verhoor, Heere, ons gebed en onze smeking, en trek ons hieruit om Uwentwil, en geef ons genade voor het aangezicht van degenen, die ons weggevoerd hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Verhoor, Heere, ons gebed en onze smeking, en trek ons hieruit om Uwentwil, en geef ons genade voor het aangezicht van degenen, die ons weggevoerd hebben.</i></span>",
+                    "sv1888": "Verhoor, Here, ons gebed en onze smeking, en trek ons hieruit om uwentwil, en geef ons genade voor het aanschijn dergenen, die ons weggevoerd hebben.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "Opdat de hele aardbodem weet, dat U de Heere onze God bent, en dat Israël en zijn geslacht naar Uw naam genoemd wordt.",
+                    "html": "<span class=\"direct-speech\"><i>Opdat de hele aardbodem weet, dat U de Heere onze God bent, en dat Israël en zijn geslacht naar Uw naam genoemd wordt.</i></span>",
+                    "sv1888": "Opdat de ganse aardbodem wete, dat gij de Here onze God zijt, en dat Israël en zijn geslacht naar uw naam genoemd wordt.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 16,
+                    "text": "Heere zie neer uit Uw heilig huis, en gedenk aan ons, en neig, Heere, Uw oor, en hoor.",
+                    "html": "<span class=\"direct-speech\"><i>Heere zie neer uit Uw heilig huis, en gedenk aan ons, en neig, Heere, Uw oor, en hoor.</i></span>",
+                    "sv1888": "Here zie neder uit uw heilig huis, en gedenk aan ons, en neig, Here, uw oor, en hoor.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 17,
+                    "text": "Doe Uw ogen open Heere, en zie, want de doden in het graf, van wie de geest van hun ingewanden weggenomen is, zullen de Heere de prijs van de heerlijkheid en rechtvaardigheid niet geven.",
+                    "html": "<span class=\"direct-speech\"><i>Doe Uw ogen open Heere, en zie, want de doden in het graf, van wie de geest van hun ingewanden weggenomen is, zullen de Heere de prijs van de heerlijkheid en rechtvaardigheid niet geven.</i></span>",
+                    "sv1888": "Doe uw ogen open Here, en zie, want de doden in het graf, welker geest van hun ingewanden weggenomen is, zullen de Here de prijs der heerlijkheid en rechtvaardigheid niet geven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 18,
+                    "text": "Maar de ziel, die enorm bedroefd is, de geest die gebogen en zwak daarheen gaat, de ogen die bezwijken, en de ziel die hongerig is, zullen U, Heere, de prijs van de heerlijkheid en van de gerechtigheid geven.",
+                    "html": "<span class=\"direct-speech\"><i>Maar de ziel, die enorm bedroefd is, de geest die gebogen en zwak daarheen gaat, de ogen die bezwijken, en de ziel die hongerig is, zullen U, Heere, de prijs van de heerlijkheid en van de gerechtigheid geven.</i></span>",
+                    "sv1888": "Maar de ziel, die grotelijks bedroefd is, de geest die gebogen en zwak daarheen gaat, de ogen die bezwijken, en de ziel die hongerig is, zullen u, Here, de prijs der heerlijkheid en der gerechtigheid geven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 19,
+                    "text": "Want wij storten ons erbarmelijk gebed, o Heere onze God, niet uit voor Uw aangezicht, vanwege de rechtvaardigheid van onze vaders en van onze koningen.",
+                    "html": "<span class=\"direct-speech\"><i>Want wij storten ons erbarmelijk gebed, o Heere onze God, niet uit voor Uw aangezicht, vanwege de rechtvaardigheid van onze vaders en van onze koningen.</i></span>",
+                    "sv1888": "Want wij storten ons erbarmelijk gebed, o Here onze God, niet uit voor uw aangezicht, vanwege de rechtvaardigheid onzer vaderen en onzer koningen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 20,
+                    "text": "Want U hebt Uw toorn en gramschap over ons gebracht, zoals U gesproken hebt door de dienst van Uw knechten, de profeten en gezegd:",
+                    "html": "<span class=\"direct-speech\"><i>Want U hebt Uw toorn en gramschap over ons gebracht, zoals U gesproken hebt door de dienst van Uw knechten, de profeten en gezegd:</i></span>",
+                    "sv1888": "Want gij hebt uw toorn en gramschap over ons gebracht, gelijk als gij gesproken hebt door de dienst uwer knechten, de profeten zeggende:",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 21,
+                    "text": "Zo spreekt de Heere: Neig uw schouder om de koning van Babylonië te dienen, zo zult u blijven zitten in het land dat Ik uw vaders gegeven heb.",
+                    "html": "<span class=\"direct-speech\"><i>Zo spreekt de Heere: <span class=\"god-speaks\"><i>Neig uw schouder om de koning van Babylonië te dienen, zo zult u blijven zitten in het land dat Ik uw vaders gegeven heb.</i></span></i></span>",
+                    "sv1888": "Alzo spreekt de Here: Neigt uw schouder om de koning van Babylonië te dienen, zo zult gij blijven zitten in het land dat ik uw vaderen gegeven heb.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 22,
+                    "text": "En als u de stem van de Heere niet zult horen, om de koning van Babylonië te dienen,",
+                    "html": "<span class=\"god-speaks\"><i>En als u de stem van de Heere niet zult horen, om de koning van Babylonië te dienen,</i></span>",
+                    "sv1888": "En indien gij de stem des Heren niet zult horen, om de koning van Babylonië te dienen,",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 23,
+                    "text": "Zo zal Ik maken, dat uit de steden van Juda en buiten Jeruzalem de stem van de vreugde ophoudt, en de stem van de blijdschap, de stem van de bruidegom, en de stem van de bruid, en het hele land zal woest worden van inwoners.",
+                    "html": "<span class=\"god-speaks\"><i>Zo zal Ik maken, dat uit de steden van Juda en buiten Jeruzalem de stem van de vreugde ophoudt, en de stem van de blijdschap, de stem van de bruidegom, en de stem van de bruid, en het hele land zal woest worden van inwoners.</i></span>",
+                    "sv1888": "Zo zal ik maken, dat uit de steden van Juda en buiten Jeruzalem ophoude de stem der vreugde, en de stem der blijdschap, de stem van de bruidegom, en de stem der bruid, en het gehele land zal woest worden van inwoners.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 24,
+                    "text": "Maar wij hebben Uw stem niet gehoord, om de koning van Babylonië te dienen; daarom hebt U Uw woorden bevestigd, die U gesproken had door de dienst van Uw knechten, de profeten, dat de gebeenten van onze koningen, en de gebeenten van onze vaders zouden gebracht worden uit hun plaats.",
+                    "html": "<span class=\"direct-speech\"><i>Maar wij hebben Uw stem niet gehoord, om de koning van Babylonië te dienen; daarom hebt U Uw woorden bevestigd, die U gesproken had door de dienst van Uw knechten, de profeten, dat de gebeenten van onze koningen, en de gebeenten van onze vaders zouden gebracht worden uit hun plaats.</i></span>",
+                    "sv1888": "Doch wij hebben uw stem niet gehoord, om de koning van Babylonië te dienen; daarom hebt gij uw woorden bevestigd, die gij gesproken hadt door de dienst uwer knechten, de profeten, dat de gebeenten onzer koningen, en de gebeenten onzer vaderen zouden gebracht worden uit hun plaats.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 25,
+                    "text": "Zie, zij zijn uitgeworpen voor de hitte van de dag en voor de koude van de nacht, en zij zijn gestorven in zware moeiten, door honger en door zwaard, en door wegvoering.",
+                    "html": "<span class=\"direct-speech\"><i>Zie, zij zijn uitgeworpen voor de hitte van de dag en voor de koude van de nacht, en zij zijn gestorven in zware moeiten, door honger en door zwaard, en door wegvoering.</i></span>",
+                    "sv1888": "Ziet, zij zijn uitgeworpen voor de hitte des daags en voor de koude des nachts, en zij zijn gestorven in zware moeiten, door honger en door zwaard, en door wegvoering.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 26,
+                    "text": "U hebt het huis, waarin Uw naam was aangeroepen, gemaakt zoals het op deze dag is, vanwege de boosheid van het huis van Israël, en van het huis van Juda.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt het huis, waarin Uw naam was aangeroepen, gemaakt zoals het op deze dag is, vanwege de boosheid van het huis van Israël, en van het huis van Juda.</i></span>",
+                    "sv1888": "Gij hebt het huis, waarin uw naam was aangeroepen, gemaakt gelijk het te dezen dage is, vanwege de boosheid van het huis Israëls, en van het huis van Juda.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 27,
+                    "text": "U hebt met ons gedaan, Heere onze God, naar al Uw eerlijkheid, en naar al Uw grote barmhartigheid.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt met ons gedaan, Heere onze God, naar al Uw eerlijkheid, en naar al Uw grote barmhartigheid.</i></span>",
+                    "sv1888": "Gij hebt met ons gedaan, Here onze God, naar al uw billijkheid, en naar al uw grote barmhartigheid.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 28,
+                    "text": "Zoals U gesproken hebt door de dienst van Uw knecht Mozes, in die dag als U hem bevolen hebt Uw wet te schrijven voor de Israëlieten, en gezegd:",
+                    "html": "<span class=\"direct-speech\"><i>Zoals U gesproken hebt door de dienst van Uw knecht Mozes, in die dag als U hem bevolen hebt Uw wet te schrijven voor de Israëlieten, en gezegd:</i></span>",
+                    "sv1888": "Gelijkerwijs gij gesproken hebt door de dienst van uw knecht Mozes, in die dag als gij hem bevolen hebt uw wet te schrijven voor de kinderen Israëls, zeggende:",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 29,
+                    "text": "Als u Mijn stem niet zult horen, zo zal werkelijk deze hoop, die groot en veel is, veranderen in weinigen onder de heidenen, waarheen Ik hen verstrooien zal.",
+                    "html": "<span class=\"god-speaks\"><i>Als u Mijn stem niet zult horen, zo zal werkelijk deze hoop, die groot en veel is, veranderen in weinigen onder de heidenen, waarheen Ik hen verstrooien zal.</i></span>",
+                    "sv1888": "Indien gij mijn stem niet zult horen, zo zal waarlijk deze hoop, die groot en veel is, veranderen in weinigen onder de heidenen, waarheen ik hen verstrooien zal.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 30,
+                    "text": "Want Ik weet dat zij Mij niet zullen horen, omdat het een hardnekkig volk is.",
+                    "html": "<span class=\"god-speaks\"><i>Want Ik weet dat zij Mij niet zullen horen, omdat het een hardnekkig volk is.</i></span>",
+                    "sv1888": "Want ik weet dat zij mij niet zullen horen, dewijl het een hardnekkig volk is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 31,
+                    "text": "Maar zij zullen tot zichzelf inkeren in het land van hun wegvoering, en zij zullen erkennen, dat Ik de Heere hun God ben, en Ik zal hun een hart geven, en oren die horen.",
+                    "html": "<span class=\"god-speaks\"><i>Maar zij zullen tot zichzelf inkeren in het land van hun wegvoering, en zij zullen erkennen, dat Ik de Heere hun God ben, en Ik zal hun een hart geven, en oren die horen.</i></span>",
+                    "sv1888": "Maar zij zullen tot zichzelf inkeren in het land hunner weg voering, en zij zullen erkennen, dat ik de Here hun God ben, en ik zal hun een hart geven, en oren die horen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 32,
+                    "text": "Zij zullen Mij prijzen in het land van hun wegvoering, en zullen aan Mijn naam denken.",
+                    "html": "<span class=\"god-speaks\"><i>Zij zullen Mij prijzen in het land van hun wegvoering, en zullen aan Mijn naam denken.</i></span>",
+                    "sv1888": "Zij zullen mij prijzen in het land hunner wegvoering, en zullen mijns naams gedenken.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 33,
+                    "text": "En zij zullen zich bekeren van hun hardnekkigheid, en van hun boze werken, want zij zullen gedenken aan de weg van hun vaders, die gezondigd hebben voor de Heere.",
+                    "html": "<span class=\"god-speaks\"><i>En zij zullen zich bekeren van hun hardnekkigheid, en van hun boze werken, want zij zullen gedenken aan de weg van hun vaders, die gezondigd hebben voor de Heere.</i></span>",
+                    "sv1888": "En zij zullen zich bekeren van hun hardnekkigheid, en van hun boze werken, want zij zullen gedenken aan de weg hunner vaderen, die gezondigd hebben voor de Here.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 34,
+                    "text": "En Ik zal hen doen terugkeren in het land dat Ik hun vaders Abraham, en Izaäk, en Jakob gezworen heb, en zij zullen daarover heersen, en Ik zal hen vermenigvuldigen, en zij zullen niet verminderen.",
+                    "html": "<span class=\"god-speaks\"><i>En Ik zal hen doen terugkeren in het land dat Ik hun vaders Abraham, en Izaäk, en Jakob gezworen heb, en zij zullen daarover heersen, en Ik zal hen vermenigvuldigen, en zij zullen niet verminderen.</i></span>",
+                    "sv1888": "En ik zal hen doen wederkeren in het land dat ik hun vaderen Abraham, en Izaäk, en Jakob gezworen heb, en zij zullen daarover heersen, en ik zal hen vermenigvuldigen, en zij zullen niet verminderen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 35,
+                    "text": "En Ik zal hun een eeuwig verbond bevestigen, namelijk dat Ik hun zal zijn tot een God, en zij zullen Mij zijn tot een volk; en Ik zal Mijn volk Israël niet meer verdrijven uit het land, dat Ik hun gegeven heb.",
+                    "html": "<span class=\"god-speaks\"><i>En Ik zal hun een eeuwig verbond bevestigen, namelijk dat Ik hun zal zijn tot een God, en zij zullen Mij zijn tot een volk; en Ik zal Mijn volk Israël niet meer verdrijven uit het land, dat Ik hun gegeven heb.</i></span>",
+                    "sv1888": "En ik zal hun een eeuwig verbond bevestigen, namelijk dat ik hun zal zijn tot een God, en zij zullen mij zijn tot een volk; en ik zal mijn volk Israël niet meer verdrijven uit het land, dat ik hun gegeven heb.",
+                    "notes": [],
+                    "references": []
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "summary": "1 Vervolg van het gebed en van de belijdenis van de Joden, vervat in het boek dat door Baruch geschreven en naar Jeruzalem gezonden is. 14 Dat de wijsheid niet te vinden is bij de heidenen, 24 maar dat God haar geopenbaard heeft aan de Israëlieten.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Smeekgebed van de ballingen"
+                },
+                {
+                    "verse": 9,
+                    "title": "Israël heeft de bron van wijsheid verlaten"
+                },
+                {
+                    "verse": 24,
+                    "title": "God alleen kent de weg der wijsheid"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "ALMACHTIGE Heere, U God van Israël, een ziel die in benauwdheid is, en een angstige geest roept tot U.",
+                    "html": "<span class=\"direct-speech\"><i>ALMACHTIGE Heere, U God van Israël, een ziel die in benauwdheid is, en een angstige geest roept tot U.</i></span>",
+                    "sv1888": "ALMACHTIGE Here, gij God van Israël, een ziel die in benauwdheid is, en een beangste geest roept tot u.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Hoor Heere, en wees genadig, want wij hebben voor U gezondigd.",
+                    "html": "<span class=\"direct-speech\"><i>Hoor Heere, en wees genadig, want wij hebben voor U gezondigd.</i></span>",
+                    "sv1888": "Hoor Here, en wees genadig, want wij hebben voor u gezondigd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "Want U bent gezeten in alle eeuwen, en wij vergaan in alle eeuwen.",
+                    "html": "<span class=\"direct-speech\"><i>Want U bent gezeten in alle eeuwen, en wij vergaan in alle eeuwen.</i></span>",
+                    "sv1888": "Want gij zijt gezeten in alle eeuwen, en wij vergaan in alle eeuwen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Almachtige Heere, U God van Israël, hoor toch het gebed van de gestorvenen van Israël, en van de kinderen die voor U gezondigd hebben, die de stem van de Heere hun God niet gehoord hebben, daarom hebben ons ook deze ellenden aangekleefd.",
+                    "html": "<span class=\"direct-speech\"><i>Almachtige Heere, U God van Israël, hoor toch het gebed van de gestorvenen van Israël, en van de kinderen die voor U gezondigd hebben, die de stem van de Heere hun God niet gehoord hebben, daarom hebben ons ook deze ellenden aangekleefd.</i></span>",
+                    "sv1888": "Almachtige Here, gij God van Israël, hoor toch het gebed der gestorvenen van Israël, en der kinderen die voor u gezondigd hebben, die de stem van de Here hun God niet gehoord hebben, daarom hebben ons ook deze ellenden aangekleefd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Gedenk niet de ongerechtigheden van onze vaders, maar gedenk aan Uw hand en aan Uw naam in deze tijd.",
+                    "html": "<span class=\"direct-speech\"><i>Gedenk niet de ongerechtigheden van onze vaders, maar gedenk aan Uw hand en aan Uw naam in deze tijd.</i></span>",
+                    "sv1888": "Gedenk niet de ongerechtigheden onzer vaderen, maar gedenk aan uw hand en aan uw naam te dezer tijd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "Want U bent de Heere onze God, en wij zullen U loven, Heere.",
+                    "html": "<span class=\"direct-speech\"><i>Want U bent de Heere onze God, en wij zullen U loven, Heere.</i></span>",
+                    "sv1888": "Want gij zijt de Here onze God, en wij zullen u loven, Here.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "Want daarom hebt U Uw vrees gegeven in onze harten, opdat wij Uw naam zouden aanroepen, en wij zullen U loven in onze vreemdelingschap, en wij hebben ter harte genomen al de ongerechtigheden van onze vaders, die tegen U gezondigd hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Want daarom hebt U Uw vrees gegeven in onze harten, opdat wij Uw naam zouden aanroepen, en wij zullen U loven in onze vreemdelingschap, en wij hebben ter harte genomen al de ongerechtigheden van onze vaders, die tegen U gezondigd hebben.</i></span>",
+                    "sv1888": "Want daarom hebt gij uw vreze gegeven in onze harten, op dat wij uw naam zouden aanroepen, en wij zullen u loven in onze vreemdelingschap, en wij hebben ter harte genomen al de ongerechtigheden onzer vaderen, die tegen u gezondigd hebben.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "Zie, wij zijn vandaag in onze vreemdelingschap waarheen U ons verstrooid hebt, tot een smaad en tot een vloek, en tot een schuldvordering naar al de ongerechtigheden van onze vaders, die van de Heere onze God afgeweken zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Zie, wij zijn vandaag in onze vreemdelingschap waarheen U ons verstrooid hebt, tot een smaad en tot een vloek, en tot een schuldvordering naar al de ongerechtigheden van onze vaders, die van de Heere onze God afgeweken zijn.</i></span>",
+                    "sv1888": "Zie, wij zijn heden in onze vreemdelingschap waarheen gij ons verstrooid hebt, tot een smaad en tot een vloek, en tot een schuldvordering naar al de ongerechtigheden onzer vaderen, die van de Here onze God afgeweken zijn.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Hoor Israël, de geboden van het leven, laat ze ter ore ingaan, opdat u wijsheid mag weten.",
+                    "html": "Hoor Israël, de geboden van het leven, laat ze ter ore ingaan, opdat u wijsheid mag weten.",
+                    "sv1888": "Hoor Israël, de geboden des levens, laat ze ter ore ingaan, opdat gij wijsheid moogt weten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "Wat is er Israël, dat u in het land van de vijanden bent?",
+                    "html": "Wat is er Israël, dat u in het land van de vijanden bent?",
+                    "sv1888": "Wat is er Israël, dat gij in het land der vijanden zijt?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "U bent verouderd geworden in een vreemd land, u bent verontreinigd geworden onder de doden, u bent gerekend met degenen, die in het graf zijn.",
+                    "html": "U bent verouderd geworden in een vreemd land, u bent verontreinigd geworden onder de doden, u bent gerekend met degenen, die in het graf zijn.",
+                    "sv1888": "Gij zijt verouderd geworden in een vreemd land, gij zijt verontreinigd geworden onder de doden, gij zijt gerekend met degenen, die in het graf zijn.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "U hebt de fontein van de wijsheid verlaten.",
+                    "html": "U hebt de fontein van de wijsheid verlaten.",
+                    "sv1888": "Gij hebt de fontein der wijsheid verlaten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "Als u op de weg van God had gewandeld, u zou eeuwig met vrede gewoond hebben.",
+                    "html": "Als u op de weg van God had gewandeld, u zou eeuwig met vrede gewoond hebben.",
+                    "sv1888": "Indien gij op de weg van God hadt gewandeld, gij zoudt eeuwig met vrede gewoond hebben.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "Leer waar wijsheid is, waar sterkte is, waar vernuft is, opdat u meteen mag weten waar een lang leven en een zalig leven is, waar het licht van de ogen is, en vrede.",
+                    "html": "Leer waar wijsheid is, waar sterkte is, waar vernuft is, opdat u meteen mag weten waar een lang leven en een zalig leven is, waar het licht van de ogen is, en vrede.",
+                    "sv1888": "Leer waar wijsheid is, waar sterkte is, waar vernuft is, op dat gij meteen moogt weten waar een lang leven en een zalig leven is, waar het licht der ogen is, en vrede.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "Wie heeft haar plaats gevonden, en wie is in haar schatkamers ingegaan?",
+                    "html": "Wie heeft haar plaats gevonden, en wie is in haar schatkamers ingegaan?",
+                    "sv1888": "Wie heeft haar plaats gevonden, en wie is in haar schat kamers ingegaan?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 16,
+                    "text": "Waar zijn de oversten van de heidenen, en die heersen over de wilde dieren, die op aarde zijn?",
+                    "html": "Waar zijn de oversten van de heidenen, en die heersen over de wilde dieren, die op aarde zijn?",
+                    "sv1888": "Waar zijn de oversten der heidenen, en die heersen over de wilde gedierten, die op aarde zijn?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 17,
+                    "text": "Die spotten met de vogels van de hemel, en het zilver tot een schat verzamelen, en het goud, waar de mensen op betrouwen, en hun bezitting is geen einde.",
+                    "html": "Die spotten met de vogels van de hemel, en het zilver tot een schat verzamelen, en het goud, waar de mensen op betrouwen, en hun bezitting is geen einde.",
+                    "sv1888": "Die spotten met de vogelen des hemels, en het zilver tot een schat vergaderen, en het goud, waar de mensen op betrouwen, en hun bezitting is geen einde.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 18,
+                    "text": "Want die het zilver bewerken, en daarvoor zorgvuldig zijn, waarvan geen uitvinding van hun werken is,",
+                    "html": "Want die het zilver bewerken, en daarvoor zorgvuldig zijn, waarvan geen uitvinding van hun werken is,",
+                    "sv1888": "Want die het zilver bewerken, en daarvoor zorgvuldig zijn, welker geen uitvinding hunner werken is,",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 19,
+                    "text": "Die zijn verdwenen en in het graf neergedaald, en anderen zijn in hun plaats opgestaan.",
+                    "html": "Die zijn verdwenen en in het graf neergedaald, en anderen zijn in hun plaats opgestaan.",
+                    "sv1888": "Die zijn verdwenen en in het graf nedergedaald, en anderen zijn in hun plaats opgestaan.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 20,
+                    "text": "De nakomelingen hebben het licht gezien, en hebben op de aarde gewoond, maar de weg van de wetenschap hebben zij niet gekend.",
+                    "html": "De nakomelingen hebben het licht gezien, en hebben op de aarde gewoond, maar de weg van de wetenschap hebben zij niet gekend.",
+                    "sv1888": "De nakomelingen hebben het licht gezien, en hebben op de aarde gewoond, maar de weg der wetenschap hebben zij niet gekend.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 21,
+                    "text": "En hebben haar paden niet verstaan, en hebben die niet aangenomen; hun kinderen zijn ver van haar weggebleven.",
+                    "html": "En hebben haar paden niet verstaan, en hebben die niet aangenomen; hun kinderen zijn ver van haar weggebleven.",
+                    "sv1888": "En hebben haar paden niet verstaan, en hebben die niet aangenomen; hun kinderen zijn ver van haar weggebleven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 22,
+                    "text": "Zij is in Kanaän niet gehoord, noch in Theman gezien geworden.",
+                    "html": "Zij is in Kanaän niet gehoord, noch in Theman gezien geworden.",
+                    "sv1888": "Zij is in Kanaän niet gehoord, noch in Theman gezien geworden.,",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 23,
+                    "text": "De kinderen van Hagar doorzoeken de wetenschap wel op aarde, de kooplieden van Merran en Theman, en de fakkeldichters en andere onderzoekers van de wetenschap, maar de weg van de wijsheid hebben zij niet gekend, noch gedacht aan haar paden.",
+                    "html": "De kinderen van Hagar doorzoeken de wetenschap wel op aarde, de kooplieden van Merran en Theman, en de fakkeldichters en andere onderzoekers van de wetenschap, maar de weg van de wijsheid hebben zij niet gekend, noch gedacht aan haar paden.",
+                    "sv1888": "De kinderen van Agar doorzoeken de wetenschap wel op aarde, de kooplieden van Merran en Theman, en de fakkeldichters en andere onderzoekers der wetenschap, maar de weg der wijsheid hebben zij niet gekend, noch gedacht aan haar paden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 24,
+                    "text": "O Israël hoe groot is het huis van God! en hoe hoog de plaats van Zijn woning!",
+                    "html": "O Israël hoe groot is het huis van God! en hoe hoog de plaats van Zijn woning!",
+                    "sv1888": "O Israël hoe groot is het huis Gods! en hoe hoog de plaats zijner woning!",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 25,
+                    "text": "Zij is groot, en heeft geen einde, hoog, en onmetelijk.",
+                    "html": "Zij is groot, en heeft geen einde, hoog, en onmetelijk.",
+                    "sv1888": "Zij is groot, en heeft geen einde, hoog, en onmetelijk.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 26,
+                    "text": "Daar waren de reuzen, beroemde mensen, die van het begin geweest zijn; groot waren zij van lichaam, en ervaren in de oorlog.",
+                    "html": "Daar waren de reuzen, beroemde mensen, die van het begin geweest zijn; groot waren zij van lichaam, en ervaren in de oorlog.",
+                    "sv1888": "Daar waren de reuzen, beroemde lieden, die van den beginne geweest zijn; groot waren zij van lichaam, en ervaren in de krijg.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 27,
+                    "text": "Deze heeft de Heere niet gekozen, noch hun de weg van de kennis te verstaan gegeven.",
+                    "html": "Deze heeft de Heere niet gekozen, noch hun de weg van de kennis te verstaan gegeven.",
+                    "sv1888": "Deze heeft de Here niet verkoren, noch hun de weg der kennis te verstaan gegeven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 28,
+                    "text": "Zij zijn vergaan, omdat zij de wetenschap niet gehad hebben, zij zijn vergaan vanwege hun onberadenheid.",
+                    "html": "Zij zijn vergaan, omdat zij de wetenschap niet gehad hebben, zij zijn vergaan vanwege hun onberadenheid.",
+                    "sv1888": "Zij zijn vergaan, omdat zij de wetenschap niet gehad hebben, zij zijn vergaan om hunner onberadenheid wil.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 29,
+                    "text": "Wie is ten hemel opgevaren, en heeft haar gevat, en haar uit de wolken neergebracht?",
+                    "html": "Wie is ten hemel opgevaren, en heeft haar gevat, en haar uit de wolken neergebracht?",
+                    "sv1888": "Wie is ten hemel opgevaren, en heeft haar gevat, en haar uit de wolken nedergebracht?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 30,
+                    "text": "Wie is getrokken over de zee, en heeft haar gevonden, en zal haar brengen voor uitverkoren goud?",
+                    "html": "Wie is getrokken over de zee, en heeft haar gevonden, en zal haar brengen voor uitverkoren goud?",
+                    "sv1888": "Wie is getogen over de zee, en heeft haar gevonden, en zal haar brengen voor uitverkoren goud?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 31,
+                    "text": "Daar is niemand die haar weg weet, noch haar pad bedenkt.",
+                    "html": "Daar is niemand die haar weg weet, noch haar pad bedenkt.",
+                    "sv1888": "Daar is niemand die haar weg weet, noch haar pad bedenkt.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 32,
+                    "text": "Maar die alle dingen weet, die kent haar; Hij heeft haar gevonden door Zijn vernuft, die de aarde bereid heeft tot een eeuwige tijd, die ze vervuld heeft met viervoetige gedierten.",
+                    "html": "Maar die alle dingen weet, die kent haar; Hij heeft haar gevonden door Zijn vernuft, die de aarde bereid heeft tot een eeuwige tijd, die ze vervuld heeft met viervoetige gedierten.",
+                    "sv1888": "Maar die alle dingen weet, die kent haar; hij heeft haar gevonden door zijn vernuft, die de aarde bereid heeft tot een eeuwige tijd, die ze vervuld heeft met viervoetige gedierten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 33,
+                    "text": "Die het licht zendt, en het gaat voort; Hij roept het, en het is Hem gehoorzaam met beven.",
+                    "html": "Die het licht zendt, en het gaat voort; Hij roept het, en het is Hem gehoorzaam met beven.",
+                    "sv1888": "Die het licht zendt, en het gaat voort; hij roept het, en het is hem gehoorzaam met beven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 34,
+                    "text": "En de sterren lichten in hun nachtwaken, en zijn verheugd.",
+                    "html": "En de sterren lichten in hun nachtwaken, en zijn verheugd.",
+                    "sv1888": "En de sterren lichten in haar nachtwaken, en zijn verheugd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 35,
+                    "text": "Hij heeft geroepen, en zij hebben gezegd: Wij zijn hier; zij hebben geschenen met vrolijkheid voor Hem, die hen gemaakt had.",
+                    "html": "Hij heeft geroepen, en zij hebben gezegd: <span class=\"direct-speech\"><i>Wij zijn hier;</i></span> zij hebben geschenen met vrolijkheid voor Hem, die hen gemaakt had.",
+                    "sv1888": "Hij heeft geroepen, en zij hebben gezegd: Wij zijn hier; zij hebben geschenen met vrolijkheid voor hem, die haar ge maakt had.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 36,
+                    "text": "Deze is onze God, en geen ander is tegen Hem te achten.",
+                    "html": "Deze is onze God, en geen ander is tegen Hem te achten.",
+                    "sv1888": "Deze is onze God, en geen ander is tegen hem te achten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 37,
+                    "text": "Hij heeft al de weg van de wetenschap gevonden, en Hij heeft die gegeven aan Jakob Zijn knecht, en aan Israël, dat door Hem geliefd geweest is. Daarna is zij op aarde gezien en heeft onder de mensen mee verkeerd.",
+                    "html": "Hij heeft al de weg van de wetenschap gevonden, en Hij heeft die gegeven aan Jakob Zijn knecht, en aan Israël, dat door Hem geliefd geweest is. Daarna is zij op aarde gezien en heeft onder de mensen mee verkeerd.",
+                    "sv1888": "Hij heeft al de weg der wetenschap gevonden, en bij heeft die gegeven aan Jakob zijn knecht, en aan Israël, dat door hem bemind geweest is. Daarna is zij op aarde gezien en heeft onder de mensen mede verkeerd.",
+                    "notes": [],
+                    "references": []
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "summary": "1 Dat deze wijsheid vervat is in het boek van de geboden van God. 2 Tot welker kennis en onderhouding de Israëlieten vermaand worden. 7 En er wordt aangewezen dat zij bij gebrek daarvan door God gestraft worden. 21 Doch worden getroost, dat zij, als zij zich bekeren en God aanroepen, van hun vijanden verlost zullen worden. 31 En dat dezen gestraft zullen worden.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De wijsheid als wet van het leven"
+                },
+                {
+                    "verse": 5,
+                    "title": "Jeruzalem treurt over haar weggevoerde kinderen"
+                },
+                {
+                    "verse": 21,
+                    "title": "Troost en belofte van verlossing"
+                },
+                {
+                    "verse": 30,
+                    "title": "De val van de vijandige stad"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "DEZE wijsheid is het boek van de geboden van God, en de wet die in eeuwigheid bestaat. Allen die haar onderhouden is zij ten leven, maar die haar verlaten zullen sterven.",
+                    "html": "DEZE wijsheid is het boek van de geboden van God, en de wet die in eeuwigheid bestaat. Allen die haar onderhouden is zij ten leven, maar die haar verlaten zullen sterven.",
+                    "sv1888": "DEZE wijsheid is het boek der geboden Gods, en de wet die in eeuwigheid bestaat. Allen die haar onderhouden is zij ten leven, maar die haar verlaten zullen sterven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Bekeer u, Jakob, en neem haar aan; wandel tot verlichting voor het licht van deze.",
+                    "html": "Bekeer u, Jakob, en neem haar aan; wandel tot verlichting voor het licht van deze.",
+                    "sv1888": "Bekeer u, Jakob, en neem haar aan; wandel tot verlichting voor het licht derzelve.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "Geef aan een ander uw heerlijkheid niet, noch wat u nuttig is, aan een vreemd volk.",
+                    "html": "Geef aan een ander uw heerlijkheid niet, noch wat u nuttig is, aan een vreemd volk.",
+                    "sv1888": "Geef aan een ander uw heerlijkheid niet, noch hetgeen u nuttig is, aan een vreemd volk.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Zalig zijn wij Israël, want wat God behaagt is ons bekend.",
+                    "html": "Zalig zijn wij Israël, want wat God behaagt is ons bekend.",
+                    "sv1888": "Zalig zijn wij Israël, want hetgeen God behaagt is ons kennelijk.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Heb goede moed mijn volk, u herinnering van Israël.",
+                    "html": "Heb goede moed mijn volk, u herinnering van Israël.",
+                    "sv1888": "Zijt goedsmoeds mijn volk, gij gedachtenis van Israël.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "U bent aan de heidenen verkocht, maar niet ten verderve; en omdat u God vertoornd hebt, bent u aan de vijanden overgegeven.",
+                    "html": "U bent aan de heidenen verkocht, maar niet ten verderve; en omdat u God vertoornd hebt, bent u aan de vijanden overgegeven.",
+                    "sv1888": "Gij zijt de heidenen verkocht, doch niet ten verderve; en omdat gij God vertoornd hebt, zijt gij de vijanden overgegeven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "Want u hebt Hem die u gemaakt heeft tot toorn verwekt, als u aan de demonen hebt geofferd, en niet God.",
+                    "html": "Want u hebt Hem die u gemaakt heeft tot toorn verwekt, als u aan de demonen hebt geofferd, en niet God.",
+                    "sv1888": "Want gij hebt hem die u gemaakt heeft tot toorn verwekt, als gij de duivelen hebt geofferd, en niet God.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "U hebt de eeuwige God vergeten die u geteeld heeft, en u hebt Jeruzalem bedroefd die u gevoedsterd heeft.",
+                    "html": "U hebt de eeuwige God vergeten die u geteeld heeft, en u hebt Jeruzalem bedroefd die u gevoedsterd heeft.",
+                    "sv1888": "Gij hebt de eeuwige God vergeten die u geteeld heeft, en gij hebt Jeruzalem bedroefd die u gevoedsterd heeft.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Want zij heeft gezien de toorn die van God over u komen zou, en heeft gezegd: Hoor toe, u buren van Sion, want God heeft groot leed over mij gebracht.",
+                    "html": "Want zij heeft gezien de toorn die van God over u komen zou, en heeft gezegd: <span class=\"direct-speech\"><i>Hoor toe, u buren van Sion, want God heeft groot leed over mij gebracht.</i></span>",
+                    "sv1888": "Want zij heeft gezien de toorn die van God over u komen zou, en heeft gezegd: Hoort toe, gij buren van Sion, want God heeft groot leed over mij gebracht.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "Want ik heb gezien de gevangenis van mijn zonen en dochters, die de Eeuwige over hen gebracht heeft.",
+                    "html": "<span class=\"direct-speech\"><i>Want ik heb gezien de gevangenis van mijn zonen en dochters, die de Eeuwige over hen gebracht heeft.</i></span>",
+                    "sv1888": "Want ik heb gezien de gevangenis mijner zonen en dochteren, welke de Eeuwige over hen gebracht heeft.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "Want ik heb hen opgevoed met vreugde, maar ik heb hen heengezonden met huilen en rouw.",
+                    "html": "<span class=\"direct-speech\"><i>Want ik heb hen opgevoed met vreugde, maar ik heb hen heengezonden met huilen en rouw.</i></span>",
+                    "sv1888": "Want ik heb hen opgevoed met vreugde, maar ik heb hen heengezonden met wenen en rouw.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "Niemand verblijde zich over mij, die een weduwe en van velen verlaten ben; ik ben tot een woestijn geworden, om de zonden van mijn kinderen, omdat zij van de wet van God zijn afgeweken;",
+                    "html": "<span class=\"direct-speech\"><i>Niemand verblijde zich over mij, die een weduwe en van velen verlaten ben; ik ben tot een woestijn geworden, om de zonden van mijn kinderen, omdat zij van de wet van God zijn afgeweken;</i></span>",
+                    "sv1888": "Niemand verblijde zich over mij, die een weduwe en van velen verlaten ben; ik ben tot een woestijn geworden, om de zonden mijner kinderen, overmits zij van de wet Gods zijn afge weken;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "En hebben Zijn rechten niet gekend, en hebben niet gewandeld op de weg van de geboden van God, en zijn niet gegaan op de paden van de tuchtiging in Zijn gerechtigheid.",
+                    "html": "<span class=\"direct-speech\"><i>En hebben Zijn rechten niet gekend, en hebben niet gewandeld op de weg van de geboden van God, en zijn niet gegaan op de paden van de tuchtiging in Zijn gerechtigheid.</i></span>",
+                    "sv1888": "En hebben zijn rechten niet gekend, en hebben niet gewandeld op de weg der geboden Gods, en zijn niet gegaan op de paden der tuchtiging in zijn gerechtigheid.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "Kom u buren van Sion, en gedenk de gevangenis van mijn zonen en dochters, die de Eeuwige over hen heeft gebracht.",
+                    "html": "<span class=\"direct-speech\"><i>Kom u buren van Sion, en gedenk de gevangenis van mijn zonen en dochters, die de Eeuwige over hen heeft gebracht.</i></span>",
+                    "sv1888": "Komt gij buren van Sion, en gedenkt de gevangenis mijner zonen en dochters, die de Eeuwige over hen heeft gebracht.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "Want Hij heeft over hen gebracht een volk van ver, een onbeschaamd volk, en van een andere taal.",
+                    "html": "<span class=\"direct-speech\"><i>Want Hij heeft over hen gebracht een volk van ver, een onbeschaamd volk, en van een andere taal.</i></span>",
+                    "sv1888": "Want hij heeft over hen gebracht een volk van verre, een onbeschaamd volk, en van een andere taal.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 16,
+                    "text": "Want zij hebben geen schaamte gehad voor de oude, en over het kind hebben zij zich niet ontfermd, en de eenzame hebben zij van haar dochters beroofd.",
+                    "html": "<span class=\"direct-speech\"><i>Want zij hebben geen schaamte gehad voor de oude, en over het kind hebben zij zich niet ontfermd, en de eenzame hebben zij van haar dochters beroofd.</i></span>",
+                    "sv1888": "Want zij hebben geen schaamte gehad voor de oude, en des kinds hebben zij zich niet ontfermd, en de eenzame hebben zij van haar dochters beroofd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 17,
+                    "text": "Maar ik? waarin kan ik u te hulp komen?",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik? waarin kan ik u te hulp komen?</i></span>",
+                    "sv1888": "Maar ik? waarin kan ik ulieden te hulp komen?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 18,
+                    "text": "Maar die dit kwaad over u gebracht heeft, zal u verlossen uit de hand van uw vijanden.",
+                    "html": "<span class=\"direct-speech\"><i>Maar die dit kwaad over u gebracht heeft, zal u verlossen uit de hand van uw vijanden.</i></span>",
+                    "sv1888": "Doch die dit kwaad over u gebracht heeft, zal u verlossen uit de hand uwer vijanden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 19,
+                    "text": "Ga heen, kinderen, ga heen, maar ik ben verwoest gelaten.",
+                    "html": "<span class=\"direct-speech\"><i>Ga heen, kinderen, ga heen, maar ik ben verwoest gelaten.</i></span>",
+                    "sv1888": "Gaat heen, kinderen, gaat heen, doch ik ben verwoest gelaten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 20,
+                    "text": "Ik heb het kleed van de vrede uitgetrokken, en heb de zak van mijn smeking aangedaan, ik zal tot de Eeuwige roepen in mijn dagen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb het kleed van de vrede uitgetrokken, en heb de zak van mijn smeking aangedaan, ik zal tot de Eeuwige roepen in mijn dagen.</i></span>",
+                    "sv1888": "Ik heb het kleed des vredes uitgetogen, en heb de zak mijner smeking aangedaan, ik zal tot de Eeuwige roepen in mijn dagen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 21,
+                    "text": "Heb moed, kinderen, roep tot God, en Hij zal u verlossen uit het geweld, en uit de hand van de vijanden.",
+                    "html": "<span class=\"direct-speech\"><i>Heb moed, kinderen, roep tot God, en Hij zal u verlossen uit het geweld, en uit de hand van de vijanden.</i></span>",
+                    "sv1888": "Hebt moed, kinderen, roept tot God, en hij zal u verlossen uit het geweld, en uit de hand der vijanden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 22,
+                    "text": "Want ik heb nu van de Eeuwige uw verlossing gehoopt, en mij is vreugde toegekomen van de Heilige; omwille van de barmhartigheid, die u haastig zal komen van onze eeuwige Verlosser.",
+                    "html": "<span class=\"direct-speech\"><i>Want ik heb nu van de Eeuwige uw verlossing gehoopt, en mij is vreugde toegekomen van de Heilige; omwille van de barmhartigheid, die u haastig zal komen van onze eeuwige Verlosser.</i></span>",
+                    "sv1888": "Want ik heb nu van de eeuwige uw verlossing gehoopt, en mij is vreugde toegekomen van de heilige; om der barmhartigheid wil, die ulieden haastig zal komen van onze eeuwige verlosser.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 23,
+                    "text": "Ik heb u uitgezonden met treuren en huilen, maar God zal u mij teruggeven met blijdschap en vrolijkheid in de eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb u uitgezonden met treuren en huilen, maar God zal u mij teruggeven met blijdschap en vrolijkheid in de eeuwigheid.</i></span>",
+                    "sv1888": "Ik heb ulieden uitgezonden met treuren en wenen, maar God zal u mij wedergeven met blijdschap en vrolijkheid in der eeuwigheid.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 24,
+                    "text": "Want zoals nu de buren van Sion uw gevangenis gezien hebben, zo zullen zij haast zien uw verlossing door onze God, die u over u komen zal, met grote heerlijkheid en glans van de Eeuwige.",
+                    "html": "<span class=\"direct-speech\"><i>Want zoals nu de buren van Sion uw gevangenis gezien hebben, zo zullen zij haast zien uw verlossing door onze God, die u over u komen zal, met grote heerlijkheid en glans van de Eeuwige.</i></span>",
+                    "sv1888": "Want gelijk nu de naburinnen van Sion uw gevangenis ge zien hebben, zo zullen zij haast zien uw verlossing door onze God, die u over u komen zal, met grote heerlijkheid en glans van de Eeuwige.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 25,
+                    "text": "U kinderen, lijd geduldig de toorn, die van God over u is gekomen, want uw vijand heeft u zeer vervolgd, maar u zult haast zijn verderf zien, en u zult op hun halzen treden.",
+                    "html": "<span class=\"direct-speech\"><i>U kinderen, lijd geduldig de toorn, die van God over u is gekomen, want uw vijand heeft u zeer vervolgd, maar u zult haast zijn verderf zien, en u zult op hun halzen treden.</i></span>",
+                    "sv1888": "Gij kinderen, lijdt geduldig de toorn, die van God over u is gekomen, want uw vijand heeft u zeer vervolgd, maar gij zult haast zijn verderf zien, en gij zult op hun halzen treden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 26,
+                    "text": "Mijn tedere kinderen zijn door scherpe wegen heengegaan; zij zijn weggerukt als een kudde, die door de vijanden geroofd is.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn tedere kinderen zijn door scherpe wegen heengegaan; zij zijn weggerukt als een kudde, die door de vijanden geroofd is.</i></span>",
+                    "sv1888": "Mijn tedere kinderen zijn door scherpe wegen heengegaan; zij zijn weggerukt als een kudde, die door de vijanden geroofd is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 27,
+                    "text": "Heb moed, kinderen, en roep tot God, want die dit over u gebracht heeft zal aan u gedenken.",
+                    "html": "<span class=\"direct-speech\"><i>Heb moed, kinderen, en roep tot God, want die dit over u gebracht heeft zal aan u gedenken.</i></span>",
+                    "sv1888": "Hebt moed, kinderen, en roept tot God, want die dit over u gebracht heeft zal uwer gedenken.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 28,
+                    "text": "Want zoals uw gedachte is geweest om van God te verdwalen, zo doe tienmaal meer ijver om, bekeerd, Hem te zoeken.",
+                    "html": "<span class=\"direct-speech\"><i>Want zoals uw gedachte is geweest om van God te verdwalen, zo doe tienmaal meer ijver om, bekeerd, Hem te zoeken.</i></span>",
+                    "sv1888": "Want gelijk uw gedachte is geweest om van God te ver dwalen, zo doet tienmaal meer naarstigheid om, bekeerd zijnde, hem te zoeken.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 29,
+                    "text": "Want die dit kwaad over u gebracht heeft, zal over u brengen een eeuwige vreugde met uw verlossing.",
+                    "html": "<span class=\"direct-speech\"><i>Want die dit kwaad over u gebracht heeft, zal over u brengen een eeuwige vreugde met uw verlossing.</i></span>",
+                    "sv1888": "Want die dit kwaad over u gebracht heeft, zal over u brengen een eeuwige vreugde met uw verlossing.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 30,
+                    "text": "Heb moed, Jeruzalem, want Hij die u genoemd heeft, zal u troosten.",
+                    "html": "Heb moed, Jeruzalem, want Hij die u genoemd heeft, zal u troosten.",
+                    "sv1888": "Heb moed, Jeruzalem, want hij die u genoemd heeft, zal u vertroosten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 31,
+                    "text": "Onzalig zijn zij, die u het kwaad aangedaan hebben, en die zich verheugd hebben over uw val.",
+                    "html": "Onzalig zijn zij, die u het kwaad aangedaan hebben, en die zich verheugd hebben over uw val.",
+                    "sv1888": "Onzalig zijn zij, die u het kwaad aangedaan hebben, en die zich verheugd hebben over uw val.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 32,
+                    "text": "Onzalig zijn de steden, die uw kinderen gediend hebben; onzalig de stad, die uw kinderen ontvangen heeft.",
+                    "html": "Onzalig zijn de steden, die uw kinderen gediend hebben; onzalig de stad, die uw kinderen ontvangen heeft.",
+                    "sv1888": "Onzalig zijn de steden, welke uw kinderen gediend hebben; onzalig de stad, die uw kinderen ontvangen heeft.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 33,
+                    "text": "Want zoals zij zich verheugd heeft over uw val, en zich vervrolijkt heeft over uw ongeval, zo zal zij zich bedroeven over haar eigen verwoesting.",
+                    "html": "Want zoals zij zich verheugd heeft over uw val, en zich vervrolijkt heeft over uw ongeval, zo zal zij zich bedroeven over haar eigen verwoesting.",
+                    "sv1888": "Want gelijk zij zich verheugd heeft over uw val, en zich vervrolijkt heeft over uw ongeval, zo zal zij zich bedroeven over haar eigen verwoesting.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 34,
+                    "text": "En ik zal rondom van haar wegnemen de menigte van het volk waarover zij zich verheugt, en haar roem zal in rouw veranderen.",
+                    "html": "En ik zal rondom van haar wegnemen de menigte van het volk waarover zij zich verheugt, en haar roem zal in rouw veranderen.",
+                    "sv1888": "En ik zal rondom van haar wegnemen de menigte des volks waarover zij zich verheugt, en haar roem zal in rouw veranderen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 35,
+                    "text": "Want een vuur zal over haar uitgaan van de Eeuwige, vele dagen lang, en zij zal door de demonen bewoond worden, een lange tijd.",
+                    "html": "Want een vuur zal over haar uitgaan van de Eeuwige, vele dagen lang, en zij zal door de demonen bewoond worden, een lange tijd.",
+                    "sv1888": "Want een vuur zal over haar uitgaan van de eeuwige, vele dagen lang, en zij zal door de duivelen bewoond worden, een lange tijd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 36,
+                    "text": "Zie om u, Jeruzalem tegen de opgang, en zie de vreugde die u van God komt.",
+                    "html": "Zie om u, Jeruzalem tegen de opgang, en zie de vreugde die u van God komt.",
+                    "sv1888": "Zie om u, Jeruzalem tegen de opgang, en zie de vreugde die u van God komt.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 37,
+                    "text": "Zie, uw kinderen, die u hebt uitgezonden, komen; zij komen verzameld van het oosten tot het westen door het woord van de Heilige, en verheugen zich over de heerlijkheid van God.",
+                    "html": "Zie, uw kinderen, die u hebt uitgezonden, komen; zij komen verzameld van het oosten tot het westen door het woord van de Heilige, en verheugen zich over de heerlijkheid van God.",
+                    "sv1888": "Zie, uw kinderen, die gij hebt uitgezonden, komen; zij komen verzameld van het oosten tot het westen door het woord des heiligen, en verheugen zich over de heerlijkheid van God.",
+                    "notes": [],
+                    "references": []
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "summary": "1 Vervolg van de vertroosting, met een vermaning om zich te verheugen over hun aanstaande verlossing, 6 die God met heerlijkheid tot stand zal brengen.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Jeruzalem getooid in heerlijkheid"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "JERUZALEM, doe het kleed van uw treuren en van uw verdriet uit, en doe aan het versiersel, dat u door Gods heerlijkheid gegeven is in eeuwigheid.",
+                    "html": "JERUZALEM, doe het kleed van uw treuren en van uw verdriet uit, en doe aan het versiersel, dat u door Gods heerlijkheid gegeven is in eeuwigheid.",
+                    "sv1888": "JERUZALEM, doe het kleed van uw treuren en van uw verdriet uit, en doe aan het versiersel, dat u door Gods heerlijkheid gegeven is in eeuwigheid.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Doe om de rok van de gerechtigheid, die u door God gegeven is, en zet op uw hoofd de tulband van de heerlijkheid van de Eeuwige.",
+                    "html": "Doe om de rok van de gerechtigheid, die u door God gegeven is, en zet op uw hoofd de tulband van de heerlijkheid van de Eeuwige.",
+                    "sv1888": "Doe om de rok der gerechtigheid, die u door God gegeven is, en zet op uw hoofd de tulband der heerlijkheid van de Eeuwige.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "Want God zal uw heerlijkheid tonen aan al het volk, dat onder de hemel is.",
+                    "html": "Want God zal uw heerlijkheid tonen aan al het volk, dat onder de hemel is.",
+                    "sv1888": "Want God zal uw heerlijkheid tonen al het volk, dat onder de hemel is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Want uw naam zal door God in de eeuwigheid genoemd worden, namelijk vrede van de gerechtigheid en heerlijkheid, lof van de Godzaligheid.",
+                    "html": "Want uw naam zal door God in de eeuwigheid genoemd worden, namelijk vrede van de gerechtigheid en heerlijkheid, lof van de Godzaligheid.",
+                    "sv1888": "Want uw naam zal door God in der eeuwigheid genoemd worden, namelijk vrede der gerechtigheid en heerlijkheid, lof der Godzaligheid.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Sta weer op Jeruzalem, en zet u op de hoogte, en zie rondom naar het oosten; en zie uw kinderen verzameld van de ondergang van de zon tot de opgang, door het woord van de Heilige, die zich verheugen dat God hun weer gedacht heeft.",
+                    "html": "Sta weer op Jeruzalem, en zet u op de hoogte, en zie rondom naar het oosten; en zie uw kinderen verzameld van de ondergang van de zon tot de opgang, door het woord van de Heilige, die zich verheugen dat God hun weer gedacht heeft.",
+                    "sv1888": "Sta weder op Jeruzalem, en zet u op de hoogte, en zie rond om naar het oosten; en zie uw kinderen verzameld van de ondergang der zon tot de opgang, door het woord des heiligen, die zich verheugen dat God hunner weder gedacht heeft.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "Want zij zijn van u uitgegaan, zij zijn te voet weggeleid door de vijanden; maar God brengt die weer tot u in, opgenomen in heerlijkheid als kinderen van het koninkrijk.",
+                    "html": "Want zij zijn van u uitgegaan, zij zijn te voet weggeleid door de vijanden; maar God brengt die weer tot u in, opgenomen in heerlijkheid als kinderen van het koninkrijk.",
+                    "sv1888": "Want zij zijn van u uitgegaan, zij zijn te voet weggeleid door de vijanden; maar God brengt die weder tot u in, opgenomen in heerlijkheid als kinderen van het koninkrijk.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "Want God heeft besloten, alle hoge bergen te vernederen, en de altijddurende duinen aan de zee; en alle dalen te vervullen in gelijkheid van de aarde; opdat Israël zeker wandelt in de heerlijkheid van God.",
+                    "html": "Want God heeft besloten, alle hoge bergen te vernederen, en de altijddurende duinen aan de zee; en alle dalen te vervullen in gelijkheid van de aarde; opdat Israël zeker wandelt in de heerlijkheid van God.",
+                    "sv1888": "Want God heeft besloten, alle hoge bergen te vernederen, en de duinen aan de zee altijd durende; en alle dalen te vervullen in gelijkheid der aarde; opdat Israël zeker wandele in de heerlijkheid Gods.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "En de bossen, en alle geurende bomen, zullen Israël beschaduwen, door Gods bevel.",
+                    "html": "En de bossen, en alle geurende bomen, zullen Israël beschaduwen, door Gods bevel.",
+                    "sv1888": "En de bossen, en alle welriekende bomen, zullen Israël beschaduwen, door Gods bevel.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Want God zal Israël uitvoeren met vreugde door het licht van Zijn heerlijkheid, met barmhartigheid en gerechtigheid, die van Hem komt.",
+                    "html": "Want God zal Israël uitvoeren met vreugde door het licht van Zijn heerlijkheid, met barmhartigheid en gerechtigheid, die van Hem komt.",
+                    "sv1888": "Want God zal Israël uitvoeren met vreugde door het licht zijner heerlijkheid, met barmhartigheid en gerechtigheid, die van hem komt.",
+                    "notes": [],
+                    "references": []
+                }
+            ]
+        },
+        {
+            "chapter": 6,
+            "summary": "1 Dat de Israëlieten naar Babylon gevankelijk weggevoerd zijn om hun zonden. 2 Doch dat zij daarna weer verlost zullen worden. 3 De afgodendienst van de Babyloniërs en de nietigheid van hun afgoden wordt uitvoerig beschreven, 63 en de Israëlieten vermaand hen niet voor goden te houden, noch te dienen.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De brief van Jeremia: de machteloosheid van de afgoden"
+                },
+                {
+                    "verse": 8,
+                    "title": "Goud en kleding voor machteloze beelden"
+                },
+                {
+                    "verse": 16,
+                    "title": "Beelden opgesloten en overdekt met stof"
+                },
+                {
+                    "verse": 23,
+                    "title": "Zonder geest en zonder voeten"
+                },
+                {
+                    "verse": 29,
+                    "title": "De priesters leven van de offergaven"
+                },
+                {
+                    "verse": 40,
+                    "title": "De dwaasheid van de Chaldeeën"
+                },
+                {
+                    "verse": 45,
+                    "title": "Werk van goudsmeden en werkmeesters"
+                },
+                {
+                    "verse": 51,
+                    "title": "Zij geven geen regen en spreken geen recht"
+                },
+                {
+                    "verse": 59,
+                    "title": "Zon, maan en wind gehoorzamen God"
+                },
+                {
+                    "verse": 69,
+                    "title": "Als een vogelverschrikker in een komkommerhof"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "VANWEGE de zonden waarmee u gezondigd hebt tegen God, zult u van Nabuchodonosor, de koning van de Babyloniërs, naar Babel als gevangene weggevoerd worden.",
+                    "html": "<span class=\"direct-speech\"><i>VANWEGE de zonden waarmee u gezondigd hebt tegen God, zult u van Nabuchodonosor, de koning van de Babyloniërs, naar Babel als gevangene weggevoerd worden.</i></span>",
+                    "sv1888": "OM der zonden wil waarmee gij gezondigd hebt tegen God, zult gij van Nabuchodonosor, de koning der Babyloniërs, naar Babel gevankelijk weggevoerd worden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Als u in Babylonië gekomen bent, zult u daar vele jaren en lange tijd blijven, namelijk tot zeven geslachten toe, maar daarna zal Ik u van daar weer uitvoeren met vrede.",
+                    "html": "<span class=\"direct-speech\"><i>Als u in Babylonië gekomen bent, zult u daar vele jaren en lange tijd blijven, namelijk tot zeven geslachten toe, maar daarna zal Ik u van daar weer uitvoeren met vrede.</i></span>",
+                    "sv1888": "In Babylonië gekomen zijnde, zult gij daar vele jaren en lange tijd blijven, namelijk tot zeven geslachten toe, maar daarna zal ik ulieden van daar weder uitvoeren met vrede.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "Maar nu zult u in Babylonië op de schouders zien dragen de zilveren, en gouden, en houten goden, die de heidenen vrees aandoen.",
+                    "html": "<span class=\"direct-speech\"><i>Maar nu zult u in Babylonië op de schouders zien dragen de zilveren, en gouden, en houten goden, die de heidenen vrees aandoen.</i></span>",
+                    "sv1888": "Doch nu zult gij in Babylonië op de schouders zien dragen de zilveren, en gouden, en houten goden, die de heidenen vrees aandoen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Zie dan wel voor u, dat ook u niet op enige wijze de vreemden gelijk gemaakt wordt, en u een vrees voor hen bevangt.",
+                    "html": "<span class=\"direct-speech\"><i>Zie dan wel voor u, dat ook u niet op enige wijze de vreemden gelijk gemaakt wordt, en u een vrees voor hen bevangt.</i></span>",
+                    "sv1888": "Ziet dan wel voor u, dat ook gij niet op enige wijze de vreemden gelijk gemaakt wordt, en u een vrees voor hen bevange.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Als u zult zien dat een schaar voor en achter hen gaat en ze aanbidt, zo zeg in uw gedachten: U moet men aanbidden, Heere.",
+                    "html": "<span class=\"direct-speech\"><i>Als u zult zien dat een schaar voor en achter hen gaat en ze aanbidt, zo zeg in uw gedachten: <span class=\"direct-speech\"><i>U moet men aanbidden, Heere.</i></span></i></span>",
+                    "sv1888": "Als gij zult zien dat een schaar voor en achter hen gaande ze aanbidt, zo zegt in uw gedachten: U moet men aanbidden, Here.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "Want Mijn engel is bij u, en Hij zal uw zielen onderzoeken.",
+                    "html": "<span class=\"direct-speech\"><i>Want Mijn engel is bij u, en Hij zal uw zielen onderzoeken.</i></span>",
+                    "sv1888": "Want Mijn engel is bij u, en Hij zal uw zielen onderzoeken.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "Want hun tong is van de werkmeester wel fijn gesneden, en zij zijn rondom met goud en zilver versierd, maar zij zijn leugenachtig en kunnen niet spreken.",
+                    "html": "<span class=\"direct-speech\"><i>Want hun tong is van de werkmeester wel fijn gesneden, en zij zijn rondom met goud en zilver versierd, maar zij zijn leugenachtig en kunnen niet spreken.</i></span>",
+                    "sv1888": "Want hun tong is van de werkmeester wel fijn gesneden, en zij zijn rondom met goud en zilver versierd, maar zij zijn leugenachtig en kunnen niet spreken.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "En als voor een maagd, die graag versierd is, nemen zij goud en bereiden kronen voor de hoofden van hun goden.",
+                    "html": "<span class=\"direct-speech\"><i>En als voor een maagd, die graag versierd is, nemen zij goud en bereiden kronen voor de hoofden van hun goden.</i></span>",
+                    "sv1888": "En als voor een maagd, die gaarne versierd is, nemen zij goud en bereiden kronen voor de hoofden van hun goden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Soms ook onttrekken de priesters het goud en zilver aan hun goden, en brengen het door voor zichzelf;",
+                    "html": "<span class=\"direct-speech\"><i>Soms ook onttrekken de priesters het goud en zilver aan hun goden, en brengen het door voor zichzelf;</i></span>",
+                    "sv1888": "Somwijlen ook onttrekken de priesters het goud en zilver hun goden, en brengen het door voor zichzelf;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "En geven daarvan ook aan de hoeren, die onder hun dak zijn. Zij versieren ook de zilveren en gouden en houten goden, met kleren als mensen.",
+                    "html": "<span class=\"direct-speech\"><i>En geven daarvan ook aan de hoeren, die onder hun dak zijn. Zij versieren ook de zilveren en gouden en houten goden, met kleren als mensen.</i></span>",
+                    "sv1888": "En geven daarvan ook de hoeren, die onder hun dak zijn. Zij versieren ook de zilveren en gouden en houten goden, met klederen als mensen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "Maar zij kunnen zichzelf niet bewaren voor roest en mot.",
+                    "html": "<span class=\"direct-speech\"><i>Maar zij kunnen zichzelf niet bewaren voor roest en mot.</i></span>",
+                    "sv1888": "Maar zij kunnen zichzelf niet bewaren voor roest en mot.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "Wanneer zij bekleed zijn met een purperkleed, zo veegt men hun aangezicht, vanwege het stof van het huis, dat zeer veel op hen is.",
+                    "html": "<span class=\"direct-speech\"><i>Wanneer zij bekleed zijn met een purperkleed, zo veegt men hun aangezicht, vanwege het stof van het huis, dat zeer veel op hen is.</i></span>",
+                    "sv1888": "Wanneer zij bekleed zijn met een purperkleed, zo veegt men hun aangezicht, vanwege het stof des huizes, dat zeer veel op hen is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "En hij heeft een scepter als een mens, die rechter van het land is, en kan die niet ombrengen, die tegen hem zondigt.",
+                    "html": "<span class=\"direct-speech\"><i>En hij heeft een scepter als een mens, die rechter van het land is, en kan die niet ombrengen, die tegen hem zondigt.</i></span>",
+                    "sv1888": "En hij heeft een scepter als een mens, die des lands rechter is, en kan die niet ombrengen, die tegen hem zondigt.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "Hij heeft ook een zwaard in zijn rechterhand, en een bijl, maar hij zal zichzelf van de oorlog en de rovers niet verlossen, daaraan kent men dat zij geen goden zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Hij heeft ook een zwaard in zijn rechterhand, en een bijl, maar hij zal zichzelf van de oorlog en de rovers niet verlossen, daaraan kent men dat zij geen goden zijn.</i></span>",
+                    "sv1888": "Hij heeft ook een zwaard in zijn rechterhand, en een bijl, maar hij zal zichzelf van de krijg en de rovers niet verlossen, daaraan kent men dat zij geen goden zijn.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "Zo vrees hen dan niet, want zoals een voorwerp van een mens dat gebroken is, onnut is, zo zijn ook hun goden.",
+                    "html": "<span class=\"direct-speech\"><i>Zo vrees hen dan niet, want zoals een voorwerp van een mens dat gebroken is, onnut is, zo zijn ook hun goden.</i></span>",
+                    "sv1888": "Zo vreest hen dan niet, want gelijk een vat van een mens dat gebroken is, onnut is, zodanig zijn ook hun goden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 16,
+                    "text": "Wanneer zij in hun huizen vastgezet zijn, zo zijn hun ogen vol stof van de voeten van degenen die daarin gaan.",
+                    "html": "<span class=\"direct-speech\"><i>Wanneer zij in hun huizen vastgezet zijn, zo zijn hun ogen vol stof van de voeten van degenen die daarin gaan.</i></span>",
+                    "sv1888": "Wanneer zij in hun huizen vastgezet zijn, zo zijn hun ogen vol stof van de voeten dergenen die daarin gaan.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 17,
+                    "text": "En zoals voor iemand, die zich aan de koning heeft vergrepen, als die ter dood zal geleid worden, de zalen rondom bezet zijn, zo verzekeren ook de priesters hun tempels met deuren, sloten en grendels, opdat zij van de rovers niet geroofd worden.",
+                    "html": "<span class=\"direct-speech\"><i>En zoals voor iemand, die zich aan de koning heeft vergrepen, als die ter dood zal geleid worden, de zalen rondom bezet zijn, zo verzekeren ook de priesters hun tempels met deuren, sloten en grendels, opdat zij van de rovers niet geroofd worden.</i></span>",
+                    "sv1888": "En gelijk voor iemand, die zich aan de koning heeft vergrepen, als die ter dood zal geleid worden, de zalen rondom bezet zijn, alzo verzekeren ook de priesters hun tempels met deuren, sloten en grendels, opdat zij van de rovers niet geroofd worden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 18,
+                    "text": "Zij ontsteken hun kaarsen, en dat meer in getal dan voor zichzelf, waarvan zij geen zien kunnen; want zij zijn als één van de balken, die aan het huis zijn;",
+                    "html": "<span class=\"direct-speech\"><i>Zij ontsteken hun kaarsen, en dat meer in getal dan voor zichzelf, waarvan zij geen zien kunnen; want zij zijn als één van de balken, die aan het huis zijn;</i></span>",
+                    "sv1888": "Zij ontsteken hun kaarsen, en dat meer in getal dan voor zichzelf, waarvan zij geen zien kunnen; want zij zijn als een der balken, die aan het huis zijn;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 19,
+                    "text": "En men zegt dat hun harten worden uitgeknaagd van de kruipende dieren van de aarde; en wanneer zij deze en hun kleding vereten, zo gevoelen zij het niet.",
+                    "html": "<span class=\"direct-speech\"><i>En men zegt dat hun harten worden uitgeknaagd van de kruipende dieren van de aarde; en wanneer zij deze en hun kleding vereten, zo gevoelen zij het niet.</i></span>",
+                    "sv1888": "En men zegt dat hun harten worden uitgeknaagd van de kruipende dieren der aarde; en wanneer zij deze en hun kleding vereten, zo gevoelen zij het niet.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 20,
+                    "text": "Zij zijn zwart geworden aan hun aangezicht van de rook, die uit het huis komt.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zijn zwart geworden aan hun aangezicht van de rook, die uit het huis komt.</i></span>",
+                    "sv1888": "Zij zijn zwart geworden aan hun aangezicht van de rook, die uit het huis komt.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 21,
+                    "text": "Op hun lichaam en op hun hoofd vliegen de nachtuilen, zwaluwen en andere vogels, evenzo ook de katten.",
+                    "html": "<span class=\"direct-speech\"><i>Op hun lichaam en op hun hoofd vliegen de nachtuilen, zwaluwen en andere vogels, evenzo ook de katten.</i></span>",
+                    "sv1888": "Op hun lichaam en op hun hoofd vliegen de nachtuilen, zwaluwen en andere vogels, desgelijks ook de katten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 22,
+                    "text": "Daaraan zult u weten dat zij geen goden zijn, zo vrees hen dan niet.",
+                    "html": "<span class=\"direct-speech\"><i>Daaraan zult u weten dat zij geen goden zijn, zo vrees hen dan niet.</i></span>",
+                    "sv1888": "Daaraan zult gij weten dat zij geen goden zijn, zo vreest hen dan niet.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 23,
+                    "text": "Want als niet iemand de roest afwist van het goud, dat om hen hangt tot versiering, zo zullen zij niet blinken, en zij voelden het ook niet als zij gegoten werden.",
+                    "html": "<span class=\"direct-speech\"><i>Want als niet iemand de roest afwist van het goud, dat om hen hangt tot versiering, zo zullen zij niet blinken, en zij voelden het ook niet als zij gegoten werden.</i></span>",
+                    "sv1888": "Want indien niet iemand de roest afwist van het goud, dat om hen hangt tot versiering, zo zullen zij niet blinken, en zij voelden het ook niet als zij gegoten werden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 24,
+                    "text": "Zij zijn voor grote prijs gekocht, waar toch geen geest in is.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zijn voor grote prijs gekocht, waar toch geen geest in is.</i></span>",
+                    "sv1888": "Zij zijn voor grote prijs gekocht, waar nochtans geen geest in is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 25,
+                    "text": "Omdat zij zonder voeten zijn, draagt men hen op de schouders, en zo vertonen zij de mensen hun oneer.",
+                    "html": "<span class=\"direct-speech\"><i>Omdat zij zonder voeten zijn, draagt men hen op de schouders, en zo vertonen zij de mensen hun oneer.</i></span>",
+                    "sv1888": "Zonder voeten zijnde, draagt men hen op de schouders, ver tonende zo de mensen hun oneer.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 26,
+                    "text": "Die hen dienen worden ook beschaamd, omdat zij, als zij mogelijk op de aarde vallen, van zichzelf niet weer opstaan; en zo iemand ze opricht, zij zich niet zullen bewegen; en zo men hen neerlegt, zij zich niet zullen oprichten, maar zoals voor doden zo zet men hun gaven voor.",
+                    "html": "<span class=\"direct-speech\"><i>Die hen dienen worden ook beschaamd, omdat zij, als zij mogelijk op de aarde vallen, van zichzelf niet weer opstaan; en zo iemand ze opricht, zij zich niet zullen bewegen; en zo men hen neerlegt, zij zich niet zullen oprichten, maar zoals voor doden zo zet men hun gaven voor.</i></span>",
+                    "sv1888": "Die hen dienen worden ook beschaamd, omdat zij, indien zij mogelijk op de aarde vallen, van zichzelf niet weder opstaan; en zo iemand ze opricht, zij zich niet zullen bewegen; en zo men hen nederlegt, zij zich niet zullen oprichten, maar gelijk als voor doden zo zet men hun gaven voor.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 27,
+                    "text": "Hun offergaven verkopen hun priesters en verteren die onnut; evenzo ook hun vrouwen leggen daarvan in het zout, en delen noch de armen, noch de zieken daarvan mee.",
+                    "html": "<span class=\"direct-speech\"><i>Hun offergaven verkopen hun priesters en verteren die onnut; evenzo ook hun vrouwen leggen daarvan in het zout, en delen noch de armen, noch de zieken daarvan mee.</i></span>",
+                    "sv1888": "Hun offeranden verkopen hun priesters en verteren die onnut; desgelijks ook hun vrouwen leggen daarvan in het zout, en delen noch de armen, noch de kranken daarvan mee.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 28,
+                    "text": "Hun offergaven raken de maandstondige en kraamvrouwen aan. Zie dan daaruit dat zij geen goden zijn, en vrees voor hen niet.",
+                    "html": "<span class=\"direct-speech\"><i>Hun offergaven raken de maandstondige en kraamvrouwen aan. Zie dan daaruit dat zij geen goden zijn, en vrees voor hen niet.</i></span>",
+                    "sv1888": "Hun offeranden raken de maandstondige en kraamvrouwen aan. Ziet dan daaruit dat zij geen goden zijn, en vreest voor hen niet.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 29,
+                    "text": "Want waarvan zouden zij goden heten? namelijk omdat de vrouwen, de zilveren, gouden, en houten goden offer voor zetten;",
+                    "html": "<span class=\"direct-speech\"><i>Want waarvan zouden zij goden heten? namelijk omdat de vrouwen, de zilveren, gouden, en houten goden offer voor zetten;</i></span>",
+                    "sv1888": "Want waarvan zouden zij goden heten? namelijk omdat de vrouwen, de zilveren, gouden, en houten goden offer voor zetten;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 30,
+                    "text": "En de priesters zitten in hun tempels, met gescheurde rokken aan, en hun hoofden en baarden kaal afgeschoren, en hun hoofden zijn ongedekt?",
+                    "html": "<span class=\"direct-speech\"><i>En de priesters zitten in hun tempels, met gescheurde rokken aan, en hun hoofden en baarden kaal afgeschoren, en hun hoofden zijn ongedekt?</i></span>",
+                    "sv1888": "En de priesters zitten in hun tempels, hebbende gescheurde rokken aan, en hun hoofden en baarden kaal afgeschoren, en hun hoofden zijn ongedekt?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 31,
+                    "text": "Zij brullen, en roepen voor hun goden, zoals sommigen in de maaltijden over de doden.",
+                    "html": "<span class=\"direct-speech\"><i>Zij brullen, en roepen voor hun goden, zoals sommigen in de maaltijden over de doden.</i></span>",
+                    "sv1888": "Zij brullen, en roepen voor hun goden, gelijk sommigen in de maaltijden over de doden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 32,
+                    "text": "Hun priesters nemen van hun kleren, en kleden daarmee hun vrouwen en kinderen.",
+                    "html": "<span class=\"direct-speech\"><i>Hun priesters nemen van hun kleren, en kleden daarmee hun vrouwen en kinderen.</i></span>",
+                    "sv1888": "Hun priesters nemen van hun klederen, en kleden daarmee hun vrouwen en kinderen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 33,
+                    "text": "En hetzij zij kwaad van iemand lijden, of goed, zij kunnen het niet vergelden; zij kunnen een koning aanstellen noch afzetten.",
+                    "html": "<span class=\"direct-speech\"><i>En hetzij zij kwaad van iemand lijden, of goed, zij kunnen het niet vergelden; zij kunnen een koning aanstellen noch afzetten.</i></span>",
+                    "sv1888": "En hetzij zij kwaad van iemand lijden, of goed, zij kunnen het niet vergelden; zij kunnen een koning aanstellen noch af zetten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 34,
+                    "text": "Evenzo kunnen zij ook noch rijkdom geven, noch geld. Als iemand hun een belofte doet, en houdt die niet, zo eisen zij die niet.",
+                    "html": "<span class=\"direct-speech\"><i>Evenzo kunnen zij ook noch rijkdom geven, noch geld. Als iemand hun een belofte doet, en houdt die niet, zo eisen zij die niet.</i></span>",
+                    "sv1888": "Desgelijks kunnen zij ook noch rijkdom geven, noch geld. Indien iemand hun een belofte doet, en houdt die niet, zo eisen zij die niet.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 35,
+                    "text": "Zij zullen een mens van de dood niet verlossen, noch een zwakke bevrijden van een sterke.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zullen een mens van de dood niet verlossen, noch een zwakke bevrijden van een sterke.</i></span>",
+                    "sv1888": "Zij zullen een mens van de dood niet verlossen, noch een zwakke bevrijden van een sterke.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 36,
+                    "text": "Zij zullen een blinde niet weer tot het gezicht brengen, noch een mens, die in nood is, daaruit helpen.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zullen een blinde niet weer tot het gezicht brengen, noch een mens, die in nood is, daaruit helpen.</i></span>",
+                    "sv1888": "Zij zullen een blinde niet weder tot het gezicht brengen, noch een mens, die in nood is, daaruit helpen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 37,
+                    "text": "Zij ontfermen zich niet over de weduwe, en doen geen goed aan de wees.",
+                    "html": "<span class=\"direct-speech\"><i>Zij ontfermen zich niet over de weduwe, en doen geen goed aan de wees.</i></span>",
+                    "sv1888": "Zij ontfermen zich niet der weduwe, en doen geen goed aan de wees.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 38,
+                    "text": "Sommige zijn van hout, sommige verguld en sommige verzilverd, en zijn de stenen gelijk, die men uit de gebergten houwt; maar die hen dienen zullen beschaamd worden.",
+                    "html": "<span class=\"direct-speech\"><i>Sommige zijn van hout, sommige verguld en sommige verzilverd, en zijn de stenen gelijk, die men uit de gebergten houwt; maar die hen dienen zullen beschaamd worden.</i></span>",
+                    "sv1888": "Zij zijn sommige houten, sommige vergulde, en sommige verzilverde, en zijn de stenen gelijk, die men uit de gebergten houwt; maar die hen dienen zullen beschaamd worden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 39,
+                    "text": "Hoe zal men hen dan goden achten of heten?",
+                    "html": "<span class=\"direct-speech\"><i>Hoe zal men hen dan goden achten of heten?</i></span>",
+                    "sv1888": "Hoe zal men hen dan goden achten of heten?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 40,
+                    "text": "Bovendien onteren zich de Chaldeeën zelf, die wanneer zij een stomme zien, die niet spreken kan, zo brengen zij hem tot Bel,",
+                    "html": "<span class=\"direct-speech\"><i>Bovendien onteren zich de Chaldeeën zelf, die wanneer zij een stomme zien, die niet spreken kan, zo brengen zij hem tot Bel,</i></span>",
+                    "sv1888": "Bovendien onteren zich de Chaldeeën zelf, die wanneer zij een stomme zien, die niet spreken kan, zo brengen zij hem tot Bel,",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 41,
+                    "text": "En verzoeken dat hij zou spreken, alsof het hem mogelijk was te verstaan, en hoewel zij het tegendeel bemerken, zo kunnen zij dat niet nalaten, want zij hebben geen gevoel.",
+                    "html": "<span class=\"direct-speech\"><i>En verzoeken dat hij zou spreken, alsof het hem mogelijk was te verstaan, en hoewel zij het tegendeel bemerken, zo kunnen zij dat niet nalaten, want zij hebben geen gevoel.</i></span>",
+                    "sv1888": "Verzoekende dat hij zou spreken, alsof het hem mogelijk ware te verstaan, en hoewel zij het tegendeel bemerken, zo kunnen zij zulks niet nalaten, want zij hebben geen gevoel.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 42,
+                    "text": "Nu de vrouwen met biezenbanden omgord, zitten op de wegen, om rookwerk van zemelen te offeren.",
+                    "html": "<span class=\"direct-speech\"><i>Nu de vrouwen met biezenbanden omgord, zitten op de wegen, om rookwerk van zemelen te offeren.</i></span>",
+                    "sv1888": "Nu de vrouwen met biezenbanden omgord, zitten op de wegen, om rookwerk van zemelen te offeren.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 43,
+                    "text": "En wanneer één van hen, weggerukt door iemand van degenen die daar voorbijgaan, beslapen wordt, zo verwijt zij degene die naast haar gezeten is, dat zij niet zo waardig geacht is als zij, en dat haar biesband niet is verbroken.",
+                    "html": "<span class=\"direct-speech\"><i>En wanneer één van hen, weggerukt door iemand van degenen die daar voorbijgaan, beslapen wordt, zo verwijt zij degene die naast haar gezeten is, dat zij niet zo waardig geacht is als zij, en dat haar biesband niet is verbroken.</i></span>",
+                    "sv1888": "En wanneer een dezer weggerukt zijnde van iemand der genen die daar voorbijgaat, beslapen wordt, zo verwijt die zulks degene die naast haar gezeten is, dat zij des niet waardig ge acht is, gelijk als zij; en dat haar biesband niet is verbroken.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 44,
+                    "text": "Alles wat onder hen gebeurt is leugen, hoe zal men hen dan goden achten of heten?",
+                    "html": "<span class=\"direct-speech\"><i>Alles wat onder hen gebeurt is leugen, hoe zal men hen dan goden achten of heten?</i></span>",
+                    "sv1888": "Alles wat onder hen geschiedt is leugen, hoe zal men hen dan goden achten of heten?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 45,
+                    "text": "Zij zijn van de werkmeesters en goudsmeden toebereid, en daar wordt anders niets van dan de kunstenaars willen dat zij zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zijn van de werkmeesters en goudsmeden toebereid, en daar wordt anders niets van dan de kunstenaars willen dat zij zijn.</i></span>",
+                    "sv1888": "Zij zijn van de werkmeesters en goudsmeden toebereid, en daar wordt anders niets van dan de kunstenaars willen dat zij zijn.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 46,
+                    "text": "En zijzelf, die hen gemaakt hebben, leven geen lange tijd, hoe zullen dan deze goden zijn die door hen gemaakt zijn?",
+                    "html": "<span class=\"direct-speech\"><i>En zijzelf, die hen gemaakt hebben, leven geen lange tijd, hoe zullen dan deze goden zijn die door hen gemaakt zijn?</i></span>",
+                    "sv1888": "En zijzelf, die hen gemaakt hebben, leven geen lange tijd, hoe zullen dan deze goden zijn die door hen gemaakt zijn?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 47,
+                    "text": "Want zij hebben leugens en schande aan de nakomelingen nagelaten.",
+                    "html": "<span class=\"direct-speech\"><i>Want zij hebben leugens en schande aan de nakomelingen nagelaten.</i></span>",
+                    "sv1888": "Want zij hebben leugens en schande de nakomelingen na gelaten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 48,
+                    "text": "Want zo wanneer strijd of een ander kwaad over hen komt, zo beraadslagen de priesters onder elkaar, hoe zij zich samen met hun goden verbergen zullen.",
+                    "html": "<span class=\"direct-speech\"><i>Want zo wanneer strijd of een ander kwaad over hen komt, zo beraadslagen de priesters onder elkaar, hoe zij zich samen met hun goden verbergen zullen.</i></span>",
+                    "sv1888": "Want zo wanneer krijg of een ander kwaad over hen komt, zo beraadslagen de priesters onder elkander, hoe zij zich te zamen met hun goden verbergen zullen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 49,
+                    "text": "Hoe kan men dan niet tasten, dat het geen goden zijn, die zichzelf noch van strijd, noch van ander kwaad kunnen verlossen?",
+                    "html": "<span class=\"direct-speech\"><i>Hoe kan men dan niet tasten, dat het geen goden zijn, die zichzelf noch van strijd, noch van ander kwaad kunnen verlossen?</i></span>",
+                    "sv1888": "Hoe kan men dan niet tasten, dat het geen goden zijn, die zichzelf noch van krijg, noch van ander kwaad kunnen ver lossen?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 50,
+                    "text": "Want omdat zij maar houten, vergulde en verzilverde goden zijn, zo zal het daarna aan alle volken bekend worden, dat zij leugens zijn; en aan alle koningen zal duidelijk worden dat zij geen goden zijn, maar werken van mensenhanden, en dat geen werk van God in hen is.",
+                    "html": "<span class=\"direct-speech\"><i>Want omdat zij maar houten, vergulde en verzilverde goden zijn, zo zal het daarna aan alle volken bekend worden, dat zij leugens zijn; en aan alle koningen zal duidelijk worden dat zij geen goden zijn, maar werken van mensenhanden, en dat geen werk van God in hen is.</i></span>",
+                    "sv1888": "Want dewijl zij maar houten, vergulde en verzilverde goden zijn, zo zal het daarna alle volken bekend worden, dat zij leugens zijn; en alle koningen zal duidelijk worden dat zij geen goden zijn, maar werken van mensenhanden, en dat geen werk Gods in hen is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 51,
+                    "text": "Waaraan zal men dan weten, dat zij geen goden zijn?",
+                    "html": "<span class=\"direct-speech\"><i>Waaraan zal men dan weten, dat zij geen goden zijn?</i></span>",
+                    "sv1888": "Waaraan zal men dan weten, dat zij geen goden zijn?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 52,
+                    "text": "Want zij kunnen geen koning van het land verwekken, en kunnen de mensen geen regen geven.",
+                    "html": "<span class=\"direct-speech\"><i>Want zij kunnen geen koning van het land verwekken, en kunnen de mensen geen regen geven.</i></span>",
+                    "sv1888": "Want zij kunnen geen koning des lands verwekken, en kunnen geen regen de mensen geven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 53,
+                    "text": "Zij houden geen gericht onder hen, en bewaren niemand voor onrecht, omdat zij onmachtig zijn. Zij zijn als kraaien, die tussen hemel en aarde zweven.",
+                    "html": "<span class=\"direct-speech\"><i>Zij houden geen gericht onder hen, en bewaren niemand voor onrecht, omdat zij onmachtig zijn. Zij zijn als kraaien, die tussen hemel en aarde zweven.</i></span>",
+                    "sv1888": "Zij houden geen gericht onder hen, en bewaren niemand voor onrecht, dewijl zij onmachtig zijn. Zij zijn als kraaien, die tussen hemel en aarde zweven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 54,
+                    "text": "Want ook, als het vuur valt in het huis van deze houten, vergulde en verzilverde goden, zo zullen hun priesters wel kunnen ontvluchten en ontkomen, maar zij zullen als balken midden daarin verbrand worden.",
+                    "html": "<span class=\"direct-speech\"><i>Want ook, als het vuur valt in het huis van deze houten, vergulde en verzilverde goden, zo zullen hun priesters wel kunnen ontvluchten en ontkomen, maar zij zullen als balken midden daarin verbrand worden.</i></span>",
+                    "sv1888": "Want ook, als het vuur valt in het huis van deze houten, vergulde en verzilverde goden, zo zullen hun priesters wel kunnen ontvlieden en ontkomen, maar zij zullen als balken midden daarin verbrand worden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 55,
+                    "text": "Zij weerstaan noch koning, noch vijanden, hoe kan men dan achten of aannemen, dat zij goden zijn?",
+                    "html": "<span class=\"direct-speech\"><i>Zij weerstaan noch koning, noch vijanden, hoe kan men dan achten of aannemen, dat zij goden zijn?</i></span>",
+                    "sv1888": "Zij wederstaan noch koning, noch vijanden, hoe kan men dan achten of aannemen, dat zij goden zijn?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 56,
+                    "text": "Noch voor dieven, noch voor rovers, kunnen de houten en verzilverde, en vergulde goden zichzelf beschermen.",
+                    "html": "<span class=\"direct-speech\"><i>Noch voor dieven, noch voor rovers, kunnen de houten en verzilverde, en vergulde goden zichzelf beschermen.</i></span>",
+                    "sv1888": "Noch voor dieven, noch voor rovers, kunnen de houten en verzilverde, en vergulde goden zichzelf beschermen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 57,
+                    "text": "Want de sterken onder hen halen rondom deze het goud en het zilver af, en de kleding die hun omhangt, en gaan weg als zij het hebben, en zij kunnen zichzelf niet helpen;",
+                    "html": "<span class=\"direct-speech\"><i>Want de sterken onder hen halen rondom deze het goud en het zilver af, en de kleding die hun omhangt, en gaan weg als zij het hebben, en zij kunnen zichzelf niet helpen;</i></span>",
+                    "sv1888": "Want de sterken onder hen halen rondom deze af het goud en het zilver, en de kleding die hun omhangt, en gaan weg als zij het hebben, en zij kunnen zichzelf niet helpen;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 58,
+                    "text": "Zodat een koning, die zijn eigen kloekheid bewijst, veel beter is, of een voorwerp dat nuttig is in huis, dat de bezitter gebruikt, dan die versierde goden; of ook een deur in het huis die bewaart wat daarin is, dan die versierde goden; en een houten pilaar in het koninklijk paleis dan die versierde goden.",
+                    "html": "<span class=\"direct-speech\"><i>Zodat een koning, die zijn eigen kloekheid bewijst, veel beter is, of een voorwerp dat nuttig is in huis, dat de bezitter gebruikt, dan die versierde goden; of ook een deur in het huis die bewaart wat daarin is, dan die versierde goden; en een houten pilaar in het koninklijk paleis dan die versierde goden.</i></span>",
+                    "sv1888": "Zodat een koning, die zijn eigen kloekheid bewijst, veel beter is, of een vat dat nuttig is in huis, hetwelk de bezitter gebruikt, dan die versierde goden; of ook een deur in het huis die bewaart hetgeen daarin is, dan die versierde goden; en een houten pilaar in het koninklijk paleis dan die versierde goden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 59,
+                    "text": "Want de zon, en de maan, en de sterren, die blinken als zij uitgezonden worden tot hun gebruik zijn gehoorzaam;",
+                    "html": "<span class=\"direct-speech\"><i>Want de zon, en de maan, en de sterren, die blinken als zij uitgezonden worden tot hun gebruik zijn gehoorzaam;</i></span>",
+                    "sv1888": "Want de zon, en de maan, en de sterren, die blinken als zij uitgezonden worden tot hun gebruik zijn gehoorzaam;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 60,
+                    "text": "Evenzo de bliksem, als hij schijnt, is licht te zien, en zo waait ook de wind in alle landen.",
+                    "html": "<span class=\"direct-speech\"><i>Evenzo de bliksem, als hij schijnt, is licht te zien, en zo waait ook de wind in alle landen.</i></span>",
+                    "sv1888": "Desgelijks de bliksem, als hij schijnt, is licht te zien, en zo waait ook de wind in alle landen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 61,
+                    "text": "En de wolken, als hun door God bevolen is dat zij zullen drijven over de hele wereld, volbrengen wat bevolen is.",
+                    "html": "<span class=\"direct-speech\"><i>En de wolken, als hun door God bevolen is dat zij zullen drijven over de hele wereld, volbrengen wat bevolen is.</i></span>",
+                    "sv1888": "En de wolken, als haar door God bevolen is dat zij zullen drijven over de gehele wereld, volbrengen hetgeen bevolen is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 62,
+                    "text": "En het vuur, als het van boven is afgezonden om de bergen en bossen te verteren, doet wat bevolen is; maar deze zijn die noch in gestalte, noch in kracht gelijk.",
+                    "html": "<span class=\"direct-speech\"><i>En het vuur, als het van boven is afgezonden om de bergen en bossen te verteren, doet wat bevolen is; maar deze zijn die noch in gestalte, noch in kracht gelijk.</i></span>",
+                    "sv1888": "En het vuur, als het van boven is afgezonden om de bergen en bossen te verteren, doet hetgeen bevolen is; doch deze zijn die noch ingestalte, noch in kracht gelijk.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 63,
+                    "text": "Daarom moet men noch houden, noch zeggen, dat zij goden zijn, daar zij niet machtig zijn de mensen straf te oefenen noch wel te doen.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom moet men noch houden, noch zeggen, dat zij goden zijn, daar zij niet machtig zijn de mensen straf te oefenen noch wel te doen.</i></span>",
+                    "sv1888": "Daarom moet men noch houden, noch zeggen, dat zij goden zijn, daar zij niet machtig zijn de mensen straf te oefenen noch wel te doen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 64,
+                    "text": "Omdat u dan weet dat zij geen goden zijn, zo vrees hen niet.",
+                    "html": "<span class=\"direct-speech\"><i>Omdat u dan weet dat zij geen goden zijn, zo vrees hen niet.</i></span>",
+                    "sv1888": "Wetende dan dat zij geen goden zijn, zo vreest hen niet.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 65,
+                    "text": "Want zij kunnen de koningen vloeken noch zegenen.",
+                    "html": "<span class=\"direct-speech\"><i>Want zij kunnen de koningen vloeken noch zegenen.</i></span>",
+                    "sv1888": "Want zij kunnen de koningen vloeken noch zegenen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 66,
+                    "text": "Zij kunnen ook geen tekenen in de hemel onder de heidenen vertonen. Zij kunnen niet schijnen als de zon, noch lichten als de maan.",
+                    "html": "<span class=\"direct-speech\"><i>Zij kunnen ook geen tekenen in de hemel onder de heidenen vertonen. Zij kunnen niet schijnen als de zon, noch lichten als de maan.</i></span>",
+                    "sv1888": "Zij kunnen ook geen tekenen in de hemel onder de heidenen vertonen. Zij kunnen niet schijnen als de zon, noch lichten als de maan.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 67,
+                    "text": "De wilde gedierten zijn beter dan zij, die in een hol vluchten en zichzelf kunnen helpen.",
+                    "html": "<span class=\"direct-speech\"><i>De wilde gedierten zijn beter dan zij, die in een hol vluchten en zichzelf kunnen helpen.</i></span>",
+                    "sv1888": "De wilde gedierten zijn beter dan zij, die in een hol vluchtende zichzelf kunnen helpen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 68,
+                    "text": "Op geen wijze dan is het ons openbaar dat zij goden zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Op geen wijze dan is het ons openbaar dat zij goden zijn.</i></span>",
+                    "sv1888": "Op geen wijze dan is het ons openbaar dat zij goden zijn.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 69,
+                    "text": "Want zoals een vogelverschrikker in een komkommerhof niet bewaren kan, zo zijn ook hun houten, vergulde en verzilverde goden; op dezelfde wijze zijn zij zoals de doornenboom in een hof, waar allerlei gevogelte op zit.",
+                    "html": "<span class=\"direct-speech\"><i>Want zoals een vogelverschrikker in een komkommerhof niet bewaren kan, zo zijn ook hun houten, vergulde en verzilverde goden; op dezelfde wijze zijn zij zoals de doornenboom in een hof, waar allerlei gevogelte op zit.</i></span>",
+                    "sv1888": "Want gelijk een vogelverschrikker in een komkommerhof niet bewaren kan, zo zijn ook hun houten, vergulde en verzilverde goden; op dezelfde wijze zijn zij gelijk de doornenboom in een hof, waar allerlei gevogelte op zit.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 70,
+                    "text": "Evenzo zijn hun houten, en vergulde, en verzilverde goden een dode gelijk, die in het donker geworpen ligt.",
+                    "html": "<span class=\"direct-speech\"><i>Evenzo zijn hun houten, en vergulde, en verzilverde goden een dode gelijk, die in het donker geworpen ligt.</i></span>",
+                    "sv1888": "Insgelijks ook zijn hun houten, en vergulde, en verzilverde goden een dode gelijk, die in het donker geworpen ligt.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 71,
+                    "text": "Men kan ook bemerken dat zij geen goden zijn, aan het scharlaken en purper dat zij aanhebben, en dat verrot; zij zullen ook zelf eindelijk opgegeten worden van de wormen; en zij zullen een spot worden in het land.",
+                    "html": "<span class=\"direct-speech\"><i>Men kan ook bemerken dat zij geen goden zijn, aan het scharlaken en purper dat zij aanhebben, en dat verrot; zij zullen ook zelf eindelijk opgegeten worden van de wormen; en zij zullen een spot worden in het land.</i></span>",
+                    "sv1888": "Men kan ook bemerken dat zij geen goden zijn, aan het scharlaken en purper dat zij aan hebben, en dat verrot; zij zullen ook zelf eindelijk opgegeten worden van de wormen; en zij zullen een spot worden in het land.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 72,
+                    "text": "Zo is dan de rechtvaardige mens beter, die geen afgoden heeft, want hij is ver van bespotting.",
+                    "html": "<span class=\"direct-speech\"><i>Zo is dan de rechtvaardige mens beter, die geen afgoden heeft, want hij is ver van bespotting.</i></span>",
+                    "sv1888": "Zo is dan de rechtvaardige mens beter, die geen afgoden heeft, want hij is verre van bespotting.",
+                    "notes": [],
+                    "references": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,555 @@
+{
+    "book": {
+        "slug": "susanna",
+        "name": "Susanna",
+        "testament": "AP",
+        "order": 50
+    },
+    "intro": "Het derde aanhangsel bij Daniël: namelijk de geschiedenis van Susanna, die geplaatst wordt als het 13e hoofdstuk van Daniël.",
+    "chapters": [
+        {
+            "chapter": 1,
+            "summary": "1 Susanna, de vrouw van Jojakim, een dochter van Chilkia, een mooie en godvrezende vrouw, 15 gaat haar tuin in om zich te wassen, 17 en zendt haar dienstmeisjes weg om zeep te halen. 19 Twee oudsten, die rechters waren en op haar verliefd waren geraakt, proberen haar tot oneer te verleiden, 21 met dreigementen dat zij haar van overspel zullen beschuldigen als zij weigert. 22 Susanna zucht, en heeft liever te sterven. 25 De oudsten maken misbaar en beschuldigen haar valselijk van overspel met een jonge man, 41 waarop zij ter dood veroordeeld en weggeleid wordt. 42 Susanna klaagt haar onschuld bij de Heere, 45 die de jongeman Daniel verwekt, die deze oudsten nader ondervraagt, 54 en hen uit hun eigen mond van valse beschuldiging overtuigt, 62 zodat zij daarom met de dood gestraft worden, 63 en de vader en de man van Susanna de Heere loven.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Susanna en de twee oudsten"
+                },
+                {
+                    "verse": 15,
+                    "title": "De laster in de tuin"
+                },
+                {
+                    "verse": 28,
+                    "title": "Susanna ter dood veroordeeld"
+                },
+                {
+                    "verse": 44,
+                    "title": "Daniël neemt het op voor Susanna"
+                },
+                {
+                    "verse": 51,
+                    "title": "Het verhoor van de oudsten"
+                },
+                {
+                    "verse": 60,
+                    "title": "Susanna gered en de oudsten gestraft"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Daar was een man in Babylon, van wie de naam Jojakim was.",
+                    "html": "Daar was een man in Babylon, van wie de naam Jojakim was.",
+                    "sv1888": "Daar was een man woonachtig te Babylon, wiens naam was Jojakim.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Die nam een vrouw genoemd Susanna, een dochter van Chelkias, die zeer mooi was, en de Heere vreesde.",
+                    "html": "Die nam een vrouw genoemd Susanna, een dochter van Chelkias, die zeer mooi was, en de Heere vreesde.",
+                    "sv1888": "Die nam een vrouw genaamd Susanna, een dochter van Chelkias, welke zeer schoon was, en de Here vrezende.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "Want haar ouders waren rechtvaardig en hadden hun dochter onderwezen naar de wet van Mozes.",
+                    "html": "Want haar ouders waren rechtvaardig en hadden hun dochter onderwezen naar de wet van Mozes.",
+                    "sv1888": "Want hare ouders waren rechtvaardig en hadden hun dochter onderwezen naar de wet van Mozes.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "En Jojakim was zeer rijk, en hij had een hof nabij zijn huis, en de Joden kwamen bij hem samen, omdat hij de aanzienlijkste was van hen allen.",
+                    "html": "En Jojakim was zeer rijk, en hij had een hof nabij zijn huis, en de Joden kwamen bij hem samen, omdat hij de aanzienlijkste was van hen allen.",
+                    "sv1888": "En Jojakim was zeer rijk, en hij had een hof nabij zijn huis, en de Joden kwamen bij hem tezamen, dewijl hij de aanzienlijkste was van hen allen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "En daar werden in hetzelfde jaar twee oudsten uit het volk tot rechters gesteld; van wie de Heere gesproken heeft, dat ongerechtigheid uit Babylon was uitgegaan van de oudsten en rechters, die het volk schenen te regeren.",
+                    "html": "En daar werden in hetzelfde jaar twee oudsten uit het volk tot rechters gesteld; van wie de Heere gesproken heeft, dat ongerechtigheid uit Babylon was uitgegaan van de oudsten en rechters, die het volk schenen te regeren.",
+                    "sv1888": "En daar werden in hetzelfde jaar twee oudsten uit het volk tot rechters gesteld; van welke de Here gesproken heeft, dat ongerechtigheid uit Babylon was uitgegaan van de oudsten en rechters, die het volk schenen te regeren.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "Deze waren steeds in het huis van Jojakim, en tot hen kwamen allen, die enige zaak voor het gericht hadden.",
+                    "html": "Deze waren steeds in het huis van Jojakim, en tot hen kwamen allen, die enige zaak voor het gericht hadden.",
+                    "sv1888": "Deze waren gedurig in het huis van Jojakim, en tot hen kwamen allen, die enige zaak voor het gericht hadden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "En het gebeurde als het volk op de middag was vertrokken, dat Susanna heenging, en wandelde in de hof van haar man.",
+                    "html": "En het gebeurde als het volk op de middag was vertrokken, dat Susanna heenging, en wandelde in de hof van haar man.",
+                    "sv1888": "En het geschiedde als het volk op de middag was vertrokken, dat Susanna heenging, en wandelde in de hof van haar man.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "En de twee oudsten zagen haar alle dagen in de hof gaan en wandelen, en werden over haar met begeerlijkheid ontstoken.",
+                    "html": "En de twee oudsten zagen haar alle dagen in de hof gaan en wandelen, en werden over haar met begeerlijkheid ontstoken.",
+                    "sv1888": "En de twee oudsten zagen haar alle dagen in de hof gaan en wandelen, en werden over haar met begeerlijkheid ontstoken.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "En verkeerden hun eigen zin, en wendden hun ogen af, zodat zij naar de hemel niet zagen, noch aan rechtvaardige gerichten gedachten.",
+                    "html": "En verkeerden hun eigen zin, en wendden hun ogen af, zodat zij naar de hemel niet zagen, noch aan rechtvaardige gerichten gedachten.",
+                    "sv1888": "En verkeerden hun eigen zin, en wendden hun ogen af, zodat zij naar de hemel niet zagen, noch aan rechtvaardige gerichten gedachten.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "En zij waren beiden over haar ontstoken, maar verhaalden elkaar hun pijn niet;",
+                    "html": "En zij waren beiden over haar ontstoken, maar verhaalden elkaar hun pijn niet;",
+                    "sv1888": "En zij waren beiden over haar ontstoken, maar verhaalden elkander hun pijn niet;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "Omdat zij zich schaamden hun lusten te vertellen, en dat zij met haar wilden te doen hebben.",
+                    "html": "Omdat zij zich schaamden hun lusten te vertellen, en dat zij met haar wilden te doen hebben.",
+                    "sv1888": "Overmits zij zich schaamden hun lusten te verhalen, en dat zij met haar wilden te doen hebben.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "En zij namen haar dagelijks ijverig waar om haar te zien;",
+                    "html": "En zij namen haar dagelijks ijverig waar om haar te zien;",
+                    "sv1888": "En zij namen haar dagelijks naarstig waar om haar te zien;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "En zeiden de één tot de ander: Nu dan, laat ons naar huis gaan, want het is het uur van het middagmaal.",
+                    "html": "En zeiden de één tot de ander: <span class=\"direct-speech\"><i>Nu dan, laat ons naar huis gaan, want het is het uur van het middagmaal.</i></span>",
+                    "sv1888": "En zeiden de een tot de ander: Welaan, laat ons naar huis gaan, want het is de ure des middagmaals.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "En toen zij uitgegaan waren, scheidden zij van elkaar, en zij keerden weer, en kwamen tegelijk bijeen, en als zij elkaar naar de oorzaak vroegen, bekenden zij aan elkaar hun begeerlijkheid; en toen beraamden zij samen gelegen tijd, wanneer zij haar zouden kunnen alleen vinden.",
+                    "html": "En toen zij uitgegaan waren, scheidden zij van elkaar, en zij keerden weer, en kwamen tegelijk bijeen, en als zij elkaar naar de oorzaak vroegen, bekenden zij aan elkaar hun begeerlijkheid; en toen beraamden zij samen gelegen tijd, wanneer zij haar zouden kunnen alleen vinden.",
+                    "sv1888": "En uitgegaan zijnde, scheidden zij van elkander, en wederkerende, kwamen zij tegelijk bijeen, en als zij elkander naar de oorzaak vroegen, bekenden zij aan elkander hun begeerlijkheid; en toen beraamden zij in het gemeen te zamen gelegen tijd, wanneer zij haar zouden kunnen alleen vinden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "En het gebeurde toen zij een bekwame dag waargenomen hadden, kwam Susanna zoals zij dagelijks gewoon was, met twee dienaressen alleen en wilde zich in de hof wassen, omdat het zeer heet was.",
+                    "html": "En het gebeurde toen zij een bekwame dag waargenomen hadden, kwam Susanna zoals zij dagelijks gewoon was, met twee dienaressen alleen en wilde zich in de hof wassen, omdat het zeer heet was.",
+                    "sv1888": "En het geschiedde toen zij een bekwame dag waargenomen hadden, kwam Susanna gelijk zij dagelijks gewoon was, met twee dienstmaagden alleen en wilde zich in de hof wassen, overmits het zeer heet was.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 16,
+                    "text": "En daar was niemand dan de twee oudsten, die daarin verborgen waren, en haar waarnamen.",
+                    "html": "En daar was niemand dan de twee oudsten, die daarin verborgen waren, en haar waarnamen.",
+                    "sv1888": "En aldaar was niemand dan de twee oudsten, die daarin verborgen waren, en haar waarnamen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 17,
+                    "text": "En zij zei tot haar maagden: Haal mij nu zalf en zeep, en sluit de deuren van de hof, opdat ik mij mag wassen.",
+                    "html": "En zij zei tot haar maagden: <span class=\"direct-speech\"><i>Haal mij nu zalf en zeep, en sluit de deuren van de hof, opdat ik mij mag wassen.</i></span>",
+                    "sv1888": "En zij zeide tot haar maagden: Haalt mij nu zalf en zeep, en sluit de deuren van de hof, opdat ik mij mag wassen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 18,
+                    "text": "En zij deden als zij zei, en zij sloten de deuren van de hof toe, en gingen door een zijdeur om te halen wat haar was bevolen; en zij zagen de oudsten niet, omdat zij zich verstopt hadden.",
+                    "html": "En zij deden als zij zei, en zij sloten de deuren van de hof toe, en gingen door een zijdeur om te halen wat haar was bevolen; en zij zagen de oudsten niet, omdat zij zich verstopt hadden.",
+                    "sv1888": "En zij deden als zij zeide, en zij sloten de deuren van de hof toe, en gingen door een zijdeur om te halen hetgeen haar was bevolen; en zij zagen de oudsten niet, omdat zij zich verstoken hadden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 19,
+                    "text": "En het gebeurde als de maagden uitgegaan waren, dat de twee oudsten opstonden, en liepen tot haar, en zeiden:",
+                    "html": "En het gebeurde als de maagden uitgegaan waren, dat de twee oudsten opstonden, en liepen tot haar, en zeiden:",
+                    "sv1888": "En het geschiedde als de maagden uitgegaan waren, dat de twee oudsten opstonden, en liepen tot haar, en zeiden:",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 20,
+                    "text": "Zie de deuren van de hof zijn gesloten, en niemand ziet ons, en wij zijn met lust tegen u ontstoken, daarom doe onze wil en wees bij ons.",
+                    "html": "<span class=\"direct-speech\"><i>Zie de deuren van de hof zijn gesloten, en niemand ziet ons, en wij zijn met lust tegen u ontstoken, daarom doe onze wil en wees bij ons.</i></span>",
+                    "sv1888": "Zie de deuren van de hof zijn gesloten, en niemand ziet ons, en wij zijn met lust tegen u ontstoken, daarom doe onze wil en zijt bij ons.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 21,
+                    "text": "Maar zo niet zullen wij tegen u getuigen dat een jongeman bij u is geweest, en dat u daarom uw dienaressen van u hebt weggezonden.",
+                    "html": "<span class=\"direct-speech\"><i>Maar zo niet zullen wij tegen u getuigen dat een jongeman bij u is geweest, en dat u daarom uw dienaressen van u hebt weggezonden.</i></span>",
+                    "sv1888": "Doch indien niet zo zullen wij tegen u getuigen dat een jong gezel bij u is geweest, en dat gij daarom uw dienstmaagden van u hebt weggezonden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 22,
+                    "text": "En Susanna zuchtte zwaar en sprak: Mij is van alle zijden bang, want als ik dat doe, zo ben ik de dood schuldig; en als ik het niet doe, zo zal ik uw handen niet ontvluchten.",
+                    "html": "En Susanna zuchtte zwaar en sprak: <span class=\"direct-speech\"><i>Mij is van alle zijden bang, want als ik dat doe, zo ben ik de dood schuldig; en als ik het niet doe, zo zal ik uw handen niet ontvluchten.</i></span>",
+                    "sv1888": "En Susanna zuchtte zwaar en sprak: Mij is van alle zijden bang, want, indien ik dat doe, zo ben ik des doods; en indien ik het niet doe, zo zal ik uw handen niet ontvlieden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 23,
+                    "text": "Maar het is mij raadzamer dat niet te doen en in uw handen te vallen, dan te zondigen tegen de Heere.",
+                    "html": "<span class=\"direct-speech\"><i>Maar het is mij raadzamer dat niet te doen en in uw handen te vallen, dan te zondigen tegen de Heere.</i></span>",
+                    "sv1888": "Doch het is mij raadzamer zulks niet doende in uw handen te vallen, dan te zondigen tegen de Here.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 24,
+                    "text": "En Susanna riep met luide stem, en de twee oudsten riepen ook tegen haar.",
+                    "html": "En Susanna riep met luide stem, en de twee oudsten riepen ook tegen haar.",
+                    "sv1888": "En Susanna riep met luider stem, en de twee oudsten riepen ook tegen haar.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 25,
+                    "text": "En de ene van hen liep toe en deed de deuren van de hof open.",
+                    "html": "En de ene van hen liep toe en deed de deuren van de hof open.",
+                    "sv1888": "En de ene van hen toelopende deed de deuren van de hof open.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 26,
+                    "text": "Toen nu die van het huisgezin het geroep, dat in de hof was hoorden, zo liepen zij daarin door de zijdeur, om te zien wat haar gebeurd was.",
+                    "html": "Toen nu die van het huisgezin het geroep, dat in de hof was hoorden, zo liepen zij daarin door de zijdeur, om te zien wat haar gebeurd was.",
+                    "sv1888": "Toen nu die van het huisgezin het geroep, dat in de hof was hoorden, zo liepen zij daarin door de zijdeur, om te zien wat haar geschied was.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 27,
+                    "text": "Toen nu de oudsten hun redenen zeiden, zo hebben zich de knechten zeer geschaamd, want nooit was zulk een rede van Susanna door iemand gesproken.",
+                    "html": "Toen nu de oudsten hun redenen zeiden, zo hebben zich de knechten zeer geschaamd, want nooit was zulk een rede van Susanna door iemand gesproken.",
+                    "sv1888": "Toen nu de oudsten hun redenen zeiden, zo hebben zich de knechten zeer geschaamd, want nooit was zulk een rede van Susanna door iemand gesproken.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 28,
+                    "text": "En het gebeurde op de volgende dag, als het volk samenkwam in het huis van haar man Jojakim, dat de twee oudsten ook kwamen vol van boos voornemen tegen Susanna, om haar te doen doden;",
+                    "html": "En het gebeurde op de volgende dag, als het volk samenkwam in het huis van haar man Jojakim, dat de twee oudsten ook kwamen vol van boos voornemen tegen Susanna, om haar te doen doden;",
+                    "sv1888": "En het geschiedde des anderen daags, als het volk tezamen kwam ten huize van haar man Jojakim, dat de twee oudsten ook kwamen vol van boos voornemen tegen Susanna, om haar te doen doden;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 29,
+                    "text": "En zeiden tot het volk: Zend om Susanna, de dochter van Chelkias, de huisvrouw van Jojakim, en zij zonden om haar.",
+                    "html": "En zeiden tot het volk: <span class=\"direct-speech\"><i>Zend om Susanna, de dochter van Chelkias, de huisvrouw van Jojakim,</i></span> en zij zonden om haar.",
+                    "sv1888": "En zeiden tot het volk: Zend om Susanna, de dochter van Chelkias, de huisvrouw van Jojakim, en zij zonden om haar.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 30,
+                    "text": "En zij kwam met haar ouders, en met haar kinderen, en met al haar familie.",
+                    "html": "En zij kwam met haar ouders, en met haar kinderen, en met al haar familie.",
+                    "sv1888": "En zij kwam met haar ouders, en met haar kinderen, en met al haar maagschap.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 31,
+                    "text": "Maar Susanna was zeer teder en mooi van gezicht.",
+                    "html": "Maar Susanna was zeer teder en mooi van gezicht.",
+                    "sv1888": "Doch Susanna was zeer teder en schoon van gezicht.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 32,
+                    "text": "Daarom bevalen deze booswichten dat zij haar aangezicht zou ontdekken, want zij was gedekt, opdat zij zich aan haar schoonheid mochten verzadigen.",
+                    "html": "Daarom bevalen deze booswichten dat zij haar aangezicht zou ontdekken, want zij was gedekt, opdat zij zich aan haar schoonheid mochten verzadigen.",
+                    "sv1888": "Daarom bevalen deze booswichten dat zij haar aangezicht zou ontdekken, want zij was gedekt, opdat zij zich aan haar schoonheid mochten verzadigen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 33,
+                    "text": "En die bij haar waren, en allen die haar zagen, huilden.",
+                    "html": "En die bij haar waren, en allen die haar zagen, huilden.",
+                    "sv1888": "En die bij haar waren, en allen die haar zagen, weenden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 34,
+                    "text": "En de twee oudsten stonden op in het midden van het volk, en legden de handen op haar hoofd.",
+                    "html": "En de twee oudsten stonden op in het midden van het volk, en legden de handen op haar hoofd.",
+                    "sv1888": "En de twee oudsten stonden op in het midden van het volk, en legden de handen op haar hoofd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 35,
+                    "text": "Maar zij huilde, en zag op naar de hemel, want haar hart vertrouwde op de Heere.",
+                    "html": "Maar zij huilde, en zag op naar de hemel, want haar hart vertrouwde op de Heere.",
+                    "sv1888": "Maar zij weende, en zag op naar de hemel, want haar hart vertrouwde op de Here.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 36,
+                    "text": "En de oudsten zeiden: Toen wij in de hof alleen wandelden, kwam deze met twee dienaressen, en sloot de deuren van de hof toe en zond de maagden van haar weg;",
+                    "html": "En de oudsten zeiden: <span class=\"direct-speech\"><i>Toen wij in de hof alleen wandelden, kwam deze met twee dienaressen, en sloot de deuren van de hof toe en zond de maagden van haar weg;</i></span>",
+                    "sv1888": "En de oudsten zeiden: Toen wij in de hof alleen wandelden, kwam deze met twee dienstmaagden, en sloot de deuren van de hof toe en zond de maagden van haar weg;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 37,
+                    "text": "Een jongeman kwam tot haar, die verstopt was, en legde zich bij haar.",
+                    "html": "<span class=\"direct-speech\"><i>Een jongeman kwam tot haar, die verstopt was, en legde zich bij haar.</i></span>",
+                    "sv1888": "Een jong gezel kwam tot haar, die verstoken was, en legde zich bij haar.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 38,
+                    "text": "Maar wij, die in de hoek van de hof waren, en deze schande zagen, liepen naar haar toe;",
+                    "html": "<span class=\"direct-speech\"><i>Maar wij, die in de hoek van de hof waren, en deze schande zagen, liepen naar haar toe;</i></span>",
+                    "sv1888": "Maar wij zijnde in de hoek van de hof, en deze schande ziende, liepen naar haar toe;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 39,
+                    "text": "En toen wij hen bij elkaar zagen, konden wij de jongeman niet machtig worden, omdat hij sterker was dan wij; en hij deed de deuren open en sprong weg.",
+                    "html": "<span class=\"direct-speech\"><i>En toen wij hen bij elkaar zagen, konden wij de jongeman niet machtig worden, omdat hij sterker was dan wij; en hij deed de deuren open en sprong weg.</i></span>",
+                    "sv1888": "En ziende hen bij elkander, konden wij de gezel niet machtig worden, omdat hij sterker was dan wij; en hij deed de deuren open en sprong weg.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 40,
+                    "text": "Maar deze grepen wij en vroegen haar wie de jongeling was, en zij wilde ons dat niet zeggen. Dit getuigen wij.",
+                    "html": "<span class=\"direct-speech\"><i>Maar deze grepen wij en vroegen haar wie de jongeling was, en zij wilde ons dat niet zeggen. Dit getuigen wij.</i></span>",
+                    "sv1888": "Doch deze grepen wij en vraagden haar wie de jongeling was, en zij wilde ons zulks niet zeggen. Dit getuigen wij.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 41,
+                    "text": "En de vergadering geloofde hen als oudsten en rechters van het volk, en veroordeelde haar om te sterven.",
+                    "html": "En de vergadering geloofde hen als oudsten en rechters van het volk, en veroordeelde haar om te sterven.",
+                    "sv1888": "En de vergadering geloofde hen als oudsten en rechters van het volk, en veroordeelden haar om te sterven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 42,
+                    "text": "Maar Susanna riep uit met luide stem, en zei: O eeuwige God, die een kenner bent van de verborgen dingen, en die alle dingen weet voordat zij zijn,",
+                    "html": "Maar Susanna riep uit met luide stem, en zei: <span class=\"direct-speech\"><i>O eeuwige God, die een kenner bent van de verborgen dingen, en die alle dingen weet voordat zij zijn,</i></span>",
+                    "sv1888": "Doch Susanna riep uit met luider stem, en zeide: O eeuwige God, die een kenner zijt der verborgen dingen, en die alle dingen weet eer zij zijn,",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 43,
+                    "text": "U weet dat zij leugens tegen mij getuigen, en zie ik moet sterven daar ik niets gedaan heb van wat deze tegen mij boos getuigen.",
+                    "html": "<span class=\"direct-speech\"><i>U weet dat zij leugens tegen mij getuigen, en zie ik moet sterven daar ik niets gedaan heb van wat deze tegen mij boos getuigen.</i></span>",
+                    "sv1888": "Gij weet dat zij leugens tegen mij getuigen, en zie ik moet sterven daar ik niets gedaan heb van hetgeen deze tegen mij boos getuigen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 44,
+                    "text": "En God hoorde haar stem.",
+                    "html": "En God hoorde haar stem.",
+                    "sv1888": "En God hoorde haar stem.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 45,
+                    "text": "En als men haar wegvoerde tot de dood, zo verwekte God de heilige geest van een jongeling, die genoemd was Daniël.",
+                    "html": "En als men haar wegvoerde tot de dood, zo verwekte God de heilige geest van een jongeling, die genoemd was Daniël.",
+                    "sv1888": "En als men haar wegvoerde tot de dood, zo verwekte God de heilige geest van een jongeling, die genaamd was Daniël.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 46,
+                    "text": "En hij riep met luide stem: Ik ben rein van dit bloed;",
+                    "html": "En hij riep met luide stem: <span class=\"direct-speech\"><i>Ik ben rein van dit bloed;</i></span>",
+                    "sv1888": "En hij riep met luider stem: Ik ben rein van dit bloed;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 47,
+                    "text": "En het hele volk wendde zich om naar hem, en zei: Wat rede is dit die u gesproken hebt?",
+                    "html": "En het hele volk wendde zich om naar hem, en zei: <span class=\"direct-speech\"><i>Wat rede is dit die u gesproken hebt?</i></span>",
+                    "sv1888": "En het ganse volk wendde zich om naar hem, en zeide: Wat rede is dit die gij gesproken hebt?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 48,
+                    "text": "Maar hij stond in het midden van hen, en zei: Bent u Israëlieten zo dwaas, dat u een dochter van Israël veroordeelt, voordat u de zaak onderzocht en de zekerheid daarvan verstaan hebt?",
+                    "html": "Maar hij stond in het midden van hen, en zei: <span class=\"direct-speech\"><i>Bent u Israëlieten zo dwaas, dat u een dochter van Israël veroordeelt, voordat u de zaak onderzocht en de zekerheid daarvan verstaan hebt?</i></span>",
+                    "sv1888": "Doch hij staande in het midden van hen, zeide: Zijt gij kinderen Israëls zo dwaas, dat gij een dochter Israëls veroordeelt, eer gij de zaak onderzocht en de zekerheid daarvan verstaan hebt?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 49,
+                    "text": "Keer weer naar het gericht, want deze hebben valse dingen tegen haar getuigd.",
+                    "html": "<span class=\"direct-speech\"><i>Keer weer naar het gericht, want deze hebben valse dingen tegen haar getuigd.</i></span>",
+                    "sv1888": "Keert weder naar het gericht, want dezen hebben valse dingen tegen haar getuigd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 50,
+                    "text": "En het hele volk keerde met haast weer; en de oudsten zeiden tot hem: Kom hierheen, en zit in het midden van ons, en onderricht ons, omdat God u het rechterambt heeft gegeven.",
+                    "html": "En het hele volk keerde met haast weer; en de oudsten zeiden tot hem: <span class=\"direct-speech\"><i>Kom hierheen, en zit in het midden van ons, en onderricht ons, omdat God u het rechterambt heeft gegeven.</i></span>",
+                    "sv1888": "En het ganse volk keerde met haast weder; en de oudsten zeiden tot hem: Kom herwaarts, en zit in het midden van ons, en onderricht ons, dewijl God u het rechterambt heeft gegeven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 51,
+                    "text": "En Daniël sprak tot hen: Scheid de één ver van de ander, en ik zal hen ondervragen.",
+                    "html": "En Daniël sprak tot hen: <span class=\"direct-speech\"><i>Scheid de één ver van de ander, en ik zal hen ondervragen.</i></span>",
+                    "sv1888": "En Daniël sprak tot hen: Scheidt de een ver van de ander, en ik zal hen ondervragen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 52,
+                    "text": "Als nu de één van de ander gescheiden was, zo riep hij de één van hen, en zei tot hem: U, die oud geworden bent in boze dagen, nu zijn uw zonden op u gekomen, die u tevoren hebt gedaan.",
+                    "html": "Als nu de één van de ander gescheiden was, zo riep hij de één van hen, en zei tot hem: <span class=\"direct-speech\"><i>U, die oud geworden bent in boze dagen, nu zijn uw zonden op u gekomen, die u tevoren hebt gedaan.</i></span>",
+                    "sv1888": "Als nu de een van de ander gescheiden was, zo riep hij de een van hen, en zeide tot hem: Gij verouderde in boze dagen, nu zijn uw zonden op u gekomen, die gij te voren hebt gedaan.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 53,
+                    "text": "Als u onrechtvaardige oordelen oordeelde, en de onschuldige veroordeelde, maar de schuldige losliet; daar de Heere zegt: U zult de onschuldige en rechtvaardige niet doden.",
+                    "html": "<span class=\"direct-speech\"><i>Als u onrechtvaardige oordelen oordeelde, en de onschuldige veroordeelde, maar de schuldige losliet; daar de Heere zegt: <span class=\"god-speaks\"><i>U zult de onschuldige en rechtvaardige niet doden.</i></span></i></span>",
+                    "sv1888": "Als gij onrechtvaardige oordelen oordeeldet, en de onschuldige veroordeeldet, maar de schuldige losliet; daar de Here zegt: Gij zult de onschuldige en rechtvaardige niet doden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 54,
+                    "text": "Nu dan, als u deze gezien hebt, zo zeg onder welke boom u hen bij elkaar hebt zien verkeren, en hij zei: Onder een mastiekboom.",
+                    "html": "<span class=\"direct-speech\"><i>Nu dan, als u deze gezien hebt, zo zeg onder welke boom u hen bij elkaar hebt zien verkeren,</i></span> en hij zei: <span class=\"direct-speech\"><i>Onder een mastiekboom.</i></span>",
+                    "sv1888": "Nu welaan dan, indien gij deze gezien hebt, zo zeg onder welke boom gij hen bij elkander hebt zien verkeren, en hij zeide: Onder een mastiekboom.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 55,
+                    "text": "Toen zei Daniël: Zeer wel, u hebt tegen uw eigen hoofd gelogen; want de engel van de Heere zal nu bevel van God ontvangen, en u midden doorklieven.",
+                    "html": "Toen zei Daniël: <span class=\"direct-speech\"><i>Zeer wel, u hebt tegen uw eigen hoofd gelogen; want de engel van de Heere zal nu bevel van God ontvangen, en u midden doorklieven.</i></span>",
+                    "sv1888": "Toen zeide Daniël: Zeer wel, gij hebt tegen uw eigen hoofd gelogen; want de engel des Heren zal nu bevel van God ontvangen, en u midden doorklieven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 56,
+                    "text": "En als hij deze had doen weggaan, beval hij dat men de ander zou voorbrengen, en zei tot hem: U zaad van Kanaän en niet van Juda, de schoonheid heeft u bedrogen, en de begeerlijkheid heeft uw hart verkeerd.",
+                    "html": "En als hij deze had doen weggaan, beval hij dat men de ander zou voorbrengen, en zei tot hem: <span class=\"direct-speech\"><i>U zaad van Kanaän en niet van Juda, de schoonheid heeft u bedrogen, en de begeerlijkheid heeft uw hart verkeerd.</i></span>",
+                    "sv1888": "En als hij deze had doen weggaan, beval hij dat men de ander zou voorbrengen, en zeide tot hem: Gij zaad van Kanaän en niet van Juda, de schoonheid heeft u bedrogen, en de begeerlijkheid heeft uw hart verkeerd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 57,
+                    "text": "Zo hebt u de dochters van Israël gedaan, en die hebben door vrees zich met u vermengd, maar deze dochter van Juda heeft uw boosheid niet verdragen.",
+                    "html": "<span class=\"direct-speech\"><i>Zo hebt u de dochters van Israël gedaan, en die hebben door vrees zich met u vermengd, maar deze dochter van Juda heeft uw boosheid niet verdragen.</i></span>",
+                    "sv1888": "Alzo hebt gij de dochters van Israël gedaan, en die hebben door vrees zich met u vermengd, maar deze dochter van Juda heeft uw boosheid niet verdragen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 58,
+                    "text": "Nu dan zeg mij, onder wat boom hebt u haar gegrepen, daar zij met elkaar verkeerden, en hij zei: Onder een eik.",
+                    "html": "<span class=\"direct-speech\"><i>Nu dan zeg mij, onder wat boom hebt u haar gegrepen, daar zij met elkaar verkeerden,</i></span> en hij zei: <span class=\"direct-speech\"><i>Onder een eik.</i></span>",
+                    "sv1888": "Nu dan zeg mij, onder wat boom hebt gij haar gegrepen, daar zij met elkander verkeerden, en hij zeide: Onder een eik.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 59,
+                    "text": "Toen zei Daniël tot hem: Zeer wel, u hebt ook tegen uw eigen hoofd gelogen, want de engel van God, die het zwaard heeft, wacht op u, om u middendoor te houwen, opdat hij u uitroeit.",
+                    "html": "Toen zei Daniël tot hem: <span class=\"direct-speech\"><i>Zeer wel, u hebt ook tegen uw eigen hoofd gelogen, want de engel van God, die het zwaard heeft, wacht op u, om u middendoor te houwen, opdat hij u uitroeit.</i></span>",
+                    "sv1888": "Toen zeide Daniël tot hem: Zeer wel, gij hebt ook tegen uw eigen hoofd gelogen, want de engel Gods, die het zwaard heeft, wacht op u, om u middendoor te houwen, opdat hij ulieden uitroeie.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 60,
+                    "text": "En de hele vergadering riep uit met luide stem, en loofden God, die een Verlosser is van degenen die op Hem hopen,",
+                    "html": "En de hele vergadering riep uit met luide stem, en loofden God, die een Verlosser is van degenen die op Hem hopen,",
+                    "sv1888": "En de gehele vergadering riep uit met luider stem, en loofden God, die een Verlosser is dergenen die op hem hopen,",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 61,
+                    "text": "En stonden op tegen de twee oudsten, omdat Daniël hen uit hun eigen mond van valse getuigenis had overtuigd.",
+                    "html": "En stonden op tegen de twee oudsten, omdat Daniël hen uit hun eigen mond van valse getuigenis had overtuigd.",
+                    "sv1888": "En stonden op tegen de twee oudsten, overmits Daniël hen uit hun eigen mond van valse getuigenis had overtuigd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 62,
+                    "text": "En zij hebben hun gedaan naar de wet van Mozes, op dezelfde wijze als zij hun naaste boos meenden te doen, en hebben hen gedood, en het onschuldige bloed is op die dag verlost geworden.",
+                    "html": "En zij hebben hun gedaan naar de wet van Mozes, op dezelfde wijze als zij hun naaste boos meenden te doen, en hebben hen gedood, en het onschuldige bloed is op die dag verlost geworden.",
+                    "sv1888": "En zij hebben hun gedaan naar de wet van Mozes, op zodanige wijze als zij hun naaste boos meenden te doen, en hebben hen gedood, en het onschuldige bloed is op die dag verlost geworden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 63,
+                    "text": "Maar Chelkias, en zijn huisvrouw, loofden God over hun dochter Susanna, met Jojakim haar man, en haar hele familie, omdat geen oneerlijke zaak in haar was gevonden.",
+                    "html": "Maar Chelkias, en zijn huisvrouw, loofden God over hun dochter Susanna, met Jojakim haar man, en haar hele familie, omdat geen oneerlijke zaak in haar was gevonden.",
+                    "sv1888": "Doch Chelkias, en zijn huisvrouw, loofden God over hun dochter Susanna, met Jojakim haar man, en haar ganse maagschap, omdat geen oneerlijke zaak in haar was gevonden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 64,
+                    "text": "En Daniël werd groot voor het volk, van die dag aan en daarna.",
+                    "html": "En Daniël werd groot voor het volk, van die dag aan en daarna.",
+                    "sv1888": "En Daniël werd groot voor het volk, van die dag aan en daarna.",
+                    "notes": [],
+                    "references": []
+                }
+            ]
+        }
+    ]
+}

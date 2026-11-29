@@ -1,0 +1,359 @@
+{
+    "book": {
+        "slug": "belenddedraak",
+        "name": "Bel en de draak",
+        "testament": "AP",
+        "order": 51
+    },
+    "intro": "Het vierde aanhangsel aan Daniël: namelijk de geschiedenis van Bel en de Draak te Babel, die geplaatst wordt als het veertiende hoofdstuk van Daniël.",
+    "chapters": [
+        {
+            "chapter": 1,
+            "summary": "1 Daniël staat in hoog aanzien bij koning Cyrus, en weigert de afgod Bel te aanbidden. 13 Ontdekt het bedrog van de priesters van Bel, 21 die daarom gedood worden. 22 Hij doet de draak, die de Babyloniërs aanbaden, barsten. 27 Waarover de Babyloniërs verstoord zijnde, Daniël bij de koning beschuldigen en hem in de leeuwenkuil werpen, die in zes dagen niet gespijzigd werden. 32 Daniël wordt door Habakuk gespijzigd, 39 en door de koning op de zevende dag nog levend gevonden, 40 die de God van Daniël looft en de vijanden van Daniël in dezelfde kuil werpt, waar zij terstond verslonden worden.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Daniël en de afgod Bel"
+                },
+                {
+                    "verse": 22,
+                    "title": "Daniël doodt de draak"
+                },
+                {
+                    "verse": 27,
+                    "title": "Daniël in de leeuwenkuil en Habakuk"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "En de koning Astyages werd verzameld tot zijn vaders, en Cyrus uit Perzië nam zijn koninkrijk over, en Daniël was altijd met de koning, en was heerlijker dan alle vrienden van de koning.",
+                    "html": "En de koning Astyages werd verzameld tot zijn vaders, en Cyrus uit Perzië nam zijn koninkrijk over, en Daniël was altijd met de koning, en was heerlijker dan alle vrienden van de koning.",
+                    "sv1888": "En de koning Astyages werd vergaderd tot zijn vaderen, en Cyrus uit Perzië nam zijn koninkrijk over, en Daniël was altijd met de koning, en was heerlijker dan alle vrienden des konings.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "De Babyloniërs hadden een afgod, die genoemd was Bel; aan deze werden alle dagen ten koste gelegd twaalf schepel meel, en veertig schapen, en zes metreten wijn.",
+                    "html": "De Babyloniërs hadden een afgod, die genoemd was Bel; aan deze werden alle dagen ten koste gelegd twaalf schepel meel, en veertig schapen, en zes metreten wijn.",
+                    "sv1888": "De Babyloniërs hadden een afgod, die genoemd was Bel; aan deze werden alle dagen ten koste gelegd twaalf schepel meel, en veertig schapen, en zes metreten wijn.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "En de koning eerde die, en ging dagelijks heen, om die te aanbidden, maar Daniël aanbad God. En de koning zei tot hem: Waarom bidt u Bel niet aan?",
+                    "html": "En de koning eerde die, en ging dagelijks heen, om die te aanbidden, maar Daniël aanbad God. En de koning zei tot hem: <span class=\"direct-speech\"><i>Waarom bidt u Bel niet aan?</i></span>",
+                    "sv1888": "En de koning eerde die, en ging dagelijks heen, om die te aanbidden, doch Daniël aanbad God. En de koning zeide tot hem: Waarom bidt gij Bel niet aan?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "En hij zei: Omdat ik geen afgoden, die met handen gemaakt zijn, aanbid, maar de levende God, die de hemel geschapen heeft, en de aarde, en die heerschappij heeft over alle vlees.",
+                    "html": "En hij zei: <span class=\"direct-speech\"><i>Omdat ik geen afgoden, die met handen gemaakt zijn, aanbid, maar de levende God, die de hemel geschapen heeft, en de aarde, en die heerschappij heeft over alle vlees.</i></span>",
+                    "sv1888": "En hij zeide: Omdat ik geen afgoden, die met handen gemaakt zijn, aanbid, maar de levende God, die de hemel geschapen heeft, en de aarde, en die heerschappij heeft over alle vlees.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "En de koning sprak tot hem: Denkt u dan niet dat Bel een levende god is? of ziet u niet hoe veel hij dagelijks eet?",
+                    "html": "En de koning sprak tot hem: <span class=\"direct-speech\"><i>Denkt u dan niet dat Bel een levende god is? of ziet u niet hoe veel hij dagelijks eet?</i></span>",
+                    "sv1888": "En de koning sprak tot hem: Dunkt u dan niet dat Bel een levende god is? of ziet gij niet hoe veel hij dagelijks eet?",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "Maar Daniël lachte en zei: Laat u niet verleiden, o koning; want deze Bel is van binnen leem, maar van buiten koper, en hij heeft nooit gegeten noch gedronken.",
+                    "html": "Maar Daniël lachte en zei: <span class=\"direct-speech\"><i>Laat u niet verleiden, o koning; want deze Bel is van binnen leem, maar van buiten koper, en hij heeft nooit gegeten noch gedronken.</i></span>",
+                    "sv1888": "Maar Daniël lachte en zeide: Laat u niet verleiden, o koning; want deze Bel is van binnen leem, maar van buiten koper, en hij heeft nooit gegeten noch gedronken.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "En de koning werd vertoornd, deed zijn priesters roepen en zei tot hen: Als u mij niet zegt wie deze kost opeet, zo zult u sterven.",
+                    "html": "En de koning werd vertoornd, deed zijn priesters roepen en zei tot hen: <span class=\"direct-speech\"><i>Als u mij niet zegt wie deze kost opeet, zo zult u sterven.</i></span>",
+                    "sv1888": "En de koning vertoornd zijnde, deed zijn priesters roepen en zeide tot hen: Indien gijlieden mij niet zegt wie deze kost opeet, zo zult gij sterven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar als u bewijzen zult, dat Bel deze dingen opeet, zo zal Daniël sterven, want hij heeft tegen Bel gelasterd; en Daniël zei tot de koning: Het gebeure naar uw woord.",
+                    "html": "<span class=\"direct-speech\"><i>Maar als u bewijzen zult, dat Bel deze dingen opeet, zo zal Daniël sterven, want hij heeft tegen Bel gelasterd;</i></span> en Daniël zei tot de koning: <span class=\"direct-speech\"><i>Het gebeure naar uw woord.</i></span>",
+                    "sv1888": "Maar indien gijlieden bewijzen zult, dat Bel deze dingen opeet, zo zal Daniël sterven, want hij heeft tegen Bel gelasterd; en Daniël zeide tot de koning: Het geschiede naar uw woord.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "En de priesters van Bel waren zeventig, zonder de vrouwen en kinderen en de koning ging met Daniël in het huis van Bel.",
+                    "html": "En de priesters van Bel waren zeventig, zonder de vrouwen en kinderen en de koning ging met Daniël in het huis van Bel.",
+                    "sv1888": "En de priesters van Bel waren zeventig, zonder de vrouwen en kinderen en de koning ging met Daniël in het huis van Bel.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "De priesters zeiden: Zie, wij gaan heen uit; en u heer koning, zet zelf het voedsel daar, en stel de drank daar, nadat hij ingeschonken is, en sluit de deur toe, en verzegel die, met uw ring;",
+                    "html": "De priesters zeiden: <span class=\"direct-speech\"><i>Zie, wij gaan heen uit; en u heer koning, zet zelf het voedsel daar, en stel de drank daar, nadat hij ingeschonken is, en sluit de deur toe, en verzegel die, met uw ring;</i></span>",
+                    "sv1888": "De priesters zeiden: Zie, wij gaan henen uit; en gij heer koning, zet zelf de spijze daar, en stel de drank daar, nadat hij ingeschonken is, en sluit de deur toe, en verzegel die, met uw ring;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "En kom morgen vroeg, en als u niet vindt dat alles door Bel opgegeten is, zo zullen wij sterven, of Daniël zal sterven die tegen ons heeft gelogen.",
+                    "html": "<span class=\"direct-speech\"><i>En kom morgen vroeg, en als u niet vindt dat alles door Bel opgegeten is, zo zullen wij sterven, of Daniël zal sterven die tegen ons heeft gelogen.</i></span>",
+                    "sv1888": "En kom morgen vroeg, en indien gij niet vindt dat alles door Bel opgegeten is, zo zullen wij sterven, of Daniël zal sterven die tegen ons heeft gelogen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "Zij nu verachtten dit, omdat zij een geheime toegang onder de tafel gemaakt hadden, en door deze gingen zij altijd, en verteerden die dingen.",
+                    "html": "Zij nu verachtten dit, omdat zij een geheime toegang onder de tafel gemaakt hadden, en door deze gingen zij altijd, en verteerden die dingen.",
+                    "sv1888": "Zij nu verachtten dit, omdat zij een heimelijke toegang onder de tafel gemaakt hadden, en door deze gingen zij altijd, en verteerden die dingen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "En het gebeurde als zij uitgegaan waren, zo zette de koning de spijzen voor Bel, en Daniël beval zijn dienaren, dat zij as zouden brengen en bestrooide de hele tempel in de aanwezigheid van de koning; en zij gingen uit, sloten de deur toe, en verzegelden die met de ring van de koning en gingen weg.",
+                    "html": "En het gebeurde als zij uitgegaan waren, zo zette de koning de spijzen voor Bel, en Daniël beval zijn dienaren, dat zij as zouden brengen en bestrooide de hele tempel in de aanwezigheid van de koning; en zij gingen uit, sloten de deur toe, en verzegelden die met de ring van de koning en gingen weg.",
+                    "sv1888": "En het geschiedde als zij uitgegaan waren, zo zette de koning de spijzen voor Bel, en Daniël beval zijn dienaren, dat zij as zouden brengen en bestrooide de gehele tempel in de tegenwoordigheid van de koning; en uitgaande sloten zij de deur toe, en verzegelden die met de ring van de koning en gingen weg.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "De priesters nu kwamen 's nachts, naar hun gewoonte, en ook hun vrouwen en hun kinderen, en aten het alles op en gingen uit.",
+                    "html": "De priesters nu kwamen 's nachts, naar hun gewoonte, en ook hun vrouwen en hun kinderen, en aten het alles op en gingen uit.",
+                    "sv1888": "De priesters nu kwamen des nachts, naar hun gewoonte, mitsgaders hun vrouwen en hun kinderen, en aten het alles op en gingen uit.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "En de koning was 's morgens zeer vroeg op, en Daniël met hem;",
+                    "html": "En de koning was 's morgens zeer vroeg op, en Daniël met hem;",
+                    "sv1888": "En de koning was des morgens zeer vroeg op, en Daniël met hem;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 16,
+                    "text": "En de koning zei: Daniël, zijn de zegels nog geheel? en hij zei: Ja heer koning, zij zijn geheel.",
+                    "html": "En de koning zei: <span class=\"direct-speech\"><i>Daniël, zijn de zegels nog geheel?</i></span> en hij zei: <span class=\"direct-speech\"><i>Ja heer koning, zij zijn geheel.</i></span>",
+                    "sv1888": "En de koning zeide: Daniël, zijn de zegels nog geheel? en hij zeide: Ja heer koning, zij zijn geheel.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 17,
+                    "text": "En het gebeurde, zo haast de koning de deuren opengedaan had, en op de tafel zag, dat hij met luide stem uitriep: Bel u bent groot, en geen bedrog is bij u.",
+                    "html": "En het gebeurde, zo haast de koning de deuren opengedaan had, en op de tafel zag, dat hij met luide stem uitriep: <span class=\"direct-speech\"><i>Bel u bent groot, en geen bedrog is bij u.</i></span>",
+                    "sv1888": "En het geschiedde, zo haast de koning de deuren open gedaan had, en op de tafel zag, dat hij met luider stem uitriep: Bel gij zijt groot, en geen bedrog is bij u.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 18,
+                    "text": "En Daniël lachte, en hield de koning op, dat hij niet binnengaan zou, en zei: Zie op de vloer, en merk op van wie deze voetstappen zijn.",
+                    "html": "En Daniël lachte, en hield de koning op, dat hij niet binnengaan zou, en zei: <span class=\"direct-speech\"><i>Zie op de vloer, en merk op van wie deze voetstappen zijn.</i></span>",
+                    "sv1888": "En Daniël lachte, en hield de koning op, dat hij niet binnen gaan zou, en zeide: Zie op de vloer, en merk op wiens deze voetstappen zijn.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 19,
+                    "text": "En de koning zei: Ik zie de voetstappen van mannen, en van vrouwen, en van kinderen.",
+                    "html": "En de koning zei: <span class=\"direct-speech\"><i>Ik zie de voetstappen van mannen, en van vrouwen, en van kinderen.</i></span>",
+                    "sv1888": "En de koning zeide: Ik zie de voetstappen van mannen, en van vrouwen, en van kinderen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 20,
+                    "text": "En de koning werd boos, en liet de priesters grijpen, met hun vrouwen, en kinderen, en zij toonden hem de verborgen deuren, waardoor zij ingegaan waren, en verteerd hadden wat op de tafel geweest was.",
+                    "html": "En de koning werd boos, en liet de priesters grijpen, met hun vrouwen, en kinderen, en zij toonden hem de verborgen deuren, waardoor zij ingegaan waren, en verteerd hadden wat op de tafel geweest was.",
+                    "sv1888": "En de koning werd toornig, en liet de priesters grijpen, met hun vrouwen, en kinderen, en zij toonden hem de verborgen deuren, waardoor zij ingegaan waren, en verteerd hadden wat op de tafel geweest was.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 21,
+                    "text": "En de koning liet hen doden, en gaf Daniël de Bel over; deze vernielde hem en zijn tempel.",
+                    "html": "En de koning liet hen doden, en gaf Daniël de Bel over; deze vernielde hem en zijn tempel.",
+                    "sv1888": "En de koning liet hen doden, en gaf Daniël de Bel over; deze vernielde hem en zijn tempel.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 22,
+                    "text": "En in die plaats was een grote draak, en de Babyloniërs aanbaden hem.",
+                    "html": "En in die plaats was een grote draak, en de Babyloniërs aanbaden hem.",
+                    "sv1888": "En in die plaats was een grote draak, en de Babyloniërs aanbaden hem.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 23,
+                    "text": "En de koning zei tot Daniël: Zegt u ook dat deze van koper is? Zie hij leeft, en hij eet en drinkt, u kunt niet zeggen dat deze geen levende god is; daarom bid hem aan.",
+                    "html": "En de koning zei tot Daniël: <span class=\"direct-speech\"><i>Zegt u ook dat deze van koper is? Zie hij leeft, en hij eet en drinkt, u kunt niet zeggen dat deze geen levende god is; daarom bid hem aan.</i></span>",
+                    "sv1888": "En de koning zeide tot Daniël: Zegt gij ook dat deze van koper is? Zie hij leeft, en hij eet en drinkt, gij kunt niet zeggen dat deze geen levende god is; daarom bid hem aan.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 24,
+                    "text": "En Daniël zei: De Heere mijn God zal ik aanbidden, want die is de levende God.",
+                    "html": "En Daniël zei: <span class=\"direct-speech\"><i>De Heere mijn God zal ik aanbidden, want die is de levende God.</i></span>",
+                    "sv1888": "En Daniël zeide: De Here mijn God zal ik aanbidden, want die is de levende God.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 25,
+                    "text": "Maar u, heer koning, veroorloof het mij, zo zal ik deze draak ombrengen zonder zwaard of stok. En de koning zei: Ja, ik geef u verlof.",
+                    "html": "<span class=\"direct-speech\"><i>Maar u, heer koning, veroorloof het mij, zo zal ik deze draak ombrengen zonder zwaard of stok.</i></span> En de koning zei: <span class=\"direct-speech\"><i>Ja, ik geef u verlof.</i></span>",
+                    "sv1888": "Maar gij, heer koning, veroorloof het mij, zo zal ik deze draak ombrengen zonder zwaard of stok. En de koning zeide: Ja, ik geef u verlof.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 26,
+                    "text": "En Daniël nam pek, vet en haar, en kookte dit samen, en maakte daar koeken van, en gaf die de draak in de muil, en de draak barstte daarvan, en hij zei: Zie uw goden.",
+                    "html": "En Daniël nam pek, vet en haar, en kookte dit samen, en maakte daar koeken van, en gaf die de draak in de muil, en de draak barstte daarvan, en hij zei: <span class=\"direct-speech\"><i>Zie uw goden.</i></span>",
+                    "sv1888": "En Daniël nam pek, vet en haar, en kookte dit tezamen, en maakte daar koeken van, en gaf die de draak in de muil, en de draak berstte daarvan, en hij zeide: Zie uw goden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 27,
+                    "text": "En het gebeurde, als de Babyloniërs dat hoorden, dat zij het zeer kwalijk namen, en maakten een oploop tegen de koning, en zeiden: Onze koning is een Jood geworden, hij heeft Bel verstoord, en de draak gedood, en de priesters heeft hij omgebracht.",
+                    "html": "En het gebeurde, als de Babyloniërs dat hoorden, dat zij het zeer kwalijk namen, en maakten een oploop tegen de koning, en zeiden: <span class=\"direct-speech\"><i>Onze koning is een Jood geworden, hij heeft Bel verstoord, en de draak gedood, en de priesters heeft hij omgebracht.</i></span>",
+                    "sv1888": "En het geschiedde, als de Babyloniërs zulks hoorden, dat zij het zeer kwalijk namen, en maakten een oploop tegen de koning, en zeiden: Onze koning is een Jood geworden, hij heeft Bel verstoord, en de draak gedood, en de priesters heeft hij omgebracht.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 28,
+                    "text": "En zij kwamen tot de koning en zeiden: Geef ons Daniël over; anders zullen wij u doden en uw huis.",
+                    "html": "En zij kwamen tot de koning en zeiden: <span class=\"direct-speech\"><i>Geef ons Daniël over; anders zullen wij u doden en uw huis.</i></span>",
+                    "sv1888": "En zij kwamen tot de koning en zeiden: Geef ons Daniël over; anders zullen wij u doden en uw huis.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 29,
+                    "text": "En de koning zag, dat zij zeer op hem aandrongen, en werd gedwongen hun Daniël over te geven.",
+                    "html": "En de koning zag, dat zij zeer op hem aandrongen, en werd gedwongen hun Daniël over te geven.",
+                    "sv1888": "En de koning zag, dat zij zeer op hem aandrongen, en werd gedwongen hun Daniël over te geven.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 30,
+                    "text": "Deze nu wierpen hem in de kuil van de leeuwen, en hij was daar zes dagen.",
+                    "html": "Deze nu wierpen hem in de kuil van de leeuwen, en hij was daar zes dagen.",
+                    "sv1888": "Deze nu wierpen hem in de kuil der leeuwen, en hij was daar zes dagen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 31,
+                    "text": "En daar waren zeven leeuwen in de kuil, en hun werden dagelijks gegeven twee lichamen, en twee schapen; maar toen werd hun dat niet gegeven, opdat zij Daniël verslinden zouden.",
+                    "html": "En daar waren zeven leeuwen in de kuil, en hun werden dagelijks gegeven twee lichamen, en twee schapen; maar toen werd hun dat niet gegeven, opdat zij Daniël verslinden zouden.",
+                    "sv1888": "En daar waren zeven leeuwen in de kuil, en hun werden dagelijks gegeven twee lichamen, en twee schapen; maar toen werd hun dat niet gegeven, opdat zij Daniël verslinden zouden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 32,
+                    "text": "En Habakuk, de profeet was in Judea, en had een pap gekookt, en had brood gebrokkeld in een diepe schotel, en ging in het veld om het de maaiers te dragen.",
+                    "html": "En Habakuk, de profeet was in Judea, en had een pap gekookt, en had brood gebrokkeld in een diepe schotel, en ging in het veld om het de maaiers te dragen.",
+                    "sv1888": "En Habakuk, de profeet was in Judea, en had een pap gekookt, en had brood gebrokkeld in een diepe schotel, en ging in het veld om het de maaiers te dragen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 33,
+                    "text": "En de engel van de Heere zei tot Habakuk: Draag het middageten, dat u hebt, naar Babylon tot Daniël in de kuil van de leeuwen.",
+                    "html": "En de engel van de Heere zei tot Habakuk: <span class=\"angel-speaks\"><i>Draag het middageten, dat u hebt, naar Babylon tot Daniël in de kuil van de leeuwen.</i></span>",
+                    "sv1888": "En de engel des Heren zeide tot Habakuk: Draag het middageten, dat gij hebt, naar Babylon tot Daniël in de kuil der leeuwen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 34,
+                    "text": "En Habakuk zei: Heere, ik heb Babylon nooit gezien, en weet niet waar de kuil is.",
+                    "html": "En Habakuk zei: <span class=\"direct-speech\"><i>Heere, ik heb Babylon nooit gezien, en weet niet waar de kuil is.</i></span>",
+                    "sv1888": "En Habakuk zeide: Here, ik heb Babylon nooit gezien, en weet niet waar de kuil is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 35,
+                    "text": "Toen vatte de engel van de Heere hem bij het hoofd, droeg hem met het haar van zijn hoofd, en voerde hem over naar Babylon op de kuil, door de drijving van Zijn Geest.",
+                    "html": "Toen vatte de engel van de Heere hem bij het hoofd, droeg hem met het haar van zijn hoofd, en voerde hem over naar Babylon op de kuil, door de drijving van Zijn Geest.",
+                    "sv1888": "Toen vatte de engel des Heren hem bij het hoofd, en dragende hem met het haar van zijn hoofd, voerde hem over naar Babylon op de kuil, door de drijving van zijn Geest.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 36,
+                    "text": "En Habakuk riep en zei: Daniël, Daniël, neem dit middageten, dat u God gezonden heeft.",
+                    "html": "En Habakuk riep en zei: <span class=\"direct-speech\"><i>Daniël, Daniël, neem dit middageten, dat u God gezonden heeft.</i></span>",
+                    "sv1888": "En Habakuk riep en zeide: Daniël, Daniël, neem dit middageten, dat u God gezonden heeft.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 37,
+                    "text": "En Daniël zei: U gedenkt mij dan Heere, en verlaat niet degenen die U liefhebben!",
+                    "html": "En Daniël zei: <span class=\"direct-speech\"><i>U gedenkt mij dan Heere, en verlaat niet degenen die U liefhebben!</i></span>",
+                    "sv1888": "En Daniël zeide: Gij gedenkt mij dan Here, en verlaat niet degenen die u liefhebben!",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 38,
+                    "text": "En Daniël stond op en at, en de engel van de Heere bracht Habakuk meteen weer aan zijn plaats.",
+                    "html": "En Daniël stond op en at, en de engel van de Heere bracht Habakuk meteen weer aan zijn plaats.",
+                    "sv1888": "En Daniël stond op en at, en de engel des Heren bracht Habakuk terstond weder aan zijn plaats.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 39,
+                    "text": "En de koning kwam op de zevende dag, om rouw te tonen over Daniël, en kwam aan de kuil, en zag daarin, en zie Daniël zat daar.",
+                    "html": "En de koning kwam op de zevende dag, om rouw te tonen over Daniël, en kwam aan de kuil, en zag daarin, en zie Daniël zat daar.",
+                    "sv1888": "En de koning kwam op de zevende dag, om rouw te tonen over Daniël, en kwam aan de kuil, en zag daarin, en ziet Daniël zat daar.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 40,
+                    "text": "En de koning riep met luide stem en zei: U bent groot, o Heere, God van Daniël, en daar is niemand dan U, en trok hem er weer uit,",
+                    "html": "En de koning riep met luide stem en zei: <span class=\"direct-speech\"><i>U bent groot, o Heere, God van Daniël, en daar is niemand dan U,</i></span> en trok hem er weer uit,",
+                    "sv1888": "En de koning riep met luider stem en zeide: Gij zijt groot, o Here, God van Daniël, en daar is niemand dan gij, en trok hem er weder uit,",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 41,
+                    "text": "En die oorzaak waren van zijn verderf, liet hij in de kuil werpen, en zij werden meteen verslonden in zijn aanwezigheid.",
+                    "html": "En die oorzaak waren van zijn verderf, liet hij in de kuil werpen, en zij werden meteen verslonden in zijn aanwezigheid.",
+                    "sv1888": "En die oorzaak waren van zijn verderf, liet hij in de kuil werpen, en zij werden terstond verslonden in zijn tegenwoordigheid.",
+                    "notes": [],
+                    "references": []
+                }
+            ]
+        }
+    ]
+}

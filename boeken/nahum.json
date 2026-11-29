@@ -1,0 +1,1893 @@
+{
+    "book": {
+        "slug": "nahum",
+        "name": "Nahum",
+        "testament": "OT",
+        "order": 34
+    },
+    "intro": "Wanneer de profeet Nahum geleefd en geprofeteerd heeft, wordt ons nergens in de Heilige Schrift te kennen gegeven. Maar het schijnt, naar het gevoelen van sommigen, dat hij ten tijde van koning Hizkia, en kort daarna, geprofeteerd heeft, ongeveer negentig jaar na Jona, door wiens prediking de Nineviten zich wel tot God bekeerd hadden, en daarom heeft de HEERE in die tijd zijn dreigingen over hen ingehouden. Maar toen zij zich opnieuw tot alle boosheid en goddeloosheid hadden begeven, Gods volk vervolgend en verdrukkend, voorzegt de profeet hier de ondergang van de stad Nineve, en tegelijk van de koning van Assyrië (wiens hoofdstad Nineve was), en daarmee de verlossing van de Joden uit de hand van de Assyriërs, hen zo troostend in hun ellende, wat ook de naam van de profeet zelf met zich meebrengt, want Nahum betekent zoveel als Vertrooster. Zijn woorden worden aangehaald in het Nieuwe Testament, Rom. 10:15.",
+    "chapters": [
+        {
+            "chapter": 1,
+            "summary": "Een beschrijving van de natuur van God, Die tegen Zijn vijanden en de vijanden van Zijn volk sterk en streng is, 2, maar goedertieren tegen de vromen en hen die Hem liefhebben, 7 enz. De profeet dreigt verder de Ninevieten met hun ondergang, 8. Hij troost de vrome Joden door hun te voorzeggen dat hun vijand, de koning van Assyrië, verslagen zou worden, 15.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De wraak en goedheid van God"
+                },
+                {
+                    "verse": 9,
+                    "title": "Het einde van Nineve aangekondigd"
+                },
+                {
+                    "verse": 15,
+                    "title": "Goede tijding voor Juda"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De last van Nineve. Het boek van het visioen van Nahum, de Elkosiet.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup> De last<sup class=\"note-marker\" data-note=\"2\">2</sup> van Nineve. Het<sup class=\"note-marker\" data-note=\"3\">3</sup> boek van het visioen van Nahum,<sup class=\"note-marker\" data-note=\"4\">4</sup> de Elkosiet.",
+                    "sv1888": "De last van Nineve. Het boek des gezichts van Nahum, den Elkosiet.",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "De last: Dit is de algemene titel of opschrift van alle bezwaarlijke profetieën. Zie Jes. 13:1 , en Jes. 15:1 , en Jes. 17:1 , en Jes. 19:1 , en Jes. 21:1 , 21:11 , 21:13 ; Jer. 23:33 , 23:34 ; Hab. 1:1 ; Zach. 9:1 , en Zach. 12:1 ; Mal. 1:1 .",
+                            "sv1888": "De last: Dit is de algemene titel of opschrift van alle bezwaarlijke profetiën. Zie Jes. 13:1 , en Jes. 15:1 , en Jes. 17:1 , en Jes. 19:1 , en Jes. 21:1 , 21:11 , 21:13 ; Jer. 23:33 , 23:34 ; Hab. 1:1 ; Zach. 9:1 , en Zach. 12:1 ; Mal. 1:1 . Jesaja 13:1 : De last van Babel, dien Jesaja, de zoon van Amoz, gezien heeft. Jesaja 15:1 : De last van Moab. Zekerlijk, in den nacht is Ar-moabs verwoest, zij is uitgeroeid; zekerlijk, in den nacht is Kir-moabs verwoest, zij is uitgeroeid! Jesaja 17:1 : De last van Damaskus. Ziet, Damaskus zal weggenomen worden, dat zij geen stad meer zij, maar zij zal een vervallen steenhoop zijn. Jesaja 19:1 : De last van Egypte. Ziet, de HEERE rijdt op een snelle wolk, en Hij zal in Egypte komen; en de afgoden van Egypte zullen bewogen worden van Zijn aangezicht, en het hart der Egyptenaren zal smelten in het binnenste van hen. Jesaja 21:1 : De last der woestijn aan de zee. Gelijk de wervelwinden in het zuiden henen doorgaan, zal hij uit de woestijn komen, uit een vreselijk land. Jesaja 21:11 : De last van Duma. Men roept tot mij uit Seïr: Wachter! wat is er van den nacht? Wachter! wat is er van den nacht? Jesaja 21:13 : De last tegen Arabië. In het woud van Arabië zult gijlieden vernachten, o gij reizende gezelschappen van Dedanieten! Jeremia 23:33 : Wanneer dan dit volk, of een profeet, of priester u vragen zal, zeggende: Wat is des HEEREN last? Zo zult gij tot hen zeggen: Wat last? Dat Ik ulieden verlaten zal, spreekt de HEERE. Jeremia 23:34 : En aangaande den profeet, of den priester, of het volk, dat zeggen zal: Des HEEREN last; dat Ik bezoeking zal doen over dien man en over zijn huis. Habakuk 1:1 : De last, welken Habakuk, de profeet, gezien heeft. Zacharia 9:1 : De last van het woord des HEEREN over het land Chadrach en Damaskus, deszelfs rust; want de HEERE heeft een oog over den mens, gelijk over al de stammen Israëls. Zacharia 12:1 : De last van het woord des HEEREN over Israël. De HEERE spreekt, Die den hemel uitbreidt, en de aarde grondvest, en des mensen geest in zijn binnenste formeert. Maleachi 1:1 : De last van het woord des HEEREN tot Israël, door den dienst van Maleachi."
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "van Nineve: Dat is, over, of aangaande de stad Nineve, die vroeger geweest is de hoofdstad van Assyrië; en versta hier, door Nineve, niet alleen de stad zelf, maar ook het hele koninkrijk van Assyrië.",
+                            "sv1888": "van Nineve: Dat is, over, of aangaande de stad Nineve, die eertijds geweest is de hoofdstad van Assyrië; en versta hier, door Nineve, niet alleen de stad zelve, maar ook het gehele koninkrijk van Assyrië."
+                        },
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "boek van het visioen van Nahum: Dat is, het boek, waarin het gezicht of de profetie, die Nahum geopenbaard is, beschreven staat.",
+                            "sv1888": "boek des gezichts van Nahum: Dat is, het boek, waarin het gezicht of de profetie, die Nahum geopenbaard is, beschreven staat."
+                        },
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "de Elkosiet: Dat is, die te Elkos geboren is, een dorp gelegen in Galilea, of zo anderen schrijven, in de stam van Simeon, dat nog in wezen was ten tijde van Hieronymus. Nergens wordt aan deze plaats gedacht in de Heilige Schrift dan hier alleen. Anderen menen dat Elkos is de naam van het geslacht van Nahum.",
+                            "sv1888": "den Elkosiet: Dat is, die te Elkos geboren is, een dorp gelegen in Galilea, of zo anderen schrijven, in den stam van Simeon, nog in wezen zijnde ten tijde van Hieronymus. Nergens wordt aan deze plaats gedacht in de Heilige Schrift dan hier alleen. Anderen menen dat Elkos is de naam van het geslacht van Nahum."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Een jaloers God en een wreker is JAHWEH, een wreker is JAHWEH, en zeer grimmig; een wreker is JAHWEH aan Zijn tegenstanders, en Hij behoudt de toorn voor Zijn vijanden.",
+                    "html": "Een<sup class=\"note-marker\" data-note=\"5\">5</sup><sup class=\"note-marker\" data-note=\"a\">a</sup> jaloers God en<sup class=\"note-marker\" data-note=\"6\">6</sup> een wreker <span class=\"ov-added\">is</span> JAHWEH, een wreker <span class=\"ov-added\">is</span> JAHWEH, en<sup class=\"note-marker\" data-note=\"7\">7</sup> zeer grimmig; een wreker <span class=\"ov-added\">is</span> JAHWEH aan Zijn tegenstanders, en<sup class=\"note-marker\" data-note=\"8\">8</sup> Hij behoudt<sup class=\"note-marker\" data-note=\"9\">9</sup> de toorn voor Zijn vijanden.",
+                    "sv1888": "Een ijverig God en een wreker is de HEERE, een wreker is de HEERE, en zeer grimmig; een wreker is de HEERE aan Zijn wederpartijders, en Hij behoudt den toorn Zijn vijanden.",
+                    "notes": [
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "Ex. 20:5 .",
+                            "sv1888": "Exod. 20:5 . Exodus 20:5 : Gij zult u voor die niet buigen, noch hen dienen; want Ik, de HEERE uw God, ben een ijverig God, Die de misdaad der vaderen bezoek aan de kinderen, aan het derde, en aan het vierde lid dergenen, die Mij haten;"
+                        },
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "jaloers God: Dat is, God is jaloers, te weten, over zijn eer; zie Jes. 9:6 , en kan niet lijden dat naast Hem enige afgod geëerd en aangeroepen wordt.",
+                            "sv1888": "ijverig God: Dat is, God is jaloërs, te weten, over zijn eer; zie Jes. 9:6 , niet kunnende lijden dat nevens Hem enig afgod geëerd en aangeroepen wordt. Jesaja 9:6 : Der grootheid dezer heerschappij en des vredes zal geen einde zijn op den troon van David en in zijn koninkrijk, om dat te bevestigen, en dat te sterken met gericht en met gerechtigheid, van nu aan tot in eeuwigheid toe. De ijver des HEEREN der heirscharen zal zulks doen."
+                        },
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "een wreker is JAHWEH, een wreker: Die niet ongestraft laat de zonde tegen zijn heilige majesteit begaan, noch de tirannie tegen zijn uitverkoren volk.",
+                            "sv1888": "een wreker is de HEERE, een wreker: Die niet ongestraft laat de zonde tegen zijn heilige majesteit begaan, noch de tirannie tegen zijn uitverkoren volk."
+                        },
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "zeer grimmig: Die Zich zeer vertoornt over degenen, die zijn volk mishandelen of vervolgen. Hebr. een Heer, meester of bezitter van de woede, of, van de hittige toorn; zie Gen. 14:13 .",
+                            "sv1888": "zeer grimmig: Zich zeer vertoornende over degenen, die zijn volk mishandelen of vervolgen. Hebr. enen Heere, meester of bezitter der grimmigheid, of, van den hittigen ttorn; zie Gen. 14:13 . Genesis 14:13 : Toen kwam er een, die ontkomen was, en boodschapte het aan Abram, den Hebreër, die woonachtig was aan de eikenbossen van Mamre, den Amoriet, broeder van Eskol, en broeder van Aner, welke Abrams bondgenoten waren."
+                        },
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "Hij behoudt de toorn : Zie de aantekening bij Ps. 103:9 ; Jer. 3:5.",
+                            "sv1888": "Hij behoudt den toorn : Zie de aantekening bij Ps. 103:9 ; Jer.. 3:5. Psalmen 103:9 : Hij zal niet altoos twisten, noch eeuwiglijk den toorn behouden."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "Zijn vijanden: Maar over zijn uitverkorenen ontfermt Hij zich als een Vader over zijn kinderen. Zie Ps. 103:8 , 103:9 , 103:10 , enz.",
+                            "sv1888": "Zijn vijanden: Maar over zijne uitverkorenen ontferm Hij zich als een Vader over zijne kinderen. Zie Ps. 103:8 , 103:9 , 103:10 , enz. Psalmen 103:8 : Barmhartig en genadig is de HEERE, lankmoedig en groot van goedertierenheid. Psalmen 103:9 : Hij zal niet altoos twisten, noch eeuwiglijk den toorn behouden. Psalmen 103:10 : Hij doet ons niet naar onze zonden, en vergeldt ons niet naar onze ongerechtigheden."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "a",
+                            "book": "exodus",
+                            "chapter": 20,
+                            "verse": 5,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "JAHWEH is geduldig, maar van grote kracht, en Hij houdt de schuldige in geen geval onschuldig. De weg van JAHWEH is in wervelwind, en in storm, en de wolken zijn het stof van Zijn voeten.",
+                    "html": "JAHWEH <span class=\"ov-added\">is</span><sup class=\"note-marker\" data-note=\"10\">10</sup> geduldig, maar van grote kracht, en<sup class=\"note-marker\" data-note=\"11\">11</sup> Hij houdt de schuldige<sup class=\"note-marker\" data-note=\"12\">12</sup> in geen geval onschuldig. De weg van JAHWEH <span class=\"ov-added\">is</span> in wervelwind, en in storm, en<sup class=\"note-marker\" data-note=\"13\">13</sup> de wolken zijn het stof van Zijn voeten.",
+                    "sv1888": "De HEERE is lankmoedig, doch van grote kracht, en Hij houdt den schuldige geenszins onschuldig. Des HEEREN weg is in wervelwind, en in storm, en de wolken zijn het stof Zijner voeten.",
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "Zie Ex. 34:6 , en Num. 14:18 .",
+                            "sv1888": "Zie Exod. 34:6 , en Num. 14:18 . Exodus 34:6 : Als nu de HEERE voor zijn aangezicht voorbijging, zo riep Hij: HEERE, HEERE, God, barmhartig en genadig, lankmoedig en groot van weldadigheid en waarheid. Numeri 14:18 : De HEERE is lankmoedig en groot van weldadigheid, vergevende de ongerechtigheid en overtreding, die den schuldige geenszins onschuldig houdt, bezoekende de ongerechtigheid der vaderen aan de kinderen, in het derde en in het vierde lid."
+                        },
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "Hij houdt de schuldige : Zie Ex. 34:7 . Anders: Hij zal die [te weten vijanden] niet onschuldig houden.",
+                            "sv1888": "Hij houdt den schuldige : Zie Exod. 34:7 . Anders: Hij zal die [te weten vijanden] niet onschuldig houden. Exodus 34:7 : Die de weldadigheid bewaart aan vele duizenden, Die de ongerechtigheid, en overtreding, en zonde vergeeft; Die den schuldige geenszins onschuldig houdt, bezoekende de ongerechtigheid der vaderen aan de kinderen, en aan de kindskinderen, in het derde en vierde lid."
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "De weg van JAHWEH is in wervelwind: De zin is, de Heer vertoont zichzelf verschrikkelijk en geweldig; zie Ps. 18:8 .",
+                            "sv1888": "Des HEEREN weg is in wervelwind: De zin is, de Heere vertoont zichzelven verschrikkelijk en geweldig; zie Ps. 18:8 . Psalmen 18:8 : Toen daverde en beefde de aarde, en de gronden der bergen beroerden zich en daverden, omdat Hij ontstoken was."
+                        },
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "de wolken zijn het stof van Zijn voeten: Verg. Ps. 104:3 .",
+                            "sv1888": "de wolken zijn het stof Zijner voeten: Verg. Ps. 104:3 . Psalmen 104:3 : Die Zijn opperzalen zoldert in de wateren, Die van de wolken Zijn wagen maakt, Die op de vleugelen des winds wandelt."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij bestraft de zee, en maakt ze droog, en Hij verdroogt alle rivieren; Bazan en Karmel verwelken, ook verwelkt de bloem van Libanon.",
+                    "html": "Hij<sup class=\"note-marker\" data-note=\"14\">14</sup> bestraft de zee, en<sup class=\"note-marker\" data-note=\"15\">15</sup> maakt ze droog, en Hij verdroogt alle rivieren;<sup class=\"note-marker\" data-note=\"16\">16</sup> Bazan en Karmel verwelken, ook<sup class=\"note-marker\" data-note=\"17\">17</sup> verwelkt<sup class=\"note-marker\" data-note=\"18\">18</sup> de bloem van Libanon.",
+                    "sv1888": "Hij scheldt de zee, en maakt ze droog, en Hij verdroogt alle rivieren; Basan en Karmel kwelen, ook kweelt de bloem van Libanon.",
+                    "notes": [
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "bestraft de zee: Dat is, bestraft. De profeet beschrijft de macht, die God heeft over de zee, rivieren en velden. Waarvan zie voorbeelden, Ex. 14:22 ; 2 Kon. 2 , Ps. 66:6 , en Ps. 106:9 , en Ps. 107 , Jes:4, Luk. 8:24 . De zin is: die zulke grote dingen doen kan in de wateren en op de aarde, die kan ook wel, als het Hem belieft, het rijk van de Assuriërs veranderen.",
+                            "sv1888": "scheldt de zee: Dat is, bestraft. De profeet beschrijft de macht, die God heeft over de zee, rivieren en velden. Waarvan zie voorbeelden, Exod. 14:22 ; 2 Kon. 2 , Ps. 66:6 , en Ps. 106:9 , en Ps. 107 , Jes:4, Luk. 8:24 . De zin is: die zulke grote dingen doen kan in de wateren en op de aarde, die kan ook wel, als het Hem belieft, het rijk der Assuriërs veranderen. Exodus 14:22 : En de kinderen Israëls zijn ingegaan in het midden van de zee, op het droge; en de wateren waren hun een muur, aan hun rechterhand en aan hun linkerhand. Psalmen 66:6 : Hij heeft de zee veranderd in het droge; zij zijn te voet doorgegaan door de rivier; daar hebben wij ons in Hem verblijd. Psalmen 106:9 : En Hij schold de Schelfzee, zodat zij verdroogde, en Hij deed hen wandelen door de afgronden, als door een woestijn. Lukas 8:24 : En zij gingen tot Hem, en wekten Hem op, zeggende: Meester, Meester, wij vergaan! en Hij, opgestaan zijnde, bestrafte den wind en de watergolven, en zij hielden op, en er werd stilte."
+                        },
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "maakt ze droog: Dat is, Hij kan ze droogmaken als het Hem belieft.",
+                            "sv1888": "maakt ze droog: Dat is, Hij kan ze droogmaken als het Hem belieft."
+                        },
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "Bazan en Karmel verwelken: Zie van Bazan Ps. 22:13 , en van Karmel 2 Kon. 19:23 .",
+                            "sv1888": "Basan en Karmel kwelen: Zie van Basan Ps. 22:13 , en van Karmel 2 Kon. 19:23 . Psalmen 22:13 : Vele varren hebben mij omsingeld, sterke stieren van Basan hebben mij omringd. 2 Koningen 19:23 : Door middel uwer boden hebt gij den HEERE gehoond, en gezegd: Ik heb met de menigte mijner wagenen beklommen de hoogten der bergen, de zijden van den Libanon; en ik zal zijn hoge cederbomen, en zijn uitgelezen dennebomen afhouwen; en zal komen in zijn uiterste herberg, in het woud zijns schonen velds."
+                        },
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "Te weten, van zijn toorn, of vanwege de grote en langwijlige droogte, waardoor de aarde geen vruchten kan voortbrengen. Verg. Joel 1:10 , 1:12 .",
+                            "sv1888": "Te weten, van zijnen toorn, of vanwege de grote en langwijlige droogte, weshalve de aarde geen vruchten kan voortbrengen. Verg. Joel 1:10 , 1:12 . Joël 1:10 : Het veld is verwoest, het land treurt; want het koren is verwoest, de most is verdroogd, de olie is flauw. Joël 1:12 : De wijnstok is verdord, de vijgeboom is flauw; de granaatappelboom, ook de palmboom en appelboom; alle bomen des velds zijn verdord; ja de vrolijkheid is verdord van de mensenkinderen."
+                        },
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "de bloem van Libanon: Dat is, de bloemen die op de berg Libanon groeien.",
+                            "sv1888": "de bloem van Libanon: Dat is, de bloemen die op den berg Libanon wassen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "De bergen beven voor Hem, en de heuvels versmelten; en de aarde licht zich op voor Zijn aangezicht, en de wereld, en allen, die daarin wonen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup> De bergen<sup class=\"note-marker\" data-note=\"19\">19</sup> beven voor Hem, en de heuvels<sup class=\"note-marker\" data-note=\"20\">20</sup> versmelten; en de aarde<sup class=\"note-marker\" data-note=\"21\">21</sup> licht zich op voor Zijn aangezicht, en de wereld, en allen, die daarin wonen.",
+                    "sv1888": "De bergen beven voor Hem, en de heuvelen versmelten; en de aarde licht zich op voor Zijn aangezicht, en de wereld, en allen, die daarin wonen.",
+                    "notes": [
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "Ex. 19:18 ; Ps. 18:8 ; Ps. 29:5 ; idem 29:6 ; Ps. 68:8 ; Ps. 97:4 ; idem 97:5 ; Ps. 114:4 .",
+                            "sv1888": "Exod. 19:18 ; Ps. 18:8 ; Ps. 29:5 ; idem 29:6 ; Ps. 68:8 ; Ps. 97:4 ; idem 97:5 ; Ps. 114:4 . Exodus 19:18 : En de ganse berg Sinaï rookte, omdat de HEERE op denzelven nederkwam in vuur; en zijn rook ging op, als de rook van een oven; en de ganse berg beefde zeer. Psalmen 18:8 : Toen daverde en beefde de aarde, en de gronden der bergen beroerden zich en daverden, omdat Hij ontstoken was. Psalmen 29:5 : De stem des HEEREN breekt de cederen; ja, de HEERE verbreekt de cederen van Libanon. Psalmen 29:6 : En Hij doet ze huppelen als een kalf, den Libanon en Sirjon als een jongen eenhoorn. Psalmen 68:8 : O God! toen Gij voor het aangezicht Uws volks uittoogt, toen Gij daarhenen tradt in de woestijn; Sela. Psalmen 97:4 : Zijn bliksemen verlichten de wereld; het aardrijk ziet ze en het beeft. Psalmen 97:5 : De bergen smelten als was voor het aanschijn des HEEREN, voor het aanschijn des HEEREN der ganse aarde. Psalmen 114:4 : De bergen sprongen als rammen, de heuvelen als lammeren."
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "beven voor Hem: Of, schudden van Hem.",
+                            "sv1888": "beven voor Hem: Of, schudden van Hem."
+                        },
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "Verg. Micha 1:4 ; Amos 9:13 .",
+                            "sv1888": "Verg. Micha 1:4 ; Amos 9:13 . Micha 1:4 : En de bergen zullen onder Hem versmelten, en de dalen gekloofd worden, gelijk was voor het vuur, gelijk wateren, die uitgestort worden in de laagte. Amos 9:13 : Ziet, de dagen komen, spreekt de HEERE, dat de ploeger den maaier, en de druiventreder den zaadzaaier genaken zal; en de bergen zullen van zoeten wijn druipen, en al de heuvelen zullen smelten."
+                        },
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "licht zich op voor Zijn aangezicht: Zoals in de aardbevingen pleegt te gebeuren. Anders: de aarde brandt voor zijn aangezicht. De zin is, als het God de Heer beliefde, Hij kon wel de hele wereld met vuur verbranden, zoals Hij vroeger Sodom en Gomorra gedaan heeft; of, Hij kan de aarde van droogte en van dorheid doen verbranden en tot as worden. Zie 2 Sam. 5:20 .",
+                            "sv1888": "licht zich op voor Zijn aangezicht: Gelijk in de aardbevingen pleegt te geschieden. Anders: de aarde brandt voor zijn aangezicht. De zin is, indien het God den Heere beliefde, Hij kon wel de ganse wereld met vuur verbranden, gelijk Hij eertijds Sodom en Gomorra gedaan heeft; of, Hij kan de aarde van droogte en van dorheid doen verbranden en tot as worden. Zie 2 Sam. 5:20 . 2 Samuël 5:20 : Toen kwam David te Baäl-perazim; en David sloeg hen aldaar, en zeide: De HEERE heeft mijn vijanden voor mijn aangezicht gescheurd, als een scheur der wateren; daarom noemde hij den naam derzelve plaats, Baäl-perazim."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "b",
+                            "book": "exodus",
+                            "chapter": 19,
+                            "verse": 18,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "psalmen",
+                            "chapter": 18,
+                            "verse": 8,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "psalmen",
+                            "chapter": 29,
+                            "verse": 5,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "psalmen",
+                            "chapter": 29,
+                            "verse": 6,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "psalmen",
+                            "chapter": 68,
+                            "verse": 8,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "psalmen",
+                            "chapter": 97,
+                            "verse": 4,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "psalmen",
+                            "chapter": 97,
+                            "verse": 5,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "psalmen",
+                            "chapter": 114,
+                            "verse": 4,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "Wie zal voor Zijn toorn staan, en wie zal voor de hitte van Zijn toorn bestaan? Zijn woede is uitgestort als vuur, en de rotsstenen worden van Hem vermorzeld.",
+                    "html": "Wie<sup class=\"note-marker\" data-note=\"22\">22</sup> zal voor Zijn toorn staan, en wie zal voor de hitte van Zijn toorn bestaan? Zijn woede is uitgestort als vuur, en de rotsstenen worden van Hem vermorzeld.",
+                    "sv1888": "Wie zal voor Zijn gramschap staan, en wie zal voor de hittigheid Zijns toorns bestaan? Zijn grimmigheid is uitgestort als vuur, en de rotsstenen worden van Hem vermorzeld.",
+                    "notes": [
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "zal voor Zijn toorn staan: Of, kan.",
+                            "sv1888": "zal voor Zijn gramschap staan: Of, kan."
+                        },
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "zal voor de hitte van Zijn toorn bestaan: Of, kan.",
+                            "sv1888": "zal voor de hittigheid Zijns toorns bestaan: Of, kan."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "JAHWEH is goed, Hij is ter sterkte in de dag van de benauwdheid, en Hij kent hen, die op Hem betrouwen.",
+                    "html": "JAHWEH <span class=\"ov-added\">is</span> goed,<sup class=\"note-marker\" data-note=\"c\">c</sup> Hij <span class=\"ov-added\">is</span> ter sterkte in de dag van de benauwdheid, en<sup class=\"note-marker\" data-note=\"24\">24</sup> Hij kent hen,<sup class=\"note-marker\" data-note=\"25\">25</sup> die op Hem betrouwen.",
+                    "sv1888": "De HEERE is goed, Hij is ter sterkte in den dag der benauwdheid, en Hij kent hen, die op Hem betrouwen.",
+                    "notes": [
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "Te weten, over degenen, die Hem vrezen en dienen.",
+                            "sv1888": "Te weten, over degenen, die Hem vrezen en dienen."
+                        },
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "Joël 3:16 .",
+                            "sv1888": "Joël 3:16 . Joël 3:16 : En de HEERE zal uit Sion brullen, en uit Jeruzalem Zijn stem geven, dat hemel en aarde beven zullen; maar de HEERE zal de Toevlucht Zijns volks, en de Sterkte der kinderen Israëls zijn."
+                        },
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "Dat is, Hij heeft hen lief, Hij zorgt voor hen, Hij neemt zich hun aan, zoals Ps. 1:6 .",
+                            "sv1888": "Dat is, Hij heeft hen lief, Hij zorgt voor hen, Hij neemt zich hunner aan, gelijk Ps. 1:6 . Psalmen 1:6 : Want de HEERE kent den weg der rechtvaardigen; maar de weg der goddelozen zal vergaan."
+                        },
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "Of, die op Hem hopen, die hun toevlucht tot Hem nemen, die zich op Hem verlaten.",
+                            "sv1888": "Of, die op Hem hopen, die hunne toevlucht tot Hem nemen, die zich op Hem verlaten."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "c",
+                            "book": "joel",
+                            "chapter": 3,
+                            "verse": 16,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "En met een doorgaande vloed zal Hij haar plaats teniet maken; en duisternis zal Zijn vijanden vervolgen.",
+                    "html": "En met een doorgaande vloed zal<sup class=\"note-marker\" data-note=\"27\">27</sup> Hij<sup class=\"note-marker\" data-note=\"28\">28</sup> haar plaats teniet maken; en<sup class=\"note-marker\" data-note=\"29\">29</sup> duisternis zal<sup class=\"note-marker\" data-note=\"30\">30</sup> Zijn vijanden vervolgen.",
+                    "sv1888": "En met een doorgaanden vloed zal Hij haar plaats te niet maken; en duisternis zal Zijn vijanden vervolgen.",
+                    "notes": [
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "met een doorgaande vloed: Dat is, door een vijandelijke inval, die overal lopen zal, zal Hij haar plaats teniet maken. Of, en met de doorgaande vloed zal Hij haar [te weten Nineve's] plaats ten verderve, [of tot vernieling] maken; dat is, Hij zal maken dat de plaats van Nineve het verderf zelf is, en tot niet gebracht wordt, te weten, door de Meden en Chaldeeën.",
+                            "sv1888": "met een doorgaanden vloed: Dat is, door een vijandelijken inval, die overal lopen zal, zal Hij hare plaats teniet maken. Of, en met den doorgaanden vloed zal Hij hare [te weten Nineve's] plaats ten verderve, [of tot vernieling] maken; dat is, Hij zal maken dat de plaats van Nineve het verderf zelf zij, en tot niet gebracht worde, te weten, door de Meden en Chaldeën."
+                        },
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "Te weten, God de Heer.",
+                            "sv1888": "Te weten, God de Heere."
+                        },
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "haar plaats teniet maken: Dat is, de stad Nineve zelf. Het is een gemene wijze van spreken in de Heilige Schrift, dat de plaats van iets wordt gezegd te vergaan als het ding zelf vergaat. Zo Dan. 2:35 ; Openb. 12:8 .",
+                            "sv1888": "haar plaats te niet maken: Dat is, de stad Nineve zelve. Het is een gemene wijze van spreken in de Heilige Schrift, dat de plaats van enig ding wordt gezegd te vergaan als het ding zelf vergaat. Alzo Dan. 2:35 ; Openb. 12:8 . Daniël 2:35 : Toen werden te zamen vermaald het ijzer, leem, koper, zilver en goud, en zij werden gelijk kaf van de dorsvloeren des zomers, en de wind nam ze weg, en er werd geen plaats voor dezelve gevonden; maar de steen, die het beeld geslagen heeft, werd tot een groten berg, alzo dat hij de gehele aarde vervulde. Openbaring 12:8 : En zij hebben niet vermocht, en hun plaats is niet meer gevonden in den hemel."
+                        },
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "duisternis zal: Duisternis betekent hier allerlei grote jammeren en ellende, zoals Joel 2:2 ; Micha 7:8 , en elders.",
+                            "sv1888": "duisternis zal: Duisternis betekent hier allerlei grote jammeren en ellende, gelijk Joel 2:2 ; Micha 7:8 , en elders. Joël 2:2 : Een dag van duisternis en donkerheid, een dag van wolken en dikke duisterheid, als de dageraad uitgespreid over de bergen; een groot en machtig volk, desgelijks van ouds niet geweest is, en na hetzelve niet meer zal zijn tot in jaren van vele geslachten. Micha 7:8 : Verblijd u niet over mij, o mijn vijandin! wanneer ik gevallen ben, zal ik weder opstaan; wanneer ik in duisternis zal gezeten zijn, zal de HEERE mij een licht zijn."
+                        },
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "Zijn vijanden vervolgen: Te weten, van de Heer, of van het volk van God, en versta hier door vijanden de Assyriërs. Anders: en Hij zal de duisternis zijn vijanden doen vervolgen.",
+                            "sv1888": "Zijn vijanden vervolgen: Te weten, des Heeren, of van het volk Gods, en versta hier door vijanden de Assyriërs. Anders: en Hij zal de duisternis zijne vijanden doen vervolgen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Wat denkt u tegen JAHWEH? Hij zal zelf een voleinding maken; de benauwdheid zal niet tweemaal oprijzen.",
+                    "html": "Wat denkt<sup class=\"note-marker\" data-note=\"32\">32</sup> u<sup class=\"note-marker\" data-note=\"33\">33</sup> tegen JAHWEH?<sup class=\"note-marker\" data-note=\"34\">34</sup> Hij zal<sup class=\"note-marker\" data-note=\"35\">35</sup> zelf een voleinding maken; de benauwdheid<sup class=\"note-marker\" data-note=\"36\">36</sup> zal niet tweemaal oprijzen.",
+                    "sv1888": "Wat denkt gijlieden tegen den HEERE? Hij zal zelf een voleinding maken; de benauwdheid zal niet tweemaal op rijzen.",
+                    "notes": [
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "Wat denkt: Of, wat beeldt u zich in tegen de Heer? De zin is: God zal u, o u koning van Assyrië, en u, u machtige stad Nineve, niet altijd zo laten woeden.",
+                            "sv1888": "Wat denkt: Of, wat beeld gij u in tegen den Heere? De zin is: God zal u, o gij koning van Assyrië, en u, gij machtige stad Nineve, niet altijd zo laten woeden."
+                        },
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "U Assyriërs.",
+                            "sv1888": "Gij Assyriërs."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "tegen JAHWEH: Of, van de Heer.",
+                            "sv1888": "tegen den HEERE: Of, van den Heer."
+                        },
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "Hij zal: Hebr. Hij maakt een voleinding. Dikwijls wordt de tegenwoordige tijd gesteld voor de tijd, die haast volgen zal, zoals Gen. 13:15 , en Gen. 19:13 , 19:14 , en Gen. 48:21 , en Gen. 50:5 , 50:24 ; Ex. 12:33 ; Jona 1:3 ; Matt. 3:10 , en Matt. 17:11 ; Hand. 27:6, en 1 Kor. 15:35 .",
+                            "sv1888": "Hij zal: Hebr. Hij maakt ene voleinding. Dikwijls wordt de tegenwoordige tijd gesteld voor den tijd, die haast volgen zal, gelijk Gen. 13:15 , en Gen. 19:13 , 19:14 , em Gen. 48:21 , en Gen. 50:5 , 50:24 ; Exod. 12:33 ; Jona 1:3 ; Matth. 3:10 , en Matth. 17:11 ; hand. 27:6, en 1 Kor. 15:35 . Genesis 13:15 : Want al dit land, dat gij ziet, zal Ik u geven, en aan uw zaad, tot in eeuwigheid. Genesis 19:13 : Want wij gaan deze plaats verderven, omdat haar geroep groot geworden is voor het aangezicht des HEEREN, en de HEERE ons uitgezonden heeft, om haar te verderven. Genesis 19:14 : Toen ging Lot uit, en sprak tot zijn schoonzonen, die zijn dochteren nemen zouden, en zeide: Maakt u op, gaat uit deze plaats; want de HEERE gaat deze stad verderven. Maar hij was in de ogen zijner schoonzonen als jokkende. Genesis 48:21 : Daarna zeide Israël tot Jozef: Zie, ik sterf; maar God zal met ulieden wezen, en Hij zal u wederbrengen in het land uwer vaderen. Genesis 50:5 : Mijn vader heeft mij doen zweren, zeggende: Zie, ik sterf; in mijn graf, dat ik mij in het land Kanaän gegraven heb, daar zult gij mij begraven! Nu dan, laat mij toch optrekken, dat ik mijn vader begrave, dan zal ik wederkomen. Genesis 50:24 : En Jozef zeide tot zijn broederen: Ik sterf; maar God zal u gewisselijk bezoeken, en Hij zal u doen optrekken uit dit land, in het land, hetwelk hij aan Abraham, Izak en Jakob gezworen heeft. Exodus 12:33 : En de Egyptenaars hielden sterk aan bij het volk, haastende, om die uit het land te drijven; want zij zeiden: Wij zijn allen dood! Jona 1:3 : Maar Jona maakte zich op om te vluchten naar Tarsis, van het aangezicht des HEEREN; en hij kwam af te Jafo, en vond een schip, gaande naar Tarsis, en hij gaf de vracht daarvan, en ging neder in hetzelve, om met henlieden te gaan naar Tarsis, van het aangezicht des HEEREN. Mattheüs 3:10 : En ook is alrede de bijl aan den wortel der bomen gelegd; alle boom dan, die geen goede vrucht voortbrengt, wordt uitgehouwen en in het vuur geworpen. Mattheüs 17:11 : Doch Jezus, antwoordende, zeide tot hen: Elias zal wel eerst komen, en alles weder oprichten. 1 Korinthiërs 15:35 : Maar, zal iemand zeggen: Hoe zullen de doden opgewekt worden, en met hoedanig een lichaam zullen zij komen?"
+                        },
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "zelf een voleinding maken: Zie de aantekening bij Jer. 4:27 .",
+                            "sv1888": "zelf een voleinding maken: Zie de aantekening bij Jer. 4:27 . Jeremia 4:27 : Want zo zegt de HEERE: Dit ganse land zal een woestijn zijn (doch Ik zal geen voleinding maken);"
+                        },
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "zal niet tweemaal oprijzen: Of, zal de tweede reis niet komen. De zin is: God zal u, o Nineve, met deze tocht zo onderdrukken, dat Hij niet voor de tweede keer zal behoeven te komen, Hij zal u eens vooral ten enenmale uitroeien. Anderen nemen het in deze zin: Hij zal zijn volk niet ten enenmale laten plagen.",
+                            "sv1888": "zal niet tweemaal op rijzen: Of, zal de tweede reis niet komen. De zin is: God zal u, o Nineve, met dezen tocht zo onderdrukken, dat Hij niet ten tweeden male zal behoeven te komen, Hij zal u eens vooral ten enenmale uitroeien. Anderen nemen het in dezen zin: Hij zal zijn volk niet ten enenmale laten plagen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "Omdat zij in elkaar gevlochten zijn als doornen, en dronken zijn, zoals zij plegen dronken te zijn, zo worden zij volkomen verteerd, als een dorre stoppel.",
+                    "html": "Omdat zij in elkaar gevlochten zijn als doornen,<sup class=\"note-marker\" data-note=\"38\">38</sup> en dronken zijn, zoals zij plegen dronken te zijn,<sup class=\"note-marker\" data-note=\"39\">39</sup> zo worden zij volkomen verteerd, als een dorre stoppel.",
+                    "sv1888": "Dewijl zij in elkander gevlochten zijn als doornen, en dronken zijn, gelijk zij plegen dronken te zijn, zo worden zij volkomen verteerd, als een dorre stoppel.",
+                    "notes": [
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "zij in elkaar gevlochten zijn als doornen: Te weten, de Assyriërs, met andere koningen en volken. De zin is: Het zal hun gaan als de in elkaar verwarde doornen, die, als de landman ze niet uit elkaar trekken of scheiden kan, zo werpt hij ze samen in het vuur, en verbrandt ze de één met de ander. Anders, want tot de doornen toe zijn zij benauwd; dat is, zo verward dat zij hun toevlucht tot de doornen nemen, om zich daar te verbergen. Het is een teken van grote verwardheid en benauwdheid, als iemand daarheen vlucht, waar hij zich zeker kwetsen of bezeren zal. Verg. 1 Sam. 13:6 .",
+                            "sv1888": "zij in elkander gevlochten zijn als doornen: Te weten, de Assyriërs, met andere koningen en volken. De zin is: Het zal hun gaan als de in elkander verwarde doornen, welke, als als de landman ze niet uit elkander trekken of scheiden kan, zo werpt hij ze tezamen in het vuur, en verbrandt ze den een met den ander. Anders, want tot de doornen toe zijn zij benouwd; dat is, zo verward dat zij hunne toevlucht tot de doornen nemen, om zich daar te verbergen. Het is een teken van grote verwardheid en benauwdheid, als iemand daarheen vlucht, waar hij zich voorzeker kwetsen of bezeren zal. Verg. 1 Sam. 13:6 . 1 Samuël 13:6 : Toen de mannen van Israël zagen, dat zij in nood waren (want het volk was benauwd), zo verborg zich het volk in de spelonken, en in de doornbossen, en in de steenklippen, en in de vestingen, en in de putten."
+                        },
+                        {
+                            "marker": "39",
+                            "kind": "explanatory",
+                            "text": "en dronken zijn: Hebr. en verzopen zijn na hun wijn, of zuiperij. Of, en als [van] hun wijn dronken zijn; dat is, zij worden door een verkeerde geest gedreven, die hen doet zwijmelen alsof zij dronken waren, omdat het hun nu lang alles naar hun wens en wil gegaan is.",
+                            "sv1888": "en dronken zijn: Hebr. en verzopen zijn na hunnen wijn, of zuiperij. Of, en als [van] hunnen wijn dronken zijn; dat is, zij worden door een verkeerden geest gedreven, die hen doet zwijmelen alsof zij dronken waren, dewijl het hun nu lang alles naar hunnen wens en wil gegaan is."
+                        },
+                        {
+                            "marker": "40",
+                            "kind": "explanatory",
+                            "text": "zo worden zij volkomen verteerd: Of, zo zullen zij verteerd [Hebr.] opgegeten worden, als geheel, of volkomen droge stoppels.",
+                            "sv1888": "zo worden zij volkomen verteerd: Of, zo zullen zij verteerd [Hebr.] opgegeten worden, als geheel, of volkomenlijk droge stoppenlen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "Van u is één uitgegaan, die kwaad denkt tegen JAHWEH, een Belialsraadsman.",
+                    "html": "Van u<sup class=\"note-marker\" data-note=\"41\">41</sup> is één uitgegaan,<sup class=\"note-marker\" data-note=\"42\">42</sup> die kwaad denkt tegen JAHWEH,<sup class=\"note-marker\" data-note=\"43\">43</sup> een Belialsraadsman.",
+                    "sv1888": "Van u is een uitgegaan, die kwaad denkt tegen den HEERE, een Belialsraadsman.",
+                    "notes": [
+                        {
+                            "marker": "41",
+                            "kind": "explanatory",
+                            "text": "Van u: Of, uit u, o Nineve.",
+                            "sv1888": "Van u: Of, uit u, o Nineve."
+                        },
+                        {
+                            "marker": "42",
+                            "kind": "explanatory",
+                            "text": "is één uitgegaan: Voor, zal in het kort uitgaan. Zie Hag. 1:9 .",
+                            "sv1888": "is een uitgegaan: Voor, zal in het kort uitgaan. Zie Hag. 1:9 . Haggai 1:9 : Gij ziet om naar veel, maar ziet, gij bekomt weinig; en als gij het in huis gebracht hebt, zo blaas Ik daarin. Waarom dat? spreekt de HEERE der heirscharen; om Mijns huizes wil, hetwelk woest is, en dat gij loopt elk voor zijn eigen huis."
+                        },
+                        {
+                            "marker": "43",
+                            "kind": "explanatory",
+                            "text": "die kwaad denkt tegen JAHWEH: Dat is, die vuur en vlam uitspuwt tegen het volk van God.",
+                            "sv1888": "die kwaad denkt tegen den HEERE: Dat is, die vuur en vlam uitspuwt tegen het volk Gods."
+                        },
+                        {
+                            "marker": "44",
+                            "kind": "explanatory",
+                            "text": "een Belialsraadsman: Versta hier Sanherib en Rabsake, dat God hen niet uit hun hand zou kunnen verlossen. Zie 2 Kon. 18:35 ; 2 Kron. 32 en Jes. 36 . En van het woord Belial, zie Deut. 13:13 .",
+                            "sv1888": "een Belialsraadsman: Versta hier Sanherib en Rabsake, dat God hen niet uit hunne hand zou kunnen verlossen. Zie 2 Kon. 18:35 ; 2 Kron. 32 en Jes. 36 . En van het woord Belial, zie Deut. 13:13 . 2 Koningen 18:35 : Welke zijn ze onder alle goden der landen, die hun land uit mijn hand gered hebben, dat de HEERE Jeruzalem uit mijn hand redden zou? Deuteronomium 13:13 : Er zijn mannen, Belials-kinderen, uit het midden van u uitgegaan, en hebben de inwoners hunner stad aangedreven, zeggende: Laat ons gaan, en dienen andere goden, die gij niet gekend hebt;"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "Zo zegt JAHWEH: Zijn zij voorspoedig, en zo velen, zo zullen zij ook geschoren worden, en hij zal doorgaan; Ik heb u wel vernederd, maar Ik zal u niet meer drukken.",
+                    "html": "Zo zegt JAHWEH: <span class=\"god-speaks\"><i>Zijn zij<sup class=\"note-marker\" data-note=\"45\">45</sup> voorspoedig, en zo velen, zo zullen zij ook<sup class=\"note-marker\" data-note=\"46\">46</sup> geschoren worden, en<sup class=\"note-marker\" data-note=\"47\">47</sup> hij zal doorgaan; Ik heb u wel vernederd, maar Ik zal u niet meer drukken.</i></span>",
+                    "sv1888": "Alzo zegt de HEERE: Zijn zij voorspoedig, en alzo velen, alzo zullen zij ook geschoren worden, en hij zal doorgaan; Ik heb u wel gedrukt, maar Ik zal u niet meer drukken.",
+                    "notes": [
+                        {
+                            "marker": "45",
+                            "kind": "explanatory",
+                            "text": "Zo zegt JAHWEH: Nu wendt de profeet zijn rede tot die in Jeruzalem, die hij troost met de profetie van de nederlaag en de ondergang van de Assyriërs.",
+                            "sv1888": "Alzo zegt de HEERE: Nu wendt de profeet zijne rede tot die in Jeruzalem, welken hij troost met de profetie van de nederlaag en den ondergang der Assyriërs."
+                        },
+                        {
+                            "marker": "46",
+                            "kind": "explanatory",
+                            "text": "Hebr. volkomen, of vrede hebbende; dat is, volkomen in kracht, of voorspoedig, God wil zeggen, of zij wel machtig en veelvuldig zijn, dat zij desniettegenstaande door zijn goddelijke hand zullen neergeveld en vernield worden.",
+                            "sv1888": "Hebr. volkomen, of vrede hebbende; dat is, volkomen in kracht, of voorspoedig, God wil zeggen, of zij wel machtig en menigvuldig zijn, dat zij desniettegenstaande door zijn goddelijke hand zullen nedergeveld en vernield worden."
+                        },
+                        {
+                            "marker": "47",
+                            "kind": "explanatory",
+                            "text": "geschoren worden: De profeet Jesaja gebruikt deze zelfde gelijkenis, Jes. 7:20 .",
+                            "sv1888": "geschoren worden: De profeet Jesaja gebruikt deze zelfde gelijkenis, Jes. 7:20 . Jesaja 7:20 : Te dien dage zal de Heere door een gehuurd scheermes, hetwelk aan gene zijde der rivier is, door den koning van Assyrië, afscheren het hoofd, en het haar der voeten; ja, het zal ook den baard gans wegnemen."
+                        },
+                        {
+                            "marker": "48",
+                            "kind": "explanatory",
+                            "text": "hij zal doorgaan: Te weten, Sanherib. Zie 2 Kon. 19:35 , 19:36 , 19:37 .",
+                            "sv1888": "hij zal doorgaan: Te weten, Sanherib. Zie 2 Kon. 19:35 , 19:36 , 19:37 . 2 Koningen 19:35 : Het geschiedde dan in dienzelven nacht, dat de Engel des HEEREN uitvoer, en sloeg in het leger van Assyrië honderd vijf en tachtig duizend. En toen zij zich des morgens vroeg opmaakten, ziet, die allen waren dode lichamen. 2 Koningen 19:36 : Zo vertrok Sanherib, de koning van Assyrië, en toog henen, en keerde weder; en hij bleef te Nineve. 2 Koningen 19:37 : Het geschiedde nu, als hij in het huis van Nisroch, zijn god, zich nederboog, dat Adramelech en Sarezer, zijn zonen, hem met het zwaard versloegen; doch zij ontkwamen in het land van Ararat; en Esar-haddon, zijn zoon, werd koning in zijn plaats."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "Maar nu zal Ik zijn juk van u breken, en zal uw banden verscheuren.",
+                    "html": "<span class=\"god-speaks\"><i>Maar nu zal Ik<sup class=\"note-marker\" data-note=\"49\">49</sup> zijn juk<sup class=\"note-marker\" data-note=\"50\">50</sup> van u breken, en zal<sup class=\"note-marker\" data-note=\"51\">51</sup> uw banden<sup class=\"note-marker\" data-note=\"52\">52</sup> verscheuren.</i></span>",
+                    "sv1888": "Maar nu zal Ik zijn juk van u breken, en zal uw banden verscheuren.",
+                    "notes": [
+                        {
+                            "marker": "49",
+                            "kind": "explanatory",
+                            "text": "Maar nu zal Ik: In dit vers spreekt God de Heer nog zijn volk aan, zoals in Hab. 1:12 .",
+                            "sv1888": "Maar nu zal Ik: In dit vers spreekt God de Heere nog zijn volk aan, gelijk in Hab. 1:12 . Habakuk 1:12 : Zijt Gij niet van ouds af de HEERE, mijn God, mijn Heilige? Wij zullen niet sterven; o HEERE! tot een oordeel hebt Gij hem gesteld, en o Rots! om te straffen, hebt Gij hem gegrondvest."
+                        },
+                        {
+                            "marker": "50",
+                            "kind": "explanatory",
+                            "text": "zijn juk: Te weten, het juk van de koning van Assyrië; dat is slavernij, of dienstbaarheid. Zie van het Hebr. woord Jer. 27:2 .",
+                            "sv1888": "zijn juk: Te weten, het juk van den koning van Assyrië; dat is slavernij, of dienstbaarheid. Zie van het Hebr. woord Jer. 27:2 . Jeremia 27:2 : Alzo zeide de HEERE tot mij: Maak u banden en jukken, en doe die aan uw hals."
+                        },
+                        {
+                            "marker": "51",
+                            "kind": "explanatory",
+                            "text": "van u breken: Hebr. van op u breken; dat is, Ik zal het u van de hals nemen, en u daarvan verlossen.",
+                            "sv1888": "van u breken: Hebr. van op u breken; dat is, Ik zal het u van den hals nemen, en u daarvan verlossen."
+                        },
+                        {
+                            "marker": "52",
+                            "kind": "explanatory",
+                            "text": "uw banden: Dat is, de banden, waarmee u de koning van Assyrië bindt en in dienstbaarheid houdt.",
+                            "sv1888": "uw banden: Dat is, de banden, met welke u de koning van Assyrië is bindende en in dienstbaarheid houdende."
+                        },
+                        {
+                            "marker": "53",
+                            "kind": "explanatory",
+                            "text": "Zodat u aan de koning van Assyrië niet meer zult onderworpen zijn. Verg. Ps. 2:3 , en zie de vervulling 2 Kron. 36:22 ; Ezra 1:1 .",
+                            "sv1888": "Alzo dat gij den koning van Assyrië niet meer zult onderworpen zijn. Verg. Ps. 2:3 , en zie de vervulling 2 Kron. 36:22 ; Ezra 1:1 . Psalmen 2:3 : Laat ons hun banden verscheuren, en hun touwen van ons werpen. 2 Kronieken 36:22 : Maar in het eerste jaar van Kores, koning van Perzië, opdat volbracht wierd het woord des HEEREN, door den mond van Jeremia, verwekte de HEERE den geest van Kores, koning van Perzië, dat hij een stem liet doorgaan door zijn ganse koninkrijk, zelfs ook in geschrift, zeggende: Ezra 1:1 : In het eerste jaar nu van Kores, koning van Perzië, opdat volbracht wierd het woord des HEEREN, uit den mond van Jeremia, verwekte de HEERE den geest van Kores, koning van Perzië, dat hij een stem liet doorgaan door zijn ganse koninkrijk, zelfs ook in geschrift, zeggende:"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "Maar tegen u heeft JAHWEH bevolen, dat er van uw naam niemand meer gezaaid zal worden; uit het huis van uw god zal Ik uitroeien de gesneden en gegoten beelden; Ik zal u daar een graf maken, als u zult veracht zijn geworden.",
+                    "html": "Maar tegen<sup class=\"note-marker\" data-note=\"54\">54</sup> u heeft JAHWEH bevolen, dat er van uw naam niemand meer gezaaid zal worden; <span class=\"god-speaks\"><i>uit het huis van uw god zal Ik uitroeien de gesneden<sup class=\"note-marker\" data-note=\"55\">55</sup><sup class=\"note-marker\" data-note=\"56\">56</sup><sup class=\"note-marker\" data-note=\"57\">57</sup> en gegoten beelden; Ik zal u daar een graf maken,<sup class=\"note-marker\" data-note=\"59\">59</sup> als u zult veracht zijn geworden.</i></span>",
+                    "sv1888": "Doch tegen u heeft de HEERE bevolen, dat er van uw naam niemand meer gezaaid zal worden; uit het huis uws gods zal Ik uitroeien de gesneden en gegoten beelden; Ik zal u daar een graf maken, als gij zult veracht zijn geworden.",
+                    "notes": [
+                        {
+                            "marker": "54",
+                            "kind": "explanatory",
+                            "text": "Maar tegen: Of, maar van u heeft de Heer bevolen.",
+                            "sv1888": "Doch tegen: Of, doch van u heeft de Heere bevoelen."
+                        },
+                        {
+                            "marker": "55",
+                            "kind": "explanatory",
+                            "text": "u heeft JAHWEH: O u Ninevieten, of, o u koning van Assyrië.",
+                            "sv1888": "u heeft de HEERE: O gij Ninevieten, of, o gij koning van Assyrië."
+                        },
+                        {
+                            "marker": "56",
+                            "kind": "explanatory",
+                            "text": "Te weten, aan de koning van de Meden en van Babylonië, u met uw volk ten enenmale uit te roeien; dit heeft God zo over u besloten te zullen gebeuren.",
+                            "sv1888": "Te weten, aan den koning der Meden en van Babylonië, u met uw volk ten enenmale uit te roeien; dit heeft God alzo over u besloten te zullen geschieden."
+                        },
+                        {
+                            "marker": "57",
+                            "kind": "explanatory",
+                            "text": "dat er van uw naam niemand meer gezaaid zal worden: Dat is, u zult zo geheel en al onderdrukt worden, dat er hierna niemand meer uw naam voeren zal; of dat men niet meer van u spreken zal, zoals men tot nog toe gedaan heeft.",
+                            "sv1888": "dat er van uw naam niemand meer gezaaid zal worden: Dat is, gij zult zo ganselijk en geheellijk onderdrukt worden, dat er na dezen niemand meer uwen naam voeren zal; of dat men niet meer van u spreken zal, gelijk men tot nog toe gedaan heeft."
+                        },
+                        {
+                            "marker": "58",
+                            "kind": "explanatory",
+                            "text": "de gesneden en gegoten beelden: Dat is, uw goden, die u daar pleegt te aanbidden.",
+                            "sv1888": "de gesneden en gegoten beelden: Dat is, uwe goden, die gij aldaar pleegt te aanbidden."
+                        },
+                        {
+                            "marker": "59",
+                            "kind": "explanatory",
+                            "text": "daar een graf maken: Te weten, in het huis van uw god Nisroch. Zie de voltooiing van deze profetie. 2 Kon. 19:37 , en Jes. 37:38 .",
+                            "sv1888": "daar een graf maken: Te weten, in het huis van uw god Nisroch. Zie de voltrekking dezer profetie. 2 Kon. 19:37 , en Jes. 37:38 . 2 Koningen 19:37 : Het geschiedde nu, als hij in het huis van Nisroch, zijn god, zich nederboog, dat Adramelech en Sarezer, zijn zonen, hem met het zwaard versloegen; doch zij ontkwamen in het land van Ararat; en Esar-haddon, zijn zoon, werd koning in zijn plaats. Jesaja 37:38 : Het geschiedde nu, als hij in het huis van Nisroch, zijn god, zich nederboog, dat Adramelech en Sarezer, zijn zonen, hem met het zwaard versloegen; doch zij ontkwamen in het land van Ararat; en Esar-haddon, zijn zoon, werd koning in zijn plaats."
+                        },
+                        {
+                            "marker": "60",
+                            "kind": "explanatory",
+                            "text": "als u zult veracht zijn geworden: Te weten, nadat u met schande en met schade uit het land Juda zult gevlucht zijn, waarover u in grote verachtzaamheid zult komen bij alle natiën.",
+                            "sv1888": "als gij zult veracht zijn geworden: Te weten, badat gij met schande en met schade uit het land Juda zult gevlucht zijn, waarover gij in grote verachtzaamheid zult komen bij alle natiën."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "Zie op de bergen de voeten van degene, die het goede boodschapt, die vrede doet horen; vier uw vierdagen, o Juda! betaal uw geloften; want de Belialsman zal voortaan niet meer door u doorgaan, hij is geheel uitgeroeid.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup> Zie op de bergen de voeten<sup class=\"note-marker\" data-note=\"61\">61</sup> van degene, die het goede boodschapt, die<sup class=\"note-marker\" data-note=\"62\">62</sup> vrede doet horen;<sup class=\"note-marker\" data-note=\"63\">63</sup> vier uw vierdagen, o Juda! betaal uw geloften; want<sup class=\"note-marker\" data-note=\"64\">64</sup> de Belialsman zal voortaan niet meer<sup class=\"note-marker\" data-note=\"65\">65</sup> door u doorgaan,<sup class=\"note-marker\" data-note=\"66\">66</sup> hij is geheel uitgeroeid.",
+                    "sv1888": "Ziet op de bergen de voeten desgenen, die het goede boodschapt, die vrede doet horen; vier uw vierdagen, o Juda! betaal uw geloften; want de Belialsman zal voortaan niet meer door u doorgaan, hij is gans uitgeroeid.",
+                    "notes": [
+                        {
+                            "marker": "d",
+                            "kind": "crossref",
+                            "text": "Jes. 52:7 ; Rom. 10:15 .",
+                            "sv1888": "Jes. 52:7 ; Rom. 10:15 . Jesaja 52:7 : Hoe liefelijk zijn op de bergen de voeten desgenen, die het goede boodschapt, die den vrede doet horen; desgenen, die goede boodschap brengt van het goede, die heil doet horen; desgenen, die tot Sion zegt: Uw God is Koning. Romeinen 10:15 : En hoe zullen zij prediken, indien zij niet gezonden worden? Gelijk geschreven is: Hoe liefelijk zijn de voeten dergenen, die vrede verkondigen, dergenen, die het goede verkondigen!"
+                        },
+                        {
+                            "marker": "61",
+                            "kind": "explanatory",
+                            "text": "op de bergen de voeten: Of, op deze bergen; dat is, in het land Juda, dat een bergachtig land is.",
+                            "sv1888": "op de bergen de voeten: Of, op deze bergen; dat is, in het land Juda, hetwelk een bergachtig land is."
+                        },
+                        {
+                            "marker": "62",
+                            "kind": "explanatory",
+                            "text": "Of, van een die goede tijding brengt, of, van een Evangelist; versta dit van de blijde tijding aangaande de slachting van het leger van de Assyriërs, en kort daarna van de dood van hun koning. Maar dit past ook op de geestelijke verlossing van de Joden door Christus.",
+                            "sv1888": "Of, van een die goede tijding brengt, of, van een Evangelist; versta dit van de blijde tijding aangaande de slachting van het leger der Assyriërs, en kort daarna van den dood van hunnen koning. Doch dit past ook op de geestelijke verlossing der Joden door Christus."
+                        },
+                        {
+                            "marker": "63",
+                            "kind": "explanatory",
+                            "text": "vrede doet horen: Dat is, overwinning en welstand.",
+                            "sv1888": "vrede doet horen: Dat is, overwinning en welstand."
+                        },
+                        {
+                            "marker": "64",
+                            "kind": "explanatory",
+                            "text": "vier uw vierdagen, o Juda: Alsof Hij zei: Nu mag u, volk van Juda, vrij en frank uw heilige godsdienst oefenen en uw God loven en danken, dat u tot nu toe een lange tijd door de Assyriërs is verhinderd geweest.",
+                            "sv1888": "vier uw vierdagen, o Juda: Alsof Hij zeide: Nu moogt gij, volk van Juda, vrij en frank uw heiligen godsdienst oefenen en uwen God loven en danken, hetwelk u een langen tijd herwaarts van de Assyriërs is verhinderd geweest."
+                        },
+                        {
+                            "marker": "65",
+                            "kind": "explanatory",
+                            "text": "de Belialsman : Zie Hag. 1:11 .",
+                            "sv1888": "de Belials- man : Zie Hag. 1:11 . Haggai 1:11 : Want Ik heb een droogte geroepen over het land, en over de bergen, en over het koren, en over den most, en over de olie, en over hetgeen de aardbodem zou voortbrengen; ook over de mensen, en over de beesten, en over allen arbeid der handen."
+                        },
+                        {
+                            "marker": "66",
+                            "kind": "explanatory",
+                            "text": "door u doorgaan: Dat is, hij zal met zijn verderfelijk leger niet meer in, noch door uw land trekken, zoals Joel 3:17 .",
+                            "sv1888": "door u doorgaan: Dat is, hij zal met zijn verderfelijk heirleger niet meer in, noch door uw land trekken, gelijk Joel 3:17 . Joël 3:17 : En gijlieden zult weten, dat Ik de HEERE, uw God ben, wonende op Sion, den berg Mijner heiligheid; en Jeruzalem zal een heiligheid zijn, en vreemden zullen niet meer door haar doorgaan."
+                        },
+                        {
+                            "marker": "67",
+                            "kind": "explanatory",
+                            "text": "hij is geheel uitgeroeid: Te weten, zijn leger, waaruit 185.000 man, van de engel, en hij van zijn zonen Adramelech en Sarefar verslagen is.",
+                            "sv1888": "hij is gans uitgeroeid: Te weten, zijn leger, waaruit 185.000 man, van den engel, en hij van zijne zonen Adramelech en Sarefar verslagen is."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "d",
+                            "book": "jesaja",
+                            "chapter": 52,
+                            "verse": 7,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "romeinen",
+                            "chapter": 10,
+                            "verse": 15,
+                            "verseEnd": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "summary": "Uitvoeriger voorzegging van de ondergang van de Ninevieten door de Babyloniërs, vanwege hun tirannie tegen het volk van God en andere volken.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De bestorming van Nineve"
+                },
+                {
+                    "verse": 11,
+                    "title": "Het leeuwenhol verwoest"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De verstrooier trekt tegen uw aangezicht op, bewaar de vesting; bezichtig de weg; sterk het middel, versterk de kracht zeer.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup> De verstrooier trekt tegen<sup class=\"note-marker\" data-note=\"2\">2</sup> uw aangezicht op,<sup class=\"note-marker\" data-note=\"3\">3</sup> bewaar de vesting;<sup class=\"note-marker\" data-note=\"4\">4</sup> bezichtig de weg;<sup class=\"note-marker\" data-note=\"5\">5</sup> sterk het middel, versterk de kracht zeer.",
+                    "sv1888": "De verstrooier trekt tegen uw aangezicht op, bewaar de vesting; bezichtig den weg; sterk de lenden, versterk de kracht zeer.",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "Te weten, Nebukadnezar, de koning van Babel, die veel koninkrijken heeft ingenomen en verstrooid.",
+                            "sv1888": "Te weten, Nebukadnezar, de koning van Babel, die veel koninkrijken heeft ingenoemen en vertrooid."
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "uw aangezicht op: O Nineve.",
+                            "sv1888": "uw aangezicht op: O Nineve."
+                        },
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "bewaar de vesting: Dit en wat er volgt, spreekt de profeet spottenderwijze, en wil te kennen geven dat de Assyriërs met al hun tegenweer niets zouden vermogen.",
+                            "sv1888": "bewaar de vesting: Dit en wat er volgt, spreekt de profeet spottenderwijze, willende te kennen geven dat de Assyriërs met al hun tegenweer niets zouden vermogen."
+                        },
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "bezichtig de weg: Merk er wel terdege op, welke weg de vijand komt.",
+                            "sv1888": "bezichtig den weg: Merk er wel terdege op, welken weg de vijand komt."
+                        },
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "sterk het middel: Dat is, uw kracht en macht. Zie Job 40:11 .",
+                            "sv1888": "sterk de lenden: Dat is, uwe kracht en macht. Zie Job 40:11 . Job 40:11 : Zie toch, zijn kracht is in zijn lenden, en zijn macht in den navel zijns buiks."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Want JAHWEH heeft de hoogmoed van Jakob afgewend, zoals de hoogmoed van Israël; want de plunderaars hebben ze leeg gemaakt, en zij hebben hun wijnranken verdorven.",
+                    "html": "Want<sup class=\"note-marker\" data-note=\"6\">6</sup> JAHWEH heeft de hoogmoed van Jakob afgewend, zoals de hoogmoed van Israël; want<sup class=\"note-marker\" data-note=\"7\">7</sup> de<sup class=\"note-marker\" data-note=\"a\">a</sup> plunderaars<sup class=\"note-marker\" data-note=\"8\">8</sup> hebben ze leeg gemaakt, en zij hebben<sup class=\"note-marker\" data-note=\"9\">9</sup> hun wijnranken verdorven.",
+                    "sv1888": "Want de HEERE heeft de hovaardij Jakobs afgewend, gelijk de hovaardij Israëls; want de ledigmakers hebben ze ledig gemaakt, en zij hebben hun wijnranken verdorven.",
+                    "notes": [
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "JAHWEH heeft de hoogmoed van Jakob afgewend: Alsof hij zei: O Assur, nu is de tijd, dat de straf van de Heer ook over u komt, aangezien die nu een geruime tijd over het volk van God gegaan is, waardoor de Heer de hoogmoed van Jakob heeft vernederd, zoals Hij tevoren de hoogmoed van Israël vernederd had. Anders: want de Heer is teruggekeerd [met] de voortreffelijkheid, of, heerlijkheid van Jakob, dat is, met Christus Jezus, zoals Amos 8:7 ; te weten, opdat Hij voortaan zijn volk bijstaat, en het niet meer door u laat vernietigen, maar veel meer dat Hij u vanwege hen laat vernietigen. Zie 2 Sam. 1:19 , van het sieraad of heerlijkheid van Israël.",
+                            "sv1888": "de HEERE heeft de hovaardij Jakobs afgewend: Alsof hij zeide: O Assur, nu is de tijd, dat de straf des Heeren ook over u komt, aangezien die nu een geruimen tijd over het volk Gods gegaan is, waardoor de Heere de hovaardij van Jakob heeft vernederd, gelijk Hij tevoren de hovaardij van Israël vernederd had. Anders: want de Heere is wedergekeerd [met] de voortreffelijkheid, of, heerlijkheid van Jakob, dat is, met Christus Jezus, gelijk Amos 8:7 ; te weten, opdat Hij voortaan zijn volk bijsta, en het niet meer door u late verdelgen, maar veel meer dat Hij u vanwege hetzelve late verdelgen. Zie 2 Sam. 1:19 , van het sieraad of heerlijkheid van Israël. Amos 8:7 : De HEERE heeft gezworen bij Jakobs heerlijkheid: Zo Ik al hun werken in eeuwigheid zal vergeten! 2 Samuël 1:19 : O Sieraad van Israël, op uw hoogten is hij verslagen; hoe zijn de helden gevallen!"
+                        },
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "Jes. 10:12 ; Ps. 80:13 .",
+                            "sv1888": "Jes. 10:12 ; Ps. 80:13 . Jesaja 10:12 : Want het zal geschieden, als de HEERE een einde zal gemaakt hebben van al Zijn werk op den berg Sion en te Jeruzalem, dan zal Ik te huis zoeken de vrucht van de grootsheid des harten van den koning van Assyrië, en de pracht van de hoogheid zijner ogen. Psalmen 80:13 : Waarom hebt Gij zijn muren doorgebroken, zodat allen, die den weg voorbijgaan, hem plukken?"
+                        },
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "de plunderaars: Dat is, de Assyriërs met hun grote legers, die alles geroofd en leeg gemaakt hebben.",
+                            "sv1888": "de ledigmakers: Dat is, de Assyriërs met hun grote heirlegers, die alles geroofd en ledig gemaakt hebben."
+                        },
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "hebben ze leeg gemaakt: De zin is: zij hebben Juda en Israël leeg gemaakt; dat is, zij hebben hun land woest gemaakt en uitgeplunderd.",
+                            "sv1888": "hebben ze ledig gemaakt: De zin is: zij hebben Juda en Israël ledig gemaakt; dat is, zij hebben hun land woest gemaakt en uitgeplunderd."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "hun wijnranken verdorven: Dit kan men bekwaam naar de letter verstaan, maar sommigen verstaan hier door de wijnranken de steden en dorpen van het Joodse land; immers werd het Joodse volk meermalen vergeleken bij een wijnstok, zie Micha 7:1 . Anderen verstaan hierdoor zonen en dochters; enigen: de vruchten van het land.",
+                            "sv1888": "hun wijnranken verdorven: Dit kan men bekwamelijk naar de letter verstaan, doch sommigen verstaan hier door de wijnranken de steden en dorpen van het Joodse land; immers werd het Joodse volk meermalen vergeleken bij een wijnstok, zie Micha 7:1 . Anderen verstaan hierdoor zonen en dochters; enigen: de vruchten des lands. Micha 7:1 : Ai mij! want ik ben, als wanneer de zomervruchten zijn ingezameld; als wanneer de nalezingen in den wijnoogst geschied zijn; er is geen druif om te eten; mijn ziel begeert vroegrijpe vrucht."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "a",
+                            "book": "jesaja",
+                            "chapter": 10,
+                            "verse": 12,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "a",
+                            "book": "psalmen",
+                            "chapter": 80,
+                            "verse": 13,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "De schilden van zijn helden zijn rood gemaakt, de kloeke mannen zijn scharlakenvervig; de wagens zijn in het vuur van de fakkels, op de dag als hij zich bereidt; en de speren worden geschud.",
+                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup> De schilden<sup class=\"note-marker\" data-note=\"11\">11</sup> van zijn helden<sup class=\"note-marker\" data-note=\"12\">12</sup> zijn rood gemaakt, de<sup class=\"note-marker\" data-note=\"13\">13</sup> kloeke mannen zijn<sup class=\"note-marker\" data-note=\"14\">14</sup> scharlakenvervig;<sup class=\"note-marker\" data-note=\"15\">15</sup> de wagens zijn in het vuur van de fakkels, op de dag als hij zich<sup class=\"note-marker\" data-note=\"16\">16</sup> bereidt; en de<sup class=\"note-marker\" data-note=\"17\">17</sup> speren<sup class=\"note-marker\" data-note=\"18\">18</sup> worden geschud.",
+                    "sv1888": "De schilden zijner helden zijn rood gemaakt, de kloeke mannen zijn scharlakenvervig; de wagens zijn in het vuur der fakkelen, ten dage als hij zich bereidt; en de spiesen worden geschud.",
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "De schilden: In dit vers, en daarna, beschrijft de profeet de gestalte en krijgstoerusting van degenen, die met grote machtige legers komen zouden tegen Nineve en de Assyriërs, vijanden van de Israëlieten, om hen te bestrijden en te onderdrukken.",
+                            "sv1888": "De schilden: In dit vers, en daarna, beschrijft de profeet de gestaltenis en krijgstoerusting dergenen, die met grote machtige heirlegers komen zouden tegen Nineve en de Assyriërs, vijanden der Israëlieten, om hen te bestrijden en te onderdrukken."
+                        },
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "zijn helden: Te weten, van de vijand, die Nineve belegeren zou.",
+                            "sv1888": "zijner helden: Te weten, van den vijand, die Nineve belegeren zou."
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "zijn rood gemaakt: Van het bloed van de omgebrachte mensen, of versta dit ook van de roodgeverfde kleren, die velen, in het bijzonder onder de soldaten van de Meden, Perzen, Babyloniërs, enz. droegen; zie Ez. 23:14 .",
+                            "sv1888": "zijn rood gemaakt: Van het bloed der omgebrachte mensen, of versta dit ook van de roodgeverfde kleedren, die velen, inzonderheid onder de krijgslieden der Meden, Perzen, Babyloniërs, enz. droegen; zie Ezech. 23:14 . Ezechiël 23:14 : Ja, zij deed tot haar hoererijen nog meer toe; want toen zij geschilderde mannen aan den wand zag, de beelden der Chaldeeën, geschilderd met menie,"
+                        },
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "kloeke mannen: Zie van dit woord kloek, Gen. 47:6 , en Ex. 18:21 .",
+                            "sv1888": "kloeke mannen: Zie van dit woord kloek, Gen. 47:6 , en Exod. 18:21 . Genesis 47:6 : Egypteland is voor uw aangezicht; doe uw vader en uw broeders in het beste van het land wonen; laat hen in het land Gosen wonen, en zo gij weet, dat er onder hen kloeke mannen zijn, zo zet hen tot veemeesters over hetgeen ik heb. Exodus 18:21 : Doch zie gij om, onder al het volk, naar kloeke mannen, God vrezende, waarachtige mannen, de gierigheid hatende; stel ze over hen, oversten der duizenden, oversten der honderden, oversten der vijftigen, oversten der tienen."
+                        },
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "Of, karmozijnd.",
+                            "sv1888": "Of, karmozijnd."
+                        },
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "de wagens zijn in het vuur van de fakkels: Dat is, hun wagens varen zo snel en met zulk geweld voort, dat zij, als zij over de stenen lopen, vonken vuur geven, waarvan vers 4 breder; en versta hier de legerwagens, die ten strijde bereid waren, waarin of waarop soldaten zaten, en daaruit vochten; zie Joz. 17:16 , en 2 Sam. 10:18 .",
+                            "sv1888": "de wagens zijn in het vuur der fakkelen: Dat is, hunne wagens varen zo snel en met zulk geweld voort, dat zij over de stenen lopende, vonken vuur geven, waarvan vers 4 breder; en versta hier de legerwagens, die ten strijde bereid waren, in of op welke krijgslieden zaten, daaruit vechtende; zie Joz. 17:16 , en 2 Sam. 10:18 . Jozua 17:16 : Toen zeiden de kinderen van Jozef: Dat gebergte zou ons niet genoegzaam zijn; er zijn ook ijzeren wagens bij alle Kanaänieten, die in het land des dals wonen, bij die te Beth-Sean en haar onderhorige plaatsen, en die in het dal van Jizreël zijn. 2 Samuël 10:18 : Maar de Syriërs vloden voor Israëls aangezicht, en David versloeg van de Syriërs zevenhonderd wagenen, en veertig duizend ruiteren; daartoe sloeg hij Sobach, hun krijgsoverste, dat hij aldaar stierf."
+                        },
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "Te weten, ten strijde.",
+                            "sv1888": "Te weten, ten strijde."
+                        },
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "Hebr. de dennenbomen. De zin is, gemaakt zijn. Anderen nemen het in deze zin: Die wagens lopen zo snel en met zulk een geweld voort, dat het woud en de bomen, die daarin staan, schudden en beven.",
+                            "sv1888": "Hebr. de dennebomen. De zin is, gemaakt zijn. Anderen nemen het in dezen zin: Die wagens lopen zo snellijk en met zulk een geweld voort, dat het woud en de bomen, die daarin staan, schudden en beven."
+                        },
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "worden geschud: Of, worden gedrild.",
+                            "sv1888": "worden geschud: Of, worden gedrild."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "De wagens razen door de wijken, zij lopen heen en weer op de straten; hun gedaanten zijn als van de fakkels, zij lopen door elkaar heen als de bliksems.",
+                    "html": "<sup class=\"note-marker\" data-note=\"19\">19</sup> De wagens<sup class=\"note-marker\" data-note=\"20\">20</sup> razen door de wijken, zij lopen heen en weer op de straten;<sup class=\"note-marker\" data-note=\"21\">21</sup> hun gedaanten zijn als van de<sup class=\"note-marker\" data-note=\"22\">22</sup> fakkels, zij lopen door elkaar heen als de bliksems.",
+                    "sv1888": "De wagens razen door de wijken, zij lopen ginds en weder op de straten; hun gedaanten zijn als der fakkelen, zij lopen door elkander henen als de bliksemen.",
+                    "notes": [
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "De wagens: Versta, wagens, met degenen die op de wagens zitten; zie 2 Sam. 10:18 .",
+                            "sv1888": "De wagens: Versta, wagens, met degenen die op de wagens zitten; zie 2 Sam. 10:18 . 2 Samuël 10:18 : Maar de Syriërs vloden voor Israëls aangezicht, en David versloeg van de Syriërs zevenhonderd wagenen, en veertig duizend ruiteren; daartoe sloeg hij Sobach, hun krijgsoverste, dat hij aldaar stierf."
+                        },
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "razen door de wijken: Dat is, de wagens zullen met zulke snelheid en rumoer door de straten en stegen van de stad rollen en hollen, en bulderen, alsof de voerlieden en die daarop zitten dol en razend waren.",
+                            "sv1888": "razen door de wijken: Dat is, de wagens zullen met zulke snelheid en rumoer door de straten en stegen der stad rollen en hollen, en bulderen, alsof de voerlieden en die daarop zitten dol en razend waren."
+                        },
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "hun gedaanten zijn als van de fakkels: De zin is, het zal schijnen dat er vuur uit hun ogen springt, als zij toornig zijn.",
+                            "sv1888": "hun gedaanten zijn als der fakkelen: De zin is, het zal schijnen dat er vuur uit hunne ogen springt, als zij toornig zijn."
+                        },
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "zij lopen door elkaar heen als de bliksems: Of, zij zullen doorbreken als de bliksem.",
+                            "sv1888": "zij lopen door elkander henen als de bliksemen: Of, zij zullen doorbreken als de bliksem."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Hij zal aan zijn voortreffelijken gedenken, maar zij zullen struikelen in hun tochten; zij zullen haasten naar hun muur, als het beschutsel gereed zal wezen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup> Hij zal<sup class=\"note-marker\" data-note=\"24\">24</sup> aan zijn voortreffelijken gedenken, maar<sup class=\"note-marker\" data-note=\"25\">25</sup> zij zullen<sup class=\"note-marker\" data-note=\"26\">26</sup> struikelen in hun tochten;<sup class=\"note-marker\" data-note=\"27\">27</sup> zij zullen haasten<sup class=\"note-marker\" data-note=\"28\">28</sup> naar hun muur, als<sup class=\"note-marker\" data-note=\"29\">29</sup> het beschutsel gereed zal wezen.",
+                    "sv1888": "Hij zal aan zijn voortreffelijken gedenken, doch zij zullen struikelen in hun tochten; zij zullen haasten naar hun muur, als het beschutsel vaardig zal wezen.",
+                    "notes": [
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "Hij zal: Te weten, de koning van Assyrië.",
+                            "sv1888": "Hij zal: Te weten, de koning van Assyrië."
+                        },
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "aan zijn voortreffelijken gedenken: Dat is, hij zal zijn vertrouwen op hen stellen. Anders: hij zal zijn geweldigen monsteren.",
+                            "sv1888": "aan zijn voortreffelijken gedenken: Dat is, hij zal zijn vertrouwen op hen stellen. Anders: hij zal zijne geweldigen monsteren."
+                        },
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "zullen struikelen: Dat is, zij zullen zo haastig lopen en met zulke onzinnigheid, dat zij over elkaar zullen tuimelen en vallen.",
+                            "sv1888": "zullen struikelen: Dat is, zij zullen zo haastelijk lopen en met zulke onzinnigheid, dat zij over elkander zullen tuimelen en vallen."
+                        },
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "in hun tochten: Of, in hun gangen; dat is, op hun straten en stegen, overal waar zij heengaan.",
+                            "sv1888": "in hun tochten: Of, in hunne gangen; dat is, op hunne straten en stegen, overal waar zij heengaan."
+                        },
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "zij zullen haasten: Te weten, de Assyriërs.",
+                            "sv1888": "zij zullen haasten: Te weten, de Assyriërs."
+                        },
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "naar hun muur: Versta, de muren van de stad Nineve.",
+                            "sv1888": "naar hun muur: Versta, de muren der stad Nineve."
+                        },
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "het beschutsel gereed zal wezen: Of, het deksel. Versta, een krijgsgetimmer als een galerij, waaronder de soldaten schotvrij waren. Hebr. en het beschutsel zal gereed gemaakt.",
+                            "sv1888": "het beschutsel vaardig zal wezen: Of, het deksel. Versta, een krijgsgetimmer als een galerij, onder hetwelk de soldaten schotvrij waren. Hebr. en het beschutsel zal vaardig gemaakt."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "De poorten van de rivieren zullen geopend worden, en het paleis zal versmelten.",
+                    "html": "<sup class=\"note-marker\" data-note=\"30\">30</sup> De poorten van de rivieren zullen geopend worden, en<sup class=\"note-marker\" data-note=\"31\">31</sup> het paleis<sup class=\"note-marker\" data-note=\"32\">32</sup> zal versmelten.",
+                    "sv1888": "De poorten der rivieren zullen geopend worden, en het paleis zal versmelten.",
+                    "notes": [
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "De poorten van de rivieren zullen geopend worden: Dat is, de waterpoorten. Hier wordt gesproken van het water van de Tiger en andere beekjes, die daarin en daaruit stromen, en dicht onder de stad Nineve lopen. De zin is: De vijand zal aan die hoek in de stad vallen, waar zij schijnt het allersterkst te wezen, te weten, daar ter plaatse waar de Tiger en andere beken lopen. Diodor. Siculus zegt, lib. 3, Biblioth. cap. 7, dat als de Chaldeeën Nineve belegerd hadden, zo is de muur van deze stad, door het hoge oplopen van de Tiger omgeworpen, over een lengte van twintig stadiën, en door die bres vielen de vijanden in de stad.",
+                            "sv1888": "De poorten der rivieren zullen geopend worden: Dat is, de waterpoorten. Hier wordt gesproken van het water van den Tiger en andere beekjes daarin en daaruit vlietende, en dicht onder de stad Nineve lopende. De zin is: Se vijand zal aan dien hoek in de stad vallen, waar zij schijnt het allersterkst te wezen, te weten, daar ter plaatse waar de Tiger en andere beken lopen. Diodor. Siculus zegt. lib. 3, Biblioth. cap. 7, dat als de Chaldeën Nineve belegerd hadden, zo is de muur dezer stad, door het hoge oplopen van den Tiger omgeworpen, over een lengte van twintig stadiën, door welke bres de vijanden in de stad vielen."
+                        },
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "het paleis: Of, de tempel, want het Hebr. woord betekent beide, zo een paleis als een tempel, en versta hier de tempel van de Assyrische afgod.",
+                            "sv1888": "het paleis: Of, de tempel, want het Hebr. woord betekent beide, zo een paleis als een tempel, en versta hier den tempel van den Assyrischen afgod."
+                        },
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "zal versmelten: Te weten, voor de hitte van het vuur, hetzij van het stoffelijke vuur, of van de brandende toorn van God. Anders: zal wegvlieten. Dit past wel, als men ziet op de grote oploop van het water.",
+                            "sv1888": "zal versmelten: Te weten, foor de hitte des vuurs, hetzij van het stoffelijke vuur, of van den brandenden toorn Gods. Anders: zal wegvlieten. Dir past wel, indien men ziet op den groten oploop van het water."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "En Huzab zal als gevangene weggevoerd worden, men zal haar heten voortgaan; en haar maagden zullen haar geleiden, als met een stem van de duiven, trommelend op hun harten.",
+                    "html": "En<sup class=\"note-marker\" data-note=\"33\">33</sup> Huzab<sup class=\"note-marker\" data-note=\"34\">34</sup> zal als gevangene weggevoerd worden, men zal haar heten<sup class=\"note-marker\" data-note=\"35\">35</sup> voortgaan; en haar maagden zullen haar<sup class=\"note-marker\" data-note=\"36\">36</sup> geleiden, als met een stem van de<sup class=\"note-marker\" data-note=\"37\">37</sup> duiven, trommelend op hun harten.",
+                    "sv1888": "En Huzab zal gevankelijk weggevoerd worden, men zal haar heten voortgaan; en haar maagden zullen haar geleiden, als met een stem der duiven, trommelende op haar harten.",
+                    "notes": [
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "Verscheidenen verstaan dat Huzab is de naam van de koningin. Anderen menen dat Huzab betekent koningin, van Jatzab, bijstaan, omdat zij dagelijks bij de koning stond of kwam; verg. Ps. 45:10 . Anders: die vastgesteld is; dat is, de stad die meent vast te staan.",
+                            "sv1888": "Verscheidenen verstaan dat Huzzab is de naam der koningin. Anderen menen dat Huzzab betekent koningin, van Jatzab, bijstaan, omdat zij dagelijks bij den koning stond of kwam; verg. Ps. 45:10 . Anders: die vastgesteld is; dat is, de stad die meent vast te staan. Psalmen 45:10 : Dochters van koningen zijn onder Uw kostelijke staatsdochteren; de Koningin staat aan Uw rechterhand, in het fijnste goud van Ofir."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "zal als gevangene weggevoerd worden: Of, zal ontbloot, of, ontdekt worden, te weten van haar juwelen en kostelijk sieraad.",
+                            "sv1888": "zal gevankelijk weggevoerd worden: Of, zal ontbloot, of, ontdekt worden, te weten van haar juwelen en kostelijk sieraad."
+                        },
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "Of, opgaan, te weten, op de wagen, waarin zij als gevangene zal weggevoerd worden uit haar land in een ander.",
+                            "sv1888": "Of, opgaan, te weten, op den wagen, in welken zij gevankelijk zal weggevoerd worden uit haar land in een ander."
+                        },
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "als met een stem van de duiven: Dat is, al huilende, al huilend, en al zuchtende in zichzelf, die niet overluid durven roepen en huilen, uit vrees van de vijanden.",
+                            "sv1888": "als met een stem der duiven: Dat is, al schreiende, al wenende, en al zuchtende in haarzelven, niet overluid durvende roepen en schreien, uit vrees der vijanden."
+                        },
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "trommelend op hun harten: Alsof hij zei: Zij zullen niet op tamboerijnen of trommels spelen, zoals zij in hun vreugde gewend waren te doen, maar zij zullen met hun vuisten op hun borsten slaan, tot een teken van de benauwdheid van hun harten.",
+                            "sv1888": "trommelende op haar harten: Alsof hij zeide: Zij zullen niet op tamboerijnen of trommels spelen, gelijk zij in hare vreugde plachten te doen, maar zij zullen met hare vuisten op hare borsten slaan, tot een teken der benauwdheid van hare harten."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "Nineve is wel als een watervijver, van de dagen af dat zij geweest is, maar zij zullen vluchten. Sta, sta! zal men roepen, maar niemand zal omzien.",
+                    "html": "<sup class=\"note-marker\" data-note=\"38\">38</sup> Nineve is wel als een watervijver,<sup class=\"note-marker\" data-note=\"39\">39</sup> van de dagen af dat zij geweest is, maar<sup class=\"note-marker\" data-note=\"40\">40</sup> zij zullen vluchten. Sta, sta! zal men roepen, maar niemand zal omzien.",
+                    "sv1888": "Nineve is wel als een watervijver, van de dagen af dat zij geweest is, doch zij zullen vluchten. Staat, staat! zal men roepen, maar niemand zal omzien.",
+                    "notes": [
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "Nineve is wel als een watervijver: Dat is, Nineve is van het begin af zeer volkrijk geweest. Zo wordt veel water voor veel volk genomen, Jes. 8:7 ; Openb. 17:15 ; verg. Jona 4:11 .",
+                            "sv1888": "Nineve is wel als een watervijver: Dat is, Nineve is van den beginne aan zeer volkrijk geweest. Aldus wordt veel water voor veel volk genomen, Jes. 8:7 ; Openb. 17:15 ; verg. Jona 4:11 . Jesaja 8:7 : Daarom ziet, zo zal de Heere over hen doen opkomen die sterke en geweldige wateren der rivier, den koning van Assyrië en al zijn heerlijkheid; en hij zal opkomen over al zijn stromen, en gaan over al zijn oevers; Openbaring 17:15 : En hij zeide tot mij: De wateren, die gij gezien hebt, waar de hoer zit, zijn volken, en scharen, en natiën, en tongen. Jona 4:11 : En Ik zou die grote stad Nineve niet verschonen? waarin veel meer dan honderd en twintig duizend mensen zijn, die geen onderscheid weten tussen hun rechterhand, en hun linkerhand; daartoe veel vee?"
+                        },
+                        {
+                            "marker": "39",
+                            "kind": "explanatory",
+                            "text": "van de dagen af dat zij geweest is: Hebr. van de dagen zij, zonder meer.",
+                            "sv1888": "van de dagen af dat zij geweest is: Hebr. van de dagen zij, zonder meer."
+                        },
+                        {
+                            "marker": "40",
+                            "kind": "explanatory",
+                            "text": "zij zullen vluchten: Te weten, de inwoners van Nineve zullen vluchten, als hun stad van hun vijanden zal ingenomen worden.",
+                            "sv1888": "zij zullen vluchten: Te weten, de inwoners van Nineve zullen vluchten, als hunne stad van hunne vijanden zal ingenoemn worden."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Roof zilver, roof goud, want er is geen einde van de voorraad, van de heerlijkheid van allerlei gewenste voorwerpen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"41\">41</sup> Roof zilver, roof goud, want er is geen einde<sup class=\"note-marker\" data-note=\"42\">42</sup><sup class=\"note-marker\" data-note=\"43\">43</sup> van de voorraad, van de heerlijkheid van allerlei gewenste voorwerpen.",
+                    "sv1888": "Rooft zilver, rooft goud, want er is geen einde des voorraads, der heerlijkheid van allerlei gewenste vaten.",
+                    "notes": [
+                        {
+                            "marker": "41",
+                            "kind": "explanatory",
+                            "text": "Roof zilver, roof goud: Versta dit gesproken te zijn tot de vijanden, die Nineve zouden overvallen, hetzij dat men het neemt voor de woorden van de profeet, of van de soldaten, die hun kameraden aanspreken.",
+                            "sv1888": "Rooft zilver, rooft goud: Versta dit gesproken te zijn tot de vijanden, die Nineve zouden overvallen, hetzij dat men het neemt voor de woorden van den profeet, of der soldaten, hunne kameraden aansprekende."
+                        },
+                        {
+                            "marker": "42",
+                            "kind": "explanatory",
+                            "text": "voorraad, van de heerlijkheid: Versta hier door voorraad allerlei schatten en kleinodiën, geld, kleren, enz.",
+                            "sv1888": "voorraads, der heerlijkheid: Versta hier door voorraad allerlei schatten en kleinodiën, geld, klederen, enz."
+                        },
+                        {
+                            "marker": "43",
+                            "kind": "explanatory",
+                            "text": "van allerlei gewenste voorwerpen: Dat is, van allerlei mooi huisraad, dat men zou kunnen of mogen wensen. Verg. 2 Kron. 32:27 .",
+                            "sv1888": "van allerlei gewenste vaten: Dat is, van allerlei schoon huisraad, dat men zou kunnen of mogen wensen. Verg. 2 Kron. 32:27 . 2 Kronieken 32:27 : Jehizkia nu had zeer veel rijkdom en eer; en hij maakte zich schatkameren voor zilver en voor goud, en voor kostelijk gesteente, en voor specerijen, en voor schilden, en voor alle begeerlijk gereedschap;"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "Zij is geledigd, ja, uitgeledigd, uitgeput, en haar hart versmelt, en de knieën schudden, en in alle lendenen is smart, en hun aller gezichten betrekken, als een pot.",
+                    "html": "<sup class=\"note-marker\" data-note=\"44\">44</sup> Zij is geledigd, ja, uitgeledigd, uitgeput, en<sup class=\"note-marker\" data-note=\"b\">b</sup> haar hart versmelt, en de knieën<sup class=\"note-marker\" data-note=\"45\">45</sup> schudden, en<sup class=\"note-marker\" data-note=\"c\">c</sup> in alle lendenen is smart, en<sup class=\"note-marker\" data-note=\"46\">46</sup> hun aller gezichten betrekken,<sup class=\"note-marker\" data-note=\"47\">47</sup> als een pot.",
+                    "sv1888": "Zij is geledigd, ja, uitgeledigd, uitgeput, en haar hart versmelt, en de knieën schudden, en in al de lenden is smart, en hun aller aangezichten betrekken, als een pot.",
+                    "notes": [
+                        {
+                            "marker": "44",
+                            "kind": "explanatory",
+                            "text": "Zij is geledigd: Te weten, Nineve.",
+                            "sv1888": "Zij is geledigd: Te weten, Nineve."
+                        },
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "Deut. 1:28 ; Deut. 20:8 ; Joz. 2:11 ; Joz. 5:1 ; Joz. 7:5 ; Jes. 13:7 ; Ez. 21:7 .",
+                            "sv1888": "Deut. 1:28 ; Deut. 20:8 ; Joz. 2:11 ; Joz. 5:1 ; Joz. 7:5 ; Jes. 13:7 ; Ezech. 21:7 . Deuteronomium 1:28 : Waarheen zouden wij optrekken? Onze broeders hebben ons hart doen smelten, zeggende: Het is een volk, groter en langer dan wij; de steden zijn groot, en gesterkt tot in den hemel toe; ook hebben wij daar kinderen der Enakieten gezien. Deuteronomium 20:8 : Daarna zullen de ambtlieden voortvaren te spreken tot het volk, en zeggen: Wie is de man, die vreesachtig en week van hart is? Die ga henen en kere weder naar zijn huis; opdat het hart zijner broederen niet smelte, gelijk zijn hart. Jozua 2:11 : Als wij het hoorden, zo versmolt ons hart, en er bestaat geen moed meer in iemand, vanwege ulieder tegenwoordigheid; want de HEERE, ulieder God, is een God boven in den hemel, en beneden op de aarde. Jozua 5:1 : En het geschiedde, toen al de koningen der Amorieten, die aan deze zijde van de Jordaan westwaarts, en al de koningen der Kanaänieten, die aan de zee waren, hoorden, dat de HEERE de wateren van de Jordaan had uitgedroogd, voor het aangezicht der kinderen Israëls, totdat wij daardoor gegaan waren; zo versmolt hun hart, en er was geen moed meer in hen, voor het aangezicht der kinderen Israëls. Jozua 7:5 : En de mannen van Ai sloegen van dezelven omtrent zes en dertig man, en vervolgden hen van voor de poort tot Schebarim toe, en sloegen hen in een afgang. Toen versmolt het hart des volks, en het werd tot water. Jesaja 13:7 : Daarom zullen alle handen slap worden, en aller mensen hart zal versmelten; Ezechiël 21:7 : En het zal geschieden, als zij tot u zeggen zullen: Waarom zucht gij, dat gij zeggen zult: Om het gerucht, want het komt! en alle hart zal versmelten, en alle handen zullen verslappen, en alle geest zal inkrimpen, en alle knieën als water henenvlieten; ziet, het komt, en het zal geschieden, spreekt de Heere HEERE."
+                        },
+                        {
+                            "marker": "45",
+                            "kind": "explanatory",
+                            "text": "Of, tegen elkaar aanslaan of stoten; verg. Jes. 13:7 ; Dan. 5:6 .",
+                            "sv1888": "Of, tegen elkander aanslaan of stoten; verg. Jes. 13:7 ; Dan. 5:6 . Jesaja 13:7 : Daarom zullen alle handen slap worden, en aller mensen hart zal versmelten; Daniël 5:6 : Toen veranderde zich de glans des konings, en zijn gedachten verschrikten hem; en de banden zijner lendenen werden los, en zijn knieën stieten tegen elkander aan."
+                        },
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "Jes. 13:8 ; Jes. 21:3 .",
+                            "sv1888": "Jes. 13:8 ; Jes. 21:3 . Jesaja 13:8 : En zij zullen verschrikt worden, smarten en weeën zullen hen aangrijpen, zij zullen bang zijn als een barende vrouw; een iegelijk zal over zijn naaste verbaasd zijn; hun aangezichten zullen vlammende aangezichten zijn. Jesaja 21:3 : Daarom zijn mijn lendenen vol van grote krankheid, bange weeën hebben mij aangegrepen, gelijk de bange weeën van een, die baart; ik krom mij van horen, ik word ontsteld van het aanzien."
+                        },
+                        {
+                            "marker": "46",
+                            "kind": "explanatory",
+                            "text": "hun aller gezichten betrekken: Zie de aantekening bij Joel 2:6 .",
+                            "sv1888": "hun aller aangezichten betrekken: Zie de aantekening bij Joel 2:6 . Joël 2:6 : Van deszelfs aangezicht zullen de volken in pijn zijn; alle aangezichten zullen betrekken als een pot."
+                        },
+                        {
+                            "marker": "47",
+                            "kind": "explanatory",
+                            "text": "een pot: Te weten, zoals een pot of ketel, waar men voedsel in kookt en die over het vuur hangt en berookt.",
+                            "sv1888": "een pot: Te weten, gelijk een pot of ketel, waar men spijs in kookt en die over het vuur hangt en berookt."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "b",
+                            "book": "deuteronomium",
+                            "chapter": 1,
+                            "verse": 28,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "deuteronomium",
+                            "chapter": 20,
+                            "verse": 8,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "jozua",
+                            "chapter": 2,
+                            "verse": 11,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "jozua",
+                            "chapter": 5,
+                            "verse": 1,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "jozua",
+                            "chapter": 7,
+                            "verse": 5,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "jesaja",
+                            "chapter": 13,
+                            "verse": 7,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "ezechiel",
+                            "chapter": 21,
+                            "verse": 7,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "c",
+                            "book": "jesaja",
+                            "chapter": 13,
+                            "verse": 8,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "c",
+                            "book": "jesaja",
+                            "chapter": 21,
+                            "verse": 3,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "Waar is nu de woning van de leeuwen, en die weide van de jonge leeuwen? Alwaar de leeuw, de oude leeuw, en het leeuwenwelp wandelde, en er was niemand, die hen verschrikte.",
+                    "html": "<sup class=\"note-marker\" data-note=\"48\">48</sup> Waar is nu de<sup class=\"note-marker\" data-note=\"49\">49</sup> woning van de leeuwen, en die weide van de jonge leeuwen? Alwaar de leeuw, de oude leeuw, en het leeuwenwelp wandelde, en er was niemand, die hen verschrikte.",
+                    "sv1888": "Waar is nu de woning der leeuwen, en die weide der jonge leeuwen? Alwaar de leeuw, de oude leeuw, en het leeuwenwelp wandelde, en er was niemand, die hen verschrikte.",
+                    "notes": [
+                        {
+                            "marker": "48",
+                            "kind": "explanatory",
+                            "text": "Waar is nu : Dit zijn de woorden van de profeet, die spreekt in de naam van God, en de overwonnen Assyriërs beschimpt.",
+                            "sv1888": "Waar is nu : Dir zijn de woorden van den profeet, sprekende in den naam van God, en de overwonnen Assyriërs beschimpende."
+                        },
+                        {
+                            "marker": "49",
+                            "kind": "explanatory",
+                            "text": "woning van de leeuwen: Zo noemt de profeet de inwoners van Nineve, die rovers en bloeddorstige mensen geweest zijn, in het bijzonder hun koningen, vorsten en krijgsoversten; zie Ez. 19:2 , 19:3 , met de aantekeningen daar, enz. De apostel noemt ook de keizer Nero een leeuw; 2 Tim. 4:17 .",
+                            "sv1888": "woning der leeuwen: Aldus noemt de profeet de inwoners van Nineve, die rovers en bloeddorstige mensen geweest zijn, inzonderheid hunnen koningen, vorsten en krijgsoversten; zie Ezech. 19:2 , 19:3 , met de aantekeningen aldaar, enz. De apostel noemt ook den keizer Nero een leeuw; 2 Tim. 4:17 . Ezechiël 19:2 : En zeg: Wat was uw moeder? Een leeuwin, onder de leeuwen nederliggende; zij bracht haar welpen op in het midden der jonge leeuwen. Ezechiël 19:3 : Zij toog nu een van haar welpen op; het werd een jonge leeuw, die leerde roof te roven, hij at mensen op. 2 Timotheüs 4:17 : Maar de Heere heeft mij bijgestaan, en heeft mij bekrachtigd; opdat men door mij ten volle zou verzekerd zijn van de prediking, en alle heidenen dezelve zouden horen. En ik ben uit den muil des leeuws verlost."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "De leeuw, die genoeg roofde voor zijn welpen, en worgde voor zijn oude leeuwinnen, die zijn holen vervulde met roof, en zijn woningen met het geroofde.",
+                    "html": "De leeuw, die genoeg roofde voor zijn welpen, en<sup class=\"note-marker\" data-note=\"50\">50</sup> worgde voor zijn oude leeuwinnen, die zijn holen vervulde met roof, en zijn woningen met het geroofde.",
+                    "sv1888": "De leeuw, die genoeg roofde voor zijn welpen, en worgde voor zijn oude leeuwinnen, die zijn holen vervulde met roof, en zijn woningen met het geroofde.",
+                    "notes": [
+                        {
+                            "marker": "50",
+                            "kind": "explanatory",
+                            "text": "worgde voor zijn oude leeuwinnen: De aard van de leeuwen is de dieren, die zij gevangen hebben, te stikken en te versmachten.",
+                            "sv1888": "worgde voor zijn oude leeuwinnen: Der leeuwen aard is de dieren, die zij gevangen hebben, te stikken en te versmachten."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "Zie, Ik wil aan u, spreekt JAHWEH van de legermachten, en Ik zal haar wagens in rook verbranden, en het zwaard zal uw jonge leeuwen verteren, en Ik zal uw roof uitroeien van de aarde, en de stem van uw gezanten zal niet meer gehoord worden.",
+                    "html": "<span class=\"god-speaks\"><i>Zie,<sup class=\"note-marker\" data-note=\"51\">51</sup> Ik wil aan u,</i></span> spreekt JAHWEH van de legermachten, <span class=\"god-speaks\"><i>en<sup class=\"note-marker\" data-note=\"52\">52</sup> Ik zal<sup class=\"note-marker\" data-note=\"53\">53</sup> haar wagens in rook verbranden, en het zwaard zal<sup class=\"note-marker\" data-note=\"54\">54</sup> uw jonge leeuwen verteren, en Ik zal uw roof<sup class=\"note-marker\" data-note=\"55\">55</sup> uitroeien van de aarde, en de stem<sup class=\"note-marker\" data-note=\"56\">56</sup> van uw gezanten zal niet meer gehoord worden.</i></span>",
+                    "sv1888": "Ziet, Ik wil aan u, spreekt de HEERE der heirscharen, en Ik zal haar wagenen in rook verbranden, en het zwaard zal uw jonge leeuwen verteren, en Ik zal uw roof uitroeien van de aarde, en de stem uwer gezanten zal niet meer gehoord worden.",
+                    "notes": [
+                        {
+                            "marker": "51",
+                            "kind": "explanatory",
+                            "text": "Ik wil aan u: Zie de aantekening bij Jer. 21:13 . Anders: Ik [kom] tot u, te weten, om u te straffen; Hij wendt zijn aanspraak tot de Ninevieten.",
+                            "sv1888": "Ik wil aan u: Zie de aantekening bij Jer. 21:13 . Anders: Ik [kom] tot u, te weten, om u te straffen; Hij wendt zijne aanspraak tot de Ninevieten. Jeremia 21:13 : Ziet, Ik wil aan u, gij inwoneres des dals, gij rots van het plein! spreekt de HEERE; gijlieden, die zegt: Wie zou tegen ons afkomen, of wie zou komen in onze woningen?"
+                        },
+                        {
+                            "marker": "52",
+                            "kind": "explanatory",
+                            "text": "Ik zal: Dat is, Ik zal uw wagens verbranden, o Nineve, zodat zij in rook zullen verdwijnen. Verg. Richt. 20:40 .",
+                            "sv1888": "Ik zal: Dat is, Ik zal uwe wagens verbranden, o Nineve, zodat zij in rook zullen verdwijnen. Verg. Richt. 20:40 . Richteren 20:40 : Toen begon de verheffing op te gaan van de stad, als een pilaar van rook; als nu Benjamin achter zich omzag, ziet, zo ging de brand der stad op naar den hemel."
+                        },
+                        {
+                            "marker": "53",
+                            "kind": "explanatory",
+                            "text": "haar wagens in rook verbranden: Te weten, van de stad Nineve. Hier is een verandering van persoon, haar voor uw.",
+                            "sv1888": "haar wagenen in rook verbranden: Te weten, van de stad Nineve. Hier is ene verandering van persoon, hare voor uwe."
+                        },
+                        {
+                            "marker": "54",
+                            "kind": "explanatory",
+                            "text": "uw jonge leeuwen verteren: O Nineve. En uw roof; dat is, de roof die u, Ninevieten, geroofd hebt.",
+                            "sv1888": "uw jonge leeuwen verteren: O Nineve. En uwen roof; dat is, den roof dien gij, Ninevieten, geroofd hebt."
+                        },
+                        {
+                            "marker": "55",
+                            "kind": "explanatory",
+                            "text": "uw roof: O Nineve. En uw roof; dat is, de roof die u, Ninevieten, geroofd hebt.",
+                            "sv1888": "uw roof: O Nineve. En uwen roof; dat is, den roof dien gij, Ninevieten, geroofd hebt."
+                        },
+                        {
+                            "marker": "56",
+                            "kind": "explanatory",
+                            "text": "uitroeien van de aarde: Of, afsnijden.",
+                            "sv1888": "uitroeien van de aarde: Of, afsnijden."
+                        },
+                        {
+                            "marker": "57",
+                            "kind": "explanatory",
+                            "text": "uw gezanten zal niet meer gehoord worden: Of, van uw gezanten, door wie u de koningen rondom heen de oorlog pleegt aan te zeggen. Zie 2 Kon. 18:17 , enz.",
+                            "sv1888": "uwer gezanten zal niet meer gehoord worden: Of, van uwe gezanten, door wie gij den koningen rondom heen den krijg pleegt aan te zeggen. Zie 2 Kon. 18:17 , enz. 2 Koningen 18:17 : Evenwel zond de koning van Assyrië Tartan, en Rabsaris, en Rabsake, van Lachis tot den koning Hizkia, met een zwaar heir naar Jeruzalem; en zij togen op, en kwamen naar Jeruzalem. En als zij optogen en gekomen waren, bleven zij staan bij den watergang des oppersten vijvers, welke is bij den hogen weg van het veld des vollers."
+                        }
+                    ],
+                    "references": []
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "summary": "Verdere profetie over de ondergang van de stad Ninevé en van de Assyriërs, naar het voorbeeld van de stad No, die ook verdelgd is geworden om dergelijke zonden als Ninevé begaan had, 8. De profeet voegt daarbij dat hun sterkten en grote macht hen niet zouden helpen, 12.",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wee over de bloedstad"
+                },
+                {
+                    "verse": 8,
+                    "title": "Nineve niet beter dan No"
+                },
+                {
+                    "verse": 14,
+                    "title": "De onafwendbare ondergang"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Wee de bloedstad, die geheel vol leugen, en verscheuring is! de roof houdt niet op.",
+                    "html": "Wee<sup class=\"note-marker\" data-note=\"1\">1</sup> de bloedstad, die geheel vol leugen,<sup class=\"note-marker\" data-note=\"2\">2</sup> en verscheuring is! de roof<sup class=\"note-marker\" data-note=\"3\">3</sup> houdt niet op.",
+                    "sv1888": "Wee der bloedstad, die gans vol leugen, en verscheuring is! de roof houdt niet op.",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "de bloedstad: Hier wordt nog steeds gesproken van de stad Nineve; verg. Ez. 22:2 . Hebr. stad van de bloeden. Zo ook Ez. 24:9 .",
+                            "sv1888": "der bloedstad: Hier wordt nog steeds gesproken van de stad Nineve; verg. Ezech. 22:2 . Hebr. stad der bloeden. Alzo ook Ezech. 24:9 . Ezechiël 22:2 : Gij nu, mensenkind, zoudt gij der bloedstad recht geven? Zoudt gij ze recht geven? Ja, maak haar bekend al haar gruwelen. Ezechiël 24:9 : Daarom, alzo zegt de Heere HEERE: Wee der bloedstad! Ik zal ook den brandstapel groot maken!"
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "verscheuring is: Het Hebr. woord past eigenlijk op de verscheurende dieren, zoals Ps. 7:3 .",
+                            "sv1888": "verscheuring is: Het Hebr. woord past eigenlijk op de verscheurende dieren, gelijk Ps. 7:3 . Psalmen 7:3 : Opdat hij mijn ziel niet rove als een leeuw, verscheurende, terwijl er geen verlosser is."
+                        },
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "houdt niet op: Hebr. wijkt niet, zoals Ex. 33:11 , en Jes. 46:7 . De zin is: De Ninevieten varen steeds voort in het begaan van allerlei roverij en geweld.",
+                            "sv1888": "houdt niet op: Hebr. wijkt niet, gelijk Exod. 33:11 , en Jes. 46:7 . De zin is: De Ninevieten varen steeds voort in het begaan van allerlei roverij en geweld. Exodus 33:11 : En de HEERE sprak tot Mozes aangezicht aan aangezicht, gelijk een man met zijn vriend spreekt; daarna keerde hij weder tot het leger; doch zijn dienaar Jozua, de zoon van Nun, de jongeling, week niet uit het midden der tent. Jesaja 46:7 : Zij nemen hem op den schouder, zij dragen hem, en zetten hem aan zijn plaats; daar staat hij, hij wijkt van zijn stede niet; ja, roept iemand tot hem, zo antwoordt hij niet, hij verlost hem niet uit zijn benauwdheid."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Er is het geklap van de zweep, en het geluid van het bulderen van de wielen; en de paarden stampen, en de wagens springen op.",
+                    "html": "Er is<sup class=\"note-marker\" data-note=\"4\">4</sup> het geklap van de zweep, en het geluid van het bulderen van de wielen; en<sup class=\"note-marker\" data-note=\"5\">5</sup> de paarden stampen, en de wagens<sup class=\"note-marker\" data-note=\"6\">6</sup> springen op.",
+                    "sv1888": "Er is het geklap der zweep, en het geluid van het bulderen der raderen; en de paarden stampen, en de wagens springen op.",
+                    "notes": [
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "het geklap van de zweep: Hebr. de stem van de zweep, en de stem van de beweging van het rad.",
+                            "sv1888": "het geklap der zweep: Hebr. de stem der zweep, en de stem der beweging van het rad."
+                        },
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "de paarden stampen: Of, van de paarden, die de aarde met de voet stampen.",
+                            "sv1888": "de paarden stampen: Of, der paarden, de aarde met den voet stampende."
+                        },
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "springen op: Of, die opspringen. In dit vers wordt afgemaald de aankomst van het vijandig leger, met zeer bekwame en levendige manieren van spreken.",
+                            "sv1888": "springen op: Of, opspringende. In dit vers wordt afgemaald de aankomst van het vijandelijk leger, met zeer bekwame en levendige manieren van spreken."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "De ruiter steekt omhoog, zo het vlammende zwaard, als de bliksemende speer, en er zal veelheid van de verslagenen zijn, en een zware menigte van de dode lichamen; ja, er zal geen einde zijn van de lichamen, men zal over hun lichamen struikelen;",
+                    "html": "De ruiter steekt omhoog, zo het vlammende zwaard, als de bliksemende speer, en er zal veelheid van de verslagenen zijn, en een zware menigte van de dode lichamen; ja, er zal geen einde zijn van de lichamen,<sup class=\"note-marker\" data-note=\"7\">7</sup> men zal over hun lichamen struikelen;",
+                    "sv1888": "De ruiter steekt omhoog, zo het vlammende zwaard, als de bliksemende spies, en er zal veelheid der verslagenen zijn, en een zware menigte der dode lichamen; ja, er zal geen einde zijn der lichamen, men zal over hun lichamen struikelen;",
+                    "notes": [
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "men zal over hun lichamen struikelen: De zin is: Men zal over de straten niet kunnen gaan, zonder over de dode lichamen te treden.",
+                            "sv1888": "men zal over hun lichamen struikelen: De zin is: Men zal over de straten niet kunnen gann, zonder over de dode lichamen te treden."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Vanwege de grote ontucht van de zeer bevallige hoer, van de meesteres van de toverijen, die met haar ontucht volken verkocht heeft, en geslachten met haar toverijen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"8\">8</sup> Vanwege de grote ontucht<sup class=\"note-marker\" data-note=\"9\">9</sup> van de zeer bevallige hoer,<sup class=\"note-marker\" data-note=\"10\">10</sup> van de meesteres van de toverijen, die<sup class=\"note-marker\" data-note=\"11\">11</sup> met haar ontucht volken<sup class=\"note-marker\" data-note=\"12\">12</sup> verkocht heeft, en geslachten met haar toverijen.",
+                    "sv1888": "Om der grote hoererijen wil der zeer bevallige hoer, der meesteres der toverijen, die met haar hoererijen volken verkocht heeft, en geslachten met haar toverijen.",
+                    "notes": [
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "Vanwege de grote ontucht: Of, om de veelheid van de ontucht; versta hier zowel geestelijke ontucht, dat is, afgoderij, als vleselijke ontucht.",
+                            "sv1888": "Om der grote hoererijen: Of, om de veelheid der hoererijen; versta hier zowel geestelijke hoererij, dat is, afgoderij, als vleselijke ontucht."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "van de zeer bevallige hoer: Zo noemt hij de stad Nineve. Hebr. de hoer goed van gunst.",
+                            "sv1888": "der zeer bevallige hoer: Alzo noemt hij de stad Nineve. Hebr. de hoer goed van gunst."
+                        },
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "van de meesteres van de toverijen: Of, van de voorstandster, van de patrones van de toverijen.",
+                            "sv1888": "der meesteres der toverijen: Of, der voorstandster, der patrones van de toverijen."
+                        },
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "met haar ontucht: Of, door.",
+                            "sv1888": "met haar hoererijen: Of, door."
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "verkocht heeft: Dat is, tot slaven en lijfeigenen gemaakt heeft.",
+                            "sv1888": "verkocht heeft: Dat is, tot slaven en lijfeigenen gemaakt heeft."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Zie, Ik wil aan u, spreekt JAHWEH van de legermachten, en Ik zal uw zomen ontdekken boven uw aangezicht, en Ik zal de heidenen uw naaktheid, en de koninkrijken uw schande wijzen.",
+                    "html": "<span class=\"god-speaks\"><i>Zie,<sup class=\"note-marker\" data-note=\"13\">13</sup> Ik wil aan u,</i></span> spreekt JAHWEH van de legermachten, <span class=\"god-speaks\"><i>en<sup class=\"note-marker\" data-note=\"14\">14</sup> Ik zal uw zomen ontdekken boven uw aangezicht, en Ik zal de heidenen uw naaktheid, en de koninkrijken uw schande wijzen.</i></span>",
+                    "sv1888": "Ziet, Ik wil aan u, spreekt de HEERE der heirscharen, en Ik zal uw zomen ontdekken boven uw aangezicht, en Ik zal den heidenen uw naaktheid, en den koninkrijken uw schande wijzen.",
+                    "notes": [
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "Ik wil aan u: Zie boven Nah. 2:13 , en Jes. 47:3 .",
+                            "sv1888": "Ik wil aan u: Zie boven Nah. 2:13 , en Jes. 47:3 . Nahum 2:13 : Ziet, Ik wil aan u, spreekt de HEERE der heirscharen, en Ik zal haar wagenen in rook verbranden, en het zwaard zal uw jonge leeuwen verteren, en Ik zal uw roof uitroeien van de aarde, en de stem uwer gezanten zal niet meer gehoord worden. Jesaja 47:3 : Uw schaamte zal ontdekt worden, ook zal uw schande gezien worden; Ik zal wraak nemen, en Ik zal op u niet aanvallen als een mens."
+                        },
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "Ik zal uw zomen ontdekken boven uw aangezicht: De zin is: Ik zal uw zomen, of lijsten, of slippen laten oplichten tot op uw aangezicht; dat is, Ik zal u de allergrootste schande aandoen. Verg. Jes. 47:3 ; Jer. 13:22 , 13:26 , en Ez. 16:37 .",
+                            "sv1888": "Ik zal uw zomen ontdekken boven uw aangezicht: De zin is: Ik zal uwe zomen, of lijsten, of slippen laten oplichten tot op uw aangezicht; dat is, Ik zal u de allergrootste schande aandoen. Verg. Jes. 47:3 ; Jer. 13:22 , 13:26 , en Ezech. 16:37 . Jesaja 47:3 : Uw schaamte zal ontdekt worden, ook zal uw schande gezien worden; Ik zal wraak nemen, en Ik zal op u niet aanvallen als een mens. Jeremia 13:22 : Wanneer gij dan in uw hart zult zeggen: Waarom zijn mij deze dingen bejegend? Om de veelheid uwer ongerechtigheid, zijn uw zomen ontdekt, en uw hielen hebben geweld geleden. Jeremia 13:26 : Zo zal Ik ook uw zomen ontbloten boven uw aangezicht, en uw schande zal gezien worden. Ezechiël 16:37 : Daarom, zie, Ik zal al uw boelen vergaderen, met dewelke gij vermengd zijt geweest, en allen, die gij liefgehad hebt, met allen, die gij gehaat hebt; en Ik zal hen van rondom vergaderen tegen u, en Ik zal voor hen uw naaktheid ontdekken, dat zij uw ganse naaktheid zien zullen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "En Ik zal verfoeilijke dingen op u werpen, en u tot schande maken, en Ik zal u als een spiegel stellen.",
+                    "html": "<span class=\"god-speaks\"><i>En Ik zal<sup class=\"note-marker\" data-note=\"15\">15</sup> verfoeilijke dingen op u werpen, en u tot schande maken, en<sup class=\"note-marker\" data-note=\"16\">16</sup> Ik zal u als een spiegel stellen.</i></span>",
+                    "sv1888": "En Ik zal verfoeilijke dingen op u werpen, en u tot schande maken, en Ik zal u als een spiegel stellen.",
+                    "notes": [
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "verfoeilijke dingen op u werpen: Als slijk en modder, enz., waarmee men openbare en uit de steden gebannen hoeren pleegt te werpen.",
+                            "sv1888": "verfoeilijke dingen op u werpen: Als slijk en modder, enz., waarmede men openbare en uit de steden gebannen hoeren pleegt te werpen."
+                        },
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "Ik zal u als een spiegel stellen: Dat is, Ik zal u zo straffen en zo geheel te schande maken, dat u andere volken en natiën tot een spiegel en voorbeeld zult wezen, zodat als zij van een grote straf, die enige natie is overkomen, spreken zullen, u tot een exempel zullen noemen en voorbrengen; anders: als een gaapspel; anders: als mest, als vuiligheid.",
+                            "sv1888": "Ik zal u als een spiegel stellen: Dat is, Ik zal u zo straffen en zo ganselijk te schande maken, dat gij anderen volken en natiën tot een spiegel en voorbeeld zult wezen, alzo dat als zij van een grote straf, die enige natie is overkomen, spreken zullen, u tot een exempel zullen noemen en voorbrengen; anders: als een gaapspel; anders: als drek, als vuiligheid."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "En het zal gebeuren, dat allen, die u zien, van u wegvlieden zullen en zeggen: Nineve is verstoord, wie zal medelijden met haar hebben? Vanwaar zal ik u troosters zoeken?",
+                    "html": "<span class=\"god-speaks\"><i>En het zal gebeuren, dat allen, die u zien,<sup class=\"note-marker\" data-note=\"17\">17</sup> van u wegvlieden zullen en zeggen: <span class=\"direct-speech\"><i>Nineve is<sup class=\"note-marker\" data-note=\"18\">18</sup> verstoord,<sup class=\"note-marker\" data-note=\"19\">19</sup> wie zal medelijden met haar hebben? Vanwaar zal ik u troosters zoeken?</i></span></i></span>",
+                    "sv1888": "En het zal geschieden, dat allen, die u zien, van u wegvlieden zullen en zeggen: Nineve is verstoord, wie zal medelijden met haar hebben? Van waar zal ik u troosters zoeken?",
+                    "notes": [
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "van u wegvlieden zullen en zeggen: Als die de walg en een afkeer van u hebben.",
+                            "sv1888": "van u wegvlieden zullen en zeggen: Als de walg en een afkeer van u hebbende."
+                        },
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "Dat is, verwoest, vernietigd, vernield.",
+                            "sv1888": "Dat is, verwoest, verdelgd, vernield."
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "wie zal medelijden met haar hebben: Verg. Jes. 51:19 ; Jer. 15:5 .",
+                            "sv1888": "wie zal medelijden met haar hebben: Verg. Jes. 51:19 ; Jer. 15:5 . Jesaja 51:19 : Deze twee dingen zijn u wedervaren, wie heeft medelijden met u? Er is verwoesting, en verbreking, en honger, en zwaard, door wien zal Ik u troosten? Jeremia 15:5 : Want wie zou u verschonen, o Jeruzalem? of wie zou medelijden met u hebben, of wie zou aftreden, om u naar vrede te vragen?"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "Bent u beter dan No, de volkrijke, gelegen in de rivieren? die rondom heen water heeft, waarvan de voormuur de zee is, haar muur is van zee.",
+                    "html": "<sup class=\"note-marker\" data-note=\"20\">20</sup> Bent u beter dan<sup class=\"note-marker\" data-note=\"21\">21</sup> No,<sup class=\"note-marker\" data-note=\"22\">22</sup> de volkrijke,<sup class=\"note-marker\" data-note=\"23\">23</sup> gelegen in de rivieren? die rondom heen water heeft, waarvan de voormuur de zee is<sup class=\"note-marker\" data-note=\"24\">24</sup>,<sup class=\"note-marker\" data-note=\"25\">25</sup> haar muur is van<sup class=\"note-marker\" data-note=\"26\">26</sup> zee.",
+                    "sv1888": "Zijt gij beter dan No, de volkrijke, gelegen in de rivieren? die rondom henen water heeft, welker voormuur de zee is, haar muur is van zee.",
+                    "notes": [
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "Bent u beter: Of, zou het u beter gaan dan No?",
+                            "sv1888": "Zijt gij beter: Of, zou het u beter gaan dan No?"
+                        },
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "Dit is de naam van een stad in Egypte, naderhand Alexandrië genoemd omdat zij van Alexander de Grote is herbouwd, verbeterd en vergroot geworden; zie Jer. 46:25 ; Ez. 30:14 , 30:15 , 30:16 .",
+                            "sv1888": "Dit is de naam ener stad in Egypte, naderhand Alexandrië genoemd omdat zij van Alexander den Grote is herbouwd, verbeterd en vergroot geworden; zie Jer. 46:25 ; Ezech. 30:14 , 30:15 , 30:16 . Jeremia 46:25 : De HEERE der heirscharen, de God Israëls, zegt: Ziet, Ik zal bezoeking doen over de menigte van No, en over Farao, en over Egypte, en over haar goden, en over haar koningen, ja, over Farao, en over degenen, die op hem vertrouwen. Ezechiël 30:14 : En Ik zal Pathros verwoesten, en een vuur leggen in Zoan; en Ik zal gerichten oefenen in No. Ezechiël 30:15 : En Ik zal Mijn grimmigheid uitgieten over Sin, de sterkte van Egypte; en Ik zal de menigte van No uitroeien. Ezechiël 30:16 : En Ik zal een vuur in Egypte leggen; Sin zal zeer grote pijn hebben, en No zal gespleten worden, en Nof zal dagelijks zeer bang zijn."
+                        },
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "de volkrijke: Verg. Jer. 46:25 . Of, de voedster; dat is, die als een moeder en voedster is van geheel Egypte, en een grote, volkrijke en machtige koopstad is. Anders: die nerige [stad], te weten die met haar koopmanschap vele landen en volken geneerde; anders: No-Amon .",
+                            "sv1888": "de volkrijke: Verg. Jer. 46:25 . Of, de voedster; dat is, die als ene moeder en voedster is van gans Egypte, zijnde een grote, volkrijke en machtige koopstad. Anders: die nerige [stad], te weten die met hare koopmanschap vele landen en volken geneerde; anders: No-Amon . Jeremia 46:25 : De HEERE der heirscharen, de God Israëls, zegt: Ziet, Ik zal bezoeking doen over de menigte van No, en over Farao, en over Egypte, en over haar goden, en over haar koningen, ja, over Farao, en over degenen, die op hem vertrouwen."
+                        },
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "gelegen in de rivieren: Zie Strabonem, lib 17, van Alexandrië.",
+                            "sv1888": "gelegen in de rivieren: Zie Strabonem, lib 17, van Alexandrië."
+                        },
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "voormuur de zee is: Of, voorwerk, vesting. Anders, waarvan de rijkdom de zee is.",
+                            "sv1888": "voormuur de zee is: Of, voorwerk, vesting. Anders, wiens rijkdom de zee is."
+                        },
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "haar muur is: Of, haar muur bestaat uit de zee.",
+                            "sv1888": "haar muur is: Of, haar muur bestaat uit de zee."
+                        },
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "Te weten, de Egyptische zee, of, het meer Mareias, of, Mareotis.",
+                            "sv1888": "Te weten, de Egyptische zee, of, het meer Mareias, of, Mareotis."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Morenland en Egypte waren haar macht, en er was geen einde; Put en Lybea waren tot uw hulp.",
+                    "html": "Morenland en Egypte waren haar macht, en<sup class=\"note-marker\" data-note=\"27\">27</sup> er was geen einde;<sup class=\"note-marker\" data-note=\"28\">28</sup> Put en Lybea<sup class=\"note-marker\" data-note=\"29\">29</sup> waren tot uw hulp.",
+                    "sv1888": "Morenland en Egypte waren haar macht, en er was geen einde; Put en Lybea waren tot uw hulp.",
+                    "notes": [
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "er was geen einde: Dat is, haar bondgenoten en helpers waren ontelbaar.",
+                            "sv1888": "er was geen einde: Dat is, hare bondgenoten en helpers waren ontelbaar."
+                        },
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "Put en Lybea: Dat is, Afrika, of, Mauritanië. Zie Jer. 46:9 .",
+                            "sv1888": "Put en Lybea: Dat is, Afrika, of, Mauritanië. Zie Jer. 46:9 . Jeremia 46:9 : Trekt op, gij paarden! en raast, gij wagens! en laat de helden uittrekken: de Moren, en de Puteërs, die het schild handelen, en de Lydiërs, die den boog handelen en spannen."
+                        },
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "waren tot uw hulp: De zin is: Al die volken hielpen u, o stad No, maar evenwel konden zij u niet redden of verlossen uit de hand van de koning Nebukadnezar.",
+                            "sv1888": "waren tot uw hulp: De zin is: Alle die volken hielpen u, o stad No, maar evenwel konden zij u niet redden of verlossen uit de hand van den koning Nebukadnezar."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "Nog is zij als gevangene gegaan in de gevangenis; ook zijn haar kinderen op het hoofd van alle straten verpletterd geworden; en over haar geëerden hebben zij het lot geworpen, en al haar groten zijn in boeien gebonden geworden.",
+                    "html": "Nog is<sup class=\"note-marker\" data-note=\"30\">30</sup> zij als gevangene gegaan in de gevangenis; ook zijn haar kinderen<sup class=\"note-marker\" data-note=\"31\">31</sup> op het hoofd van alle straten<sup class=\"note-marker\" data-note=\"32\">32</sup> verpletterd geworden; en over haar<sup class=\"note-marker\" data-note=\"33\">33</sup> geëerden hebben zij<sup class=\"note-marker\" data-note=\"34\">34</sup> het lot geworpen, en al haar groten zijn<sup class=\"note-marker\" data-note=\"35\">35</sup> in boeien gebonden geworden.",
+                    "sv1888": "Nog is zij gevankelijk gegaan in de gevangenis; ook zijn haar kinderen op het hoofd van alle straten verpletterd geworden; en over haar geëerden hebben zij het lot geworpen, en al haar groten zijn in boeien gebonden geworden.",
+                    "notes": [
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "zij als gevangene gegaan in de gevangenis: Dat is, haar inwoners zijn als gevangenen weggevoerd; dat is, zij zullen als gevangenen weggevoerd worden, zo doorgaans. Dit schijnt gebeurd te zijn ten tijde als Nebukadnezar Egypte heeft overheerd; zie Jer. 46 .",
+                            "sv1888": "zij gevankelijk gegaan in de gevangenis: Dat is, hare inwoners zijn gevangkelijk weggevoerd; dat is, zij zullen gevankelijk weggevoerd worden, alzo doorgaans. Dit schijnt geschied te zijn ten tijde als Nebukadnezar Egypte heeft overheerd; zie Jer. 46 ."
+                        },
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "op het hoofd van alle straten: Dat is, op de hoeken van alle straten.",
+                            "sv1888": "op het hoofd van alle straten: Dat is, op de hoeken aller straten."
+                        },
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "verpletterd geworden: Zie voorbeelden van dergelijke wreedheid, 2 Kon. 8:12 ; Ps. 137:9 ; Jes. 13:16 ; Hos. 14:1 .",
+                            "sv1888": "verpletterd geworden: Zie voorbeelden van dergelijke wreedheid, 2 Kon. 8:12 ; Ps. 137:9 ; Jes. 13:16 ; Hos. 14:1 . 2 Koningen 8:12 : Toen zeide Hazaël: Waarom weent mijn heer? En hij zeide: omdat ik weet, wat kwaad gij den kinderen Israëls doen zult; gij zult hun sterkten in het vuur zetten, en hun jonge manschap met het zwaard doden, en hun jonge kinderen verpletteren, en hun zwangere vrouwen opensnijden. Psalmen 137:9 : Welgelukzalig zal hij zijn, die uw kinderkens grijpen, en aan de steenrots verpletteren zal. Jesaja 13:16 : Ook zullen hun kinderkens voor hun ogen verpletterd worden; hun huizen zullen geplunderd, en hun vrouwen geschonden worden. Hosea 14:1 : Samaria zal woest worden, want zij is wederspannig geweest tegen haar God; zij zullen door het zwaard vallen, hun kinderkens zullen verpletterd, en hun zwangere vrouwen zullen opengesneden worden."
+                        },
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "geëerden hebben zij: Of, voortreffelijke, aanzienlijke mensen, of, eerwaardige, eerzamen.",
+                            "sv1888": "geëerden hebben zij: Of, voortreffelijke, aan zienlijke lieden, of, eerwaardige, eerzamen."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "het lot geworpen: Te weten, als men hen als gevangenen onder de soldaten uitdeelde.",
+                            "sv1888": "het lot geworpen: Te weten, als men hen als gevangenen onder de krijgslieden uitdeelde."
+                        },
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "in boeien gebonden geworden: Of, aan ketens, of, aan ijzeren banden.",
+                            "sv1888": "in boeien gebonden geworden: Of, aan ketens, of, aan ijzeren banden."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "Ook zult u dronken worden, u zult u verbergen; ook zult u een vesting zoeken vanwege de vijand.",
+                    "html": "Ook zult<sup class=\"note-marker\" data-note=\"36\">36</sup> u<sup class=\"note-marker\" data-note=\"37\">37</sup> dronken worden,<sup class=\"note-marker\" data-note=\"38\">38</sup> u zult u verbergen; ook zult u een vesting<sup class=\"note-marker\" data-note=\"39\">39</sup> zoeken vanwege de vijand.",
+                    "sv1888": "Ook zult gij dronken worden, gij zult u verbergen; ook zult gij een sterkte zoeken vanwege den vijand.",
+                    "notes": [
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "O Nineve.",
+                            "sv1888": "O Nineve."
+                        },
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "dronken worden: Te weten, van de beker van de toorn van God; zie Jer. 25:15, 27, enz.",
+                            "sv1888": "dronken worden: Te weten, van den beker der gramschap Gods; zie Jer. 25 ;15,27, enz."
+                        },
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "u zult u verbergen: Te weten, van schaamte, en u versteken en verbergen, dat u de mensen niet zien, in plaatsen waar u pleegt met een opgericht hoofd brutaal heen te gaan; verg. Hos. 10:8 ; Luk. 23:30 ; Openb. 6:16 . Anders: u zult verborgen zijn; dat is, u zult teniet komen.",
+                            "sv1888": "gij zult u verbergen: Te weten, van schaamte, u verstekende en verbergende, dat u de mensen niet zien, in plaatsen wwar gij pleegt met een opgericht hoofd stout heen te gaan; verg. Hos. 10:8 ; Luk. 23:30 ; Openb. 6:16 . Anders: gij zult verborgen zijn; dat is, gij zult teniet komen. Hosea 10:8 : En de hoogten van Aven, Israëls zonde, zullen verdelgd worden; doornen en distelen zullen op hunlieder altaren opkomen; en zij zullen zeggen tot de bergen: Bedekt ons! en tot de heuvelen: Valt op ons! Lukas 23:30 : Alsdan zullen zij beginnen te zeggen tot de bergen: Valt op ons; en tot de heuvelen: Bedekt ons. Openbaring 6:16 : En zeiden tot de bergen en tot de steenrotsen: Valt op ons, en verbergt ons van het aangezicht Desgenen, Die op den troon zit, en van den toorn des Lams."
+                        },
+                        {
+                            "marker": "39",
+                            "kind": "explanatory",
+                            "text": "vanwege de vijand: Dat is, om u te verbergen voor uw vijand; of om uw vijand te stuiten.",
+                            "sv1888": "vanwege den vijand: Dat is, om u te verbergen voor uwen vijand; of om uwen vijand te stuiten."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 12,
+                    "text": "Al uw vestingen zijn vijgenbomen met de eerste vruchten; als zij geschud worden, zo vallen zij hem op de mond, die ze eten wil.",
+                    "html": "<sup class=\"note-marker\" data-note=\"40\">40</sup> Al uw vestingen zijn vijgenbomen<sup class=\"note-marker\" data-note=\"41\">41</sup> met de eerste vruchten; als zij geschud worden, zo vallen zij hem op de mond,<sup class=\"note-marker\" data-note=\"42\">42</sup> die ze eten wil.",
+                    "sv1888": "Al uw vastigheden zijn vijgebomen met de eerste vruchten; indien zij geschud worden, zo vallen zij dien op den mond, die ze eten wil.",
+                    "notes": [
+                        {
+                            "marker": "40",
+                            "kind": "explanatory",
+                            "text": "Al uw vestingen zijn vijgenbomen: De zin is: Al uw forten zijn zo zwak, dat zij de vijand zonder moeite in de handen zullen vallen als de vijgenbomen geschud worden.",
+                            "sv1888": "Al uw vastigheden zijn vijgebomen: De zin is: Al uwe forten zijn zo zwak, dat zij den vijand zonder moeite in de handen zullen vallen als de vijgebomen geschud worden."
+                        },
+                        {
+                            "marker": "41",
+                            "kind": "explanatory",
+                            "text": "met de eerste vruchten: Anders: en de eerste vruchten, die niet lang duren.",
+                            "sv1888": "met de eerste vruchten: Anders: en de eerste vruchten, die niet lang duren."
+                        },
+                        {
+                            "marker": "42",
+                            "kind": "explanatory",
+                            "text": "die ze eten wil: Hebr. van de eter; dat is, die ze begeert te eten.",
+                            "sv1888": "die ze eten wil: Hebr. des eters; dat is, die ze begeert te eten."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "Zie, uw volk zal in het midden van u tot vrouwen worden; de poorten van uw land zullen voor uw vijanden wijd geopend worden; het vuur zal uw grendels verteren.",
+                    "html": "Zie, uw volk zal in het midden van u<sup class=\"note-marker\" data-note=\"43\">43</sup> tot vrouwen worden; de poorten van uw land zullen voor uw vijanden<sup class=\"note-marker\" data-note=\"44\">44</sup> wijd geopend worden;<sup class=\"note-marker\" data-note=\"45\">45</sup> het vuur zal<sup class=\"note-marker\" data-note=\"46\">46</sup> uw grendels verteren.",
+                    "sv1888": "Ziet, uw volk zal in het midden van u tot vrouwen worden; de poorten uws lands zullen uw vijanden wijd geopend worden; het vuur zal uw grendelen verteren.",
+                    "notes": [
+                        {
+                            "marker": "43",
+                            "kind": "explanatory",
+                            "text": "tot vrouwen worden: Dat is, verbaasd zijn, huilen, zoals de vrouwen, weerloos en machteloos. Verg. Jes. 3:12 ; Jer. 50:37 , en Jer. 51:30 .",
+                            "sv1888": "tot vrouwen worden: Dat is, verbaasd zijn, huilen en wenen, gelijk de vrouwen, weerloos en machteloos. Verg. Jes. 3:12 ; Jer. 50:37 , en Jer. 51:30 . Jesaja 3:12 : De drijvers Mijns volks zijn kinderen, en vrouwen heersen over hetzelve. O Mijn volk! die u leiden, verleiden u, en den weg uwer paden slokken zij in. Jeremia 50:37 : Het zwaard zal zijn over zijn paarden en over zijn wagenen, en over den gansen gemengden hoop, die in het midden van hen is, dat zij tot wijven worden; het zwaard zal zijn over haar schatten, dat zij geplunderd worden. Jeremia 51:30 : Babels helden hebben opgehouden te strijden, zij zijn gebleven in de vestingen, hun macht is bezweken, zij zijn tot wijven geworden; zij hebben hun woningen aangestoken, hun grendels zijn verbroken."
+                        },
+                        {
+                            "marker": "44",
+                            "kind": "explanatory",
+                            "text": "wijd geopend worden: Hebr. openende geopend worden. Zie vers 2 .",
+                            "sv1888": "wijd geopend worden: Hebr. openende geopend worden. Zie vers 2 . Nahum 3:2 : Er is het geklap der zweep, en het geluid van het bulderen der raderen; en de paarden stampen, en de wagens springen op."
+                        },
+                        {
+                            "marker": "45",
+                            "kind": "explanatory",
+                            "text": "het vuur: Versta, het vuur van de toorn van God, of het stoffelijke vuur, of het vuur van de oorlog.",
+                            "sv1888": "het vuur: Versta, het vuur van den toorn Gods, of het stoffelijke vuur, of het vuur van den oorlog."
+                        },
+                        {
+                            "marker": "46",
+                            "kind": "explanatory",
+                            "text": "uw grendels verteren: Dat is, uw vestingen. Zo wordt het woord grendels genomen. 1 Sam. 23:7 ; 1 Kon. 4:13 ; 2 Kron. 8:5 , en 2 Kron. 14:7 ; Ps. 147:13 ; Jer. 49:31 , en Jer. 51:30 ; Klaagl. 2:9 ; Amos 1:5 ; Jona 2:6 , en elders meer.",
+                            "sv1888": "uw grendelen verteren: Dat is, uwe vastigheden. Aldus wordt het woord grendels genomen. 1 Sam. 23:7 ; 1 Kon. 4:13 ; 2 Kron. 8:5 , en 2 Kron. 14:7 ; Ps. 147:13 ; Jer. 49:31 , en Jer. 51:30 ; Klaagl. 2:9 ; Amos 1:5 ; Jona 2:6 , en elders meer. 1 Samuël 23:7 : Als aan Saul te kennen gegeven werd, dat David te Kehila gekomen was, zo zeide Saul: God heeft hem in mijn hand overgegeven, want hij is besloten, komende in een stad met poorten en grendelen. 1 Koningen 4:13 : De zoon van Geber was te Ramoth in Gilead; hij had de dorpen van Jaïr, den zoon van Manasse, die in Gilead zijn; ook had hij de streek van Argob, welke is in Basan, zestig grote steden, met muren en koperen grendelen. 2 Kronieken 8:5 : Ook bouwde hij het hoge Beth-horon en het neder Beth-horon, vaste steden met muren, deuren en grendelen; 2 Kronieken 14:7 : Want hij zeide tot Juda: Laat ons deze steden bouwen, en muren daarom trekken, en torens, deuren en grendelen, terwijl het land nog is voor ons aangezicht; want wij hebben den HEERE, onzen God, gezocht, wij hebben Hem gezocht, en Hij heeft ons rondom henen rust gegeven. Zo bouwden zij en hadden voorspoed. Psalmen 147:13 : Want Hij maakt de grendelen uwer poorten sterk; Hij zegent uw kinderen binnen in u. Jeremia 49:31 : Maakt u op, trekt op tegen het volk, dat rust heeft, dat in zekerheid woont, spreekt de HEERE; dat geen deuren noch grendel heeft, die alleen wonen. Jeremia 51:30 : Babels helden hebben opgehouden te strijden, zij zijn gebleven in de vestingen, hun macht is bezweken, zij zijn tot wijven geworden; zij hebben hun woningen aangestoken, hun grendels zijn verbroken. Klaagliederen 2:9 : Teth. Haar poorten zijn in de aarde verzonken; Hij heeft haar grendelen verdorven en gebroken; haar koning en haar vorsten zijn onder de heidenen; er is geen wet; haar profeten vinden ook geen gezicht van den HEERE. Amos 1:5 : En Ik zal den grendel van Damaskus verbreken, en zal uitroeien den inwoner van Bikeat-aven, en dien, die den scepter houdt, uit Beth-eden; en het volk van Syrië zal gevankelijk weggevoerd worden naar Kir, zegt de HEERE. Jona 2:6 : Ik was nedergedaald tot de gronden der bergen; de grendelen der aarde waren om mij henen in eeuwigheid; maar Gij hebt mijn leven uit het verderf opgevoerd, o HEERE, mijn God!"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "Schep u water ter belegering; versterk uw vestingen; ga in de klei, en treed in het leem; verbeter de ticheloven.",
+                    "html": "<sup class=\"note-marker\" data-note=\"47\">47</sup> Schep u water ter belegering; versterk uw vestingen;<sup class=\"note-marker\" data-note=\"48\">48</sup> ga in de klei, en treed in het leem; verbeter de ticheloven.<sup class=\"note-marker\" data-note=\"49\">49</sup>",
+                    "sv1888": "Schep u water ter belegering; versterk uw vastigheden; ga in de klei, en treed in het leem; verbeter den ticheloven.",
+                    "notes": [
+                        {
+                            "marker": "47",
+                            "kind": "explanatory",
+                            "text": "Schep u water ter belegering: Of, put water; dat is, doe provisie van water, heb water in voorraad, opdat u het mag genieten in de tijd van de aanstaande belegering. Het is een spotrede. Men kan hier door water [zoals elders door brood] verstaan alle noodwendigheid tot onderhoud voor het leven nodig.",
+                            "sv1888": "Schep u water ter belegering: Of, put water; dat is, doe provisie van water, heb water in voorraad, opdat gij het moogt genieten in den tijd der aanstaande belegering. Het is ene spotrede. Men kan hier door water [gelijk elders door brood] verstaan alle noodwendigheid tot onderhoud voor het leven van node."
+                        },
+                        {
+                            "marker": "48",
+                            "kind": "explanatory",
+                            "text": "ga in de klei: Dat is, bereid alles wat tot het metselen van muren en vestingen nodig is.",
+                            "sv1888": "ga in de klei: Dat is, bereid alles wat tot het metselen van muren en vastigheden van node is."
+                        },
+                        {
+                            "marker": "49",
+                            "kind": "explanatory",
+                            "text": "verbeter de ticheloven: Hebr. versterk. Zie Neh. 3:4 , enz. De zin is: Bak vrij, en heb in voorraad een groot getal bakstenen, om uw stadsmuren te verbeteren en te versterken.",
+                            "sv1888": "verbeter den ticheloven: Hebr. versterk. Zie Neh. 3:4 , enz. De zin is: Bak vrij, en heb in voorraad een groot getal bakstenen, om uwe stadsmuren te verbeteren en te versterken. Nehemia 3:4 : En aan hun hand verbeterde Meremoth, de zoon van Uria, den zoon van Koz; en aan hun hand verbeterde Mesullam, de zoon van Berechja, den zoon van Mesezabeël; en aan hun hand verbeterde Zadok, zoon van Baëna."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "Het vuur zal u daar verteren; het zwaard zal u uitroeien, het zal u afeten, als de kevers; vermeerder u als kevers, vermeerder u als sprinkhanen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"50\">50</sup> Het vuur zal u<sup class=\"note-marker\" data-note=\"51\">51</sup> daar verteren; het zwaard zal u<sup class=\"note-marker\" data-note=\"52\">52</sup> uitroeien, het zal u afeten,<sup class=\"note-marker\" data-note=\"53\">53</sup> als de kevers;<sup class=\"note-marker\" data-note=\"54\">54</sup> vermeerder u als kevers,<sup class=\"note-marker\" data-note=\"55\">55</sup> vermeerder u<sup class=\"note-marker\" data-note=\"56\">56</sup> als sprinkhanen.",
+                    "sv1888": "Het vuur zal u aldaar verteren; het zwaard zal u uitroeien, het zal u afeten, als de kevers; vermeerder u als kevers, vermeerder u als sprinkhanen.",
+                    "notes": [
+                        {
+                            "marker": "50",
+                            "kind": "explanatory",
+                            "text": "Het vuur zal u: Zoals in vers 13 .",
+                            "sv1888": "Het vuur zal u: Gelijk in vers 13 . Nahum 3:13 : Ziet, uw volk zal in het midden van u tot vrouwen worden; de poorten uws lands zullen uw vijanden wijd geopend worden; het vuur zal uw grendelen verteren."
+                        },
+                        {
+                            "marker": "51",
+                            "kind": "explanatory",
+                            "text": "daar verteren: Te weten, in uw sterkten en vestingen. Of, als u zult bezig zijn om u te versterken.",
+                            "sv1888": "aldaar verteren: Te weten, in uwe sterkten en vastigheden. Of, als gij zult bezig zijn om u te versterken."
+                        },
+                        {
+                            "marker": "52",
+                            "kind": "explanatory",
+                            "text": "Of, afsnijden.",
+                            "sv1888": "Of, afsnijden."
+                        },
+                        {
+                            "marker": "53",
+                            "kind": "explanatory",
+                            "text": "als de kevers: De zin is: Zoals de kevers in een korte tijd het kruid van het veld afeten, zo zullen de vijanden u haast vernielen. Anders: als kevers; dat is, God zal de Assyriërs verteren en te schande maken, zoals de kevers vernield worden door de regen en koud onweer.",
+                            "sv1888": "als de kevers: De zin is: Gelijk de kevers in een korten tijd het kruid des velds afeten, alzo zullen de vijanden u haast vernielen. Anders: als kevers; dat is, God zal de Assyriërs verteren en te schande maken, gelijk de kevers vernield worden door den regen en koud onweder."
+                        },
+                        {
+                            "marker": "54",
+                            "kind": "explanatory",
+                            "text": "vermeerder u: Hier spreekt de profeet de koning aan, want het woord staat in het mannelijk geslacht.",
+                            "sv1888": "vermeerder u: Hier spreekt de profeet den koning aan, want het woord staat in het mannelijk geslacht."
+                        },
+                        {
+                            "marker": "55",
+                            "kind": "explanatory",
+                            "text": "vermeerder u: Hier spreekt hij Nineve aan, want het woord staat in het vrouwelijk geslacht. Zo zou de rede volkomener zijn: Vermeerder, u o koning, als de kevers; vermeerder u, o Nineve als de sprinkhanen. de zin is: O u koning van Assyrië en u Ninevieten, doe al wat u kunt, het is al tevergeefs, de grote legers zullen u in tijd van nood niet kunnen helpen. Vermeerder u. Hebr. verzwaart u; dat is, breng een zwaar leger te velde.",
+                            "sv1888": "vermeerder u: Hier spreekt hij Nineve aan, want het woord staat in het vrouwelijk geslacht. Aldus zou de rede volkomener zijn: Vermeerder, u o koning, als de kevers; vermeerder u, o Nineve als de sprinkhanen. de zin is: O gij koning van Assyrië en gij Nienevieten, doet al wat gij kunt, het is al tevergeefs, de grote legers zullen u in tijd van nood niet kunnen helpen. Vermeerder u. Hebr. verzwaart u; dat is, brengt een zwaar leger te velde."
+                        },
+                        {
+                            "marker": "56",
+                            "kind": "explanatory",
+                            "text": "als sprinkhanen: Grote legers worden meermalen bij sprinkhanen en kevers vergeleken, zoals Richt. 6:5 , en Richt. 7:12 ; Jer. 46:23 .",
+                            "sv1888": "als sprinkhanen: Grote heirlegers worden meermalen bij sprinkhanen en kevers vergeleken, gelijk Richt. 6:5 , en Richt. 7:12 ; Jer. 46:23 . Richteren 6:5 : Want zij kwamen op met hun vee en hun tenten; zij kwamen gelijk de sprinkhanen in menigte, dat men hen en hun kemelen niet tellen kon; en zij kwamen in het land, om dat te verderven. Richteren 7:12 : En de Midianieten, en Amalekieten, en al de kinderen van het oosten, lagen in het dal, gelijk sprinkhanen in menigte, en hun kemelen waren ontelbaar, gelijk het zand, dat aan den oever der zee is, in menigte. Jeremia 46:23 : Zij hebben haar woud afgehouwen, spreekt de HEERE, hoewel het niet is te onderzoeken; want zij zijn meerder dan de sprinkhanen, zodat men hen niet tellen kan."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 16,
+                    "text": "U hebt meer handelaars, dan er sterren aan de hemel zijn; de kevers zullen invallen, en er van vliegen.",
+                    "html": "U hebt meer<sup class=\"note-marker\" data-note=\"57\">57</sup> handelaars, dan er sterren aan de hemel zijn;<sup class=\"note-marker\" data-note=\"58\">58</sup> de kevers zullen invallen, en er van vliegen.",
+                    "sv1888": "Gij hebt meer handelaars, dan er sterren aan den hemel zijn; de kevers zullen invallen, en er van vliegen.",
+                    "notes": [
+                        {
+                            "marker": "57",
+                            "kind": "explanatory",
+                            "text": "Of, kooplieden, die hun handel drijven door de hele wereld, of omliggende landen. Hebr. u hebt uw handelaars vermenigvuldigd meer dan, enz.",
+                            "sv1888": "Of, kooplieden, die hun handel drijven door de gehele wereld, of omliggende landen. Hebr. gij hebt uwe handelaars vermenigvuldigd meer dan, enz."
+                        },
+                        {
+                            "marker": "58",
+                            "kind": "explanatory",
+                            "text": "de kevers zullen invallen: De zin is: De soldaten zullen als kevers bij menigte in uw land vallen, dat plunderen, beroven, bederven, vernielen en daarvan trekken met de buit. Maar anderen verstaan dit zo, dat de kooplieden vluchten zullen, als de vreemde kevers in het land komen.",
+                            "sv1888": "de kevers zullen invallen: De zin is: De soldaten zullen als kevers bij menigte in uw land vallen, dat plunderen, beroven, bederven, vernielen en daarvan trekken met den buit. Doch anderen verstaan dit alzo, dat de kooplieden vluchten en vlieden zullen, als de vreemde kevers in het land komen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 17,
+                    "text": "Uw gekroonden zijn als de sprinkhanen, en uw krijgsoversten als de grote kevers, die zich in de heiningmuren legeren in de koude van de dagen; wanneer de zon opgaat, zo vliegen zij weg, zodat hun plaats onbekend is, waar zij geweest zijn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"59\">59</sup> Uw gekroonden<sup class=\"note-marker\" data-note=\"60\">60</sup> zijn als de sprinkhanen, en uw<sup class=\"note-marker\" data-note=\"61\">61</sup> krijgsoversten<sup class=\"note-marker\" data-note=\"62\">62</sup> als de grote kevers, die zich in de heiningmuren legeren<sup class=\"note-marker\" data-note=\"63\">63</sup> in de koude van de dagen; wanneer de zon opgaat, zo<sup class=\"note-marker\" data-note=\"64\">64</sup> vliegen zij weg, zodat hun plaats onbekend is, waar zij geweest zijn.",
+                    "sv1888": "Uw gekroonden zijn als de sprinkhanen, en uw krijgsoversten als de grote kevers, die zich in de heiningmuren legeren in de koude der dagen; wanneer de zon opgaat, zo vliegen zij weg, alzo dat hun plaats onbekend is, waar zij geweest zijn.",
+                    "notes": [
+                        {
+                            "marker": "59",
+                            "kind": "explanatory",
+                            "text": "Uw gekroonden: Zo noemt de profeet de voortreffelijkste heren en ambtdragende personen van de koning van Assyrië. Anders: uw gehaarde, omdat de grote heren gewend waren lang haar te dragen.",
+                            "sv1888": "Uw gekroonden: Aldus noemt de profeet de voortreffelijkste heren en ambtdragende personen van den koning van Assyrië. Anders: uwe gehaarde, omdat de grote heren lang haar plachten te dragen."
+                        },
+                        {
+                            "marker": "60",
+                            "kind": "explanatory",
+                            "text": "zijn als de sprinkhanen: Te weten, in menigte als de sprinkhanen.",
+                            "sv1888": "zijn als de sprinkhanen: Te weten, in menigte als de sprinkhanen."
+                        },
+                        {
+                            "marker": "61",
+                            "kind": "explanatory",
+                            "text": "Zie van dit woord Jer. 51:27 .",
+                            "sv1888": "Zie van dit woord Jer. 51:27 . Jeremia 51:27 : Verheft de banier in het land, blaast de bazuin onder de heidenen, heiligt de heidenen tegen haar, roept tegen haar bijeen de koninkrijken van Ararat, Minni en Askenaz; bestelt een krijgsoverste tegen haar, brengt paarden opwaarts, als ruige kevers!"
+                        },
+                        {
+                            "marker": "62",
+                            "kind": "explanatory",
+                            "text": "als de grote kevers: Hebr. als kevers van de kevers. Zo zegt men: Heer van de heren, Koning van de koningen, Lied van de liederen, enz.",
+                            "sv1888": "als de grote kevers: Hebr. als kevers der kevers. Alzo zegt men: Heere der heren, Koning der koningen, Lied der liederen, enz."
+                        },
+                        {
+                            "marker": "63",
+                            "kind": "explanatory",
+                            "text": "in de koude van de dagen: Dat is, ten tijde van de koude, namelijk 's nachts, als de zon onder is: of op de dag van de koude, dat is, als het koud is.",
+                            "sv1888": "in de koude der dagen: Dat is, ten tijde der koude, namelijk des nachts, als de zon onder is: of ten dage der koude, dat is, als het koud is."
+                        },
+                        {
+                            "marker": "64",
+                            "kind": "explanatory",
+                            "text": "vliegen zij weg: Dat is, zij trekken haastig het land uit. Zo wordt vluchten voor haastig komen genomen, Hoogl. 8:14 , en de aantekening daar, en Matt. 10:23 .",
+                            "sv1888": "vliegen zij weg: Dat is, zij trekken haastelijk het land uit. Alzo wordt vlieden voor haastelijk komen genoemen, Hoogl. 8:14 , en de aantekening aldaar, en Matth. 10:23 . Hooglied 8:14 : Kom haastelijk, mijn Liefste! en wees Gij gelijk een ree, of gelijk een welp der herten op de bergen der specerijen. Mattheüs 10:23 : Wanneer zij u dan in deze stad vervolgen, vliedt in de andere; want voorwaar zeg ik u: Gij zult uw reis door de steden Israëls niet geëindigd hebben, of de Zoon des mensen zal gekomen zijn."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 18,
+                    "text": "Uw herders zullen sluimeren, o koning van Assur! uw voortreffelijken zullen zich leggen, uw volk zal zich op de bergen wijd uitbreiden, en niemand zal ze verzamelen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"65\">65</sup> Uw herders<sup class=\"note-marker\" data-note=\"66\">66</sup> zullen sluimeren, o koning van Assur!<sup class=\"note-marker\" data-note=\"67\">67</sup> uw voortreffelijken zullen<sup class=\"note-marker\" data-note=\"68\">68</sup> zich leggen,<sup class=\"note-marker\" data-note=\"69\">69</sup> uw volk zal zich op de bergen wijd uitbreiden, en<sup class=\"note-marker\" data-note=\"70\">70</sup> niemand zal ze verzamelen.",
+                    "sv1888": "Uw herders zullen sluimeren, o koning van Assur! uw voortreffelijken zullen zich leggen, uw volk zal zich op de bergen wijd uitbreiden, en niemand zal ze verzamelen.",
+                    "notes": [
+                        {
+                            "marker": "65",
+                            "kind": "explanatory",
+                            "text": "Uw herders: Dat is, uw regenten, zoals Jer. 49:19 , en Jer. 50:6 .",
+                            "sv1888": "Uw herders: Dat is, uwe regenten, gelijk Jer. 49:19 , en Jer. 50:6 . Jeremia 49:19 : Ziet, gelijk een leeuw van de verheffing der Jordaan, zal hij opkomen tegen de sterke woning; want Ik zal hem in een ogenblik daaruit doen lopen; en wie daartoe verkoren is, dien zal Ik tegen haar bestellen; want wie is Mij gelijk, en wie zou Mij dagvaarden, en wie is die herder, die voor Mijn aangezicht bestaan zou? Jeremia 50:6 : Mijn volk waren verloren schapen, hun herders hadden hen verleid, zij hadden hen gevoerd naar de bergen, zij gingen van berg tot heuvel, zij vergaten hun legering."
+                        },
+                        {
+                            "marker": "66",
+                            "kind": "explanatory",
+                            "text": "zullen sluimeren: Dat is, zij zullen traag en onachtzaam zijn, of zij zullen dood zijn, zoals Ps. 76:6 .",
+                            "sv1888": "zullen sluimeren: Dat is, zij zullen traag en onachtzaam zijn, of zij zullen dood zijn, gelijk Ps. 76:6 . Psalmen 76:6 : De stouthartigen zijn beroofd geworden; zij hebben hun slaap gesluimerd; en geen van de dappere mannen hebben hun handen gevonden."
+                        },
+                        {
+                            "marker": "67",
+                            "kind": "explanatory",
+                            "text": "uw voortreffelijken: Dat is, uw krijgsoversten, uw vorsten.",
+                            "sv1888": "uw voortreffelijken: Dat is, uwe krijgsoversten, uwe vorsten."
+                        },
+                        {
+                            "marker": "68",
+                            "kind": "explanatory",
+                            "text": "zich leggen: Dat is, zij zullen thuis blijven, of, zij zullen terneder gelegd worden; of de zin is: Zij zullen stil zitten, en zij zullen op hun bedden blijven liggen, zorgeloos zijn en hun wellust plegen. Of, zij zullen begraven zijn. Verg. Ps. 94:17 .",
+                            "sv1888": "zich leggen: Dat is, zij zullen tehuis blijven, of, zij zullen terneder gelegd worden; of de zin is: Zij zullen stil zitten, en zij zullen op hunne bedden blijven liggen, zorgeloos zijn en hun wellust plegen. Of, zij zullen begraven zijn. Verg. Ps. 94:17 . Psalmen 94:17 : Ten ware dat de HEERE mij een Hulp geweest ware, mijn ziel had bijna in de stilte gewoond."
+                        },
+                        {
+                            "marker": "69",
+                            "kind": "explanatory",
+                            "text": "uw volk: De zin is: Uw volk dat veel in getal is, zal op de bergen verspreid worden, zoals de schapen, die geen herder hebben.",
+                            "sv1888": "uw volk: De zin is: Uw volk dat veel in getal is, zal op de bergen verspreid worden, gelijk de schapen, die geen herder hebben."
+                        },
+                        {
+                            "marker": "70",
+                            "kind": "explanatory",
+                            "text": "niemand zal ze verzamelen: Want de herders zullen òf slof en onachtzaam, òf dood zijn.",
+                            "sv1888": "niemand zal ze verzamelen: Want de herders zullen òf slof en onachtzaam, òf dood zijn."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 19,
+                    "text": "Er is geen samentrekking voor uw breuk, uw plaag is pijnlijk; allen, die het gerucht van u horen, zullen de handen over u klappen; want over wie is uw boosheid niet steeds gegaan?",
+                    "html": "Er is<sup class=\"note-marker\" data-note=\"71\">71</sup> geen samentrekking voor uw breuk, uw plaag<sup class=\"note-marker\" data-note=\"72\">72</sup> is pijnlijk;<sup class=\"note-marker\" data-note=\"73\">73</sup> allen, die het gerucht van u horen, zullen<sup class=\"note-marker\" data-note=\"74\">74</sup> de handen over u klappen; want<sup class=\"note-marker\" data-note=\"75\">75</sup> over wie is uw boosheid niet steeds gegaan?",
+                    "sv1888": "Er is geen samentrekking voor uw breuk, uw plage is smartelijk; allen, die het gerucht van u horen, zullen de handen over u klappen; want over wien is uw boosheid niet geduriglijk gegaan?",
+                    "notes": [
+                        {
+                            "marker": "71",
+                            "kind": "explanatory",
+                            "text": "geen samentrekking voor uw breuk: Dat is, geen genezing, dat is, uw breuk of kwetsuur kan niet samengetrokken noch genezen worden. Als de wonde begint te genezen, zo wordt zij droog, als zij droog wordt, zo rimpelt zij en trekt samen.",
+                            "sv1888": "geen samentrekking voor uw breuk: Dat is, gene genezing, dat is, uwe breuk of kwetsuur kan niet tezamen getrokken noch genezen worden. Als de wonde begint te genezen, zo wordt zij droog, als zij droog wordt, zo rimpelt zij en trekt tezamen."
+                        },
+                        {
+                            "marker": "72",
+                            "kind": "explanatory",
+                            "text": "is pijnlijk: Zie Jer. 14:17 . Zo ook Jer. 10:19 , en Jer. 30:12 ; Micha 1:9 . De zin is: U bent zo geslagen, dat u ongeneeslijk bent.",
+                            "sv1888": "is smartelijk: Zie Jer. 14:17 . Alzo ook Jer. 10:19 , en Jer. 30:12 ; Micha 1:9 . De zin is: Gij zijt alzo geslagen, dat gij ongeneeslijk zijt. Jeremia 14:17 : Daarom zult gij dit woord tot hen zeggen: Mijn ogen zullen van tranen nederdalen nacht en dag, en niet ophouden; want de jonkvrouw der dochter Mijns volks is gebroken met een grote breuk, een plage, die zeer smartelijk is. Jeremia 10:19 : O, wee mij over mijn breuk! mijn plage is smartelijk; en ik had gezegd: Dit is immers een krankheid, die ik wel dragen zal! Jeremia 30:12 : Want zo zegt de HEERE: Uw breuk is dodelijk, uw plage is smartelijk. Micha 1:9 : Want haar plagen zijn dodelijk; want zij zijn gekomen tot aan Juda; hij is geraakt tot aan de poort mijns volks, tot aan Jeruzalem."
+                        },
+                        {
+                            "marker": "73",
+                            "kind": "explanatory",
+                            "text": "allen, die het gerucht van u horen: Hebr. allen die uw horing horen, dat is, het gerucht van uw breuk, dat is, allen die horen zullen hoe u verstoord en geplaagd bent.",
+                            "sv1888": "allen, die het gerucht van u horen: Hebr. allen die uwe horing horen, dat is, het gerucht van uwe breuk, dat is, allen die horen zullen hoe gij verstoord en geplaagt zijt."
+                        },
+                        {
+                            "marker": "74",
+                            "kind": "explanatory",
+                            "text": "de handen over u klappen: Tot een teken van vreugde en blijdschap over uw val.",
+                            "sv1888": "de handen over u klappen: Tot een teken van vreugde en blijdschap over uwen val."
+                        },
+                        {
+                            "marker": "75",
+                            "kind": "explanatory",
+                            "text": "over wie is uw boosheid niet steeds gegaan: De zin is: Daar is geen volk noch natie, dat u niet gekweld hebt zonder ophouden; daarom zullen zij allen zich verheugen als zij uw ondergang zullen vernemen, en de rechtvaardige oordelen van God prijzen.",
+                            "sv1888": "over wien is uw boosheid niet geduriglijk gegaan: De zin is: Daar is geen volk noch Natie, dat gij niet gekweld hebt zonder ophouden; daarom zullen zij allen zich verheugen als zij uwen ondergang zullen vernemen, de rechtvaardige oordelen van God prijzende."
+                        }
+                    ],
+                    "references": []
+                }
+            ]
+        }
+    ]
+}

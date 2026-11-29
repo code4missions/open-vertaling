@@ -1,0 +1,255 @@
+{
+    "book": {
+        "slug": "gebedvanazaria",
+        "name": "Gebed van Azaria",
+        "testament": "AP",
+        "order": 48
+    },
+    "intro": "Het eerste aanhangsel aan Daniël: namelijk het gebed van Azaria, dat aan het 3e hoofdstuk van Daniël na vers 23 wordt toegevoegd.",
+    "chapters": [
+        {
+            "chapter": 1,
+            "summary": "24 Azaria, die met zijn twee metgezellen in de vlam wandelt, doet een gebed tot God, 26 waarin hij God prijst om zijn rechtvaardigheid, 29 en belijdt dat de Israëlieten vanwege hun zonden rechtvaardig gestraft worden, 42 en bidt God dat hij hen wil verlossen. 46 Verhaald wordt dat de vlam van het vuur de Chaldeeën verslond, en Azaria en zijn metgezellen niet beschadigde, omdat een engel van de HEERE bij hen kwam.",
+            "headings": [
+                {
+                    "verse": 24,
+                    "title": "Azaria bidt in het vuur"
+                },
+                {
+                    "verse": 26,
+                    "title": "Lofprijzing van Gods rechtvaardigheid"
+                },
+                {
+                    "verse": 29,
+                    "title": "Belijdenis van de zonden"
+                },
+                {
+                    "verse": 42,
+                    "title": "Gebed om verlossing"
+                },
+                {
+                    "verse": 46,
+                    "title": "De engel bewaart de drie mannen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 24,
+                    "text": "EN zij wandelden in het midden van de vlam, en zongen God, en loofden de Heere.",
+                    "html": "EN zij wandelden in het midden van de vlam, en zongen God, en loofden de Heere.",
+                    "sv1888": "EN zij wandelden in het midden der vlam, zingende God, en lovende de Here.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 25,
+                    "text": "En Azaria stond en bad, en hij opende zijn mond in het midden van het vuur, en zei:",
+                    "html": "En Azaria stond en bad, en hij opende zijn mond in het midden van het vuur, en zei:",
+                    "sv1888": "En Azaria stond en bad, en zijn mond geopend hebbende in het midden des vuurs, zeide hij:",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 26,
+                    "text": "Geloofd bent U, Heere, U God van onze vaders, Uw Naam zij geprezen en verheerlijkt in de eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geloofd bent U, Heere, U God van onze vaders, Uw Naam zij geprezen en verheerlijkt in de eeuwigheid.</i></span>",
+                    "sv1888": "Geloofd zijt gij, Here, gij God onzer vaderen, uw naam zij geprezen en verheerlijkt in der eeuwigheid.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 27,
+                    "text": "Want U bent rechtvaardig in alles, wat U ons gedaan hebt; en al Uw werken zijn waarachtig, en Uw wegen zijn recht, en al Uw oordelen zijn waarheid.",
+                    "html": "<span class=\"direct-speech\"><i>Want U bent rechtvaardig in alles, wat U ons gedaan hebt; en al Uw werken zijn waarachtig, en Uw wegen zijn recht, en al Uw oordelen zijn waarheid.</i></span>",
+                    "sv1888": "Want gij zijt rechtvaardig in alles, wat gij ons gedaan hebt; en al uw werken zijn waarachtig, en uw wegen zijn recht, en al uw oordelen zijn waarheid.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 28,
+                    "text": "U hebt waarachtige oordelen geoefend in al wat U over ons gebracht hebt, en over Jeruzalem, de heilige stad van onze vaders, want U hebt in waarheid en gericht deze dingen over ons gebracht, vanwege onze zonden.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt waarachtige oordelen geoefend in al wat U over ons gebracht hebt, en over Jeruzalem, de heilige stad van onze vaders, want U hebt in waarheid en gericht deze dingen over ons gebracht, vanwege onze zonden.</i></span>",
+                    "sv1888": "Gij hebt waarachtige oordelen geoefend in al wat gij over ons gebracht hebt, en over Jeruzalem, de heilige stad onzer vaderen, want gij hebt in waarheid en gericht deze dingen over ons gebracht, om onzer zonden wil.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 29,
+                    "text": "Omdat wij gezondigd en goddeloosheid begaan hebben, toen wij van U afgeweken zijn, en ons in alles hebben bezondigd.",
+                    "html": "<span class=\"direct-speech\"><i>Omdat wij gezondigd en goddeloosheid begaan hebben, toen wij van U afgeweken zijn, en ons in alles hebben bezondigd.</i></span>",
+                    "sv1888": "Overmits wij gezondigd en goddeloosheid begaan hebben, toen wij van u afgeweken zijn, en ons in alles hebben bezondigd.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 30,
+                    "text": "En wij hebben Uw geboden niet gehoord, noch gehouden; en hebben niet gedaan zoals U ons geboden had, opdat het ons goed zou gaan.",
+                    "html": "<span class=\"direct-speech\"><i>En wij hebben Uw geboden niet gehoord, noch gehouden; en hebben niet gedaan zoals U ons geboden had, opdat het ons goed zou gaan.</i></span>",
+                    "sv1888": "En wij hebben uw geboden niet gehoord, noch gehouden; en hebben niet gedaan gelijk gij ons geboden hadt, opdat het ons welging.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 31,
+                    "text": "En al wat U over ons gebracht hebt, en al wat U ons hebt gedaan, dat hebt U in een waarachtig gericht gedaan;",
+                    "html": "<span class=\"direct-speech\"><i>En al wat U over ons gebracht hebt, en al wat U ons hebt gedaan, dat hebt U in een waarachtig gericht gedaan;</i></span>",
+                    "sv1888": "En al wat gij over ons gebracht hebt, en al wat gij ons hebt gedaan, dat hebt gij in een waarachtig gericht gedaan;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 32,
+                    "text": "En hebt ons overgegeven in de handen van de goddeloze vijanden, en van de allervijandigste afvalligen, en aan een onrechtvaardige koning, die de booste is op de hele wereld.",
+                    "html": "<span class=\"direct-speech\"><i>En hebt ons overgegeven in de handen van de goddeloze vijanden, en van de allervijandigste afvalligen, en aan een onrechtvaardige koning, die de booste is op de hele wereld.</i></span>",
+                    "sv1888": "En hebt ons overgegeven in de handen der goddeloze vijanden, en der allervijandigste afvalligen, en aan een onrechtvaardige koning, die de booste is op de gehele wereld.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 33,
+                    "text": "En nu durven wij onze mond niet opendoen, wij zijn een schande en spot geworden voor Uw knechten, en voor allen die U dienen.",
+                    "html": "<span class=\"direct-speech\"><i>En nu durven wij onze mond niet opendoen, wij zijn een schande en spot geworden voor Uw knechten, en voor allen die U dienen.</i></span>",
+                    "sv1888": "En nu durven wij onze mond niet opendoen, wij zijn een schande en spot geworden voor uw knechten, en voor allen die u dienen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 34,
+                    "text": "Maar geef ons niet over ten einde toe omwille van Uw Naam, en verstoot Uw verbond niet.",
+                    "html": "<span class=\"direct-speech\"><i>Maar geef ons niet over ten einde toe omwille van Uw Naam, en verstoot Uw verbond niet.</i></span>",
+                    "sv1888": "Doch geef ons niet over ten einde toe om uws naams wil, en verstoot uw verbond niet.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 35,
+                    "text": "En neem Uw barmhartigheid niet van ons, omwille van Abraham, die door U geliefd is, en omwille van Izaäk, Uw knecht, en omwille van Israël, Uw heilige;",
+                    "html": "<span class=\"direct-speech\"><i>En neem Uw barmhartigheid niet van ons, omwille van Abraham, die door U geliefd is, en omwille van Izaäk, Uw knecht, en omwille van Israël, Uw heilige;</i></span>",
+                    "sv1888": "En neem uw barmhartigheid niet van ons, om Abrahams wil, die door u geliefd is, en om Izaäk uws knechts wil, en om Israël uws heiligen wil;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 36,
+                    "text": "Tot wie U gesproken hebt, dat U hun zaad zult vermenigvuldigen zoals de sterren van de hemel, en zoals het zand dat aan de oever van de zee is.",
+                    "html": "<span class=\"direct-speech\"><i>Tot wie U gesproken hebt, dat U hun zaad zult vermenigvuldigen zoals de sterren van de hemel, en zoals het zand dat aan de oever van de zee is.</i></span>",
+                    "sv1888": "Tot welke gij gesproken hebt, dat gij hun zaad zult ver menigvuldigen gelijk de sterren des hemels, en gelijk het zand dat aan de oever der zee is.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 37,
+                    "text": "Want, Heere, wij zijn minder geworden dan al de heidenen, en wij zijn vandaag vernederd op de hele aarde, vanwege onze zonden.",
+                    "html": "<span class=\"direct-speech\"><i>Want, Heere, wij zijn minder geworden dan al de heidenen, en wij zijn vandaag vernederd op de hele aarde, vanwege onze zonden.</i></span>",
+                    "sv1888": "Want, Here, wij zijn minder geworden dan al de heidenen, en wij zijn heden vernederd op de ganse aarde, om onzer zonden wil.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 38,
+                    "text": "En wij hebben in deze tijd, noch vorst noch profeet, noch voorganger, noch brandoffer, noch slachtoffer, noch voedseloffer, noch reukoffer;",
+                    "html": "<span class=\"direct-speech\"><i>En wij hebben in deze tijd, noch vorst noch profeet, noch voorganger, noch brandoffer, noch slachtoffer, noch voedseloffer, noch reukoffer;</i></span>",
+                    "sv1888": "En wij hebben te dezer tijd, noch vorst noch profeet, noch voorganger, noch brandoffer, noch slachtoffer, noch spijsoffer, noch reukoffer;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 39,
+                    "text": "Noch plaats om van onze vrucht voor U te offeren, en genade te vinden.",
+                    "html": "<span class=\"direct-speech\"><i>Noch plaats om van onze vrucht voor U te offeren, en genade te vinden.</i></span>",
+                    "sv1888": "Noch plaats om van onze vrucht voor u te offeren, en genade te vinden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 40,
+                    "text": "Maar neem ons aan, in een verbroken hart, en in een vernederde geest; zoals in brandoffer van rammen en stieren, en in vele duizend vette schapen, zo zij vandaag onze offergave voor U, en zij volmaakt bij U, want zij zullen niet beschaamd worden, die op U betrouwen.",
+                    "html": "<span class=\"direct-speech\"><i>Maar neem ons aan, in een verbroken hart, en in een vernederde geest; zoals in brandoffer van rammen en stieren, en in vele duizend vette schapen, zo zij vandaag onze offergave voor U, en zij volmaakt bij U, want zij zullen niet beschaamd worden, die op U betrouwen.</i></span>",
+                    "sv1888": "Maar neem ons aan, in een verbroken hart, en in een vernederde geest; gelijk als in brandoffer van rammen en stieren, en in vele duizend vette schapen, zo zij heden onze offerande voor u, en zij volmaakt bij u, want zij zullen niet beschaamd worden, die op u betrouwen.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 41,
+                    "text": "En nu, wij volgen U na met heel ons hart, en vrezen U, en zoeken Uw aangezicht.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, wij volgen U na met heel ons hart, en vrezen U, en zoeken Uw aangezicht.</i></span>",
+                    "sv1888": "En nu, wij volgen u na van ganser harte, en vrezen u, en zoeken uw aangezicht.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 42,
+                    "text": "Daarom laat ons niet beschaamd worden, maar doe met ons naar Uw goedertierenheid, en naar de menigte van Uw barmhartigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom laat ons niet beschaamd worden, maar doe met ons naar Uw goedertierenheid, en naar de menigte van Uw barmhartigheid.</i></span>",
+                    "sv1888": "Daarom laat ons niet beschaamd worden, maar doe met ons naar uw goedertierenheid, en naar de menigte van uw barmhartigheid.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 43,
+                    "text": "En verlos ons hieruit naar Uw wonderdaden en geef, Heere, Uw Naam eer.",
+                    "html": "<span class=\"direct-speech\"><i>En verlos ons hieruit naar Uw wonderdaden en geef, Heere, Uw Naam eer.</i></span>",
+                    "sv1888": "En verlos ons hieruit naar uw wonderdaden en geef Here, uw naam eer.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 44,
+                    "text": "En laat beschaamd worden allen die Uw knechten kwaad aandoen, en laat hen te schande worden voor alle macht, en laat hun sterkte gebroken worden.",
+                    "html": "<span class=\"direct-speech\"><i>En laat beschaamd worden allen die Uw knechten kwaad aandoen, en laat hen te schande worden voor alle macht, en laat hun sterkte gebroken worden.</i></span>",
+                    "sv1888": "En laat beschaamd worden allen die uw knechten kwaad aandoen, en laat hen te schande worden voor alle macht, en laat hun sterkte gebroken worden.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 45,
+                    "text": "En doe hun gewaarworden, dat U de Heere bent, de enige God, die heerlijk is op de hele aarde.",
+                    "html": "<span class=\"direct-speech\"><i>En doe hun gewaarworden, dat U de Heere bent, de enige God, die heerlijk is op de hele aarde.</i></span>",
+                    "sv1888": "En doe hun gewaarworden, dat gij de Here zijt, de enige God, die heerlijk is op de gehele aarde.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 46,
+                    "text": "De dienaren nu van de koning, die hen in de oven geworpen hadden, lieten niet af van de oven te doen branden met zwavel, en pek, en werk, en rijs.",
+                    "html": "De dienaren nu van de koning, die hen in de oven geworpen hadden, lieten niet af van de oven te doen branden met zwavel, en pek, en werk, en rijs.",
+                    "sv1888": "De dienaren nu des konings, die hen in de oven geworpen hadden, lieten niet af van de oven te doen branden met zwavel, en pek, en werk, en rijs.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 47,
+                    "text": "En de vlam verbreidde zich boven uit de oven negenenveertig ellen hoog.",
+                    "html": "En de vlam verbreidde zich boven uit de oven negenenveertig ellen hoog.",
+                    "sv1888": "En de vlam verbreidde zich boven uit de oven negenenveertig ellen hoog.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 48,
+                    "text": "En ging voort, en verbrandde de Chaldeeën, die zij rondom de oven vond.",
+                    "html": "En ging voort, en verbrandde de Chaldeeën, die zij rondom de oven vond.",
+                    "sv1888": "En ging voort, en verbrandde de Chaldeeën, die zij rondom de oven vond.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 49,
+                    "text": "En de engel van de Heere daalde neer bij Azaria en zijn gezellen in de oven;",
+                    "html": "En de engel van de Heere daalde neer bij Azaria en zijn gezellen in de oven;",
+                    "sv1888": "En de engel des Heren daalde neder bij Azaria en zijne gezellen in de oven;",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 50,
+                    "text": "En stootte de vlam van het vuur uit de oven, en maakte het middelste van de oven alsof een windje van de dauw suisde, en het vuur raakte hen geheel niet, en deed hun geen verdriet, noch enige bezorgdheid aan.",
+                    "html": "En stootte de vlam van het vuur uit de oven, en maakte het middelste van de oven alsof een windje van de dauw suisde, en het vuur raakte hen geheel niet, en deed hun geen verdriet, noch enige bezorgdheid aan.",
+                    "sv1888": "En stiet de vlam des vuurs uit de oven, en maakte het middelste des ovens alsof een windje van de dauw suisde, en het vuur raakte hen gans niet, en deed hun geen verdriet, noch enige bekommering aan.",
+                    "notes": [],
+                    "references": []
+                }
+            ]
+        }
+    ]
+}

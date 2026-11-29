@@ -1,2 +1,157 @@
-# open-vertaling
-Open Vertaling van de Statenvertaling (openvertaling.nl)
+# Open Vertaling
+
+De **Open Vertaling** is een Nederlandse bijbelvertaling in hedendaags Nederlands, in de lijn
+van de Statenvertaling: het Oude en Nieuwe Testament en de apocriefe boeken, met de
+kanttekeningen van de Statenvertalers. Lezen, zoeken en luisteren kan op
+[openvertaling.nl](https://openvertaling.nl).
+
+Deze repository bevat de actuele tekst als JSON, zodat iedereen hem kan gebruiken in eigen
+software, onderzoek of uitgaven. De parafrase in eenvoudiger taal staat apart, in
+[open-vertaling-parafrase](https://github.com/code4missions/open-vertaling-parafrase).
+
+## Licentie
+
+De tekst van de Open Vertaling, met kopjes, samenvattingen, inleidingen en kanttekeningen,
+valt onder **CC0 1.0**: hij is vrij van auteursrecht. Je mag hem kopiëren, bewerken, drukken
+en verspreiden, ook commercieel, zonder toestemming te vragen (zie [LICENSE](LICENSE)).
+Een bronvermelding ("Open Vertaling, openvertaling.nl") stellen wij op prijs, maar is niet
+verplicht.
+
+Twee onderdelen hebben een eigen bron en eigen voorwaarden:
+
+| Onderdeel | Bron | Licentie |
+|---|---|---|
+| `parallelle-plaatsen.json` | UBS Parallel Passage Database, © 2023 United Bible Societies | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl) |
+| `grondtekst/` (Hebreeuws en Aramees) | Westminster Leningrad Codex (publiek domein), met de morfologie van de Open Scriptures Hebrew Bible | morfologie: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl) |
+| `grondtekst/` (Grieks, Nieuwe Testament) | Textus Receptus, editie Scrivener | publiek domein |
+| `grondtekst/` (Latijn, 4 Ezra) | Clementijnse Vulgaat | publiek domein |
+
+De tekst van de Statenvertaling in de uitgave van 1888 (`sv1888`) is publiek domein.
+
+## Wat staat waar
+
+```
+versie.json                 het versienummer van deze export, met aantallen
+versies.json                alle versies, nieuwste eerst, met wat er wijzigde
+boeken.json                 de 82 boeken in volgorde, met aantal hoofdstukken en verzen
+boeken/<slug>.json          één bestand per boek: de tekst met alles wat erbij hoort
+grondtekst/<slug>.json      de grondtekst per vers, woord voor woord
+parallelle-plaatsen.json    parallelle plaatsen per vers (UBS)
+```
+
+De `slug` is de naam van het boek in kleine letters zonder spaties: `genesis`, `1samuel`,
+`johannes`, `openbaring`. `boeken.json` geeft ze allemaal. `testament` is `OT`, `NT` of `AP`
+(de apocriefe boeken).
+
+### Een boek: `boeken/<slug>.json`
+
+```json
+{
+    "book": { "slug": "johannes", "name": "Johannes", "testament": "NT", "order": 59 },
+    "intro": "De inleiding op het boek …",
+    "chapters": [
+        {
+            "chapter": 3,
+            "summary": "1 Christus onderwijst Nicodemus …",
+            "headings": [ { "verse": 1, "title": "Het gesprek met Nicodemus" } ],
+            "verses": [
+                {
+                    "verse": 16,
+                    "text": "Want zo lief heeft God de wereld gehad, …",
+                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup><span class=\"god-speaks\"><i> Want zo lief …</i></span>",
+                    "sv1888": "Want alzo lief heeft God de wereld gehad, …",
+                    "notes": [
+                        { "marker": "o", "kind": "crossref", "text": "Rom. 5:8 en 8:31, 1 Joh. 4:9.", "sv1888": "…" },
+                        { "marker": "29", "kind": "explanatory", "text": "Gr. kosmos (κόσμος), wereld. …", "sv1888": "…" }
+                    ],
+                    "references": [
+                        { "marker": "o", "book": "romeinen", "chapter": 5, "verse": 8, "verseEnd": null }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+```
+
+| Veld | Betekenis |
+|---|---|
+| `intro` | De inleiding op het boek (kan `null` zijn). |
+| `summary` | De inhoudsopgave boven het hoofdstuk. |
+| `headings` | De kopjes boven de tekstgedeelten; `verse` is het vers waar het kopje vóór staat. |
+| `text` | De verstekst als platte tekst. |
+| `html` | Dezelfde tekst met opmaak, zie hieronder. |
+| `sv1888` | Hetzelfde vers in de Statenvertaling, uitgave 1888 (kan `null` zijn). |
+| `notes` | De kanttekeningen bij het vers, in volgorde. `marker` is het teken in de tekst; `kind` is `crossref` (een verwijzing naar andere bijbelplaatsen), `explanatory` (uitleg) of `other`. `text` is de kanttekening in hedendaags Nederlands, `sv1888` de kanttekening zoals de uitgave van 1888 haar heeft. |
+| `references` | De bijbelplaatsen uit de verwijzende kanttekeningen, ontleed: boek (slug), hoofdstuk, vers en eventueel het laatste vers van een reeks. `verse` is `null` als naar een heel hoofdstuk verwezen wordt. |
+
+### De opmaak in `html`
+
+In `html` staan alleen deze elementen:
+
+- `<sup class="note-marker" data-note="o">o</sup>`: de plek van een kanttekening; `data-note`
+  is de `marker` van de kanttekening.
+- `<span class="ov-added">…</span>`: een woord dat niet in de grondtekst staat en voor de
+  leesbaarheid is toegevoegd. Op de site kan de lezer zulke woorden tussen [ ] zetten.
+- `<span class="god-speaks">`, `<span class="direct-speech">` en verwante klassen: wie er spreekt.
+- `<i>`, `<em>`, `<b>`, `<strong>` en `<br>`.
+
+Wie alleen de tekst nodig heeft, gebruikt `text`.
+
+### De Godsnaam en andere namen
+
+De tekst staat hier in de **bronvorm**: de Godsnaam als `JAHWEH` en de naam `Jezus`. Op
+openvertaling.nl kiest de lezer zelf hoe hij die leest (HEERE, HEER, JAHWEH, YHWH en andere
+vormen; Jezus, Jeshua of Yeshua; Christus of Messias; dodenrijk, hel, Seol of Hades) en de
+site zet de tekst bij het tonen om. De standaard op de site is HEERE. Maten en gewichten
+staan in de tekst zoals de Bijbel ze noemt (el, talent); de site rekent ze desgewenst om.
+
+Wil je de tekst met een van die keuzes al toegepast, gebruik dan de
+[API van openvertaling.nl](https://openvertaling.nl/views/api/api.view.html) (gratis, met
+een sleutel) of de [downloadpagina](https://openvertaling.nl/views/download/download.view.html)
+(txt, csv, json, pdf en epub).
+
+### De grondtekst: `grondtekst/<slug>.json`
+
+Per vers de woorden van de grondtekst, in de volgorde van de grondtekst. Elk vers staat op
+één regel.
+
+```json
+{"verse":16,"language":"grc","words":[{"woord":"ουτως","strong":"G3779","morf":"ADV","vertaling":"zo","vertalingBron":"ov"}, …]}
+```
+
+`language` is `he` (Hebreeuws), `arc` (Aramees), `grc` (Grieks) of `la` (Latijn). Per woord
+is alleen `woord` altijd gevuld; verder `translit`, `lemma`, `strong` (Strong-nummer), `morf`
+(morfologische code: OSHB voor het Hebreeuws, Robinson voor het Grieks) en `vertaling` (het
+Nederlandse woord uit de Open Vertaling bij dit grondwoord). `vertalingBron` zegt waar die
+vertaling vandaan komt: `ov` (uit de koppeling met de verstekst), `bron` of `redactie`.
+
+De grondtekst van de Griekse apocriefe boeken ontbreekt in deze export.
+
+### Parallelle plaatsen: `parallelle-plaatsen.json`
+
+Per vers de parallelle plaatsen: parallelle geschiedenissen (Koningen en Kronieken, de
+evangeliën) en aanhalingen van het Oude Testament in het Nieuwe. Dit bestand valt onder
+CC BY-SA 4.0 en niet onder CC0; neem je het over, vermeld dan de bron.
+
+## Versies
+
+De Open Vertaling wordt doorlopend verbeterd. Elke gepubliceerde wijziging hoogt het
+versienummer op (1.0.58 → 1.0.59). `versie.json` zegt welke versie hier staat, `versies.json`
+wat er per versie wijzigde. Deze repository wordt regelmatig bijgewerkt vanaf
+openvertaling.nl; de geschiedenis van deze repository laat per vers zien wat er veranderd is.
+
+De tekst op openvertaling.nl is de bron. Deze bestanden worden daaruit gemaakt; een
+wijziging die hier rechtstreeks wordt gedaan, gaat bij de volgende export verloren.
+
+## Meewerken
+
+Een fout gezien, of een betere vertaling? Dien een voorstel in op
+[openvertaling.nl](https://openvertaling.nl): open het vers en kies "Revisie voorstellen".
+Elk voorstel wordt beoordeeld en je krijgt bericht over de uitkomst. Een issue in deze
+repository mag ook, of een mail naar [info@openvertaling.nl](mailto:info@openvertaling.nl).
+
+## Over het project
+
+De Open Vertaling is een initiatief van William Carey Missions en uitgeverij Didache, samen
+met HelderGeluid. Meer op [openvertaling.nl](https://openvertaling.nl/views/over/over.view.html).

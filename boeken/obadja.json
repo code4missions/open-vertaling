@@ -1,0 +1,785 @@
+{
+    "book": {
+        "slug": "obadja",
+        "name": "Obadja",
+        "testament": "OT",
+        "order": 31
+    },
+    "intro": "Profetie van Gods verschrikkelijke oordeel over Edom, vanwege zijn trots, geweld en wreedheid tegen Gods volk, vers 1, enz. en daartegenover van het behoud en de zaligheid van de Kerk door haar Heiland Christus, en van de ondergang van alle vijanden, 17.",
+    "chapters": [
+        {
+            "chapter": 1,
+            "summary": null,
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het oordeel over Edom aangekondigd"
+                },
+                {
+                    "verse": 10,
+                    "title": "Edoms wreedheid tegen Juda"
+                },
+                {
+                    "verse": 15,
+                    "title": "De dag van JAHWEH en de redding van Sion"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het visioen van Obadja. Zo zegt Adonai JAHWEH van Edom: Wij hebben een gerucht gehoord van JAHWEH, en er is een gezant geschikt onder de heidenen: Sta op, en laat ons opstaan tegen hen ten strijde.",
+                    "html": "Het<sup class=\"note-marker\" data-note=\"1\">1</sup> visioen van<sup class=\"note-marker\" data-note=\"2\">2</sup> Obadja. Zo zegt Adonai JAHWEH van Edom<sup class=\"note-marker\" data-note=\"a\">a</sup>:<sup class=\"note-marker\" data-note=\"4\">4</sup> <span class=\"direct-speech\"><i>Wij hebben een gerucht gehoord van JAHWEH, en er <span class=\"ov-added\">is</span> een gezant geschikt onder de heidenen: Sta op, en laat ons opstaan tegen<sup class=\"note-marker\" data-note=\"5\">5</sup> hen ten strijde.</i></span>",
+                    "sv1888": "Het gezicht van Obadja. Alzo zegt de Heere HEERE van Edom: Wij hebben een gerucht gehoord van den HEERE, en er is een gezant geschikt onder de heidenen: Staat op, en laat ons opstaan tegen hen ten strijde.",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "Zie Jes. 1:1.",
+                            "sv1888": "Zie Jes. 1:1. Jesaja 1:1: Het gezicht van Jesaja, den zoon van Amoz, hetwelk hij zag over Juda en Jeruzalem, in de dagen van Uzzia, Jotham, Achaz en Hizkia, de koningen van Juda."
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "Te onderscheiden van die Obadja, die bij Achabs tijd geleefd heeft. Zie 1 Kon. 18:3, en onder vers 11.",
+                            "sv1888": "Te onderscheiden van dien Obadja, die bij Achabs tijd geleefd heeft. Zie 1 Kon. 18:3, en onder vers 11. 1 Koningen 18:3: En Achab had Obadja, den hofmeester, geroepen; en Obadja was den HEERE zeer vrezende. Obadja 1:11: Ten dage als gij tegenover stondt, ten dage als de uitlanders zijn heir gevangen voerden, en de vreemden tot zijn poorten introkken, en over Jeruzalem het lot wierpen, waart gij ook als een van hen."
+                        },
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "Of, tegen, tot.",
+                            "sv1888": "Of, tegen, tot."
+                        },
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "4 Wij hebben een gerucht gehoord: Ik en andere profeten, mijn mededienaars. Hiervoor staat Jer. 49:14: Ik heb, enz., waar een gelijke profetie over Edom verhaald wordt, bijkans met dezelfde woorden. Zie de aantekening daar en verder Ez. 25:12, enz. en Ez. 35:2, enz., en Amos 1:11, 1:12.",
+                            "sv1888": "4 Wij hebben een gerucht gehoord: Ik en andere profeten, mijne mededienaars. Hiervoor staat Jer. 49:14: Ik heb, enz., alwaar een gelijke profetie over Edom verhaald wordt, bijkans met dezelfde woorden. Zie de aantekening aldaar en wijders Ezech. 25:12, enz. en Ezech. 35:2, enz., en Amos 1:11, 1:12. Jeremia 49:14: Ik heb een gerucht gehoord van den HEERE, en er is een gezant geschikt onder de heidenen, om te zeggen: Vergadert u, en komt aan tegen haar, en maakt u op ten strijde. Ezechiël 25:12: Alzo zegt de Heere HEERE: Omdat Edom met enkel wraakgierigheid gehandeld heeft tegen het huis van Juda; en zij zich zeer schuldig gemaakt hebben, dat zij zich aan hen gewroken hebben: Ezechiël 35:2: Mensenkind! zet uw aangezicht tegen het gebergte Seïr, en profeteer tegen hetzelve, Amos 1:11: Alzo zegt de HEERE: Om drie overtredingen van Edom, en om vier zal Ik dat niet afwenden; omdat hij zijn broederen met het zwaard heeft vervolgd, en zijn barmhartigheden verdorven; en dat zijn toorn eeuwiglijk verscheurt, en hij zijn verbolgenheid altoos behoudt. Amos 1:12: Daarom zal Ik een vuur zenden in Theman, dat zal de paleizen van Bozra verteren."
+                        },
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "Idumeä.",
+                            "sv1888": "Idumea."
+                        },
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "Jer. 49:14.",
+                            "sv1888": "Jer. 49:14. Jeremia 49:14: Ik heb een gerucht gehoord van den HEERE, en er is een gezant geschikt onder de heidenen, om te zeggen: Vergadert u, en komt aan tegen haar, en maakt u op ten strijde."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "a",
+                            "book": "jeremia",
+                            "chapter": 49,
+                            "verse": 14,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "Zie, Ik heb u klein gemaakt onder de heidenen, u bent zeer veracht.",
+                    "html": "<span class=\"god-speaks\"><i>Zie, Ik heb u klein gemaakt onder de heidenen, u bent zeer veracht.</i></span>",
+                    "sv1888": "Ziet, Ik heb u klein gemaakt onder de heidenen, gij zijt zeer veracht.",
+                    "notes": [],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "De trotsheid van uw hart heeft u bedrogen; hij, die daar woont in de kloven van de steenrotsen, in zijn hoge woning; die in zijn hart zegt: Wie zou mij ter aarde neerstoten?",
+                    "html": "<sup class=\"note-marker\" data-note=\"6\">6</sup><span class=\"god-speaks\"><i>De trotsheid van uw hart heeft u bedrogen;<sup class=\"note-marker\" data-note=\"7\">7</sup> hij, die daar woont in de kloven van de steenrotsen,<sup class=\"note-marker\" data-note=\"8\">8</sup> in zijn hoge woning; die in zijn hart<sup class=\"note-marker\" data-note=\"9\">9</sup> zegt: <span class=\"direct-speech\"><i>Wie zou mij ter aarde neerstoten?</i></span></i></span>",
+                    "sv1888": "De trotsheid uws harten heeft u bedrogen; hij, die daar woont in de kloven der steenrotsen, in zijn hoge woning; die in zijn hart zegt: Wie zou mij ter aarde nederstoten?",
+                    "notes": [
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "6 De trotsheid van uw hart: Verg. Jer. 49:16.",
+                            "sv1888": "6 De trotsheid uws harten: Verg. Jer. 49:16. Jeremia 49:16: Uw schrikkelijkheid heeft u bedrogen, en de trotsheid uws harten, gij, die woont in de kloven der steenrotsen, die u houdt op de hoogte der heuvelen! Al zoudt gij uw nest zo hoog maken als de arend, zo zal Ik u van daar nederstoten, spreekt de HEERE."
+                        },
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "Dat is, u die, enz. zoals Jer. 49:16, of, hen die daar, enz.",
+                            "sv1888": "Dat is, gij die, enz. gelijk Jer. 49:16, of, hen die daar, enz. Jeremia 49:16: Uw schrikkelijkheid heeft u bedrogen, en de trotsheid uws harten, gij, die woont in de kloven der steenrotsen, die u houdt op de hoogte der heuvelen! Al zoudt gij uw nest zo hoog maken als de arend, zo zal Ik u van daar nederstoten, spreekt de HEERE."
+                        },
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "8 in zijn hoge woning: Of, die [te weten de voorzeide steenrotsen] zijn hoge woning zijn, of, zitplaats. Hebr. de hoogte van zijn woning.",
+                            "sv1888": "8 in zijn hoge woning: Of, zijnde [te weten de voorzeide steenrotsen] zijn hoge woning, of, zitplaats. Hebr. de hoogte zijner woning."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "Dat is, denkt, zich inbeeldt, zoals Ps. 10:6, enz.",
+                            "sv1888": "Dat is, denkt, zich inbeeldt, gelijk Ps. 10:6, enz. Psalmen 10:6: Hij zegt in zijn hart: Ik zal niet wankelen; want ik zal van geslacht tot geslacht in geen kwaad zijn."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Al verhief u zich gelijk de adelaar, en al stelde u uw nest tussen de sterren, zo zal Ik u van daar neerstoten, spreekt JAHWEH.",
+                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup><sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i> Al verhief u zich gelijk de adelaar, en al stelde u uw nest tussen de sterren, zo zal Ik u van daar neerstoten, spreekt JAHWEH.</i></span>",
+                    "sv1888": "Al verhieft gij u gelijk de arend, en al steldet gij uw nest tussen de sterren, zo zal Ik u van daar nederstoten, spreekt de HEERE.",
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "10 Al verhief u u gelijk de adelaar: Verg. Jer. 49:16; Amos 9:2, 9:3, 9:4.",
+                            "sv1888": "10 Al verhieft gij u gelijk de arend: Verg. Jer. 49:16; Amos 9:2, 9:3, 9:4. Jeremia 49:16: Uw schrikkelijkheid heeft u bedrogen, en de trotsheid uws harten, gij, die woont in de kloven der steenrotsen, die u houdt op de hoogte der heuvelen! Al zoudt gij uw nest zo hoog maken als de arend, zo zal Ik u van daar nederstoten, spreekt de HEERE. Amos 9:2: Al groeven zij tot in de hel, zo zal Mijn hand ze van daar halen, en al klommen zij in den hemel, zo zal Ik ze van daar doen nederdalen. Amos 9:3: En al verstaken zij zich op de hoogte van Karmel, zo zal Ik ze naspeuren en van daar halen; en al verborgen zij zich van voor Mijn ogen in den grond van de zee, zo zal Ik van daar een slang gebieden, die zal ze bijten. Amos 9:4: En al gingen zij in gevangenis voor het aangezicht hunner vijanden, zo zal Ik van daar het zwaard gebieden, dat het hen dode; en Ik zal Mijn oog tegen hen zetten ten kwade, en niet ten goede."
+                        },
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "Jer. 49:16.",
+                            "sv1888": "Jer. 49:16. Jeremia 49:16: Uw schrikkelijkheid heeft u bedrogen, en de trotsheid uws harten, gij, die woont in de kloven der steenrotsen, die u houdt op de hoogte der heuvelen! Al zoudt gij uw nest zo hoog maken als de arend, zo zal Ik u van daar nederstoten, spreekt de HEERE."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "b",
+                            "book": "jeremia",
+                            "chapter": 49,
+                            "verse": 16,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "Zo er dieven, zo er nachtrovers tot u gekomen waren (hoe bent u uitgeroeid!), zouden zij niet gestolen hebben zoveel hun genoeg was? Zo er wijnlezers tot u gekomen waren, zouden zij niet een nalezing hebben overgelaten?",
+                    "html": "<sup class=\"note-marker\" data-note=\"11\">11</sup><sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i> Zo er dieven, zo er nachtrovers tot u gekomen waren (hoe bent u uitgeroeid!), zouden zij niet gestolen hebben zoveel<sup class=\"note-marker\" data-note=\"12\">12</sup> hun genoeg was? Zo er wijnlezers tot u gekomen waren, zouden zij niet een nalezing hebben overgelaten?</i></span>",
+                    "sv1888": "Zo er dieven, zo er nachtrovers tot u gekomen waren (hoe zijt gij uitgeroeid!), zouden zij niet gestolen hebben zoveel hun genoeg ware? Zo er wijnlezers tot u gekomen waren, zouden zij niet een nalezing hebben overgelaten?",
+                    "notes": [
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "11 Zo er dieven: Verg. Jer. 49:9.",
+                            "sv1888": "11 Zo er dieven: Verg. Jer. 49:9. Jeremia 49:9: Zo er wijnlezers tot u gekomen waren, zouden zij niet een nalezing hebben overgelaten? Zo er dieven bij nacht gekomen waren, zouden zij niet verdorven hebben zoveel hun genoeg ware?"
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "12 zoveel hun genoeg was: Hebr. hun genoegzaamheid.",
+                            "sv1888": "12 zoveel hun genoeg ware: Hebr. hunne genoegzaamheid."
+                        },
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "Jer. 49:9.",
+                            "sv1888": "Jer. 49:9. Jeremia 49:9: Zo er wijnlezers tot u gekomen waren, zouden zij niet een nalezing hebben overgelaten? Zo er dieven bij nacht gekomen waren, zouden zij niet verdorven hebben zoveel hun genoeg ware?"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "c",
+                            "book": "jeremia",
+                            "chapter": 49,
+                            "verse": 9,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "Hoe zijn Ezau's goederen nagespeurd, zijn verborgen schatten opgezocht!",
+                    "html": "<span class=\"god-speaks\"><i>Hoe zijn<sup class=\"note-marker\" data-note=\"13\">13</sup> Ezau's goederen nagespeurd, zijn verborgen<sup class=\"note-marker\" data-note=\"14\">14</sup> schatten opgezocht!</i></span>",
+                    "sv1888": "Hoe zijn Ezau's goederen nagespeurd, zijn verborgen schatten opgezocht!",
+                    "notes": [
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "13 Ezau's goederen nagespeurd: Of, die van Ezau's, dat is, Ezau's nakomelingen, of Ezau's [plaatsen] doorgespeurd. Verg. Jer. 49:10.",
+                            "sv1888": "13 Ezau's goederen nagespeurd: Of, die van Ezau's, dat is, Ezau's nakomelingen, of Ezau's [plaatsen] doorgespeurd. Verg. Jer. 49:10. Jeremia 49:10: Maar Ik heb Ezau ontbloot, Ik heb zijn verborgene plaatsen ontdekt, dat hij zich niet zal kunnen versteken; zijn zaad is verstoord, ook zijn broeders, en zijn naburen, en hij is er niet meer."
+                        },
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "14 schatten opgezocht: Of, verborgen [plaatsen]. Het Hebr. woord wordt alleen hier zo gevonden en kan worden vergeleken met een ander, dat van dezelfde oorsprong komt; Ps. 17:14.",
+                            "sv1888": "14 schatten opgezocht: Of, verborgen [plaatsen]. Het Hebr. woord wordt alleenlijk hier alzo gevonden en kan worden vergeleken met een ander, dat van dezelfden oorsprong komt; Ps. 17:14. Psalmen 17:14: Met Uw hand van de lieden, o HEERE! van de lieden, die van de wereld zijn, welker deel in dit leven is, welker buik Gij vervult met Uw verborgen schat; de kinderen worden verzadigd, en zij laten hun overschot hun kinderkens achter."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "Al uw bondgenoten hebben u tot aan de grens uitgeleid; uw vredegenoten hebben u bedrogen, zij hebben u overweldigd; die uw brood eten, zullen een gezwel onder u zetten, er is geen verstand in hem.",
+                    "html": "<span class=\"god-speaks\"><i>Al uw<sup class=\"note-marker\" data-note=\"15\">15</sup> bondgenoten hebben u tot aan de<sup class=\"note-marker\" data-note=\"16\">16</sup> grens uitgeleid; uw vredegenoten hebben u bedrogen, zij hebben u<sup class=\"note-marker\" data-note=\"17\">17</sup> overweldigd;<sup class=\"note-marker\" data-note=\"18\">18</sup> die uw brood<sup class=\"note-marker\" data-note=\"19\">19</sup> eten,<sup class=\"note-marker\" data-note=\"20\">20</sup> zullen een gezwel onder u zetten,<sup class=\"note-marker\" data-note=\"21\">21</sup> er is geen verstand in hem.</i></span>",
+                    "sv1888": "Al uw bondgenoten hebben u tot aan de landpale uitgeleid; uw vredegenoten hebben u bedrogen, zij hebben u overmocht; die uw brood eten, zullen een gezwel onder u zetten, er is geen verstand in hem.",
+                    "notes": [
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "Hebr. mensen, of mannen van uw verbond; zo in het volgende: mensen van uw vrede; dat is, met wie u vrede had. Zie Ps. 41:10; Jes. 41:11, 41:12; Jer. 20:10, en Jer. 38:22 met de aantekening.",
+                            "sv1888": "Hebr. lieden, of mannen van uw verbond; alzo in het volgende: lieden van uwen vrede; dat is, met wie gij vrede hadt. Zie Ps. 41:10; Jes. 41:11, 41:12; Jer. 20:10, en Jer. 38:22 met de aantekening. Psalmen 41:10: Zelfs de man mijns vredes, op welken ik vertrouwde, die mijn brood at, heeft de verzenen tegen mij grotelijks verheven. Jesaja 41:11: Ziet, zij zullen beschaamd en te schande worden, allen, die tegen u ontstoken zijn; zij zullen worden als niet, en die lieden, die met u twisten, zullen vergaan. Jesaja 41:12: Gij zult hen zoeken, maar zult hen niet vinden; de lieden, die met u kijven, zullen worden als niet, en die lieden, die met u oorlogen, als een nietig ding. Jeremia 20:10: Want ik heb gehoord de naspraak van velen, van Magor-missabib, zeggende: Geef ons te kennen, en wij zullen het te kennen geven; al mijn vredegenoten nemen acht op mijn hinking; zij zeggen: Misschien zal hij overreed worden, dan zullen wij hem overmogen, en onze wraak van hem nemen. Jeremia 38:22: Ziedaar, al de vrouwen, die in het huis des konings van Juda zijn overgebleven, zullen uitgevoerd worden tot de vorsten des konings van Babel; en dezelve zullen zeggen: Uw vredegenoten hebben u aangehitst, en hebben u overmocht; uw voeten zijn in den modder gezonken; zij zijn achterwaarts gekeerd!"
+                        },
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "Zij bewezen uw gezanten grote eer, alsof zij het trouw met u meenden en uw zaken wilden behartigen, maar zij hebben u [zoals volgt] bedrogen; of, zij zijn met u opgetogen ten strijde, maar hebben u aan de grens verlaten. Anders: hebben u uitgedreven, dat is, helpen uitstoten, en zijn van vrienden vijanden geworden.",
+                            "sv1888": "Bewijzende uwen gezanten grote eer, alsof zij het getrouwelijk met u meenden en uwe zaken wilden behartigen, maar zij hebben u [gelijk volgt] bedrogen; of, zij zijn met u opgetogen ten strijde, maar hebben u aan de landpale verlaten. Anders: hebben u uitgedreven, dat is, hel;pen uitstoten, zijnde van vrienden vijanden geworden."
+                        },
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "Met hun bedriegelijke aanrading; verg. Jer. 38:22.",
+                            "sv1888": "Met hun bedriegelijke aanrading; verg. Jer. 38:22. Jeremia 38:22: Ziedaar, al de vrouwen, die in het huis des konings van Juda zijn overgebleven, zullen uitgevoerd worden tot de vorsten des konings van Babel; en dezelve zullen zeggen: Uw vredegenoten hebben u aangehitst, en hebben u overmocht; uw voeten zijn in den modder gezonken; zij zijn achterwaarts gekeerd!"
+                        },
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "18 die uw brood eten: Verg. Ps. 41:10. Hebr. [uit het voorgaande] [mensen, of mannen] van uw brood; dat is, uw gasten, uw gemeenzaamste vrienden.",
+                            "sv1888": "18 die uw brood eten: Verg. Ps. 41:10. Hebr. [uit het voorgaande] [lieden, of mannen] van uw brood; dat is, uwe gasten, uw gemeenzaamste vrienden. Psalmen 41:10: Zelfs de man mijns vredes, op welken ik vertrouwde, die mijn brood at, heeft de verzenen tegen mij grotelijks verheven."
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "Hier en in het volgende blijkt dat dit een profetie is van het toekomende, hoewel in het voorgaande gesproken is in de verleden tijd, naar de wijze van de profeten, omdat de zekerheid van de zaak.",
+                            "sv1888": "Hier en in het volgende blijkt dat dit ene profetie is van het toekomende, hoewel in het voorgaande gesproken is in den verleden tijd, naar der profeten wijze, vermits de zekerheid der zaak."
+                        },
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "20 een gezwel onder u zetten: Zoals schalken of vijanden in het geheim iets verbergen ter plaatse, waar iemand gewoon is te zitten, liggen, staan, gaan, of verkeren, om hem buiten zijn weten te kwetsen, verwonden en in het verdriet te brengen. Hierdoor kan men verstaan enig verraad, of bedriegelijke handelingen tot verwarring van hun staat. Anders zo: Zij hebben uw brood [tot] een gezwel onder u gezet; dat is, uw maaltijden, waarmee u hen ontvangen hebt, hebben zij tot uw verderf gekeerd.",
+                            "sv1888": "20 een gezwel onder u zetten: Gelijk schalken of vijanden heimelijk iets verbergen ter plaatse, waar iemand gewoon is te zitten, liggen, staan, gaan, of verkeren, om hem buiten zijn weten te kwetsen, verwonden en in het verdriet te brengen. Hierdoor kan men verstaan enig verraad, of bedriegelijke handelingen tot verwarring van hunnen staat. Anders aldus: Zij hebben uw brood [tot] een gezwel onder u gezet; dat is, uwe maaltijden, met welke gij hen ontvangen hebt, hebben zij tot uw verderf gekeerd."
+                        },
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "21 er is geen verstand in hem: Te weten, in Edom. Anders: waarvan [u] geen verstand [zult hebben]. En dus zult u daarvan niet kunnen genezen worden, of daartegen voorzien, hoe kloek u ook meent te wezen; uw verstand zal u te die tijde benomen zijn, zoals in het volgende vers gezegd wordt.",
+                            "sv1888": "21 er is geen verstand in hem: Te weten, in Edom. Anders: waarvan [gij] geen verstand [zult hebben]. En dienvolgens zult gij daarvan niet kunnen genezen worden, of daartegen voorzien, hoe kloek gij ook meent te wezen; uw verstand zal u te dien tijde benomen zijn, gelijk in het volgende vers gezegd wordt."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "Zal het niet op die dag zijn, spreekt JAHWEH, dat Ik de wijzen uit Edom, en het verstand uit Ezau's gebergte zal doen vergaan?",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"god-speaks\"><i> Zal het niet op die dag zijn, spreekt JAHWEH, dat Ik de wijzen uit<sup class=\"note-marker\" data-note=\"22\">22</sup> Edom, en het verstand uit Ezau's gebergte zal doen vergaan?</i></span>",
+                    "sv1888": "Zal het niet te dien dage zijn, spreekt de HEERE, dat Ik de wijzen uit Edom, en het verstand uit Ezau's gebergte zal doen vergaan?",
+                    "notes": [
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "22 wijzen uit Edom: Regenten of raadslieden. Verg. Jer. 49:7.",
+                            "sv1888": "22 wijzen uit Edom: Regenten of raadslieden. Verg. Jer. 49:7. Jeremia 49:7: Tegen Edom zegt de HEERE der heirscharen alzo: Is er dan geen wijsheid meer te Theman? Is de raad vergaan van de verstandigen? Is hunlieder wijsheid onnut geworden?"
+                        },
+                        {
+                            "marker": "d",
+                            "kind": "crossref",
+                            "text": "Jes. 29:14; Jer. 49:7.",
+                            "sv1888": "Jes. 29:14; Jer. 49:7. Jesaja 29:14: Daarom, ziet, Ik zal voorts wonderlijk handelen met dit volk, wonderlijk en wonderbaarlijk; want de wijsheid zijner wijzen zal vergaan, en het verstand zijner verstandigen zal zich verbergen. Jeremia 49:7: Tegen Edom zegt de HEERE der heirscharen alzo: Is er dan geen wijsheid meer te Theman? Is de raad vergaan van de verstandigen? Is hunlieder wijsheid onnut geworden?"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "d",
+                            "book": "jesaja",
+                            "chapter": 29,
+                            "verse": 14,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "d",
+                            "book": "jeremia",
+                            "chapter": 49,
+                            "verse": 7,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "Ook zullen uw helden, o Theman! versaagd zijn; opdat een ieder uit Ezau's gebergte door de moord wordt uitgeroeid.",
+                    "html": "<span class=\"god-speaks\"><i>Ook zullen uw<sup class=\"note-marker\" data-note=\"23\">23</sup><sup class=\"note-marker\" data-note=\"e\">e</sup> helden, o<sup class=\"note-marker\" data-note=\"24\">24</sup> Theman! versaagd zijn;<sup class=\"note-marker\" data-note=\"25\">25</sup> opdat een ieder uit Ezau's gebergte door de moord wordt uitgeroeid.</i></span>",
+                    "sv1888": "Ook zullen uw helden, o Theman! versaagd zijn; opdat een ieder uit Ezau's gebergte door den moord worde uitgeroeid.",
+                    "notes": [
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "Zoals bij u dan geen verstand noch raad, zo zal er ook geen moed zijn.",
+                            "sv1888": "Gelijk bij u alsdan geen verstand noch raad, alzo zal er ook geen moed zijn."
+                        },
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "Zie Jer. 40:7.",
+                            "sv1888": "Zie Jer. 40:7. Jeremia 40:7: Toen nu alle oversten der heiren, die in het veld waren, zij en hun mannen, hoorden, dat de koning van Babel Gedalia, den zoon van Ahikam, over het land gesteld had, en dat hij aan hem bevolen had de mannen, en de vrouwen, en de kinderkens, en van de armsten des lands, van degenen, die niet naar Babel gevankelijk waren weggevoerd;"
+                        },
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "25 opdat een ieder uit Ezau's gebergte: Want als de helden versagen, zo wordt alles verslagen en neergehouwen, zonder tegenstand.",
+                            "sv1888": "25 opdat een ieder uit Ezau's gebergte: Want als de helden versagen, zo wordt alles verslagen en nedergehouwen, zonder tegenstand."
+                        },
+                        {
+                            "marker": "e",
+                            "kind": "crossref",
+                            "text": "Amos 2:14; idem v. 16.",
+                            "sv1888": "Amos 2:14; idem v. 16. Amos 2:14: Zodat de snelle niet zal ontvlieden, en de sterke zijn kracht niet verkloeken, en een held zal zijn ziel niet bevrijden. Amos 2:16: En de kloekhartigste onder de helden zal te dien dage naakt heenvlieden, spreekt de HEERE."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "e",
+                            "book": "amos",
+                            "chapter": 2,
+                            "verse": 14,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "e",
+                            "book": "amos",
+                            "chapter": 2,
+                            "verse": 16,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "Om het geweld, begaan aan uw broer Jakob, zal schaamte u bedekken; en u zult uitgeroeid worden in eeuwigheid.",
+                    "html": "<span class=\"god-speaks\"><i>Om het geweld,<sup class=\"note-marker\" data-note=\"26\">26</sup> begaan aan uw broer Jakob, zal schaamte u<sup class=\"note-marker\" data-note=\"27\">27</sup> bedekken; en u zult uitgeroeid worden in eeuwigheid.</i></span>",
+                    "sv1888": "Om het geweld, begaan aan uw broeder Jakob, zal schaamte u bedekken; en gij zult uitgeroeid worden in eeuwigheid.",
+                    "notes": [
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "26 begaan aan uw broer Jakob: Hebr. om, of vanwege het geweld van uw broer Jakob; dat is, dat u aan hem, [dat is, zijn nakomelingen, uw bloedverwanten] gepleegd hebt. Verg. de manier van spreken met Jer. 2:2; Hab. 2:8, 2:17, en zie de aantekening daar, en verder Ps. 137:7; Ez. 25:12, en Ez. 35:5.",
+                            "sv1888": "26 begaan aan uw broeder Jakob: Hebr. om, of vanwege het geweld van uwen broeder Jakob; dat is, hetwelk gij aan hem, [dat is, zijnen nakomelingen, uwen bloedverwanten] gepleegd hebt. Verg. de manier van spreken met Jer. 2:2; Hab. 2:8, 2:17, en zie de aantekening aldaar, en wijders Ps. 137:7; Ezech. 25:12, en Ezech. 35:5. Jeremia 2:2: Ga en roep voor de oren van Jeruzalem, zeggende: Zo zegt de HEERE: Ik gedenk der weldadigheid uwer jeugd, der liefde uwer ondertrouw, toen gij Mij nawandeldet in de woestijn, in onbezaaid land. Habakuk 2:8: Omdat gij vele heidenen beroofd hebt, zo zullen alle overgeblevene volken u beroven; om het bloed der mensen, en het geweld aan het land, de stad, en alle inwoners derzelve. Habakuk 2:17: Want het geweld, dat tegen Libanon begaan is, zal u bedekken, en de verwoesting der beesten zal ze verschrikken, om des bloeds wil der mensen, en des gewelds in het land, de stad en aan alle inwoners derzelve. Psalmen 137:7: HEERE! gedenk aan de kinderen van Edom, aan den dag van Jeruzalem; die daar zeiden: Ontbloot ze, ontbloot ze, tot haar fondament toe! Ezechiël 25:12: Alzo zegt de Heere HEERE: Omdat Edom met enkel wraakgierigheid gehandeld heeft tegen het huis van Juda; en zij zich zeer schuldig gemaakt hebben, dat zij zich aan hen gewroken hebben: Ezechiël 35:5: Omdat gij een eeuwige vijandschap hebt, en hebt de kinderen Israëls doen wegvloeien door het geweld des zwaards, ten tijde huns verderfs, ten tijde der uiterste ongerechtigheid;"
+                        },
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "Verg. Job 8:22 met de aantekening.",
+                            "sv1888": "Verg. Job 8:22 met de aantekening. Job 8:22: Uw haters zullen met schaamte bekleed worden; en de tent der goddelozen zal niet meer zijn."
+                        },
+                        {
+                            "marker": "f",
+                            "kind": "crossref",
+                            "text": "Gen. 27:41; Ez. 35:5; Amos 1:11.",
+                            "sv1888": "Gen. 27:41; Ezech. 35:5; Amos 1:11. Genesis 27:41: En Ezau haatte Jakob om dien zegen, waarmede zijn vader hem gezegend had; en Ezau zeide in zijn hart: De dagen van den rouw mijns vaders naderen, en ik zal mijn broeder Jakob doden. Ezechiël 35:5: Omdat gij een eeuwige vijandschap hebt, en hebt de kinderen Israëls doen wegvloeien door het geweld des zwaards, ten tijde huns verderfs, ten tijde der uiterste ongerechtigheid; Amos 1:11: Alzo zegt de HEERE: Om drie overtredingen van Edom, en om vier zal Ik dat niet afwenden; omdat hij zijn broederen met het zwaard heeft vervolgd, en zijn barmhartigheden verdorven; en dat zijn toorn eeuwiglijk verscheurt, en hij zijn verbolgenheid altoos behoudt."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "f",
+                            "book": "genesis",
+                            "chapter": 27,
+                            "verse": 41,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "ezechiel",
+                            "chapter": 35,
+                            "verse": 5,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "f",
+                            "book": "amos",
+                            "chapter": 1,
+                            "verse": 11,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "Op de dag als u tegenover stond, op de dag als de buitenlanders zijn leger gevangen voerden, en de vreemden tot zijn poorten introkken, en over Jeruzalem het lot wierpen, was u ook als één van hen.",
+                    "html": "<span class=\"god-speaks\"><i>Op de dag als u tegenover<sup class=\"note-marker\" data-note=\"28\">28</sup> stond, op de dag als<sup class=\"note-marker\" data-note=\"29\">29</sup> de buitenlanders<sup class=\"note-marker\" data-note=\"30\">30</sup> zijn leger gevangen voerden, en de vreemden tot zijn poorten introkken, en over<sup class=\"note-marker\" data-note=\"31\">31</sup> Jeruzalem het lot wierpen, was u ook als één<sup class=\"note-marker\" data-note=\"32\">32</sup> van hen.</i></span>",
+                    "sv1888": "Ten dage als gij tegenover stondt, ten dage als de uitlanders zijn heir gevangen voerden, en de vreemden tot zijn poorten introkken, en over Jeruzalem het lot wierpen, waart gij ook als een van hen.",
+                    "notes": [
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "Om uw lust te scheppen in het aanschouwen van de ellende van uw broers.",
+                            "sv1888": "Om uwe lust te scheppen in het aanschouwen van de ellende uwer broeders."
+                        },
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "29 de buitenlanders: De Babyloniërs met hun soldaten; waaruit men afnemen kan dat Obadja dit geprofeteerd heeft rond of na de inneming van Jeruzalem en de wegvoering van het volk naar Babel, ten tijde als Jeremia te Jeruzalem, òf onder de overgebleven Joden in Juda òf in Egypte, en Ezechiël in Babel, onder de gevangen Joden profeteerden.",
+                            "sv1888": "29 de uitlanders: De Babyloniërs met hun krijgsvolk; waaruit men afnemen kan dat Obadja dit geprofeteerd heeft omtrent of na de inneming van Jeruzalem en de wegvoering van het volk naar Babel, ten tijde als Jeremia te Jeruzalem, òf onder de overgebleven Joden in Juda òf in Egypte, en Ezechiël in Babel, onder de gevangen Joden profeteerden."
+                        },
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "30 leger gevangen voerden: Of, vermogen, te weten van Jakob; verg. vers 13, 1:20.",
+                            "sv1888": "30 heir gevangen voerden: Of, vermogen, te weten van Jakob; verg. vers 13, 1:20. Obadja 1:13: Noch ter poorte Mijns volks ingegaan zijn, ten dage huns verderfs; noch gezien hebben, ook gij, op zijn kwaad, ten dage zijns verderfs; noch uw handen uitgestrekt hebben aan zijn heir, ten dage zijns verderfs; Obadja 1:20: En de gevankelijk weggevoerden van dit heir der kinderen Israëls, hetgeen der Kanaänieten was, tot Zarfath toe; en de gevankelijk weggevoerden van Jeruzalem, hetgeen in Sefarad is, zij zullen de steden van het zuiden erfelijk bezitten."
+                        },
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "31 Jeruzalem het lot wierpen: Dat is, de buit en de gevangenschap. Zie Joël 3:3.",
+                            "sv1888": "31 Jeruzalem het lot wierpen: Dat is, den buit en de gevangenschap. Zie Joël 3:3. Joël 3:3: En hebben het lot over Mijn volk geworpen en een knechtje gegeven om een hoer, en een meisje verkocht om wijn, dat zij mochten drinken."
+                        },
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "32 van hen: Als een Chaldeër, vreemde en vijand.",
+                            "sv1888": "32 van hen: Als een Chaldeër, vreemde en vijand."
+                        },
+                        {
+                            "marker": "g",
+                            "kind": "crossref",
+                            "text": "Ps. 137:7.",
+                            "sv1888": "Ps. 137:7. Psalmen 137:7: HEERE! gedenk aan de kinderen van Edom, aan den dag van Jeruzalem; die daar zeiden: Ontbloot ze, ontbloot ze, tot haar fondament toe!"
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "g",
+                            "book": "psalmen",
+                            "chapter": 137,
+                            "verse": 7,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "Toen zou u niet gezien hebben op de dag van uw broer, de dag van zijn vervreemding; noch u verblijd hebben over de kinderen van Juda, op de dag van hun ondergang; noch uw mond groot gemaakt hebben, op de dag van de benauwdheid;",
+                    "html": "<span class=\"god-speaks\"><i>Toen zou u niet<sup class=\"note-marker\" data-note=\"33\">33</sup> gezien hebben op de<sup class=\"note-marker\" data-note=\"34\">34</sup> dag van uw broer, de dag van zijn<sup class=\"note-marker\" data-note=\"35\">35</sup> vervreemding; noch u verblijd hebben over de kinderen van Juda, op de dag van hun ondergang; noch<sup class=\"note-marker\" data-note=\"36\">36</sup> uw mond groot gemaakt hebben, op de dag van de benauwdheid;</i></span>",
+                    "sv1888": "Toen zoudt gij niet gezien hebben op den dag uws broeders, den dag zijner vervreemding; noch u verblijd hebben over de kinderen van Juda, ten dage huns ondergangs; noch uw mond groot gemaakt hebben, ten dage der benauwdheid;",
+                    "notes": [
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "33 gezien hebben: Anders: Maar ziet niet, enz. en zo achtervolgens, te weten, met lust en vermaak. Zo vers 13, zie ook Ps. 22:18. Alsof God zei: Verlustig u dus niet over de ellende van uw broers, wacht wat; de uwe, die veel zwaarder zal vallen, is voor de deur, zoals volgt in vers 15; het is een verwijtende aanspraak en voorwerping van hun bedreven boosheid, die God zwaar wilde straffen, maar zijn volk daarna genade bewijzen.",
+                            "sv1888": "33 gezien hebben: Anders: Maar ziet niet, enz. en zo achtervolgens, te weten, met lust en vermaak. Alzo vers 13, zie ook Ps. 22:18. Alsof God zeide: Verlustig u dus niet over de ellende uwer broeders, wacht wat; de uwe, die veel zwaarder zal vallen, is voor de deur, gelijk volgt in vers 15; het is een verwijtende aanspraak en voorwerping van hun bedreven boosheid, die God zwaarlijk wilde straffen, maar zijn volk daarna genade bewijzen. Obadja 1:13: Noch ter poorte Mijns volks ingegaan zijn, ten dage huns verderfs; noch gezien hebben, ook gij, op zijn kwaad, ten dage zijns verderfs; noch uw handen uitgestrekt hebben aan zijn heir, ten dage zijns verderfs; Psalmen 22:18: Al mijn beenderen zou ik kunnen tellen; zij schouwen het aan, zij zien op mij. Obadja 1:15: Want de dag des HEEREN is nabij, over al de heidenen; gelijk als gij gedaan hebt, zal u gedaan worden; uw vergelding zal op uw hoofd wederkeren."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "34 dag van uw broer: De tijd van zijn bezoeking, of straf, zoals in het volgende verklaard wordt. Verg. Ps. 37:13.",
+                            "sv1888": "34 dag uws broeders: De tijd zijner bezoeking, of straf, gelijk in het volgende verklaard wordt. Verg. Ps. 37:13. Psalmen 37:13: De HEERE belacht hem, want Hij ziet, dat zijn dag komt."
+                        },
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "Waarin hij in de hand van de vreemden is overgeleverd en uit zijn land in een vreemd land vervoerd, zodat God zelf zich als vreemd tegen hem hield.",
+                            "sv1888": "Waarin hij in de hand der vreemden is overgeleverd en uit zijn land in een vreemd land vervoerd, zodat God zelf zich als vreemd tegen hem hield."
+                        },
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "36 uw mond groot gemaakt hebben: Dat is, u zou de mond zo wijd niet opengesperd en zo niet getrotst hebben met spijt en spot. Verg. Ez. 35:12, 35:13; Ps. 22:14, en Ps. 22:26 met de aantekening daar.",
+                            "sv1888": "36 uw mond groot gemaakt hebben: Dat is, gij zoudt den mond zo wijd niet opengesperd en zo niet getrotst hebben met spijt en spot. Verg. Ezech. 35:12, 35:13; Ps. 22:14, en Ps. 22:26 met de aantekening aldaar. Ezechiël 35:12: En gij zult weten, dat Ik, de HEERE, al uw lasteringen gehoord heb, die gij tegen de bergen Israëls gesproken hebt, zeggende: Zij zijn verwoest, zij zijn ons ter spijze gegeven. Ezechiël 35:13: Alzo hebt gij u met uw mond tegen Mij groot gemaakt, en uw woorden tegen Mij vermenigvuldigd; Ik heb het gehoord. Psalmen 22:14: Zij hebben hun mond tegen mij opgesperd, als een verscheurende en brullende leeuw. Psalmen 22:26: Van U zal mijn lof zijn in een grote gemeente; ik zal mijn geloften betalen in tegenwoordigheid dergenen, die Hem vrezen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "Noch ter poorte van Mijn volk ingegaan zijn, op de dag van hun verderf; noch gezien hebben, ook u, op zijn kwaad, op de dag van zijn verderf; noch uw handen uitgestrekt hebben aan zijn leger, op de dag van zijn verderf;",
+                    "html": "<span class=\"god-speaks\"><i>Noch ter poorte van Mijn volk ingegaan zijn, op de dag van hun verderf; noch gezien hebben, ook<sup class=\"note-marker\" data-note=\"37\">37</sup> u, op zijn<sup class=\"note-marker\" data-note=\"38\">38</sup> kwaad, op de dag van zijn verderf; noch uw handen uitgestrekt hebben<sup class=\"note-marker\" data-note=\"39\">39</sup> aan zijn leger, op de dag van zijn verderf;</i></span>",
+                    "sv1888": "Noch ter poorte Mijns volks ingegaan zijn, ten dage huns verderfs; noch gezien hebben, ook gij, op zijn kwaad, ten dage zijns verderfs; noch uw handen uitgestrekt hebben aan zijn heir, ten dage zijns verderfs;",
+                    "notes": [
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "Wie het, als bloedverwant, niet past te doen wat de vreemden en vijanden doen.",
+                            "sv1888": "Wien het, als bloedverwant, niet betaamt te doen wat de vreemden en vijanden doen."
+                        },
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "Dat is, ellende, kwaad van de straf. Zie Gen. 19:10.",
+                            "sv1888": "Dat is, ellende, kwaad der straf. Zie Gen. 19:10. Genesis 19:10: Doch die mannen staken hun hand uit, en deden Lot tot zich inkomen in het huis, en sloten de deur toe."
+                        },
+                        {
+                            "marker": "39",
+                            "kind": "explanatory",
+                            "text": "39 aan zijn leger: Jakobs leger, of vermogen, zoals vers 11. Zij hebben ongetwijfeld beide gedaan, en hun handen geslagen aan hun personen, zoals volgt, en aan hun goederen; verg. Gen. 37:22 met de aantekening daar.",
+                            "sv1888": "39 aan zijn heir: Jakobs heir, of vermogen, gelijk vers 11. Zij hebben ongetwijfeld beide gedaan, slaande hunne handen aan hunne personen, gelijk volgt, en aan hunne goederen; verg. Gen. 37:22 met de aantekening aldaar. Obadja 1:11: Ten dage als gij tegenover stondt, ten dage als de uitlanders zijn heir gevangen voerden, en de vreemden tot zijn poorten introkken, en over Jeruzalem het lot wierpen, waart gij ook als een van hen. Genesis 37:22: Ook zeide Ruben tot hen: Vergiet geen bloed; werpt hem in dezen kuil die in de woestijn is, en legt de hand niet aan hem; opdat hij hem uit hun hand verloste, om hem tot zijn vader weder te brengen."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 14,
+                    "text": "Noch gestaan hebben op de wegscheiding, om zijn ontkomenen uit te roeien; noch zijn overgeblevenen overgeleverd hebben, op de dag van de benauwdheid.",
+                    "html": "<span class=\"god-speaks\"><i>Noch gestaan hebben op de<sup class=\"note-marker\" data-note=\"40\">40</sup> wegscheiding, om zijn<sup class=\"note-marker\" data-note=\"41\">41</sup> ontkomenen uit te roeien; noch zijn<sup class=\"note-marker\" data-note=\"42\">42</sup> overgeblevenen<sup class=\"note-marker\" data-note=\"43\">43</sup> overgeleverd hebben, op de dag van de benauwdheid.</i></span>",
+                    "sv1888": "Noch gestaan hebben op de wegscheiding, om zijn ontkomenen uit te roeien; noch zijn overgeblevenen overgeleverd hebben, ten dage der benauwdheid.",
+                    "notes": [
+                        {
+                            "marker": "40",
+                            "kind": "explanatory",
+                            "text": "Anders: verscheuring, doorbreking, te weten, van de stad, om te beletten dat er niemand ontkwam.",
+                            "sv1888": "Anders: verscheuring, doorbreking, te weten, der stad, om te beletten dat er niemand ontkwam."
+                        },
+                        {
+                            "marker": "41",
+                            "kind": "explanatory",
+                            "text": "41 ontkomenen uit te roeien: Om de Joden, die door de een of andere weg voor de vijand zochten te vluchten, of al ontkomen waren, de weg te onderscheppen, of de pas te stoppen en hen te vermoorden.",
+                            "sv1888": "41 ontkomenen uit te roeien: Om den Joden, die door den een of anderen weg voor den vijand zochten te vluchten, of al ontkomen waren, den weg te onderscheppen, of den pas te stoppen en hen te vermoorden."
+                        },
+                        {
+                            "marker": "42",
+                            "kind": "explanatory",
+                            "text": "Die de vijand mag hebben overgezien, of overgelaten, en aan wie u het leven niet gunt.",
+                            "sv1888": "Die de vijand mag hebben overgezien, of overgelaten, en dien gij het leven niet gunt."
+                        },
+                        {
+                            "marker": "43",
+                            "kind": "explanatory",
+                            "text": "43 overgeleverd hebben: In de hand van de vijand.",
+                            "sv1888": "43 overgeleverd hebben: In de hand van den vijand."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "Want de dag van JAHWEH is nabij, over al de heidenen; zoals u gedaan hebt, zal u gedaan worden; uw vergelding zal op uw hoofd terugkeren.",
+                    "html": "<span class=\"god-speaks\"><i>Want de<sup class=\"note-marker\" data-note=\"44\">44</sup> dag van JAHWEH <span class=\"ov-added\">is</span> nabij, over al de heidenen; zoals u gedaan hebt, zal u gedaan worden; uw<sup class=\"note-marker\" data-note=\"45\">45</sup> vergelding zal op uw hoofd terugkeren.</i></span>",
+                    "sv1888": "Want de dag des HEEREN is nabij, over al de heidenen; gelijk als gij gedaan hebt, zal u gedaan worden; uw vergelding zal op uw hoofd wederkeren.",
+                    "notes": [
+                        {
+                            "marker": "44",
+                            "kind": "explanatory",
+                            "text": "44 dag van JAHWEH is nabij: Dat is, de bestemder tijd van hun straf. Zie Joël 1:15; Ps. 37:13 met de aantekening daar.",
+                            "sv1888": "44 dag des HEEREN is nabij: Dat is, de bestemder tijd hunner straf. Zie Joël 1:15; Ps. 37:13 met de aantekening aldaar. Joël 1:15: Ach, die dag! want de dag des HEEREN is nabij, en zal als een verwoesting komen van den Almachtige. Psalmen 37:13: De HEERE belacht hem, want Hij ziet, dat zijn dag komt."
+                        },
+                        {
+                            "marker": "45",
+                            "kind": "explanatory",
+                            "text": "Zie van het Hebr. woord 2 Kron. 20:11; Ps. 13:6; zo Richt. 9:16, enz.",
+                            "sv1888": "Zie van het Hebr. woord 2 Kron. 20:11; Ps. 13:6; alzo Richt. 9:16, enz. 2 Kronieken 20:11: Zie dan, zij vergelden het ons, komende om ons uit Uw erve, die Gij ons te erven gegeven hebt, te verdrijven. Psalmen 13:6: Maar ik vertrouw op Uw goedertierenheid; mijn hart zal zich verheugen in Uw heil; Richteren 9:16: Alzo nu, indien gij het in waarheid en oprechtheid gedaan hebt, dat gij Abimelech koning gemaakt hebt, en indien gij welgedaan hebt bij Jerubbaäl en bij zijn huis, en indien gij hem naar de verdienste zijner handen gedaan hebt."
+                        },
+                        {
+                            "marker": "h",
+                            "kind": "crossref",
+                            "text": "Ez. 35:15.",
+                            "sv1888": "Ezech. 35:15. Ezechiël 35:15: Gelijk gij u verblijd hebt over de erfenis van het huis Israëls, omdat zij verwoest is, alzo zal Ik aan u doen; het gebergte van Seïr, en gans Edom, zal geheel een verwoesting worden; en zij zullen weten, dat Ik de HEERE ben."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "h",
+                            "book": "ezechiel",
+                            "chapter": 35,
+                            "verse": 15,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "Want zoals u gedronken hebt op de berg van Mijn heiligheid, zo zullen al de heidenen steeds drinken; ja, zij zullen drinken en opslokken, en zullen zijn alsof zij er niet geweest waren.",
+                    "html": "<span class=\"god-speaks\"><i>Want zoals<sup class=\"note-marker\" data-note=\"46\">46</sup> u<sup class=\"note-marker\" data-note=\"47\">47</sup> gedronken hebt op de<sup class=\"note-marker\" data-note=\"48\">48</sup> berg van Mijn heiligheid, zo zullen al de heidenen<sup class=\"note-marker\" data-note=\"49\">49</sup> steeds drinken; ja, zij zullen drinken en<sup class=\"note-marker\" data-note=\"50\">50</sup> opslokken, en zullen zijn<sup class=\"note-marker\" data-note=\"51\">51</sup> alsof zij er niet geweest waren.</i></span>",
+                    "sv1888": "Want gelijk gijlieden gedronken hebt op den berg Mijner heiligheid, zo zullen al de heidenen geduriglijk drinken; ja, zij zullen drinken en inzwelgen, en zullen zijn als of zij er niet geweest waren.",
+                    "notes": [
+                        {
+                            "marker": "46",
+                            "kind": "explanatory",
+                            "text": "U Joden, die mijn volk en kerk bent.",
+                            "sv1888": "Gij Joden, zijnde mijn volk en kerk."
+                        },
+                        {
+                            "marker": "47",
+                            "kind": "explanatory",
+                            "text": "47 gedronken hebt: Uit de beker van mijn toorn zal op hen rusten en blijven liggen.",
+                            "sv1888": "47 gedronken hebt: Uit den beker mijns toorn zal op hen rusten en blijven liggen."
+                        },
+                        {
+                            "marker": "48",
+                            "kind": "explanatory",
+                            "text": "48 berg van mijn heiligheid: Zion (Sion), dat Gods kerk afbeeldt. Zie Ps. 2:6.",
+                            "sv1888": "48 berg Mijner heiligheid: Zion (Sion), afbeeldende Gods kerk. Zie Ps. 2:6. Psalmen 2:6: Ik toch heb Mijn Koning gezalfd over Sion, den berg Mijner heiligheid."
+                        },
+                        {
+                            "marker": "49",
+                            "kind": "explanatory",
+                            "text": "49 gedurig drinken: Zonder ophouden, mijn toorn zal op hen rusten en blijven liggen.",
+                            "sv1888": "49 geduriglijk drinken: Zonder ophouden, mijn toorn zal op hen rusten en blijven liggen."
+                        },
+                        {
+                            "marker": "50",
+                            "kind": "explanatory",
+                            "text": "Het hele grondsop. Zie Ps. 75:9.",
+                            "sv1888": "Het ganse grondsop. Zie Ps. 75:9. Psalmen 75:9: Want in des HEEREN hand is een beker, en de wijn is beroerd, vol van mengeling, en Hij schenkt daaruit; doch alle goddelozen der aarde zullen zijn droesemen uitzuigende drinken."
+                        },
+                        {
+                            "marker": "51",
+                            "kind": "explanatory",
+                            "text": "51 alsof zij er niet geweest waren: Zij zullen zo drinken, dat zij door mijn toorn en plagen geheel vernield worden. Maar bij mijn kerk zal Ik doen als volgt. Sommigen verstaan dit vers als zo: Zoals u [Edomieten] van vreugde gedronken hebt over mijn heilige berg, als die verwoest werd, zo zullen de heidenen weer over u drinken, ja u inzwelgen en verslinden, dat het zal zijn alsof er nooit een Edomiet geweest was.",
+                            "sv1888": "51 als of zij er niet geweest waren: Zij zullen zo drinken, dat zij door mijnen toorn en plagen gans vernield worden. Maar bij mijne kerk zal Ik doen als volgt. Sommigen verstaan dit vers als alzo: Gelijk gij [Edomieten] van vreugde gedronken hebt over mijn heilige berg, als die verwoest werd, alzo zullen de heidenen weder over u drinken, ja u inzwelgen en verslinden, dat het zal zijn alsof er nooit een Edomiet geweest ware."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 17,
+                    "text": "Maar op de berg van Sion zal ontkoming zijn, en hij zal een heiligheid zijn; en die van het huis van Jakob zullen hun erfgoederen erfelijk bezitten.",
+                    "html": "<span class=\"god-speaks\"><i>Maar op de berg van Sion zal<sup class=\"note-marker\" data-note=\"52\">52</sup> ontkoming zijn, en<sup class=\"note-marker\" data-note=\"53\">53</sup> hij zal een heiligheid zijn; en<sup class=\"note-marker\" data-note=\"54\">54</sup> die van het huis van Jakob zullen<sup class=\"note-marker\" data-note=\"55\">55</sup> hun erfgoederen erfelijk bezitten.</i></span>",
+                    "sv1888": "Maar op den berg Sions zal ontkoming zijn, en hij zal een heiligheid zijn; en die van het huis Jakobs zullen hun erfgoederen erfelijk bezitten.",
+                    "notes": [
+                        {
+                            "marker": "52",
+                            "kind": "explanatory",
+                            "text": "52 ontkoming zijn: De verstoring van mijn volk zal niet algemeen zijn, maar Ik zal mijn uitverkoren overblijfsel behouden, en mijn kerk daaruit herstellen en heiligen, enz. onder de Messias.",
+                            "sv1888": "52 ontkoming zijn: De verstoring van mijn volk zal niet algemeen zij, maar Ik zal mijn uitverkoren overblijfsel behouden, en mijn kerk daaruit herstellen en heiligen, enz. onder de Messias."
+                        },
+                        {
+                            "marker": "53",
+                            "kind": "explanatory",
+                            "text": "53 hij zal een heiligheid zijn: De berg, dat is, die daarop wonen, Ps. 15:1. Te weten, de kerk zal zeer heilig zijn. Zie Ez. 43:12; Joël 3:17 met de aantekening daar.",
+                            "sv1888": "53 hij zal een heiligheid zijn: De berg, dat is, die daarop wonen, Ps. 15:1. Te weten, de kerk zal zeer heilig zijn. Zie Ezech. 43:12; Joël 3:17 met de aantekening aldaar. Psalmen 15:1: Een psalm van David. HEERE, wie zal verkeren in Uw tent? Wie zal wonen op den berg Uwer heiligheid? Ezechiël 43:12: Dit is de wet van het huis: op de hoogte des bergs zal zijn ganse grens, rondom henen, een heiligheid der heiligheden zijn; ziet, dit is de wet van het huis. Joël 3:17: En gijlieden zult weten, dat Ik de HEERE, uw God ben, wonende op Sion, den berg Mijner heiligheid; en Jeruzalem zal een heiligheid zijn, en vreemden zullen niet meer door haar doorgaan."
+                        },
+                        {
+                            "marker": "54",
+                            "kind": "explanatory",
+                            "text": "54 die van het huis van Jakob: Hebr. het huis van Jakob zullen, enz.",
+                            "sv1888": "54 die van het huis Jakobs: Hebr. het huis van Jakob zullen, enz."
+                        },
+                        {
+                            "marker": "55",
+                            "kind": "explanatory",
+                            "text": "55 hun erfgoederen erfelijk bezitten: Te weten, hun eigene, die hun van God in de Messias beloofd zijn, de zegen van het verbond, waartoe mee behoort de bezitting van hun vijanden, van de voorzeide volken. Zie Amos 9:12 met de aantekening daar.",
+                            "sv1888": "55 hun erfgoederen erfelijk bezitten: Te weten, hunne eigene, die hun van God in den Messias beloofd zijn, den zegen van het verbond, waartoe mede behoort de bezitting hunner vijanden, der voorzeide volken. Zie Amos 9:12 met de aantekening aldaar. Amos 9:12: Opdat zij erfelijk bezitten het overblijfsel van Edom, en al de heidenen, die naar Mijn Naam genoemd worden, spreekt de HEERE, Die dit doet."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 18,
+                    "text": "En Jakobs huis zal een vuur zijn, en Jozefs huis een vlam, en Ezau's huis tot een stoppel; en zij zullen tegen hen ontbranden, en zullen ze verteren, zodat Ezau's huis geen overgeblevene zal hebben; want JAHWEH heeft het gesproken.",
+                    "html": "<span class=\"god-speaks\"><i>En<sup class=\"note-marker\" data-note=\"56\">56</sup> Jakobs huis zal een vuur zijn, en Jozefs huis een vlam, en Ezau's huis tot een stoppel; en<sup class=\"note-marker\" data-note=\"57\">57</sup> zij zullen tegen<sup class=\"note-marker\" data-note=\"58\">58</sup> hen ontbranden, en zullen ze verteren, zodat Ezau's huis geen overgeblevene zal hebben; want JAHWEH heeft het gesproken.</i></span>",
+                    "sv1888": "En Jakobs huis zal een vuur zijn, en Jozefs huis een vlam, en Ezau's huis tot een stoppel; en zij zullen tegen hen ontbranden, en zullen ze verteren, zodat Ezau's huis geen overgeblevene zal hebben; want de HEERE heeft het gesproken.",
+                    "notes": [
+                        {
+                            "marker": "56",
+                            "kind": "explanatory",
+                            "text": "56 Jakobs huis zal een vuur zijn: De kerk zal, door de kracht van haar Hoofd Jezus Christus, al haar vijanden, door de Edomieten afgebeeld, verteren. Verg. de manier van spreken met Richt. 9:15, 9:20; Jes. 29:6.",
+                            "sv1888": "56 Jakobs huis zal een vuur zijn: De kerk zal, door de kracht van haar Hoofd Jezus Christus, al hare vijanden, door de Edomieten afgebeeld, verteren. Verg. de manier van spreken met Richt. 9:15, 9:20; Jes. 29:6. Richteren 9:15: En de doornenbos zeide tot de bomen: Indien gij mij in waarheid tot een koning over u zalft, zo komt, vertrouwt u onder mijn schaduw; maar indien niet, zo ga vuur uit den doornenbos, en vertere de cederen van den Libanon. Richteren 9:20: Maar indien niet, zo ga vuur uit van Abimelech, en vertere de burgers van Sichem, en het huis van Millo; en vuur ga uit van de burgers van Sichem, en van het huis van Millo, en vertere Abimelech! Jesaja 29:6: Gij zult van den HEERE der heirscharen bezocht worden met donder, en met aardbeving, en groot geluid, met wervelwind, en onweder, en de vlam eens verterenden vuurs."
+                        },
+                        {
+                            "marker": "57",
+                            "kind": "explanatory",
+                            "text": "57 zij zullen: Die van het huis van Jakob en Jozef.",
+                            "sv1888": "57 zij zullen: Die van het huis van Jakob en Jozef."
+                        },
+                        {
+                            "marker": "58",
+                            "kind": "explanatory",
+                            "text": "58 hen ontbranden: De Edomieten. Verg. Ps. 7:14, en Ps. 10:2.",
+                            "sv1888": "58 hen ontbranden: De Edomieten. Verg. Ps. 7:14, en Ps. 10:2. Psalmen 7:14: En heeft dodelijke wapenen voor hem gereed gemaakt; Hij zal Zijn pijlen tegen de hittige vervolgers te werk stellen. Psalmen 10:2: De goddeloze vervolgt hittiglijk in hoogmoed den ellendige; laat hen gegrepen worden in de aanslagen, die zij bedacht hebben."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 19,
+                    "text": "En die van het zuiden zullen Ezau's gebergte, en die van de laagte zullen de Filistijnen erfelijk bezitten; ja, zij zullen het veld van Efraïm en het veld van Samaria erfelijk bezitten; en Benjamin Gilead.",
+                    "html": "En<sup class=\"note-marker\" data-note=\"59\">59</sup> die van het zuiden zullen Ezau's gebergte, en die van de laagte zullen de Filistijnen erfelijk bezitten; ja, zij zullen het<sup class=\"note-marker\" data-note=\"60\">60</sup> veld van Efraïm en het veld van Samaria erfelijk bezitten; en Benjamin<sup class=\"note-marker\" data-note=\"61\">61</sup> Gilead.",
+                    "sv1888": "En die van het zuiden zullen Ezau's gebergte, en die van de laagte zullen de Filistijnen erfelijk bezitten; ja, zij zullen het veld van Efraïm en het veld van Samaria erfelijk bezitten; en Benjamin Gilead.",
+                    "notes": [
+                        {
+                            "marker": "59",
+                            "kind": "explanatory",
+                            "text": "59 die van het zuiden: Hebr. het zuiden zullen, enz. Juda strekte zich in het zuiden van Kanaän tot aan het gebergte van Ezau. De Joden, die in de laagte woonden, grensden aan het land van de Filistijnen, gelegen naar het westen langs de Middellandse zee. Anders zo: en zij zullen erfelijk bezitten het zuiden [namelijk] het gebergte van Ezau, en de laagte [namelijk] de Filistijnen, enz. Verg. Deut. 1:7; Joz. 10:40; Richt. 1:9; 2 Kron. 28:18. Het is een profetie [naar de stijl en staat van het Oude Testament] van de uitbreiding van het Evangelie van Christus onder de vijandelijke heidenen. Verg. Amos 9:12; Zef. 2:7, 2:9, enz. met de aantekening daar.",
+                            "sv1888": "59 die van het zuiden: Hebr. het zuiden zullen, enz. Juda strekte zich in het zuiden van Kanaän tot aan het gebergte van Ezau. De Joden, die in de laagte woonden, grensden aan het land der Filistijnen, gelegen westwaarts langs de Middellandse zee. Anders aldus: en zij zullen erfelijk bezitten het zuiden [namelijk] het gebergte van Ezau, en de laagte [namelijk] de Filistijnen, enz. Verg. Deut. 1:7; Joz. 10:40; Richt. 1:9; 2 Kron. 28:18. Het is ene profetie [naar de stijl en staat van het Oude Testament] van de uitbreiding van het Evangelie van Christus onder de vijandelijke heidenen. Verg. Amos 9:12; Zef. 2:7, 2:9, enz. met de aantekening aldaar. Deuteronomium 1:7: Keert u, en vertrekt, en gaat in het gebergte der Amorieten, en tot al hun geburen, in het vlakke veld, op het gebergte, en in de laagte, en in het zuiden, en aan de havens der zee; het land der Kanaänieten, en den Libanon, tot aan die grote rivier, de rivier Frath. Jozua 10:40: Alzo sloeg Jozua het ganse land, het gebergte, en het zuiden, en de laagte, en de aflopingen der wateren, en al hun koningen; hij liet geen overigen overblijven; ja, hij verbande alles, wat adem had, gelijk als de HEERE, de God Israëls, geboden had. Richteren 1:9: En daarna waren de kinderen van Juda afgetogen, om te krijgen tegen de Kanaänieten, wonende in het gebergte, en in het zuiden, en in de laagte. 2 Kronieken 28:18: Daartoe waren de Filistijnen in de steden der laagte en het zuiden van Juda ingevallen, en hadden ingenomen Beth-semes, en Ajalon, en Gederoth, en Socho en haar onderhorige plaatsen, en Timna en haar onderhorige plaatsen, en Gimzo en haar onderhorige plaatsen; en zij woonden aldaar. Amos 9:12: Opdat zij erfelijk bezitten het overblijfsel van Edom, en al de heidenen, die naar Mijn Naam genoemd worden, spreekt de HEERE, Die dit doet. Zefanja 2:7: En de landstreek zal wezen voor het overblijfsel van het huis van Juda, dat zij daarin weiden; des avonds zullen zij in de huizen van Askelon legeren, als de HEERE, hunlieder God, hen zal bezocht, en hun gevangenis zal gewend hebben. Zefanja 2:9: Daarom, zo waarachtig als Ik leef, spreekt de HEERE der heirscharen, de God Israëls: Moab zal zekerlijk zijn als Sodom, en de kinderen Ammons als Gomorra, een netelheide, en een zoutgroeve, en een verwoesting tot in eeuwigheid! De overigen Mijns volks zullen ze beroven, en het overige Mijns volks zal ze erfelijk bezitten."
+                        },
+                        {
+                            "marker": "60",
+                            "kind": "explanatory",
+                            "text": "60 veld van Efraïm: Dat is, land, zoals Hos. 12:13. Dat is, de voornaamste van de tien stammen, die Efraïm was, een verleider van de rest en Samaria de hoofdstad daarvan.",
+                            "sv1888": "60 veld van Efraïm: Dat is, land, gelijk Hos. 12:13. Dat is, de voornaamste der tien stammen, welke Efraïm was, een verleider van de rest en Samaria de hoofdstad daarvan. Hosea 12:13: Jakob vlood toch naar het veld van Syrië, en Israël diende om een vrouw, en hoedde om een vrouw."
+                        },
+                        {
+                            "marker": "61",
+                            "kind": "explanatory",
+                            "text": "Versta, zal Gilead bezitten, gelegen over de Jordaan, dat toebehoorde aan Ruben, de halve stam van Manasse en Gad.",
+                            "sv1888": "Versta, zal Gilead bezitten, gelegen over de Jordaan, toebehorende Ruben, den halven stam van Manasse en Gad."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 20,
+                    "text": "En de als gevangene weggevoerden van dit leger van de Israëlieten, wat van de Kanaänieten was, tot Zarfath toe; en de als gevangene weggevoerden van Jeruzalem, wat in Sefarad is, zij zullen de steden van het zuiden erfelijk bezitten.",
+                    "html": "En de<sup class=\"note-marker\" data-note=\"62\">62</sup> als gevangene weggevoerden<sup class=\"note-marker\" data-note=\"63\">63</sup> van dit leger van de Israëlieten, wat<sup class=\"note-marker\" data-note=\"64\">64</sup> van de<sup class=\"note-marker\" data-note=\"65\">65</sup> Kanaänieten was, tot<sup class=\"note-marker\" data-note=\"66\">66</sup> Zarfath toe; en de als gevangene weggevoerden van Jeruzalem,<sup class=\"note-marker\" data-note=\"67\">67</sup> wat in<sup class=\"note-marker\" data-note=\"68\">68</sup> Sefarad <span class=\"ov-added\">is</span>, zij zullen de steden van het zuiden erfelijk bezitten.",
+                    "sv1888": "En de gevankelijk weggevoerden van dit heir der kinderen Israëls, hetgeen der Kanaänieten was, tot Zarfath toe; en de gevankelijk weggevoerden van Jeruzalem, hetgeen in Sefarad is, zij zullen de steden van het zuiden erfelijk bezitten.",
+                    "notes": [
+                        {
+                            "marker": "62",
+                            "kind": "explanatory",
+                            "text": "62 als gevangene weggevoerden: Hebr. gevankelijke wegvoering, vervoering, ballingschap, zoals dikwijls. Zo in het volgende; dat is, deze weggevoerde leger.",
+                            "sv1888": "62 gevankelijk weggevoerden: Hebr. gevankelijke wegvoering, vervoering, ballingschap, gelijk dikwijls. Alzo in het volgende; dat is, dit weggevoerde heir."
+                        },
+                        {
+                            "marker": "63",
+                            "kind": "explanatory",
+                            "text": "63 leger van de kinderen van Israël: Zoals boven vers 11, 1:13.",
+                            "sv1888": "63 heir der kinderen Israëls: Gelijk boven vers 11, 1:13. Obadja 1:11: Ten dage als gij tegenover stondt, ten dage als de uitlanders zijn heir gevangen voerden, en de vreemden tot zijn poorten introkken, en over Jeruzalem het lot wierpen, waart gij ook als een van hen. Obadja 1:13: Noch ter poorte Mijns volks ingegaan zijn, ten dage huns verderfs; noch gezien hebben, ook gij, op zijn kwaad, ten dage zijns verderfs; noch uw handen uitgestrekt hebben aan zijn heir, ten dage zijns verderfs;"
+                        },
+                        {
+                            "marker": "64",
+                            "kind": "explanatory",
+                            "text": "Versta, zullen erfelijk bezitten wat, enz.",
+                            "sv1888": "Versta, zullen erfelijk bezitten hetgeen, enz."
+                        },
+                        {
+                            "marker": "65",
+                            "kind": "explanatory",
+                            "text": "Van de afgodische en vijandelijke volken.",
+                            "sv1888": "Der afgodische en vijandelijke volken."
+                        },
+                        {
+                            "marker": "66",
+                            "kind": "explanatory",
+                            "text": "66 Zarfath toe: Zie 1 Kon. 17:9.",
+                            "sv1888": "66 Zarfath toe: Zie 1 Kon. 17:9. 1 Koningen 17:9: Maak u op, ga heen naar Zarfath, dat bij Sidon is, en woon aldaar; zie, Ik heb daar een weduwvrouw geboden, dat zij u onderhoude."
+                        },
+                        {
+                            "marker": "67",
+                            "kind": "explanatory",
+                            "text": "Anders: die in Sefarad [zijn] zullen de steden, enz.",
+                            "sv1888": "Anders: die in Sefarad [zijn] zullen de steden, enz."
+                        },
+                        {
+                            "marker": "68",
+                            "kind": "explanatory",
+                            "text": "68 Sefarad is: Wat door Sefarad te verstaan is, daarvan is verscheiden gevoelen, enz.",
+                            "sv1888": "68 Sefarad is: Wat door Sefarad te verstaan is, daarvan is verscheiden gevoelen, enz."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 21,
+                    "text": "En er zullen verlossers op de berg van Sion opkomen, om Ezau's gebergte te richten; en het koninkrijk zal van JAHWEH zijn.",
+                    "html": "En er zullen<sup class=\"note-marker\" data-note=\"69\">69</sup> verlossers op de berg van Sion opkomen, om Ezau's gebergte te<sup class=\"note-marker\" data-note=\"70\">70</sup> richten; en het koninkrijk zal<sup class=\"note-marker\" data-note=\"71\">71</sup> van JAHWEH zijn.",
+                    "sv1888": "En er zullen heilanden op den berg Sions opkomen, om Ezau's gebergte te richten; en het koninkrijk zal des HEEREN zijn.",
+                    "notes": [
+                        {
+                            "marker": "69",
+                            "kind": "explanatory",
+                            "text": "69 verlossers op de berg van Sion opkomen: Die enige, grote en volkomen Heiland, Verlosser en Zaligmaker van de kerk, Jezus Christus, die daarvan de naam Jezus draagt, afgebeeld door Jozua en de andere helden, de richters die God zijn volk gaf. Zie Matt. 1:21; Richt. 2:16, en Hebr. 4:8. Zo wordt het veelvoudig getal soms genomen voor iets groots en bijzonders. Zie Job 40:10; Spr. 1:20; Ps. 73:22, met de aantekening daar, enz. Ondertussen is het waar dat deze Heiland zijn dienaren gebruikt om zijn heil de mensen te verkondigen tot hun behoudenis, waarvan hun dan, als bedienaars van het heil en instrumenten van de Heilige Geest, wordt toegeschreven dat zij de mensen behouden. Zie 1 Tim. 4:16; Jak. 5:20, en verg. Jer. 1:10; Ez. 3:18; zoals deze Heiland zijn volk ook dikwijls lichamelijke helden, verlossers en verlossers geeft, die hen uit nood en verdrukking van de tirannen verlossen. Verg. Micha 5:4.",
+                            "sv1888": "69 heilanden op den berg Sions opkomen: Die enige, grote en volkomen Heiland, Verlosser en Zaligmaker der kerk, Jezus Christus, die daarvan den naam Jezus draagt, afgebeeld door Jozua en de andere helden, de richters die God zijn volk gaf. Zie Matth. 1:21; Richt. 2:16, en Hebr. 4:8. Alzo wordt het veelvoudig getal somtijds genomen voor iets groots en bijzonders. Zie Job 40:10; Spreuk. 1:20; Ps. 73:22, met de aantekening aldaar, enz. Ondertussen is het waar dat deze Heiland zijne dienstknechten gebruikt om zijn heil den mensen te verkondigen tot hunne behoudenis, waarvan hun dan, als bedienaars des heils en instrumenten van den Heilige Geest, wordt toegeschreven dat zij de mensen behouden. Zie 1 Tim. 4:16; Jak. 5:20, en verg. Jer. 1:10; Ezech. 3:18; gelijk deze Heiland zijn volk ook dikwijls lichamelijke helden, heilanden en verlossers geeft, die hen uit nood en verdrukking der tirannen verlossen. Verg. Micha 5:4. Mattheüs 1:21: En zij zal een Zoon baren, en gij zult Zijn naam heten JEZUS; want Hij zal Zijn volk zalig maken van hun zonden. Richteren 2:16: En de HEERE verwekte richteren, die hen verlosten uit de hand dergenen, die hen beroofden; Hebreeën 4:8: Want indien Jozua hen in de rust gebracht heeft, zo had Hij daarna niet gesproken van een anderen dag. Job 40:10: Zie nu Behemoth, welken Ik gemaakt heb nevens u; hij eet hooi, gelijk een rund. Spreuken 1:20: De opperste Wijsheid roept overluid daarbuiten; Zij verheft Haar stem op de straten. Psalmen 73:22: Toen was ik onvernuftig, en wist niets; ik was een groot beest bij U. 1 Timotheüs 4:16: Heb acht op uzelven en op de leer; volhard daarin; want dat doende, zult gij en uzelven behouden, en die u horen. Jakobus 5:20: Die wete, dat degene, die een zondaar van de dwaling zijns wegs bekeert, een ziel van den dood zal behouden, en menigte der zonden zal bedekken. Jeremia 1:10: Zie, Ik stel u te dezen dage over de volken en over de koninkrijken, om uit te rukken, en af te breken, en te verderven, en te verstoren; ook om te bouwen en te planten. Ezechiël 3:18: Als Ik tot den goddeloze zeg: Gij zult den dood sterven, en gij waarschuwt hem niet, en spreekt niet, om den goddeloze van zijn goddelozen weg te waarschuwen, opdat gij hem in het leven behoudt; die goddeloze zal in zijn ongerechtigheid sterven, maar zijn bloed zal Ik van uw hand eisen. Micha 5:4: En Deze zal Vrede zijn; wanneer Assur in ons land zal komen, en wanneer hij in onze paleizen zal treden, zo zullen wij tegen hem stellen zeven herders, en acht vorsten uit de mensen."
+                        },
+                        {
+                            "marker": "70",
+                            "kind": "explanatory",
+                            "text": "De vijanden van de kerk naar hun verdiensten te straffen, en Gods volk uit hun hand te verlossen, zoals de richters van het Oude Testament lichamelijk deden. Zie Gen. 15:14; Richt. 2:16, en versta verder het geestelijk bestraffen en overtuigen van de wereld, enz.; zie Joh. 16:8, enz.",
+                            "sv1888": "De vijanden der kerk naar hunne verdiensten te straffen, en Gods volk uit hunne hand te verlossen, gelijk de richters van het Oude Testament lichamelijk deden. Zie Gen. 15:14; Richt. 2:16, en versta wijders het geestelijk bestraffen en overtuigen der wereld, enz.; zie Joh. 16:8, enz. Genesis 15:14: Doch Ik zal het volk ook rechten, hetwelk zij zullen dienen; en daarna zullen zij uittrekken met grote have. Richteren 2:16: En de HEERE verwekte richteren, die hen verlosten uit de hand dergenen, die hen beroofden; Johannes 16:8: En Die gekomen zijnde, zal de wereld overtuigen van zonde, en van gerechtigheid, en van oordeel:"
+                        },
+                        {
+                            "marker": "71",
+                            "kind": "explanatory",
+                            "text": "71 van JAHWEH zijn: Of, JAHWEH toebehoren, JAHWEH zal het koninkrijk hebben; dat is, Hij zal Koning en Regeerder zijn, te weten, de Heer Christus, die van zijn Vader tot een eeuwigen Koning van zijn kerk en van de hele wereld gesteld is; Ps. 2:6, 2:8; Luk. 1:33, enz.",
+                            "sv1888": "71 des HEEREN zijn: Of, den HEERE toebehoren, de HEERE zal het koninkrijk hebben; dat is, Hij zal Koning en Regeerder zijn, te weten, de Heere Christus, die van zijnen Vader tot een eeuwigen Koning zijner kerk en der ganse wereld gesteld is; Ps. 2:6, 2:8; Luk. 1:33, enz. Psalmen 2:6: Ik toch heb Mijn Koning gezalfd over Sion, den berg Mijner heiligheid. Psalmen 2:8: Eis van Mij, en Ik zal de heidenen geven tot Uw erfdeel, en de einden der aarde tot Uw bezitting. Lukas 1:33: En Hij zal over het huis Jakobs Koning zijn in der eeuwigheid, en Zijns Koninkrijks zal geen einde zijn."
+                        }
+                    ],
+                    "references": []
+                }
+            ]
+        }
+    ]
+}

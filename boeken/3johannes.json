@@ -1,0 +1,529 @@
+{
+    "book": {
+        "slug": "3johannes",
+        "name": "3 Johannes",
+        "testament": "NT",
+        "order": 80
+    },
+    "intro": "1 De apostel prijst, na het opschrift en de groet, zeer de godsvrucht van Gajus, aan wie hij deze brief schrijft, 3, 4 waarover hij zich ook verblijdt. 5 Vooral prijst hij zijn gastvrijheid voor de broeders die ter wille van het Evangelie naar vreemde landen moeten reizen, 6 en vermaant hem daarin te volharden. 9 Hij klaagt over een zekere Diotrefes, die de baas wilde spelen in de gemeente, de apostel belasterde en verhinderde dat zulke broeders ontvangen werden. 11 Hij vermaant Gajus dat slechte voorbeeld niet te volgen. 12 Hij beveelt hem een zekere Demetrius aan, van wie hij een goed getuigenis geeft. 13 Hij besluit met de verklaring waarom hij geen langere brief aan hem schreef, 15 en met onderlinge groeten.",
+    "chapters": [
+        {
+            "chapter": 1,
+            "summary": null,
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Groet en wens van welzijn aan Gajus"
+                },
+                {
+                    "verse": 5,
+                    "title": "Lof voor de gastvrijheid van Gajus"
+                },
+                {
+                    "verse": 9,
+                    "title": "De heerszucht van Diotrefes"
+                },
+                {
+                    "verse": 11,
+                    "title": "Het goede getuigenis over Demetrius"
+                },
+                {
+                    "verse": 13,
+                    "title": "Slotgroet"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De ouderling aan de geliefde Gajus, die ik in waarheid liefheb.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup> De ouderling aan de geliefde<sup class=\"note-marker\" data-note=\"2\">2</sup> Gajus,<sup class=\"note-marker\" data-note=\"3\">3</sup> die ik in waarheid liefheb.",
+                    "sv1888": "De ouderling aan den geliefden Gajus, welken ik in waarheid liefheb.",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "Waarom Johannes zichzelf zo noemt, zie 2 Joh. v.1.",
+                            "sv1888": "Waarom Johannes zichzelf zo noemt, zie 2 Joh. v.1. 2 Johannes 1:1: De ouderling aan de uitverkoren vrouwe en aan haar kinderen, die ik in waarheid liefheb, en niet alleen ik, maar ook allen, die de waarheid gekend hebben;"
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "Wie deze Gajus geweest is wordt nergens elders verklaard tenzij hij één van die is geweest waarvan men leest Hand. 19:29, en Hand. 20:4; Rom. 16:23; 1 Kor. 1:14.",
+                            "sv1888": "Wie deze Gajus geweest is wordt nergens elders verklaard tenzij hij een van die is geweest waarvan men leest Hand. 19:29, en Hand. 20:4; Rom. 16:23; 1 Kor. 1:14. Handelingen 19:29: En de gehele stad werd vol verwarring; en zij liepen met een gedruis eendrachtelijk naar de schouwplaats, met zich trekkende Gajus en Aristarchus, Macedoniërs, metgezellen van Paulus op de reis. Handelingen 20:4: En hem vergezelschapte tot in Azië Sopater van Berea; en van de Thessalonicensen Aristarchus en Sekundus; en Gajus van Derbe, en Timotheüs en van die van Azië Tychikus en Trofimus. Romeinen 16:23: U groet Gajus, de huiswaard van mij en van de gehele Gemeente. U groet Erastus, de rentmeester der stad, en de broeder Quartus. 1 Korinthiërs 1:14: Ik dank God, dat ik niemand van ulieden gedoopt heb, dan Krispus en Gajus;"
+                        },
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "3 die ik in: Zie 2 Joh. v.1.",
+                            "sv1888": "3 welken ik in: Zie 2 Joh. v.1. 2 Johannes 1:1: De ouderling aan de uitverkoren vrouwe en aan haar kinderen, die ik in waarheid liefheb, en niet alleen ik, maar ook allen, die de waarheid gekend hebben;"
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 2,
+                    "text": "Geliefde, voor alle dingen wens ik, dat u welvaart en gezond bent, zoals uw ziel welvaart.",
+                    "html": "Geliefde,<sup class=\"note-marker\" data-note=\"4\">4</sup> voor alle dingen wens ik, dat u welvaart en gezond bent,<sup class=\"note-marker\" data-note=\"5\">5</sup> zoals uw ziel welvaart.",
+                    "sv1888": "Geliefde, voor alle dingen wens ik, dat gij welvaart en gezond zijt, gelijk uw ziel welvaart.",
+                    "notes": [
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "4 voor alle dingen: Of in alles.",
+                            "sv1888": "4 voor alle dingen: Of in alles."
+                        },
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "5 zoals uw ziel welvaart: Namelijk daar zij begaafd is met de kennis van de zaligmakende en gezonde leer, en met allerlei christelijke deugden; dat, zoals u een gezonde ziel hebt, u zo ook een gezond lichaam mag hebben.",
+                            "sv1888": "5 gelijk uw ziel welvaart: Namelijk daar zij begaafd is met de kennis der zaligmakende en gezonde leer, en met velerlei christelijke deugden; dat, gelijk gij ene gezonde ziel hebt, gij zo ook een gezond lichaam moogt hebben."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 3,
+                    "text": "Want ik ben zeer verblijd geweest, als de broeders kwamen, en getuigden van uw waarheid, zoals u in de waarheid wandelt.",
+                    "html": "Want ik ben zeer verblijd geweest, als de broeders kwamen, en getuigden van uw<sup class=\"note-marker\" data-note=\"6\">6</sup> waarheid, zoals u<sup class=\"note-marker\" data-note=\"7\">7</sup> in de waarheid wandelt.",
+                    "sv1888": "Want ik ben zeer verblijd geweest, als de broeders kwamen, en getuigden van uw waarheid, gelijk gij in de waarheid wandelt.",
+                    "notes": [
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "6 waarheid, zoals: Dat is, oprechtheid; 1 Joh. 3:18.",
+                            "sv1888": "6 waarheid, gelijk: Dat is, oprechtheid; 1 Joh. 3:18. 1 Johannes 3:18: Mijn kinderkens, laat ons niet liefhebben met den woorde, noch met de tong, maar met de daad en waarheid."
+                        },
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "7 in de waarheid wandelt: Zie 2 Joh. v.4.",
+                            "sv1888": "7 in de waarheid wandelt: Zie 2 Joh. v.4. 2 Johannes 1:4: Ik ben zeer verblijd geweest, dat ik van uw kinderen gevonden heb, die in de waarheid wandelen, gelijk wij een gebod ontvangen hebben van den Vader."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik heb geen meerdere blijdschap dan hierin, dat ik hoor, dat mijn kinderen in de waarheid wandelen.",
+                    "html": "Ik heb geen meerdere blijdschap dan hierin, dat ik hoor, dat<sup class=\"note-marker\" data-note=\"8\">8</sup> mijn kinderen in de waarheid wandelen.",
+                    "sv1888": "Ik heb geen meerdere blijdschap dan hierin, dat ik hoor, dat mijn kinderen in de waarheid wandelen.",
+                    "notes": [
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "8 mijn kinderen in: Dat is, discipelen, die ik door de prediking van het Evangelie heb geboren, zoals Paulus spreekt van de Korintiërs, 1 Kor. 4:15.",
+                            "sv1888": "8 mijn kinderen in: Dat is, discipelen, die ik door de prediking van het Evangelie heb geboren, gelijk Paulus spreekt van de Corinthiërs, 1 Kor. 4:15. 1 Korinthiërs 4:15: Want al hadt gij tien duizend leermeesters in Christus, zo hebt gij toch niet vele vaders; want in Christus Jezus heb ik u door het Evangelie geteeld."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 5,
+                    "text": "Geliefde, u doet trouw, in al wat u doet aan de broeders en aan de vreemdelingen,",
+                    "html": "Geliefde, u doet<sup class=\"note-marker\" data-note=\"9\">9</sup> trouw,<sup class=\"note-marker\" data-note=\"10\">10</sup> in al wat u doet aan de broeders en aan<sup class=\"note-marker\" data-note=\"11\">11</sup> de vreemdelingen,",
+                    "sv1888": "Geliefde, gij doet trouwelijk, in al hetgeen gij doet aan de broederen en aan de vreemdelingen,",
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "10 in al wat: Dat is, dat u hen in uw huis ontvangt, herbergt en onderhoudt.",
+                            "sv1888": "10 in al hetgeen: Dat is, dat gij hen in uw huis ontvangt, herbergt en onderhoudt."
+                        },
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "11 de vreemdelingen: Dat is, die behalve dat zij broeders en gelovigen zijn, ook vanwege het Evangelie in vreemde landen zich moeten ophouden.",
+                            "sv1888": "11 de vreemdelingen: Dat is, die behalve dat zij broeders en gelovigen zijn, ook om des Evangelies wil in vreemde landen zich moeten ophouden."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "Dat is, zoals een getrouw uitdeler van de goederen, die u de Heer daartoe verleend heeft, past. Zie Luk. 12:42; 1 Kor. 4:2.",
+                            "sv1888": "Dat is, gelijk een getrouw uitdeler der goederen, die u de Heere daartoe verleend heeft, betaamt. Zie Luk. 12:42; 1 Kor. 4:2. Lukas 12:42: En de Heere zeide: Wie is dan de getrouwe en voorzichtige huisbezorger, dien de heer over zijn dienstboden zal zetten, om hun ter rechter tijd het bescheiden deel spijze te geven? 1 Korinthiërs 4:2: En voorts wordt in de uitdelers vereist, dat elk getrouw bevonden worde."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 6,
+                    "text": "Die getuigd hebben van uw liefde, in de aanwezigheid van de Gemeente; die als u geleide doet, zoals het God waardig is, zo zult u weldoen.",
+                    "html": "Die getuigd hebben van<sup class=\"note-marker\" data-note=\"12\">12</sup> uw liefde,<sup class=\"note-marker\" data-note=\"13\">13</sup> in de aanwezigheid van de Gemeente; die als u<sup class=\"note-marker\" data-note=\"14\">14</sup> geleide doet,<sup class=\"note-marker\" data-note=\"15\">15</sup> zoals het God waardig is, zo zult u weldoen.",
+                    "sv1888": "Die getuigd hebben van uw liefde, in de tegenwoordigheid der Gemeente; welken indien gij geleide doet, gelijk het Gode waardig is, zo zult gij weldoen.",
+                    "notes": [
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "12 uw liefde: Dat is, uw milddadigheid, die u uit liefde aan hen betoond hebt.",
+                            "sv1888": "12 uw liefde: Dat is, uw milddadigheid, die gij uit liefde aan hen betoond hebt."
+                        },
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "13 in de aanwezigheid: Dat is, openlijk in de vergadering van de gemeente, waarin ik mij nu ophoud; die vele oude leraars menen geweest te zijn de gemeente van Efeze.",
+                            "sv1888": "13 in de tegenwoordigheid: Dat is, openlijk in de vergadering der gemeente, waarin ik mij nu ophoud; welke vele oude leraars menen geweest te zijn de gemeente van Efeze."
+                        },
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "14 geleide doet: Dat is, niet alleen hen uitgeleide doet, en een eind van de weg met hen gaat, maar hen ook verzorgt van wat hun tot de reis zal nodig zijn. Zie Hand. 27:3, en Hand. 28:10.",
+                            "sv1888": "14 geleide doet: Dat is, niet alleen hen uitgeleide doet, een eind van den weg met hen gaande, maar hen ook verzorgende van hetgeen hun tot de reis zal nodig zijn. Zie Hand. 27:3, en Hand. 28:10. Handelingen 27:3: En des anderen daags kwamen wij aan te Sidon. En Julius, vriendelijk met Paulus handelende, liet hem toe tot de vrienden te gaan, om van hen bezorgd te worden. Handelingen 28:10: Die ons ook eerden met veel eer, en als wij vertrekken zouden, bestelden zij ons hetgeen van node was."
+                        },
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "15 zoals het God: Grieks God waardig. Zie Kol. 1:10; 1 Thess. 2:12.",
+                            "sv1888": "15 gelijk het Gode: Grieks Gode waardig. Zie Kol. 1:10; 1 Thess. 2:12. Kolossensen 1:10: Opdat gij moogt wandelen waardiglijk den Heere, tot alle behagelijkheid, in alle goede werken vrucht dragende, en wassende in de kennis van God; 1 Thessalonicensen 2:12: En betuigden, dat gij zoudt wandelen, waardiglijk Gode, Die u roept tot Zijn Koninkrijk en heerlijkheid."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 7,
+                    "text": "Want zij zijn voor Zijn Naam uitgegaan, en namen niets van de heidenen.",
+                    "html": "Want zij zijn<sup class=\"note-marker\" data-note=\"16\">16</sup> voor Zijn Naam uitgegaan,<sup class=\"note-marker\" data-note=\"17\">17</sup> en namen niets van de heidenen.",
+                    "sv1888": "Want zij zijn voor Zijn Naam uitgegaan, niets nemende van de heidenen.",
+                    "notes": [
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "16 voor Zijn Naam: Dit kan verstaan worden, òf dat deze broeders uit hun vaderland gegaan zijn in vreemde landen, om daar het Evangelie te prediken onder de heidenen; òf, dat zij om de dienst van God en de belijdenis van de christelijke leer, uit hun vaderland hebben moeten gaan en vluchten in vreemde landen. Het eerste is het waarschijnlijkst, naar het volgende vers 8.",
+                            "sv1888": "16 voor Zijn Naam: Dit kan verstaan worden, òf dat deze broeders uit hun vaderland gegaan zijn in vreemde landen, om daar het Evangelie te prediken onder de heidenen; òf, dat zij om den dienst van God en de belijdenis der christelijke leer, uit hun vaderland hebben moeten gaan en vluchten in vreemde landen. Het eerste is het waarschijnlijkst, naar het volgende vers 8. 3 Johannes 1:8: Wij dan zijn schuldig de zodanigen te ontvangen, opdat wij medearbeiders mogen worden der waarheid."
+                        },
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "17 namen niets: Namelijk voor hun dienst, maar predikten voor niet het Evangelie, om geen verhindering te geven aan het Evangelie van Christus, zoals Paulus ook gedaan heeft; 1 Kor. 9:12.",
+                            "sv1888": "17 niets nemende: Namelijk voor hun dienst, maar voor niet het Evangelie predikende, om geen verhindering te geven aan het Evangelie van Christus, gelijk Paulus ook gedaan heeft; 1 Kor. 9:12. 1 Korinthiërs 9:12: Indien anderen deze macht over u deelachtig zijn, waarom niet veel meer wij? Doch wij hebben deze macht niet gebruikt, maar wij verdragen het al, opdat wij niet enige verhindering geven aan het Evangelie van Christus."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 8,
+                    "text": "Wij dan zijn schuldig zulke mensen te ontvangen, opdat wij medearbeiders mogen worden van de waarheid.",
+                    "html": "Wij dan zijn schuldig<sup class=\"note-marker\" data-note=\"18\">18</sup> zulke mensen<sup class=\"note-marker\" data-note=\"19\">19</sup> te ontvangen, opdat wij<sup class=\"note-marker\" data-note=\"20\">20</sup> medearbeiders mogen worden van de waarheid.",
+                    "sv1888": "Wij dan zijn schuldig de zodanigen te ontvangen, opdat wij medearbeiders mogen worden der waarheid.",
+                    "notes": [
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "18 zulke mensen: Namelijk zoals in het voorgaande vers 7 beschreven worden.",
+                            "sv1888": "18 de zodanigen: Namelijk gelijk in het voorgaande vers vers 7 beschreven worden. 3 Johannes 1:7: Want zij zijn voor Zijn Naam uitgegaan, niets nemende van de heidenen."
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "19 te ontvangen: Namelijk in onze huizen, te herbergen en verzorgen van hun lichamelijke behoefte.",
+                            "sv1888": "19 te ontvangen: Namelijk in onze huizen, te herbergen en verzorgen van hun lichamelijke nooddruft."
+                        },
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "20 medearbeiders mogen: Daarmee ook mogen helpen bevorderen de verbreiding van de ware leer van het Evangelie.",
+                            "sv1888": "20 medearbeiders mogen: Daarmee ook mogen helpen bevorderen de verbreiding der ware leer van het Evangelie."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 9,
+                    "text": "Ik heb aan de Gemeente geschreven; maar Diotrefes, die onder hen zoekt de eerste te zijn, neemt ons niet aan.",
+                    "html": "Ik heb<sup class=\"note-marker\" data-note=\"21\">21</sup> aan de Gemeente<sup class=\"note-marker\" data-note=\"22\">22</sup> geschreven; maar Diotrefes, die onder hen<sup class=\"note-marker\" data-note=\"23\">23</sup> zoekt de eerste te zijn,<sup class=\"note-marker\" data-note=\"24\">24</sup> neemt ons niet aan.",
+                    "sv1888": "Ik heb aan de Gemeente geschreven; maar Diotrefes, die onder hen zoekt de eerste te zijn, neemt ons niet aan.",
+                    "notes": [
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "21 aan de Gemeente: Namelijk waarvan Gajus òf een leraar, òf een voortreffelijk lidmaat was. Wie deze gemeente geweest is, wordt nergens aangewezen.",
+                            "sv1888": "21 aan de Gemeente: Namelijk waarvan Gajus òf een leraar, òf een voortreffelijk lidmaat was. Wie deze gemeente geweest is, wordt nergens aangewezen."
+                        },
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "Namelijk wat deze zaak betreft, om deze broeders aan hen aan te bevelen. Hoewel wij deze brief niet hebben, daaruit kan niet besloten worden, dat er iets zou ontbreken aan de volmaaktheid van de heilige Schrift; omdat het maar een brief is geweest van aanbeveling, en zo er iets in die brief geschreven is geweest ter zaligheid nodig, dat wordt in andere boeken van de heilige Schrift genoeg gevonden; en Johannes zelf getuigt dat zijn Evangelie genoegzaam is, om te geloven en zalig te worden; Joh. 20:31.",
+                            "sv1888": "Namelijk aangaande deze zaak, om deze broeders aan hun aan te bevelen. Hoewel wij dezen brief niet hebben, daaruit kan niet besloten worden, dat er iets zou ontbreken aan de volmaaktheid der heilige Schrift; dewijl het maar een brief is geweest van aanbeveling, en zo er iets in dien brief geschreven is geweest ter zaligheid nodig, dat wordt in andere boeken der heilige Schrift genoeg gevonden; en Johannes zelft getuigt dat zijn Evangelie genoegzaam is, om te geloven en zalig te worden; Joh. 20:31. Johannes 20:31: Maar deze zijn geschreven, opdat gij gelooft, dat Jezus is de Christus, de Zone Gods; en opdat gij, gelovende, het leven hebt in Zijn Naam."
+                        },
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "23 zoekt de eerste: Dat is, die zich uit eergierigheid boven zijn medebroeders verheft, en tracht om deze te overheersen en al het gezag aan zich alleen te trekken.",
+                            "sv1888": "23 zoekt de eerste: Dat is, die uit eergierigheid boven zijn medebroeders zich verheffende, tracht om deze te overheersen en al het gezag aan zich alleen te trekken."
+                        },
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "24 neemt ons niet aan: Dat is, acht mij, noch mijn schrijven en voorspreken niet.",
+                            "sv1888": "24 neemt ons niet aan: Dat is, acht mij, noch mijn schrijven en voorspreken niet."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 10,
+                    "text": "Daarom, als ik kom, zo zal ik in herinnering brengen zijn werken, die hij doet, met boze woorden snaterend tegen ons; en hiermee niet tevreden, zo ontvangt hij zelf de broeders niet, en verhindert degenen, die het willen doen, en werpt ze uit de Gemeente.",
+                    "html": "Daarom,<sup class=\"note-marker\" data-note=\"25\">25</sup> als ik kom, zo zal ik<sup class=\"note-marker\" data-note=\"26\">26</sup> in herinnering brengen<sup class=\"note-marker\" data-note=\"27\">27</sup> zijn werken, die hij doet, met<sup class=\"note-marker\" data-note=\"28\">28</sup> boze woorden<sup class=\"note-marker\" data-note=\"29\">29</sup> snaterend tegen<sup class=\"note-marker\" data-note=\"30\">30</sup> ons; en hiermee niet tevreden, zo ontvangt hij zelf<sup class=\"note-marker\" data-note=\"31\">31</sup> de broeders niet, en<sup class=\"note-marker\" data-note=\"32\">32</sup> verhindert degenen, die het willen doen, en werpt ze uit de Gemeente.<sup class=\"note-marker\" data-note=\"33\">33</sup><sup class=\"note-marker\" data-note=\"34\">34</sup>",
+                    "sv1888": "Daarom, indien ik kom, zo zal ik in gedachtenis brengen zijn werken, die hij doet, met boze woorden snaterende tegen ons; en hiermede niet vergenoegd zijnde, zo ontvangt hij zelf de broeders niet, en verhindert degenen, die het willen doen, en werpt ze uit de Gemeente.",
+                    "notes": [
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "25 als ik kom: Namelijk tot u, zoals ik hoop dat haast gebeuren zal, vers 14.",
+                            "sv1888": "25 indien ik kom: Namelijk tot u, gelijk ik hoop dat haast geschieden zal, vers 14. 3 Johannes 1:14: Maar ik hoop u haast te zien, en wij zullen mond tot mond spreken."
+                        },
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "26 in herinnering brengen: Dat is, hemzelf voor ogen stellen en aan de gemeente bekendmaken, dat zij het mag weten en bedenken.",
+                            "sv1888": "26 in gedachtenis brengen: Dat is, hemzelf voor ogen stellen en de gemeente bekend maken, dat zij het moge weten en bedenken."
+                        },
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "27 zijn werken, die: Namelijk die hij hier beschrijft.",
+                            "sv1888": "27 zijn werken, die: Namelijk die hij hier beschrijft."
+                        },
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "28 boze woorden: Dat is, lasterlijke.",
+                            "sv1888": "28 boze woorden: Dat is, lasterlijke."
+                        },
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "29 snaterend tegen: Dat is, die beuzelingen voortbrengt.",
+                            "sv1888": "29 snaterende tegen: Dat is, beuzelingen voortbrengende."
+                        },
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "Dat is, mij, zoals ook in het voorgaande vers, vers 9.",
+                            "sv1888": "Dat is, mij, gelijk ook in het voorgaande vers, vers 9. 3 Johannes 1:9: Ik heb aan de Gemeente geschreven; maar Diotrefes, die onder hen zoekt de eerste te zijn, neemt ons niet aan."
+                        },
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "31 de broeders niet: Namelijk die beschreven worden, vers 7.",
+                            "sv1888": "31 de broeders niet: Namelijk die beschreven worden, vers 7. 3 Johannes 1:7: Want zij zijn voor Zijn Naam uitgegaan, niets nemende van de heidenen."
+                        },
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "32 verhindert degenen: Of verbiedt.",
+                            "sv1888": "32 verhindert degenen: Of verbiedt."
+                        },
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "33 die het willen doen: Dat is, die deze broeders willen ontvangen.",
+                            "sv1888": "33 die het willen doen: Dat is, die deze broeders willen ontvangen."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "34 werpt ze uit de Gemeente: Namelijk door de kerkelijke ban.",
+                            "sv1888": "34 werpt ze uit de Gemeente: Namelijk door den kerkelijken ban."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 11,
+                    "text": "Geliefde, volg het kwade niet na, maar het goede. Die goed doet, is uit God; maar die kwaad doet, heeft God niet gezien.",
+                    "html": "Geliefde,<sup class=\"note-marker\" data-note=\"a\">a</sup> volg het<sup class=\"note-marker\" data-note=\"35\">35</sup> kwade niet na, maar het goede. Die<sup class=\"note-marker\" data-note=\"36\">36</sup> goed doet, is uit God; maar<sup class=\"note-marker\" data-note=\"37\">37</sup> die kwaad doet,<sup class=\"note-marker\" data-note=\"b\">b</sup> heeft God<sup class=\"note-marker\" data-note=\"38\">38</sup> niet gezien.",
+                    "sv1888": "Geliefde, volgt het kwade niet na, maar het goede. Die goed doet, is uit God; maar die kwaad doet, heeft God niet gezien.",
+                    "notes": [
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "35 kwade niet na: Dat is, zo in het algemeen allerlei kwaad als in het bijzonder dit kwaad voorbeeld van Diotrefes.",
+                            "sv1888": "35 kwade niet na: Dat is, zo in het algemeen allerlei kwaad als in het bijzonder dit kwaad voorbeeld van Diotrefes."
+                        },
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "36 goed doet: Dit kan ook verstaan worden zo in het algemeen van allerlei goed als in het bijzonder van het goede van de weldadigheid tegenover de broeders, dat hij hierin Gajus prijst.",
+                            "sv1888": "36 goed doet: Dit kan ook verstaan worden zo in het algemeen van allerlei goed als in het bijzonder van het goede der weldadigheid jegens de broeders, dat hij hierin Gajus prijst."
+                        },
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "37 die kwaad doet: Dat is, die zijn werk maakt van kwaaddoen. Want anders doen de wedergeborenen ook soms wel iets dat kwaad is, uit zwakheid.",
+                            "sv1888": "37 die kwaad doet: Dat is, die zijn werk maakt van kwaaddoen. Want anderszins doen de wedergeborenen ook soms wel iets dat kwaad is, uit zwakheid."
+                        },
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "38 niet gezien: Namelijk met de ogen van het ware geloof, of Hem niet recht gekend. Zie 1 Joh. 3:6.",
+                            "sv1888": "38 niet gezien: Namelijk met de ogen van het ware geloof, of Hem niet recht gekend. Zie 1 Joh. 3:6. 1 Johannes 3:6: Een iegelijk, die in Hem blijft, die zondigt niet; een iegelijk, die zondigt, die heeft Hem niet gezien, en heeft Hem niet gekend."
+                        },
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "Ps. 37:27; Jes. 1:16; 1 Petr. 3:11.",
+                            "sv1888": "Ps. 37:27; Jes. 1:16; 1 Petr. 3:11. Psalmen 37:27: Samech. Wijk af van het kwade, en doe het goede, en woon in eeuwigheid. Jesaja 1:16: Wast u, reinigt u, doet de boosheid uwer handelingen van voor Mijn ogen weg, laat af van kwaad te doen. 1 Petrus 3:11: Die wijke af van het kwade, en doe het goede; die zoeke vrede en jage denzelven na."
+                        },
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "1 Joh. 3:6.",
+                            "sv1888": "1 Joh. 3:6. 1 Johannes 3:6: Een iegelijk, die in Hem blijft, die zondigt niet; een iegelijk, die zondigt, die heeft Hem niet gezien, en heeft Hem niet gekend."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "a",
+                            "book": "psalmen",
+                            "chapter": 37,
+                            "verse": 27,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "a",
+                            "book": "jesaja",
+                            "chapter": 1,
+                            "verse": 16,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "a",
+                            "book": "1petrus",
+                            "chapter": 3,
+                            "verse": 11,
+                            "verseEnd": null
+                        },
+                        {
+                            "marker": "b",
+                            "book": "1johannes",
+                            "chapter": 3,
+                            "verse": 6,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "Aan Demetrius wordt getuigenis gegeven van allen, en van de waarheid zelf; en wij getuigen ook, en u weet, dat onze getuigenis waarachtig is.",
+                    "html": "Aan<sup class=\"note-marker\" data-note=\"39\">39</sup> Demetrius wordt getuigenis gegeven<sup class=\"note-marker\" data-note=\"40\">40</sup> van allen, en<sup class=\"note-marker\" data-note=\"41\">41</sup> van de waarheid zelf; en<sup class=\"note-marker\" data-note=\"42\">42</sup> wij getuigen ook, en u weet,<sup class=\"note-marker\" data-note=\"43\">43</sup> dat onze getuigenis waarachtig is.",
+                    "sv1888": "Aan Demetrius wordt getuigenis gegeven van allen, en van de waarheid zelve; en wij getuigen ook, en gij weet, dat onze getuigenis waarachtig is.",
+                    "notes": [
+                        {
+                            "marker": "39",
+                            "kind": "explanatory",
+                            "text": "39 wordt getuigenis: Namelijk van bijzondere godzaligheid, liefde en getrouwheid.",
+                            "sv1888": "39 wordt getuigenis: Namelijk van bijzondere godzaligheid, liefde en getrouwheid."
+                        },
+                        {
+                            "marker": "40",
+                            "kind": "explanatory",
+                            "text": "40 van allen, en: Namelijk gelovigen die hem kennen.",
+                            "sv1888": "40 van allen, en: Namelijk gelovigen die hem kennen."
+                        },
+                        {
+                            "marker": "41",
+                            "kind": "explanatory",
+                            "text": "41 van de waarheid: Dat is, deze getuigenis is geheel waarachtig, daar hij het ook met de daad en waarheid dagelijks betoont.",
+                            "sv1888": "41 van de waarheid: Dat is, deze getuigenis is gans waarachtig, daar hij het ook met de daad en waarheid dagelijks betoont."
+                        },
+                        {
+                            "marker": "42",
+                            "kind": "explanatory",
+                            "text": "42 wij getuigen ook: Dat is, ik Johannes; zoals ook vers 9, 1:10.",
+                            "sv1888": "42 wij getuigen ook: Dat is, ik Johannes; gelijk ook vers 9, 1:10. 3 Johannes 1:9: Ik heb aan de Gemeente geschreven; maar Diotrefes, die onder hen zoekt de eerste te zijn, neemt ons niet aan. 3 Johannes 1:10: Daarom, indien ik kom, zo zal ik in gedachtenis brengen zijn werken, die hij doet, met boze woorden snaterende tegen ons; en hiermede niet vergenoegd zijnde, zo ontvangt hij zelf de broeders niet, en verhindert degenen, die het willen doen, en werpt ze uit de Gemeente."
+                        },
+                        {
+                            "marker": "43",
+                            "kind": "explanatory",
+                            "text": "43 dat onze getuigenis: Dat is, dat ik niet gewend was te getuigen dan wat waarachtig is; Joh. 19:35.",
+                            "sv1888": "43 dat onze getuigenis: Dat is, dat ik niet placht te getuigen dan wat waarachtig is; Joh. 19:35. Johannes 19:35: En die het gezien heeft, die heeft het getuigd, en zijn getuigenis is waarachtig; en hij weet, dat hij zegt, hetgeen waar is, opdat ook gij geloven moogt."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik had veel te schrijven, maar ik wil u niet schrijven met inkt en pen;",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup> Ik had<sup class=\"note-marker\" data-note=\"44\">44</sup> veel te schrijven, maar ik wil u niet schrijven met inkt en pen;",
+                    "sv1888": "Ik had veel te schrijven, maar ik wil u niet schrijven met inkt en pen;",
+                    "notes": [
+                        {
+                            "marker": "44",
+                            "kind": "explanatory",
+                            "text": "44 veel te schrijven: Namelijk wat deze zaken betreft. Zie 2 Joh. v.12.",
+                            "sv1888": "44 veel te schrijven: Namelijk aangaande deze zaken. Zie 2 Joh. v.12. 2 Johannes 1:12: Ik heb veel aan ulieden te schrijven, doch ik heb niet gewild door papier en inkt; maar ik hoop tot ulieden te komen, en mond tot mond met u te spreken, opdat onze blijdschap volkomen moge zijn."
+                        },
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "2 Joh. v. 12.",
+                            "sv1888": "2 Joh. v. 12. 2 Johannes 1:12: Ik heb veel aan ulieden te schrijven, doch ik heb niet gewild door papier en inkt; maar ik hoop tot ulieden te komen, en mond tot mond met u te spreken, opdat onze blijdschap volkomen moge zijn."
+                        }
+                    ],
+                    "references": [
+                        {
+                            "marker": "c",
+                            "book": "2johannes",
+                            "chapter": 1,
+                            "verse": 12,
+                            "verseEnd": null
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "Maar ik hoop u haast te zien, en wij zullen mond tot mond spreken.",
+                    "html": "Maar ik hoop<sup class=\"note-marker\" data-note=\"45\">45</sup> u haast te zien, en wij zullen<sup class=\"note-marker\" data-note=\"46\">46</sup> mond tot mond spreken.",
+                    "sv1888": "Maar ik hoop u haast te zien, en wij zullen mond tot mond spreken.",
+                    "notes": [
+                        {
+                            "marker": "45",
+                            "kind": "explanatory",
+                            "text": "45 u haast te zien: Dat is, haast bij u te zijn of tot u te komen.",
+                            "sv1888": "45 u haast te zien: Dat is, haast bij u te zijn of tot u te komen."
+                        },
+                        {
+                            "marker": "46",
+                            "kind": "explanatory",
+                            "text": "46 mond tot mond spreken: Zie de aantekeningen 2 Joh. v.12.",
+                            "sv1888": "46 mond tot mond spreken: Zie de aantekeningen 2 Joh. v.12. 2 Johannes 1:12: Ik heb veel aan ulieden te schrijven, doch ik heb niet gewild door papier en inkt; maar ik hoop tot ulieden te komen, en mond tot mond met u te spreken, opdat onze blijdschap volkomen moge zijn."
+                        }
+                    ],
+                    "references": []
+                },
+                {
+                    "verse": 15,
+                    "text": "Vrede zij u. De vrienden groeten u. Groet de vrienden met name.",
+                    "html": "<sup class=\"note-marker\" data-note=\"47\">47</sup> Vrede zij u.<sup class=\"note-marker\" data-note=\"48\">48</sup> De vrienden groeten u. Groet<sup class=\"note-marker\" data-note=\"49\">49</sup> de vrienden<sup class=\"note-marker\" data-note=\"50\">50</sup> met name.",
+                    "sv1888": "Vrede zij u. De vrienden groeten u. Groet de vrienden met name.",
+                    "notes": [
+                        {
+                            "marker": "47",
+                            "kind": "explanatory",
+                            "text": "47 Vrede zij u: Dit was de gewone wijze van groeten onder de Joden of Hebreeën. Zie hiervan Joh. 20:19.",
+                            "sv1888": "47 Vrede zij u: Dit was de gewone wijze van groeten onder de Joden of Hebreën. Zie hiervan Joh. 20:19. Johannes 20:19: Als het dan avond was, op denzelven eersten dag der week, en als de deuren gesloten waren, waar de discipelen vergaderd waren om de vreze der Joden, kwam Jezus en stond in het midden, en zeide tot hen: Vrede zij ulieden!"
+                        },
+                        {
+                            "marker": "48",
+                            "kind": "explanatory",
+                            "text": "48 De vrienden groeten u: Dat is, de gelovigen die hier zijn.",
+                            "sv1888": "48 De vrienden groeten u: Dat is, de gelovigen die hier zijn."
+                        },
+                        {
+                            "marker": "49",
+                            "kind": "explanatory",
+                            "text": "49 de vrienden: Dat is, de gelovigen die bij u zijn.",
+                            "sv1888": "49 de vrienden: Dat is, de gelovigen die bij u zijn."
+                        },
+                        {
+                            "marker": "50",
+                            "kind": "explanatory",
+                            "text": "50 met name: Dat is, elk in het bijzonder.",
+                            "sv1888": "50 met name: Dat is, elk in het bijzonder."
+                        }
+                    ],
+                    "references": []
+                }
+            ]
+        }
+    ]
+}

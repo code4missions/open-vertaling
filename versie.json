@@ -1,0 +1,16 @@
+{
+    "edition": "ov",
+    "name": "Open Vertaling",
+    "version": "1.0.59",
+    "publishedAt": "2026-11-30T22:30:00Z",
+    "message": "1 Samuel 30:17: tot aan de avond van de volgende dag (was: van hun volgende dag).",
+    "license": "CC0 1.0 (publiek domein)",
+    "source": "https://openvertaling.nl",
+    "books": 82,
+    "chapters": 1370,
+    "verses": 37235,
+    "notes": 69124,
+    "references": 20360,
+    "parallel": 5811,
+    "sourceVerses": 32004
+}
