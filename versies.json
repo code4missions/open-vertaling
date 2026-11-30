@@ -1,5 +1,10 @@
 [
     {
+        "version": "1.0.66",
+        "publishedAt": "2026-11-30T18:02:37Z",
+        "message": "Revisievoorstel 74: Psalm 119:164 zevenmaal per dag (was: zevenmaal overdag)."
+    },
+    {
         "version": "1.0.65",
         "publishedAt": "2026-11-30T08:26:28Z",
         "message": "Openbaring 13:2 luipaard (was pardel), zoals elders in de tekst; 13:7 strijd voeren tegen de heiligen, zodat het niet als een heilige strijd gelezen kan worden (naar een voorstel van een lezer)."
@@ -77,12 +82,12 @@
     {
         "version": "1.0.50",
         "publishedAt": "2026-11-30T17:00:00Z",
-        "message": "Namen van dezelfde persoon of plaats met één spelling (Jozua, Mattanja, Thola, Zerah, Asahel en andere), ook in de kanttekeningen en de parafrase; de aanroep o JAHWEH van de legermachten; Handelingen 21:24, 24:8 en 25:11."
+        "message": "Namen van dezelfde persoon of plaats met één spelling (Jozua, Mattanja, Thola, Zerah, Asahel en andere), ook in de kanttekeningen en OpenWoord; de aanroep o JAHWEH van de legermachten; Handelingen 21:24, 24:8 en 25:11."
     },
     {
         "version": "1.0.49",
         "publishedAt": "2026-11-30T16:00:00Z",
-        "message": "Namen met een streepje krijgen na het streepje een hoofdletter (Kirjath-Jearim, Beth-Horon, Ber-Seba), in de bijbeltekst, de kanttekeningen en de parafrase; overal Beth-El."
+        "message": "Namen met een streepje krijgen na het streepje een hoofdletter (Kirjath-Jearim, Beth-Horon, Ber-Seba), in de bijbeltekst, de kanttekeningen en OpenWoord; overal Beth-El."
     },
     {
         "version": "1.0.48",
@@ -327,6 +332,6 @@
     {
         "version": "1.0.0",
         "publishedAt": "2026-11-23T12:40:12Z",
-        "message": "Eerste genummerde versie: de Open Vertaling met kanttekeningen zoals die op dit moment gepubliceerd is."
+        "message": "Eerste genummerde versie: de OpenVertaling met kanttekeningen zoals die op dit moment gepubliceerd is."
     }
 ]

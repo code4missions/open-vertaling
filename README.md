@@ -1,20 +1,20 @@
-# Open Vertaling
+# OpenVertaling
 
-De **Open Vertaling** is een Nederlandse bijbelvertaling in hedendaags Nederlands, in de lijn
+De **OpenVertaling** is een Nederlandse bijbelvertaling in hedendaags Nederlands, in de lijn
 van de Statenvertaling: het Oude en Nieuwe Testament en de apocriefe boeken, met de
 kanttekeningen van de Statenvertalers. Lezen, zoeken en luisteren kan op
 [openvertaling.nl](https://openvertaling.nl).
 
 Deze repository bevat de actuele tekst als JSON, zodat iedereen hem kan gebruiken in eigen
-software, onderzoek of uitgaven. De parafrase in eenvoudiger taal staat apart, in
+software, onderzoek of uitgaven. OpenWoord, de parafrase in eenvoudiger taal, staat apart, in
 [open-vertaling-parafrase](https://github.com/code4missions/open-vertaling-parafrase).
 
 ## Licentie
 
-De tekst van de Open Vertaling, met kopjes, samenvattingen, inleidingen en kanttekeningen,
+De tekst van de OpenVertaling, met kopjes, samenvattingen, inleidingen en kanttekeningen,
 valt onder **CC0 1.0**: hij is vrij van auteursrecht. Je mag hem kopiëren, bewerken, drukken
 en verspreiden, ook commercieel, zonder toestemming te vragen (zie [LICENSE](LICENSE)).
-Een bronvermelding ("Open Vertaling, openvertaling.nl") stellen wij op prijs, maar is niet
+Een bronvermelding ("OpenVertaling, openvertaling.nl") stellen wij op prijs, maar is niet
 verplicht.
 
 Twee onderdelen hebben een eigen bron en eigen voorwaarden:
@@ -128,7 +128,7 @@ Per vers de woorden van de grondtekst, in de volgorde van de grondtekst. Elk ver
 `language` is `he` (Hebreeuws), `arc` (Aramees), `grc` (Grieks) of `la` (Latijn). Per woord
 is alleen `woord` altijd gevuld; verder `translit`, `lemma`, `strong` (Strong-nummer), `morf`
 (morfologische code: OSHB voor het Hebreeuws, Robinson voor het Grieks) en `vertaling` (het
-Nederlandse woord uit de Open Vertaling bij dit grondwoord). `vertalingBron` zegt waar die
+Nederlandse woord uit de OpenVertaling bij dit grondwoord). `vertalingBron` zegt waar die
 vertaling vandaan komt: `ov` (uit de koppeling met de verstekst), `bron` of `redactie`.
 
 De grondtekst van de Griekse apocriefe boeken ontbreekt in deze export.
@@ -141,7 +141,7 @@ CC BY-SA 4.0 en niet onder CC0; neem je het over, vermeld dan de bron.
 
 ## Versies
 
-De Open Vertaling wordt doorlopend verbeterd. Elke gepubliceerde wijziging hoogt het
+De OpenVertaling wordt doorlopend verbeterd. Elke gepubliceerde wijziging hoogt het
 versienummer op (1.0.58 → 1.0.59). `versie.json` zegt welke versie hier staat, `versies.json`
 wat er per versie wijzigde. Deze repository wordt regelmatig bijgewerkt vanaf
 openvertaling.nl; de geschiedenis van deze repository laat per vers zien wat er veranderd is.
@@ -158,5 +158,5 @@ repository mag ook, of een mail naar [info@openvertaling.nl](mailto:info@openver
 
 ## Over het project
 
-De Open Vertaling is een initiatief van William Carey Missions en uitgeverij Didache, samen
+De OpenVertaling is een initiatief van William Carey Missions en uitgeverij Didache, samen
 met HelderGeluid. Meer op [openvertaling.nl](https://openvertaling.nl/views/over/over.view.html).
