@@ -1170,7 +1170,7 @@
                 {
                     "verse": 1,
                     "text": "En u heeft Hij mee levend gemaakt, daar u dood was door de misdaden en de zonden;",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup> En u<sup class=\"note-marker\" data-note=\"1\">1</sup> heeft Hij mee levend gemaakt, daar u<sup class=\"note-marker\" data-note=\"2\">2</sup> dood was door de misdaden en de zonden;",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup> En u<sup class=\"note-marker\" data-note=\"1\">1</sup> <span class=\"ov-added\">heeft Hij mee levend gemaakt</span>, daar u<sup class=\"note-marker\" data-note=\"2\">2</sup> dood was door de misdaden en de zonden;",
                     "sv1888": "En u heeft Hij mede levend gemaakt, daar gij dood waart door de misdaden en de zonden;",
                     "notes": [
                         {
