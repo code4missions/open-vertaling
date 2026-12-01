@@ -37,6 +37,9 @@ boeken.json                 de 82 boeken in volgorde, met aantal hoofdstukken en
 boeken/<slug>.json          één bestand per boek: de tekst met alles wat erbij hoort
 grondtekst/<slug>.json      de grondtekst per vers, woord voor woord
 parallelle-plaatsen.json    parallelle plaatsen per vers (UBS)
+usfm/<nr>-<CODE>.usfm       de tekst met kanttekeningen als USFM, één bestand per boek
+osis/<nr>-<Code>.xml        dezelfde tekst als OSIS, één bestand per boek
+osis/nldov.conf             voorstel voor het .conf-bestand van een SWORD-module
 ```
 
 De `slug` is de naam van het boek in kleine letters zonder spaties: `genesis`, `1samuel`,
@@ -132,6 +135,42 @@ Nederlandse woord uit de OpenVertaling bij dit grondwoord). `vertalingBron` zegt
 vertaling vandaan komt: `ov` (uit de koppeling met de verstekst), `bron` of `redactie`.
 
 De grondtekst van de Griekse apocriefe boeken ontbreekt in deze export.
+
+### USFM en OSIS: `usfm/` en `osis/`
+
+Voor bijbelprogramma's staat de tekst ook in de twee formaten waarin die een vertaling
+inlezen: [USFM](https://ubsicap.github.io/usfm/) 3.0 (Paratext, eBible.org) en
+[OSIS](https://wiki.crosswire.org/OSIS_Bibles) 2.1.1 (CrossWire, SWORD). Eén bestand per
+boek, met de gangbare boekcodes (`01-GEN.usfm`, `44-John.xml`). Elk OSIS-bestand is een
+volledig document en geldig volgens het schema.
+
+Anders dan in `boeken/` staat de tekst hier in de **standaardweergave** van de site: de
+Godsnaam als HEERE, met Jezus en Christus. Een programma neemt immers één vaste tekst op.
+
+| Onderdeel | USFM | OSIS |
+|---|---|---|
+| Inleiding op het boek | `\ip` | `<div type="introduction">` |
+| Inhoudsopgave boven het hoofdstuk | `\cd` | `<title type="scope">` |
+| Kopje | `\s1` | `<title>` |
+| Kanttekening met uitleg | `\f + \fr … \ft … \f*` | `<note type="explanation">` |
+| Verwijzende kanttekening | `\x + \xo … \xt … \x*` | `<note type="crossReference">` |
+| Toegevoegd woord | `\add … \add*` | `<transChange type="added">` |
+| De Godsnaam | `\nd HEERE\nd*` | `<divineName>` |
+| Letter van een acrostichon (Psalm 119) | `\qac … \qac*` | `<hi type="acrostic">` |
+
+De kanttekeningen staan op de plek van hun teken in het vers; in OSIS draagt `n` het teken
+van de Statenvertaling. Niet in deze bestanden: de Statenvertaling 1888, de grondtekst, de
+parallelle plaatsen en wie er spreekt. Alles in `usfm/` en `osis/` valt dus onder CC0.
+
+De boeken volgen de indeling en de versnummers van de Statenvertaling. Bij de apocriefe
+boeken: 3 Ezra is `1ES`/`1Esd`, 4 Ezra is `2ES`/`2Esd`, Esther (apocrief) is `ESG`/`AddEsth`
+met de hoofdstukken 10 tot en met 16. Het Gebed van Azaria (vers 24–50) en het Gezang in de
+vuuroven (vers 51–90) staan samen in één bestand (`S3Y`, `PrAzar`), met hun eigen versnummers.
+
+In de bestanden per boek staat geen versienummer; dat staat in `versie.json` en in
+`osis/nldov.conf`. Wie de hele tekst als één OSIS-bestand nodig heeft, kan de
+`<div type="book">` van elk bestand achter elkaar in één `<osisText>` zetten, of het bij ons
+opvragen.
 
 ### Parallelle plaatsen: `parallelle-plaatsen.json`
 
