@@ -1061,7 +1061,7 @@
                         {
                             "marker": "52",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: mijn goed, dat ik met mijn arbeid verkregen en samengebracht had.",
+                            "text": "Dat wil zeggen: mijn bezit, dat ik met mijn arbeid verkregen en samengebracht had.",
                             "sv1888": "52 mijn arbeid: Dat is, mijn goed, dat ik met mijn arbeid verkregen en samengebracht had."
                         },
                         {
@@ -1124,7 +1124,7 @@
                         {
                             "marker": "58",
                             "kind": "explanatory",
-                            "text": "Namelijk arbeid, dat wil zeggen: al het goed, dat hij met zijn arbeid verzameld en gewonnen heeft.",
+                            "text": "Namelijk arbeid, dat wil zeggen: al het bezit, dat hij met zijn arbeid verzameld en gewonnen heeft.",
                             "sv1888": "58 die overgeven: Te weten, arbeid, dat is, al het goed, dat hij met zijnen arbeid vergaderd en gewonnen heeft."
                         },
                         {
@@ -1208,7 +1208,7 @@
                         {
                             "marker": "63",
                             "kind": "explanatory",
-                            "text": "Namelijk zoveel het tijdelijke goed, en dit vergankelijke leven betreft.",
+                            "text": "Namelijk zoveel het tijdelijke bezit, en dit vergankelijke leven betreft.",
                             "sv1888": "63 niet goed: Te weten, zoveel het tijdelijke goed en dit vergankelijke leven aangaat."
                         },
                         {
@@ -2119,7 +2119,7 @@
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "Alsof hij zei, Waarom durf ik mijn behoefte van mijn goed niet nemen? Of, waarom tracteer ik mijzelf dus armoedig en kommerlijk?",
+                            "text": "Alsof hij zei, Waarom durf ik mijn behoefte van mijn bezit niet nemen? Of, waarom tracteer ik mijzelf dus armoedig en kommerlijk?",
                             "sv1888": "Alsof hij zeide: Waarom durf ik mijne nooddruft van mijn goed niet nemen? Of, waarom behelp ik mijzelven dus armelijk en bekommerlijk?"
                         },
                         {
@@ -2691,14 +2691,14 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Waar het goed vermenigvuldigt, daar vermenigvuldigen ook die het eten; wat nut hebben dan de bezitters daarvan, dan het gezicht van hun ogen?",
-                    "html": "<sup class=\"note-marker\" data-note=\"29\">29</sup> Waar het goed vermenigvuldigt, daar vermenigvuldigen ook die het eten;<sup class=\"note-marker\" data-note=\"30\">30</sup> wat nut<sup class=\"note-marker\" data-note=\"31\">31</sup> hebben dan de<sup class=\"note-marker\" data-note=\"32\">32</sup> bezitters daarvan,<sup class=\"note-marker\" data-note=\"33\">33</sup> dan het gezicht van hun ogen?",
+                    "text": "Waar het bezit vermenigvuldigt, daar vermenigvuldigen ook die het eten; wat nut hebben dan de bezitters daarvan, dan het gezicht van hun ogen?",
+                    "html": "<sup class=\"note-marker\" data-note=\"29\">29</sup> Waar het bezit vermenigvuldigt, daar vermenigvuldigen ook die het eten;<sup class=\"note-marker\" data-note=\"30\">30</sup> wat nut<sup class=\"note-marker\" data-note=\"31\">31</sup> hebben dan de<sup class=\"note-marker\" data-note=\"32\">32</sup> bezitters daarvan,<sup class=\"note-marker\" data-note=\"33\">33</sup> dan het gezicht van hun ogen?",
                     "sv1888": "Waar het goed vermenigvuldigt, daar vermenigvuldigen ook die het eten; wat nuttigheid hebben dan de bezitters daarvan, dan het gezicht hunner ogen?",
                     "notes": [
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: hoe dat iemand meer goederen bezit, hoe hij meerder mensen dienst en hulp behoeft, en om die te onderhouden moet hij grote kosten doen: Zo strekt dan het goed ook niet tot gerustheid of gelukzaligheid van degene die het in grote overvloed bezit.",
+                            "text": "Dat wil zeggen: hoe dat iemand meer goederen bezit, hoe hij meerder mensen dienst en hulp behoeft, en om die te onderhouden moet hij grote kosten doen: Zo strekt dan het bezit ook niet tot gerustheid of gelukzaligheid van degene die het in grote overvloed bezit.",
                             "sv1888": "29 waar het goed vermenigvuldigt: Dat is, hoe meer goederen iemand bezit, hoe meer hij mensendienst en hulp behoeft, om welke te onderhouden hij grote kosten doen moet. Zo strekt dan het goed ook niet tot gerustheid of gelukzaligheid desgenen, die het in grote overvloed bezit."
                         },
                         {
@@ -2716,7 +2716,7 @@
                         {
                             "marker": "32",
                             "kind": "explanatory",
-                            "text": "Hebreeuws, בְעָלֶי: Heren, meesters, of, eigenaars. Namelijk van het goed.",
+                            "text": "Hebreeuws, בְעָלֶי: Heren, meesters, of, eigenaars. Namelijk van het bezit.",
                             "sv1888": "32 bezitters daarvan: Hebr., בְעָלֶי, heren, meesters, of eigenaars; te weten des goeds."
                         },
                         {
@@ -2730,8 +2730,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "De slaap van de arbeider is zoet, hij hebbe weinig of veel gegeten; maar de zatheid van de rijke laat hem niet slapen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"34\">34</sup> De slaap van de arbeider <span class=\"ov-added\">is</span> zoet, hij hebbe weinig of veel gegeten; maar<sup class=\"note-marker\" data-note=\"35\">35</sup> de zatheid van de rijke laat hem niet slapen.",
+                    "text": "De slaap van de arbeider is zoet, hij mag weinig of veel gegeten hebben; maar de zatheid van de rijke laat hem niet slapen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"34\">34</sup> De slaap van de arbeider <span class=\"ov-added\">is</span> zoet, hij mag weinig of veel gegeten hebben; maar<sup class=\"note-marker\" data-note=\"35\">35</sup> de zatheid van de rijke laat hem niet slapen.",
                     "sv1888": "De slaap des arbeiders is zoet, hij hebbe weinig of veel gegeten; maar de zatheid des rijken laat hem niet slapen.",
                     "notes": [
                         {
@@ -3749,7 +3749,7 @@
                         {
                             "marker": "26",
                             "kind": "explanatory",
-                            "text": "De betekenis is, De wijsheid en het tijdelijke goed dienen de mens tot een bescherming tegen het leed, dat hem mag overkomen, zoals een schaduw de mens dient tot een schutsel voor de brandende hitte van de zon. Anders: want zij zijn in de schaduw van de wijsheid, en in de schaduw van het geld.",
+                            "text": "De betekenis is, De wijsheid en het tijdelijke bezit dienen de mens tot een bescherming tegen het leed, dat hem mag overkomen, zoals een schaduw de mens dient tot een schutsel voor de brandende hitte van de zon. Anders: want zij zijn in de schaduw van de wijsheid, en in de schaduw van het geld.",
                             "sv1888": "26 de wijsheid is tot een schaduw: De zin is: De wijsheid en het tijdelijke goed dienen de mens tot een bescherming tegen het leed, dat hem mag overkomen, gelijk een schaduw de mens dient tot een schutsel voor de brandende hitte der zon. Anders: want zij zijn in de schaduw der wijsheid en in de schaduw des gelds."
                         },
                         {
@@ -5128,7 +5128,7 @@
                         {
                             "marker": "22",
                             "kind": "explanatory",
-                            "text": "De betekenis is, omdat de levende mensen weten, dat zij sterven moeten: Zo genieten zij met vreugde het tijdelijke goed, zo lang als het hun gebeuren mag.",
+                            "text": "De betekenis is, omdat de levende mensen weten, dat zij sterven moeten: Zo genieten zij met vreugde het tijdelijke bezit, zo lang als het hun gebeuren mag.",
                             "sv1888": "22 de levenden: De zin is: Omdat de levende mensen weten dat zij sterven moeten, zo genieten zij met vreugde het tijdelijke goed, zolang het hun gebeuren mag."
                         },
                         {
