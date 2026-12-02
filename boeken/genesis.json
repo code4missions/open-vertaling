@@ -445,8 +445,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En God zei: Dat de aarde uitschiete grasscheutjes, kruid zaadzaaiend, vruchtbaar geboomte, dat vrucht draagt naar zijn aard, waarvan het zaad daarin zij op de aarde! En het was zo.",
-                    "html": "En God zei: <span class=\"god-speaks\"><i>Dat de aarde uitschiete grasscheutjes,<sup class=\"note-marker\" data-note=\"24\">24</sup> kruid zaadzaaiend,<sup class=\"note-marker\" data-note=\"25\">25</sup> vruchtbaar geboomte, dat vrucht draagt naar zijn aard, waarvan het zaad daarin zij op de aarde!</i></span> En het was zo.",
+                    "text": "En God zei: Dat de aarde uitschiete grasscheutjes, gewas, dat zaad zaait, vruchtbaar geboomte, dat vrucht draagt naar zijn aard, waarvan het zaad daarin zij op de aarde! En het was zo.",
+                    "html": "En God zei: <span class=\"god-speaks\"><i>Dat de aarde uitschiete grasscheutjes,<sup class=\"note-marker\" data-note=\"24\">24</sup> gewas, dat zaad zaait,<sup class=\"note-marker\" data-note=\"25\">25</sup> vruchtbaar geboomte, dat vrucht draagt naar zijn aard, waarvan het zaad daarin zij op de aarde!</i></span> En het was zo.",
                     "sv1888": "En God zeide: Dat de aarde uitschiete grasscheutjes, kruid zaadzaaiende, vruchtbaar geboomte, dragende vrucht naar zijn aard, welks zaad daarin zij op de aarde! En het was alzo.",
                     "notes": [
                         {
@@ -466,8 +466,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En de aarde bracht voort grasscheutjes, kruid zaadzaaiend naar zijn aard, en vruchtdragend geboomte, waarvan het zaad daarin was, naar zijn aard. En God zag, dat het goed was.",
-                    "html": "En de aarde bracht voort grasscheutjes, kruid zaadzaaiend naar zijn aard, en vruchtdragend geboomte, waarvan het zaad daarin was, naar zijn aard. En God zag, dat het goed was.",
+                    "text": "En de aarde bracht voort grasscheutjes, gewas, dat zaad zaait naar zijn aard, en vruchtdragend geboomte, waarvan het zaad daarin was, naar zijn aard. En God zag, dat het goed was.",
+                    "html": "En de aarde bracht voort grasscheutjes, gewas, dat zaad zaait naar zijn aard, en vruchtdragend geboomte, waarvan het zaad daarin was, naar zijn aard. En God zag, dat het goed was.",
                     "sv1888": "En de aarde bracht voort grasscheutjes, kruid zaadzaaiende naar zijn aard, en vruchtdragend geboomte, welks zaad daarin was, naar zijn aard. En God zag, dat het goed was.",
                     "notes": [],
                     "references": []
@@ -896,8 +896,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "En God zei: Zie, Ik heb u al het zaadzaaiend kruid gegeven, dat op de hele aarde is, en alle geboomte, waarin zaadzaaiende boomvrucht is; het zij u tot voedsel!",
-                    "html": "En God zei: <span class=\"god-speaks\"><i>Zie,<sup class=\"note-marker\" data-note=\"m\">m</sup> Ik heb u al het zaadzaaiend kruid gegeven, dat<sup class=\"note-marker\" data-note=\"50\">50</sup> op de hele aarde is, en alle geboomte, waarin zaadzaaiende boomvrucht is; het zij u tot voedsel!</i></span>",
+                    "text": "En God zei: Zie, Ik heb u al het zaadzaaiend gewas gegeven, dat op de hele aarde is, en alle geboomte, waarin zaadzaaiende boomvrucht is; het zij u tot voedsel!",
+                    "html": "En God zei: <span class=\"god-speaks\"><i>Zie,<sup class=\"note-marker\" data-note=\"m\">m</sup> Ik heb u al het zaadzaaiend gewas gegeven, dat<sup class=\"note-marker\" data-note=\"50\">50</sup> op de hele aarde is, en alle geboomte, waarin zaadzaaiende boomvrucht is; het zij u tot voedsel!</i></span>",
                     "sv1888": "En God zeide: Ziet, Ik heb ulieden al het zaadzaaiende kruid gegeven, dat op de ganse aarde is, en alle geboomte, in hetwelk zaadzaaiende boomvrucht is; het zij u tot spijze!",
                     "notes": [
                         {
@@ -932,8 +932,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Maar aan al het gedierte van de aarde, en aan al het gevogelte van de hemel, en aan al het kruipende gedierte op de aarde, waarin een levende ziel is, heb Ik al het groene kruid tot voedsel gegeven. En het was zo.",
-                    "html": "<sup class=\"note-marker\" data-note=\"n\">n</sup><span class=\"god-speaks\"><i> Maar aan al het gedierte van de aarde, en aan al het gevogelte van de hemel, en aan al het kruipende gedierte op de aarde, waarin een levende ziel is,<sup class=\"note-marker\" data-note=\"51\">51</sup> heb Ik al het groene kruid tot voedsel<sup class=\"note-marker\" data-note=\"52\">52</sup> gegeven. En het was zo.</i></span>",
+                    "text": "Maar aan al het gedierte van de aarde, en aan al het gevogelte van de hemel, en aan al het kruipende gedierte op de aarde, waarin een levende ziel is, heb Ik al het groene gewas tot voedsel gegeven. En het was zo.",
+                    "html": "<sup class=\"note-marker\" data-note=\"n\">n</sup><span class=\"god-speaks\"><i> Maar aan al het gedierte van de aarde, en aan al het gevogelte van de hemel, en aan al het kruipende gedierte op de aarde, waarin een levende ziel is,<sup class=\"note-marker\" data-note=\"51\">51</sup> heb Ik al het groene gewas tot voedsel<sup class=\"note-marker\" data-note=\"52\">52</sup> gegeven. En het was zo.</i></span>",
                     "sv1888": "Maar aan al het gedierte der aarde, en aan al het gevogelte des hemels, en aan al het kruipende gedierte op de aarde, waarin een levende ziel is, heb Ik al het groene kruid tot spijze gegeven. En het was alzo.",
                     "notes": [
                         {
@@ -945,7 +945,7 @@
                         {
                             "marker": "51",
                             "kind": "explanatory",
-                            "text": "Hebr. kol-yereq esev (כָּל־יֶרֶק עֵשֶׂב), alle groente of groensel van het kruid.",
+                            "text": "Hebr. kol-yereq esev (כָּל־יֶרֶק עֵשֶׂב), alle groente of groensel van het gewas.",
                             "sv1888": "51 al het groene: Hebr. alle groenten of groensel des kruids."
                         },
                         {
@@ -1136,8 +1136,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En alle struik van het veld, voordat hij in de aarde was, en al het kruid van het veld, voordat het uitsproot; want God JAHWEH had niet doen regenen op de aarde, en er was geen mens geweest, om de aardbodem te bouwen.",
-                    "html": "En alle struik van het<sup class=\"note-marker\" data-note=\"8\">8</sup> veld, voordat hij in de aarde was, en al het kruid van het veld, voordat het uitsproot;<sup class=\"note-marker\" data-note=\"9\">9</sup> want God JAHWEH had niet doen regenen op de aarde, en er was geen mens geweest, om de aardbodem te bouwen.",
+                    "text": "En alle struik van het veld, voordat hij in de aarde was, en al het gewas van het veld, voordat het uitsproot; want God JAHWEH had niet doen regenen op de aarde, en er was geen mens geweest, om de aardbodem te bouwen.",
+                    "html": "En alle struik van het<sup class=\"note-marker\" data-note=\"8\">8</sup> veld, voordat hij in de aarde was, en al het gewas van het veld, voordat het uitsproot;<sup class=\"note-marker\" data-note=\"9\">9</sup> want God JAHWEH had niet doen regenen op de aarde, en er was geen mens geweest, om de aardbodem te bouwen.",
                     "sv1888": "En allen struik des velds, eer hij in de aarde was, en al het kruid des velds, eer het uitsproot; want de HEERE God had niet doen regenen op de aarde, en er was geen mens geweest, om den aardbodem te bouwen.",
                     "notes": [
                         {
@@ -2259,8 +2259,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Ook zal het u doornen en distelen voortbrengen, en u zult het kruid van het veld eten.",
-                    "html": "<span class=\"god-speaks\"><i>Ook zal het u doornen en distelen voortbrengen, en u zult<sup class=\"note-marker\" data-note=\"37\">37</sup> het kruid van het veld eten.</i></span>",
+                    "text": "Ook zal het u doornen en distelen voortbrengen, en u zult het gewas van het veld eten.",
+                    "html": "<span class=\"god-speaks\"><i>Ook zal het u doornen en distelen voortbrengen, en u zult<sup class=\"note-marker\" data-note=\"37\">37</sup> het gewas van het veld eten.</i></span>",
                     "sv1888": "Ook zal het u doornen en distelen voortbrengen, en gij zult het kruid des velds eten.",
                     "notes": [
                         {
@@ -4875,8 +4875,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Daartoe keerden de wateren weer van boven de aarde, heen en weer vloeiend, en de wateren namen af na verloop van honderdvijftig dagen.",
-                    "html": "Daartoe keerden de wateren weer van boven de aarde,<sup class=\"note-marker\" data-note=\"4\">4</sup> heen en weer vloeiend, en de wateren namen af<sup class=\"note-marker\" data-note=\"5\">5</sup> na verloop van honderdvijftig dagen.",
+                    "text": "Daarbij keerden de wateren weer van boven de aarde, heen en weer vloeiend, en de wateren namen af na verloop van honderdvijftig dagen.",
+                    "html": "Daarbij keerden de wateren weer van boven de aarde,<sup class=\"note-marker\" data-note=\"4\">4</sup> heen en weer vloeiend, en de wateren namen af<sup class=\"note-marker\" data-note=\"5\">5</sup> na verloop van honderdvijftig dagen.",
                     "sv1888": "Daartoe keerden de wateren weder van boven de aarde, heen en weder vloeiende, en de wateren namen af ten einde van honderd en vijftig dagen.",
                     "notes": [
                         {
@@ -5402,8 +5402,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Al wat zich roert, dat levend is, zij u tot voedsel; Ik heb het u al gegeven, zoals het groene kruid.",
-                    "html": "<sup class=\"note-marker\" data-note=\"3\">3</sup><span class=\"god-speaks\"><i> Al wat zich roert,<sup class=\"note-marker\" data-note=\"4\">4</sup> dat levend is, zij u tot voedsel; Ik heb het u al gegeven, zoals<sup class=\"note-marker\" data-note=\"5\">5</sup><sup class=\"note-marker\" data-note=\"b\">b</sup> het groene kruid.</i></span>",
+                    "text": "Al wat zich roert, dat levend is, zij u tot voedsel; Ik heb het u al gegeven, zoals het groene gewas.",
+                    "html": "<sup class=\"note-marker\" data-note=\"3\">3</sup><span class=\"god-speaks\"><i> Al wat zich roert,<sup class=\"note-marker\" data-note=\"4\">4</sup> dat levend is, zij u tot voedsel; Ik heb het u al gegeven, zoals<sup class=\"note-marker\" data-note=\"5\">5</sup><sup class=\"note-marker\" data-note=\"b\">b</sup> het groene gewas.</i></span>",
                     "sv1888": "Al wat zich roert, dat levend is, zij u tot spijze; Ik heb het u al gegeven, gelijk het groene kruid.",
                     "notes": [
                         {
@@ -5421,7 +5421,7 @@
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "Hebreeuws: het groen, of: de groente van het kruid, zoals in Gen. 1:30. Dat wil zeggen (naar de gangbare opvatting): bovenop het groene kruid en de vruchten die Ik u eerder als voedsel had bepaald, geef Ik u nu ook allerlei levend eetbaar gedierte.",
+                            "text": "Hebreeuws: het groen, of: de groente van het gewas, zoals in Gen. 1:30. Dat wil zeggen (naar de gangbare opvatting): bovenop het groene gewas en de vruchten die Ik u eerder als voedsel had bepaald, geef Ik u nu ook allerlei levend eetbaar gedierte.",
                             "sv1888": "5 het groene kruid: Hebr. het groensel, of de groente van het kruid, gelijk boven Gen. 1:30. Dat is, [naar het algemeen bevoelen] boven het groene kruid en de vruchten, die Ik u tevoren tot spijs had verordend, geef Ik u nu ook allerlei levend, eetbaar gedierte. Genesis 1:30: Maar aan al het gedierte der aarde, en aan al het gevogelte des hemels, en aan al het kruipende gedierte op de aarde, waarin een levende ziel is, heb Ik al het groene kruid tot spijze gegeven. En het was alzo."
                         },
                         {
@@ -20804,8 +20804,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "En zij noemde zijn naam Jozef, en zei: JAHWEH voege mij een andere zoon daartoe.",
-                    "html": "En zij noemde zijn naam<sup class=\"note-marker\" data-note=\"31\">31</sup> Jozef, en zei: <span class=\"direct-speech\"><i>JAHWEH voege mij een andere zoon daartoe.</i></span>",
+                    "text": "En zij noemde zijn naam Jozef, en zei: JAHWEH voege mij een andere zoon daarbij.",
+                    "html": "En zij noemde zijn naam<sup class=\"note-marker\" data-note=\"31\">31</sup> Jozef, en zei: <span class=\"direct-speech\"><i>JAHWEH voege mij een andere zoon daarbij.</i></span>",
                     "sv1888": "En zij noemde zijn naam Jozef, zeggende: De HEERE voege mij een anderen zoon daartoe.",
                     "notes": [
                         {
@@ -29704,8 +29704,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "En hij zei tot zijn broers: Mijn geld is teruggekeerd; daartoe ook, zie, het is in mijn zak! Toen ontging hun het hart, en zij verschrikten, en zeiden de één tot de ander: Wat is dit, dat ons God gedaan heeft?",
-                    "html": "En hij zei tot zijn broers: <span class=\"direct-speech\"><i>Mijn geld is teruggekeerd; daartoe ook, zie, het is in mijn zak!</i></span> Toen<sup class=\"note-marker\" data-note=\"35\">35</sup> ontging hun het hart, en zij<sup class=\"note-marker\" data-note=\"36\">36</sup> verschrikten,<sup class=\"note-marker\" data-note=\"37\">37</sup> en zeiden de één tot de ander:<sup class=\"note-marker\" data-note=\"38\">38</sup> <span class=\"direct-speech\"><i>Wat is dit, dat ons God gedaan heeft?</i></span>",
+                    "text": "En hij zei tot zijn broers: Mijn geld is teruggekeerd; daarbij ook, zie, het is in mijn zak! Toen ontging hun het hart, en zij verschrikten, en zeiden de één tot de ander: Wat is dit, dat ons God gedaan heeft?",
+                    "html": "En hij zei tot zijn broers: <span class=\"direct-speech\"><i>Mijn geld is teruggekeerd; daarbij ook, zie, het is in mijn zak!</i></span> Toen<sup class=\"note-marker\" data-note=\"35\">35</sup> ontging hun het hart, en zij<sup class=\"note-marker\" data-note=\"36\">36</sup> verschrikten,<sup class=\"note-marker\" data-note=\"37\">37</sup> en zeiden de één tot de ander:<sup class=\"note-marker\" data-note=\"38\">38</sup> <span class=\"direct-speech\"><i>Wat is dit, dat ons God gedaan heeft?</i></span>",
                     "sv1888": "En hij zeide tot zijn broederen: Mijn geld is wedergekeerd; daartoe ook, ziet, het is in mijn zak! Toen ontging hun het hart, en zij verschrikten, de een tot den ander zeggende: Wat is dit, dat ons God gedaan heeft?",
                     "notes": [
                         {
@@ -35426,8 +35426,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Daartoe het hele huis van Jozef, en zijn broers, en het huis van zijn vader; alleen hun kleine kinderen, en hun schapen, en hun runderen lieten zij in het land Gosen.",
-                    "html": "Daartoe het hele<sup class=\"note-marker\" data-note=\"16\">16</sup> huis van Jozef, en zijn broers, en het huis van zijn vader; alleen hun kleine kinderen, en hun<sup class=\"note-marker\" data-note=\"17\">17</sup> schapen, en hun runderen lieten zij in het land Gosen.",
+                    "text": "Daarbij het hele huis van Jozef, en zijn broers, en het huis van zijn vader; alleen hun kleine kinderen, en hun schapen, en hun runderen lieten zij in het land Gosen.",
+                    "html": "Daarbij het hele<sup class=\"note-marker\" data-note=\"16\">16</sup> huis van Jozef, en zijn broers, en het huis van zijn vader; alleen hun kleine kinderen, en hun<sup class=\"note-marker\" data-note=\"17\">17</sup> schapen, en hun runderen lieten zij in het land Gosen.",
                     "sv1888": "Daartoe het ganse huis van Jozef, en zijn broeders, en het huis zijns vaders; alleen hun kleine kinderen, en hun schapen, en hun runderen lieten zij in het land Gosen.",
                     "notes": [
                         {
