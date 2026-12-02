@@ -5,7 +5,7 @@
         "testament": "AP",
         "order": 41
     },
-    "intro": "1 Ezra wordt door God opgedragen het volk hun zonden voor te houden. 24 en hen te waarschuwen dat God hen daarom zal verstoten en straffen. 35 en een ander volk in hun plaats zal aannemen. 39 dat de aartsvaders en profeten tot leiders zal hebben.",
+    "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 Ezra wordt door God opgedragen het volk hun zonden voor te houden. 24 en hen te waarschuwen dat God hen daarom zal verstoten en straffen. 35 en een ander volk in hun plaats zal aannemen. 39 dat de aartsvaders en profeten tot leiders zal hebben.",
     "chapters": [
         {
             "chapter": 1,
@@ -499,8 +499,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "En vrees niet, u, moeder van de kinderen! want Ik heb u gekozen, spreekt de Heere.",
-                    "html": "<span class=\"god-speaks\"><i>En vrees niet, u, moeder van de kinderen! want Ik heb u gekozen, spreekt de Heere.</i></span>",
+                    "text": "En vrees niet, moeder van de kinderen! want Ik heb u gekozen, spreekt de Heere.",
+                    "html": "<span class=\"god-speaks\"><i>En vrees niet, moeder van de kinderen! want Ik heb u gekozen, spreekt de Heere.</i></span>",
                     "sv1888": "En vrees niet, gij moeder der kinderen! want ik heb u verkoren, spreekt de Here.",
                     "notes": [],
                     "references": []

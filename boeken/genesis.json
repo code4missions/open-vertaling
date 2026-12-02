@@ -10395,8 +10395,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "En Hij zei: Hagar, u, dienstmaagd van Saraï! vanwaar komt u, en waar zult u heengaan? En zij zei: Ik vlucht van het aangezicht van mijn vrouw Saraï!",
-                    "html": "En Hij zei: <span class=\"god-speaks\"><i>Hagar, u, dienstmaagd van Saraï! vanwaar komt u, en waar zult u heengaan?</i></span> En zij zei: <span class=\"direct-speech\"><i>Ik vlucht van het aangezicht van mijn vrouw Saraï!</i></span>",
+                    "text": "En Hij zei: Hagar, dienstmaagd van Saraï! vanwaar komt u, en waar zult u heengaan? En zij zei: Ik vlucht van het aangezicht van mijn vrouw Saraï!",
+                    "html": "En Hij zei: <span class=\"god-speaks\"><i>Hagar, dienstmaagd van Saraï! vanwaar komt u, en waar zult u heengaan?</i></span> En zij zei: <span class=\"direct-speech\"><i>Ik vlucht van het aangezicht van mijn vrouw Saraï!</i></span>",
                     "sv1888": "En hij zeide: Hagar, gij, dienstmaagd van Sarai! van waar komt gij, en waar zult gij heengaan? En zij zeide: Ik ben vluchtende van het aangezicht mijner vrouw Sarai!",
                     "notes": [],
                     "references": []
@@ -15998,8 +15998,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "En hij zei: Kom in, u, gezegende van JAHWEH! waarom zou u buiten staan? want ik heb het huis bereid, en de plaats voor de kamelen.",
-                    "html": "En hij zei: <span class=\"direct-speech\"><i>Kom in,<sup class=\"note-marker\" data-note=\"41\">41</sup> u, gezegende van JAHWEH! waarom zou u buiten staan? want ik heb het huis<sup class=\"note-marker\" data-note=\"42\">42</sup> bereid, en de plaats voor de kamelen.</i></span>",
+                    "text": "En hij zei: Kom in, gezegende van JAHWEH! waarom zou u buiten staan? want ik heb het huis bereid, en de plaats voor de kamelen.",
+                    "html": "En hij zei: <span class=\"direct-speech\"><i>Kom in,<sup class=\"note-marker\" data-note=\"41\">41</sup> gezegende van JAHWEH! waarom zou u buiten staan? want ik heb het huis<sup class=\"note-marker\" data-note=\"42\">42</sup> bereid, en de plaats voor de kamelen.</i></span>",
                     "sv1888": "En hij zeide: Kom in, gij, gezegende des HEEREN! waarom zoudt gij buiten staan? want ik heb het huis bereid, en de plaats voor de kemelen.",
                     "notes": [
                         {
@@ -34311,8 +34311,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Kom samen en hoor, u, zonen van Jakob! en hoor naar Israël, uw vader.",
-                    "html": "<span class=\"direct-speech\"><i>Kom samen en hoor, u, zonen van Jakob! en hoor naar Israël, uw vader.</i></span>",
+                    "text": "Kom samen en hoor, zonen van Jakob! en hoor naar Israël, uw vader.",
+                    "html": "<span class=\"direct-speech\"><i>Kom samen en hoor, zonen van Jakob! en hoor naar Israël, uw vader.</i></span>",
                     "sv1888": "Komt samen en hoort, gij, zonen van Jakob! en hoort naar Israël, uw vader.",
                     "notes": [],
                     "references": []
