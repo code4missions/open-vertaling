@@ -4399,9 +4399,9 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Maar ik vertrouw op Uw goedertierenheid; mijn hart zal zich verheugen in Uw heil;",
-                    "html": "Maar ik vertrouw op Uw<sup class=\"note-marker\" data-note=\"10\">10</sup> goedertierenheid; mijn hart zal zich verheugen in Uw heil;<sup class=\"note-marker\" data-note=\"11\">11</sup>",
-                    "sv1888": "Maar ik vertrouw op Uw goedertierenheid; mijn hart zal zich verheugen in Uw heil;",
+                    "text": "Maar ik vertrouw op Uw goedertierenheid; mijn hart zal zich verheugen in Uw heil; ik zal voor JAHWEH zingen, omdat Hij aan mij welgedaan heeft.",
+                    "html": "Maar ik vertrouw op Uw<sup class=\"note-marker\" data-note=\"10\">10</sup> goedertierenheid; mijn hart zal zich verheugen in Uw heil; ik zal voor JAHWEH zingen, omdat Hij aan mij<sup class=\"note-marker\" data-note=\"11\">11</sup> welgedaan heeft.",
+                    "sv1888": "Maar ik vertrouw op Uw goedertierenheid; mijn hart zal zich verheugen in Uw heil; ik zal den HEERE zingen, omdat Hij aan mij welgedaan heeft.",
                     "notes": [
                         {
                             "marker": "10",
@@ -4416,14 +4416,6 @@
                             "sv1888": "Alzo wordt Het Hebr. woord [dat ook somtijds vergelden betekent, zie 2 Kron. 20:11 ] van Gods genadig weldoen aan de zijnen gebruikt Ps. 103:2 , 103:10 , met elkander vergeleken Ps. 116:7 , en Ps. 119:17 , en Ps. 142:8 . Anders, wanneer Hij wèlgedaan zal hebben. 2 Kronieken 20:11 : Zie dan, zij vergelden het ons, komende om ons uit Uw erve, die Gij ons te erven gegeven hebt, te verdrijven. Psalmen 103:2 : Loof den HEERE, mijn ziel, en vergeet geen van Zijn weldaden; Psalmen 103:10 : Hij doet ons niet naar onze zonden, en vergeldt ons niet naar onze ongerechtigheden. Psalmen 116:7 : Mijn ziel! keer weder tot uw rust, want de HEERE heeft aan u welgedaan. Psalmen 119:17 : Gimel. Doe wel bij Uw knecht, dat ik leve en Uw woord beware. Psalmen 142:8 : Voer mijn ziel uit de gevangenis, om Uw Naam te loven; de rechtvaardigen zullen mij omringen, wanneer Gij wel bij mij zult gedaan hebben."
                         }
                     ],
-                    "references": []
-                },
-                {
-                    "verse": 7,
-                    "text": "ik zal voor JAHWEH zingen, omdat Hij aan mij welgedaan heeft.",
-                    "html": "ik zal voor JAHWEH zingen, omdat Hij aan mij welgedaan heeft.",
-                    "sv1888": "ik zal den HEERE zingen, omdat Hij aan mij welgedaan heeft.",
-                    "notes": [],
                     "references": []
                 }
             ]
@@ -48202,7 +48194,7 @@
                         {
                             "marker": "b",
                             "kind": "crossref",
-                            "text": "Ps. 13:7 .",
+                            "text": "Ps. 13:6 .",
                             "sv1888": "Ps. 13:6 . Psalmen 13:6 : Maar ik vertrouw op Uw goedertierenheid; mijn hart zal zich verheugen in Uw heil;"
                         },
                         {
@@ -48217,7 +48209,7 @@
                             "marker": "b",
                             "book": "psalmen",
                             "chapter": 13,
-                            "verse": 7,
+                            "verse": 6,
                             "verseEnd": null
                         }
                     ]

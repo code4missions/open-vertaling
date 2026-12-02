@@ -167,7 +167,7 @@
         "testament": "OT",
         "order": 19,
         "chapters": 150,
-        "verses": 2528,
+        "verses": 2527,
         "file": "boeken/psalmen.json"
     },
     {
@@ -536,7 +536,7 @@
         "testament": "NT",
         "order": 60,
         "chapters": 28,
-        "verses": 1007,
+        "verses": 1006,
         "file": "boeken/handelingen.json"
     },
     {

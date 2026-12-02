@@ -1,16 +1,16 @@
 {
     "edition": "ov",
     "name": "OpenVertaling",
-    "version": "1.0.84",
-    "publishedAt": "2026-12-02T15:54:09Z",
-    "message": "Eigen modernisering nagelopen: de vaste tijdsbepaling dezelfde dag, dezelfde nacht, dezelfde tijd en hetzelfde jaar hersteld waar zij deze of die was geworden, en zes losse plaatsen (Ex. 23:32, Joz. 23:6, Pred. 9:6, Ez. 48:21, Zef. 2:6, 1 Kor. 4:10).",
+    "version": "1.0.85",
+    "publishedAt": "2026-12-02T18:08:48Z",
+    "message": "Voorstellen van lezers: Hebreeën 5–10 (achter ons laten, over welke stam, volkomen, onschuldig, besef, opzettelijk, behoud), overal belofte voor beloftenis, en de versindeling van de Statenvertaling in Psalm 13:6, Handelingen 19:40 en 1 Koningen 22:21–22.",
     "license": "CC0 1.0 (publiek domein)",
     "source": "https://openvertaling.nl",
     "books": 82,
     "chapters": 1370,
-    "verses": 37235,
+    "verses": 37233,
     "notes": 69106,
     "references": 20360,
     "parallel": 5811,
-    "sourceVerses": 32004
+    "sourceVerses": 32002
 }

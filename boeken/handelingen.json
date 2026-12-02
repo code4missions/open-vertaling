@@ -21892,9 +21892,9 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Want wij staan in gevaar, dat wij van oproer zullen aangeklaagd worden om de dag van vandaag, zo er geen oorzaak is, waardoor wij reden zullen kunnen geven van deze oploop.",
-                    "html": "<span class=\"direct-speech\"><i>Want wij staan in gevaar, dat wij van oproer zullen<sup class=\"note-marker\" data-note=\"76\">76</sup> aangeklaagd worden<sup class=\"note-marker\" data-note=\"77\">77</sup> om de dag van vandaag, zo er geen oorzaak is, waardoor wij reden zullen kunnen geven van deze oploop.</i></span>",
-                    "sv1888": "Want wij staan in gevaar, dat wij van oproer zullen verklaagd worden om den dag van heden, alzo er geen oorzaak is, waardoor wij reden zullen kunnen geven van dezen oploop.",
+                    "text": "Want wij staan in gevaar, dat wij van oproer zullen aangeklaagd worden om de dag van vandaag, zo er geen oorzaak is, waardoor wij reden zullen kunnen geven van deze oploop. En toen hij dit gezegd had, liet hij de vergadering gaan.",
+                    "html": "<span class=\"direct-speech\"><i>Want wij staan in gevaar, dat wij van oproer zullen<sup class=\"note-marker\" data-note=\"76\">76</sup> aangeklaagd worden<sup class=\"note-marker\" data-note=\"77\">77</sup> om de dag van vandaag, zo er geen oorzaak is, waardoor wij reden zullen kunnen geven van deze oploop.</i></span> En toen hij dit gezegd had, liet hij de vergadering gaan.",
+                    "sv1888": "Want wij staan in gevaar, dat wij van oproer zullen verklaagd worden om den dag van heden, alzo er geen oorzaak is, waardoor wij reden zullen kunnen geven van dezen oploop. En dit gezegd hebbende, liet hij de vergadering gaan.",
                     "notes": [
                         {
                             "marker": "76",
@@ -21909,14 +21909,6 @@
                             "sv1888": "om den dag van heden: Dat is, om hetgeen van ulieden dezen dag gedaan is, met dit oproerige samenlopen."
                         }
                     ],
-                    "references": []
-                },
-                {
-                    "verse": 41,
-                    "text": "En toen hij dit gezegd had, liet hij de vergadering gaan.",
-                    "html": "En toen hij dit gezegd had, liet hij de vergadering gaan.",
-                    "sv1888": "En dit gezegd hebbende, liet hij de vergadering gaan.",
-                    "notes": [],
                     "references": []
                 }
             ]
@@ -28645,14 +28637,14 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Daarom vermaan ik u voedsel te nemen, want dat dient tot uw behouding; want niemand van u zal een haar van het hoofd vallen.",
-                    "html": "<span class=\"direct-speech\"><i>Daarom vermaan ik u voedsel te nemen, want dat dient<sup class=\"note-marker\" data-note=\"59\">59</sup> tot uw behouding; want niemand van u<sup class=\"note-marker\" data-note=\"d\">d</sup> zal<sup class=\"note-marker\" data-note=\"60\">60</sup> een haar van het hoofd vallen.</i></span>",
+                    "text": "Daarom vermaan ik u voedsel te nemen, want dat dient tot uw behoud; want niemand van u zal een haar van het hoofd vallen.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom vermaan ik u voedsel te nemen, want dat dient<sup class=\"note-marker\" data-note=\"59\">59</sup> tot uw behoud; want niemand van u<sup class=\"note-marker\" data-note=\"d\">d</sup> zal<sup class=\"note-marker\" data-note=\"60\">60</sup> een haar van het hoofd vallen.</i></span>",
                     "sv1888": "Daarom vermaan ik u spijze te nemen, want dat dient tot uw behouding; want niemand van u zal een haar van het hoofd vallen.",
                     "notes": [
                         {
                             "marker": "59",
                             "kind": "explanatory",
-                            "text": "tot uw behouding: Namelijk om sterkte te hebben in het regeren van het schip, en om uzelf te kunnen helpen, als wij ons zullen moeten redden.",
+                            "text": "tot uw behoud: Namelijk om sterkte te hebben in het regeren van het schip, en om uzelf te kunnen helpen, als wij ons zullen moeten redden.",
                             "sv1888": "tot uw behouding: Namelijk om sterkte te hebben in het regeren van het schip, en om uzelf te kunnen helpen, als wij ons zullen moeten redden."
                         },
                         {
