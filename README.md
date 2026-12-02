@@ -26,7 +26,7 @@ Twee onderdelen hebben een eigen bron en eigen voorwaarden:
 | `grondtekst/` (Grieks, Nieuwe Testament) | Textus Receptus, editie Scrivener | publiek domein |
 | `grondtekst/` (Latijn, 4 Ezra) | Clementijnse Vulgaat | publiek domein |
 
-De tekst van de Statenvertaling in de uitgave van 1888 (`sv1888`) is publiek domein.
+De tekst van de Statenvertaling in de uitgave van 1888 (`sv1888`) is publiek domein. Die uitgave is vers voor vers getoetst aan de eerste druk van 1637 en aan de grondtekst; hoe dat is gedaan, staat op [De Statenvertaling en haar uitgaven](https://openvertaling.nl/views/statenvertaling/statenvertaling.view.html). `sv1888` geeft haar zoals zij luidt; waar zij afwijkt van de druk van 1637 en de grondtekst, volgt de OpenVertaling de druk van 1637.
 
 ## Wat staat waar
 
