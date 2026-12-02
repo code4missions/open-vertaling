@@ -445,8 +445,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En God zei: Dat de aarde uitschiete grasscheutjes, gewas, dat zaad zaait, vruchtbaar geboomte, dat vrucht draagt naar zijn aard, waarvan het zaad daarin zij op de aarde! En het was zo.",
-                    "html": "En God zei: <span class=\"god-speaks\"><i>Dat de aarde uitschiete grasscheutjes,<sup class=\"note-marker\" data-note=\"24\">24</sup> gewas, dat zaad zaait,<sup class=\"note-marker\" data-note=\"25\">25</sup> vruchtbaar geboomte, dat vrucht draagt naar zijn aard, waarvan het zaad daarin zij op de aarde!</i></span> En het was zo.",
+                    "text": "En God zei: Dat de aarde uitschiete grasscheutjes, gewas, dat zaad zaait, vruchtbaar geboomte, dat vrucht draagt naar zijn aard, waarvan het zaad daarin is op de aarde! En het was zo.",
+                    "html": "En God zei: <span class=\"god-speaks\"><i>Dat de aarde uitschiete grasscheutjes,<sup class=\"note-marker\" data-note=\"24\">24</sup> gewas, dat zaad zaait,<sup class=\"note-marker\" data-note=\"25\">25</sup> vruchtbaar geboomte, dat vrucht draagt naar zijn aard, waarvan het zaad daarin is op de aarde!</i></span> En het was zo.",
                     "sv1888": "En God zeide: Dat de aarde uitschiete grasscheutjes, kruid zaadzaaiende, vruchtbaar geboomte, dragende vrucht naar zijn aard, welks zaad daarin zij op de aarde! En het was alzo.",
                     "notes": [
                         {
@@ -28655,14 +28655,14 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Zo zal het voedsel zijn tot voorraad voor het land, voor zeven jaren van de honger, die in Egypteland wezen zullen; opdat het land van honger niet verga.",
-                    "html": "<span class=\"direct-speech\"><i>Zo zal het voedsel zijn tot voorraad voor het land, voor zeven jaren van de honger, die in Egypteland wezen zullen; opdat het land van honger<sup class=\"note-marker\" data-note=\"47\">47</sup> niet verga.</i></span>",
+                    "text": "Zo zal het voedsel zijn tot voorraad voor het land, voor zeven jaren van de honger, die in Egypteland wezen zullen; opdat het land van honger niet vergaat.",
+                    "html": "<span class=\"direct-speech\"><i>Zo zal het voedsel zijn tot voorraad voor het land, voor zeven jaren van de honger, die in Egypteland wezen zullen; opdat het land van honger<sup class=\"note-marker\" data-note=\"47\">47</sup> niet vergaat.</i></span>",
                     "sv1888": "Zo zal de spijze zijn tot voorraad voor het land, voor zeven jaren des hongers, die in Egypteland wezen zullen; opdat het land van honger niet verga.",
                     "notes": [
                         {
                             "marker": "47",
                             "kind": "explanatory",
-                            "text": "niet verga: Hebr. niet afgesneden, of, uitgeroeid worde.",
+                            "text": "niet vergaat: Hebr. niet afgesneden, of, uitgeroeid worde.",
                             "sv1888": "niet verga: Hebr. niet afgesneden, of, uitgeroeid worde."
                         }
                     ],
