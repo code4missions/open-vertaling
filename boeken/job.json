@@ -3442,8 +3442,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Maar nu, belieft het u, wend u tot mij, en het zal voor uw aangezicht zijn, of ik liege.",
-                    "html": "<span class=\"direct-speech\"><i>Maar nu, belieft het u,<sup class=\"note-marker\" data-note=\"57\">57</sup> wend u tot mij, en<sup class=\"note-marker\" data-note=\"58\">58</sup> het zal voor uw aangezicht zijn, of ik liege.</i></span>",
+                    "text": "Maar nu, belieft het u, wend u tot mij, en het zal voor uw aangezicht zijn, of ik lieg.",
+                    "html": "<span class=\"direct-speech\"><i>Maar nu, belieft het u,<sup class=\"note-marker\" data-note=\"57\">57</sup> wend u tot mij, en<sup class=\"note-marker\" data-note=\"58\">58</sup> het zal voor uw aangezicht zijn, of ik lieg.</i></span>",
                     "sv1888": "Maar nu, belieft het u, wendt u tot mij, en het zal voor ulieder aangezicht zijn, of ik liege.",
                     "notes": [
                         {
@@ -4860,8 +4860,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Totdat Hij uw mond met gelach vervulle, en uw lippen met gejuich.",
-                    "html": "<span class=\"direct-speech\"><i>Totdat Hij uw mond met gelach vervulle, en uw lippen met<sup class=\"note-marker\" data-note=\"41\">41</sup> gejuich.</i></span>",
+                    "text": "Totdat Hij uw mond met gelach vervult, en uw lippen met gejuich.",
+                    "html": "<span class=\"direct-speech\"><i>Totdat Hij uw mond met gelach vervult, en uw lippen met<sup class=\"note-marker\" data-note=\"41\">41</sup> gejuich.</i></span>",
                     "sv1888": "Totdat Hij uw mond met gelach vervulle, en uw lippen met gejuich.",
                     "notes": [
                         {
@@ -5962,8 +5962,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Het is Uw wetenschap, dat ik niet goddeloos ben; toch is er niemand, die uit Uw hand verlosse.",
-                    "html": "<sup class=\"note-marker\" data-note=\"13\">13</sup><span class=\"direct-speech\"><i> Het is Uw wetenschap, dat ik<sup class=\"note-marker\" data-note=\"14\">14</sup> niet goddeloos ben; toch is er niemand, die uit Uw hand<sup class=\"note-marker\" data-note=\"15\">15</sup> verlosse.</i></span>",
+                    "text": "Het is Uw wetenschap, dat ik niet goddeloos ben; toch is er niemand, die uit Uw hand verlost.",
+                    "html": "<sup class=\"note-marker\" data-note=\"13\">13</sup><span class=\"direct-speech\"><i> Het is Uw wetenschap, dat ik<sup class=\"note-marker\" data-note=\"14\">14</sup> niet goddeloos ben; toch is er niemand, die uit Uw hand<sup class=\"note-marker\" data-note=\"15\">15</sup> verlost.</i></span>",
                     "sv1888": "Het is Uw wetenschap, dat ik niet goddeloos ben; nochtans is er niemand, die uit Uw hand verlosse.",
                     "notes": [
                         {
@@ -13397,8 +13397,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Hij heeft goed ingeslokt, maar zal het uitspuwen; God zal het uit zijn buik uitdrijven.",
-                    "html": "<span class=\"direct-speech\"><i>Hij heeft goed<sup class=\"note-marker\" data-note=\"29\">29</sup> ingeslokt, maar<sup class=\"note-marker\" data-note=\"30\">30</sup> zal het uitspuwen; God zal het uit zijn buik uitdrijven.</i></span>",
+                    "text": "Hij heeft bezit ingeslokt, maar zal het uitspuwen; God zal het uit zijn buik uitdrijven.",
+                    "html": "<span class=\"direct-speech\"><i>Hij heeft bezit<sup class=\"note-marker\" data-note=\"29\">29</sup> ingeslokt, maar<sup class=\"note-marker\" data-note=\"30\">30</sup> zal het uitspuwen; God zal het uit zijn buik uitdrijven.</i></span>",
                     "sv1888": "Hij heeft goed ingeslokt, maar zal het uitspuwen; God zal het uit zijn buik uitdrijven.",
                     "notes": [
                         {
@@ -18912,8 +18912,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Maar tot de mens heeft Hij gezegd: Zie, de vrees voor JAHWEH is de wijsheid, en van het kwade te wijken is het verstand.",
-                    "html": "Maar tot de mens heeft Hij gezegd: <span class=\"god-speaks\"><i>Zie,<sup class=\"note-marker\" data-note=\"66\">66</sup><sup class=\"note-marker\" data-note=\"f\">f</sup> de vrees voor JAHWEH is de wijsheid, en van het kwade te wijken is het verstand.</i></span>",
+                    "text": "Maar tot de mens heeft Hij gezegd: Zie, de vrees voor de Heere is de wijsheid, en van het kwade te wijken is het verstand.",
+                    "html": "Maar tot de mens heeft Hij gezegd: <span class=\"god-speaks\"><i>Zie,<sup class=\"note-marker\" data-note=\"66\">66</sup><sup class=\"note-marker\" data-note=\"f\">f</sup> de vrees voor de Heere is de wijsheid, en van het kwade te wijken is het verstand.</i></span>",
                     "sv1888": "Maar tot den mens heeft Hij gezegd: Zie, de vreze des HEEREN is de wijsheid, en van het kwade te wijken is het verstand.",
                     "notes": [
                         {
@@ -18925,7 +18925,7 @@
                         {
                             "marker": "66",
                             "kind": "explanatory",
-                            "text": "de vrees voor JAHWEH: Alsof Hij zei: De verborgen wijsheid, waardoor Ik de wereld en daarin de mensen regeer, is voor mij; maar de wijsheid, die Ik voor de mensen behouden heb, is dat zij mij vrezen naar het voorschrift van mijn geopenbaarde wil. Zie Deut. 29:29 .",
+                            "text": "de vrees voor de Heere: Alsof Hij zei: De verborgen wijsheid, waardoor Ik de wereld en daarin de mensen regeer, is voor mij; maar de wijsheid, die Ik voor de mensen behouden heb, is dat zij mij vrezen naar het voorschrift van mijn geopenbaarde wil. Zie Deut. 29:29 .",
                             "sv1888": "de vreze des HEEREN: Alsof Hij zeide: De verborgen wijsheid, waardoor Ik de wereld en daarin de mensen regeer, is voor mij; maar de wijsheid, die Ik voor de mensen behouden heb, is dat zij mij vrezen naar het voorschrift van mijn geopenbaarden wil. Zie Deut. 29:29 . Deuteronomium 29:29 : De verborgene dingen zijn voor den HEERE, onzen God; maar de geopenbaarde zijn voor ons en voor onze kinderen, tot in eeuwigheid, om te doen al de woorden dezer wet."
                         }
                     ],
@@ -21336,8 +21336,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Och, of ik een had, die mij hoorde! Zie, mijn oogmerk is, dat de Almachtige mij antwoorde, en dat mijn tegenstander een boek schrijve.",
-                    "html": "<sup class=\"note-marker\" data-note=\"67\">67</sup><span class=\"direct-speech\"><i> Och, of ik een had, die mij hoorde! Zie, mijn<sup class=\"note-marker\" data-note=\"68\">68</sup> oogmerk is, dat de<sup class=\"note-marker\" data-note=\"69\">69</sup> Almachtige mij<sup class=\"note-marker\" data-note=\"70\">70</sup> antwoorde, en dat<sup class=\"note-marker\" data-note=\"71\">71</sup> mijn tegenstander een<sup class=\"note-marker\" data-note=\"72\">72</sup> boek schrijve.</i></span>",
+                    "text": "Och, of ik een had, die mij hoorde! Zie, mijn oogmerk is, dat de Almachtige mij antwoordt, en dat mijn tegenstander een boek schrijft.",
+                    "html": "<sup class=\"note-marker\" data-note=\"67\">67</sup><span class=\"direct-speech\"><i> Och, of ik een had, die mij hoorde! Zie, mijn<sup class=\"note-marker\" data-note=\"68\">68</sup> oogmerk is, dat de<sup class=\"note-marker\" data-note=\"69\">69</sup> Almachtige mij<sup class=\"note-marker\" data-note=\"70\">70</sup> antwoordt, en dat<sup class=\"note-marker\" data-note=\"71\">71</sup> mijn tegenstander een<sup class=\"note-marker\" data-note=\"72\">72</sup> boek schrijft.</i></span>",
                     "sv1888": "Och, of ik een hadde, die mij hoorde! Zie, mijn oogmerk is, dat de Almachtige mij antwoorde, en dat mijn tegenpartij een boek schrijve.",
                     "notes": [
                         {
@@ -21373,7 +21373,7 @@
                         {
                             "marker": "72",
                             "kind": "explanatory",
-                            "text": "boek schrijve: Dat de beschuldigingen inhoudt, die tegen mij gedaan worden.",
+                            "text": "boek schrijft: Dat de beschuldigingen inhoudt, die tegen mij gedaan worden.",
                             "sv1888": "boek schrijve: Inhoudende de beschuldigingen, die tegen mij gedaan worden."
                         }
                     ],
