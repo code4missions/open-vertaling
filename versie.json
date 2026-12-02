@@ -1,9 +1,9 @@
 {
     "edition": "ov",
     "name": "OpenVertaling",
-    "version": "1.0.80",
-    "publishedAt": "2026-12-02T14:47:41Z",
-    "message": "De aanvoegende wijs in bijzinnen wordt de gewone tegenwoordige tijd, ook bij de overige werkwoorden (totdat hij kome wordt totdat hij komt); wensen in een hoofdzin blijven.",
+    "version": "1.0.81",
+    "publishedAt": "2026-12-02T15:06:14Z",
+    "message": "Vergelijking met de druk van 1637: plaatsen waar de uitgave van 1888 afwijkt van de druk van 1637 en de grondtekst, hersteld naar de lezing van 1637.",
     "license": "CC0 1.0 (publiek domein)",
     "source": "https://openvertaling.nl",
     "books": 82,

@@ -3921,8 +3921,8 @@
                 },
                 {
                     "verse": 40,
-                    "text": "En Hij zei tot hen: Wat bent u zo vreesachtig? Hebt u geen geloof?",
-                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Wat bent u zo vreesachtig? Hebt u<sup class=\"note-marker\" data-note=\"38\">38</sup> geen geloof?</i></span>",
+                    "text": "En Hij zei tot hen: Wat bent u zo vreesachtig? Hoe hebt u geen geloof?",
+                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Wat bent u zo vreesachtig? Hoe hebt u geen geloof?<sup class=\"note-marker\" data-note=\"38\">38</sup></i></span>",
                     "sv1888": "En Hij zeide tot hen: Wat zijt gij zo vreesachtig? Hebt gij geen geloof?",
                     "notes": [
                         {
@@ -5063,8 +5063,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En zo wie u niet zullen ontvangen, noch u horen, vertrek van daar, en schud het stof af, dat onder aan uw voeten is, hun tot een getuigenis. Voorwaar zeg Ik u: Het zal Sodom en Gomorra verdragelijker zijn in de dag van het oordeel dan deze stad.",
-                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"god-speaks\"><i> En zo wie u niet zullen ontvangen, noch u horen, vertrek van daar,<sup class=\"note-marker\" data-note=\"i\">i</sup> en schud<sup class=\"note-marker\" data-note=\"15\">15</sup> het stof af, dat onder aan uw voeten is, hun tot een getuigenis.<sup class=\"note-marker\" data-note=\"k\">k</sup> Voorwaar zeg Ik u: Het zal Sodom en Gomorra verdragelijker zijn in de dag van het oordeel dan deze stad.</i></span>",
+                    "text": "En zo wie u niet zullen ontvangen, noch u horen, vertrek van daar, en schud het stof af, dat onder aan uw voeten is, hun tot een getuigenis. Voorwaar zeg Ik u: Het zal Sodom of Gomorra verdragelijker zijn in de dag van het oordeel dan deze stad.",
+                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"god-speaks\"><i> En zo wie u niet zullen ontvangen, noch u horen, vertrek van daar,<sup class=\"note-marker\" data-note=\"i\">i</sup> en schud<sup class=\"note-marker\" data-note=\"15\">15</sup> het stof af, dat onder aan uw voeten is, hun tot een getuigenis.<sup class=\"note-marker\" data-note=\"k\">k</sup> Voorwaar zeg Ik u: Het zal Sodom of Gomorra verdragelijker zijn in de dag van het oordeel dan deze stad.</i></span>",
                     "sv1888": "En zo wie u niet zullen ontvangen, noch u horen, vertrekkende van daar, schudt het stof af, dat onder aan uw voeten is, hun tot een getuigenis. Voorwaar zeg Ik u: Het zal Sodom en Gomorra verdragelijker zijn in den dag des oordeels dan dezelve stad.",
                     "notes": [
                         {
@@ -5514,8 +5514,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "En de apostelen kwamen weer tot Jezus, en boodschapten Hem alles, zowel wat zij gedaan hadden, als wat zij geleerd hadden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"t\">t</sup> En de apostelen<sup class=\"note-marker\" data-note=\"27\">27</sup> kwamen weer tot Jezus, en boodschapten Hem alles, zowel wat zij gedaan hadden, als wat zij geleerd hadden.",
+                    "text": "En de apostelen kwamen weer samen tot Jezus, en boodschapten Hem alles, zowel wat zij gedaan hadden, als wat zij geleerd hadden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"t\">t</sup> En de apostelen<sup class=\"note-marker\" data-note=\"27\">27</sup> kwamen weer samen tot Jezus, en boodschapten Hem alles, zowel wat zij gedaan hadden, als wat zij geleerd hadden.",
                     "sv1888": "En de apostelen kwamen weder tot Jezus, en boodschapten Hem alles, beide wat zij gedaan hadden, en wat zij geleerd hadden.",
                     "notes": [
                         {
@@ -15302,8 +15302,8 @@
                 },
                 {
                     "verse": 45,
-                    "text": "En als hij gekomen was, ging hij meteen tot Hem, en zei: Rabbi, en kuste Hem.",
-                    "html": "En als hij gekomen was, ging hij meteen tot Hem, en zei: <span class=\"direct-speech\"><i>Rabbi,</i></span> en<sup class=\"note-marker\" data-note=\"y\">y</sup> kuste Hem.",
+                    "text": "En als hij gekomen was, ging hij meteen tot Hem, en zei: Rabbi, Rabbi, en kuste Hem.",
+                    "html": "En als hij gekomen was, ging hij meteen tot Hem, en zei: Rabbi, Rabbi, en kuste<span class=\"direct-speech\"><i></i></span><sup class=\"note-marker\" data-note=\"y\">y</sup> Hem.",
                     "sv1888": "En als hij gekomen was, ging hij terstond tot Hem, en zeide: Rabbi, en kuste Hem.",
                     "notes": [
                         {

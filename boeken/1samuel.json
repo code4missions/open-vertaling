@@ -1991,8 +1991,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Toen riep JAHWEH Samuël opnieuw; en Samuël stond op; en ging tot Eli, en zei: Zie, hier ben ik, want u hebt mij geroepen. Hij dan zei: Ik heb u niet geroepen, mijn zoon; keer weer, leg u neer.",
-                    "html": "Toen riep JAHWEH Samuël opnieuw; en Samuël stond op; en ging tot Eli, en zei: <span class=\"direct-speech\"><i>Zie, hier ben ik, want u hebt mij geroepen.</i></span> Hij dan zei: <span class=\"direct-speech\"><i>Ik heb u niet geroepen, mijn zoon; keer weer, leg u neer.</i></span>",
+                    "text": "Toen riep JAHWEH Samuël opnieuw; en Samuël stond op; en ging tot Eli, en zei: Zie, hier ben ik, want u hebt mij geroepen. Hij dan zei: Ik heb niet geroepen, mijn zoon; keer weer, leg u neer.",
+                    "html": "Toen riep JAHWEH Samuël opnieuw; en Samuël stond op; en ging tot Eli, en zei: <span class=\"direct-speech\"><i>Zie, hier ben ik, want u hebt mij geroepen.</i></span> Hij dan zei: <span class=\"direct-speech\"><i>Ik heb niet geroepen, mijn zoon; keer weer, leg u neer.</i></span>",
                     "sv1888": "Toen riep de HEERE Samuël wederom; en Samuël stond op; en ging tot Eli, en zeide: Zie, hier ben ik, want gij hebt mij geroepen. Hij dan zeide: Ik heb u niet geroepen, mijn zoon; keer weder, leg u neder.",
                     "notes": [],
                     "references": []
@@ -3517,8 +3517,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En het gebeurde, van die dag af, dat de ark van de Heere te Kirjath-Jearim bleef, en de dagen werden twintig jaren; en het hele huis van Israël klaagde JAHWEH achterna.",
-                    "html": "En het gebeurde, van die dag af, dat de ark van de Heere te Kirjath-Jearim bleef, en de dagen werden twintig jaren; en het hele huis<sup class=\"note-marker\" data-note=\"4\">4</sup> van Israël klaagde JAHWEH achterna.",
+                    "text": "En het gebeurde, van die dag af, dat de ark van de Heere te Kirjath-Jearim bleef, en de dagen werden vermenigvuldigd, en het werden twintig jaren; en het hele huis van Israël klaagde JAHWEH achterna.",
+                    "html": "En het gebeurde, van die dag af, dat de ark van de Heere te Kirjath-Jearim bleef, en de dagen werden vermenigvuldigd, en het werden twintig jaren; en het hele huis<sup class=\"note-marker\" data-note=\"4\">4</sup> van Israël klaagde JAHWEH achterna.",
                     "sv1888": "En het geschiedde, van dien dag af, dat de ark des Heeren te Kirjath-jearim bleef, en de dagen werden twintig jaren; en het ganse huis van Israël klaagde den HEERE achterna.",
                     "notes": [
                         {
@@ -7666,14 +7666,14 @@
                 },
                 {
                     "verse": 25,
-                    "text": "En het hele volk kwam in een woud; en daar was honing op het veld.",
-                    "html": "En<sup class=\"note-marker\" data-note=\"49\">49</sup> het hele volk kwam in een woud; en daar was honing op het veld.",
+                    "text": "En het hele land kwam in een woud; en daar was honing op het veld.",
+                    "html": "En<sup class=\"note-marker\" data-note=\"49\">49</sup> het hele land kwam in een woud; en daar was honing op het veld.",
                     "sv1888": "En het ganse volk kwam in een woud; en daar was honig op het veld.",
                     "notes": [
                         {
                             "marker": "49",
                             "kind": "explanatory",
-                            "text": "het hele volk kwam in een woud: Dat is, al het volk van het land; zo ook boven, vers 15 , en onder, vers 29 , en Gen. 41:57 .",
+                            "text": "het hele land kwam in een woud: Dat is, al het volk van het land; zo ook boven, vers 15 , en onder, vers 29 , en Gen. 41:57 .",
                             "sv1888": "het ganse volk kwam in een woud: Dat is, al het volk des lands; alzo ook boven, vers 15 , en onder, vers 29 , en Gen. 41:57 . 1 Samuël 14:15 : En er was een beving in het leger, op het veld en onder het ganse volk; de bezetting en de verdervers beefden ook zelven; ja, het land werd beroerd, want het was een beving Gods. 1 Samuël 14:29 : Toen zeide Jonathan: Mijn vader heeft het land beroerd; zie toch, hoe mijn ogen verlicht zijn, omdat ik een weinig van dezen honig gesmaakt heb; Genesis 41:57 : En alle landen kwamen in Egypte tot Jozef, om te kopen; want de honger was sterk in alle landen."
                         }
                     ],
@@ -15632,8 +15632,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Toen gaf Achis op die dag Ziklag; daarom is Ziklag van de koningen van Juda geweest tot op deze dag.",
-                    "html": "Toen gaf Achis op die dag<sup class=\"note-marker\" data-note=\"10\">10</sup> Ziklag; daarom is Ziklag van de koningen van Juda geweest tot op deze dag.",
+                    "text": "Toen gaf Achis hem op die dag Ziklag; daarom is Ziklag van de koningen van Juda geweest tot op deze dag.",
+                    "html": "Toen gaf Achis hem op die dag Ziklag<sup class=\"note-marker\" data-note=\"10\">10</sup>; daarom is Ziklag van de koningen van Juda geweest tot op deze dag.",
                     "sv1888": "Toen gaf Achis te dien dage Ziklag; daarom is Ziklag van de koningen van Juda geweest tot op dezen dag.",
                     "notes": [
                         {
@@ -16360,8 +16360,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En de vorsten van de Filistijnen trokken daarheen met honderden, en met duizenden; maar David met zijn mannen trokken met Achis in de achtertocht.",
-                    "html": "En de vorsten van de Filistijnen trokken daarheen met honderden, en met duizenden; maar David met zijn mannen trokken met Achis in de achtertocht.",
+                    "text": "En de vorsten van de Filistijnen trokken daarheen met honderden, en met duizenden; maar David en zijn mannen trokken met Achis in de achtertocht.",
+                    "html": "En de vorsten van de Filistijnen trokken daarheen met honderden, en met duizenden; maar David en zijn mannen trokken met Achis in de achtertocht.",
                     "sv1888": "En de vorsten der Filistijnen togen daarheen met honderden, en met duizenden; doch David met zijn mannen togen met Achis in den achtertocht.",
                     "notes": [],
                     "references": []
