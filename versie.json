@@ -1,9 +1,9 @@
 {
     "edition": "ov",
     "name": "OpenVertaling",
-    "version": "1.0.93",
-    "publishedAt": "2026-12-02T20:47:26Z",
-    "message": "Vergelijking met de druk van 1637, leestekens en hoofdletters: vraag en mededeling zoals de druk van 1637 en de grondtekst ze hebben (onder meer Jesaja 36:10, Job 21:17 en 21:20), en o dochter in Psalm 45:11.",
+    "version": "1.0.95",
+    "publishedAt": "2026-12-02T21:01:35Z",
+    "message": "Apocriefe boeken naast de druk van 1637 gelegd: plaatsen waar de digitale tekst van de uitgave van 1888 een woord verlezen had, een woord of zinsdeel miste of een naam verminkt had, hersteld naar de druk van 1637 en de grondtekst.",
     "license": "CC0 1.0 (publiek domein)",
     "source": "https://openvertaling.nl",
     "books": 82,
