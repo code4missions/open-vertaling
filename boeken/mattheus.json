@@ -2384,8 +2384,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "En toen Jezus de menigte zag, is Hij geklommen op een berg, en als Hij neergezeten was, kwamen Zijn discipelen tot Hem.",
-                    "html": "En toen Jezus de menigte zag, is Hij geklommen op een berg, en als Hij neergezeten was, kwamen Zijn discipelen tot Hem.",
+                    "text": "En toen Jezus de menigten zag, is Hij geklommen op een berg, en als Hij neergezeten was, kwamen Zijn discipelen tot Hem.",
+                    "html": "En toen Jezus de menigten zag, is Hij geklommen op een berg, en als Hij neergezeten was, kwamen Zijn discipelen tot Hem.",
                     "sv1888": "En Jezus, de schare ziende, is geklommen op een berg, en als Hij nedergezeten was, kwamen Zijn discipelen tot Hem.",
                     "notes": [],
                     "references": []
@@ -11310,8 +11310,8 @@
                 },
                 {
                     "verse": 42,
-                    "text": "De koningin van het zuiden zal opstaan in het oordeel met dit geslacht, en het veroordelen; want zij is gekomen van het einde van de aarde, om te horen de wijsheid van Salomo; en zie, meer dan Salomo is hier!",
-                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"god-speaks\"><i> De koningin van het zuiden zal opstaan in het oordeel met dit geslacht, en het veroordelen; want zij <span class=\"ov-added\">is</span> gekomen van het einde van de aarde, om te horen de wijsheid van Salomo; en zie, meer dan Salomo <span class=\"ov-added\">is</span> hier!</i></span>",
+                    "text": "De koningin van het zuiden zal opstaan in het oordeel met dit geslacht, en het veroordelen; want zij is gekomen van de einden van de aarde, om te horen de wijsheid van Salomo; en zie, meer dan Salomo is hier!",
+                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"god-speaks\"><i> De koningin van het zuiden zal opstaan in het oordeel met dit geslacht, en het veroordelen; want zij <span class=\"ov-added\">is</span> gekomen van de einden van de aarde, om te horen de wijsheid van Salomo; en zie, meer dan Salomo <span class=\"ov-added\">is</span> hier!</i></span>",
                     "sv1888": "De koningin van het zuiden zal opstaan in het oordeel met dit geslacht, en hetzelve veroordelen; want zij is gekomen van het einde der aarde, om te horen de wijsheid van Salomo; en ziet, meer dan Salomo is hier!",
                     "notes": [
                         {
@@ -11329,7 +11329,7 @@
                         {
                             "marker": "38",
                             "kind": "explanatory",
-                            "text": "einde van de aarde: Dat is, van vergelegen plaatsen.",
+                            "text": "einden van de aarde: Dat is, van vergelegen plaatsen.",
                             "sv1888": "einden der aarde: Dat is, van vergelegen plaatsen."
                         }
                     ],

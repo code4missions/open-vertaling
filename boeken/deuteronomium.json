@@ -12033,8 +12033,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Zo zullen zij een gelijk deel eten, boven zijn verkoping bij de vaders.",
-                    "html": "<sup class=\"note-marker\" data-note=\"6\">6</sup> Zo zullen zij een gelijk deel eten,<sup class=\"note-marker\" data-note=\"7\">7</sup> boven zijn verkoping<sup class=\"note-marker\" data-note=\"8\">8</sup> bij de vaders.",
+                    "text": "Zo zullen zij een gelijk deel eten, boven zijn verkopingen bij de vaders.",
+                    "html": "<sup class=\"note-marker\" data-note=\"6\">6</sup> Zo zullen zij een gelijk deel eten,<sup class=\"note-marker\" data-note=\"7\">7</sup> boven zijn verkopingen<sup class=\"note-marker\" data-note=\"8\">8</sup> bij de vaders.",
                     "sv1888": "Zo zullen zij een gelijk deel eten, boven zijn verkoping bij de vaderen.",
                     "notes": [
                         {
@@ -12046,7 +12046,7 @@
                         {
                             "marker": "7",
                             "kind": "explanatory",
-                            "text": "boven zijn verkoping: Of, boven de verkopingen van een ieder; dat is, boven wat zij hebben en behouden zullen van de prijs van hun verkochte goederen, die zij zullen mogen terugkopen en lossen. Zie Lev. 25:32 , 25:33 .",
+                            "text": "boven zijn verkopingen: Of, boven de verkopingen van een ieder; dat is, boven wat zij hebben en behouden zullen van de prijs van hun verkochte goederen, die zij zullen mogen terugkopen en lossen. Zie Lev. 25:32 , 25:33 .",
                             "sv1888": "boven zijn verkoping: Of, boven eens ieders verkopingen; dat is, boven hetgeen zij hebben en behouden zullen van den prijs hunner verkochte goederen, die zij zullen mogen wederkopen en lossen. Zie Lev. 25:32 , 25:33 . Leviticus 25:32 : Aangaande de steden der Levieten, en de huizen der steden hunner bezitting; de Levieten zullen een eeuwige lossing hebben. Leviticus 25:33 : En als men onder de Levieten lossing zal gedaan hebben, zo zal de koop van het huis en van de stad zijner bezitting in het jubeljaar uitgaan; want de huizen van de steden der Levieten zijn hun bezitting in het midden van de kinderen Israëls."
                         },
                         {
@@ -21117,8 +21117,8 @@
                 },
                 {
                     "verse": 48,
-                    "text": "Daarna sprak JAHWEH tot Mozes, op die dag, en zei:",
-                    "html": "Daarna sprak JAHWEH tot Mozes, op die dag, en zei:",
+                    "text": "Daarna sprak JAHWEH tot Mozes, op dezelfde dag, en zei:",
+                    "html": "Daarna sprak JAHWEH tot Mozes, op dezelfde dag, en zei:",
                     "sv1888": "Daarna sprak de HEERE tot Mozes, op dienzelfden dag, zeggende:",
                     "notes": [],
                     "references": []
