@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
-<osisText osisIDWork="NldOV" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<osisText osisIDWork="OV" osisRefWork="Bible" xml:lang="nl" canonical="true">
 <header>
-<work osisWork="NldOV">
+<work osisWork="OV">
 <title>OpenVertaling</title>
 <description>De Statenvertaling (uitgave 1888, getoetst aan de druk van 1637 en de grondtekst), herzien naar hedendaags Nederlands, met de kanttekeningen van de Statenvertalers.</description>
 <publisher>Didache, Dordrecht</publisher>
 <type type="OSIS">Bible</type>
-<identifier type="OSIS">Bible.nl.NldOV</identifier>
+<identifier type="OSIS">Bible.nl.OV</identifier>
 <source>https://openvertaling.nl</source>
 <language type="IETF">nl</language>
 <rights type="x-copyright">CC0 1.0 Universal: vrij van auteursrecht (publiek domein).</rights>
