@@ -42086,8 +42086,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "U zaad van Abraham, Zijn knecht, u kinderen van Jakob, Zijn uitverkorene!",
-                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup> U zaad van Abraham, Zijn knecht, u kinderen van<sup class=\"note-marker\" data-note=\"8\">8</sup> Jakob, Zijn uitverkorene!",
+                    "text": "U zaad van Abraham, Zijn knecht, u kinderen van Jakob, Zijn uitverkorenen!",
+                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup> U zaad van Abraham, Zijn knecht, u kinderen van<sup class=\"note-marker\" data-note=\"8\">8</sup> Jakob, Zijn uitverkorenen!",
                     "sv1888": "Gij zaad van Abraham, Zijn knecht, gij kinderen van Jakob, Zijn uitverkorene!",
                     "notes": [
                         {
@@ -42099,7 +42099,7 @@
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "Zijn uitverkorene: Te weten, Gods uitverkorenen.",
+                            "text": "Zijn uitverkorenen: Te weten, Gods uitverkorenen.",
                             "sv1888": "Zijn uitverkorene: Te weten, Gods uitverkorenen."
                         }
                     ],

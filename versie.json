@@ -1,9 +1,9 @@
 {
     "edition": "ov",
     "name": "OpenVertaling",
-    "version": "1.0.98",
-    "publishedAt": "2026-12-03T13:55:26Z",
-    "message": "Besluiten op voorstellen van lezers: aanroeren is aanraken, voer voort is ging voort, dolen is dwalen, zich roeren is zich bewegen, stellen is plaatsen waar het plaatsen is, deksel is bedekking, en losse plaatsen in Genesis 2–29.",
+    "version": "1.0.99",
+    "publishedAt": "2026-12-03T14:08:55Z",
+    "message": "Vergelijking met de druk van 1637: plaatsen waar de uitgave van 1888 afwijkt van de druk van 1637 en de grondtekst, hersteld naar de lezing van 1637.",
     "license": "CC0 1.0 (publiek domein)",
     "source": "https://openvertaling.nl",
     "books": 82,

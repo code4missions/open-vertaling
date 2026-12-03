@@ -5,7 +5,7 @@
         "testament": "AP",
         "order": 46
     },
-    "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 Baruch schrijft een boek in Babylonië. 3 En hij leest het voor aan koning Jechonja en aan het volk. 5 Toen zij dit hoorden, weenden zij en vastten. 6 De Joden zenden geld naar Jeruzalem 10 om te offeren. 11 Zij vermanen hen te bidden voor Nebukadnezar 14 en dit boek te lezen 15 en hun zonden te belijden.",
+    "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 Baruch schrijft een boek in Babylonië. 3 En hij leest het voor aan koning Jechonia en aan het volk. 5 Toen zij dit hoorden, weenden zij en vastten. 6 De Joden zenden geld naar Jeruzalem 10 om te offeren. 11 Zij vermanen hen te bidden voor Nebukadnezar 14 en dit boek te lezen 15 en hun zonden te belijden.",
     "chapters": [
         {
             "chapter": 1,
@@ -1499,8 +1499,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "En de priesters zitten in hun tempels, met gescheurde rokken aan, en hun hoofden en baarden kaal afgeschoren, en hun hoofden zijn ongedekt?",
-                    "html": "<span class=\"direct-speech\"><i>En de priesters zitten in hun tempels, met gescheurde rokken aan, en hun hoofden en baarden kaal afgeschoren, en hun hoofden zijn ongedekt?</i></span>",
+                    "text": "En de priesters zitten in hun tempels, met gescheurde rokken aan, en hun hoofden en baarden kaal afgeschoren, en hun hoofden zijn ongedekt.",
+                    "html": "<span class=\"direct-speech\"><i>En de priesters zitten in hun tempels, met gescheurde rokken aan, en hun hoofden en baarden kaal afgeschoren, en hun hoofden zijn ongedekt.</i></span>",
                     "sv1888": "En de priesters zitten in hun tempels, hebbende gescheurde rokken aan, en hun hoofden en baarden kaal afgeschoren, en hun hoofden zijn ongedekt?",
                     "notes": [],
                     "references": []
