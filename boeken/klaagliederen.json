@@ -24,7 +24,7 @@
                 {
                     "verse": 1,
                     "text": "א Aleph. Hoe zit die stad zo eenzaam, die vol volk was, zij is als een weduwe geworden, zij, die groot was onder de heidenen, een vorstin onder de gewesten, is schatplichtig geworden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup> <span class=\"acrostichon\">א Aleph.</span><sup class=\"note-marker\" data-note=\"2\">2</sup> Hoe zit<sup class=\"note-marker\" data-note=\"3\">3</sup> die stad<sup class=\"note-marker\" data-note=\"4\">4</sup> zo eenzaam, die<sup class=\"note-marker\" data-note=\"5\">5</sup> vol volk was, zij is<sup class=\"note-marker\" data-note=\"6\">6</sup> als een weduwe geworden, zij, die groot was onder de heidenen,<sup class=\"note-marker\" data-note=\"7\">7</sup> een vorstin onder de gewesten, is<sup class=\"note-marker\" data-note=\"8\">8</sup> schatplichtig geworden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup> <span class=\"acrostichon\">א Aleph.</span> <sup class=\"note-marker\" data-note=\"2\">2</sup>Hoe zit <sup class=\"note-marker\" data-note=\"3\">3</sup>die stad <sup class=\"note-marker\" data-note=\"4\">4</sup>zo eenzaam, die <sup class=\"note-marker\" data-note=\"5\">5</sup>vol volk was, zij is <sup class=\"note-marker\" data-note=\"6\">6</sup>als een weduwe geworden, zij, die groot was onder de heidenen, <sup class=\"note-marker\" data-note=\"7\">7</sup>een vorstin onder de gewesten, is <sup class=\"note-marker\" data-note=\"8\">8</sup>schatplichtig geworden.",
                     "sv1888": "Aleph. Hoe zit die stad zo eenzaam, die vol volks was, zij is als een weduwe geworden, zij, die groot was onder de heidenen, een vorstin onder de landschappen, is schatplichtig geworden.",
                     "notes": [
                         {
@@ -81,7 +81,7 @@
                 {
                     "verse": 2,
                     "text": "ב Beth. Zij weent steeds in de nacht, en haar tranen lopen over haar wangen; zij heeft geen trooster onder al haar liefhebbers; al haar vrienden hebben trouweloos met haar gehandeld, zij zijn haar tot vijanden geworden.",
-                    "html": "<span class=\"acrostichon\">ב Beth.</span><sup class=\"note-marker\" data-note=\"9\">9</sup><sup class=\"note-marker\" data-note=\"a\">a</sup> Zij<sup class=\"note-marker\" data-note=\"10\">10</sup> weent<sup class=\"note-marker\" data-note=\"11\">11</sup> steeds<sup class=\"note-marker\" data-note=\"12\">12</sup> in de nacht, en haar tranen lopen over haar wangen; zij heeft geen trooster<sup class=\"note-marker\" data-note=\"13\">13</sup> onder al haar liefhebbers; al haar<sup class=\"note-marker\" data-note=\"14\">14</sup> vrienden hebben trouweloos<sup class=\"note-marker\" data-note=\"15\">15</sup> met haar gehandeld,<sup class=\"note-marker\" data-note=\"16\">16</sup> zij zijn haar tot vijanden geworden.",
+                    "html": "<span class=\"acrostichon\">ב Beth.</span> <sup class=\"note-marker\" data-note=\"9\">9</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>Zij <sup class=\"note-marker\" data-note=\"10\">10</sup>weent <sup class=\"note-marker\" data-note=\"11\">11</sup>steeds <sup class=\"note-marker\" data-note=\"12\">12</sup>in de nacht, en haar tranen lopen over haar wangen; zij heeft geen trooster <sup class=\"note-marker\" data-note=\"13\">13</sup>onder al haar liefhebbers; al haar <sup class=\"note-marker\" data-note=\"14\">14</sup>vrienden hebben trouweloos <sup class=\"note-marker\" data-note=\"15\">15</sup>met haar gehandeld, <sup class=\"note-marker\" data-note=\"16\">16</sup>zij zijn haar tot vijanden geworden.",
                     "sv1888": "Beth. Zij weent steeds des nachts, en haar tranen lopen over haar kinnebakken; zij heeft geen trooster onder al haar liefhebbers; al haar vrienden hebben trouwelooslijk met haar gehandeld, zij zijn haar tot vijanden geworden.",
                     "notes": [
                         {
@@ -152,7 +152,7 @@
                 {
                     "verse": 3,
                     "text": "ג Gimel. Juda is in gevangenis gegaan vanwege de ellende, en vanwege de veelheid van de dienstbaarheid; zij woont onder de heidenen, zij vindt geen rust; al haar vervolgers achterhalen ze tussen de engten.",
-                    "html": "<span class=\"acrostichon\">ג Gimel.</span><sup class=\"note-marker\" data-note=\"17\">17</sup> Juda<sup class=\"note-marker\" data-note=\"18\">18</sup> is in gevangenis gegaan vanwege de ellende, en vanwege de veelheid van de dienstbaarheid;<sup class=\"note-marker\" data-note=\"19\">19</sup> zij<sup class=\"note-marker\" data-note=\"20\">20</sup><sup class=\"note-marker\" data-note=\"21\">21</sup> woont onder de heidenen, zij vindt geen rust; al haar vervolgers<sup class=\"note-marker\" data-note=\"22\">22</sup> achterhalen<sup class=\"note-marker\" data-note=\"23\">23</sup> ze tussen de engten.",
+                    "html": "<span class=\"acrostichon\">ג Gimel.</span> <sup class=\"note-marker\" data-note=\"17\">17</sup>Juda <sup class=\"note-marker\" data-note=\"18\">18</sup>is in gevangenis gegaan vanwege de ellende, en vanwege de veelheid van de dienstbaarheid; <sup class=\"note-marker\" data-note=\"19\">19</sup>zij <sup class=\"note-marker\" data-note=\"20\">20</sup><sup class=\"note-marker\" data-note=\"21\">21</sup>woont onder de heidenen, zij vindt geen rust; al haar vervolgers <sup class=\"note-marker\" data-note=\"22\">22</sup>achterhalen <sup class=\"note-marker\" data-note=\"23\">23</sup>ze tussen de engten.",
                     "sv1888": "Gimel. Juda is in gevangenis gegaan vanwege de ellende, en vanwege de veelheid der dienstbaarheid; zij woont onder de heidenen, zij vindt geen rust; al haar vervolgers achterhalen ze tussen de engten.",
                     "notes": [
                         {
@@ -203,7 +203,7 @@
                 {
                     "verse": 4,
                     "text": "ד Daleth. De wegen Sions treuren, omdat niemand op het feest komt; al haar poorten zijn woest, haar priesters zuchten: haar jonkvrouwen zijn bedroefd, en zij zelf is in bitterheid.",
-                    "html": "<span class=\"acrostichon\">ד Daleth.</span><sup class=\"note-marker\" data-note=\"24\">24</sup> De wegen Sions<sup class=\"note-marker\" data-note=\"25\">25</sup> treuren, omdat niemand<sup class=\"note-marker\" data-note=\"26\">26</sup> op het feest komt; al<sup class=\"note-marker\" data-note=\"27\">27</sup> haar<sup class=\"note-marker\" data-note=\"28\">28</sup> poorten zijn woest, haar priesters<sup class=\"note-marker\" data-note=\"29\">29</sup> zuchten: haar jonkvrouwen zijn bedroefd, en<sup class=\"note-marker\" data-note=\"30\">30</sup> zij zelf <span class=\"ov-added\">is</span> in bitterheid.",
+                    "html": "<span class=\"acrostichon\">ד Daleth.</span> <sup class=\"note-marker\" data-note=\"24\">24</sup>De wegen Sions <sup class=\"note-marker\" data-note=\"25\">25</sup>treuren, omdat niemand <sup class=\"note-marker\" data-note=\"26\">26</sup>op het feest komt; al <sup class=\"note-marker\" data-note=\"27\">27</sup>haar <sup class=\"note-marker\" data-note=\"28\">28</sup>poorten zijn woest, haar priesters <sup class=\"note-marker\" data-note=\"29\">29</sup>zuchten: haar jonkvrouwen zijn bedroefd, en <sup class=\"note-marker\" data-note=\"30\">30</sup>zij zelf <span class=\"ov-added\">is</span> in bitterheid.",
                     "sv1888": "Daleth. De wegen Sions treuren, omdat niemand op het feest komt; al haar poorten zijn woest, haar priesters zuchten: haar jonkvrouwen zijn bedroefd, en zij zelve is in bitterheid.",
                     "notes": [
                         {
@@ -254,7 +254,7 @@
                 {
                     "verse": 5,
                     "text": "ה He. Haar tegenstanders zijn tot hoofd geworden, haar vijanden zijn gerust; omdat haar JAHWEH bedroefd heeft, vanwege de veelheid van haar overtredingen; haar kinderen gaan heen in de gevangenis voor het aangezicht van de tegenstanders.",
-                    "html": "<span class=\"acrostichon\">ה He.</span> Haar tegenstanders zijn<sup class=\"note-marker\" data-note=\"31\">31</sup> tot hoofd geworden, haar vijanden<sup class=\"note-marker\" data-note=\"32\">32</sup> zijn gerust;<sup class=\"note-marker\" data-note=\"33\">33</sup> omdat haar JAHWEH bedroefd heeft, vanwege de veelheid van haar overtredingen; haar kinderen gaan heen<sup class=\"note-marker\" data-note=\"34\">34</sup> in de gevangenis<sup class=\"note-marker\" data-note=\"35\">35</sup><sup class=\"note-marker\" data-note=\"36\">36</sup> voor het aangezicht van de tegenstanders.",
+                    "html": "<span class=\"acrostichon\">ה He.</span> Haar tegenstanders zijn <sup class=\"note-marker\" data-note=\"31\">31</sup>tot hoofd geworden, haar vijanden <sup class=\"note-marker\" data-note=\"32\">32</sup>zijn gerust; <sup class=\"note-marker\" data-note=\"33\">33</sup>omdat haar JAHWEH bedroefd heeft, vanwege de veelheid van haar overtredingen; haar kinderen gaan heen <sup class=\"note-marker\" data-note=\"34\">34</sup>in de gevangenis <sup class=\"note-marker\" data-note=\"35\">35</sup><sup class=\"note-marker\" data-note=\"36\">36</sup>voor het aangezicht van de tegenstanders.",
                     "sv1888": "He. Haar tegenpartijders zijn ten hoofd geworden, haar vijanden zijn gerust; omdat haar de HEERE bedroefd heeft, vanwege de veelheid harer overtredingen; haar kinderkens gaan henen in de gevangenis voor het aangezicht des tegenpartijders.",
                     "notes": [
                         {
@@ -299,7 +299,7 @@
                 {
                     "verse": 6,
                     "text": "ו Vau. En van de dochter van Sion is al haar sieraad weggegaan; haar vorsten zijn als de herten, die geen weide vinden, en zij gaan krachteloos heen voor het aangezicht van de vervolger.",
-                    "html": "<span class=\"acrostichon\">ו Vau.</span> En<sup class=\"note-marker\" data-note=\"37\">37</sup> van de dochter van Sion is<sup class=\"note-marker\" data-note=\"38\">38</sup> al haar sieraad weggegaan; haar vorsten<sup class=\"note-marker\" data-note=\"39\">39</sup> zijn als de herten,<sup class=\"note-marker\" data-note=\"40\">40</sup> die geen weide vinden, en<sup class=\"note-marker\" data-note=\"41\">41</sup> zij gaan krachteloos heen voor het aangezicht van de vervolger.",
+                    "html": "<span class=\"acrostichon\">ו Vau.</span> En <sup class=\"note-marker\" data-note=\"37\">37</sup>van de dochter van Sion is <sup class=\"note-marker\" data-note=\"38\">38</sup>al haar sieraad weggegaan; haar vorsten <sup class=\"note-marker\" data-note=\"39\">39</sup>zijn als de herten, <sup class=\"note-marker\" data-note=\"40\">40</sup>die geen weide vinden, en <sup class=\"note-marker\" data-note=\"41\">41</sup>zij gaan krachteloos heen voor het aangezicht van de vervolger.",
                     "sv1888": "Vau. En van de dochter Sions is al haar sieraad weggegaan; haar vorsten zijn als de herten, die geen weide vinden, en zij gaan krachteloos henen voor het aangezicht des vervolgers.",
                     "notes": [
                         {
@@ -338,7 +338,7 @@
                 {
                     "verse": 7,
                     "text": "ז Zain. Jeruzalem is, in de dagen van haar ellende en van haar veelvuldige ballingschap, indachtig aan al haar gewenste dingen, die zij van oude dagen af gehad heeft; omdat haar volk door de hand van de tegenstanders valt, en zij geen helper heeft; de tegenstanders zien haar aan, zij spotten met haar rustdagen.",
-                    "html": "<span class=\"acrostichon\">ז Zain.</span> Jeruzalem is,<sup class=\"note-marker\" data-note=\"42\">42</sup> in de dagen van haar ellende en van haar<sup class=\"note-marker\" data-note=\"43\">43</sup> veelvuldige ballingschap, indachtig<sup class=\"note-marker\" data-note=\"44\">44</sup> aan al haar gewenste dingen, die zij<sup class=\"note-marker\" data-note=\"45\">45</sup> van oude dagen af gehad heeft; omdat haar volk door de hand van de tegenstanders valt, en zij geen helper heeft; de tegenstanders<sup class=\"note-marker\" data-note=\"46\">46</sup> zien haar aan, zij spotten<sup class=\"note-marker\" data-note=\"47\">47</sup> met haar rustdagen.",
+                    "html": "<span class=\"acrostichon\">ז Zain.</span> Jeruzalem is, <sup class=\"note-marker\" data-note=\"42\">42</sup>in de dagen van haar ellende en van haar <sup class=\"note-marker\" data-note=\"43\">43</sup>veelvuldige ballingschap, indachtig <sup class=\"note-marker\" data-note=\"44\">44</sup>aan al haar gewenste dingen, die zij <sup class=\"note-marker\" data-note=\"45\">45</sup>van oude dagen af gehad heeft; omdat haar volk door de hand van de tegenstanders valt, en zij geen helper heeft; de tegenstanders <sup class=\"note-marker\" data-note=\"46\">46</sup>zien haar aan, zij spotten <sup class=\"note-marker\" data-note=\"47\">47</sup>met haar rustdagen.",
                     "sv1888": "Zain. Jeruzalem is, in de dagen harer ellende en harer veelvuldige ballingschap, indachtig aan al haar gewenste dingen, die zij van oude dagen af gehad heeft; dewijl haar volk door de hand des tegenpartijders valt, en zij geen helper heeft; de tegenpartijders zien haar aan, zij spotten met haar rustdagen.",
                     "notes": [
                         {
@@ -383,7 +383,7 @@
                 {
                     "verse": 8,
                     "text": "ח Cheth. Jeruzalem heeft zwaar gezondigd, daarom is zij als een afgezonderde vrouw geworden; allen, die haar eerden, achten haar onwaard, omdat zij haar naaktheid gezien hebben; zij zucht ook, en zij is achteruit gekeerd.",
-                    "html": "<span class=\"acrostichon\">ח Cheth.</span> Jeruzalem<sup class=\"note-marker\" data-note=\"48\">48</sup> heeft zwaar gezondigd, daarom is zij<sup class=\"note-marker\" data-note=\"49\">49</sup> als een afgezonderde vrouw geworden;<sup class=\"note-marker\" data-note=\"50\">50</sup> allen, die haar eerden, achten haar onwaard, omdat<sup class=\"note-marker\" data-note=\"51\">51</sup><sup class=\"note-marker\" data-note=\"b\">b</sup> zij haar naaktheid gezien hebben;<sup class=\"note-marker\" data-note=\"52\">52</sup> zij zucht ook, en<sup class=\"note-marker\" data-note=\"53\">53</sup> zij is achteruit gekeerd.",
+                    "html": "<span class=\"acrostichon\">ח Cheth.</span> Jeruzalem <sup class=\"note-marker\" data-note=\"48\">48</sup>heeft zwaar gezondigd, daarom is zij <sup class=\"note-marker\" data-note=\"49\">49</sup>als een afgezonderde vrouw geworden; <sup class=\"note-marker\" data-note=\"50\">50</sup>allen, die haar eerden, achten haar onwaard, omdat <sup class=\"note-marker\" data-note=\"51\">51</sup><sup class=\"note-marker\" data-note=\"b\">b</sup>zij haar naaktheid gezien hebben; <sup class=\"note-marker\" data-note=\"52\">52</sup>zij zucht ook, en <sup class=\"note-marker\" data-note=\"53\">53</sup>zij is achteruit gekeerd.",
                     "sv1888": "Cheth. Jeruzalem heeft zwaarlijk gezondigd, daarom is zij als een afgezonderde vrouw geworden; allen, die haar eerden, achten haar onwaard, dewijl zij haar naaktheid gezien hebben; zij zucht ook, en zij is achterwaarts gekeerd.",
                     "notes": [
                         {
@@ -442,7 +442,7 @@
                 {
                     "verse": 9,
                     "text": "ט Teth. Haar onreinheid is in haar zomen, zij heeft niet gedacht aan haar uiterste, daarom is zij wonderbaarlijk omlaag gedaald; zij heeft geen trooster. JAHWEH! zie mijn ellende aan, want de vijand maakt zich groot.",
-                    "html": "<span class=\"acrostichon\">ט Teth.</span><sup class=\"note-marker\" data-note=\"54\">54</sup> Haar onreinheid<sup class=\"note-marker\" data-note=\"55\">55</sup> is in haar zomen, zij heeft niet gedacht<sup class=\"note-marker\" data-note=\"56\">56</sup> aan haar<sup class=\"note-marker\" data-note=\"c\">c</sup> uiterste, daarom is zij<sup class=\"note-marker\" data-note=\"57\">57</sup> wonderbaarlijk omlaag<sup class=\"note-marker\" data-note=\"58\">58</sup> gedaald; zij heeft geen trooster.<sup class=\"note-marker\" data-note=\"59\">59</sup> JAHWEH!<sup class=\"note-marker\" data-note=\"60\">60</sup> zie mijn ellende aan, want de vijand<sup class=\"note-marker\" data-note=\"61\">61</sup> maakt zich groot.",
+                    "html": "<span class=\"acrostichon\">ט Teth.</span> <sup class=\"note-marker\" data-note=\"54\">54</sup>Haar onreinheid <sup class=\"note-marker\" data-note=\"55\">55</sup>is in haar zomen, zij heeft niet gedacht <sup class=\"note-marker\" data-note=\"56\">56</sup>aan haar <sup class=\"note-marker\" data-note=\"c\">c</sup>uiterste, daarom is zij <sup class=\"note-marker\" data-note=\"57\">57</sup>wonderbaarlijk omlaag <sup class=\"note-marker\" data-note=\"58\">58</sup>gedaald; zij heeft geen trooster. <sup class=\"note-marker\" data-note=\"59\">59</sup>JAHWEH! <sup class=\"note-marker\" data-note=\"60\">60</sup>zie mijn ellende aan, want de vijand <sup class=\"note-marker\" data-note=\"61\">61</sup>maakt zich groot.",
                     "sv1888": "Teth. Haar onreinheid is in haar zomen, zij heeft niet gedacht aan haar uiterste, daarom is zij wonderbaarlijk omlaag gedaald; zij heeft geen trooster. HEERE, zie mijn ellende aan, want de vijand maakt zich groot.",
                     "notes": [
                         {
@@ -513,7 +513,7 @@
                 {
                     "verse": 10,
                     "text": "י Jod. De tegenstander heeft zijn hand aan al haar gewenste dingen uitgebreid; immers heeft zij aangezien, dat de heidenen in haar heiligdom gingen, waarvan U geboden had, dat zij in Uw gemeente niet komen zouden.",
-                    "html": "<span class=\"acrostichon\">י Jod.</span><sup class=\"note-marker\" data-note=\"62\">62</sup> De tegenstander heeft zijn hand aan al<sup class=\"note-marker\" data-note=\"63\">63</sup> haar gewenste dingen uitgebreid; immers heeft<sup class=\"note-marker\" data-note=\"64\">64</sup> zij aangezien, dat<sup class=\"note-marker\" data-note=\"65\">65</sup> de heidenen<sup class=\"note-marker\" data-note=\"66\">66</sup> in haar heiligdom gingen,<sup class=\"note-marker\" data-note=\"67\">67</sup> waarvan U geboden had,<sup class=\"note-marker\" data-note=\"68\">68</sup> dat zij in Uw gemeente niet komen zouden.",
+                    "html": "<span class=\"acrostichon\">י Jod.</span> <sup class=\"note-marker\" data-note=\"62\">62</sup>De tegenstander heeft zijn hand aan al <sup class=\"note-marker\" data-note=\"63\">63</sup>haar gewenste dingen uitgebreid; immers heeft <sup class=\"note-marker\" data-note=\"64\">64</sup>zij aangezien, dat <sup class=\"note-marker\" data-note=\"65\">65</sup>de heidenen <sup class=\"note-marker\" data-note=\"66\">66</sup>in haar heiligdom gingen, <sup class=\"note-marker\" data-note=\"67\">67</sup>waarvan U geboden had, <sup class=\"note-marker\" data-note=\"68\">68</sup>dat zij in Uw gemeente niet komen zouden.",
                     "sv1888": "Jod. De tegenpartijder heeft zijn hand aan al haar gewenste dingen uitgebreid; immers heeft zij aangezien, dat de heidenen in haar heiligdom gingen, waarvan Gij geboden hadt, dat zij in Uw gemeente niet komen zouden.",
                     "notes": [
                         {
@@ -564,7 +564,7 @@
                 {
                     "verse": 11,
                     "text": "כ Caph. Al haar volk zucht, brood zoekend, zij hebben hun gewenste dingen voor voedsel gegeven, om de ziel op te frissen. Zie, JAHWEH! en aanschouw, dat ik onwaard geworden ben.",
-                    "html": "<span class=\"acrostichon\">כ Caph.</span><sup class=\"note-marker\" data-note=\"69\">69</sup> Al haar volk zucht,<sup class=\"note-marker\" data-note=\"70\">70</sup><sup class=\"note-marker\" data-note=\"d\">d</sup> brood zoekend, zij hebben hun gewenste dingen voor voedsel gegeven,<sup class=\"note-marker\" data-note=\"71\">71</sup> om de ziel op te frissen.<sup class=\"note-marker\" data-note=\"72\">72</sup> Zie, JAHWEH! en aanschouw, dat<sup class=\"note-marker\" data-note=\"73\">73</sup> ik<sup class=\"note-marker\" data-note=\"74\">74</sup> onwaard geworden ben.",
+                    "html": "<span class=\"acrostichon\">כ Caph.</span> <sup class=\"note-marker\" data-note=\"69\">69</sup>Al haar volk zucht, <sup class=\"note-marker\" data-note=\"70\">70</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>brood zoekend, zij hebben hun gewenste dingen voor voedsel gegeven, <sup class=\"note-marker\" data-note=\"71\">71</sup>om de ziel op te frissen. <sup class=\"note-marker\" data-note=\"72\">72</sup>Zie, JAHWEH! en aanschouw, dat <sup class=\"note-marker\" data-note=\"73\">73</sup>ik <sup class=\"note-marker\" data-note=\"74\">74</sup>onwaard geworden ben.",
                     "sv1888": "Caph. Al haar volk zucht, brood zoekende, zij hebben hun gewenste dingen voor spijs gegeven, om de ziel te verkwikken. Zie, HEERE, en aanschouw, dat ik onwaard geworden ben.",
                     "notes": [
                         {
@@ -623,7 +623,7 @@
                 {
                     "verse": 12,
                     "text": "ל Lamed. Gaat het u niet aan, u allen, die over weg gaat? Aanschouw het en zie, of er een smart zij gelijk mijn smart, die mij aangedaan is, waarmee JAHWEH mij bedroefd heeft op de dag van de hitte van Zijn toorn.",
-                    "html": "<span class=\"acrostichon\">ל Lamed.</span><sup class=\"note-marker\" data-note=\"75\">75</sup> Gaat het u niet aan, u allen, die over weg gaat? Aanschouw het en zie,<sup class=\"note-marker\" data-note=\"76\">76</sup> of er een smart zij gelijk mijn smart, die mij aangedaan is, waarmee JAHWEH mij bedroefd heeft op de dag van de hitte van Zijn toorn.",
+                    "html": "<span class=\"acrostichon\">ל Lamed.</span> <sup class=\"note-marker\" data-note=\"75\">75</sup>Gaat het u niet aan, u allen, die over weg gaat? Aanschouw het en zie, <sup class=\"note-marker\" data-note=\"76\">76</sup>of er een smart zij gelijk mijn smart, die mij aangedaan is, waarmee JAHWEH mij bedroefd heeft op de dag van de hitte van Zijn toorn.",
                     "sv1888": "Lamed. Gaat het ulieden niet aan, gij allen, die over weg gaat? Schouwt het aan en ziet, of er een smart zij gelijk mijn smart, die mij aangedaan is, waarmede de HEERE mij bedroefd heeft ten dage der hittigheid Zijns toorns.",
                     "notes": [
                         {
@@ -644,7 +644,7 @@
                 {
                     "verse": 13,
                     "text": "מ Mem. Van de hoogte heeft Hij een vuur in mijn beenderen gezonden, waarover Hij geheerst heeft; Hij heeft voor mijn voeten een net uitgebreid, Hij heeft mij achteruit doen keren, Hij heeft mij woest en ziek gemaakt de hele dag.",
-                    "html": "<span class=\"acrostichon\">מ Mem.</span><sup class=\"note-marker\" data-note=\"77\">77</sup> Van de hoogte heeft<sup class=\"note-marker\" data-note=\"78\">78</sup> Hij<sup class=\"note-marker\" data-note=\"79\">79</sup> een vuur<sup class=\"note-marker\" data-note=\"80\">80</sup> in mijn beenderen gezonden,<sup class=\"note-marker\" data-note=\"81\">81</sup> waarover Hij geheerst heeft;<sup class=\"note-marker\" data-note=\"82\">82</sup> Hij heeft voor mijn voeten een net uitgebreid,<sup class=\"note-marker\" data-note=\"83\">83</sup> Hij heeft mij achteruit doen keren, Hij heeft mij woest en ziek<sup class=\"note-marker\" data-note=\"84\">84</sup> gemaakt de hele dag.",
+                    "html": "<span class=\"acrostichon\">מ Mem.</span> <sup class=\"note-marker\" data-note=\"77\">77</sup>Van de hoogte heeft <sup class=\"note-marker\" data-note=\"78\">78</sup>Hij <sup class=\"note-marker\" data-note=\"79\">79</sup>een vuur <sup class=\"note-marker\" data-note=\"80\">80</sup>in mijn beenderen gezonden, <sup class=\"note-marker\" data-note=\"81\">81</sup>waarover Hij geheerst heeft; <sup class=\"note-marker\" data-note=\"82\">82</sup>Hij heeft voor mijn voeten een net uitgebreid, <sup class=\"note-marker\" data-note=\"83\">83</sup>Hij heeft mij achteruit doen keren, Hij heeft mij woest en ziek <sup class=\"note-marker\" data-note=\"84\">84</sup>gemaakt de hele dag.",
                     "sv1888": "Mem. Van de hoogte heeft Hij een vuur in mijn beenderen gezonden, waarover Hij geheerst heeft; Hij heeft voor mijn voeten een net uitgebreid, Hij heeft mij achterwaarts doen keren, Hij heeft mij woest en ziek gemaakt den gansen dag.",
                     "notes": [
                         {
@@ -701,7 +701,7 @@
                 {
                     "verse": 14,
                     "text": "נ Nun. Het juk van mijn overtredingen is aangebonden door Zijn hand, zij zijn samengevlochten, zij zijn op mijn hals geklommen; Hij heeft mijn kracht doen vervallen; de Heere heeft mij in hun handen gegeven, ik kan niet opstaan.",
-                    "html": "<span class=\"acrostichon\">נ Nun.</span><sup class=\"note-marker\" data-note=\"85\">85</sup> Het juk van mijn overtredingen is aangebonden door Zijn<sup class=\"note-marker\" data-note=\"86\">86</sup> hand, zij zijn samengevlochten, zij zijn op mijn hals<sup class=\"note-marker\" data-note=\"87\">87</sup> geklommen; Hij heeft mijn kracht doen<sup class=\"note-marker\" data-note=\"88\">88</sup> vervallen; de Heere heeft mij<sup class=\"note-marker\" data-note=\"89\">89</sup> in hun handen gegeven,<sup class=\"note-marker\" data-note=\"90\">90</sup> ik kan niet opstaan.",
+                    "html": "<span class=\"acrostichon\">נ Nun.</span> <sup class=\"note-marker\" data-note=\"85\">85</sup>Het juk van mijn overtredingen is aangebonden door Zijn <sup class=\"note-marker\" data-note=\"86\">86</sup>hand, zij zijn samengevlochten, zij zijn op mijn hals <sup class=\"note-marker\" data-note=\"87\">87</sup>geklommen; Hij heeft mijn kracht doen <sup class=\"note-marker\" data-note=\"88\">88</sup>vervallen; de Heere heeft mij <sup class=\"note-marker\" data-note=\"89\">89</sup>in hun handen gegeven, <sup class=\"note-marker\" data-note=\"90\">90</sup>ik kan niet opstaan.",
                     "sv1888": "Nun. Het juk mijner overtredingen is aangebonden door Zijn hand, zij zijn samengevlochten, zij zijn op mijn hals geklommen; Hij heeft mijn kracht doen vervallen; de HEERE heeft mij in hun handen gegeven, ik kan niet opstaan.",
                     "notes": [
                         {
@@ -752,7 +752,7 @@
                 {
                     "verse": 15,
                     "text": "ס Samech. De Heere heeft al mijn sterken in het midden van mij vertreden; Hij heeft een bijeenkomst over mij uitgeroepen, om mijn jongemannen te verbreken; de Heere heeft de wijnpers van de jonkvrouw, van de dochter van Juda, aangetreden.",
-                    "html": "<span class=\"acrostichon\">ס Samech.</span> De Heere heeft al mijn sterken<sup class=\"note-marker\" data-note=\"92\">92</sup> in het midden van mij vertreden;<sup class=\"note-marker\" data-note=\"93\">93</sup> Hij heeft een bijeenkomst<sup class=\"note-marker\" data-note=\"94\">94</sup> over mij uitgeroepen, om mijn<sup class=\"note-marker\" data-note=\"95\">95</sup> jongemannen te verbreken;<sup class=\"note-marker\" data-note=\"96\">96</sup> de Heere heeft de wijnpers van de jonkvrouw, van de dochter van Juda, aangetreden.",
+                    "html": "<span class=\"acrostichon\">ס Samech.</span> De Heere heeft al mijn sterken <sup class=\"note-marker\" data-note=\"92\">92</sup>in het midden van mij vertreden; <sup class=\"note-marker\" data-note=\"93\">93</sup>Hij heeft een bijeenkomst <sup class=\"note-marker\" data-note=\"94\">94</sup>over mij uitgeroepen, om mijn <sup class=\"note-marker\" data-note=\"95\">95</sup>jongemannen te verbreken; <sup class=\"note-marker\" data-note=\"96\">96</sup>de Heere heeft de wijnpers van de jonkvrouw, van de dochter van Juda, aangetreden.",
                     "sv1888": "Samech. De Heere heeft al mijn sterken in het midden van mij vertreden; Hij heeft een bijeenkomst over mij uitgeroepen, om mijn jongelingen te verbreken; de Heere heeft de wijnpers der jonkvrouw, der dochter van Juda, aangetreden.",
                     "notes": [
                         {
@@ -797,7 +797,7 @@
                 {
                     "verse": 16,
                     "text": "ע Ain. Omwille van deze dingen ween ik; mijn oog, mijn oog stroomt van water, omdat de trooster, die mijn ziel zou opfrissen, ver van mij is; mijn kinderen zijn verwoest, omdat de vijand de overhand heeft.",
-                    "html": "<span class=\"acrostichon\">ע Ain.</span> Omwille van deze dingen ween ik;<sup class=\"note-marker\" data-note=\"e\">e</sup> mijn oog, mijn oog<sup class=\"note-marker\" data-note=\"98\">98</sup> stroomt van water, omdat<sup class=\"note-marker\" data-note=\"99\">99</sup> de trooster, die mijn ziel zou<sup class=\"note-marker\" data-note=\"100\">100</sup> opfrissen, ver van mij <span class=\"ov-added\">is</span>;<sup class=\"note-marker\" data-note=\"101\">101</sup> mijn kinderen<sup class=\"note-marker\" data-note=\"102\">102</sup> zijn verwoest,<sup class=\"note-marker\" data-note=\"103\">103</sup> omdat de vijand de overhand heeft.",
+                    "html": "<span class=\"acrostichon\">ע Ain.</span> Omwille van deze dingen ween ik; <sup class=\"note-marker\" data-note=\"e\">e</sup>mijn oog, mijn oog <sup class=\"note-marker\" data-note=\"98\">98</sup>stroomt van water, omdat <sup class=\"note-marker\" data-note=\"99\">99</sup>de trooster, die mijn ziel zou <sup class=\"note-marker\" data-note=\"100\">100</sup>opfrissen, ver van mij <span class=\"ov-added\">is</span>; <sup class=\"note-marker\" data-note=\"101\">101</sup>mijn kinderen <sup class=\"note-marker\" data-note=\"102\">102</sup>zijn verwoest, <sup class=\"note-marker\" data-note=\"103\">103</sup>omdat de vijand de overhand heeft.",
                     "sv1888": "Ain. Om dezer dingen wille ween ik; mijn oog, mijn oog vliet af van water, omdat de trooster, die mijn ziel zou verkwikken, verre van mij is; mijn kinderen zijn verwoest, omdat de vijand de overhand heeft.",
                     "notes": [
                         {
@@ -862,7 +862,7 @@
                 {
                     "verse": 17,
                     "text": "פ Pe. Sion breidt haar handen uit, daar is geen trooster voor haar; JAHWEH heeft van Jakob geboden, dat die rondom hem zijn, zijn tegenstanders zouden zijn; Jeruzalem is als een afgezonderde vrouw onder hen.",
-                    "html": "<span class=\"acrostichon\">פ Pe.</span> Sion breidt haar handen uit, daar is geen trooster voor haar;<sup class=\"note-marker\" data-note=\"105\">105</sup> JAHWEH heeft van Jakob<sup class=\"note-marker\" data-note=\"106\">106</sup> geboden, dat die rondom hem zijn, zijn tegenstanders<sup class=\"note-marker\" data-note=\"107\">107</sup> zouden zijn; Jeruzalem is als een afgezonderde vrouw onder hen.",
+                    "html": "<span class=\"acrostichon\">פ Pe.</span> Sion breidt haar handen uit, daar is geen trooster voor haar; <sup class=\"note-marker\" data-note=\"105\">105</sup>JAHWEH heeft van Jakob <sup class=\"note-marker\" data-note=\"106\">106</sup>geboden, dat die rondom hem zijn, zijn tegenstanders <sup class=\"note-marker\" data-note=\"107\">107</sup>zouden zijn; Jeruzalem is als een afgezonderde vrouw onder hen.",
                     "sv1888": "Pe. Sion breidt haar handen uit, daar is geen trooster voor haar; de HEERE heeft van Jakob geboden, dat die rondom hem zijn, zijn tegenpartijders zouden zijn; Jeruzalem is als een afgezonderde vrouw onder hen.",
                     "notes": [
                         {
@@ -895,7 +895,7 @@
                 {
                     "verse": 18,
                     "text": "צ Tsade. JAHWEH is rechtvaardig, want ik ben tegen Zijn mond opstandig geweest; hoor toch, alle volken, en zie mijn smart; mijn jonkvrouwen en mijn jongemannen zijn in de gevangenis gegaan.",
-                    "html": "<span class=\"acrostichon\">צ Tsade.</span> JAHWEH is rechtvaardig, want ik ben<sup class=\"note-marker\" data-note=\"109\">109</sup> tegen Zijn mond opstandig geweest;<sup class=\"note-marker\" data-note=\"110\">110</sup> hoor toch, alle volken, en zie mijn smart;<sup class=\"note-marker\" data-note=\"111\">111</sup> mijn jonkvrouwen en mijn jongemannen zijn in de gevangenis gegaan.",
+                    "html": "<span class=\"acrostichon\">צ Tsade.</span> JAHWEH is rechtvaardig, want ik ben <sup class=\"note-marker\" data-note=\"109\">109</sup>tegen Zijn mond opstandig geweest; <sup class=\"note-marker\" data-note=\"110\">110</sup>hoor toch, alle volken, en zie mijn smart; <sup class=\"note-marker\" data-note=\"111\">111</sup>mijn jonkvrouwen en mijn jongemannen zijn in de gevangenis gegaan.",
                     "sv1888": "Tsade. De HEERE is rechtvaardig, want ik ben Zijn mond wederspannig geweest; hoort toch, alle gij volken, en ziet mijn smart; mijn jonkvrouwen en mijn jongelingen zijn in de gevangenis gegaan.",
                     "notes": [
                         {
@@ -928,7 +928,7 @@
                 {
                     "verse": 19,
                     "text": "ק Koph. Ik riep tot mijn liefhebbers, maar zij hebben mij bedrogen; mijn priesters en mijn oudsten hebben in de stad de geest gegeven, als zij voedsel voor zich zochten, opdat zij hun ziel mochten opfrissen.",
-                    "html": "<span class=\"acrostichon\">ק Koph.</span> Ik riep tot mijn liefhebbers,<sup class=\"note-marker\" data-note=\"113\">113</sup><sup class=\"note-marker\" data-note=\"f\">f</sup> maar zij hebben mij bedrogen;<sup class=\"note-marker\" data-note=\"114\">114</sup> mijn priesters en mijn oudsten hebben in de stad de geest gegeven, als zij voedsel voor zich zochten, opdat zij<sup class=\"note-marker\" data-note=\"115\">115</sup> hun ziel mochten opfrissen.",
+                    "html": "<span class=\"acrostichon\">ק Koph.</span> Ik riep tot mijn liefhebbers, <sup class=\"note-marker\" data-note=\"113\">113</sup><sup class=\"note-marker\" data-note=\"f\">f</sup>maar zij hebben mij bedrogen; <sup class=\"note-marker\" data-note=\"114\">114</sup>mijn priesters en mijn oudsten hebben in de stad de geest gegeven, als zij voedsel voor zich zochten, opdat zij <sup class=\"note-marker\" data-note=\"115\">115</sup>hun ziel mochten opfrissen.",
                     "sv1888": "Koph. Ik riep tot mijn liefhebbers, maar zij hebben mij bedrogen; mijn priesters en mijn oudsten hebben in de stad den geest gegeven, als zij spijze voor zich zochten, opdat zij hun ziel mochten verkwikken.",
                     "notes": [
                         {
@@ -975,7 +975,7 @@
                 {
                     "verse": 20,
                     "text": "ר Resch. Aanzie, JAHWEH! want mij is bang; mijn binnenste is beroerd, mijn hart heeft zich omgekeerd in het binnenste van mij, want ik ben zeer opstandig geweest; van buiten heeft mij het zwaard van kinderen beroofd, van binnen is als de dood.",
-                    "html": "<span class=\"acrostichon\">ר Resch.</span> Aanzie, JAHWEH! want mij is bang;<sup class=\"note-marker\" data-note=\"g\">g</sup> mijn binnenste is<sup class=\"note-marker\" data-note=\"117\">117</sup> beroerd, mijn hart<sup class=\"note-marker\" data-note=\"118\">118</sup> heeft zich omgekeerd in het binnenste van mij, want<sup class=\"note-marker\" data-note=\"119\">119</sup> ik ben zeer opstandig geweest; van buiten heeft<sup class=\"note-marker\" data-note=\"120\">120</sup> mij het zwaard van kinderen beroofd,<sup class=\"note-marker\" data-note=\"121\">121</sup> van binnen is als de dood.",
+                    "html": "<span class=\"acrostichon\">ר Resch.</span> Aanzie, JAHWEH! want mij is bang; <sup class=\"note-marker\" data-note=\"g\">g</sup>mijn binnenste is <sup class=\"note-marker\" data-note=\"117\">117</sup>beroerd, mijn hart <sup class=\"note-marker\" data-note=\"118\">118</sup>heeft zich omgekeerd in het binnenste van mij, want <sup class=\"note-marker\" data-note=\"119\">119</sup>ik ben zeer opstandig geweest; van buiten heeft <sup class=\"note-marker\" data-note=\"120\">120</sup>mij het zwaard van kinderen beroofd, <sup class=\"note-marker\" data-note=\"121\">121</sup>van binnen is als de dood.",
                     "sv1888": "Resch. Aanzie, HEERE, want mij is bange; mijn ingewand is beroerd, mijn hart heeft zich omgekeerd in het binnenste van mij, want ik ben zeer wederspannig geweest; van buiten heeft mij het zwaard van kinderen beroofd, van binnen is als de dood.",
                     "notes": [
                         {
@@ -1041,7 +1041,7 @@
                 {
                     "verse": 21,
                     "text": "ש Schin. Zij horen, dat ik zucht, maar ik heb geen trooster; al mijn vijanden horen mijn kwaad; en zij zijn vrolijk, dat U het gedaan hebt; als U de dag zult voortgebracht hebben, die U uitgeroepen hebt, zo zullen zij zijn, gelijk ik ben.",
-                    "html": "<span class=\"acrostichon\">ש Schin.</span> Zij horen, dat ik zucht, maar ik heb geen trooster; al mijn vijanden horen mijn kwaad; en zij zijn vrolijk,<sup class=\"note-marker\" data-note=\"123\">123</sup> dat U het gedaan hebt; als<sup class=\"note-marker\" data-note=\"124\">124</sup> U de dag zult voortgebracht hebben,<sup class=\"note-marker\" data-note=\"125\">125</sup> die U uitgeroepen hebt,<sup class=\"note-marker\" data-note=\"126\">126</sup> zo zullen zij zijn, gelijk ik ben.",
+                    "html": "<span class=\"acrostichon\">ש Schin.</span> Zij horen, dat ik zucht, maar ik heb geen trooster; al mijn vijanden horen mijn kwaad; en zij zijn vrolijk, <sup class=\"note-marker\" data-note=\"123\">123</sup>dat U het gedaan hebt; als <sup class=\"note-marker\" data-note=\"124\">124</sup>U de dag zult voortgebracht hebben, <sup class=\"note-marker\" data-note=\"125\">125</sup>die U uitgeroepen hebt, <sup class=\"note-marker\" data-note=\"126\">126</sup>zo zullen zij zijn, gelijk ik ben.",
                     "sv1888": "Schin. Zij horen, dat ik zucht, maar ik heb geen trooster; al mijn vijanden horen mijn kwaad; en zij zijn vrolijk, dat Gij het gedaan hebt; als Gij den dag zult voortgebracht hebben, dien Gij uitgeroepen hebt, zo zullen zij zijn, gelijk ik ben.",
                     "notes": [
                         {
@@ -1080,7 +1080,7 @@
                 {
                     "verse": 22,
                     "text": "ת Thau. Laat al hun kwaad voor Uw aangezicht komen, en doe hun, zoals U mij gedaan hebt vanwege al mijn overtredingen; want mijn zuchtingen zijn vele, en mijn hart is mat.",
-                    "html": "<span class=\"acrostichon\">ת Thau.</span> Laat al hun kwaad voor Uw aangezicht komen, en doe hun, zoals U mij<sup class=\"note-marker\" data-note=\"128\">128</sup> gedaan hebt vanwege al mijn overtredingen; want mijn zuchtingen zijn vele, en mijn hart <span class=\"ov-added\">is</span><sup class=\"note-marker\" data-note=\"129\">129</sup> mat.",
+                    "html": "<span class=\"acrostichon\">ת Thau.</span> Laat al hun kwaad voor Uw aangezicht komen, en doe hun, zoals U mij <sup class=\"note-marker\" data-note=\"128\">128</sup>gedaan hebt vanwege al mijn overtredingen; want mijn zuchtingen zijn vele, en mijn hart <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"129\">129</sup>mat.",
                     "sv1888": "Thau. Laat al hun kwaad voor Uw aangezicht komen, en doe hun, gelijk als Gij mij gedaan hebt vanwege al mijn overtredingen; want mijn zuchtingen zijn vele, en mijn hart is mat.",
                     "notes": [
                         {
@@ -1127,7 +1127,7 @@
                 {
                     "verse": 1,
                     "text": "א Aleph. Hoe heeft de Heere de dochter van Sion in Zijn toorn bewolkt? Hij heeft de heerlijkheid van Israël van de hemel op de aarde neergeworpen; en Hij heeft aan de voetbank van Zijn voeten niet gedacht in de dag van Zijn toorn.",
-                    "html": "<span class=\"acrostichon\">א Aleph.</span><sup class=\"note-marker\" data-note=\"1\">1</sup> Hoe heeft de Heere<sup class=\"note-marker\" data-note=\"2\">2</sup> de dochter van Sion<sup class=\"note-marker\" data-note=\"3\">3</sup> in Zijn toorn<sup class=\"note-marker\" data-note=\"4\">4</sup> bewolkt? Hij heeft de<sup class=\"note-marker\" data-note=\"5\">5</sup> heerlijkheid van<sup class=\"note-marker\" data-note=\"6\">6</sup> Israël van de hemel op de aarde neergeworpen; en Hij heeft<sup class=\"note-marker\" data-note=\"7\">7</sup> aan de voetbank van Zijn voeten niet gedacht<sup class=\"note-marker\" data-note=\"8\">8</sup> in de dag van Zijn toorn.",
+                    "html": "<span class=\"acrostichon\">א Aleph.</span> <sup class=\"note-marker\" data-note=\"1\">1</sup>Hoe heeft de Heere <sup class=\"note-marker\" data-note=\"2\">2</sup>de dochter van Sion <sup class=\"note-marker\" data-note=\"3\">3</sup>in Zijn toorn <sup class=\"note-marker\" data-note=\"4\">4</sup>bewolkt? Hij heeft de <sup class=\"note-marker\" data-note=\"5\">5</sup>heerlijkheid van <sup class=\"note-marker\" data-note=\"6\">6</sup>Israël van de hemel op de aarde neergeworpen; en Hij heeft <sup class=\"note-marker\" data-note=\"7\">7</sup>aan de voetbank van Zijn voeten niet gedacht <sup class=\"note-marker\" data-note=\"8\">8</sup>in de dag van Zijn toorn.",
                     "sv1888": "Aleph. Hoe heeft de Heere de dochter Sions in Zijn toorn bewolkt? Hij heeft de heerlijkheid van Israël van den hemel op de aarde nedergeworpen; en Hij heeft aan de voetbank Zijner voeten niet gedacht in den dag Zijns toorns.",
                     "notes": [
                         {
@@ -1184,7 +1184,7 @@
                 {
                     "verse": 2,
                     "text": "ב Beth. De Heere heeft al de woningen van Jakob verslonden, en heeft ze niet gespaard; Hij heeft de vestingen van de dochter van Juda afgebroken in Zijn toorn, Hij heeft gemaakt, dat zij de aarde raken; Hij heeft het koninkrijk en zijn vorsten ontheiligd.",
-                    "html": "<span class=\"acrostichon\">ב Beth.</span> De Heere heeft<sup class=\"note-marker\" data-note=\"9\">9</sup> al de woningen van Jakob<sup class=\"note-marker\" data-note=\"10\">10</sup> verslonden, en heeft ze niet gespaard; Hij<sup class=\"note-marker\" data-note=\"11\">11</sup> heeft de vestingen<sup class=\"note-marker\" data-note=\"12\">12</sup> van de dochter van Juda afgebroken<sup class=\"note-marker\" data-note=\"13\">13</sup> in Zijn toorn, Hij heeft gemaakt, dat zij de aarde raken;<sup class=\"note-marker\" data-note=\"14\">14</sup> Hij heeft het koninkrijk en zijn vorsten ontheiligd.",
+                    "html": "<span class=\"acrostichon\">ב Beth.</span> De Heere heeft <sup class=\"note-marker\" data-note=\"9\">9</sup>al de woningen van Jakob <sup class=\"note-marker\" data-note=\"10\">10</sup>verslonden, en heeft ze niet gespaard; Hij <sup class=\"note-marker\" data-note=\"11\">11</sup>heeft de vestingen <sup class=\"note-marker\" data-note=\"12\">12</sup>van de dochter van Juda afgebroken <sup class=\"note-marker\" data-note=\"13\">13</sup>in Zijn toorn, Hij heeft gemaakt, dat zij de aarde raken; <sup class=\"note-marker\" data-note=\"14\">14</sup>Hij heeft het koninkrijk en zijn vorsten ontheiligd.",
                     "sv1888": "Beth. De Heere heeft al de woningen Jakobs verslonden, en heeft ze niet verschoond; Hij heeft de vastigheden der dochter van Juda afgebroken in Zijn verbolgenheid, Hij heeft gemaakt, dat zij de aarde raken; Hij heeft het koninkrijk en deszelfs vorsten ontheiligd.",
                     "notes": [
                         {
@@ -1229,7 +1229,7 @@
                 {
                     "verse": 3,
                     "text": "ג Gimel. Hij heeft, in de gloed van de toorn, de hele hoorn van Israël afgehouwen; Hij heeft Zijn rechterhand achteruit getrokken, toen de vijand kwam, en Hij is tegen Jakob ontbrand als een vlammend vuur, dat rondom verteert.",
-                    "html": "<span class=\"acrostichon\">ג Gimel.</span> Hij heeft,<sup class=\"note-marker\" data-note=\"15\">15</sup> in de gloed van<sup class=\"note-marker\" data-note=\"16\">16</sup> de toorn, de hele hoorn van Israël afgehouwen;<sup class=\"note-marker\" data-note=\"17\">17</sup> Hij heeft Zijn rechterhand achteruit getrokken,<sup class=\"note-marker\" data-note=\"18\">18</sup> toen de vijand kwam, en Hij is<sup class=\"note-marker\" data-note=\"19\">19</sup> tegen Jakob ontbrand als een vlammend vuur, dat rondom verteert.",
+                    "html": "<span class=\"acrostichon\">ג Gimel.</span> Hij heeft, <sup class=\"note-marker\" data-note=\"15\">15</sup>in de gloed van <sup class=\"note-marker\" data-note=\"16\">16</sup>de toorn, de hele hoorn van Israël afgehouwen; <sup class=\"note-marker\" data-note=\"17\">17</sup>Hij heeft Zijn rechterhand achteruit getrokken, <sup class=\"note-marker\" data-note=\"18\">18</sup>toen de vijand kwam, en Hij is <sup class=\"note-marker\" data-note=\"19\">19</sup>tegen Jakob ontbrand als een vlammend vuur, dat rondom verteert.",
                     "sv1888": "Gimel. Hij heeft, in ontsteking des toorns, den gehelen hoorn Israëls afgehouwen; Hij heeft Zijn rechterhand achterwaarts getrokken, toen de vijand kwam, en Hij is tegen Jakob ontstoken als een vlammend vuur, dat rondom verteert.",
                     "notes": [
                         {
@@ -1268,7 +1268,7 @@
                 {
                     "verse": 4,
                     "text": "ד Daleth. Hij heeft Zijn boog gespannen als een vijand; Hij heeft Zich met Zijn rechterhand gesteld als een tegenstander, dat Hij doodde al de begeerlijke dingen van de ogen; Hij heeft Zijn woede in de tent van de dochter van Sion uitgestort als een vuur.",
-                    "html": "<span class=\"acrostichon\">ד Daleth.</span> Hij heeft Zijn boog<sup class=\"note-marker\" data-note=\"20\">20</sup> gespannen<sup class=\"note-marker\" data-note=\"21\">21</sup> als een vijand; Hij heeft Zich met Zijn<sup class=\"note-marker\" data-note=\"22\">22</sup> rechterhand gesteld als een tegenstander, dat Hij doodde<sup class=\"note-marker\" data-note=\"23\">23</sup> al de begeerlijke dingen van de ogen; Hij heeft Zijn woede<sup class=\"note-marker\" data-note=\"24\">24</sup> in de tent van de dochter van Sion<sup class=\"note-marker\" data-note=\"25\">25</sup> uitgestort als een vuur.",
+                    "html": "<span class=\"acrostichon\">ד Daleth.</span> Hij heeft Zijn boog <sup class=\"note-marker\" data-note=\"20\">20</sup>gespannen <sup class=\"note-marker\" data-note=\"21\">21</sup>als een vijand; Hij heeft Zich met Zijn <sup class=\"note-marker\" data-note=\"22\">22</sup>rechterhand gesteld als een tegenstander, dat Hij doodde <sup class=\"note-marker\" data-note=\"23\">23</sup>al de begeerlijke dingen van de ogen; Hij heeft Zijn woede <sup class=\"note-marker\" data-note=\"24\">24</sup>in de tent van de dochter van Sion <sup class=\"note-marker\" data-note=\"25\">25</sup>uitgestort als een vuur.",
                     "sv1888": "Daleth. Hij heeft Zijn boog gespannen als een vijand; Hij heeft zich met Zijn rechterhand gesteld als een tegenpartijder, dat Hij doodde al de begeerlijke dingen der ogen; Hij heeft Zijn grimmigheid in de tent der dochter Sions uitgestort als een vuur.",
                     "notes": [
                         {
@@ -1313,7 +1313,7 @@
                 {
                     "verse": 5,
                     "text": "ה He. De Heere is geworden als een vijand; Hij heeft Israël verslonden, Hij heeft al haar paleizen verslonden. Hij heeft haar vestingen verdorven; en Hij heeft bij de dochter van Juda het klagen en kermen vermenigvuldigd.",
-                    "html": "<span class=\"acrostichon\">ה He.</span><sup class=\"note-marker\" data-note=\"26\">26</sup> De Heere is geworden als een vijand; Hij heeft Israël<sup class=\"note-marker\" data-note=\"27\">27</sup> verslonden, Hij heeft al<sup class=\"note-marker\" data-note=\"28\">28</sup> haar paleizen verslonden. Hij heeft<sup class=\"note-marker\" data-note=\"29\">29</sup> haar vestingen verdorven; en Hij heeft bij de dochter van<sup class=\"note-marker\" data-note=\"30\">30</sup> Juda het klagen en kermen vermenigvuldigd.",
+                    "html": "<span class=\"acrostichon\">ה He.</span> <sup class=\"note-marker\" data-note=\"26\">26</sup>De Heere is geworden als een vijand; Hij heeft Israël <sup class=\"note-marker\" data-note=\"27\">27</sup>verslonden, Hij heeft al <sup class=\"note-marker\" data-note=\"28\">28</sup>haar paleizen verslonden. Hij heeft <sup class=\"note-marker\" data-note=\"29\">29</sup>haar vestingen verdorven; en Hij heeft bij de dochter van <sup class=\"note-marker\" data-note=\"30\">30</sup>Juda het klagen en kermen vermenigvuldigd.",
                     "sv1888": "He. De Heere is geworden als een vijand; Hij heeft Israël verslonden, Hij heeft al haar paleizen verslonden. Hij heeft deszelfs vastigheden verdorven; en Hij heeft bij de dochter van Juda het klagen en kermen vermenigvuldigd.",
                     "notes": [
                         {
@@ -1358,7 +1358,7 @@
                 {
                     "verse": 6,
                     "text": "ו Vau. En Hij heeft Zijn hut met geweld afgerukt, als een hof, Hij heeft Zijn vergaderplaats verdorven; JAHWEH heeft in Sion doen vergeten de hoogtijd en de sabbat, en Hij heeft in de toorn van Zijn toorn de koning en de priester smadelijk verworpen.",
-                    "html": "<span class=\"acrostichon\">ו Vau.</span> En Hij heeft Zijn hut<sup class=\"note-marker\" data-note=\"32\">32</sup> met geweld afgerukt, als een hof, Hij heeft<sup class=\"note-marker\" data-note=\"33\">33</sup> Zijn vergaderplaats verdorven; JAHWEH heeft in Sion doen vergeten<sup class=\"note-marker\" data-note=\"34\">34</sup> de hoogtijd en de sabbat, en Hij heeft in de toorn van Zijn toorn<sup class=\"note-marker\" data-note=\"35\">35</sup> de koning en de priester smadelijk verworpen.",
+                    "html": "<span class=\"acrostichon\">ו Vau.</span> En Hij heeft Zijn hut <sup class=\"note-marker\" data-note=\"32\">32</sup>met geweld afgerukt, als een hof, Hij heeft <sup class=\"note-marker\" data-note=\"33\">33</sup>Zijn vergaderplaats verdorven; JAHWEH heeft in Sion doen vergeten <sup class=\"note-marker\" data-note=\"34\">34</sup>de hoogtijd en de sabbat, en Hij heeft in de toorn van Zijn toorn <sup class=\"note-marker\" data-note=\"35\">35</sup>de koning en de priester smadelijk verworpen.",
                     "sv1888": "Vau. En Hij heeft Zijn hut met geweld afgerukt, als een hof, Hij heeft Zijn vergaderplaats verdorven; de HEERE heeft in Sion doen vergeten den hoogtijd en den sabbat, en Hij heeft in de gramschap Zijns toorns den koning en den priester smadelijk verworpen.",
                     "notes": [
                         {
@@ -1397,7 +1397,7 @@
                 {
                     "verse": 7,
                     "text": "ז Zain. De Heere heeft Zijn altaar verstoten. Hij heeft Zijn heiligdom teniet gedaan, Hij heeft de muren van haar paleizen in de hand van de vijand overgegeven; zij hebben in het huis van JAHWEH een stem verheven als op de dag van een gezette hoogtijd.",
-                    "html": "<span class=\"acrostichon\">ז Zain.</span> De Heere heeft Zijn altaar verstoten. Hij heeft Zijn heiligdom<sup class=\"note-marker\" data-note=\"37\">37</sup> teniet gedaan, Hij heeft de muren<sup class=\"note-marker\" data-note=\"38\">38</sup> van haar paleizen in de hand van de vijand<sup class=\"note-marker\" data-note=\"39\">39</sup> overgegeven;<sup class=\"note-marker\" data-note=\"40\">40</sup> zij hebben in het huis van JAHWEH een stem<sup class=\"note-marker\" data-note=\"41\">41</sup> verheven als op de dag van een gezette hoogtijd.",
+                    "html": "<span class=\"acrostichon\">ז Zain.</span> De Heere heeft Zijn altaar verstoten. Hij heeft Zijn heiligdom <sup class=\"note-marker\" data-note=\"37\">37</sup>teniet gedaan, Hij heeft de muren <sup class=\"note-marker\" data-note=\"38\">38</sup>van haar paleizen in de hand van de vijand <sup class=\"note-marker\" data-note=\"39\">39</sup>overgegeven; <sup class=\"note-marker\" data-note=\"40\">40</sup>zij hebben in het huis van JAHWEH een stem <sup class=\"note-marker\" data-note=\"41\">41</sup>verheven als op de dag van een gezette hoogtijd.",
                     "sv1888": "Zain. De Heere heeft Zijn altaar verstoten. Hij heeft Zijn heiligdom te niet gedaan, Hij heeft de muren harer paleizen in des vijands hand overgegeven; zij hebben in het huis des HEEREN een stem verheven als op den dag eens gezetten hoogtijds.",
                     "notes": [
                         {
@@ -1442,7 +1442,7 @@
                 {
                     "verse": 8,
                     "text": "ח Cheth. JAHWEH heeft gedacht te verderven de muur van de dochter van Sion; Hij heeft het richtsnoer daarover getrokken, Hij heeft Zijn hand niet afgewend, dat Hij ze niet verslonde; en Hij heeft de voormuur en de muur samen treurig gemaakt, zij zijn verzwakt.",
-                    "html": "<span class=\"acrostichon\">ח Cheth.</span> JAHWEH heeft gedacht te verderven<sup class=\"note-marker\" data-note=\"43\">43</sup> de muur van de dochter van Sion; Hij heeft<sup class=\"note-marker\" data-note=\"44\">44</sup> het richtsnoer daarover getrokken, Hij heeft Zijn hand<sup class=\"note-marker\" data-note=\"45\">45</sup> niet afgewend,<sup class=\"note-marker\" data-note=\"46\">46</sup> dat Hij ze niet verslonde; en Hij heeft<sup class=\"note-marker\" data-note=\"47\">47</sup> de voormuur en de muur samen<sup class=\"note-marker\" data-note=\"48\">48</sup> treurig gemaakt, zij zijn<sup class=\"note-marker\" data-note=\"49\">49</sup> verzwakt.",
+                    "html": "<span class=\"acrostichon\">ח Cheth.</span> JAHWEH heeft gedacht te verderven <sup class=\"note-marker\" data-note=\"43\">43</sup>de muur van de dochter van Sion; Hij heeft <sup class=\"note-marker\" data-note=\"44\">44</sup>het richtsnoer daarover getrokken, Hij heeft Zijn hand <sup class=\"note-marker\" data-note=\"45\">45</sup>niet afgewend, <sup class=\"note-marker\" data-note=\"46\">46</sup>dat Hij ze niet verslonde; en Hij heeft <sup class=\"note-marker\" data-note=\"47\">47</sup>de voormuur en de muur samen <sup class=\"note-marker\" data-note=\"48\">48</sup>treurig gemaakt, zij zijn <sup class=\"note-marker\" data-note=\"49\">49</sup>verzwakt.",
                     "sv1888": "Cheth. De HEERE heeft gedacht te verderven den muur der dochter Sions; Hij heeft het richtsnoer daarover getogen, Hij heeft Zijn hand niet afgewend, dat Hij ze niet verslonde; en Hij heeft den voormuur en den muur te zamen treurig gemaakt, zij zijn verzwakt.",
                     "notes": [
                         {
@@ -1499,7 +1499,7 @@
                 {
                     "verse": 9,
                     "text": "ט Teth. Haar poorten zijn in de aarde verzonken; Hij heeft haar grendels verdorven en gebroken; haar koning en haar vorsten zijn onder de heidenen; er is geen wet; haar profeten vinden ook geen visioen van JAHWEH.",
-                    "html": "<span class=\"acrostichon\">ט Teth.</span> Haar poorten zijn in de aarde verzonken; Hij heeft<sup class=\"note-marker\" data-note=\"51\">51</sup> haar grendels verdorven en gebroken;<sup class=\"note-marker\" data-note=\"52\">52</sup> haar koning en haar vorsten zijn onder de heidenen;<sup class=\"note-marker\" data-note=\"53\">53</sup> er is geen wet; haar<sup class=\"note-marker\" data-note=\"54\">54</sup> profeten vinden ook geen visioen van JAHWEH.",
+                    "html": "<span class=\"acrostichon\">ט Teth.</span> Haar poorten zijn in de aarde verzonken; Hij heeft <sup class=\"note-marker\" data-note=\"51\">51</sup>haar grendels verdorven en gebroken; <sup class=\"note-marker\" data-note=\"52\">52</sup>haar koning en haar vorsten zijn onder de heidenen; <sup class=\"note-marker\" data-note=\"53\">53</sup>er is geen wet; haar <sup class=\"note-marker\" data-note=\"54\">54</sup>profeten vinden ook geen visioen van JAHWEH.",
                     "sv1888": "Teth. Haar poorten zijn in de aarde verzonken; Hij heeft haar grendelen verdorven en gebroken; haar koning en haar vorsten zijn onder de heidenen; er is geen wet; haar profeten vinden ook geen gezicht van den HEERE.",
                     "notes": [
                         {
@@ -1538,7 +1538,7 @@
                 {
                     "verse": 10,
                     "text": "י Jod. De oudsten van de dochter van Sion zitten op de aarde, zij zwijgen stil, zij werpen stof op hun hoofd, zij hebben zakken aangegord; de meisjes van Jeruzalem laten hun hoofd ter aarde hangen.",
-                    "html": "<span class=\"acrostichon\">י Jod.</span> De oudsten van de dochter van Sion zitten op de aarde, zij<sup class=\"note-marker\" data-note=\"56\">56</sup> zwijgen stil,<sup class=\"note-marker\" data-note=\"57\">57</sup> zij werpen stof op hun hoofd, zij hebben<sup class=\"note-marker\" data-note=\"58\">58</sup> zakken aangegord;<sup class=\"note-marker\" data-note=\"59\">59</sup> de meisjes van Jeruzalem laten hun hoofd ter aarde hangen.",
+                    "html": "<span class=\"acrostichon\">י Jod.</span> De oudsten van de dochter van Sion zitten op de aarde, zij <sup class=\"note-marker\" data-note=\"56\">56</sup>zwijgen stil, <sup class=\"note-marker\" data-note=\"57\">57</sup>zij werpen stof op hun hoofd, zij hebben <sup class=\"note-marker\" data-note=\"58\">58</sup>zakken aangegord; <sup class=\"note-marker\" data-note=\"59\">59</sup>de meisjes van Jeruzalem laten hun hoofd ter aarde hangen.",
                     "sv1888": "Jod. De oudsten der dochter Sions zitten op de aarde, zij zwijgen stil, zij werpen stof op hun hoofd, zij hebben zakken aangegord; de jonge dochters van Jeruzalem laten haar hoofd ter aarde hangen.",
                     "notes": [
                         {
@@ -1577,7 +1577,7 @@
                 {
                     "verse": 11,
                     "text": "כ Caph. Mijn ogen zijn verteerd door tranen, mijn binnenste wordt beroerd; mijn lever is ter aarde uitgeschud, vanwege de breuk van de dochter van mijn volk; omdat het kind en de zuigeling op de straten van de stad in onmacht zinken;",
-                    "html": "<span class=\"acrostichon\">כ Caph.</span> Mijn ogen zijn verteerd door tranen, mijn binnenste wordt<sup class=\"note-marker\" data-note=\"61\">61</sup> beroerd;<sup class=\"note-marker\" data-note=\"62\">62</sup> mijn lever is ter aarde uitgeschud, vanwege de breuk van de<sup class=\"note-marker\" data-note=\"63\">63</sup> dochter van mijn volk; omdat het kind en de zuigeling op de straten van de<sup class=\"note-marker\" data-note=\"64\">64</sup> stad in onmacht zinken;",
+                    "html": "<span class=\"acrostichon\">כ Caph.</span> Mijn ogen zijn verteerd door tranen, mijn binnenste wordt <sup class=\"note-marker\" data-note=\"61\">61</sup>beroerd; <sup class=\"note-marker\" data-note=\"62\">62</sup>mijn lever is ter aarde uitgeschud, vanwege de breuk van de <sup class=\"note-marker\" data-note=\"63\">63</sup>dochter van mijn volk; omdat het kind en de zuigeling op de straten van de <sup class=\"note-marker\" data-note=\"64\">64</sup>stad in onmacht zinken;",
                     "sv1888": "Caph. Mijn ogen zijn verteerd door tranen, mijn ingewand wordt beroerd; mijn lever is ter aarde uitgeschud, vanwege de breuk der dochter mijns volks; omdat het kind en de zuigeling op de straten der stad in onmacht zinken;",
                     "notes": [
                         {
@@ -1616,7 +1616,7 @@
                 {
                     "verse": 12,
                     "text": "ל Lamed. Als zij tot hun moeders zeggen: Waar is koren en wijn, als zij op de straten van de stad in onmacht zinken, als de verslagenen; als zich hun ziel uitschudt in de schoot van hun moeders.",
-                    "html": "<span class=\"acrostichon\">ל Lamed.</span> Als zij tot hun moeders zeggen: <span class=\"direct-speech\"><i>Waar <span class=\"ov-added\">is</span><sup class=\"note-marker\" data-note=\"66\">66</sup> koren en<sup class=\"note-marker\" data-note=\"67\">67</sup> wijn, als zij op de straten van de stad in onmacht zinken, als de verslagenen;<sup class=\"note-marker\" data-note=\"68\">68</sup> als zich hun ziel uitschudt in de schoot van hun moeders.</i></span>",
+                    "html": "<span class=\"acrostichon\">ל Lamed.</span> Als zij tot hun moeders zeggen: <span class=\"direct-speech\"><i>Waar <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"66\">66</sup>koren en <sup class=\"note-marker\" data-note=\"67\">67</sup>wijn, als zij op de straten van de stad in onmacht zinken, als de verslagenen; <sup class=\"note-marker\" data-note=\"68\">68</sup>als zich hun ziel uitschudt in de schoot van hun moeders.</i></span>",
                     "sv1888": "Lamed. Als zij tot hun moeders zeggen: Waar is koren en wijn, als zij op de straten der stad in onmacht zinken, als de verslagenen; als zich hun ziel uitschudt in den schoot hunner moeders.",
                     "notes": [
                         {
@@ -1649,7 +1649,7 @@
                 {
                     "verse": 13,
                     "text": "מ Mem. Wat getuigen zal ik u brengen, wat zal ik bij u vergelijken, u dochter van Jeruzalem? Wat zal ik bij u vergelijken, dat ik u trooste, u jonkvrouw, dochter van Sion, want uw breuk is zo groot als de zee, wie kan u helen?",
-                    "html": "<span class=\"acrostichon\">מ Mem.</span> Wat getuigen zal ik u brengen, wat zal ik<sup class=\"note-marker\" data-note=\"70\">70</sup> bij u vergelijken,<sup class=\"note-marker\" data-note=\"71\">71</sup> u dochter van Jeruzalem? Wat zal ik bij u vergelijken, dat ik u trooste, u jonkvrouw, dochter van Sion, want<sup class=\"note-marker\" data-note=\"72\">72</sup> uw breuk <span class=\"ov-added\">is</span> zo groot als de zee,<sup class=\"note-marker\" data-note=\"73\">73</sup> wie kan u helen?",
+                    "html": "<span class=\"acrostichon\">מ Mem.</span> Wat getuigen zal ik u brengen, wat zal ik <sup class=\"note-marker\" data-note=\"70\">70</sup>bij u vergelijken, <sup class=\"note-marker\" data-note=\"71\">71</sup>u dochter van Jeruzalem? Wat zal ik bij u vergelijken, dat ik u trooste, u jonkvrouw, dochter van Sion, want <sup class=\"note-marker\" data-note=\"72\">72</sup>uw breuk <span class=\"ov-added\">is</span> zo groot als de zee, <sup class=\"note-marker\" data-note=\"73\">73</sup>wie kan u helen?",
                     "sv1888": "Mem. Wat getuigen zal ik u brengen, wat zal ik bij u vergelijken, gij dochter Jeruzalems? Wat zal ik bij u vergelijken, dat ik u trooste, gij jonkvrouw, dochter Sions, want uw breuk is zo groot als de zee, wie kan u helen?",
                     "notes": [
                         {
@@ -1688,7 +1688,7 @@
                 {
                     "verse": 14,
                     "text": "נ Nun. Uw profeten hebben u zinloosheid en ongerijmdheid gezien, en zij hebben u uw ongerechtigheid niet geopenbaard, om uw gevangenis af te wenden, maar zij hebben voor u gezien ijdele lasten en uitstotingen.",
-                    "html": "<span class=\"acrostichon\">נ Nun.</span> Uw profeten hebben u<sup class=\"note-marker\" data-note=\"75\">75</sup> zinloosheid en<sup class=\"note-marker\" data-note=\"76\">76</sup> ongerijmdheid<sup class=\"note-marker\" data-note=\"77\">77</sup> gezien, en<sup class=\"note-marker\" data-note=\"78\">78</sup> zij hebben u uw ongerechtigheid niet geopenbaard,<sup class=\"note-marker\" data-note=\"79\">79</sup> om uw gevangenis af te wenden, maar<sup class=\"note-marker\" data-note=\"80\">80</sup> zij hebben voor u gezien ijdele<sup class=\"note-marker\" data-note=\"81\">81</sup> lasten en<sup class=\"note-marker\" data-note=\"82\">82</sup> uitstotingen.",
+                    "html": "<span class=\"acrostichon\">נ Nun.</span> Uw profeten hebben u <sup class=\"note-marker\" data-note=\"75\">75</sup>zinloosheid en <sup class=\"note-marker\" data-note=\"76\">76</sup>ongerijmdheid <sup class=\"note-marker\" data-note=\"77\">77</sup>gezien, en <sup class=\"note-marker\" data-note=\"78\">78</sup>zij hebben u uw ongerechtigheid niet geopenbaard, <sup class=\"note-marker\" data-note=\"79\">79</sup>om uw gevangenis af te wenden, maar <sup class=\"note-marker\" data-note=\"80\">80</sup>zij hebben voor u gezien ijdele <sup class=\"note-marker\" data-note=\"81\">81</sup>lasten en <sup class=\"note-marker\" data-note=\"82\">82</sup>uitstotingen.",
                     "sv1888": "Nun. Uw profeten hebben u ijdelheid en ongerijmdheid gezien, en zij hebben u uw ongerechtigheid niet geopenbaard, om uw gevangenis af te wenden, maar zij hebben voor u gezien ijdele lasten en uitstotingen.",
                     "notes": [
                         {
@@ -1751,7 +1751,7 @@
                 {
                     "verse": 15,
                     "text": "ס Samech. Allen, die over weg gaan, klappen met de handen over u, zij fluiten en schudden hun hoofd over de dochter van Jeruzalem, en zeggen: Is dit die stad, waar men van zei, dat zij volkomen van schoonheid was, een vreugde van de hele aarde?",
-                    "html": "<span class=\"acrostichon\">ס Samech.</span> Allen, die over weg gaan,<sup class=\"note-marker\" data-note=\"84\">84</sup> klappen met de handen over u,<sup class=\"note-marker\" data-note=\"85\">85</sup> zij fluiten en schudden hun hoofd over de dochter van Jeruzalem, en zeggen: <span class=\"direct-speech\"><i>Is dit die stad,<sup class=\"note-marker\" data-note=\"86\">86</sup> waar men van zei, dat zij volkomen van schoonheid was, een<sup class=\"note-marker\" data-note=\"87\">87</sup> vreugde van de hele aarde?</i></span>",
+                    "html": "<span class=\"acrostichon\">ס Samech.</span> Allen, die over weg gaan, <sup class=\"note-marker\" data-note=\"84\">84</sup>klappen met de handen over u, <sup class=\"note-marker\" data-note=\"85\">85</sup>zij fluiten en schudden hun hoofd over de dochter van Jeruzalem, en zeggen: <span class=\"direct-speech\"><i>Is dit die stad, <sup class=\"note-marker\" data-note=\"86\">86</sup>waar men van zei, dat zij volkomen van schoonheid was, een <sup class=\"note-marker\" data-note=\"87\">87</sup>vreugde van de hele aarde?</i></span>",
                     "sv1888": "Samech. Allen, die over weg gaan, klappen met de handen over u, zij fluiten en schudden hun hoofd over de dochter Jeruzalems, zeggende: Is dit die stad, waar men van zeide, dat zij volkomen van schoonheid was, een vreugde der ganse aarde?",
                     "notes": [
                         {
@@ -1790,7 +1790,7 @@
                 {
                     "verse": 16,
                     "text": "פ Pe. Al uw vijanden sperren hun mond op over u, zij fluiten en knersen met de tanden, zij zeggen: Wij hebben haar verslonden; dit is immers de dag, die wij verwacht hebben, wij hebben hem gevonden, wij hebben hem gezien.",
-                    "html": "<span class=\"acrostichon\">פ Pe.</span> Al uw vijanden sperren hun mond op over u, zij fluiten en<sup class=\"note-marker\" data-note=\"89\">89</sup> knersen met de tanden, zij zeggen:<sup class=\"note-marker\" data-note=\"90\">90</sup> <span class=\"direct-speech\"><i>Wij hebben haar verslonden;<sup class=\"note-marker\" data-note=\"91\">91</sup> dit <span class=\"ov-added\">is</span> immers de dag, die wij verwacht hebben, wij hebben hem gevonden,<sup class=\"note-marker\" data-note=\"92\">92</sup> wij hebben hem gezien.</i></span>",
+                    "html": "<span class=\"acrostichon\">פ Pe.</span> Al uw vijanden sperren hun mond op over u, zij fluiten en <sup class=\"note-marker\" data-note=\"89\">89</sup>knersen met de tanden, zij zeggen:<sup class=\"note-marker\" data-note=\"90\">90</sup> <span class=\"direct-speech\"><i>Wij hebben haar verslonden; <sup class=\"note-marker\" data-note=\"91\">91</sup>dit <span class=\"ov-added\">is</span> immers de dag, die wij verwacht hebben, wij hebben hem gevonden, <sup class=\"note-marker\" data-note=\"92\">92</sup>wij hebben hem gezien.</i></span>",
                     "sv1888": "Pe. Al uw vijanden sperren hun mond op over u, zij fluiten en knersen met de tanden, zij zeggen: Wij hebben haar verslonden; dit is immers de dag, dien wij verwacht hebben, wij hebben hem gevonden, wij hebben hem gezien.",
                     "notes": [
                         {
@@ -1829,7 +1829,7 @@
                 {
                     "verse": 17,
                     "text": "ע Ain. JAHWEH heeft gedaan, wat Hij gedacht had, Hij heeft Zijn woord vervuld, dat Hij bevolen had van oude dagen; Hij heeft afgebroken en niet gespaard; en Hij heeft de vijand over u verblijd, Hij heeft de hoorn van uw tegenstanders verhoogd.",
-                    "html": "<span class=\"acrostichon\">ע Ain.</span> JAHWEH heeft gedaan, wat Hij gedacht had, Hij heeft Zijn woord<sup class=\"note-marker\" data-note=\"94\">94</sup> vervuld, dat Hij<sup class=\"note-marker\" data-note=\"95\">95</sup> bevolen had<sup class=\"note-marker\" data-note=\"96\">96</sup> van oude dagen; Hij heeft afgebroken en niet gespaard; en<sup class=\"note-marker\" data-note=\"97\">97</sup> Hij heeft de vijand over u verblijd,<sup class=\"note-marker\" data-note=\"98\">98</sup> Hij heeft de hoorn van uw tegenstanders verhoogd.",
+                    "html": "<span class=\"acrostichon\">ע Ain.</span> JAHWEH heeft gedaan, wat Hij gedacht had, Hij heeft Zijn woord <sup class=\"note-marker\" data-note=\"94\">94</sup>vervuld, dat Hij <sup class=\"note-marker\" data-note=\"95\">95</sup>bevolen had <sup class=\"note-marker\" data-note=\"96\">96</sup>van oude dagen; Hij heeft afgebroken en niet gespaard; en <sup class=\"note-marker\" data-note=\"97\">97</sup>Hij heeft de vijand over u verblijd, <sup class=\"note-marker\" data-note=\"98\">98</sup>Hij heeft de hoorn van uw tegenstanders verhoogd.",
                     "sv1888": "Ain. De HEERE heeft gedaan, wat Hij gedacht had, Hij heeft Zijn woord vervuld, dat Hij bevolen had van oude dagen; Hij heeft afgebroken en niet gespaard; en Hij heeft den vijand over u verblijd, Hij heeft den hoorn uwer tegenpartijders verhoogd.",
                     "notes": [
                         {
@@ -1874,7 +1874,7 @@
                 {
                     "verse": 18,
                     "text": "צ Tsade. Hun hart schreeuwde tot de Heere: O u muur van de dochter van Sion, laat dag en nacht tranen afvlieten als een beek; geef uzelf geen rust, uw oogappel houde niet op!",
-                    "html": "<span class=\"acrostichon\">צ Tsade.</span> Hun hart schreeuwde tot de Heere:<sup class=\"note-marker\" data-note=\"100\">100</sup> O<sup class=\"note-marker\" data-note=\"a\">a</sup> u muur van de dochter van Sion,<sup class=\"note-marker\" data-note=\"101\">101</sup> laat dag en nacht tranen afvlieten als een beek; geef uzelf geen rust,<sup class=\"note-marker\" data-note=\"102\">102</sup> uw<sup class=\"note-marker\" data-note=\"103\">103</sup> oogappel houde niet op!",
+                    "html": "<span class=\"acrostichon\">צ Tsade.</span> Hun hart schreeuwde tot de Heere: <sup class=\"note-marker\" data-note=\"100\">100</sup>O <sup class=\"note-marker\" data-note=\"a\">a</sup>u muur van de dochter van Sion, <sup class=\"note-marker\" data-note=\"101\">101</sup>laat dag en nacht tranen afvlieten als een beek; geef uzelf geen rust, <sup class=\"note-marker\" data-note=\"102\">102</sup>uw <sup class=\"note-marker\" data-note=\"103\">103</sup>oogappel houde niet op!",
                     "sv1888": "Tsade. Hun hart schreeuwde tot den Heere: O gij muur der dochter Sions, laat dag en nacht tranen afvlieten als een beek; geef uzelve geen rust, uw oogappel houde niet op!",
                     "notes": [
                         {
@@ -1934,7 +1934,7 @@
                 {
                     "verse": 19,
                     "text": "ק Koph. Maak u op, maak geschrei in de nacht in het begin van de nachtwaken, stort uw hart uit voor het aangezicht van de Heere als water; hef uw handen tot Hem op voor de ziel van uw kinderen, die in onmacht gevallen zijn van honger, vooraan op alle straten.",
-                    "html": "<span class=\"acrostichon\">ק Koph.</span> Maak u op,<sup class=\"note-marker\" data-note=\"105\">105</sup> maak geschrei<sup class=\"note-marker\" data-note=\"106\">106</sup> in de nacht in het begin van de nachtwaken,<sup class=\"note-marker\" data-note=\"107\">107</sup> stort<sup class=\"note-marker\" data-note=\"108\">108</sup> uw hart uit voor het aangezicht van de Heere als water; hef uw<sup class=\"note-marker\" data-note=\"109\">109</sup> handen tot Hem op<sup class=\"note-marker\" data-note=\"110\">110</sup> voor de ziel van uw kinderen,<sup class=\"note-marker\" data-note=\"111\">111</sup> die in onmacht gevallen zijn van honger,<sup class=\"note-marker\" data-note=\"112\">112</sup> vooraan op alle straten.",
+                    "html": "<span class=\"acrostichon\">ק Koph.</span> Maak u op, <sup class=\"note-marker\" data-note=\"105\">105</sup>maak geschrei <sup class=\"note-marker\" data-note=\"106\">106</sup>in de nacht in het begin van de nachtwaken, <sup class=\"note-marker\" data-note=\"107\">107</sup>stort <sup class=\"note-marker\" data-note=\"108\">108</sup>uw hart uit voor het aangezicht van de Heere als water; hef uw <sup class=\"note-marker\" data-note=\"109\">109</sup>handen tot Hem op <sup class=\"note-marker\" data-note=\"110\">110</sup>voor de ziel van uw kinderen, <sup class=\"note-marker\" data-note=\"111\">111</sup>die in onmacht gevallen zijn van honger, <sup class=\"note-marker\" data-note=\"112\">112</sup>vooraan op alle straten.",
                     "sv1888": "Koph. Maak u op, maak geschrei des nachts in het begin der nachtwaken, stort uw hart uit voor het aangezicht des Heeren als water; hef uw handen tot Hem op voor de ziel uwer kinderkens, die in onmacht gevallen zijn van honger, vooraan op alle straten.",
                     "notes": [
                         {
@@ -1997,7 +1997,7 @@
                 {
                     "verse": 20,
                     "text": "ר Resch. Zie, JAHWEH! aanschouw toch, aan wie U zo gedaan hebt; zullen dan de vrouwen hun vrucht eten, de kinderen, die men op de handen draagt? Zullen dan de profeet en de priester in het heiligdom van de Heere gedood worden?",
-                    "html": "<span class=\"acrostichon\">ר Resch.</span> Zie, JAHWEH! aanschouw toch, aan wie U zo gedaan hebt;<sup class=\"note-marker\" data-note=\"b\">b</sup> zullen dan de vrouwen<sup class=\"note-marker\" data-note=\"114\">114</sup> hun vrucht eten, de kinderen,<sup class=\"note-marker\" data-note=\"115\">115</sup> die men op de handen draagt? Zullen dan de profeet en de priester<sup class=\"note-marker\" data-note=\"116\">116</sup> in het heiligdom van de Heere gedood worden?",
+                    "html": "<span class=\"acrostichon\">ר Resch.</span> Zie, JAHWEH! aanschouw toch, aan wie U zo gedaan hebt; <sup class=\"note-marker\" data-note=\"b\">b</sup>zullen dan de vrouwen <sup class=\"note-marker\" data-note=\"114\">114</sup>hun vrucht eten, de kinderen, <sup class=\"note-marker\" data-note=\"115\">115</sup>die men op de handen draagt? Zullen dan de profeet en de priester <sup class=\"note-marker\" data-note=\"116\">116</sup>in het heiligdom van de Heere gedood worden?",
                     "sv1888": "Resch. Zie, HEERE, aanschouw toch, aan wien Gij alzo gedaan hebt; zullen dan de vrouwen haar vrucht eten, de kinderkens, die men op de handen draagt? Zullen dan de profeet en de priester in het heiligdom des HEEREN gedood worden?",
                     "notes": [
                         {
@@ -2044,7 +2044,7 @@
                 {
                     "verse": 21,
                     "text": "ש Schin. De jongen en de oude liggen op de aarde op de straten; mijn jonkvrouwen en mijn jongemannen zijn door het zwaard gevallen; U hebt ze in de dag van Uw toorn gedood, U hebt ze geslacht en niet gespaard.",
-                    "html": "<span class=\"acrostichon\">ש Schin.</span> De jongen en de oude liggen op de aarde op de straten; mijn jonkvrouwen en mijn jongemannen<sup class=\"note-marker\" data-note=\"118\">118</sup> zijn door het zwaard gevallen;<sup class=\"note-marker\" data-note=\"119\">119</sup> U hebt ze in de dag van Uw toorn gedood, U hebt ze geslacht en niet gespaard.",
+                    "html": "<span class=\"acrostichon\">ש Schin.</span> De jongen en de oude liggen op de aarde op de straten; mijn jonkvrouwen en mijn jongemannen <sup class=\"note-marker\" data-note=\"118\">118</sup>zijn door het zwaard gevallen; <sup class=\"note-marker\" data-note=\"119\">119</sup>U hebt ze in de dag van Uw toorn gedood, U hebt ze geslacht en niet gespaard.",
                     "sv1888": "Schin. De jongen en de ouden liggen op de aarde op de straten; mijn jonkvrouwen en mijn jongelingen zijn door het zwaard gevallen; Gij hebt ze in den dag Uws toorns gedood, Gij hebt ze geslacht en niet verschoond.",
                     "notes": [
                         {
@@ -2120,7 +2120,7 @@
                 {
                     "verse": 1,
                     "text": "א Aleph. Ik ben de man, die ellende gezien heeft door de roede van Zijn toorn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup> <span class=\"acrostichon\">א Aleph.</span><sup class=\"note-marker\" data-note=\"2\">2</sup> Ik ben de man, die ellende gezien heeft door de roede<sup class=\"note-marker\" data-note=\"3\">3</sup> van Zijn toorn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup> <span class=\"acrostichon\">א Aleph.</span> <sup class=\"note-marker\" data-note=\"2\">2</sup>Ik ben de man, die ellende gezien heeft door de roede <sup class=\"note-marker\" data-note=\"3\">3</sup>van Zijn toorn.",
                     "sv1888": "Aleph. Ik ben de man, die ellende gezien heeft door de roede Zijner verbolgenheid.",
                     "notes": [
                         {
@@ -2147,7 +2147,7 @@
                 {
                     "verse": 2,
                     "text": "א Aleph. Hij heeft mij geleid en gevoerd in de duisternis, en niet in het licht.",
-                    "html": "<span class=\"acrostichon\">א Aleph.</span> Hij heeft mij geleid en gevoerd<sup class=\"note-marker\" data-note=\"4\">4</sup> in de duisternis, en niet in het licht.",
+                    "html": "<span class=\"acrostichon\">א Aleph.</span> Hij heeft mij geleid en gevoerd <sup class=\"note-marker\" data-note=\"4\">4</sup>in de duisternis, en niet in het licht.",
                     "sv1888": "Aleph. Hij heeft mij geleid en gevoerd in de duisternis, en niet in het licht.",
                     "notes": [
                         {
@@ -2162,7 +2162,7 @@
                 {
                     "verse": 3,
                     "text": "א Aleph. Hij heeft Zich immers tegen mij gewend, Hij heeft Zijn hand de hele dag veranderd.",
-                    "html": "<span class=\"acrostichon\">א Aleph.</span> Hij heeft Zich immers tegen mij gewend, Hij heeft Zijn<sup class=\"note-marker\" data-note=\"5\">5</sup> hand de hele dag<sup class=\"note-marker\" data-note=\"6\">6</sup> veranderd.",
+                    "html": "<span class=\"acrostichon\">א Aleph.</span> Hij heeft Zich immers tegen mij gewend, Hij heeft Zijn <sup class=\"note-marker\" data-note=\"5\">5</sup>hand de hele dag <sup class=\"note-marker\" data-note=\"6\">6</sup>veranderd.",
                     "sv1888": "Aleph. Hij heeft Zich immers tegen mij gewend, Hij heeft Zijn hand den gansen dag veranderd.",
                     "notes": [
                         {
@@ -2183,7 +2183,7 @@
                 {
                     "verse": 4,
                     "text": "ב Beth. Hij heeft mijn vlees en mijn huid oud gemaakt, Hij heeft mijn beenderen gebroken.",
-                    "html": "<span class=\"acrostichon\">ב Beth.</span><sup class=\"note-marker\" data-note=\"7\">7</sup> Hij heeft mijn vlees en mijn huid oud gemaakt, Hij heeft mijn<sup class=\"note-marker\" data-note=\"8\">8</sup> beenderen gebroken.",
+                    "html": "<span class=\"acrostichon\">ב Beth.</span> <sup class=\"note-marker\" data-note=\"7\">7</sup>Hij heeft mijn vlees en mijn huid oud gemaakt, Hij heeft mijn <sup class=\"note-marker\" data-note=\"8\">8</sup>beenderen gebroken.",
                     "sv1888": "Beth. Hij heeft mijn vlees en mijn huid oud gemaakt, Hij heeft mijn beenderen gebroken.",
                     "notes": [
                         {
@@ -2204,7 +2204,7 @@
                 {
                     "verse": 5,
                     "text": "ב Beth. Hij heeft tegen mij gebouwd, en Hij heeft mij met gal en moeite omringd.",
-                    "html": "<span class=\"acrostichon\">ב Beth.</span> Hij<sup class=\"note-marker\" data-note=\"9\">9</sup> heeft tegen mij gebouwd, en Hij heeft<sup class=\"note-marker\" data-note=\"10\">10</sup> mij met gal en moeite omringd.",
+                    "html": "<span class=\"acrostichon\">ב Beth.</span> Hij <sup class=\"note-marker\" data-note=\"9\">9</sup>heeft tegen mij gebouwd, en Hij heeft <sup class=\"note-marker\" data-note=\"10\">10</sup>mij met gal en moeite omringd.",
                     "sv1888": "Beth. Hij heeft tegen mij gebouwd, en Hij heeft mij met galle en moeite omringd.",
                     "notes": [
                         {
@@ -2225,7 +2225,7 @@
                 {
                     "verse": 6,
                     "text": "ב Beth. Hij heeft mij gezet in duistere plaatsen, als degenen, die over lang dood zijn.",
-                    "html": "<span class=\"acrostichon\">ב Beth.</span><sup class=\"note-marker\" data-note=\"11\">11</sup> Hij heeft mij gezet in duistere plaatsen,<sup class=\"note-marker\" data-note=\"12\">12</sup> als degenen, die over lang dood zijn.",
+                    "html": "<span class=\"acrostichon\">ב Beth.</span> <sup class=\"note-marker\" data-note=\"11\">11</sup>Hij heeft mij gezet in duistere plaatsen, <sup class=\"note-marker\" data-note=\"12\">12</sup>als degenen, die over lang dood zijn.",
                     "sv1888": "Beth. Hij heeft mij gezet in duistere plaatsen, als degenen, die over lang dood zijn.",
                     "notes": [
                         {
@@ -2246,7 +2246,7 @@
                 {
                     "verse": 7,
                     "text": "ג Gimel. Hij heeft mij ingemuurd, dat ik er niet uit gaan kan; Hij heeft mijn koperen boeien verzwaard.",
-                    "html": "<span class=\"acrostichon\">ג Gimel.</span> Hij heeft<sup class=\"note-marker\" data-note=\"13\">13</sup> mij ingemuurd, dat ik er niet uit gaan kan; Hij heeft<sup class=\"note-marker\" data-note=\"14\">14</sup> mijn koperen boeien verzwaard.",
+                    "html": "<span class=\"acrostichon\">ג Gimel.</span> Hij heeft <sup class=\"note-marker\" data-note=\"13\">13</sup>mij ingemuurd, dat ik er niet uit gaan kan; Hij heeft <sup class=\"note-marker\" data-note=\"14\">14</sup>mijn koperen boeien verzwaard.",
                     "sv1888": "Gimel. Hij heeft mij toegemuurd, dat ik er niet uit gaan kan; Hij heeft mijn koperen boeien verzwaard.",
                     "notes": [
                         {
@@ -2267,7 +2267,7 @@
                 {
                     "verse": 8,
                     "text": "ג Gimel. Ook wanneer ik roep en schreeuw, sluit Hij de oren voor mijn gebed.",
-                    "html": "<span class=\"acrostichon\">ג Gimel.</span> Ook wanneer ik roep en schreeuw,<sup class=\"note-marker\" data-note=\"15\">15</sup> sluit Hij de oren voor mijn gebed.",
+                    "html": "<span class=\"acrostichon\">ג Gimel.</span> Ook wanneer ik roep en schreeuw, <sup class=\"note-marker\" data-note=\"15\">15</sup>sluit Hij de oren voor mijn gebed.",
                     "sv1888": "Gimel. Ook wanneer ik roep en schreeuw, sluit Hij de oren voor mijn gebed.",
                     "notes": [
                         {
@@ -2282,7 +2282,7 @@
                 {
                     "verse": 9,
                     "text": "ג Gimel. Hij heeft mijn wegen toegemuurd met uitgehouwen stenen, Hij heeft mijn paden verkeerd.",
-                    "html": "<span class=\"acrostichon\">ג Gimel.</span><sup class=\"note-marker\" data-note=\"16\">16</sup> Hij heeft mijn wegen toegemuurd met<sup class=\"note-marker\" data-note=\"17\">17</sup> uitgehouwen stenen,<sup class=\"note-marker\" data-note=\"18\">18</sup> Hij heeft mijn paden verkeerd.",
+                    "html": "<span class=\"acrostichon\">ג Gimel.</span> <sup class=\"note-marker\" data-note=\"16\">16</sup>Hij heeft mijn wegen toegemuurd met <sup class=\"note-marker\" data-note=\"17\">17</sup>uitgehouwen stenen, <sup class=\"note-marker\" data-note=\"18\">18</sup>Hij heeft mijn paden verkeerd.",
                     "sv1888": "Gimel. Hij heeft mijn wegen toegemuurd met uitgehouwen stenen, Hij heeft mijn paden verkeerd.",
                     "notes": [
                         {
@@ -2309,7 +2309,7 @@
                 {
                     "verse": 10,
                     "text": "ד Daleth. Hij is mij een loerende beer, een leeuw in verborgen plaatsen.",
-                    "html": "<span class=\"acrostichon\">ד Daleth.</span><sup class=\"note-marker\" data-note=\"19\">19</sup> Hij <span class=\"ov-added\">is</span> mij een loerende beer,<sup class=\"note-marker\" data-note=\"20\">20</sup> een leeuw in verborgen plaatsen.",
+                    "html": "<span class=\"acrostichon\">ד Daleth.</span> <sup class=\"note-marker\" data-note=\"19\">19</sup>Hij <span class=\"ov-added\">is</span> mij een loerende beer, <sup class=\"note-marker\" data-note=\"20\">20</sup>een leeuw in verborgen plaatsen.",
                     "sv1888": "Daleth. Hij is mij een loerende beer, een leeuw in verborgen plaatsen.",
                     "notes": [
                         {
@@ -2330,7 +2330,7 @@
                 {
                     "verse": 11,
                     "text": "ד Daleth. Hij heeft mijn wegen afgewend; en Hij heeft mij in stukken gebroken; Hij heeft mij woest gemaakt.",
-                    "html": "<span class=\"acrostichon\">ד Daleth.</span><sup class=\"note-marker\" data-note=\"21\">21</sup> Hij heeft mijn wegen afgewend;<sup class=\"note-marker\" data-note=\"22\">22</sup> en Hij heeft mij<sup class=\"note-marker\" data-note=\"23\">23</sup> in stukken gebroken;<sup class=\"note-marker\" data-note=\"24\">24</sup> Hij heeft mij woest gemaakt.",
+                    "html": "<span class=\"acrostichon\">ד Daleth.</span> <sup class=\"note-marker\" data-note=\"21\">21</sup>Hij heeft mijn wegen afgewend; <sup class=\"note-marker\" data-note=\"22\">22</sup>en Hij heeft mij <sup class=\"note-marker\" data-note=\"23\">23</sup>in stukken gebroken; <sup class=\"note-marker\" data-note=\"24\">24</sup>Hij heeft mij woest gemaakt.",
                     "sv1888": "Daleth. Hij heeft mijn wegen afgewend; en Hij heeft mij in stukken gebroken; Hij heeft mij woest gemaakt.",
                     "notes": [
                         {
@@ -2363,7 +2363,7 @@
                 {
                     "verse": 12,
                     "text": "ד Daleth. Hij heeft Zijn boog gespannen, en Hij heeft mij de pijl als ten doel gesteld.",
-                    "html": "<span class=\"acrostichon\">ד Daleth.</span><sup class=\"note-marker\" data-note=\"25\">25</sup> Hij heeft Zijn boog<sup class=\"note-marker\" data-note=\"26\">26</sup> gespannen, en<sup class=\"note-marker\" data-note=\"27\">27</sup> Hij heeft mij de pijl als ten doel gesteld.",
+                    "html": "<span class=\"acrostichon\">ד Daleth.</span> <sup class=\"note-marker\" data-note=\"25\">25</sup>Hij heeft Zijn boog <sup class=\"note-marker\" data-note=\"26\">26</sup>gespannen, en <sup class=\"note-marker\" data-note=\"27\">27</sup>Hij heeft mij de pijl als ten doel gesteld.",
                     "sv1888": "Daleth. Hij heeft Zijn boog gespannen, en Hij heeft mij den pijl als ten doel gesteld.",
                     "notes": [
                         {
@@ -2390,7 +2390,7 @@
                 {
                     "verse": 13,
                     "text": "ה He. Hij heeft Zijn pijlen in mijn nieren doen ingaan.",
-                    "html": "<span class=\"acrostichon\">ה He.</span> Hij heeft<sup class=\"note-marker\" data-note=\"28\">28</sup> Zijn pijlen<sup class=\"note-marker\" data-note=\"29\">29</sup> in mijn nieren doen ingaan.",
+                    "html": "<span class=\"acrostichon\">ה He.</span> Hij heeft <sup class=\"note-marker\" data-note=\"28\">28</sup>Zijn pijlen <sup class=\"note-marker\" data-note=\"29\">29</sup>in mijn nieren doen ingaan.",
                     "sv1888": "He. Hij heeft Zijn pijlen in mijn nieren doen ingaan.",
                     "notes": [
                         {
@@ -2411,7 +2411,7 @@
                 {
                     "verse": 14,
                     "text": "ה He. Ik ben al mijn volk tot belaching geworden, hun snarenspel de hele dag.",
-                    "html": "<span class=\"acrostichon\">ה He.</span> Ik ben<sup class=\"note-marker\" data-note=\"30\">30</sup> al mijn volk<sup class=\"note-marker\" data-note=\"31\">31</sup> tot belaching geworden, hun<sup class=\"note-marker\" data-note=\"32\">32</sup> snarenspel de hele dag.",
+                    "html": "<span class=\"acrostichon\">ה He.</span> Ik ben <sup class=\"note-marker\" data-note=\"30\">30</sup>al mijn volk <sup class=\"note-marker\" data-note=\"31\">31</sup>tot belaching geworden, hun <sup class=\"note-marker\" data-note=\"32\">32</sup>snarenspel de hele dag.",
                     "sv1888": "He. Ik ben al mijn volk tot belaching geworden, hun snarenspel den gansen dag.",
                     "notes": [
                         {
@@ -2438,7 +2438,7 @@
                 {
                     "verse": 15,
                     "text": "ה He. Hij heeft mij met bitterheden verzadigd, Hij heeft mij met alsem dronken gemaakt.",
-                    "html": "<span class=\"acrostichon\">ה He.</span> Hij heeft mij<sup class=\"note-marker\" data-note=\"33\">33</sup> met bitterheden verzadigd,<sup class=\"note-marker\" data-note=\"34\">34</sup> Hij heeft mij met alsem dronken gemaakt.",
+                    "html": "<span class=\"acrostichon\">ה He.</span> Hij heeft mij <sup class=\"note-marker\" data-note=\"33\">33</sup>met bitterheden verzadigd, <sup class=\"note-marker\" data-note=\"34\">34</sup>Hij heeft mij met alsem dronken gemaakt.",
                     "sv1888": "He. Hij heeft mij met bitterheden verzadigd, Hij heeft mij met alsem dronken gemaakt.",
                     "notes": [
                         {
@@ -2459,7 +2459,7 @@
                 {
                     "verse": 16,
                     "text": "ו Vau. Hij heeft mijn tanden met zandsteentjes verbrijzeld, Hij heeft mij in de as neergedrukt.",
-                    "html": "<span class=\"acrostichon\">ו Vau.</span><sup class=\"note-marker\" data-note=\"35\">35</sup> Hij heeft mijn tanden met zandsteentjes verbrijzeld,<sup class=\"note-marker\" data-note=\"36\">36</sup> Hij heeft mij in de as neergedrukt.",
+                    "html": "<span class=\"acrostichon\">ו Vau.</span> <sup class=\"note-marker\" data-note=\"35\">35</sup>Hij heeft mijn tanden met zandsteentjes verbrijzeld, <sup class=\"note-marker\" data-note=\"36\">36</sup>Hij heeft mij in de as neergedrukt.",
                     "sv1888": "Vau. Hij heeft mijn tanden met zandsteentjes verbrijzeld, Hij heeft mij in de as nedergedrukt.",
                     "notes": [
                         {
@@ -2480,7 +2480,7 @@
                 {
                     "verse": 17,
                     "text": "ו Vau. En U hebt mijn ziel ver van de vrede verstoten, ik heb het goede vergeten.",
-                    "html": "<span class=\"acrostichon\">ו Vau.</span> En U hebt<sup class=\"note-marker\" data-note=\"37\">37</sup> mijn ziel ver van de vrede verstoten,<sup class=\"note-marker\" data-note=\"38\">38</sup> ik heb het goede vergeten.",
+                    "html": "<span class=\"acrostichon\">ו Vau.</span> En U hebt <sup class=\"note-marker\" data-note=\"37\">37</sup>mijn ziel ver van de vrede verstoten, <sup class=\"note-marker\" data-note=\"38\">38</sup>ik heb het goede vergeten.",
                     "sv1888": "Vau. En Gij hebt mijn ziel verre van den vrede verstoten, ik heb het goede vergeten.",
                     "notes": [
                         {
@@ -2501,7 +2501,7 @@
                 {
                     "verse": 18,
                     "text": "ו Vau. Toen zei ik: Mijn sterkte is vergaan, en mijn hoop van JAHWEH.",
-                    "html": "<span class=\"acrostichon\">ו Vau.</span> Toen zei ik:<sup class=\"note-marker\" data-note=\"39\">39</sup> <span class=\"direct-speech\"><i>Mijn sterkte is vergaan, en<sup class=\"note-marker\" data-note=\"40\">40</sup> mijn hoop van JAHWEH.</i></span>",
+                    "html": "<span class=\"acrostichon\">ו Vau.</span> Toen zei ik:<sup class=\"note-marker\" data-note=\"39\">39</sup> <span class=\"direct-speech\"><i>Mijn sterkte is vergaan, en <sup class=\"note-marker\" data-note=\"40\">40</sup>mijn hoop van JAHWEH.</i></span>",
                     "sv1888": "Vau. Toen zeide ik: Mijn sterkte is vergaan, en mijn hoop van den HEERE.",
                     "notes": [
                         {
@@ -2522,7 +2522,7 @@
                 {
                     "verse": 19,
                     "text": "ז Zain. Gedenk aan mijn ellende en aan mijn ballingschap, aan de alsem en gal.",
-                    "html": "<span class=\"acrostichon\">ז Zain.</span><sup class=\"note-marker\" data-note=\"41\">41</sup> Gedenk aan mijn ellende en aan mijn<sup class=\"note-marker\" data-note=\"42\">42</sup> ballingschap,<sup class=\"note-marker\" data-note=\"43\">43</sup> aan de alsem en gal.",
+                    "html": "<span class=\"acrostichon\">ז Zain.</span> <sup class=\"note-marker\" data-note=\"41\">41</sup>Gedenk aan mijn ellende en aan mijn <sup class=\"note-marker\" data-note=\"42\">42</sup>ballingschap, <sup class=\"note-marker\" data-note=\"43\">43</sup>aan de alsem en gal.",
                     "sv1888": "Zain. Gedenk aan mijn ellende en aan mijn ballingschap, aan den alsem en galle.",
                     "notes": [
                         {
@@ -2549,7 +2549,7 @@
                 {
                     "verse": 20,
                     "text": "ז Zain. Mijn ziel gedenkt er wel terdege aan, en zij bukt zich neer in mij.",
-                    "html": "<span class=\"acrostichon\">ז Zain.</span> Mijn ziel<sup class=\"note-marker\" data-note=\"44\">44</sup> gedenkt er wel terdege aan, en<sup class=\"note-marker\" data-note=\"45\">45</sup> zij bukt zich neer in mij.",
+                    "html": "<span class=\"acrostichon\">ז Zain.</span> Mijn ziel <sup class=\"note-marker\" data-note=\"44\">44</sup>gedenkt er wel terdege aan, en <sup class=\"note-marker\" data-note=\"45\">45</sup>zij bukt zich neer in mij.",
                     "sv1888": "Zain. Mijn ziel gedenkt er wel terdege aan, en zij bukt zich neder in mij.",
                     "notes": [
                         {
@@ -2570,7 +2570,7 @@
                 {
                     "verse": 21,
                     "text": "ז Zain. Dit zal ik mij ter harte nemen, daarom zal ik hopen;",
-                    "html": "<span class=\"acrostichon\">ז Zain.</span><sup class=\"note-marker\" data-note=\"46\">46</sup> Dit zal ik mij ter harte nemen, daarom zal ik hopen;",
+                    "html": "<span class=\"acrostichon\">ז Zain.</span> <sup class=\"note-marker\" data-note=\"46\">46</sup>Dit zal ik mij ter harte nemen, daarom zal ik hopen;",
                     "sv1888": "Zain. Dit zal ik mij ter harte nemen, daarom zal ik hopen;",
                     "notes": [
                         {
@@ -2585,7 +2585,7 @@
                 {
                     "verse": 22,
                     "text": "ח Cheth. Het zijn de goedertierenheden van JAHWEH, dat wij niet vernield zijn, dat Zijn barmhartigheden geen einde hebben;",
-                    "html": "<span class=\"acrostichon\">ח Cheth.</span><sup class=\"note-marker\" data-note=\"47\">47</sup> Het zijn<sup class=\"note-marker\" data-note=\"a\">a</sup> de goedertierenheden van JAHWEH, dat wij niet vernield zijn,<sup class=\"note-marker\" data-note=\"48\">48</sup> dat Zijn barmhartigheden geen einde hebben;",
+                    "html": "<span class=\"acrostichon\">ח Cheth.</span> <sup class=\"note-marker\" data-note=\"47\">47</sup>Het zijn <sup class=\"note-marker\" data-note=\"a\">a</sup>de goedertierenheden van JAHWEH, dat wij niet vernield zijn, <sup class=\"note-marker\" data-note=\"48\">48</sup>dat Zijn barmhartigheden geen einde hebben;",
                     "sv1888": "Cheth. Het zijn de goedertierenheden des HEEREN, dat wij niet vernield zijn, dat Zijn barmhartigheden geen einde hebben;",
                     "notes": [
                         {
@@ -2627,7 +2627,7 @@
                 {
                     "verse": 23,
                     "text": "ח Cheth. Zij zijn elke morgen nieuw, Uw trouw is groot.",
-                    "html": "<span class=\"acrostichon\">ח Cheth.</span><sup class=\"note-marker\" data-note=\"49\">49</sup> Zij<sup class=\"note-marker\" data-note=\"b\">b</sup> zijn elke morgen nieuw,<sup class=\"note-marker\" data-note=\"50\">50</sup> Uw trouw <span class=\"ov-added\">is</span> groot.",
+                    "html": "<span class=\"acrostichon\">ח Cheth.</span> <sup class=\"note-marker\" data-note=\"49\">49</sup>Zij <sup class=\"note-marker\" data-note=\"b\">b</sup>zijn elke morgen nieuw, <sup class=\"note-marker\" data-note=\"50\">50</sup>Uw trouw <span class=\"ov-added\">is</span> groot.",
                     "sv1888": "Cheth. Zij zijn allen morgen nieuw, Uw trouw is groot.",
                     "notes": [
                         {
@@ -2662,7 +2662,7 @@
                 {
                     "verse": 24,
                     "text": "ח Cheth. JAHWEH is mijn Deel, zegt mijn ziel, daarom zal ik op Hem hopen.",
-                    "html": "<span class=\"acrostichon\">ח Cheth.</span><sup class=\"note-marker\" data-note=\"51\">51</sup> JAHWEH <span class=\"ov-added\">is</span> mijn Deel,<sup class=\"note-marker\" data-note=\"52\">52</sup> zegt mijn ziel,<sup class=\"note-marker\" data-note=\"c\">c</sup> daarom zal ik op Hem hopen.",
+                    "html": "<span class=\"acrostichon\">ח Cheth.</span> <sup class=\"note-marker\" data-note=\"51\">51</sup>JAHWEH <span class=\"ov-added\">is</span> mijn Deel, <sup class=\"note-marker\" data-note=\"52\">52</sup>zegt mijn ziel, <sup class=\"note-marker\" data-note=\"c\">c</sup>daarom zal ik op Hem hopen.",
                     "sv1888": "Cheth. De HEERE is mijn Deel, zegt mijn ziel, daarom zal ik op Hem hopen.",
                     "notes": [
                         {
@@ -2697,7 +2697,7 @@
                 {
                     "verse": 25,
                     "text": "ט Teth. JAHWEH is goed voor hen, die Hem verwachten, voor de ziel, die Hem zoekt.",
-                    "html": "<span class=\"acrostichon\">ט Teth.</span> JAHWEH <span class=\"ov-added\">is</span> goed voor hen,<sup class=\"note-marker\" data-note=\"53\">53</sup> die Hem verwachten,<sup class=\"note-marker\" data-note=\"54\">54</sup> voor de ziel, die Hem zoekt.",
+                    "html": "<span class=\"acrostichon\">ט Teth.</span> JAHWEH <span class=\"ov-added\">is</span> goed voor hen, <sup class=\"note-marker\" data-note=\"53\">53</sup>die Hem verwachten, <sup class=\"note-marker\" data-note=\"54\">54</sup>voor de ziel, die Hem zoekt.",
                     "sv1888": "Teth. De HEERE is goed dengenen, die Hem verwachten, der ziele, die Hem zoekt.",
                     "notes": [
                         {
@@ -2718,7 +2718,7 @@
                 {
                     "verse": 26,
                     "text": "ט Teth. Het is goed, dat men hope, en stil zij op het heil van JAHWEH.",
-                    "html": "<span class=\"acrostichon\">ט Teth.</span><sup class=\"note-marker\" data-note=\"55\">55</sup> Het <span class=\"ov-added\">is</span> goed, dat men hope, en stil zij<sup class=\"note-marker\" data-note=\"56\">56</sup> op het heil van JAHWEH.",
+                    "html": "<span class=\"acrostichon\">ט Teth.</span> <sup class=\"note-marker\" data-note=\"55\">55</sup>Het <span class=\"ov-added\">is</span> goed, dat men hope, en stil zij <sup class=\"note-marker\" data-note=\"56\">56</sup>op het heil van JAHWEH.",
                     "sv1888": "Teth. Het is goed, dat men hope, en stille zij op het heil des HEEREN.",
                     "notes": [
                         {
@@ -2739,7 +2739,7 @@
                 {
                     "verse": 27,
                     "text": "ט Teth. Het is goed voor een man, dat hij het juk in zijn jeugd draagt.",
-                    "html": "<span class=\"acrostichon\">ט Teth.</span> Het <span class=\"ov-added\">is</span> goed<sup class=\"note-marker\" data-note=\"57\">57</sup> voor een man,<sup class=\"note-marker\" data-note=\"58\">58</sup> dat hij het juk<sup class=\"note-marker\" data-note=\"59\">59</sup> in zijn jeugd draagt.",
+                    "html": "<span class=\"acrostichon\">ט Teth.</span> Het <span class=\"ov-added\">is</span> goed <sup class=\"note-marker\" data-note=\"57\">57</sup>voor een man, <sup class=\"note-marker\" data-note=\"58\">58</sup>dat hij het juk <sup class=\"note-marker\" data-note=\"59\">59</sup>in zijn jeugd draagt.",
                     "sv1888": "Teth. Het is goed voor een man, dat hij het juk in zijn jeugd draagt.",
                     "notes": [
                         {
@@ -2766,7 +2766,7 @@
                 {
                     "verse": 28,
                     "text": "י Jod. Hij zitte eenzaam, en zwijge stil, omdat Hij het hem opgelegd heeft.",
-                    "html": "<span class=\"acrostichon\">י Jod.</span><sup class=\"note-marker\" data-note=\"60\">60</sup> Hij<sup class=\"note-marker\" data-note=\"61\">61</sup> zitte eenzaam, en zwijge stil, omdat<sup class=\"note-marker\" data-note=\"62\">62</sup> Hij het hem opgelegd heeft.",
+                    "html": "<span class=\"acrostichon\">י Jod.</span> <sup class=\"note-marker\" data-note=\"60\">60</sup>Hij <sup class=\"note-marker\" data-note=\"61\">61</sup>zitte eenzaam, en zwijge stil, omdat <sup class=\"note-marker\" data-note=\"62\">62</sup>Hij het hem opgelegd heeft.",
                     "sv1888": "Jod. Hij zitte eenzaam, en zwijge stil, omdat Hij het hem opgelegd heeft.",
                     "notes": [
                         {
@@ -2793,7 +2793,7 @@
                 {
                     "verse": 29,
                     "text": "י Jod. Hij steke zijn mond in het stof, en zegge: Misschien is er verwachting.",
-                    "html": "<span class=\"acrostichon\">י Jod.<sup class=\"note-marker\" data-note=\"63\">63</sup></span> Hij steke zijn mond in het stof,<sup class=\"note-marker\" data-note=\"64\">64</sup><sup class=\"note-marker\" data-note=\"d\">d</sup> en zegge: <span class=\"direct-speech\"><i>Misschien is er verwachting.</i></span>",
+                    "html": "<span class=\"acrostichon\">י Jod. <sup class=\"note-marker\" data-note=\"63\">63</sup></span>Hij steke zijn mond in het stof, <sup class=\"note-marker\" data-note=\"64\">64</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>en zegge: <span class=\"direct-speech\"><i>Misschien is er verwachting.</i></span>",
                     "sv1888": "Jod. Hij steke zijn mond in het stof, zeggende: Misschien is er verwachting.",
                     "notes": [
                         {
@@ -2828,7 +2828,7 @@
                 {
                     "verse": 30,
                     "text": "י Jod. Hij geve zijn wang aan degene, die hem slaat, hij worde verzadigd van smaad.",
-                    "html": "<span class=\"acrostichon\">י Jod.</span><sup class=\"note-marker\" data-note=\"65\">65</sup> Hij geve zijn wang aan degene, die hem slaat,<sup class=\"note-marker\" data-note=\"66\">66</sup> hij worde verzadigd van smaad.",
+                    "html": "<span class=\"acrostichon\">י Jod.</span> <sup class=\"note-marker\" data-note=\"65\">65</sup>Hij geve zijn wang aan degene, die hem slaat, <sup class=\"note-marker\" data-note=\"66\">66</sup>hij worde verzadigd van smaad.",
                     "sv1888": "Jod. Hij geve zijn wang dien, die hem slaat, hij worde zat van smaad.",
                     "notes": [
                         {
@@ -2849,7 +2849,7 @@
                 {
                     "verse": 31,
                     "text": "כ Caph. Want de Heere zal niet verstoten in eeuwigheid.",
-                    "html": "<span class=\"acrostichon\">כ Caph.</span><sup class=\"note-marker\" data-note=\"67\">67</sup> Want de Heere zal niet verstoten in eeuwigheid.",
+                    "html": "<span class=\"acrostichon\">כ Caph.</span> <sup class=\"note-marker\" data-note=\"67\">67</sup>Want de Heere zal niet verstoten in eeuwigheid.",
                     "sv1888": "Caph. Want de Heere zal niet verstoten in eeuwigheid.",
                     "notes": [
                         {
@@ -2864,7 +2864,7 @@
                 {
                     "verse": 32,
                     "text": "כ Caph. Maar als Hij bedroefd heeft, zo zal Hij Zich ontfermen, naar de grootheid van Zijn goedertierenheden.",
-                    "html": "<span class=\"acrostichon\">כ Caph.</span> Maar als Hij bedroefd heeft, zo zal Hij Zich ontfermen,<sup class=\"note-marker\" data-note=\"68\">68</sup> naar de grootheid van Zijn goedertierenheden.",
+                    "html": "<span class=\"acrostichon\">כ Caph.</span> Maar als Hij bedroefd heeft, zo zal Hij Zich ontfermen, <sup class=\"note-marker\" data-note=\"68\">68</sup>naar de grootheid van Zijn goedertierenheden.",
                     "sv1888": "Caph. Maar als Hij bedroefd heeft, zo zal Hij Zich ontfermen, naar de grootheid Zijner goedertierenheden.",
                     "notes": [
                         {
@@ -2879,7 +2879,7 @@
                 {
                     "verse": 33,
                     "text": "כ Caph. Want Hij plaagt of bedroeft de mensenkinderen niet van harte.",
-                    "html": "<span class=\"acrostichon\">כ Caph.</span> Want Hij plaagt of bedroeft<sup class=\"note-marker\" data-note=\"69\">69</sup> de mensenkinderen<sup class=\"note-marker\" data-note=\"70\">70</sup> niet van harte.",
+                    "html": "<span class=\"acrostichon\">כ Caph.</span> Want Hij plaagt of bedroeft <sup class=\"note-marker\" data-note=\"69\">69</sup>de mensenkinderen <sup class=\"note-marker\" data-note=\"70\">70</sup>niet van harte.",
                     "sv1888": "Caph. Want Hij plaagt of bedroeft des mensen kinderen niet van harte.",
                     "notes": [
                         {
@@ -2900,7 +2900,7 @@
                 {
                     "verse": 34,
                     "text": "ל Lamed. Dat men al de gevangenen van de aarde onder Zijn voeten verbrijzelt;",
-                    "html": "<span class=\"acrostichon\">ל Lamed.</span><sup class=\"note-marker\" data-note=\"71\">71</sup> Dat men al de gevangenen van de aarde onder Zijn voeten<sup class=\"note-marker\" data-note=\"72\">72</sup> verbrijzelt;",
+                    "html": "<span class=\"acrostichon\">ל Lamed.</span> <sup class=\"note-marker\" data-note=\"71\">71</sup>Dat men al de gevangenen van de aarde onder Zijn voeten <sup class=\"note-marker\" data-note=\"72\">72</sup>verbrijzelt;",
                     "sv1888": "Lamed. Dat men al de gevangenen der aarde onder Zijn voeten verbrijzelt;",
                     "notes": [
                         {
@@ -2921,7 +2921,7 @@
                 {
                     "verse": 35,
                     "text": "ל Lamed. Dat men het recht van een man buigt voor het aangezicht van de Allerhoogste;",
-                    "html": "<span class=\"acrostichon\">ל Lamed.</span> Dat men het recht van een man<sup class=\"note-marker\" data-note=\"73\">73</sup> buigt voor het aangezicht van de Allerhoogste;",
+                    "html": "<span class=\"acrostichon\">ל Lamed.</span> Dat men het recht van een man <sup class=\"note-marker\" data-note=\"73\">73</sup>buigt voor het aangezicht van de Allerhoogste;",
                     "sv1888": "Lamed. Dat men het recht eens mans buigt voor het aangezicht des Allerhoogsten;",
                     "notes": [
                         {
@@ -2936,7 +2936,7 @@
                 {
                     "verse": 36,
                     "text": "ל Lamed. Dat men een mens verongelijkt in zijn rechtszaak; zou het de Heere niet zien?",
-                    "html": "<span class=\"acrostichon\">ל Lamed.</span> Dat men een mens<sup class=\"note-marker\" data-note=\"74\">74</sup> verongelijkt in zijn<sup class=\"note-marker\" data-note=\"75\">75</sup> rechtszaak;<sup class=\"note-marker\" data-note=\"76\">76</sup> zou<sup class=\"note-marker\" data-note=\"77\">77</sup> het de Heere niet zien?",
+                    "html": "<span class=\"acrostichon\">ל Lamed.</span> Dat men een mens <sup class=\"note-marker\" data-note=\"74\">74</sup>verongelijkt in zijn <sup class=\"note-marker\" data-note=\"75\">75</sup>rechtszaak; <sup class=\"note-marker\" data-note=\"76\">76</sup>zou <sup class=\"note-marker\" data-note=\"77\">77</sup>het de Heere niet zien?",
                     "sv1888": "Lamed. Dat men een mens verongelijkt in zijn twistzaak; zou het de Heere niet zien?",
                     "notes": [
                         {
@@ -2969,7 +2969,7 @@
                 {
                     "verse": 37,
                     "text": "מ Mem. Wie zegt wat, dat gebeurt, zo het de Heere niet beveelt?",
-                    "html": "<span class=\"acrostichon\">מ Mem.</span><sup class=\"note-marker\" data-note=\"78\">78</sup><sup class=\"note-marker\" data-note=\"e\">e</sup> Wie zegt wat, dat gebeurt, zo het de Heere niet beveelt?",
+                    "html": "<span class=\"acrostichon\">מ Mem.</span> <sup class=\"note-marker\" data-note=\"78\">78</sup><sup class=\"note-marker\" data-note=\"e\">e</sup>Wie zegt wat, dat gebeurt, zo het de Heere niet beveelt?",
                     "sv1888": "Mem. Wie zegt wat, hetwelk geschiedt, zo het de Heere niet beveelt?",
                     "notes": [
                         {
@@ -2998,7 +2998,7 @@
                 {
                     "verse": 38,
                     "text": "מ Mem. Gaat niet uit de mond van de Allerhoogste het kwade en het goede?",
-                    "html": "<span class=\"acrostichon\">מ Mem.</span><sup class=\"note-marker\" data-note=\"79\">79</sup><sup class=\"note-marker\" data-note=\"f\">f</sup> Gaat niet uit<sup class=\"note-marker\" data-note=\"80\">80</sup> de mond van de<sup class=\"note-marker\" data-note=\"81\">81</sup> Allerhoogste het kwade en het goede?",
+                    "html": "<span class=\"acrostichon\">מ Mem.</span> <sup class=\"note-marker\" data-note=\"79\">79</sup><sup class=\"note-marker\" data-note=\"f\">f</sup>Gaat niet uit <sup class=\"note-marker\" data-note=\"80\">80</sup>de mond van de <sup class=\"note-marker\" data-note=\"81\">81</sup>Allerhoogste het kwade en het goede?",
                     "sv1888": "Mem. Gaat niet uit den mond des Allerhoogsten het kwade en het goede?",
                     "notes": [
                         {
@@ -3046,7 +3046,7 @@
                 {
                     "verse": 39,
                     "text": "מ Mem. Wat klaagt dan een levend mens? Een ieder klage vanwege zijn zonden.",
-                    "html": "<span class=\"acrostichon\">מ Mem.</span><sup class=\"note-marker\" data-note=\"82\">82</sup> Wat klaagt dan een levend mens? Een ieder klage vanwege zijn<sup class=\"note-marker\" data-note=\"83\">83</sup> zonden.",
+                    "html": "<span class=\"acrostichon\">מ Mem.</span> <sup class=\"note-marker\" data-note=\"82\">82</sup>Wat klaagt dan een levend mens? Een ieder klage vanwege zijn <sup class=\"note-marker\" data-note=\"83\">83</sup>zonden.",
                     "sv1888": "Mem. Wat klaagt dan een levend mens? Een ieder klage vanwege zijn zonden.",
                     "notes": [
                         {
@@ -3067,7 +3067,7 @@
                 {
                     "verse": 40,
                     "text": "נ Nun. Laat ons onze wegen onderzoeken en doorzoeken, en laat ons terugkeren tot JAHWEH.",
-                    "html": "<span class=\"acrostichon\">נ Nun.</span> Laat ons onze<sup class=\"note-marker\" data-note=\"84\">84</sup> wegen onderzoeken en doorzoeken, en<sup class=\"note-marker\" data-note=\"85\">85</sup> laat ons terugkeren tot JAHWEH.",
+                    "html": "<span class=\"acrostichon\">נ Nun.</span> Laat ons onze <sup class=\"note-marker\" data-note=\"84\">84</sup>wegen onderzoeken en doorzoeken, en <sup class=\"note-marker\" data-note=\"85\">85</sup>laat ons terugkeren tot JAHWEH.",
                     "sv1888": "Nun. Laat ons onze wegen onderzoeken en doorzoeken, en laat ons wederkeren tot den HEERE.",
                     "notes": [
                         {
@@ -3088,7 +3088,7 @@
                 {
                     "verse": 41,
                     "text": "נ Nun. Laat ons onze harten opheffen, en ook de handen, tot God in de hemel, en zeggen:",
-                    "html": "<span class=\"acrostichon\">נ Nun.</span> Laat ons onze harten opheffen,<sup class=\"note-marker\" data-note=\"86\">86</sup> en ook de handen,<sup class=\"note-marker\" data-note=\"87\">87</sup> tot God in de hemel, en zeggen:",
+                    "html": "<span class=\"acrostichon\">נ Nun.</span> Laat ons onze harten opheffen, <sup class=\"note-marker\" data-note=\"86\">86</sup>en ook de handen, <sup class=\"note-marker\" data-note=\"87\">87</sup>tot God in de hemel, en zeggen:",
                     "sv1888": "Nun. Laat ons onze harten opheffen, mitsgaders de handen, tot God in den hemel, zeggende:",
                     "notes": [
                         {
@@ -3109,7 +3109,7 @@
                 {
                     "verse": 42,
                     "text": "נ Nun. Wij hebben overtreden, en wij zijn opstandig geweest, daarom hebt U niet gespaard.",
-                    "html": "<span class=\"acrostichon\">נ Nun.</span> Wij hebben overtreden, en wij zijn opstandig geweest,<sup class=\"note-marker\" data-note=\"88\">88</sup> daarom hebt U niet gespaard.",
+                    "html": "<span class=\"acrostichon\">נ Nun.</span> Wij hebben overtreden, en wij zijn opstandig geweest, <sup class=\"note-marker\" data-note=\"88\">88</sup>daarom hebt U niet gespaard.",
                     "sv1888": "Nun. Wij hebben overtreden, en wij zijn wederspannig geweest, daarom hebt Gij niet gespaard.",
                     "notes": [
                         {
@@ -3124,7 +3124,7 @@
                 {
                     "verse": 43,
                     "text": "ס Samech. U hebt ons met toorn bedekt, en U hebt ons vervolgd; U hebt ons gedood. U hebt niet gespaard.",
-                    "html": "<span class=\"acrostichon\">ס Samech.</span><sup class=\"note-marker\" data-note=\"89\">89</sup> U hebt ons<sup class=\"note-marker\" data-note=\"90\">90</sup> met toorn bedekt, en U hebt ons<sup class=\"note-marker\" data-note=\"91\">91</sup> vervolgd; U hebt ons gedood. U hebt niet gespaard.",
+                    "html": "<span class=\"acrostichon\">ס Samech.</span> <sup class=\"note-marker\" data-note=\"89\">89</sup>U hebt ons <sup class=\"note-marker\" data-note=\"90\">90</sup>met toorn bedekt, en U hebt ons <sup class=\"note-marker\" data-note=\"91\">91</sup>vervolgd; U hebt ons gedood. U hebt niet gespaard.",
                     "sv1888": "Samech. Gij hebt ons met toorn bedekt, en Gij hebt ons vervolgd; Gij hebt ons gedood. Gij hebt niet verschoond.",
                     "notes": [
                         {
@@ -3151,7 +3151,7 @@
                 {
                     "verse": 44,
                     "text": "ס Samech. U hebt U met een wolk bedekt, zodat er geen gebed doorkwam.",
-                    "html": "<span class=\"acrostichon\">ס Samech.</span> U hebt U<sup class=\"note-marker\" data-note=\"92\">92</sup> met een wolk bedekt,<sup class=\"note-marker\" data-note=\"93\">93</sup> zodat er geen gebed doorkwam.",
+                    "html": "<span class=\"acrostichon\">ס Samech.</span> U hebt U <sup class=\"note-marker\" data-note=\"92\">92</sup>met een wolk bedekt, <sup class=\"note-marker\" data-note=\"93\">93</sup>zodat er geen gebed doorkwam.",
                     "sv1888": "Samech. Gij hebt U met een wolk bedekt, zodat er geen gebed doorkwam.",
                     "notes": [
                         {
@@ -3172,7 +3172,7 @@
                 {
                     "verse": 45,
                     "text": "ס Samech. U hebt ons tot een uitvaagsel en wegwerpsel gesteld, in het midden van de volken.",
-                    "html": "<span class=\"acrostichon\">ס Samech.</span> U hebt ons<sup class=\"note-marker\" data-note=\"94\">94</sup> tot een uitvaagsel en wegwerpsel gesteld, in het midden van<sup class=\"note-marker\" data-note=\"95\">95</sup> de volken.",
+                    "html": "<span class=\"acrostichon\">ס Samech.</span> U hebt ons <sup class=\"note-marker\" data-note=\"94\">94</sup>tot een uitvaagsel en wegwerpsel gesteld, in het midden van <sup class=\"note-marker\" data-note=\"95\">95</sup>de volken.",
                     "sv1888": "Samech. Gij hebt ons tot een uitvaagsel en wegwerpsel gesteld, in het midden der volken.",
                     "notes": [
                         {
@@ -3193,7 +3193,7 @@
                 {
                     "verse": 46,
                     "text": "פ Pe. Al onze vijanden hebben hun mond tegen ons opgesperd.",
-                    "html": "<span class=\"acrostichon\">פ Pe.</span> Al onze vijanden<sup class=\"note-marker\" data-note=\"96\">96</sup> hebben hun mond tegen ons opgesperd.",
+                    "html": "<span class=\"acrostichon\">פ Pe.</span> Al onze vijanden <sup class=\"note-marker\" data-note=\"96\">96</sup>hebben hun mond tegen ons opgesperd.",
                     "sv1888": "Pe. Al onze vijanden hebben hun mond tegen ons opgesperd.",
                     "notes": [
                         {
@@ -3208,7 +3208,7 @@
                 {
                     "verse": 47,
                     "text": "פ Pe. De vrees en de kuil zijn over ons gekomen, de verwoesting en de verbreking.",
-                    "html": "<span class=\"acrostichon\">פ Pe.</span><sup class=\"note-marker\" data-note=\"97\">97</sup> De vrees en de kuil zijn over ons gekomen, de verwoesting en de verbreking.<sup class=\"note-marker\" data-note=\"98\">98</sup>",
+                    "html": "<span class=\"acrostichon\">פ Pe.</span> <sup class=\"note-marker\" data-note=\"97\">97</sup>De vrees en de kuil zijn over ons gekomen, de verwoesting en de verbreking.<sup class=\"note-marker\" data-note=\"98\">98</sup>",
                     "sv1888": "Pe. De vreze en de kuil zijn over ons gekomen, de verwoesting en de verbreking.",
                     "notes": [
                         {
@@ -3229,7 +3229,7 @@
                 {
                     "verse": 48,
                     "text": "פ Pe. Met waterbeken loopt mijn oog neer, vanwege de breuk van de dochter van mijn volk.",
-                    "html": "<span class=\"acrostichon\">פ Pe.</span><sup class=\"note-marker\" data-note=\"100\">100</sup><sup class=\"note-marker\" data-note=\"99\">99</sup> Met waterbeken loopt mijn oog neer, vanwege de breuk van de dochter<sup class=\"note-marker\" data-note=\"101\">101</sup> van mijn volk.",
+                    "html": "<span class=\"acrostichon\">פ Pe.</span> <sup class=\"note-marker\" data-note=\"100\">100</sup><sup class=\"note-marker\" data-note=\"99\">99</sup>Met waterbeken loopt mijn oog neer, vanwege de breuk van de dochter <sup class=\"note-marker\" data-note=\"101\">101</sup>van mijn volk.",
                     "sv1888": "Pe. Met waterbeken loopt mijn oog neder, vanwege de breuk der dochter mijns volks.",
                     "notes": [
                         {
@@ -3256,7 +3256,7 @@
                 {
                     "verse": 49,
                     "text": "ע Ain. Mijn oog stroomt, en kan niet ophouden, omdat er geen rust is;",
-                    "html": "<span class=\"acrostichon\">ע Ain.</span> Mijn oog<sup class=\"note-marker\" data-note=\"102\">102</sup> stroomt, en kan niet ophouden, omdat er<sup class=\"note-marker\" data-note=\"103\">103</sup> geen rust is;",
+                    "html": "<span class=\"acrostichon\">ע Ain.</span> Mijn oog <sup class=\"note-marker\" data-note=\"102\">102</sup>stroomt, en kan niet ophouden, omdat er <sup class=\"note-marker\" data-note=\"103\">103</sup>geen rust is;",
                     "sv1888": "Ain. Mijn oog vliet, en kan niet ophouden, omdat er geen rust is;",
                     "notes": [
                         {
@@ -3277,7 +3277,7 @@
                 {
                     "verse": 50,
                     "text": "ע Ain. Totdat JAHWEH van de hemel aanschouwt, en het ziet.",
-                    "html": "<span class=\"acrostichon\">ע Ain.</span><sup class=\"note-marker\" data-note=\"104\">104</sup> Totdat<sup class=\"note-marker\" data-note=\"105\">105</sup> JAHWEH van de hemel aanschouwt, en<sup class=\"note-marker\" data-note=\"106\">106</sup> het ziet.",
+                    "html": "<span class=\"acrostichon\">ע Ain.</span> <sup class=\"note-marker\" data-note=\"104\">104</sup>Totdat <sup class=\"note-marker\" data-note=\"105\">105</sup>JAHWEH van de hemel aanschouwt, en <sup class=\"note-marker\" data-note=\"106\">106</sup>het ziet.",
                     "sv1888": "Ain. Totdat het de HEERE van den hemel aanschouwe, en het zie.",
                     "notes": [
                         {
@@ -3304,7 +3304,7 @@
                 {
                     "verse": 51,
                     "text": "ע Ain. Mijn oog doet mijn ziel moeite aan, vanwege al de dochters van mijn stad.",
-                    "html": "<span class=\"acrostichon\">ע Ain.</span><sup class=\"note-marker\" data-note=\"107\">107</sup> Mijn oog<sup class=\"note-marker\" data-note=\"108\">108</sup> doet mijn ziel moeite<sup class=\"note-marker\" data-note=\"109\">109</sup> aan, vanwege al de dochters van mijn stad.",
+                    "html": "<span class=\"acrostichon\">ע Ain.</span> <sup class=\"note-marker\" data-note=\"107\">107</sup>Mijn oog <sup class=\"note-marker\" data-note=\"108\">108</sup>doet mijn ziel moeite <sup class=\"note-marker\" data-note=\"109\">109</sup>aan, vanwege al de dochters van mijn stad.",
                     "sv1888": "Ain. Mijn oog doet mijn ziele moeite aan, vanwege al de dochteren mijner stad.",
                     "notes": [
                         {
@@ -3331,7 +3331,7 @@
                 {
                     "verse": 52,
                     "text": "צ Tsade. Die mijn vijanden zijn zonder oorzaak, hebben mij als een vogeltje dapperlijk gejaagd.",
-                    "html": "<span class=\"acrostichon\">צ Tsade.</span> Die mijn vijanden zijn<sup class=\"note-marker\" data-note=\"110\">110</sup> zonder oorzaak, hebben mij<sup class=\"note-marker\" data-note=\"111\">111</sup> als een vogeltje<sup class=\"note-marker\" data-note=\"112\">112</sup> dapperlijk gejaagd.",
+                    "html": "<span class=\"acrostichon\">צ Tsade.</span> Die mijn vijanden zijn <sup class=\"note-marker\" data-note=\"110\">110</sup>zonder oorzaak, hebben mij <sup class=\"note-marker\" data-note=\"111\">111</sup>als een vogeltje <sup class=\"note-marker\" data-note=\"112\">112</sup>dapperlijk gejaagd.",
                     "sv1888": "Tsade. Die mijn vijanden zijn zonder oorzaak, hebben mij als een vogeltje dapperlijk gejaagd.",
                     "notes": [
                         {
@@ -3358,7 +3358,7 @@
                 {
                     "verse": 53,
                     "text": "צ Tsade. Zij hebben mijn leven in een kuil uitgeroeid, en zij hebben een steen op mij geworpen.",
-                    "html": "<span class=\"acrostichon\">צ Tsade.</span><sup class=\"note-marker\" data-note=\"113\">113</sup> Zij hebben<sup class=\"note-marker\" data-note=\"114\">114</sup> mijn leven in een kuil uitgeroeid, en zij hebben<sup class=\"note-marker\" data-note=\"115\">115</sup> een steen<sup class=\"note-marker\" data-note=\"116\">116</sup> op mij geworpen.",
+                    "html": "<span class=\"acrostichon\">צ Tsade.</span> <sup class=\"note-marker\" data-note=\"113\">113</sup>Zij hebben <sup class=\"note-marker\" data-note=\"114\">114</sup>mijn leven in een kuil uitgeroeid, en zij hebben <sup class=\"note-marker\" data-note=\"115\">115</sup>een steen <sup class=\"note-marker\" data-note=\"116\">116</sup>op mij geworpen.",
                     "sv1888": "Tsade. Zij hebben mijn leven in een kuil uitgeroeid, en zij hebben een steen op mij geworpen.",
                     "notes": [
                         {
@@ -3391,7 +3391,7 @@
                 {
                     "verse": 54,
                     "text": "צ Tsade. De wateren zwommen over mijn hoofd; ik zei: Ik ben afgesneden!",
-                    "html": "<span class=\"acrostichon\">צ Tsade.<sup class=\"note-marker\" data-note=\"117\">117</sup></span> De wateren zwommen over mijn hoofd;<sup class=\"note-marker\" data-note=\"118\">118</sup> ik zei:<sup class=\"note-marker\" data-note=\"119\">119</sup> <span class=\"direct-speech\"><i>Ik ben afgesneden!</i></span>",
+                    "html": "<span class=\"acrostichon\">צ Tsade. <sup class=\"note-marker\" data-note=\"117\">117</sup></span>De wateren zwommen over mijn hoofd; <sup class=\"note-marker\" data-note=\"118\">118</sup>ik zei:<sup class=\"note-marker\" data-note=\"119\">119</sup> <span class=\"direct-speech\"><i>Ik ben afgesneden!</i></span>",
                     "sv1888": "Tsade. De wateren zwommen over mijn hoofd; ik zeide: Ik ben afgesneden!",
                     "notes": [
                         {
@@ -3418,7 +3418,7 @@
                 {
                     "verse": 55,
                     "text": "ק Koph. JAHWEH! Ik heb Uw Naam aangeroepen uit de onderste kuil.",
-                    "html": "<span class=\"acrostichon\">ק Koph.</span> JAHWEH! Ik heb Uw Naam aangeroepen<sup class=\"note-marker\" data-note=\"120\">120</sup> uit de onderste kuil.",
+                    "html": "<span class=\"acrostichon\">ק Koph.</span> JAHWEH! Ik heb Uw Naam aangeroepen <sup class=\"note-marker\" data-note=\"120\">120</sup>uit de onderste kuil.",
                     "sv1888": "Koph. HEERE! Ik heb Uw Naam aangeroepen uit den ondersten kuil.",
                     "notes": [
                         {
@@ -3433,7 +3433,7 @@
                 {
                     "verse": 56,
                     "text": "ק Koph. U hebt mijn stem gehoord, verberg Uw oor niet voor mijn zuchten, voor mijn roepen.",
-                    "html": "<span class=\"acrostichon\">ק Koph.</span><sup class=\"note-marker\" data-note=\"121\">121</sup> U hebt mijn stem<sup class=\"note-marker\" data-note=\"122\">122</sup> gehoord, verberg Uw oor niet<sup class=\"note-marker\" data-note=\"123\">123</sup> voor mijn zuchten, voor mijn roepen.",
+                    "html": "<span class=\"acrostichon\">ק Koph.</span> <sup class=\"note-marker\" data-note=\"121\">121</sup>U hebt mijn stem <sup class=\"note-marker\" data-note=\"122\">122</sup>gehoord, verberg Uw oor niet <sup class=\"note-marker\" data-note=\"123\">123</sup>voor mijn zuchten, voor mijn roepen.",
                     "sv1888": "Koph. Gij hebt mijn stem gehoord, verberg Uw oor niet voor mijn zuchten, voor mijn roepen.",
                     "notes": [
                         {
@@ -3460,7 +3460,7 @@
                 {
                     "verse": 57,
                     "text": "ק Koph. U hebt U genaderd op de dag als ik U aanriep; U hebt gezegd: Vrees niet!",
-                    "html": "<span class=\"acrostichon\">ק Koph.</span> U<sup class=\"note-marker\" data-note=\"124\">124</sup> hebt U genaderd op de dag als ik U aanriep; U hebt gezegd: <span class=\"god-speaks\"><i>Vrees niet!</i></span>",
+                    "html": "<span class=\"acrostichon\">ק Koph.</span> U <sup class=\"note-marker\" data-note=\"124\">124</sup>hebt U genaderd op de dag als ik U aanriep; U hebt gezegd: <span class=\"god-speaks\"><i>Vrees niet!</i></span>",
                     "sv1888": "Koph. Gij hebt U genaderd ten dage, als ik U aanriep; Gij hebt gezegd: Vrees niet!",
                     "notes": [
                         {
@@ -3475,7 +3475,7 @@
                 {
                     "verse": 58,
                     "text": "ר Resch. Heere! U hebt de twistzaken van mijn ziel getwist, U hebt mijn leven verlost.",
-                    "html": "<span class=\"acrostichon\">ר Resch.</span> Heere!<sup class=\"note-marker\" data-note=\"125\">125</sup> U hebt de twistzaken van mijn ziel getwist,<sup class=\"note-marker\" data-note=\"126\">126</sup> U hebt mijn leven verlost.",
+                    "html": "<span class=\"acrostichon\">ר Resch.</span> Heere! <sup class=\"note-marker\" data-note=\"125\">125</sup>U hebt de twistzaken van mijn ziel getwist, <sup class=\"note-marker\" data-note=\"126\">126</sup>U hebt mijn leven verlost.",
                     "sv1888": "Resch. HEERE! Gij hebt de twistzaken mijner ziel getwist, Gij hebt mijn leven verlost.",
                     "notes": [
                         {
@@ -3496,7 +3496,7 @@
                 {
                     "verse": 59,
                     "text": "ר Resch. JAHWEH! U hebt gezien de verkeerdheid, die men mij aangedaan heeft, oordeel mijn rechtszaak.",
-                    "html": "<span class=\"acrostichon\">ר Resch.</span> JAHWEH! U hebt gezien<sup class=\"note-marker\" data-note=\"127\">127</sup> de verkeerdheid, die men mij aangedaan heeft,<sup class=\"note-marker\" data-note=\"128\">128</sup> oordeel mijn rechtszaak.",
+                    "html": "<span class=\"acrostichon\">ר Resch.</span> JAHWEH! U hebt gezien <sup class=\"note-marker\" data-note=\"127\">127</sup>de verkeerdheid, die men mij aangedaan heeft, <sup class=\"note-marker\" data-note=\"128\">128</sup>oordeel mijn rechtszaak.",
                     "sv1888": "Resch. HEERE! Gij hebt gezien de verkeerdheid, die men mij aangedaan heeft, oordeel mijn rechtzaak.",
                     "notes": [
                         {
@@ -3517,7 +3517,7 @@
                 {
                     "verse": 60,
                     "text": "ר Resch. U hebt al hun wraak gezien, al hun gedachten tegen mij.",
-                    "html": "<span class=\"acrostichon\">ר Resch.</span> U hebt al<sup class=\"note-marker\" data-note=\"129\">129</sup> hun<sup class=\"note-marker\" data-note=\"130\">130</sup> wraak gezien, al hun gedachten tegen mij.",
+                    "html": "<span class=\"acrostichon\">ר Resch.</span> U hebt al <sup class=\"note-marker\" data-note=\"129\">129</sup>hun <sup class=\"note-marker\" data-note=\"130\">130</sup>wraak gezien, al hun gedachten tegen mij.",
                     "sv1888": "Resch. Gij hebt al hun wraak gezien, al hun gedachten tegen mij.",
                     "notes": [
                         {
@@ -3538,7 +3538,7 @@
                 {
                     "verse": 61,
                     "text": "ש Schin. JAHWEH! U hebt hun smaden gehoord, en al hun gedachten tegen mij;",
-                    "html": "<span class=\"acrostichon\">ש Schin.</span> JAHWEH! U hebt<sup class=\"note-marker\" data-note=\"131\">131</sup> hun smaden gehoord, en al hun gedachten tegen mij;",
+                    "html": "<span class=\"acrostichon\">ש Schin.</span> JAHWEH! U hebt <sup class=\"note-marker\" data-note=\"131\">131</sup>hun smaden gehoord, en al hun gedachten tegen mij;",
                     "sv1888": "Schin. HEERE! Gij hebt hun smaden gehoord, en al hun gedachten tegen mij;",
                     "notes": [
                         {
@@ -3553,7 +3553,7 @@
                 {
                     "verse": 62,
                     "text": "ש Schin. De lippen van degenen, die tegen mij opstaan, en hun dichten tegen mij de hele dag.",
-                    "html": "<span class=\"acrostichon\">ש Schin.</span><sup class=\"note-marker\" data-note=\"132\">132</sup> De lippen van degenen, die tegen mij opstaan, en<sup class=\"note-marker\" data-note=\"133\">133</sup> hun dichten tegen mij de hele dag.<sup class=\"note-marker\" data-note=\"134\">134</sup>",
+                    "html": "<span class=\"acrostichon\">ש Schin.</span> <sup class=\"note-marker\" data-note=\"132\">132</sup>De lippen van degenen, die tegen mij opstaan, en <sup class=\"note-marker\" data-note=\"133\">133</sup>hun dichten tegen mij de hele dag.<sup class=\"note-marker\" data-note=\"134\">134</sup>",
                     "sv1888": "Schin. De lippen dergenen, die tegen mij opstaan, en hun dichten tegen mij den gansen dag.",
                     "notes": [
                         {
@@ -3580,7 +3580,7 @@
                 {
                     "verse": 63,
                     "text": "ש Schin. Aanschouw hun zitten en opstaan; ik ben hun snarenspel.",
-                    "html": "<span class=\"acrostichon\">ש Schin.</span> Aanschouw<sup class=\"note-marker\" data-note=\"135\">135</sup> hun zitten en opstaan; ik <span class=\"ov-added\">ben</span><sup class=\"note-marker\" data-note=\"136\">136</sup> hun snarenspel.",
+                    "html": "<span class=\"acrostichon\">ש Schin.</span> Aanschouw <sup class=\"note-marker\" data-note=\"135\">135</sup>hun zitten en opstaan; ik <span class=\"ov-added\">ben</span> <sup class=\"note-marker\" data-note=\"136\">136</sup>hun snarenspel.",
                     "sv1888": "Schin. Aanschouw hun zitten en opstaan; ik ben hun snarenspel.",
                     "notes": [
                         {
@@ -3601,7 +3601,7 @@
                 {
                     "verse": 64,
                     "text": "ת Thau. JAHWEH! geef hun die vergelding terug, naar het werk van hun handen.",
-                    "html": "<span class=\"acrostichon\">ת Thau.</span> JAHWEH! geef<sup class=\"note-marker\" data-note=\"137\">137</sup> hun die vergelding terug,<sup class=\"note-marker\" data-note=\"138\">138</sup> naar het werk van hun handen.",
+                    "html": "<span class=\"acrostichon\">ת Thau.</span> JAHWEH! geef <sup class=\"note-marker\" data-note=\"137\">137</sup>hun die vergelding terug, <sup class=\"note-marker\" data-note=\"138\">138</sup>naar het werk van hun handen.",
                     "sv1888": "Thau. HEERE! geef hun weder die vergelding, naar het werk hunner handen.",
                     "notes": [
                         {
@@ -3622,7 +3622,7 @@
                 {
                     "verse": 65,
                     "text": "ת Thau. Geef hun een bedekking van het hart; Uw vloek zij over hen!",
-                    "html": "<span class=\"acrostichon\">ת Thau.</span> Geef hun<sup class=\"note-marker\" data-note=\"139\">139</sup> een bedekking van het hart; Uw vloek zij over hen!",
+                    "html": "<span class=\"acrostichon\">ת Thau.</span> Geef hun <sup class=\"note-marker\" data-note=\"139\">139</sup>een bedekking van het hart; Uw vloek zij over hen!",
                     "sv1888": "Thau. Geef hun een deksel des harten; Uw vloek zij over hen!",
                     "notes": [
                         {
@@ -3637,7 +3637,7 @@
                 {
                     "verse": 66,
                     "text": "ת Thau. Vervolg ze met toorn, en vernietig ze van onder de hemel van JAHWEH.",
-                    "html": "<span class=\"acrostichon\">ת Thau.</span> Vervolg ze met toorn, en vernietig<sup class=\"note-marker\" data-note=\"140\">140</sup> ze van onder de hemel van JAHWEH.",
+                    "html": "<span class=\"acrostichon\">ת Thau.</span> Vervolg ze met toorn, en vernietig <sup class=\"note-marker\" data-note=\"140\">140</sup>ze van onder de hemel van JAHWEH.",
                     "sv1888": "Thau. Vervolg ze met toorn, en verdelg ze van onder den hemel des HEEREN.",
                     "notes": [
                         {
@@ -3672,7 +3672,7 @@
                 {
                     "verse": 1,
                     "text": "א Aleph. Hoe is het goud zo verdonkerd, het goede fijne goud zo veranderd! Hoe zijn de stenen van het heiligdom vooraan op alle straten verworpen!",
-                    "html": "<span class=\"acrostichon\">א Aleph.</span><sup class=\"note-marker\" data-note=\"1\">1</sup> Hoe is<sup class=\"note-marker\" data-note=\"2\">2</sup> het<sup class=\"note-marker\" data-note=\"3\">3</sup> goud zo verdonkerd, het goede fijne goud zo veranderd! Hoe zijn<sup class=\"note-marker\" data-note=\"4\">4</sup> de stenen van het<sup class=\"note-marker\" data-note=\"5\">5</sup> heiligdom vooraan op alle straten<sup class=\"note-marker\" data-note=\"6\">6</sup> verworpen!",
+                    "html": "<span class=\"acrostichon\">א Aleph.</span> <sup class=\"note-marker\" data-note=\"1\">1</sup>Hoe is <sup class=\"note-marker\" data-note=\"2\">2</sup>het <sup class=\"note-marker\" data-note=\"3\">3</sup>goud zo verdonkerd, het goede fijne goud zo veranderd! Hoe zijn <sup class=\"note-marker\" data-note=\"4\">4</sup>de stenen van het <sup class=\"note-marker\" data-note=\"5\">5</sup>heiligdom vooraan op alle straten <sup class=\"note-marker\" data-note=\"6\">6</sup>verworpen!",
                     "sv1888": "Aleph. Hoe is het goud zo verdonkerd, het goede fijne goud zo veranderd! Hoe zijn de stenen des heiligdoms vooraan op alle straten verworpen!",
                     "notes": [
                         {
@@ -3717,7 +3717,7 @@
                 {
                     "verse": 2,
                     "text": "ב Beth. De kostelijke kinderen van Sion, tegen fijn goud geschat, hoe zijn zij nu gelijk gerekend aan de aarden flessen, het werk van de handen van een pottenbakker!",
-                    "html": "<span class=\"acrostichon\">ב Beth.</span><sup class=\"note-marker\" data-note=\"7\">7</sup> De kostelijke kinderen van Sion, tegen fijn goud geschat,<sup class=\"note-marker\" data-note=\"8\">8</sup> hoe zijn zij nu gelijk gerekend aan de aarden flessen, het werk van de handen van een pottenbakker!",
+                    "html": "<span class=\"acrostichon\">ב Beth.</span> <sup class=\"note-marker\" data-note=\"7\">7</sup>De kostelijke kinderen van Sion, tegen fijn goud geschat, <sup class=\"note-marker\" data-note=\"8\">8</sup>hoe zijn zij nu gelijk gerekend aan de aarden flessen, het werk van de handen van een pottenbakker!",
                     "sv1888": "Beth. De kostelijke kinderen Sions, tegen fijn goud geschat, hoe zijn zij nu gelijk gerekend aan de aarden flessen, het werk van de handen eens pottenbakkers!",
                     "notes": [
                         {
@@ -3738,7 +3738,7 @@
                 {
                     "verse": 3,
                     "text": "ג Gimel. Zelfs laten de zeekalveren de borsten neer, zij zogen hun welpen; maar de dochter van mijn volk is als een wrede geworden, zoals de struisvogels in de woestijn.",
-                    "html": "<span class=\"acrostichon\">ג Gimel.</span> Zelfs laten de<sup class=\"note-marker\" data-note=\"9\">9</sup> zeekalveren de borsten neer, zij zogen hun welpen; maar de dochter van mijn volk is<sup class=\"note-marker\" data-note=\"10\">10</sup> als een wrede geworden, zoals de struisvogels in de woestijn.",
+                    "html": "<span class=\"acrostichon\">ג Gimel.</span> Zelfs laten de <sup class=\"note-marker\" data-note=\"9\">9</sup>zeekalveren de borsten neer, zij zogen hun welpen; maar de dochter van mijn volk is <sup class=\"note-marker\" data-note=\"10\">10</sup>als een wrede geworden, zoals de struisvogels in de woestijn.",
                     "sv1888": "Gimel. Zelfs laten de zeekalveren de borsten neder, zij zogen hun welpen; maar de dochter mijns volks is als een wrede geworden, gelijk de struisen in de woestijn.",
                     "notes": [
                         {
@@ -3759,7 +3759,7 @@
                 {
                     "verse": 4,
                     "text": "ד Daleth. De tong van het zoogkind kleeft aan zijn gehemelte van dorst; de kinderen eisen brood, er is niemand, die het hun mededeelt.",
-                    "html": "<span class=\"acrostichon\">ד Daleth.</span> De tong van het zoogkind kleeft aan zijn gehemelte<sup class=\"note-marker\" data-note=\"11\">11</sup> van dorst; de kinderen eisen<sup class=\"note-marker\" data-note=\"12\">12</sup> brood, er is niemand, die het<sup class=\"note-marker\" data-note=\"13\">13</sup> hun mededeelt.",
+                    "html": "<span class=\"acrostichon\">ד Daleth.</span> De tong van het zoogkind kleeft aan zijn gehemelte <sup class=\"note-marker\" data-note=\"11\">11</sup>van dorst; de kinderen eisen <sup class=\"note-marker\" data-note=\"12\">12</sup>brood, er is niemand, die het <sup class=\"note-marker\" data-note=\"13\">13</sup>hun mededeelt.",
                     "sv1888": "Daleth. De tong van het zoogkind kleeft aan zijn gehemelte van dorst; de kinderkens eisen brood, er is niemand, die het hun mededeelt.",
                     "notes": [
                         {
@@ -3786,7 +3786,7 @@
                 {
                     "verse": 5,
                     "text": "ה He. Die lekkernijen aten, versmachten nu op de straten; die in karmozijn opgetrokken zijn, omhelzen de mest.",
-                    "html": "<span class=\"acrostichon\">ה He.</span> Die<sup class=\"note-marker\" data-note=\"14\">14</sup> lekkernijen aten, versmachten nu op de straten;<sup class=\"note-marker\" data-note=\"15\">15</sup> die in<sup class=\"note-marker\" data-note=\"16\">16</sup> karmozijn opgetrokken zijn,<sup class=\"note-marker\" data-note=\"17\">17</sup> omhelzen de mest.",
+                    "html": "<span class=\"acrostichon\">ה He.</span> Die <sup class=\"note-marker\" data-note=\"14\">14</sup>lekkernijen aten, versmachten nu op de straten; <sup class=\"note-marker\" data-note=\"15\">15</sup>die in <sup class=\"note-marker\" data-note=\"16\">16</sup>karmozijn opgetrokken zijn, <sup class=\"note-marker\" data-note=\"17\">17</sup>omhelzen de mest.",
                     "sv1888": "He. Die lekkernijen aten, versmachten nu op de straten; die in karmozijn opgetrokken zijn, omhelzen den drek.",
                     "notes": [
                         {
@@ -3819,7 +3819,7 @@
                 {
                     "verse": 6,
                     "text": "ו Vau. En de ongerechtigheid van de dochter van mijn volk is groter dan de zonden van Sodom, dat als in een ogenblik omgekeerd werd, en geen handen hadden arbeid over haar.",
-                    "html": "<span class=\"acrostichon\">ו Vau.</span> En de<sup class=\"note-marker\" data-note=\"18\">18</sup> ongerechtigheid van de dochter van mijn volk<sup class=\"note-marker\" data-note=\"19\">19</sup> is groter dan de zonden van Sodom, dat als<sup class=\"note-marker\" data-note=\"20\">20</sup> in een ogenblik omgekeerd werd, en<sup class=\"note-marker\" data-note=\"21\">21</sup> geen handen hadden arbeid over haar.",
+                    "html": "<span class=\"acrostichon\">ו Vau.</span> En de <sup class=\"note-marker\" data-note=\"18\">18</sup>ongerechtigheid van de dochter van mijn volk <sup class=\"note-marker\" data-note=\"19\">19</sup>is groter dan de zonden van Sodom, dat als <sup class=\"note-marker\" data-note=\"20\">20</sup>in een ogenblik omgekeerd werd, en <sup class=\"note-marker\" data-note=\"21\">21</sup>geen handen hadden arbeid over haar.",
                     "sv1888": "Vau. En de ongerechtigheid der dochter mijns volks is groter dan de zonden van Sodom, dat als in een ogenblik omgekeerd werd, en geen handen hadden arbeid over haar.",
                     "notes": [
                         {
@@ -3852,7 +3852,7 @@
                 {
                     "verse": 7,
                     "text": "ז Zain. Haar bijzondersten waren reiner dan de sneeuw, zij waren witter dan melk; zij waren roder van lichaam dan robijnen, gladder dan een saffier.",
-                    "html": "<span class=\"acrostichon\">ז Zain.</span><sup class=\"note-marker\" data-note=\"22\">22</sup> Haar<sup class=\"note-marker\" data-note=\"23\">23</sup> bijzondersten<sup class=\"note-marker\" data-note=\"24\">24</sup> waren reiner dan de sneeuw, zij waren witter dan melk; zij waren roder van lichaam dan robijnen,<sup class=\"note-marker\" data-note=\"25\">25</sup> gladder dan een saffier.",
+                    "html": "<span class=\"acrostichon\">ז Zain.</span> <sup class=\"note-marker\" data-note=\"22\">22</sup>Haar <sup class=\"note-marker\" data-note=\"23\">23</sup>bijzondersten <sup class=\"note-marker\" data-note=\"24\">24</sup>waren reiner dan de sneeuw, zij waren witter dan melk; zij waren roder van lichaam dan robijnen, <sup class=\"note-marker\" data-note=\"25\">25</sup>gladder dan een saffier.",
                     "sv1888": "Zain. Haar bijzondersten waren reiner dan de sneeuw, zij waren witter dan melk; zij waren roder van lichaam dan robijnen, gladder dan een saffier.",
                     "notes": [
                         {
@@ -3885,7 +3885,7 @@
                 {
                     "verse": 8,
                     "text": "ח Cheth. Maar nu is hun gedaante verduisterd van zwartigheid, men kent hen niet op de straten; hun huid kleeft aan hun beenderen, zij is verdord, zij is geworden als een hout.",
-                    "html": "<span class=\"acrostichon\">ח Cheth.</span> Maar nu is<sup class=\"note-marker\" data-note=\"26\">26</sup> hun gedaante verduisterd<sup class=\"note-marker\" data-note=\"27\">27</sup> van zwartigheid,<sup class=\"note-marker\" data-note=\"28\">28</sup> men kent hen niet op de straten; hun huid kleeft aan hun beenderen,<sup class=\"note-marker\" data-note=\"29\">29</sup> zij is verdord, zij is geworden als een hout.",
+                    "html": "<span class=\"acrostichon\">ח Cheth.</span> Maar nu is <sup class=\"note-marker\" data-note=\"26\">26</sup>hun gedaante verduisterd <sup class=\"note-marker\" data-note=\"27\">27</sup>van zwartigheid, <sup class=\"note-marker\" data-note=\"28\">28</sup>men kent hen niet op de straten; hun huid kleeft aan hun beenderen, <sup class=\"note-marker\" data-note=\"29\">29</sup>zij is verdord, zij is geworden als een hout.",
                     "sv1888": "Cheth. Maar nu is hun gedaante verduisterd van zwartigheid, men kent hen niet op de straten; hun huid kleeft aan hun beenderen, zij is verdord, zij is geworden als een hout.",
                     "notes": [
                         {
@@ -3918,7 +3918,7 @@
                 {
                     "verse": 9,
                     "text": "ט Teth. De verslagenen van het zwaard zijn gelukkiger dan de verslagenen van de honger; want die stromen daarheen, als doorstoken, omdat er geen vruchten van de velden zijn.",
-                    "html": "<span class=\"acrostichon\">ט Teth.</span> De verslagenen van het zwaard zijn<sup class=\"note-marker\" data-note=\"30\">30</sup> gelukkiger dan<sup class=\"note-marker\" data-note=\"31\">31</sup> de verslagenen van de honger; want<sup class=\"note-marker\" data-note=\"32\">32</sup> die<sup class=\"note-marker\" data-note=\"33\">33</sup> stromen daarheen, als doorstoken,<sup class=\"note-marker\" data-note=\"34\">34</sup> omdat er geen vruchten van de velden zijn.",
+                    "html": "<span class=\"acrostichon\">ט Teth.</span> De verslagenen van het zwaard zijn <sup class=\"note-marker\" data-note=\"30\">30</sup>gelukkiger dan <sup class=\"note-marker\" data-note=\"31\">31</sup>de verslagenen van de honger; want <sup class=\"note-marker\" data-note=\"32\">32</sup>die <sup class=\"note-marker\" data-note=\"33\">33</sup>stromen daarheen, als doorstoken, <sup class=\"note-marker\" data-note=\"34\">34</sup>omdat er geen vruchten van de velden zijn.",
                     "sv1888": "Teth. De verslagenen van het zwaard zijn gelukkiger dan de verslagenen van den honger; want die vlieten daarhenen, als doorstoken zijnde, omdat er geen vruchten der velden zijn.",
                     "notes": [
                         {
@@ -3957,7 +3957,7 @@
                 {
                     "verse": 10,
                     "text": "י Jod. De handen van de barmhartige vrouwen hebben hun kinderen gekookt; zij zijn hun tot voedsel geworden in de verbreking van de dochter van mijn volk.",
-                    "html": "<span class=\"acrostichon\">י Jod.</span><sup class=\"note-marker\" data-note=\"35\">35</sup> De handen van de barmhartige vrouwen hebben hun kinderen gekookt; zij zijn hun<sup class=\"note-marker\" data-note=\"36\">36</sup> tot voedsel geworden<sup class=\"note-marker\" data-note=\"37\">37</sup> in de verbreking van de dochter van mijn volk.",
+                    "html": "<span class=\"acrostichon\">י Jod.</span> <sup class=\"note-marker\" data-note=\"35\">35</sup>De handen van de barmhartige vrouwen hebben hun kinderen gekookt; zij zijn hun <sup class=\"note-marker\" data-note=\"36\">36</sup>tot voedsel geworden <sup class=\"note-marker\" data-note=\"37\">37</sup>in de verbreking van de dochter van mijn volk.",
                     "sv1888": "Jod. De handen der barmhartige vrouwen hebben haar kinderen gekookt; zij zijn haar tot spijze geworden in de verbreking der dochter mijns volks.",
                     "notes": [
                         {
@@ -3984,7 +3984,7 @@
                 {
                     "verse": 11,
                     "text": "כ Caph. JAHWEH heeft Zijn woede volbracht, Hij heeft de hitte van Zijn toorn uitgestort; en Hij heeft te Sion een vuur aangestoken, dat haar fundamenten verteerd heeft.",
-                    "html": "<span class=\"acrostichon\">כ Caph.</span> JAHWEH heeft Zijn woede<sup class=\"note-marker\" data-note=\"38\">38</sup> volbracht, Hij heeft de hitte van Zijn toorn uitgestort; en<sup class=\"note-marker\" data-note=\"39\">39</sup> Hij heeft te Sion een vuur aangestoken, dat haar fundamenten verteerd heeft.",
+                    "html": "<span class=\"acrostichon\">כ Caph.</span> JAHWEH heeft Zijn woede <sup class=\"note-marker\" data-note=\"38\">38</sup>volbracht, Hij heeft de hitte van Zijn toorn uitgestort; en <sup class=\"note-marker\" data-note=\"39\">39</sup>Hij heeft te Sion een vuur aangestoken, dat haar fundamenten verteerd heeft.",
                     "sv1888": "Caph. De HEERE heeft Zijn grimmigheid volbracht, Hij heeft de hittigheid Zijns toorns uitgestort; en Hij heeft te Sion een vuur aangestoken, hetwelk haar fondamenten verteerd heeft.",
                     "notes": [
                         {
@@ -4005,7 +4005,7 @@
                 {
                     "verse": 12,
                     "text": "ל Lamed. De koningen van de aarde zouden het niet geloofd hebben, noch al de inwoners van de wereld, dat de tegenstander en vijand tot de poorten van Jeruzalem zou ingaan.",
-                    "html": "<span class=\"acrostichon\">ל Lamed.</span><sup class=\"note-marker\" data-note=\"40\">40</sup> De koningen van de aarde zouden het niet geloofd hebben, noch al de inwoners van de wereld, dat<sup class=\"note-marker\" data-note=\"41\">41</sup> de tegenstander en vijand<sup class=\"note-marker\" data-note=\"42\">42</sup> tot de poorten van Jeruzalem zou ingaan.",
+                    "html": "<span class=\"acrostichon\">ל Lamed.</span> <sup class=\"note-marker\" data-note=\"40\">40</sup>De koningen van de aarde zouden het niet geloofd hebben, noch al de inwoners van de wereld, dat <sup class=\"note-marker\" data-note=\"41\">41</sup>de tegenstander en vijand <sup class=\"note-marker\" data-note=\"42\">42</sup>tot de poorten van Jeruzalem zou ingaan.",
                     "sv1888": "Lamed. De koningen der aarde zouden het niet geloofd hebben, noch al de inwoners der wereld, dat de tegenpartijder en vijand tot de poorten van Jeruzalem zou ingaan.",
                     "notes": [
                         {
@@ -4032,7 +4032,7 @@
                 {
                     "verse": 13,
                     "text": "מ Mem. Het is vanwege de zonden van haar profeten, en de misdaden van haar priesters, die in het midden van haar het bloed van de rechtvaardigen vergoten hebben.",
-                    "html": "<span class=\"acrostichon\">מ Mem.</span><sup class=\"note-marker\" data-note=\"43\">43</sup> Het is vanwege de zonden van haar profeten, en de misdaden van haar priesters,<sup class=\"note-marker\" data-note=\"44\">44</sup> die in het midden van haar het bloed van de rechtvaardigen vergoten hebben.",
+                    "html": "<span class=\"acrostichon\">מ Mem.</span> <sup class=\"note-marker\" data-note=\"43\">43</sup>Het is vanwege de zonden van haar profeten, en de misdaden van haar priesters, <sup class=\"note-marker\" data-note=\"44\">44</sup>die in het midden van haar het bloed van de rechtvaardigen vergoten hebben.",
                     "sv1888": "Mem. Het is vanwege de zonden harer profeten, en de misdaden harer priesteren, die in het midden van haar het bloed der rechtvaardigen vergoten hebben.",
                     "notes": [
                         {
@@ -4053,7 +4053,7 @@
                 {
                     "verse": 14,
                     "text": "נ Nun. Zij zwierven als blinden op de straten, zij waren met bloed besmet, zodat men niet kon zijn, of men raakte hun kleren aan.",
-                    "html": "<span class=\"acrostichon\">נ Nun.</span><sup class=\"note-marker\" data-note=\"45\">45</sup> Zij<sup class=\"note-marker\" data-note=\"46\">46</sup> zwierven<sup class=\"note-marker\" data-note=\"47\">47</sup> als blinden op de straten, zij waren<sup class=\"note-marker\" data-note=\"48\">48</sup> met bloed besmet, zodat men<sup class=\"note-marker\" data-note=\"49\">49</sup> niet kon zijn,<sup class=\"note-marker\" data-note=\"50\">50</sup> of men raakte hun kleren aan.",
+                    "html": "<span class=\"acrostichon\">נ Nun.</span> <sup class=\"note-marker\" data-note=\"45\">45</sup>Zij <sup class=\"note-marker\" data-note=\"46\">46</sup>zwierven <sup class=\"note-marker\" data-note=\"47\">47</sup>als blinden op de straten, zij waren <sup class=\"note-marker\" data-note=\"48\">48</sup>met bloed besmet, zodat men <sup class=\"note-marker\" data-note=\"49\">49</sup>niet kon zijn, <sup class=\"note-marker\" data-note=\"50\">50</sup>of men raakte hun kleren aan.",
                     "sv1888": "Nun. Zij zwierven als blinden op de straten, zij waren met bloed besmet, zodat men niet kon zien, of men raakte hun klederen aan.",
                     "notes": [
                         {
@@ -4098,7 +4098,7 @@
                 {
                     "verse": 15,
                     "text": "ס Samech. Zij riepen tot hen: Wijk, hier is een onreine, wijk, wijk, raak niet aan! Zeker, zij zijn weggevlogen, ja, weggezworven; zij zeiden onder de heidenen: Zij zullen er niet langer wonen.",
-                    "html": "<span class=\"acrostichon\">ס Samech.</span><sup class=\"note-marker\" data-note=\"51\">51</sup> Zij riepen tot hen: <span class=\"direct-speech\"><i>Wijk, hier is een onreine, wijk, wijk, raak niet aan!</i></span><sup class=\"note-marker\" data-note=\"52\">52</sup> Zeker, zij zijn weggevlogen, ja, weggezworven;<sup class=\"note-marker\" data-note=\"53\">53</sup> zij zeiden onder de heidenen:<sup class=\"note-marker\" data-note=\"54\">54</sup> <span class=\"direct-speech\"><i>Zij<sup class=\"note-marker\" data-note=\"55\">55</sup> zullen er niet langer wonen.</i></span>",
+                    "html": "<span class=\"acrostichon\">ס Samech.</span> <sup class=\"note-marker\" data-note=\"51\">51</sup>Zij riepen tot hen: <span class=\"direct-speech\"><i>Wijk, hier is een onreine, wijk, wijk, raak niet aan!</i></span> <sup class=\"note-marker\" data-note=\"52\">52</sup>Zeker, zij zijn weggevlogen, ja, weggezworven; <sup class=\"note-marker\" data-note=\"53\">53</sup>zij zeiden onder de heidenen:<sup class=\"note-marker\" data-note=\"54\">54</sup> <span class=\"direct-speech\"><i>Zij <sup class=\"note-marker\" data-note=\"55\">55</sup>zullen er niet langer wonen.</i></span>",
                     "sv1888": "Samech. Zij riepen tot hen: Wijkt, hier is een onreine, wijkt, wijkt, roert niet aan! Zekerlijk, zij zijn weggevlogen, ja, weggezworven; zij zeiden onder de heidenen: Zij zullen er niet langer wonen.",
                     "notes": [
                         {
@@ -4137,7 +4137,7 @@
                 {
                     "verse": 16,
                     "text": "פ Pe. Het aangezicht van JAHWEH heeft ze verdeeld. Hij zal ze voortaan niet meer aanzien; zij hebben het aangezicht van de priesters niet geëerd, zij hebben de ouden geen genade bewezen.",
-                    "html": "<span class=\"acrostichon\">פ Pe.</span><sup class=\"note-marker\" data-note=\"56\">56</sup> Het aangezicht van JAHWEH<sup class=\"note-marker\" data-note=\"57\">57</sup> heeft<sup class=\"note-marker\" data-note=\"58\">58</sup> ze verdeeld. Hij zal ze<sup class=\"note-marker\" data-note=\"59\">59</sup> voortaan niet meer aanzien;<sup class=\"note-marker\" data-note=\"60\">60</sup> zij hebben het aangezicht van de priesters<sup class=\"note-marker\" data-note=\"61\">61</sup> niet geëerd, zij hebben<sup class=\"note-marker\" data-note=\"62\">62</sup> de ouden geen genade bewezen.",
+                    "html": "<span class=\"acrostichon\">פ Pe.</span> <sup class=\"note-marker\" data-note=\"56\">56</sup>Het aangezicht van JAHWEH <sup class=\"note-marker\" data-note=\"57\">57</sup>heeft <sup class=\"note-marker\" data-note=\"58\">58</sup>ze verdeeld. Hij zal ze <sup class=\"note-marker\" data-note=\"59\">59</sup>voortaan niet meer aanzien; <sup class=\"note-marker\" data-note=\"60\">60</sup>zij hebben het aangezicht van de priesters <sup class=\"note-marker\" data-note=\"61\">61</sup>niet geëerd, zij hebben <sup class=\"note-marker\" data-note=\"62\">62</sup>de ouden geen genade bewezen.",
                     "sv1888": "Pe. Des HEEREN aangezicht heeft ze verdeeld. Hij zal ze voortaan niet meer aanzien; zij hebben het aangezicht der priesteren niet geëerd, zij hebben den ouden geen genade bewezen.",
                     "notes": [
                         {
@@ -4188,7 +4188,7 @@
                 {
                     "verse": 17,
                     "text": "ע Ain. Nog bezweken ons onze ogen, terwijl wij zagen naar onze ijdele hulp; wij gaapten met ons gapen op een volk, dat niet kon verlossen.",
-                    "html": "<span class=\"acrostichon\">ע Ain.</span><sup class=\"note-marker\" data-note=\"63\">63</sup> Nog bezweken ons onze ogen,<sup class=\"note-marker\" data-note=\"64\">64</sup><sup class=\"note-marker\" data-note=\"65\">65</sup> terwijl wij zagen naar onze ijdele<sup class=\"note-marker\" data-note=\"a\">a</sup> hulp; wij gaapten met ons gapen<sup class=\"note-marker\" data-note=\"66\">66</sup> op een volk, dat niet kon verlossen.",
+                    "html": "<span class=\"acrostichon\">ע Ain.</span> <sup class=\"note-marker\" data-note=\"63\">63</sup>Nog bezweken ons onze ogen, <sup class=\"note-marker\" data-note=\"64\">64</sup><sup class=\"note-marker\" data-note=\"65\">65</sup>terwijl wij zagen naar onze ijdele <sup class=\"note-marker\" data-note=\"a\">a</sup>hulp; wij gaapten met ons gapen <sup class=\"note-marker\" data-note=\"66\">66</sup>op een volk, dat niet kon verlossen.",
                     "sv1888": "Ain. Nog bezweken ons onze ogen, ziende naar onze ijdele hulp; wij gaapten met ons gapen op een volk, dat niet kon verlossen.",
                     "notes": [
                         {
@@ -4235,7 +4235,7 @@
                 {
                     "verse": 18,
                     "text": "צ Tsade. Zij hebben onze gangen nagespeurd, dat wij op onze straten niet gaan konden; ons einde is genaderd, onze dagen zijn vervuld, ja, ons einde is gekomen.",
-                    "html": "<span class=\"acrostichon\">צ Tsade.</span><sup class=\"note-marker\" data-note=\"67\">67</sup> Zij<sup class=\"note-marker\" data-note=\"68\">68</sup> hebben onze gangen nagespeurd, dat wij op onze straten niet gaan konden;<sup class=\"note-marker\" data-note=\"69\">69</sup> ons einde is genaderd,<sup class=\"note-marker\" data-note=\"70\">70</sup> onze dagen zijn vervuld, ja, ons einde is gekomen.",
+                    "html": "<span class=\"acrostichon\">צ Tsade.</span> <sup class=\"note-marker\" data-note=\"67\">67</sup>Zij <sup class=\"note-marker\" data-note=\"68\">68</sup>hebben onze gangen nagespeurd, dat wij op onze straten niet gaan konden; <sup class=\"note-marker\" data-note=\"69\">69</sup>ons einde is genaderd, <sup class=\"note-marker\" data-note=\"70\">70</sup>onze dagen zijn vervuld, ja, ons einde is gekomen.",
                     "sv1888": "Tsade. Zij hebben onze gangen nagespeurd, dat wij op onze straten niet gaan konden; ons einde is genaderd, onze dagen zijn vervuld, ja, ons einde is gekomen.",
                     "notes": [
                         {
@@ -4268,7 +4268,7 @@
                 {
                     "verse": 19,
                     "text": "ק Koph. Onze vervolgers zijn sneller geweest dan de adelaars van de hemel; zij hebben ons op de bergen hevig vervolgd, in de woestijn hebben zij ons hinderlagen gelegd.",
-                    "html": "<span class=\"acrostichon\">ק Koph.</span><sup class=\"note-marker\" data-note=\"71\">71</sup> Onze vervolgers zijn<sup class=\"note-marker\" data-note=\"72\">72</sup> sneller geweest dan de adelaars<sup class=\"note-marker\" data-note=\"73\">73</sup> van de<sup class=\"note-marker\" data-note=\"74\">74</sup> hemel; zij hebben ons op de bergen hevig vervolgd, in de woestijn hebben zij ons hinderlagen gelegd.",
+                    "html": "<span class=\"acrostichon\">ק Koph.</span> <sup class=\"note-marker\" data-note=\"71\">71</sup>Onze vervolgers zijn <sup class=\"note-marker\" data-note=\"72\">72</sup>sneller geweest dan de adelaars <sup class=\"note-marker\" data-note=\"73\">73</sup>van de <sup class=\"note-marker\" data-note=\"74\">74</sup>hemel; zij hebben ons op de bergen hevig vervolgd, in de woestijn hebben zij ons hinderlagen gelegd.",
                     "sv1888": "Koph. Onze vervolgers zijn sneller geweest dan de arenden des hemels; zij hebben ons op de bergen hittiglijk vervolgd, in de woestijn hebben zij ons lagen gelegd.",
                     "notes": [
                         {
@@ -4301,7 +4301,7 @@
                 {
                     "verse": 20,
                     "text": "ר Resch. De adem van onze neuzen, de gezalfde van JAHWEH, is gevangen in hun groeven; van wie wij zeiden: Wij zullen onder zijn schaduw leven onder de heidenen!",
-                    "html": "<span class=\"acrostichon\">ר Resch.</span> De<sup class=\"note-marker\" data-note=\"75\">75</sup> adem van onze neuzen,<sup class=\"note-marker\" data-note=\"76\">76</sup> de gezalfde van JAHWEH,<sup class=\"note-marker\" data-note=\"77\">77</sup> is gevangen in hun groeven;<sup class=\"note-marker\" data-note=\"78\">78</sup> van wie wij<sup class=\"note-marker\" data-note=\"79\">79</sup> zeiden: <span class=\"direct-speech\"><i>Wij zullen onder zijn schaduw leven<sup class=\"note-marker\" data-note=\"80\">80</sup> onder de heidenen!</i></span>",
+                    "html": "<span class=\"acrostichon\">ר Resch.</span> De <sup class=\"note-marker\" data-note=\"75\">75</sup>adem van onze neuzen, <sup class=\"note-marker\" data-note=\"76\">76</sup>de gezalfde van JAHWEH, <sup class=\"note-marker\" data-note=\"77\">77</sup>is gevangen in hun groeven; <sup class=\"note-marker\" data-note=\"78\">78</sup>van wie wij <sup class=\"note-marker\" data-note=\"79\">79</sup>zeiden: <span class=\"direct-speech\"><i>Wij zullen onder zijn schaduw leven <sup class=\"note-marker\" data-note=\"80\">80</sup>onder de heidenen!</i></span>",
                     "sv1888": "Resch. De adem onzer neuzen, de gezalfde des HEEREN, is gevangen in hun groeven; van welken wij zeiden: Wij zullen onder zijn schaduw leven onder de heidenen!",
                     "notes": [
                         {
@@ -4346,7 +4346,7 @@
                 {
                     "verse": 21,
                     "text": "ש Schin. Wees vrolijk, en verblijd u, u dochter Edoms, die in het land Uz woont! maar de beker zal ook tot u komen, u zult dronken worden, en ontbloot worden.",
-                    "html": "<span class=\"acrostichon\">ש Schin.</span><sup class=\"note-marker\" data-note=\"81\">81</sup> Wees vrolijk, en verblijd u,<sup class=\"note-marker\" data-note=\"82\">82</sup> u dochter Edoms, die<sup class=\"note-marker\" data-note=\"83\">83</sup> in het land<sup class=\"note-marker\" data-note=\"84\">84</sup> Uz woont!<sup class=\"note-marker\" data-note=\"85\">85</sup> maar de beker zal ook tot u komen,<sup class=\"note-marker\" data-note=\"86\">86</sup> u zult dronken worden, en<sup class=\"note-marker\" data-note=\"87\">87</sup> ontbloot worden.",
+                    "html": "<span class=\"acrostichon\">ש Schin.</span> <sup class=\"note-marker\" data-note=\"81\">81</sup>Wees vrolijk, en verblijd u, <sup class=\"note-marker\" data-note=\"82\">82</sup>u dochter Edoms, die <sup class=\"note-marker\" data-note=\"83\">83</sup>in het land <sup class=\"note-marker\" data-note=\"84\">84</sup>Uz woont! <sup class=\"note-marker\" data-note=\"85\">85</sup>maar de beker zal ook tot u komen, <sup class=\"note-marker\" data-note=\"86\">86</sup>u zult dronken worden, en <sup class=\"note-marker\" data-note=\"87\">87</sup>ontbloot worden.",
                     "sv1888": "Schin. Wees vrolijk, en verblijd u, gij dochter Edoms, die in het land Uz woont! doch de beker zal ook tot u komen, gij zult dronken worden, en ontbloot worden.",
                     "notes": [
                         {
@@ -4397,7 +4397,7 @@
                 {
                     "verse": 22,
                     "text": "ת Thau. Uw ongerechtigheid heeft een einde, o u dochter van Sion! Hij zal u niet meer als gevangene doen wegvoeren; maar uw ongerechtigheid, o u dochter Edoms! zal Hij bezoeken; Hij zal uw zonden onthullen.",
-                    "html": "<span class=\"acrostichon\">ת Thau.</span><sup class=\"note-marker\" data-note=\"88\">88</sup> Uw ongerechtigheid<sup class=\"note-marker\" data-note=\"89\">89</sup> heeft een einde, o u dochter van Sion!<sup class=\"note-marker\" data-note=\"90\">90</sup> Hij zal u niet meer als gevangene doen wegvoeren; maar uw<sup class=\"note-marker\" data-note=\"91\">91</sup> ongerechtigheid, o u dochter Edoms!<sup class=\"note-marker\" data-note=\"92\">92</sup> zal<sup class=\"note-marker\" data-note=\"93\">93</sup> Hij bezoeken; Hij zal uw zonden<sup class=\"note-marker\" data-note=\"94\">94</sup> onthullen.",
+                    "html": "<span class=\"acrostichon\">ת Thau.</span> <sup class=\"note-marker\" data-note=\"88\">88</sup>Uw ongerechtigheid <sup class=\"note-marker\" data-note=\"89\">89</sup>heeft een einde, o u dochter van Sion! <sup class=\"note-marker\" data-note=\"90\">90</sup>Hij zal u niet meer als gevangene doen wegvoeren; maar uw <sup class=\"note-marker\" data-note=\"91\">91</sup>ongerechtigheid, o u dochter Edoms! <sup class=\"note-marker\" data-note=\"92\">92</sup>zal <sup class=\"note-marker\" data-note=\"93\">93</sup>Hij bezoeken; Hij zal uw zonden <sup class=\"note-marker\" data-note=\"94\">94</sup>onthullen.",
                     "sv1888": "Thau. Uw ongerechtigheid heeft een einde, o gij dochter Sions! Hij zal u niet meer gevankelijk doen wegvoeren; maar uw ongerechtigheid, o gij dochter Edoms! zal Hij bezoeken; Hij zal uw zonden ontdekken.",
                     "notes": [
                         {
@@ -4460,7 +4460,7 @@
                 {
                     "verse": 1,
                     "text": "Gedenk, JAHWEH! wat ons gebeurd is, aanschouw het, en zie onze smaad aan.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup> Gedenk, JAHWEH! wat ons gebeurd is, aanschouw het, en zie<sup class=\"note-marker\" data-note=\"2\">2</sup> onze smaad aan.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Gedenk, JAHWEH! wat ons gebeurd is, aanschouw het, en zie <sup class=\"note-marker\" data-note=\"2\">2</sup>onze smaad aan.",
                     "sv1888": "Gedenk, HEERE, wat ons geschied is, aanschouw het, en zie onzen smaad aan.",
                     "notes": [
                         {
@@ -4481,7 +4481,7 @@
                 {
                     "verse": 2,
                     "text": "Ons erfdeel is tot de vreemdelingen gewend, onze huizen tot de buitenlanders.",
-                    "html": "<sup class=\"note-marker\" data-note=\"3\">3</sup> Ons erfdeel is tot de vreemdelingen gewend, onze huizen tot de buitenlanders.",
+                    "html": "<sup class=\"note-marker\" data-note=\"3\">3</sup>Ons erfdeel is tot de vreemdelingen gewend, onze huizen tot de buitenlanders.",
                     "sv1888": "Ons erfdeel is tot de vreemdelingen gewend, onze huizen tot de uitlanders.",
                     "notes": [
                         {
@@ -4496,7 +4496,7 @@
                 {
                     "verse": 3,
                     "text": "Wij zijn wezen zonder vader, onze moeders zijn als de weduwen.",
-                    "html": "Wij zijn wezen<sup class=\"note-marker\" data-note=\"4\">4</sup> zonder vader, onze moeders<sup class=\"note-marker\" data-note=\"5\">5</sup> zijn als de weduwen.",
+                    "html": "Wij zijn wezen <sup class=\"note-marker\" data-note=\"4\">4</sup>zonder vader, onze moeders <sup class=\"note-marker\" data-note=\"5\">5</sup>zijn als de weduwen.",
                     "sv1888": "Wij zijn wezen zonder vader, onze moeders zijn als de weduwen.",
                     "notes": [
                         {
@@ -4517,7 +4517,7 @@
                 {
                     "verse": 4,
                     "text": "Ons water moeten wij voor geld drinken; ons hout komt ons op prijs te staan.",
-                    "html": "<sup class=\"note-marker\" data-note=\"6\">6</sup> Ons water moeten wij voor geld drinken;<sup class=\"note-marker\" data-note=\"7\">7</sup> ons hout komt ons op prijs te staan.",
+                    "html": "<sup class=\"note-marker\" data-note=\"6\">6</sup>Ons water moeten wij voor geld drinken; <sup class=\"note-marker\" data-note=\"7\">7</sup>ons hout komt ons op prijs te staan.",
                     "sv1888": "Ons water moeten wij voor geld drinken; ons hout komt ons op prijs te staan.",
                     "notes": [
                         {
@@ -4538,7 +4538,7 @@
                 {
                     "verse": 5,
                     "text": "Wij lijden vervolging op onze halzen; zijn wij moe, men laat ons geen rust.",
-                    "html": "Wij lijden vervolging<sup class=\"note-marker\" data-note=\"8\">8</sup> op onze halzen;<sup class=\"note-marker\" data-note=\"9\">9</sup> zijn wij moe, men laat ons geen rust.",
+                    "html": "Wij lijden vervolging <sup class=\"note-marker\" data-note=\"8\">8</sup>op onze halzen; <sup class=\"note-marker\" data-note=\"9\">9</sup>zijn wij moe, men laat ons geen rust.",
                     "sv1888": "Wij lijden vervolging op onze halzen; zijn wij moede, men laat ons geen rust.",
                     "notes": [
                         {
@@ -4559,7 +4559,7 @@
                 {
                     "verse": 6,
                     "text": "Wij hebben de Egyptenaar de hand gegeven, en de Assyriër, om met brood verzadigd te worden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup> Wij hebben de Egyptenaar de hand gegeven, en de Assyriër,<sup class=\"note-marker\" data-note=\"11\">11</sup> om met brood verzadigd te worden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup>Wij hebben de Egyptenaar de hand gegeven, en de Assyriër, <sup class=\"note-marker\" data-note=\"11\">11</sup>om met brood verzadigd te worden.",
                     "sv1888": "Wij hebben den Egyptenaar de hand gegeven, en den Assyriër, om met brood verzadigd te worden.",
                     "notes": [
                         {
@@ -4580,7 +4580,7 @@
                 {
                     "verse": 7,
                     "text": "Onze vaders hebben gezondigd, en zijn niet meer, en wij dragen hun ongerechtigheden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"12\">12</sup> Onze vaders hebben gezondigd,<sup class=\"note-marker\" data-note=\"13\">13</sup><sup class=\"note-marker\" data-note=\"14\">14</sup> en zijn niet meer,<sup class=\"note-marker\" data-note=\"15\">15</sup> en wij dragen hun ongerechtigheden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"12\">12</sup>Onze vaders hebben gezondigd, <sup class=\"note-marker\" data-note=\"13\">13</sup><sup class=\"note-marker\" data-note=\"14\">14</sup>en zijn niet meer, <sup class=\"note-marker\" data-note=\"15\">15</sup>en wij dragen hun ongerechtigheden.",
                     "sv1888": "Onze vaders hebben gezondigd, en zijn niet meer, en wij dragen hun ongerechtigheden.",
                     "notes": [
                         {
@@ -4613,7 +4613,7 @@
                 {
                     "verse": 8,
                     "text": "Knechten heersen over ons; er is niemand, die ons uit hun hand rukt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"16\">16</sup> Knechten heersen over ons; er is niemand, die ons uit hun<sup class=\"note-marker\" data-note=\"17\">17</sup> hand rukt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"16\">16</sup>Knechten heersen over ons; er is niemand, die ons uit hun <sup class=\"note-marker\" data-note=\"17\">17</sup>hand rukt.",
                     "sv1888": "Knechten heersen over ons; er is niemand, die ons uit hun hand rukke.",
                     "notes": [
                         {
@@ -4634,7 +4634,7 @@
                 {
                     "verse": 9,
                     "text": "Wij moeten ons brood met gevaar van ons leven halen, vanwege het zwaard van de woestijn.",
-                    "html": "Wij moeten<sup class=\"note-marker\" data-note=\"18\">18</sup> ons brood<sup class=\"note-marker\" data-note=\"19\">19</sup> met gevaar van ons leven halen,<sup class=\"note-marker\" data-note=\"20\">20</sup> vanwege het zwaard van de woestijn.",
+                    "html": "Wij moeten <sup class=\"note-marker\" data-note=\"18\">18</sup>ons brood <sup class=\"note-marker\" data-note=\"19\">19</sup>met gevaar van ons leven halen, <sup class=\"note-marker\" data-note=\"20\">20</sup>vanwege het zwaard van de woestijn.",
                     "sv1888": "Wij moeten ons brood met gevaar onzes levens halen, vanwege het zwaard der woestijn.",
                     "notes": [
                         {
@@ -4661,7 +4661,7 @@
                 {
                     "verse": 10,
                     "text": "Onze huid is zwart geworden gelijk een oven, vanwege de geweldige storm van de honger.",
-                    "html": "<sup class=\"note-marker\" data-note=\"21\">21</sup> Onze huid is zwart geworden gelijk een oven,<sup class=\"note-marker\" data-note=\"22\">22</sup> vanwege de geweldige storm van de honger.",
+                    "html": "<sup class=\"note-marker\" data-note=\"21\">21</sup>Onze huid is zwart geworden gelijk een oven, <sup class=\"note-marker\" data-note=\"22\">22</sup>vanwege de geweldige storm van de honger.",
                     "sv1888": "Onze huid is zwart geworden gelijk een oven, vanwege den geweldigen storm des hongers.",
                     "notes": [
                         {
@@ -4682,7 +4682,7 @@
                 {
                     "verse": 11,
                     "text": "Zij hebben de vrouwen te Sion verkracht, en de meisjes in de steden van Juda.",
-                    "html": "Zij hebben de vrouwen te Sion<sup class=\"note-marker\" data-note=\"23\">23</sup> verkracht, en de meisjes in de steden van Juda.",
+                    "html": "Zij hebben de vrouwen te Sion <sup class=\"note-marker\" data-note=\"23\">23</sup>verkracht, en de meisjes in de steden van Juda.",
                     "sv1888": "Zij hebben de vrouwen te Sion verkracht, en de jonge dochters in de steden van Juda.",
                     "notes": [
                         {
@@ -4697,7 +4697,7 @@
                 {
                     "verse": 12,
                     "text": "De vorsten zijn door hun hand opgehangen; de gezichten van de ouden zijn niet geëerd geweest.",
-                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup> De vorsten zijn door hun hand opgehangen;<sup class=\"note-marker\" data-note=\"25\">25</sup> de gezichten van de ouden zijn niet geëerd geweest.",
+                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup>De vorsten zijn door hun hand opgehangen; <sup class=\"note-marker\" data-note=\"25\">25</sup>de gezichten van de ouden zijn niet geëerd geweest.",
                     "sv1888": "De vorsten zijn door hunlieder hand opgehangen; de aangezichten der ouden zijn niet geëerd geweest.",
                     "notes": [
                         {
@@ -4718,7 +4718,7 @@
                 {
                     "verse": 13,
                     "text": "Zij hebben de jongemannen weggenomen, om te malen, en de jongens struikelen onder het hout.",
-                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup> Zij hebben de jongemannen weggenomen, om<sup class=\"note-marker\" data-note=\"27\">27</sup> te malen, en<sup class=\"note-marker\" data-note=\"28\">28</sup> de jongens struikelen onder het hout.",
+                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup>Zij hebben de jongemannen weggenomen, om <sup class=\"note-marker\" data-note=\"27\">27</sup>te malen, en <sup class=\"note-marker\" data-note=\"28\">28</sup>de jongens struikelen onder het hout.",
                     "sv1888": "Zij hebben de jongelingen weggenomen, om te malen, en de jongens struikelen onder het hout.",
                     "notes": [
                         {
@@ -4745,7 +4745,7 @@
                 {
                     "verse": 14,
                     "text": "De ouden houden op van de poort, de jongemannen van hun snarenspel.",
-                    "html": "De<sup class=\"note-marker\" data-note=\"29\">29</sup> ouden houden op van de poort, de jongemannen<sup class=\"note-marker\" data-note=\"30\">30</sup> van hun snarenspel.",
+                    "html": "De <sup class=\"note-marker\" data-note=\"29\">29</sup>ouden houden op van de poort, de jongemannen <sup class=\"note-marker\" data-note=\"30\">30</sup>van hun snarenspel.",
                     "sv1888": "De ouden houden op van de poort, de jongelingen van hun snarenspel.",
                     "notes": [
                         {
@@ -4766,7 +4766,7 @@
                 {
                     "verse": 15,
                     "text": "De vreugde van ons hart houdt op, onze rei is in treurigheid veranderd.",
-                    "html": "De vreugde van ons<sup class=\"note-marker\" data-note=\"31\">31</sup> hart houdt op,<sup class=\"note-marker\" data-note=\"32\">32</sup> onze rei is in treurigheid veranderd.",
+                    "html": "De vreugde van ons <sup class=\"note-marker\" data-note=\"31\">31</sup>hart houdt op, <sup class=\"note-marker\" data-note=\"32\">32</sup>onze rei is in treurigheid veranderd.",
                     "sv1888": "De vreugde onzes harten houdt op, onze rei is in treurigheid veranderd.",
                     "notes": [
                         {
@@ -4787,7 +4787,7 @@
                 {
                     "verse": 16,
                     "text": "De kroon van ons hoofd is afgevallen; o wee nu over ons, dat wij zo gezondigd hebben!",
-                    "html": "<sup class=\"note-marker\" data-note=\"33\">33</sup> De kroon van ons hoofd is afgevallen; o wee nu over ons, dat wij zo gezondigd hebben!",
+                    "html": "<sup class=\"note-marker\" data-note=\"33\">33</sup>De kroon van ons hoofd is afgevallen; o wee nu over ons, dat wij zo gezondigd hebben!",
                     "sv1888": "De kroon onzes hoofds is afgevallen; o wee nu onzer, dat wij zo gezondigd hebben!",
                     "notes": [
                         {
@@ -4802,7 +4802,7 @@
                 {
                     "verse": 17,
                     "text": "Daarom is ons hart mat, om deze dingen zijn onze ogen duister geworden.",
-                    "html": "Daarom is ons hart<sup class=\"note-marker\" data-note=\"34\">34</sup> mat,<sup class=\"note-marker\" data-note=\"35\">35</sup> om deze dingen zijn onze ogen duister geworden.",
+                    "html": "Daarom is ons hart <sup class=\"note-marker\" data-note=\"34\">34</sup>mat, <sup class=\"note-marker\" data-note=\"35\">35</sup>om deze dingen zijn onze ogen duister geworden.",
                     "sv1888": "Daarom is ons hart mat, om deze dingen zijn onze ogen duister geworden.",
                     "notes": [
                         {
@@ -4823,7 +4823,7 @@
                 {
                     "verse": 18,
                     "text": "Omwille van de berg Sion, die verwoest is, waar de vossen op lopen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"36\">36</sup> Omwille van de berg Sion, die verwoest <span class=\"ov-added\">is</span>, waar<sup class=\"note-marker\" data-note=\"37\">37</sup> de vossen op lopen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"36\">36</sup>Omwille van de berg Sion, die verwoest <span class=\"ov-added\">is</span>, waar <sup class=\"note-marker\" data-note=\"37\">37</sup>de vossen op lopen.",
                     "sv1888": "Om des bergs Sions wil, die verwoest is, waar de vossen op lopen.",
                     "notes": [
                         {
@@ -4844,7 +4844,7 @@
                 {
                     "verse": 19,
                     "text": "U, o JAHWEH, zit in eeuwigheid, Uw troon is van geslacht tot geslacht.",
-                    "html": "<sup class=\"note-marker\" data-note=\"38\">38</sup> U, o JAHWEH,<sup class=\"note-marker\" data-note=\"39\">39</sup> zit in eeuwigheid, Uw troon <span class=\"ov-added\">is</span> van geslacht tot geslacht.",
+                    "html": "<sup class=\"note-marker\" data-note=\"38\">38</sup>U, o JAHWEH, <sup class=\"note-marker\" data-note=\"39\">39</sup>zit in eeuwigheid, Uw troon <span class=\"ov-added\">is</span> van geslacht tot geslacht.",
                     "sv1888": "Gij, o HEERE, zit in eeuwigheid, Uw troon is van geslacht tot geslacht.",
                     "notes": [
                         {
@@ -4865,7 +4865,7 @@
                 {
                     "verse": 20,
                     "text": "Waarom zou U ons steeds vergeten? Waarom zou U ons zo lange tijd verlaten?",
-                    "html": "Waarom zou U ons<sup class=\"note-marker\" data-note=\"40\">40</sup> steeds<sup class=\"note-marker\" data-note=\"41\">41</sup> vergeten?<sup class=\"note-marker\" data-note=\"42\">42</sup> Waarom zou U ons<sup class=\"note-marker\" data-note=\"43\">43</sup> zo lange tijd verlaten?",
+                    "html": "Waarom zou U ons <sup class=\"note-marker\" data-note=\"40\">40</sup>steeds <sup class=\"note-marker\" data-note=\"41\">41</sup>vergeten? <sup class=\"note-marker\" data-note=\"42\">42</sup>Waarom zou U ons <sup class=\"note-marker\" data-note=\"43\">43</sup>zo lange tijd verlaten?",
                     "sv1888": "Waarom zoudt Gij ons steeds vergeten? Waarom zoudt Gij ons zo langen tijd verlaten?",
                     "notes": [
                         {
@@ -4898,7 +4898,7 @@
                 {
                     "verse": 21,
                     "text": "JAHWEH! bekeer ons tot U, zo zullen wij bekeerd zijn; vernieuw onze dagen als van ouds.",
-                    "html": "JAHWEH!<sup class=\"note-marker\" data-note=\"44\">44</sup> bekeer ons tot U, zo zullen wij bekeerd zijn;<sup class=\"note-marker\" data-note=\"45\">45</sup> vernieuw onze dagen<sup class=\"note-marker\" data-note=\"46\">46</sup> als van ouds.",
+                    "html": "JAHWEH! <sup class=\"note-marker\" data-note=\"44\">44</sup>bekeer ons tot U, zo zullen wij bekeerd zijn; <sup class=\"note-marker\" data-note=\"45\">45</sup>vernieuw onze dagen <sup class=\"note-marker\" data-note=\"46\">46</sup>als van ouds.",
                     "sv1888": "HEERE, bekeer ons tot U, zo zullen wij bekeerd zijn; vernieuw onze dagen als van ouds.",
                     "notes": [
                         {
@@ -4925,7 +4925,7 @@
                 {
                     "verse": 22,
                     "text": "Want zou U ons geheel verwerpen? Zou U zozeer tegen ons toornig zijn?",
-                    "html": "<sup class=\"note-marker\" data-note=\"47\">47</sup> Want zou U ons<sup class=\"note-marker\" data-note=\"48\">48</sup> geheel verwerpen? Zou U zozeer tegen ons toornig zijn?",
+                    "html": "<sup class=\"note-marker\" data-note=\"47\">47</sup>Want zou U ons <sup class=\"note-marker\" data-note=\"48\">48</sup>geheel verwerpen? Zou U zozeer tegen ons toornig zijn?",
                     "sv1888": "Want zoudt Gij ons ganselijk verwerpen? Zoudt Gij zozeer tegen ons verbolgen zijn?",
                     "notes": [
                         {
