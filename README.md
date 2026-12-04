@@ -1,5 +1,7 @@
 # OpenVertaling
 
+*Deze uitleg is er ook in het Engels: [English](README.en.md).*
+
 De **OpenVertaling** is een Nederlandse bijbelvertaling in hedendaags Nederlands, in de lijn
 van de Statenvertaling: het Oude en Nieuwe Testament en de apocriefe boeken, met de
 kanttekeningen van de Statenvertalers. Lezen, zoeken en luisteren kan op
