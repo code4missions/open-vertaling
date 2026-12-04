@@ -163,8 +163,9 @@ van de Statenvertaling. Niet in deze bestanden: de Statenvertaling 1888, de gron
 parallelle plaatsen en wie er spreekt. Alles in `usfm/` en `osis/` valt dus onder CC0.
 
 De boeken volgen de indeling en de versnummers van de Statenvertaling. Bij de apocriefe
-boeken: 3 Ezra is `1ES`/`1Esd`, 4 Ezra is `2ES`/`2Esd`, Esther (apocrief) is `ESG`/`AddEsth`
-met de hoofdstukken 10 tot en met 16. Het Gebed van Azaria (vers 24–50) en het Gezang in de
+boeken: 3 Ezra is `1ES`/`1Esd`, 4 Ezra is `2ES`/`2Esd`, Esther (apocrief) is `ESG`/`EsthGr`
+met de hoofdstukken 10 tot en met 16 (`EsthGr` en niet `AddEsth`: zo past het boek in de
+versificatie NRSVA van SWORD). Het Gebed van Azaria (vers 24–50) en het Gezang in de
 vuuroven (vers 51–90) staan samen in één bestand (`S3Y`, `PrAzar`), met hun eigen versnummers.
 
 In de bestanden per boek staat geen versienummer; dat staat in `versie.json` en in
