@@ -14321,8 +14321,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Maar als een daarover komt, die sterker is dan hij, en hem overwint, die neemt zijn hele wapenrusting, daar hij op vertrouwde, en deelt zijn roof uit.",
-                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"god-speaks\"><i>Maar als een daarover komt, die sterker is dan hij, en hem overwint, die neemt zijn hele wapenrusting, daar hij op vertrouwde, en deelt zijn <sup class=\"note-marker\" data-note=\"24\">24</sup>roof uit.</i></span>",
+                    "text": "Maar als een daarover komt, die sterker is dan hij, en hem overwint, die neemt zijn hele wapenrusting, waar hij op vertrouwde, en deelt zijn roof uit.",
+                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"god-speaks\"><i>Maar als een daarover komt, die sterker is dan hij, en hem overwint, die neemt zijn hele wapenrusting, waar hij op vertrouwde, en deelt zijn <sup class=\"note-marker\" data-note=\"24\">24</sup>roof uit.</i></span>",
                     "sv1888": "Maar als een daarover komt, die sterker is dan hij, en hem overwint, die neemt zijn gehele wapenrusting, daar hij op vertrouwde, en deelt zijn roof uit.",
                     "notes": [
                         {
@@ -15891,8 +15891,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En ik zal tot mijn ziel zeggen: Ziel! u hebt vele goederen, die opgelegd zijn voor vele jaren, neem rust, eet, drink, wees vrolijk.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>En ik zal tot mijn ziel zeggen: <sup class=\"note-marker\" data-note=\"l\">l</sup>Ziel! u hebt vele goederen, <sup class=\"note-marker\" data-note=\"18\">18</sup>die opgelegd zijn voor vele jaren, neem rust, eet, drink, wees vrolijk.</i></span></i></span>",
+                    "text": "En ik zal tot mijn ziel zeggen: Ziel! u hebt vele goederen, die opgeslagen zijn voor vele jaren, neem rust, eet, drink, wees vrolijk.",
+                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>En ik zal tot mijn ziel zeggen: <sup class=\"note-marker\" data-note=\"l\">l</sup>Ziel! u hebt vele goederen, <sup class=\"note-marker\" data-note=\"18\">18</sup>die opgeslagen zijn voor vele jaren, neem rust, eet, drink, wees vrolijk.</i></span></i></span>",
                     "sv1888": "En ik zal tot mijn ziel zeggen: Ziel! gij hebt vele goederen, die opgelegd zijn voor vele jaren, neem rust, eet, drink, wees vrolijk.",
                     "notes": [
                         {
@@ -15904,7 +15904,7 @@
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "die opgelegd zijn voor vele jaren: Grieks leggende.",
+                            "text": "die opgeslagen zijn voor vele jaren: Grieks leggende.",
                             "sv1888": "die opgelegd zijn voor vele jaren: Grieks leggende."
                         }
                     ],
@@ -30209,8 +30209,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "En zij kwamen nabij de plaats, daar zij naar toegingen; en Hij hield Zich, alsof Hij verder gaan zou.",
-                    "html": "En zij kwamen nabij de plaats, daar zij naar toegingen; en Hij <sup class=\"note-marker\" data-note=\"28\">28</sup>hield Zich, alsof Hij verder gaan zou.",
+                    "text": "En zij kwamen nabij de plaats, waar zij naar toegingen; en Hij hield Zich, alsof Hij verder gaan zou.",
+                    "html": "En zij kwamen nabij de plaats, waar zij naar toegingen; en Hij <sup class=\"note-marker\" data-note=\"28\">28</sup>hield Zich, alsof Hij verder gaan zou.",
                     "sv1888": "En zij kwamen nabij het vlek, daar zij naar toegingen; en Hij hield Zich, alsof Hij verder gaan zou.",
                     "notes": [
                         {

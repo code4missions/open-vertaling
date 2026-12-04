@@ -331,8 +331,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Maar hoe meer zij het verdrukten, hoe meer het vermeerderde, en hoe meer het groeide; zodat zij verdrietig waren vanwege de Israëlieten.",
-                    "html": "Maar <sup class=\"note-marker\" data-note=\"17\">17</sup><sup class=\"note-marker\" data-note=\"g\">g</sup>hoe meer zij het verdrukten, hoe meer het vermeerderde, en hoe meer het groeide; zodat zij verdrietig waren vanwege de Israëlieten.",
+                    "text": "Maar hoe meer zij het verdrukten, hoe meer het vermeerderde, en hoe meer het groeide; zodat zij benauwd waren vanwege de Israëlieten.",
+                    "html": "Maar <sup class=\"note-marker\" data-note=\"17\">17</sup><sup class=\"note-marker\" data-note=\"g\">g</sup>hoe meer zij het verdrukten, hoe meer het vermeerderde, en hoe meer het groeide; zodat zij benauwd waren vanwege de Israëlieten.",
                     "sv1888": "Maar hoe meer zij het verdrukten, hoe meer het vermeerderde, en hoe meer het wies; zodat zij verdrietig waren vanwege de kinderen Israëls.",
                     "notes": [
                         {
@@ -872,14 +872,14 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Op de volgende dag ging hij opnieuw uit, en zie, twee Hebreeuwse mannen twistten; en hij zei tot de ongerechte: Waarom slaat u uw naaste?",
-                    "html": "Op de volgende dag ging hij opnieuw uit, en zie, twee Hebreeuwse mannen twistten; en hij zei tot <sup class=\"note-marker\" data-note=\"20\">20</sup>de ongerechte: <span class=\"direct-speech\"><i>Waarom slaat u uw naaste?</i></span>",
+                    "text": "Op de volgende dag ging hij opnieuw uit, en zie, twee Hebreeuwse mannen twistten; en hij zei tot de schuldige: Waarom slaat u uw naaste?",
+                    "html": "Op de volgende dag ging hij opnieuw uit, en zie, twee Hebreeuwse mannen twistten; en hij zei tot <sup class=\"note-marker\" data-note=\"20\">20</sup>de schuldige: <span class=\"direct-speech\"><i>Waarom slaat u uw naaste?</i></span>",
                     "sv1888": "Des anderen daags ging hij wederom uit, en ziet, twee Hebreeuwse mannen twistten; en hij zeide tot den ongerechte: Waarom slaat gij uw naaste?",
                     "notes": [
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "de ongerechte: Dat is, tot die die ongelijk had.",
+                            "text": "de schuldige: Hebr. de ongerechte; dat is, tot die die ongelijk had.",
                             "sv1888": "den ongerechte: Dat is, tot dien die ongelijk had."
                         }
                     ],
@@ -2110,8 +2110,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Mozes dan nam zijn vrouw, en zijn zonen, en voerde hen op een ezel, en keerde weer in Egypteland; en Mozes nam de staf van God in zijn hand.",
-                    "html": "Mozes dan nam zijn vrouw, en zijn zonen, en voerde hen op een ezel, en keerde weer in Egypteland; en Mozes nam de <sup class=\"note-marker\" data-note=\"24\">24</sup>staf van God in zijn hand.",
+                    "text": "Mozes dan nam zijn vrouw, en zijn zonen, en zette hen op een ezel, en keerde weer in Egypteland; en Mozes nam de staf van God in zijn hand.",
+                    "html": "Mozes dan nam zijn vrouw, en zijn zonen, en zette hen op een ezel, en keerde weer in Egypteland; en Mozes nam de <sup class=\"note-marker\" data-note=\"24\">24</sup>staf van God in zijn hand.",
                     "sv1888": "Mozes dan nam zijn vrouw, en zijn zonen, en voerde hen op een ezel, en keerde weder in Egypteland; en Mozes nam den staf Gods in zijn hand.",
                     "notes": [
                         {
@@ -2463,8 +2463,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "En het getal van de bakstenen, die zij gisteren en eergisteren gemaakt hebben, zult u hun opleggen; u zult daarvan niet verminderen; want zij gaan leeg; daarom roepen zij, en zeggen: Laat ons gaan, laat ons aan onze God offeren!",
-                    "html": "<span class=\"direct-speech\"><i>En <sup class=\"note-marker\" data-note=\"7\">7</sup>het getal van de bakstenen, die zij gisteren en eergisteren gemaakt hebben, zult u hun opleggen; u zult daarvan niet verminderen; want zij gaan leeg; daarom roepen zij, en zeggen: <span class=\"direct-speech\"><i>Laat ons gaan, laat ons aan onze God offeren!</i></span></i></span>",
+                    "text": "En het getal van de bakstenen, die zij gisteren en eergisteren gemaakt hebben, zult u hun opleggen; u zult daarvan niet verminderen; want zij zijn lui; daarom roepen zij, en zeggen: Laat ons gaan, laat ons aan onze God offeren!",
+                    "html": "<span class=\"direct-speech\"><i>En <sup class=\"note-marker\" data-note=\"7\">7</sup>het getal van de bakstenen, die zij gisteren en eergisteren gemaakt hebben, zult u hun opleggen; u zult daarvan niet verminderen; want zij zijn lui; daarom roepen zij, en zeggen: <span class=\"direct-speech\"><i>Laat ons gaan, laat ons aan onze God offeren!</i></span></i></span>",
                     "sv1888": "En het getal der tichelstenen, die zij gisteren en eergisteren gemaakt hebben, zult gij hun opleggen; gij zult daarvan niet verminderen; want zij gaan ledig; daarom roepen zij, zeggende: Laat ons gaan, laat ons onzen God offeren!",
                     "notes": [
                         {
@@ -2582,8 +2582,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Hij dan zei: U gaat leeg, leeg gaat u; daarom zegt u: Laat ons gaan, laat ons aan JAHWEH offeren!",
-                    "html": "Hij dan zei: <span class=\"direct-speech\"><i>U gaat leeg, leeg gaat u; daarom zegt u: <span class=\"direct-speech\"><i>Laat ons gaan, laat ons aan JAHWEH offeren!</i></span></i></span>",
+                    "text": "Hij dan zei: U bent lui, lui bent u; daarom zegt u: Laat ons gaan, laat ons aan JAHWEH offeren!",
+                    "html": "Hij dan zei: <span class=\"direct-speech\"><i>U bent lui, lui bent u; daarom zegt u: <span class=\"direct-speech\"><i>Laat ons gaan, laat ons aan JAHWEH offeren!</i></span></i></span>",
                     "sv1888": "Hij dan zeide: Gijlieden gaat ledig, ledig gaat gij; daarom zegt gij: Laat ons gaan, laat ons den HEERE offeren!",
                     "notes": [],
                     "references": []
@@ -3739,8 +3739,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Verder zei JAHWEH tot Mozes: Zeg tot Aäron: Neem uw staf, en steek uw hand uit over de wateren van de Egyptenaren, over hun stromen, over hun rivieren, en over hun poelen, en over alle vergadering van hun wateren, dat zij bloed worden; en er zij bloed in het hele Egypteland, zowel in houten als in stenen voorwerpen.",
-                    "html": "Verder zei JAHWEH tot Mozes: <span class=\"god-speaks\"><i>Zeg tot Aäron: Neem uw staf, en steek uw hand uit over de wateren van de Egyptenaren, over hun stromen, over hun rivieren, en over hun <sup class=\"note-marker\" data-note=\"22\">22</sup>poelen, en over alle vergadering van hun wateren, dat zij bloed worden; en er zij bloed in het hele Egypteland, <sup class=\"note-marker\" data-note=\"23\">23</sup>zowel in houten als in stenen voorwerpen.</i></span>",
+                    "text": "Verder zei JAHWEH tot Mozes: Zeg tot Aäron: Neem uw staf, en steek uw hand uit over de wateren van de Egyptenaren, over hun stromen, over hun rivieren, en over hun poelen, en over alle verzamelplaatsen van hun wateren, dat zij bloed worden; en er zij bloed in het hele Egypteland, zowel in houten als in stenen voorwerpen.",
+                    "html": "Verder zei JAHWEH tot Mozes: <span class=\"god-speaks\"><i>Zeg tot Aäron: Neem uw staf, en steek uw hand uit over de wateren van de Egyptenaren, over hun stromen, over hun rivieren, en over hun <sup class=\"note-marker\" data-note=\"22\">22</sup>poelen, en over alle verzamelplaatsen van hun wateren, dat zij bloed worden; en er zij bloed in het hele Egypteland, <sup class=\"note-marker\" data-note=\"23\">23</sup>zowel in houten als in stenen voorwerpen.</i></span>",
                     "sv1888": "Verder zeide de HEERE tot Mozes: zeg tot Aäron: Neem uw staf, en steek uw hand uit over de wateren der Egyptenaren, over hun stromen, over hun rivieren, en over hun poelen, en over alle vergadering hunner wateren, dat zij bloed worden; en er zij bloed in het ganse Egypteland, beide in houten en in stenen vaten.",
                     "notes": [
                         {
@@ -6546,14 +6546,14 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Mozes dan riep al de oudsten van Israël, en zei tot hen: Lees uit, en neem u lammeren voor uw huisgezinnen, en slacht het pascha.",
-                    "html": "Mozes dan riep al de oudsten van Israël, en zei tot hen:<sup class=\"note-marker\" data-note=\"44\">44</sup> <span class=\"direct-speech\"><i>Lees uit, en neem u <sup class=\"note-marker\" data-note=\"45\">45</sup>lammeren voor uw huisgezinnen, <sup class=\"note-marker\" data-note=\"f\">f</sup>en slacht <sup class=\"note-marker\" data-note=\"46\">46</sup>het pascha.</i></span>",
+                    "text": "Mozes dan riep al de oudsten van Israël, en zei tot hen: Kies uit, en neem u lammeren voor uw huisgezinnen, en slacht het pascha.",
+                    "html": "Mozes dan riep al de oudsten van Israël, en zei tot hen:<sup class=\"note-marker\" data-note=\"44\">44</sup> <span class=\"direct-speech\"><i>Kies uit, en neem u <sup class=\"note-marker\" data-note=\"45\">45</sup>lammeren voor uw huisgezinnen, <sup class=\"note-marker\" data-note=\"f\">f</sup>en slacht <sup class=\"note-marker\" data-note=\"46\">46</sup>het pascha.</i></span>",
                     "sv1888": "Mozes dan riep al de oudsten van Israël, en zeide tot hen: Leest uit, en neemt u lammeren voor uw huisgezinnen, en slacht het pascha.",
                     "notes": [
                         {
                             "marker": "44",
                             "kind": "explanatory",
-                            "text": "Lees uit: Hebreeuws, trekt uit; te weten, uit de schaapskooi of kudde.",
+                            "text": "Kies uit: Of, lees uit. Hebreeuws, trekt uit; te weten, uit de schaapskooi of kudde.",
                             "sv1888": "Leest uit: Hebreeuws, trekt uit; te weten, uit de schaapskooi of kudde."
                         },
                         {
@@ -6951,8 +6951,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Daarbij had JAHWEH het volk genade gegeven in de ogen van de Egyptenaren, dat zij hun hun begeerte deden; en zij beroofden de Egyptenaren.",
-                    "html": "Daarbij had JAHWEH het volk genade gegeven in de ogen van de Egyptenaren, dat zij hun hun begeerte deden; en zij <sup class=\"note-marker\" data-note=\"67\">67</sup>beroofden de Egyptenaren.",
+                    "text": "Daarbij had JAHWEH het volk genade gegeven in de ogen van de Egyptenaren, dat zij hun verzoek inwilligden; en zij beroofden de Egyptenaren.",
+                    "html": "Daarbij had JAHWEH het volk genade gegeven in de ogen van de Egyptenaren, dat zij hun verzoek inwilligden; en zij <sup class=\"note-marker\" data-note=\"67\">67</sup>beroofden de Egyptenaren.",
                     "sv1888": "Daartoe had de HEERE het volk genade gegeven in de ogen der Egyptenaren, dat zij hun hun begeerte deden; en zij beroofden de Egyptenaren.",
                     "notes": [
                         {
@@ -7719,8 +7719,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En Mozes nam de beenderen van Jozef met zich; want hij had met een zware eed de Israëlieten bezworen, en gezegd: God zal u voorzeker bezoeken; voer dan mijn beenderen met u op van hier!",
-                    "html": "En Mozes nam de beenderen van Jozef met zich; <sup class=\"note-marker\" data-note=\"d\">d</sup>want hij had <sup class=\"note-marker\" data-note=\"31\">31</sup>met een zware eed de Israëlieten bezworen, en gezegd: <span class=\"direct-speech\"><i>God zal <sup class=\"note-marker\" data-note=\"32\">32</sup>u voorzeker bezoeken; voer dan mijn beenderen met u op van hier!</i></span>",
+                    "text": "En Mozes nam de beenderen van Jozef met zich; want hij had met een zware eed de Israëlieten bezworen, en gezegd: God zal u voorzeker bezoeken; voer dan mijn beenderen met u mee van hier!",
+                    "html": "En Mozes nam de beenderen van Jozef met zich; <sup class=\"note-marker\" data-note=\"d\">d</sup>want hij had <sup class=\"note-marker\" data-note=\"31\">31</sup>met een zware eed de Israëlieten bezworen, en gezegd: <span class=\"direct-speech\"><i>God zal <sup class=\"note-marker\" data-note=\"32\">32</sup>u voorzeker bezoeken; voer dan mijn beenderen met u mee van hier!</i></span>",
                     "sv1888": "En Mozes nam de beenderen van Jozef met zich; want hij had met een zwaren eed de kinderen Israëls bezworen, zeggende: God zal ulieden voorzeker bezoeken; voert dan mijn beenderen met ulieden op van hier!",
                     "notes": [
                         {
