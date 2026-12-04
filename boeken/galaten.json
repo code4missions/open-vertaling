@@ -356,8 +356,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Zoals wij tevoren gezegd hebben, zo zeg ik ook nu opnieuw: Als u iemand een Evangelie verkondigt, anders dan wat u ontvangen hebt, die zij vervloekt.",
-                    "html": "Zoals wij <sup class=\"note-marker\" data-note=\"24\">24</sup>tevoren gezegd hebben, zo zeg ik ook nu <sup class=\"note-marker\" data-note=\"25\">25</sup>opnieuw: Als u iemand een Evangelie verkondigt, anders dan wat u <sup class=\"note-marker\" data-note=\"26\">26</sup>ontvangen hebt, die zij vervloekt.",
+                    "text": "Zoals wij tevoren gezegd hebben, zo zeg ik ook nu opnieuw: Als iemand u een Evangelie verkondigt, anders dan wat u ontvangen hebt, die zij vervloekt.",
+                    "html": "Zoals wij <sup class=\"note-marker\" data-note=\"24\">24</sup>tevoren gezegd hebben, zo zeg ik ook nu <sup class=\"note-marker\" data-note=\"25\">25</sup>opnieuw: Als iemand u een Evangelie verkondigt, anders dan wat u <sup class=\"note-marker\" data-note=\"26\">26</sup>ontvangen hebt, die zij vervloekt.",
                     "sv1888": "Gelijk wij te voren gezegd hebben, zo zeg ik ook nu wederom: Indien u iemand een Evangelie verkondigt, buiten hetgeen gij ontvangen hebt, die zij vervloekt.",
                     "notes": [
                         {
@@ -2425,8 +2425,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Zoals Abraham voor God geloofd heeft, en het is hem tot rechtvaardigheid gerekend;",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Zoals <sup class=\"note-marker\" data-note=\"21\">21</sup>Abraham voor God geloofd heeft, en het is hem tot rechtvaardigheid gerekend;",
+                    "text": "Zoals Abraham God geloofd heeft, en het is hem tot rechtvaardigheid gerekend;",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Zoals <sup class=\"note-marker\" data-note=\"21\">21</sup>Abraham God geloofd heeft, en het is hem tot rechtvaardigheid gerekend;",
                     "sv1888": "Gelijkerwijs Abraham Gode geloofd heeft, en het is hem tot rechtvaardigheid gerekend;",
                     "notes": [
                         {
@@ -2438,7 +2438,7 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "Abraham voor God geloofd heeft: Zie van dit voorbeeld Gen. 15:6 , en Rom. 4:3 , enz.",
+                            "text": "Abraham God geloofd heeft: Zie van dit voorbeeld Gen. 15:6 , en Rom. 4:3 , enz.",
                             "sv1888": "Abraham Gode geloofd heeft: Zie van dit voorbeeld Gen. 15:6 , en Rom. 4:3 , enz. Genesis 15:6 : En hij geloofde in den HEERE; en Hij rekende het hem tot gerechtigheid. Romeinen 4:3 : Want wat zegt de Schrift? En Abraham geloofde God, en het is hem gerekend tot rechtvaardigheid."
                         }
                     ],
@@ -5282,8 +5282,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zie, ik Paulus zeg u, zo u zich laat besnijden, dat Christus u niet nut zal zijn.",
-                    "html": "Zie, <sup class=\"note-marker\" data-note=\"7\">7</sup>ik Paulus zeg u, <sup class=\"note-marker\" data-note=\"8\">8</sup><sup class=\"note-marker\" data-note=\"c\">c</sup>zo u zich laat besnijden, <sup class=\"note-marker\" data-note=\"9\">9</sup>dat Christus u niet nut zal zijn.",
+                    "text": "Zie, ik Paulus zeg u, zo u zich laat besnijden, dat Christus u niet nuttig zal zijn.",
+                    "html": "Zie, <sup class=\"note-marker\" data-note=\"7\">7</sup>ik Paulus zeg u, <sup class=\"note-marker\" data-note=\"8\">8</sup><sup class=\"note-marker\" data-note=\"c\">c</sup>zo u zich laat besnijden, <sup class=\"note-marker\" data-note=\"9\">9</sup>dat Christus u niet nuttig zal zijn.",
                     "sv1888": "Ziet, ik Paulus zeg u, zo gij u laat besnijden, dat Christus u niet nut zal zijn.",
                     "notes": [
                         {
@@ -6115,14 +6115,14 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Afgoderij, venijngeving, vijandschappen, twisten, afgunstigheden, toorn, gekijf, tweedracht, ketterijen,",
-                    "html": "Afgoderij, <sup class=\"note-marker\" data-note=\"69\">69</sup>venijngeving, vijandschappen, twisten, <sup class=\"note-marker\" data-note=\"70\">70</sup>afgunstigheden, toorn, gekijf, tweedracht, ketterijen,",
+                    "text": "Afgoderij, toverij, vijandschappen, twisten, afgunstigheden, toorn, gekijf, tweedracht, ketterijen,",
+                    "html": "Afgoderij, <sup class=\"note-marker\" data-note=\"69\">69</sup>toverij, vijandschappen, twisten, <sup class=\"note-marker\" data-note=\"70\">70</sup>afgunstigheden, toorn, gekijf, tweedracht, ketterijen,",
                     "sv1888": "Afgoderij, venijngeving, vijandschappen, twisten, afgunstigheden, toorn, gekijf, tweedracht, ketterijen,",
                     "notes": [
                         {
                             "marker": "69",
                             "kind": "explanatory",
-                            "text": "Of: toverij.",
+                            "text": "Of: venijngeving; dat is, gifmengerij.",
                             "sv1888": "Of, toverij."
                         },
                         {
