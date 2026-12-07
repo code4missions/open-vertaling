@@ -8053,8 +8053,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "En als dat huis waard is, zo kome uw vrede daarover, maar als het niet waard is, zo kere uw vrede weer tot u.",
-                    "html": "<span class=\"god-speaks\"><i>En als dat huis waard is, zo kome uw vrede daarover, maar als het niet waard is, zo kere uw vrede weer tot u.</i></span>",
+                    "text": "En als dat huis waard is, zo kome uw vrede daarover, maar als het niet waard is, zo kere uw vrede terug tot u.",
+                    "html": "<span class=\"god-speaks\"><i>En als dat huis waard is, zo kome uw vrede daarover, maar als het niet waard is, zo kere uw vrede terug tot u.</i></span>",
                     "sv1888": "En indien dat huis waardig is, zo kome uw vrede over hetzelve, maar indien het niet waardig is, zo kere uw vrede weder tot u.",
                     "notes": [],
                     "references": []
@@ -23647,14 +23647,14 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En die op de akker is, kere niet weer terug, om zijn kleren weg te nemen.",
-                    "html": "<span class=\"god-speaks\"><i>En die op de akker is, <sup class=\"note-marker\" data-note=\"20\">20</sup>kere niet weer terug, om zijn kleren weg te nemen.</i></span>",
+                    "text": "En die op de akker is, kere niet terug, om zijn kleren weg te nemen.",
+                    "html": "<span class=\"god-speaks\"><i>En die op de akker is, <sup class=\"note-marker\" data-note=\"20\">20</sup>kere niet terug, om zijn kleren weg te nemen.</i></span>",
                     "sv1888": "En die op den akker is, kere niet weder terug, om zijn klederen weg te nemen.",
                     "notes": [
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "kere niet weer: Dat is, verlieze geen tijd om te vluchten.",
+                            "text": "kere niet terug: Dat is, verlieze geen tijd om te vluchten.",
                             "sv1888": "kere niet weder: Dat is, verlieze geen tijd om te vluchten."
                         }
                     ],
@@ -27226,8 +27226,8 @@
                 },
                 {
                     "verse": 52,
-                    "text": "Toen zei Jezus tot hem: Keer uw zwaard weer in zijn plaats; want allen, die het zwaard nemen, zullen door het zwaard vergaan.",
-                    "html": "Toen zei Jezus tot hem: <span class=\"god-speaks\"><i>Keer uw zwaard weer in zijn plaats; <sup class=\"note-marker\" data-note=\"d\">d</sup>want allen, die het zwaard <sup class=\"note-marker\" data-note=\"52\">52</sup>nemen, zullen <sup class=\"note-marker\" data-note=\"53\">53</sup>door het zwaard vergaan.</i></span>",
+                    "text": "Toen zei Jezus tot hem: Breng uw zwaard terug op zijn plaats; want allen, die het zwaard nemen, zullen door het zwaard vergaan.",
+                    "html": "Toen zei Jezus tot hem: <span class=\"god-speaks\"><i>Breng uw zwaard terug op zijn plaats; <sup class=\"note-marker\" data-note=\"d\">d</sup>want allen, die het zwaard <sup class=\"note-marker\" data-note=\"52\">52</sup>nemen, zullen <sup class=\"note-marker\" data-note=\"53\">53</sup>door het zwaard vergaan.</i></span>",
                     "sv1888": "Toen zeide Jezus tot hem: Keer uw zwaard weder in zijn plaats; want allen, die het zwaard nemen, zullen door het zwaard vergaan.",
                     "notes": [
                         {

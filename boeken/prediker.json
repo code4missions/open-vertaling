@@ -190,8 +190,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Zij gaat naar het zuiden, en zij gaat om naar het noorden; de wind gaat steeds om en om, en de wind keert weer tot zijn omgangen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"12\">12</sup>Zij gaat naar het zuiden, en zij gaat om <sup class=\"note-marker\" data-note=\"13\">13</sup>naar het noorden; de wind gaat <sup class=\"note-marker\" data-note=\"14\">14</sup>steeds om en om, en <sup class=\"note-marker\" data-note=\"15\">15</sup>de wind keert weer tot zijn omgangen.",
+                    "text": "Zij gaat naar het zuiden, en zij gaat om naar het noorden; de wind gaat steeds om en om, en de wind keert terug tot zijn omgangen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"12\">12</sup>Zij gaat naar het zuiden, en zij gaat om <sup class=\"note-marker\" data-note=\"13\">13</sup>naar het noorden; de wind gaat <sup class=\"note-marker\" data-note=\"14\">14</sup>steeds om en om, en <sup class=\"note-marker\" data-note=\"15\">15</sup>de wind keert terug tot zijn omgangen.",
                     "sv1888": "Zij gaat naar het zuiden, en zij gaat om naar het noorden; de wind gaat steeds omgaande, en de wind keert weder tot zijn omgangen.",
                     "notes": [
                         {
@@ -223,8 +223,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Al de beken gaan in de zee, toch wordt de zee niet vol; naar de plaats, waar de beken heengaan, daarheen gaan zij en keren zij weer.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Al de <sup class=\"note-marker\" data-note=\"16\">16</sup>beken gaan in de zee, toch wordt de zee <sup class=\"note-marker\" data-note=\"17\">17</sup>niet vol; naar de plaats, <sup class=\"note-marker\" data-note=\"18\">18</sup>waar de beken heengaan, daarheen <sup class=\"note-marker\" data-note=\"19\">19</sup>gaan zij en keren zij weer.",
+                    "text": "Al de beken gaan in de zee, toch wordt de zee niet vol; naar de plaats, waar de beken heengaan, daarheen gaan zij en keren zij terug.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Al de <sup class=\"note-marker\" data-note=\"16\">16</sup>beken gaan in de zee, toch wordt de zee <sup class=\"note-marker\" data-note=\"17\">17</sup>niet vol; naar de plaats, <sup class=\"note-marker\" data-note=\"18\">18</sup>waar de beken heengaan, daarheen <sup class=\"note-marker\" data-note=\"19\">19</sup>gaan zij en keren zij terug.",
                     "sv1888": "Al de beken gaan in de zee, nochtans wordt de zee niet vol; naar de plaats, waar de beken heengaan, derwaarts gaande keren zij weder.",
                     "notes": [
                         {
@@ -1840,8 +1840,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Zij gaan allen naar één plaats; zij zijn allen uit het stof, en zij keren allen weer tot het stof.",
-                    "html": "Zij gaan allen <sup class=\"note-marker\" data-note=\"43\">43</sup>naar één plaats; zij <sup class=\"note-marker\" data-note=\"44\">44</sup><sup class=\"note-marker\" data-note=\"c\">c</sup>zijn allen uit het stof, en zij keren allen weer tot het stof.",
+                    "text": "Zij gaan allen naar één plaats; zij zijn allen uit het stof, en zij keren allen terug tot het stof.",
+                    "html": "Zij gaan allen <sup class=\"note-marker\" data-note=\"43\">43</sup>naar één plaats; zij <sup class=\"note-marker\" data-note=\"44\">44</sup><sup class=\"note-marker\" data-note=\"c\">c</sup>zijn allen uit het stof, en zij keren allen terug tot het stof.",
                     "sv1888": "Zij gaan allen naar een plaats; zij zijn allen uit het stof, en zij keren allen weder tot het stof.",
                     "notes": [
                         {
