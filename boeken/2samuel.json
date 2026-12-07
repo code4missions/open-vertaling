@@ -23,8 +23,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Verder gebeurde het na Sauls dood, als David van de slag van de Amalekieten was teruggekeerd, en David twee dagen te Ziklag gebleven was;",
-                    "html": "Verder gebeurde het na Sauls dood, als David van de <sup class=\"note-marker\" data-note=\"1\">1</sup>slag van <sup class=\"note-marker\" data-note=\"a\">a</sup>de Amalekieten was teruggekeerd, en David twee dagen te <sup class=\"note-marker\" data-note=\"2\">2</sup>Ziklag gebleven was;",
+                    "text": "Verder gebeurde het na Sauls dood, toen David van de slag van de Amalekieten was teruggekeerd, en David twee dagen te Ziklag gebleven was;",
+                    "html": "Verder gebeurde het na Sauls dood, toen David van de <sup class=\"note-marker\" data-note=\"1\">1</sup>slag van <sup class=\"note-marker\" data-note=\"a\">a</sup>de Amalekieten was teruggekeerd, en David twee dagen te <sup class=\"note-marker\" data-note=\"2\">2</sup>Ziklag gebleven was;",
                     "sv1888": "Voorts geschiedde het na Sauls dood, als David van den slag der Amalekieten was wedergekomen, en David twee dagen te Ziklag gebleven was;",
                     "notes": [
                         {
@@ -58,8 +58,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zo gebeurde het op de derde dag, dat, zie, uit het leger van Saul, een man kwam, van wie de kleren gescheurd waren, en aarde was op zijn hoofd; en het gebeurde, als hij tot David kwam, zo viel hij ter aarde en boog zich neer.",
-                    "html": "Zo gebeurde het op de derde dag, dat, zie, uit het leger van Saul, een man kwam, van wie de kleren <sup class=\"note-marker\" data-note=\"3\">3</sup>gescheurd waren, en <sup class=\"note-marker\" data-note=\"4\">4</sup>aarde was op zijn hoofd; en het gebeurde, als hij tot David kwam, zo viel hij ter aarde en boog zich neer.",
+                    "text": "Zo gebeurde het op de derde dag, dat, zie, uit het leger van Saul, een man kwam, van wie de kleren gescheurd waren, en aarde was op zijn hoofd; en het gebeurde, toen hij tot David kwam, zo viel hij ter aarde en boog zich neer.",
+                    "html": "Zo gebeurde het op de derde dag, dat, zie, uit het leger van Saul, een man kwam, van wie de kleren <sup class=\"note-marker\" data-note=\"3\">3</sup>gescheurd waren, en <sup class=\"note-marker\" data-note=\"4\">4</sup>aarde was op zijn hoofd; en het gebeurde, toen hij tot David kwam, zo viel hij ter aarde en boog zich neer.",
                     "sv1888": "Zo geschiedde het op den derden dag, dat, ziet, uit het heirleger van Saul, een man kwam, wiens klederen gescheurd waren, en aarde was op zijn hoofd; en het geschiedde, als hij tot David kwam, zo viel hij ter aarde en boog zich neder.",
                     "notes": [
                         {
@@ -859,8 +859,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Veertig jaren was Isboseth, Sauls zoon, oud, als hij koning werd over Israël; en hij regeerde het tweede jaar; alleen die van het huis van Juda volgden David na.",
-                    "html": "Veertig jaren was Isboseth, Sauls zoon, oud, als hij <sup class=\"note-marker\" data-note=\"27\">27</sup>koning werd over Israël; en hij <sup class=\"note-marker\" data-note=\"28\">28</sup>regeerde het tweede jaar; alleen die van het huis van Juda <sup class=\"note-marker\" data-note=\"29\">29</sup>volgden David na.",
+                    "text": "Veertig jaren was Isboseth, Sauls zoon, oud, toen hij koning werd over Israël; en hij regeerde het tweede jaar; alleen die van het huis van Juda volgden David na.",
+                    "html": "Veertig jaren was Isboseth, Sauls zoon, oud, toen hij <sup class=\"note-marker\" data-note=\"27\">27</sup>koning werd over Israël; en hij <sup class=\"note-marker\" data-note=\"28\">28</sup>regeerde het tweede jaar; alleen die van het huis van Juda <sup class=\"note-marker\" data-note=\"29\">29</sup>volgden David na.",
                     "sv1888": "Veertig jaren was Isboseth, Sauls zoon, oud, als hij koning werd over Israël; en hij regeerde het tweede jaar; alleenlijk die van het huis van Juda volgden David na.",
                     "notes": [
                         {
@@ -1129,8 +1129,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Maar Joab en Abisai jaagden Abner achterna; en de zon ging onder, als zij gekomen waren tot de heuvel van Amma, die is voor Giach, op de weg van de woestijn van Gibeon.",
-                    "html": "Maar Joab en Abisai jaagden Abner achterna; en de zon ging onder, als zij gekomen waren tot de heuvel van Amma, die is voor Giach, op de weg van de woestijn van Gibeon.",
+                    "text": "Maar Joab en Abisai jaagden Abner achterna; en de zon ging onder, toen zij gekomen waren tot de heuvel van Amma, die is voor Giach, op de weg van de woestijn van Gibeon.",
+                    "html": "Maar Joab en Abisai jaagden Abner achterna; en de zon ging onder, toen zij gekomen waren tot de heuvel van Amma, die is voor Giach, op de weg van de woestijn van Gibeon.",
                     "sv1888": "Maar Joab en Abisai jaagden Abner achterna; en de zon ging onder, als zij gekomen waren tot den heuvel van Amma, dewelke is voor Giach, op den weg der woestijn van Gibeon.",
                     "notes": [],
                     "references": []
@@ -1820,8 +1820,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Als nu Joab en het hele leger, dat met hem was, aankwamen, zo gaven zij Joab te kennen, en zeiden: Abner, de zoon van Ner, is gekomen tot de koning, en hij heeft hem laten gaan, en hij is gegaan in vrede.",
-                    "html": "Als nu Joab en het hele leger, dat met hem was, aankwamen, zo gaven zij Joab te kennen, en zeiden: <span class=\"direct-speech\"><i>Abner, de zoon van Ner, is gekomen tot de koning, en hij heeft hem laten gaan, en hij is gegaan in vrede.</i></span>",
+                    "text": "Toen nu Joab en het hele leger, dat met hem was, aankwamen, zo gaven zij Joab te kennen, en zeiden: Abner, de zoon van Ner, is gekomen tot de koning, en hij heeft hem laten gaan, en hij is gegaan in vrede.",
+                    "html": "Toen nu Joab en het hele leger, dat met hem was, aankwamen, zo gaven zij Joab te kennen, en zeiden: <span class=\"direct-speech\"><i>Abner, de zoon van Ner, is gekomen tot de koning, en hij heeft hem laten gaan, en hij is gegaan in vrede.</i></span>",
                     "sv1888": "Als nu Joab en het ganse heir, dat met hem was, aankwamen, zo gaven zij Joab te kennen, zeggende: Abner, de zoon van Ner, is gekomen tot den koning, en hij heeft hem laten gaan, en hij is gegaan in vrede.",
                     "notes": [],
                     "references": []
@@ -1885,8 +1885,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Als nu Abner weer te Hebron kwam, zo leidde Joab hem terzijde af in het midden van de poort, om in de stilte met hem te spreken; en hij sloeg hem daar aan de vijfde rib, dat hij stierf, vanwege het bloed van zijn broer Asahel.",
-                    "html": "Als nu Abner weer te Hebron kwam, zo leidde Joab hem terzijde af in het midden van de poort, om in de <sup class=\"note-marker\" data-note=\"51\">51</sup>stilte met hem te spreken; en hij sloeg hem daar aan de <sup class=\"note-marker\" data-note=\"52\">52</sup>vijfde rib, dat hij stierf, <sup class=\"note-marker\" data-note=\"53\">53</sup>vanwege het bloed van zijn broer Asahel.",
+                    "text": "Toen nu Abner weer te Hebron kwam, zo leidde Joab hem terzijde af in het midden van de poort, om in de stilte met hem te spreken; en hij sloeg hem daar aan de vijfde rib, dat hij stierf, vanwege het bloed van zijn broer Asahel.",
+                    "html": "Toen nu Abner weer te Hebron kwam, zo leidde Joab hem terzijde af in het midden van de poort, om in de <sup class=\"note-marker\" data-note=\"51\">51</sup>stilte met hem te spreken; en hij sloeg hem daar aan de <sup class=\"note-marker\" data-note=\"52\">52</sup>vijfde rib, dat hij stierf, <sup class=\"note-marker\" data-note=\"53\">53</sup>vanwege het bloed van zijn broer Asahel.",
                     "sv1888": "Als nu Abner weder te Hebron kwam, zo leidde Joab hem ter zijde af in het midden der poort, om in de stilte met hem te spreken; en hij sloeg hem aldaar aan de vijfde rib, dat hij stierf, om des bloeds wil van zijn broeder Asahel.",
                     "notes": [
                         {
@@ -1939,8 +1939,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Als David dat daarna hoorde, zo zei hij: Ik ben onschuldig, en mijn koninkrijk, bij JAHWEH, tot in eeuwigheid, van het bloed van Abner, de zoon van Ner.",
-                    "html": "Als David dat daarna hoorde, zo zei hij: <span class=\"direct-speech\"><i>Ik ben onschuldig, en mijn koninkrijk, <sup class=\"note-marker\" data-note=\"54\">54</sup>bij JAHWEH, tot in eeuwigheid, van het <sup class=\"note-marker\" data-note=\"55\">55</sup>bloed van Abner, de zoon van Ner.</i></span>",
+                    "text": "Toen David dat daarna hoorde, zo zei hij: Ik ben onschuldig, en mijn koninkrijk, bij JAHWEH, tot in eeuwigheid, van het bloed van Abner, de zoon van Ner.",
+                    "html": "Toen David dat daarna hoorde, zo zei hij: <span class=\"direct-speech\"><i>Ik ben onschuldig, en mijn koninkrijk, <sup class=\"note-marker\" data-note=\"54\">54</sup>bij JAHWEH, tot in eeuwigheid, van het <sup class=\"note-marker\" data-note=\"55\">55</sup>bloed van Abner, de zoon van Ner.</i></span>",
                     "sv1888": "Als David dat daarna hoorde, zo zeide hij: Ik ben onschuldig, en mijn koninkrijk, bij den HEERE, tot in eeuwigheid, van het bloed van Abner, den zoon van Ner.",
                     "notes": [
                         {
@@ -2047,8 +2047,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Als zij nu Abner te Hebron begroeven, zo hief de koning zijn stem op, en huilde bij Abners graf; ook huilde al het volk.",
-                    "html": "Als zij nu Abner te Hebron begroeven, zo hief de koning zijn stem op, en huilde bij Abners graf; ook huilde al het volk.",
+                    "text": "Toen zij nu Abner te Hebron begroeven, zo hief de koning zijn stem op, en huilde bij Abners graf; ook huilde al het volk.",
+                    "html": "Toen zij nu Abner te Hebron begroeven, zo hief de koning zijn stem op, en huilde bij Abners graf; ook huilde al het volk.",
                     "sv1888": "Als zij nu Abner te Hebron begroeven, zo hief de koning zijn stem op, en weende bij Abners graf; ook weende al het volk.",
                     "notes": [],
                     "references": []
@@ -2097,8 +2097,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Daarna kwam al het volk, om David brood te doen eten, als het nog dag was; maar David zwoer, en zei: God doe mij zo, en doe er zo toe, als ik voor het ondergaan van de zon brood of iets smaak!",
-                    "html": "Daarna kwam al het volk, om David <sup class=\"note-marker\" data-note=\"70\">70</sup>brood te doen eten, als het nog dag was; maar David zwoer, en zei: <sup class=\"note-marker\" data-note=\"71\">71</sup><span class=\"direct-speech\"><i>God doe mij zo, en doe er zo toe, als ik voor het <sup class=\"note-marker\" data-note=\"72\">72</sup>ondergaan van de zon brood of iets smaak!</i></span>",
+                    "text": "Daarna kwam al het volk, om David brood te doen eten, terwijl het nog dag was; maar David zwoer, en zei: God doe mij zo, en doe er zo toe, als ik voor het ondergaan van de zon brood of iets smaak!",
+                    "html": "Daarna kwam al het volk, om David <sup class=\"note-marker\" data-note=\"70\">70</sup>brood te doen eten, terwijl het nog dag was; maar David zwoer, en zei: <sup class=\"note-marker\" data-note=\"71\">71</sup><span class=\"direct-speech\"><i>God doe mij zo, en doe er zo toe, als ik voor het <sup class=\"note-marker\" data-note=\"72\">72</sup>ondergaan van de zon brood of iets smaak!</i></span>",
                     "sv1888": "Daarna kwam al het volk, om David brood te doen eten, als het nog dag was; maar David zwoer, zeggende: God doe mij zo, en doe er zo toe, indien ik voor het ondergaan der zon brood of iets smake!",
                     "notes": [
                         {
@@ -2124,8 +2124,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Als al het volk dit vernam, zo was het goed in hun ogen, alles, zoals de koning gedaan had, was goed in de ogen van het hele volk.",
-                    "html": "Als al het volk dit vernam, zo <span class=\"ov-added\">was</span> het <sup class=\"note-marker\" data-note=\"73\">73</sup>goed in hun ogen, alles, zoals de koning gedaan had, <span class=\"ov-added\">was</span> goed in de ogen van het hele volk.",
+                    "text": "Toen al het volk dit vernam, zo was het goed in hun ogen, alles, zoals de koning gedaan had, was goed in de ogen van het hele volk.",
+                    "html": "Toen al het volk dit vernam, zo <span class=\"ov-added\">was</span> het <sup class=\"note-marker\" data-note=\"73\">73</sup>goed in hun ogen, alles, zoals de koning gedaan had, <span class=\"ov-added\">was</span> goed in de ogen van het hele volk.",
                     "sv1888": "Als al het volk dit vernam, zo was het goed in hun ogen, alles, zoals de koning gedaan had, was goed in de ogen van het ganse volk.",
                     "notes": [
                         {
@@ -2214,8 +2214,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Als nu Sauls zoon hoorde, dat Abner te Hebron gestorven was, werden zijn handen slap, en geheel Israël werd verschrikt.",
-                    "html": "Als nu Sauls <sup class=\"note-marker\" data-note=\"1\">1</sup>zoon hoorde, dat Abner te Hebron gestorven was, werden zijn handen <sup class=\"note-marker\" data-note=\"2\">2</sup>slap, en geheel Israël werd <sup class=\"note-marker\" data-note=\"3\">3</sup>verschrikt.",
+                    "text": "Toen nu Sauls zoon hoorde, dat Abner te Hebron gestorven was, werden zijn handen slap, en geheel Israël werd verschrikt.",
+                    "html": "Toen nu Sauls <sup class=\"note-marker\" data-note=\"1\">1</sup>zoon hoorde, dat Abner te Hebron gestorven was, werden zijn handen <sup class=\"note-marker\" data-note=\"2\">2</sup>slap, en geheel Israël werd <sup class=\"note-marker\" data-note=\"3\">3</sup>verschrikt.",
                     "sv1888": "Als nu Sauls zoon hoorde, dat Abner te Hebron gestorven was, werden zijn handen slap, en gans Israël werd verschrikt.",
                     "notes": [
                         {
@@ -2289,8 +2289,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En Jonathan, Sauls zoon, had een zoon, die verlamd was aan beide voeten; vijf jaren was hij oud als het gerucht van Saul en Jonathan uit Jizreël kwam; en zijn voedster hem opnam, en vluchtte; en het gebeurde, als zij haastte, om te vluchten, dat hij viel en kreupel werd; en zijn naam was Mefiboseth.",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>En <sup class=\"note-marker\" data-note=\"9\">9</sup>Jonathan, Sauls zoon, had een zoon, die <sup class=\"note-marker\" data-note=\"10\">10</sup>verlamd was aan beide voeten; <sup class=\"note-marker\" data-note=\"11\">11</sup>vijf jaren was hij oud als het <sup class=\"note-marker\" data-note=\"12\">12</sup>gerucht van Saul en Jonathan uit Jizreël kwam; en zijn voedster hem opnam, en vluchtte; en het gebeurde, als zij haastte, om te vluchten, dat hij viel en kreupel werd; en zijn naam was <sup class=\"note-marker\" data-note=\"13\">13</sup>Mefiboseth.",
+                    "text": "En Jonathan, Sauls zoon, had een zoon, die verlamd was aan beide voeten; vijf jaren was hij oud toen het gerucht van Saul en Jonathan uit Jizreël kwam; en zijn voedster hem opnam, en vluchtte; en het gebeurde, terwijl zij haastte, om te vluchten, dat hij viel en kreupel werd; en zijn naam was Mefiboseth.",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>En <sup class=\"note-marker\" data-note=\"9\">9</sup>Jonathan, Sauls zoon, had een zoon, die <sup class=\"note-marker\" data-note=\"10\">10</sup>verlamd was aan beide voeten; <sup class=\"note-marker\" data-note=\"11\">11</sup>vijf jaren was hij oud toen het <sup class=\"note-marker\" data-note=\"12\">12</sup>gerucht van Saul en Jonathan uit Jizreël kwam; en zijn voedster hem opnam, en vluchtte; en het gebeurde, terwijl zij haastte, om te vluchten, dat hij viel en kreupel werd; en zijn naam was <sup class=\"note-marker\" data-note=\"13\">13</sup>Mefiboseth.",
                     "sv1888": "En Jonathan, Sauls zoon, had een zoon, die geslagen was aan beide voeten; vijf jaren was hij oud als het gerucht van Saul en Jonathan uit Jizreël kwam; en zijn voedster hem opnam, en vluchtte; en het geschiedde, als zij haastte, om te vluchten, dat hij viel en kreupel werd; en zijn naam was Mefiboseth.",
                     "notes": [
                         {
@@ -2342,8 +2342,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En de zonen van Rimmon: de Beërothiet, Rechab en Baëna, gingen heen, en kwamen in het huis van Isboseth, als de dag heet geworden was; en hij lag op de slaapstede, in de middag.",
-                    "html": "En de zonen van Rimmon: de Beërothiet, Rechab en Baëna, <sup class=\"note-marker\" data-note=\"14\">14</sup>gingen heen, en kwamen in het huis van Isboseth, <sup class=\"note-marker\" data-note=\"15\">15</sup>als de dag heet geworden was; en hij <sup class=\"note-marker\" data-note=\"16\">16</sup>lag op de slaapstede, in de middag.",
+                    "text": "En de zonen van Rimmon: de Beërothiet, Rechab en Baëna, gingen heen, en kwamen in het huis van Isboseth, toen de dag heet geworden was; en hij lag op de slaapstede, in de middag.",
+                    "html": "En de zonen van Rimmon: de Beërothiet, Rechab en Baëna, <sup class=\"note-marker\" data-note=\"14\">14</sup>gingen heen, en kwamen in het huis van Isboseth, <sup class=\"note-marker\" data-note=\"15\">15</sup>toen de dag heet geworden was; en hij <sup class=\"note-marker\" data-note=\"16\">16</sup>lag op de slaapstede, in de middag.",
                     "sv1888": "En de zonen van Rimmon: den Beërothiet, Rechab en Baëna, gingen heen, en kwamen ten huize van Isboseth, als de dag heet geworden was; en hij lag op de slaapstede, in den middag.",
                     "notes": [
                         {
@@ -2355,7 +2355,7 @@
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "als de dag heet geworden was: Of, rond de hitte van de dag.",
+                            "text": "toen de dag heet geworden was: Of, rond de hitte van de dag.",
                             "sv1888": "als de dag heet geworden was: Of, omtrent de hitte des daags."
                         },
                         {
@@ -2390,8 +2390,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Want zij kwamen in huis, als hij op zijn bed lag, in zijn slaapkamer, en sloegen hem, en doodden hem, en hakten zijn hoofd af; en zij namen zijn hoofd, en gingen heen, de weg op het vlakke veld, de gehele nacht.",
-                    "html": "Want zij kwamen in huis, als hij op zijn bed lag, in zijn slaapkamer, en sloegen hem, en doodden hem, en <sup class=\"note-marker\" data-note=\"19\">19</sup>hakten zijn hoofd af; en zij namen zijn hoofd, en gingen heen, de weg op het <sup class=\"note-marker\" data-note=\"20\">20</sup>vlakke veld, de gehele nacht.",
+                    "text": "Want zij kwamen in huis, terwijl hij op zijn bed lag, in zijn slaapkamer, en sloegen hem, en doodden hem, en hakten zijn hoofd af; en zij namen zijn hoofd, en gingen heen, de weg op het vlakke veld, de gehele nacht.",
+                    "html": "Want zij kwamen in huis, terwijl hij op zijn bed lag, in zijn slaapkamer, en sloegen hem, en doodden hem, en <sup class=\"note-marker\" data-note=\"19\">19</sup>hakten zijn hoofd af; en zij namen zijn hoofd, en gingen heen, de weg op het <sup class=\"note-marker\" data-note=\"20\">20</sup>vlakke veld, de gehele nacht.",
                     "sv1888": "Want zij kwamen in huis, als hij op zijn bed lag, in zijn slaapkamer, en sloegen hem, en doodden hem, en hieuwen zijn hoofd af; en zij namen zijn hoofd, en gingen henen, den weg op het vlakke veld, den gansen nacht.",
                     "notes": [
                         {
@@ -2685,8 +2685,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Dertig jaar was David oud, als hij koning werd; veertig jaren heeft hij geregeerd.",
-                    "html": "Dertig jaar was David <sup class=\"note-marker\" data-note=\"12\">12</sup>oud, als hij koning werd; <sup class=\"note-marker\" data-note=\"13\">13</sup>veertig jaren heeft hij geregeerd.",
+                    "text": "Dertig jaar was David oud, toen hij koning werd; veertig jaren heeft hij geregeerd.",
+                    "html": "Dertig jaar was David <sup class=\"note-marker\" data-note=\"12\">12</sup>oud, toen hij koning werd; <sup class=\"note-marker\" data-note=\"13\">13</sup>veertig jaren heeft hij geregeerd.",
                     "sv1888": "Dertig jaar was David oud, als hij koning werd; veertig jaren heeft hij geregeerd.",
                     "notes": [
                         {
@@ -3080,8 +3080,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Als nu de Filistijnen hoorden, dat zij David tot koning over Israël gezalfd hadden, zo trokken alle Filistijnen op om David te zoeken; en toen David dat hoorde, daalde hij af, naar de burg.",
-                    "html": "<sup class=\"note-marker\" data-note=\"42\">42</sup><sup class=\"note-marker\" data-note=\"h\">h</sup>Als nu de Filistijnen hoorden, dat <sup class=\"note-marker\" data-note=\"43\">43</sup>zij David tot koning over Israël gezalfd hadden, zo trokken alle Filistijnen op om David te <sup class=\"note-marker\" data-note=\"44\">44</sup>zoeken; en toen David dat hoorde, <sup class=\"note-marker\" data-note=\"45\">45</sup>daalde hij af, naar de <sup class=\"note-marker\" data-note=\"46\">46</sup>burg.",
+                    "text": "Toen nu de Filistijnen hoorden, dat zij David tot koning over Israël gezalfd hadden, zo trokken alle Filistijnen op om David te zoeken; en toen David dat hoorde, daalde hij af, naar de burg.",
+                    "html": "<sup class=\"note-marker\" data-note=\"42\">42</sup><sup class=\"note-marker\" data-note=\"h\">h</sup>Toen nu de Filistijnen hoorden, dat <sup class=\"note-marker\" data-note=\"43\">43</sup>zij David tot koning over Israël gezalfd hadden, zo trokken alle Filistijnen op om David te <sup class=\"note-marker\" data-note=\"44\">44</sup>zoeken; en toen David dat hoorde, <sup class=\"note-marker\" data-note=\"45\">45</sup>daalde hij af, naar de <sup class=\"note-marker\" data-note=\"46\">46</sup>burg.",
                     "sv1888": "Als nu de Filistijnen hoorden, dat zij David ten koning over Israël gezalfd hadden, zo togen alle Filistijnen op om David te zoeken; en David, dat horende, toog af, naar den burg.",
                     "notes": [
                         {
@@ -3093,7 +3093,7 @@
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "Als nu de Filistijnen hoorden: Vergelijk hiermee de herhaling van deze geschiedenis, gedaan 1 Kron. 14:8 , enz.",
+                            "text": "Toen nu de Filistijnen hoorden: Vergelijk hiermee de herhaling van deze geschiedenis, gedaan 1 Kron. 14:8 , enz.",
                             "sv1888": "Als nu de Filistijnen hoorden: Vergelijk hiermede de wederhaling van deze geschiedenis, gedaan 1 Kron. 14:8 , enz. 1 Kronieken 14:8 : Toen de Filistijnen hoorden, dat David tot koning gezalfd was over het ganse Israël, zo togen al de Filistijnen op om David te zoeken. Toen David dat hoorde zo toog hij uit tegen hen."
                         },
                         {
@@ -3528,8 +3528,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Als zij nu kwamen tot aan Nachons dorsvloer, zo strekte Uza zijn hand uit aan de ark van God, en hield ze, want de runderen struikelden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Als zij nu kwamen tot aan <sup class=\"note-marker\" data-note=\"15\">15</sup>Nachons dorsvloer, zo strekte Uza <sup class=\"note-marker\" data-note=\"16\">16</sup>zijn hand uit aan de ark van God, en hield ze, want de <sup class=\"note-marker\" data-note=\"17\">17</sup>runderen <sup class=\"note-marker\" data-note=\"18\">18</sup>struikelden.",
+                    "text": "Toen zij nu kwamen tot aan Nachons dorsvloer, zo strekte Uza zijn hand uit aan de ark van God, en hield ze, want de runderen struikelden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Toen zij nu kwamen tot aan <sup class=\"note-marker\" data-note=\"15\">15</sup>Nachons dorsvloer, zo strekte Uza <sup class=\"note-marker\" data-note=\"16\">16</sup>zijn hand uit aan de ark van God, en hield ze, want de <sup class=\"note-marker\" data-note=\"17\">17</sup>runderen <sup class=\"note-marker\" data-note=\"18\">18</sup>struikelden.",
                     "sv1888": "Als zij nu kwamen tot aan Nachons dorsvloer, zo strekte Uza zijn hand uit aan de ark Gods, en hield ze, want de runderen struikelden.",
                     "notes": [
                         {
@@ -3697,8 +3697,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "En het gebeurde, als zij, die de ark van JAHWEH droegen, zes treden voortgetreden waren, dat hij ossen en gemest vee offerde.",
-                    "html": "En het gebeurde, als zij, die de ark van JAHWEH <sup class=\"note-marker\" data-note=\"28\">28</sup>droegen, <sup class=\"note-marker\" data-note=\"29\">29</sup>zes treden voortgetreden waren, dat <sup class=\"note-marker\" data-note=\"30\">30</sup>hij ossen en gemest vee offerde.",
+                    "text": "En het gebeurde, toen zij, die de ark van JAHWEH droegen, zes treden voortgetreden waren, dat hij ossen en gemest vee offerde.",
+                    "html": "En het gebeurde, toen zij, die de ark van JAHWEH <sup class=\"note-marker\" data-note=\"28\">28</sup>droegen, <sup class=\"note-marker\" data-note=\"29\">29</sup>zes treden voortgetreden waren, dat <sup class=\"note-marker\" data-note=\"30\">30</sup>hij ossen en gemest vee offerde.",
                     "sv1888": "En het geschiedde, als zij, die de ark des HEEREN droegen, zes treden voortgetreden waren, dat hij ossen en gemest vee offerde.",
                     "notes": [
                         {
@@ -3772,8 +3772,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En het gebeurde, als de ark van JAHWEH in de stad van David kwam, dat Michal, Sauls dochter, door het venster uitzag. Als zij nu de koning David zag springen en huppelen voor het aangezicht van JAHWEH, verachtte zij hem in haar hart.",
-                    "html": "En het gebeurde, als de ark van JAHWEH in de stad van David kwam, dat <sup class=\"note-marker\" data-note=\"36\">36</sup>Michal, Sauls dochter, door het venster uitzag. Als zij nu de koning David zag <sup class=\"note-marker\" data-note=\"37\">37</sup>springen en huppelen voor het aangezicht <sup class=\"note-marker\" data-note=\"38\">38</sup>van JAHWEH, <sup class=\"note-marker\" data-note=\"39\">39</sup>verachtte zij hem in haar hart.",
+                    "text": "En het gebeurde, toen de ark van JAHWEH in de stad van David kwam, dat Michal, Sauls dochter, door het venster uitzag. Toen zij nu de koning David zag springen en huppelen voor het aangezicht van JAHWEH, verachtte zij hem in haar hart.",
+                    "html": "En het gebeurde, toen de ark van JAHWEH in de stad van David kwam, dat <sup class=\"note-marker\" data-note=\"36\">36</sup>Michal, Sauls dochter, door het venster uitzag. Toen zij nu de koning David zag <sup class=\"note-marker\" data-note=\"37\">37</sup>springen en huppelen voor het aangezicht <sup class=\"note-marker\" data-note=\"38\">38</sup>van JAHWEH, <sup class=\"note-marker\" data-note=\"39\">39</sup>verachtte zij hem in haar hart.",
                     "sv1888": "En het geschiedde, als de ark des HEEREN in de stad Davids kwam, dat Michal, Sauls dochter, door het venster uitzag. Als zij nu den koning David zag, springende en huppelende voor het aangezicht des HEEREN, verachtte zij hem in haar hart.",
                     "notes": [
                         {
@@ -3841,8 +3841,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Als David geëindigd had het brandoffer en de dankoffers te offeren, zo zegende hij het volk in de Naam van JAHWEH van de legermachten.",
-                    "html": "Als David geëindigd had het brandoffer en de dankoffers te offeren, <sup class=\"note-marker\" data-note=\"g\">g</sup>zo <sup class=\"note-marker\" data-note=\"41\">41</sup>zegende hij het volk in de <sup class=\"note-marker\" data-note=\"42\">42</sup>Naam van JAHWEH van de legermachten.",
+                    "text": "Toen David geëindigd had het brandoffer en de dankoffers te offeren, zo zegende hij het volk in de Naam van JAHWEH van de legermachten.",
+                    "html": "Toen David geëindigd had het brandoffer en de dankoffers te offeren, <sup class=\"note-marker\" data-note=\"g\">g</sup>zo <sup class=\"note-marker\" data-note=\"41\">41</sup>zegende hij het volk in de <sup class=\"note-marker\" data-note=\"42\">42</sup>Naam van JAHWEH van de legermachten.",
                     "sv1888": "Als David geëindigd had het brandoffer en de dankofferen te offeren, zo zegende hij het volk in den Naam des HEEREN der heirscharen.",
                     "notes": [
                         {
@@ -3891,8 +3891,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Als nu David terugkwam, om zijn huis te zegenen, ging Michal, Sauls dochter, uit, David tegemoet, en zei: Hoe is vandaag de koning van Israël verheerlijkt, die zich vandaag voor de ogen van de dienaressen van zijn dienaren heeft ontbloot, zoals een van de ijdele mensen zich onbeschaamdelijk ontbloot?",
-                    "html": "Als nu David terugkwam, om zijn huis te <sup class=\"note-marker\" data-note=\"44\">44</sup>zegenen, ging Michal, Sauls dochter, uit, David tegemoet, en zei: <sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"direct-speech\"><i>Hoe is vandaag de koning van Israël verheerlijkt, die zich vandaag voor de ogen van de dienaressen van zijn dienaren heeft ontbloot, zoals een van de <sup class=\"note-marker\" data-note=\"46\">46</sup>ijdele mensen zich onbeschaamdelijk ontbloot?</i></span>",
+                    "text": "Toen nu David terugkwam, om zijn huis te zegenen, ging Michal, Sauls dochter, uit, David tegemoet, en zei: Hoe is vandaag de koning van Israël verheerlijkt, die zich vandaag voor de ogen van de dienaressen van zijn dienaren heeft ontbloot, zoals een van de ijdele mensen zich onbeschaamdelijk ontbloot?",
+                    "html": "Toen nu David terugkwam, om zijn huis te <sup class=\"note-marker\" data-note=\"44\">44</sup>zegenen, ging Michal, Sauls dochter, uit, David tegemoet, en zei: <sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"direct-speech\"><i>Hoe is vandaag de koning van Israël verheerlijkt, die zich vandaag voor de ogen van de dienaressen van zijn dienaren heeft ontbloot, zoals een van de <sup class=\"note-marker\" data-note=\"46\">46</sup>ijdele mensen zich onbeschaamdelijk ontbloot?</i></span>",
                     "sv1888": "Als nu David wederkwam, om zijn huis te zegenen, ging Michal, Sauls dochter, uit, David tegemoet, en zeide: Hoe is heden de koning van Israël verheerlijkt, die zich heden voor de ogen van de dienstmaagden zijner dienstknechten heeft ontbloot, gelijk een van de ijdele lieden zich onbeschaamdelijk ontbloot?",
                     "notes": [
                         {
@@ -3997,8 +3997,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "En het gebeurde, als de koning in zijn huis zat, en JAHWEH hem rust gegeven had van al zijn vijanden rondom,",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>En het gebeurde, als de koning in zijn huis <sup class=\"note-marker\" data-note=\"2\">2</sup>zat, en JAHWEH hem rust gegeven had van al zijn <sup class=\"note-marker\" data-note=\"3\">3</sup>vijanden rondom,",
+                    "text": "En het gebeurde, toen de koning in zijn huis zat, en JAHWEH hem rust gegeven had van al zijn vijanden rondom,",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>En het gebeurde, toen de koning in zijn huis <sup class=\"note-marker\" data-note=\"2\">2</sup>zat, en JAHWEH hem rust gegeven had van al zijn <sup class=\"note-marker\" data-note=\"3\">3</sup>vijanden rondom,",
                     "sv1888": "En het geschiedde, als de koning in zijn huis zat, en de HEERE hem rust gegeven had van al zijn vijanden rondom,",
                     "notes": [
                         {
@@ -5087,8 +5087,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Als nu Thoi, de koning van Hamath, hoorde, dat David het hele leger van Hadad-Ezer geslagen had;",
-                    "html": "Als nu <sup class=\"note-marker\" data-note=\"18\">18</sup>Thoi, de koning van <sup class=\"note-marker\" data-note=\"19\">19</sup>Hamath, hoorde, dat David het hele leger van Hadad-Ezer geslagen had;",
+                    "text": "Toen nu Thoi, de koning van Hamath, hoorde, dat David het hele leger van Hadad-Ezer geslagen had;",
+                    "html": "Toen nu <sup class=\"note-marker\" data-note=\"18\">18</sup>Thoi, de koning van <sup class=\"note-marker\" data-note=\"19\">19</sup>Hamath, hoorde, dat David het hele leger van Hadad-Ezer geslagen had;",
                     "sv1888": "Als nu Thoi, de koning van Hamath, hoorde, dat David het ganse heir van Hadad-ezer geslagen had;",
                     "notes": [
                         {
@@ -5163,8 +5163,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Ook maakte zich David een naam, als hij terugkwam, nadat hij de Syriërs geslagen had, in het Zoutdal, achttienduizend.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>Ook maakte zich David een naam, als hij terugkwam, nadat hij de Syriërs geslagen had, <sup class=\"note-marker\" data-note=\"25\">25</sup>in het Zoutdal, <sup class=\"note-marker\" data-note=\"26\">26</sup>achttienduizend.",
+                    "text": "Ook maakte zich David een naam, toen hij terugkwam, nadat hij de Syriërs geslagen had, in het Zoutdal, achttienduizend.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>Ook maakte zich David een naam, toen hij terugkwam, nadat hij de Syriërs geslagen had, <sup class=\"note-marker\" data-note=\"25\">25</sup>in het Zoutdal, <sup class=\"note-marker\" data-note=\"26\">26</sup>achttienduizend.",
                     "sv1888": "Ook maakte zich David een naam, als hij wederkwam, nadat hij de Syriërs geslagen had, in het Zoutdal, achttien duizend.",
                     "notes": [
                         {
@@ -5469,8 +5469,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Als nu Mefiboseth, de zoon van Jonathan, de zoon van Saul, tot David inkwam, zo viel hij op zijn aangezicht, en boog zich neer. En David zei: Mefiboseth! En hij zei: Zie, hier is uw knecht.",
-                    "html": "Als nu Mefiboseth, de zoon van Jonathan, de zoon van Saul, tot David inkwam, zo viel hij op zijn aangezicht, en boog zich neer. En David zei: <span class=\"direct-speech\"><i>Mefiboseth!</i></span> En hij zei: <span class=\"direct-speech\"><i>Zie, hier is uw knecht.</i></span>",
+                    "text": "Toen nu Mefiboseth, de zoon van Jonathan, de zoon van Saul, tot David inkwam, zo viel hij op zijn aangezicht, en boog zich neer. En David zei: Mefiboseth! En hij zei: Zie, hier is uw knecht.",
+                    "html": "Toen nu Mefiboseth, de zoon van Jonathan, de zoon van Saul, tot David inkwam, zo viel hij op zijn aangezicht, en boog zich neer. En David zei: <span class=\"direct-speech\"><i>Mefiboseth!</i></span> En hij zei: <span class=\"direct-speech\"><i>Zie, hier is uw knecht.</i></span>",
                     "sv1888": "Als nu Mefiboseth, de zoon van Jonathan, den zoon van Saul, tot David inkwam, zo viel hij op zijn aangezicht, en boog zich neder. En David zeide: Mefiboseth! En hij zeide: Zie, hier is uw knecht.",
                     "notes": [],
                     "references": []
@@ -5739,8 +5739,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Als zij dit David lieten weten, zo zond hij hun tegemoet; want deze mannen waren zeer beschaamd. En de koning zei: Blijf te Jericho, totdat uw baard weer gegroeid zal zijn, kom dan weer.",
-                    "html": "Als zij dit David lieten weten, zo zond hij hun tegemoet; want deze mannen waren zeer beschaamd. En de koning zei: <span class=\"direct-speech\"><i>Blijf te <sup class=\"note-marker\" data-note=\"13\">13</sup>Jericho, totdat uw baard weer <sup class=\"note-marker\" data-note=\"14\">14</sup>gegroeid zal zijn, kom dan weer.</i></span>",
+                    "text": "Toen zij dit David lieten weten, zo zond hij hun tegemoet; want deze mannen waren zeer beschaamd. En de koning zei: Blijf te Jericho, totdat uw baard weer gegroeid zal zijn, kom dan weer.",
+                    "html": "Toen zij dit David lieten weten, zo zond hij hun tegemoet; want deze mannen waren zeer beschaamd. En de koning zei: <span class=\"direct-speech\"><i>Blijf te <sup class=\"note-marker\" data-note=\"13\">13</sup>Jericho, totdat uw baard weer <sup class=\"note-marker\" data-note=\"14\">14</sup>gegroeid zal zijn, kom dan weer.</i></span>",
                     "sv1888": "Als zij dit David lieten weten, zo zond hij hun tegemoet; want deze mannen waren zeer beschaamd. En de koning zeide: Blijft te Jericho, totdat uw baard weder gewassen zal zijn, komt dan weder.",
                     "notes": [
                         {
@@ -5793,8 +5793,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Als David dit hoorde, zond hij Joab heen, en het hele leger met de helden.",
-                    "html": "Als David dit hoorde, zond hij Joab heen, en het hele leger met de <sup class=\"note-marker\" data-note=\"19\">19</sup>helden.",
+                    "text": "Toen David dit hoorde, zond hij Joab heen, en het hele leger met de helden.",
+                    "html": "Toen David dit hoorde, zond hij Joab heen, en het hele leger met de <sup class=\"note-marker\" data-note=\"19\">19</sup>helden.",
                     "sv1888": "Als David dit hoorde, zond hij Joab heen, en het ganse heir met de helden.",
                     "notes": [
                         {
@@ -5823,8 +5823,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Als nu Joab zag, dat de spits van de slagorde tegen hem was, van voren en van achteren, zo verkoos hij uit alle uitgelezenen van Israël, en stelde hen in orde tegen de Syriërs aan;",
-                    "html": "Als nu Joab zag, dat de <sup class=\"note-marker\" data-note=\"21\">21</sup>spits van de slagorde tegen hem was, van voren en van achteren, zo verkoos hij uit alle uitgelezenen van Israël, en stelde hen in orde <sup class=\"note-marker\" data-note=\"22\">22</sup>tegen de Syriërs aan;",
+                    "text": "Toen nu Joab zag, dat de spits van de slagorde tegen hem was, van voren en van achteren, zo verkoos hij uit alle uitgelezenen van Israël, en stelde hen in orde tegen de Syriërs aan;",
+                    "html": "Toen nu Joab zag, dat de <sup class=\"note-marker\" data-note=\"21\">21</sup>spits van de slagorde tegen hem was, van voren en van achteren, zo verkoos hij uit alle uitgelezenen van Israël, en stelde hen in orde <sup class=\"note-marker\" data-note=\"22\">22</sup>tegen de Syriërs aan;",
                     "sv1888": "Als nu Joab zag, dat de spits der slagorde tegen hem was, van voren en van achteren, zo verkoos hij uit alle uitgelezenen van Israël, en stelde hen in orde tegen de Syriërs aan;",
                     "notes": [
                         {
@@ -5902,8 +5902,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Als de kinderen van Ammon zagen, dat de Syriërs vluchtten, vluchtten zij ook voor het aangezicht van Abisai, en kwamen in de stad. En Joab keerde terug van de kinderen van Ammon, en kwam te Jeruzalem.",
-                    "html": "Als de kinderen van Ammon zagen, dat de Syriërs vluchtten, vluchtten zij ook voor het aangezicht van Abisai, en kwamen in de stad. En Joab keerde terug van de kinderen van Ammon, en kwam te Jeruzalem.",
+                    "text": "Toen de kinderen van Ammon zagen, dat de Syriërs vluchtten, vluchtten zij ook voor het aangezicht van Abisai, en kwamen in de stad. En Joab keerde terug van de kinderen van Ammon, en kwam te Jeruzalem.",
+                    "html": "Toen de kinderen van Ammon zagen, dat de Syriërs vluchtten, vluchtten zij ook voor het aangezicht van Abisai, en kwamen in de stad. En Joab keerde terug van de kinderen van Ammon, en kwam te Jeruzalem.",
                     "sv1888": "Als de kinderen Ammons zagen, dat de Syriërs vloden, vloden zij ook voor het aangezicht van Abisai, en kwamen in de stad. En Joab keerde weder van de kinderen Ammons, en kwam te Jeruzalem.",
                     "notes": [],
                     "references": []
@@ -5945,8 +5945,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Als dat David werd aangezegd, verzamelde hij geheel Israël, en trok over de Jordaan, en kwam te Helam, en de Syriërs stelden de slagorde tegen David aan, en streden met hem.",
-                    "html": "Als dat David werd aangezegd, verzamelde hij geheel Israël, en trok over de Jordaan, en kwam te Helam, en de Syriërs stelden de slagorde <sup class=\"note-marker\" data-note=\"30\">30</sup>tegen David aan, en streden met hem.",
+                    "text": "Toen dat David werd aangezegd, verzamelde hij geheel Israël, en trok over de Jordaan, en kwam te Helam, en de Syriërs stelden de slagorde tegen David aan, en streden met hem.",
+                    "html": "Toen dat David werd aangezegd, verzamelde hij geheel Israël, en trok over de Jordaan, en kwam te Helam, en de Syriërs stelden de slagorde <sup class=\"note-marker\" data-note=\"30\">30</sup>tegen David aan, en streden met hem.",
                     "sv1888": "Als dat David werd aangezegd, verzamelde hij gans Israël, en toog over de Jordaan, en kwam te Helam, en de Syriërs stelden de slagorde tegen David aan, en streden met hem.",
                     "notes": [
                         {
@@ -6030,8 +6030,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "En het gebeurde bij het aanbreken van het nieuwe jaar, ter tijde als de koningen uittrekken, dat David Joab, en zijn knechten met hem, en geheel Israël heenzond, dat zij de kinderen van Ammon zouden vernietigen, en Rabba belegeren zouden. Maar David bleef te Jeruzalem.",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>En het gebeurde <sup class=\"note-marker\" data-note=\"1\">1</sup>bij het aanbreken van het nieuwe jaar, ter tijde als de koningen uittrekken, dat David Joab, en zijn <sup class=\"note-marker\" data-note=\"2\">2</sup>knechten met hem, en geheel Israël heenzond, dat zij de kinderen van Ammon zouden vernietigen, en <sup class=\"note-marker\" data-note=\"3\">3</sup>Rabba belegeren zouden. Maar David bleef te Jeruzalem.",
+                    "text": "En het gebeurde bij het aanbreken van het nieuwe jaar, ter tijde dat de koningen uittrekken, dat David Joab, en zijn knechten met hem, en geheel Israël heenzond, dat zij de kinderen van Ammon zouden vernietigen, en Rabba belegeren zouden. Maar David bleef te Jeruzalem.",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>En het gebeurde <sup class=\"note-marker\" data-note=\"1\">1</sup>bij het aanbreken van het nieuwe jaar, ter tijde dat de koningen uittrekken, dat David Joab, en zijn <sup class=\"note-marker\" data-note=\"2\">2</sup>knechten met hem, en geheel Israël heenzond, dat zij de kinderen van Ammon zouden vernietigen, en <sup class=\"note-marker\" data-note=\"3\">3</sup>Rabba belegeren zouden. Maar David bleef te Jeruzalem.",
                     "sv1888": "En het geschiedde met de wederkomst van het jaar, ter tijde als de koningen uittrekken, dat David Joab, en zijn knechten met hem, en gans Israël henenzond, dat zij de kinderen Ammons verderven, en Rabba belegeren zouden. Doch David bleef te Jeruzalem.",
                     "notes": [
                         {
@@ -6131,8 +6131,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Toen zond David boden heen, en liet haar halen. En als zij tot hem ingekomen was, lag hij bij haar, (zij nu had zich van haar onreinheid gezuiverd), daarna keerde zij terug naar haar huis.",
-                    "html": "Toen <sup class=\"note-marker\" data-note=\"11\">11</sup>zond David boden heen, en <sup class=\"note-marker\" data-note=\"12\">12</sup>liet haar halen. En als zij tot hem ingekomen was, lag hij bij haar, (zij nu had zich <sup class=\"note-marker\" data-note=\"b\">b</sup>van haar <sup class=\"note-marker\" data-note=\"13\">13</sup>onreinheid gezuiverd), daarna keerde zij terug naar haar huis.",
+                    "text": "Toen zond David boden heen, en liet haar halen. En toen zij tot hem ingekomen was, lag hij bij haar, (zij nu had zich van haar onreinheid gezuiverd), daarna keerde zij terug naar haar huis.",
+                    "html": "Toen <sup class=\"note-marker\" data-note=\"11\">11</sup>zond David boden heen, en <sup class=\"note-marker\" data-note=\"12\">12</sup>liet haar halen. En toen zij tot hem ingekomen was, lag hij bij haar, (zij nu had zich <sup class=\"note-marker\" data-note=\"b\">b</sup>van haar <sup class=\"note-marker\" data-note=\"13\">13</sup>onreinheid gezuiverd), daarna keerde zij terug naar haar huis.",
                     "sv1888": "Toen zond David boden henen, en liet haar halen. En als zij tot hem ingekomen was, lag hij bij haar, (zij nu had zich van haar onreinigheid gezuiverd), daarna keerde zij weder naar haar huis.",
                     "notes": [
                         {
@@ -6208,8 +6208,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Als nu Uria tot hem kwam, zo vroeg David naar de welstand van Joab, en naar de welstand van het volk, en naar de welstand van de oorlog.",
-                    "html": "Als nu Uria tot hem kwam, zo vroeg David naar de <sup class=\"note-marker\" data-note=\"16\">16</sup>welstand van Joab, en naar de welstand van het volk, en naar de welstand van de oorlog.",
+                    "text": "Toen nu Uria tot hem kwam, zo vroeg David naar de welstand van Joab, en naar de welstand van het volk, en naar de welstand van de oorlog.",
+                    "html": "Toen nu Uria tot hem kwam, zo vroeg David naar de <sup class=\"note-marker\" data-note=\"16\">16</sup>welstand van Joab, en naar de welstand van het volk, en naar de welstand van de oorlog.",
                     "sv1888": "Als nu Uria tot hem kwam, zo vraagde David naar den welstand van Joab, en naar den welstand des volks, en naar den welstand des krijgs.",
                     "notes": [
                         {
@@ -6389,8 +6389,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Zo gebeurde het, als Joab op de stad gelet had, dat hij Uria stelde aan de plaats, waarvan hij wist, dat daar strijdbare mannen waren.",
-                    "html": "Zo gebeurde het, als Joab op de <sup class=\"note-marker\" data-note=\"33\">33</sup>stad <sup class=\"note-marker\" data-note=\"34\">34</sup>gelet had, dat hij Uria stelde aan de plaats, waarvan hij wist, dat daar strijdbare mannen waren.",
+                    "text": "Zo gebeurde het, toen Joab op de stad gelet had, dat hij Uria stelde aan de plaats, waarvan hij wist, dat daar strijdbare mannen waren.",
+                    "html": "Zo gebeurde het, toen Joab op de <sup class=\"note-marker\" data-note=\"33\">33</sup>stad <sup class=\"note-marker\" data-note=\"34\">34</sup>gelet had, dat hij Uria stelde aan de plaats, waarvan hij wist, dat daar strijdbare mannen waren.",
                     "sv1888": "Zo geschiedde het, als Joab op de stad gelet had, dat hij Uria stelde aan de plaats, waarvan hij wist, dat aldaar strijdbare mannen waren.",
                     "notes": [
                         {
@@ -6410,8 +6410,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Als nu de mannen van de stad uittrokken en met Joab streden, vielen er van het volk, van Davids knechten, en Uria, de Hethiet, stierf ook.",
-                    "html": "Als nu de mannen van de stad uittrokken en met Joab streden, <sup class=\"note-marker\" data-note=\"35\">35</sup>vielen er van het volk, van Davids knechten, en Uria, de Hethiet, stierf ook.",
+                    "text": "Toen nu de mannen van de stad uittrokken en met Joab streden, vielen er van het volk, van Davids knechten, en Uria, de Hethiet, stierf ook.",
+                    "html": "Toen nu de mannen van de stad uittrokken en met Joab streden, <sup class=\"note-marker\" data-note=\"35\">35</sup>vielen er van het volk, van Davids knechten, en Uria, de Hethiet, stierf ook.",
                     "sv1888": "Als nu de mannen der stad uittogen en met Joab streden, vielen er van het volk, van Davids knechten, en Uria, de Hethiet, stierf ook.",
                     "notes": [
                         {
@@ -6562,8 +6562,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Als nu de huisvrouw van Uria hoorde, dat haar man Uria dood was, zo droeg zij leed over haar heer.",
-                    "html": "Als nu de huisvrouw van Uria hoorde, dat haar man Uria dood was, zo droeg zij leed over haar <sup class=\"note-marker\" data-note=\"44\">44</sup>heer.",
+                    "text": "Toen nu de huisvrouw van Uria hoorde, dat haar man Uria dood was, zo droeg zij leed over haar heer.",
+                    "html": "Toen nu de huisvrouw van Uria hoorde, dat haar man Uria dood was, zo droeg zij leed over haar <sup class=\"note-marker\" data-note=\"44\">44</sup>heer.",
                     "sv1888": "Als nu de huisvrouw van Uria hoorde, dat haar man Uria dood was, zo droeg zij leed over haar heer.",
                     "notes": [
                         {
@@ -6577,8 +6577,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "En als de rouw was overgegaan, zond David heen, en nam haar in zijn huis; en zij werd hem tot vrouw, en baarde hem een zoon. Maar deze zaak, die David gedaan had, was kwaad in de ogen van JAHWEH.",
-                    "html": "En als de rouw was overgegaan, zond David heen, en <sup class=\"note-marker\" data-note=\"45\">45</sup>nam haar in zijn huis; en zij werd hem tot vrouw, en baarde hem een zoon. Maar deze zaak, die David gedaan had, <sup class=\"note-marker\" data-note=\"46\">46</sup>was kwaad in de ogen van JAHWEH.",
+                    "text": "En toen de rouw was overgegaan, zond David heen, en nam haar in zijn huis; en zij werd hem tot vrouw, en baarde hem een zoon. Maar deze zaak, die David gedaan had, was kwaad in de ogen van JAHWEH.",
+                    "html": "En toen de rouw was overgegaan, zond David heen, en <sup class=\"note-marker\" data-note=\"45\">45</sup>nam haar in zijn huis; en zij werd hem tot vrouw, en baarde hem een zoon. Maar deze zaak, die David gedaan had, <sup class=\"note-marker\" data-note=\"46\">46</sup>was kwaad in de ogen van JAHWEH.",
                     "sv1888": "En als de rouw was overgegaan, zond David heen, en nam haar in zijn huis; en zij werd hem ter vrouwe, en baarde hem een zoon. Doch deze zaak, die David gedaan had, was kwaad in de ogen des HEEREN.",
                     "notes": [
                         {
@@ -6618,8 +6618,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "En JAHWEH zond Nathan tot David. Als die tot hem inkwam, zei hij tot hem: Er waren twee mannen in één stad, de één rijk en de ander arm.",
-                    "html": "En JAHWEH zond <sup class=\"note-marker\" data-note=\"1\">1</sup>Nathan tot David. Als die tot hem inkwam, zei hij tot hem: <sup class=\"note-marker\" data-note=\"2\">2</sup><span class=\"direct-speech\"><i>Er waren twee mannen in één stad, de één rijk en de ander arm.</i></span>",
+                    "text": "En JAHWEH zond Nathan tot David. Toen die tot hem inkwam, zei hij tot hem: Er waren twee mannen in één stad, de één rijk en de ander arm.",
+                    "html": "En JAHWEH zond <sup class=\"note-marker\" data-note=\"1\">1</sup>Nathan tot David. Toen die tot hem inkwam, zei hij tot hem: <sup class=\"note-marker\" data-note=\"2\">2</sup><span class=\"direct-speech\"><i>Er waren twee mannen in één stad, de één rijk en de ander arm.</i></span>",
                     "sv1888": "En de HEERE zond Nathan tot David. Als die tot hem inkwam, zeide hij tot hem: Er waren twee mannen in een stad, de een rijk en de ander arm.",
                     "notes": [
                         {
@@ -7003,8 +7003,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En het gebeurde op de zevende dag, dat het kind stierf; en Davids knechten vreesden hem aan te zeggen, dat het kind dood was, want zij zeiden: Zie, als het kind nog levend was, spraken wij tot hem, maar hij hoorde naar onze stem niet, hoe zullen wij dan tot hem zeggen: Het kind is dood? Want het mocht kwaad doen.",
-                    "html": "En het gebeurde op de zevende dag, dat het kind stierf; en Davids knechten vreesden hem aan te zeggen, dat het kind dood was, want zij zeiden: <span class=\"direct-speech\"><i>Zie, als het kind nog levend was, spraken wij tot hem, maar hij hoorde naar onze stem niet, hoe zullen wij dan tot hem zeggen: Het kind is dood? Want het mocht <sup class=\"note-marker\" data-note=\"32\">32</sup>kwaad doen.</i></span>",
+                    "text": "En het gebeurde op de zevende dag, dat het kind stierf; en Davids knechten vreesden hem aan te zeggen, dat het kind dood was, want zij zeiden: Zie, terwijl het kind nog levend was, spraken wij tot hem, maar hij hoorde naar onze stem niet, hoe zullen wij dan tot hem zeggen: Het kind is dood? Want het mocht kwaad doen.",
+                    "html": "En het gebeurde op de zevende dag, dat het kind stierf; en Davids knechten vreesden hem aan te zeggen, dat het kind dood was, want zij zeiden: <span class=\"direct-speech\"><i>Zie, terwijl het kind nog levend was, spraken wij tot hem, maar hij hoorde naar onze stem niet, hoe zullen wij dan tot hem zeggen: Het kind is dood? Want het mocht <sup class=\"note-marker\" data-note=\"32\">32</sup>kwaad doen.</i></span>",
                     "sv1888": "En het geschiedde op den zevenden dag, dat het kind stierf; en Davids knechten vreesden hem aan te zeggen, dat het kind dood was, want zij zeiden: Ziet, als het kind nog levend was, spraken wij tot hem, maar hij hoorde naar onze stem niet, hoe zullen wij dan tot hem zeggen: Het kind is dood? Want het mocht kwaad doen.",
                     "notes": [
                         {
@@ -7068,8 +7068,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "En hij zei: Als het kind nog leefde, heb ik gevast en geweend; want ik zei: Wie weet, JAHWEH zou mij mogen genadig zijn, dat het kind levend zou blijven.",
-                    "html": "En hij zei: <span class=\"direct-speech\"><i>Als het kind nog leefde, heb ik gevast en geweend; want ik <sup class=\"note-marker\" data-note=\"37\">37</sup>zei: <span class=\"direct-speech\"><i>Wie weet, JAHWEH zou mij mogen genadig zijn, dat het kind levend zou blijven.</i></span></i></span>",
+                    "text": "En hij zei: Terwijl het kind nog leefde, heb ik gevast en geweend; want ik zei: Wie weet, JAHWEH zou mij mogen genadig zijn, dat het kind levend zou blijven.",
+                    "html": "En hij zei: <span class=\"direct-speech\"><i>Terwijl het kind nog leefde, heb ik gevast en geweend; want ik <sup class=\"note-marker\" data-note=\"37\">37</sup>zei: <span class=\"direct-speech\"><i>Wie weet, JAHWEH zou mij mogen genadig zijn, dat het kind levend zou blijven.</i></span></i></span>",
                     "sv1888": "En hij zeide: Als het kind nog leefde, heb ik gevast en geweend; want ik zeide: Wie weet, de HEERE zou mij mogen genadig zijn, dat het kind levend bleve.",
                     "notes": [
                         {
@@ -7556,8 +7556,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Als zij ze nu tot hem nabij bracht, dat hij ate, zo greep hij haar, en zei tot haar: Kom, lig bij mij, mijn zus!",
-                    "html": "Als zij ze nu tot hem nabij bracht, dat hij ate, zo greep hij haar, en zei tot haar: <span class=\"direct-speech\"><i>Kom, lig bij mij, mijn zus!</i></span>",
+                    "text": "Toen zij ze nu tot hem nabij bracht, dat hij ate, zo greep hij haar, en zei tot haar: Kom, lig bij mij, mijn zus!",
+                    "html": "Toen zij ze nu tot hem nabij bracht, dat hij ate, zo greep hij haar, en zei tot haar: <span class=\"direct-speech\"><i>Kom, lig bij mij, mijn zus!</i></span>",
                     "sv1888": "Als zij ze nu tot hem nabij bracht, dat hij ate, zo greep hij haar, en zeide tot haar: Kom, lig bij mij, mijn zuster!",
                     "notes": [],
                     "references": []
@@ -7739,8 +7739,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Als de koning David al deze dingen hoorde, zo werd hij zeer toornig.",
-                    "html": "Als de koning David al deze dingen hoorde, <sup class=\"note-marker\" data-note=\"32\">32</sup>zo werd hij zeer toornig.",
+                    "text": "Toen de koning David al deze dingen hoorde, zo werd hij zeer toornig.",
+                    "html": "Toen de koning David al deze dingen hoorde, <sup class=\"note-marker\" data-note=\"32\">32</sup>zo werd hij zeer toornig.",
                     "sv1888": "Als de koning David al deze dingen hoorde, zo ontstak hij zeer.",
                     "notes": [
                         {
@@ -7901,8 +7901,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "En het gebeurde, als zij op de weg waren, dat het gerucht tot David kwam, dat men zei: Absalom heeft al de zonen van de koning geslagen, en er is niet één van hen overgelaten.",
-                    "html": "En het gebeurde, als zij op de weg waren, dat het gerucht tot David kwam, dat men zei: Absalom heeft al de zonen van de koning geslagen, en er is niet één van hen overgelaten.",
+                    "text": "En het gebeurde, terwijl zij op de weg waren, dat het gerucht tot David kwam, dat men zei: Absalom heeft al de zonen van de koning geslagen, en er is niet één van hen overgelaten.",
+                    "html": "En het gebeurde, terwijl zij op de weg waren, dat het gerucht tot David kwam, dat men zei: Absalom heeft al de zonen van de koning geslagen, en er is niet één van hen overgelaten.",
                     "sv1888": "En het geschiedde, als zij op den weg waren, dat het gerucht tot David kwam, dat men zeide: Absalom heeft al de zonen des konings geslagen, en er is niet een van hen overgelaten.",
                     "notes": [],
                     "references": []
@@ -8046,8 +8046,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "En het gebeurde, als hij geëindigd had te spreken, zie, zo kwamen de zonen van de koning, en hieven hun stemmen op en huilden; en de koning ook en al zijn knechten huilden met een zeer groot geween.",
-                    "html": "En het gebeurde, als hij geëindigd had te spreken, zie, zo kwamen de zonen van de koning, en hieven hun stemmen op en huilden; en de koning ook en al zijn knechten huilden met een zeer groot geween.",
+                    "text": "En het gebeurde, toen hij geëindigd had te spreken, zie, zo kwamen de zonen van de koning, en hieven hun stemmen op en huilden; en de koning ook en al zijn knechten huilden met een zeer groot geween.",
+                    "html": "En het gebeurde, toen hij geëindigd had te spreken, zie, zo kwamen de zonen van de koning, en hieven hun stemmen op en huilden; en de koning ook en al zijn knechten huilden met een zeer groot geween.",
                     "sv1888": "En het geschiedde, als hij geëindigd had te spreken, ziet, zo kwamen de zonen des konings, en hieven hun stemmen op en weenden; en de koning ook en al zijn knechten weenden met een zeer groot geween.",
                     "notes": [],
                     "references": []
@@ -8138,8 +8138,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Als nu Joab, de zoon van Zeruja, merkte, dat het hart van de koning over Absalom was;",
-                    "html": "Als nu Joab, de zoon van Zeruja, merkte, dat het hart van de <sup class=\"note-marker\" data-note=\"1\">1</sup>koning over Absalom was;",
+                    "text": "Toen nu Joab, de zoon van Zeruja, merkte, dat het hart van de koning over Absalom was;",
+                    "html": "Toen nu Joab, de zoon van Zeruja, merkte, dat het hart van de <sup class=\"note-marker\" data-note=\"1\">1</sup>koning over Absalom was;",
                     "sv1888": "Als nu Joab, de zoon van Zeruja, merkte, dat des konings hart over Absalom was;",
                     "notes": [
                         {
@@ -8195,8 +8195,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En de Thekoietische vrouw zei tot de koning, als zij op haar aangezicht ter aarde was gevallen, en zich neergebogen had, zo zei zij: Behoud, o koning!",
-                    "html": "En de Thekoietische vrouw zei tot de koning, als zij op haar <sup class=\"note-marker\" data-note=\"6\">6</sup>aangezicht ter aarde was gevallen, en zich <sup class=\"note-marker\" data-note=\"7\">7</sup>neergebogen had, zo zei zij: <sup class=\"note-marker\" data-note=\"8\">8</sup><span class=\"direct-speech\"><i>Behoud, o koning!</i></span>",
+                    "text": "En de Thekoietische vrouw zei tot de koning, toen zij op haar aangezicht ter aarde was gevallen, en zich neergebogen had, zo zei zij: Behoud, o koning!",
+                    "html": "En de Thekoietische vrouw zei tot de koning, toen zij op haar <sup class=\"note-marker\" data-note=\"6\">6</sup>aangezicht ter aarde was gevallen, en zich <sup class=\"note-marker\" data-note=\"7\">7</sup>neergebogen had, zo zei zij: <sup class=\"note-marker\" data-note=\"8\">8</sup><span class=\"direct-speech\"><i>Behoud, o koning!</i></span>",
                     "sv1888": "En de Thekoietische vrouw zeide tot den koning, als zij op haar aangezicht ter aarde was gevallen, en zich nedergebogen had, zo zeide zij: Behoud, o koning!",
                     "notes": [
                         {
@@ -9002,8 +9002,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Want uw knecht heeft een gelofte beloofd, als ik te Gesur in Syrië woonde, en gezegd: Als JAHWEH mij zeker weer te Jeruzalem zal brengen, zo zal ik JAHWEH dienen.",
-                    "html": "<span class=\"direct-speech\"><i>Want <sup class=\"note-marker\" data-note=\"12\">12</sup>uw knecht heeft een gelofte beloofd, als ik te <sup class=\"note-marker\" data-note=\"13\">13</sup>Gesur in Syrië woonde, en gezegd: <span class=\"direct-speech\"><i>Als JAHWEH mij <sup class=\"note-marker\" data-note=\"14\">14</sup>zeker weer te Jeruzalem zal brengen, zo zal ik JAHWEH <sup class=\"note-marker\" data-note=\"15\">15</sup>dienen.</i></span></i></span>",
+                    "text": "Want uw knecht heeft een gelofte beloofd, toen ik te Gesur in Syrië woonde, en gezegd: Als JAHWEH mij zeker weer te Jeruzalem zal brengen, zo zal ik JAHWEH dienen.",
+                    "html": "<span class=\"direct-speech\"><i>Want <sup class=\"note-marker\" data-note=\"12\">12</sup>uw knecht heeft een gelofte beloofd, toen ik te <sup class=\"note-marker\" data-note=\"13\">13</sup>Gesur in Syrië woonde, en gezegd: <span class=\"direct-speech\"><i>Als JAHWEH mij <sup class=\"note-marker\" data-note=\"14\">14</sup>zeker weer te Jeruzalem zal brengen, zo zal ik JAHWEH <sup class=\"note-marker\" data-note=\"15\">15</sup>dienen.</i></span></i></span>",
                     "sv1888": "Want uw knecht heeft een gelofte beloofd, als ik te Gesur in Syrië woonde, zeggende: Indien de HEERE mij zekerlijk weder te Jeruzalem zal brengen, zo zal ik den HEERE dienen.",
                     "notes": [
                         {
@@ -9079,8 +9079,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Absalom zond ook om Achitofel, de Giloniet, Davids raad, uit zijn stad, uit Gilo te halen, als hij offergaven offerde. En de samenzwering werd sterk, en het volk kwam toe en vermeerderde bij Absalom.",
-                    "html": "Absalom zond ook om Achitofel, de Giloniet, Davids raad, uit zijn stad, uit <sup class=\"note-marker\" data-note=\"19\">19</sup>Gilo te halen, als hij offergaven offerde. En de samenzwering werd sterk, en het volk kwam toe en vermeerderde bij Absalom.",
+                    "text": "Absalom zond ook om Achitofel, de Giloniet, Davids raad, uit zijn stad, uit Gilo te halen, terwijl hij offergaven offerde. En de samenzwering werd sterk, en het volk kwam toe en vermeerderde bij Absalom.",
+                    "html": "Absalom zond ook om Achitofel, de Giloniet, Davids raad, uit zijn stad, uit <sup class=\"note-marker\" data-note=\"19\">19</sup>Gilo te halen, terwijl hij offergaven offerde. En de samenzwering werd sterk, en het volk kwam toe en vermeerderde bij Absalom.",
                     "sv1888": "Absalom zond ook om Achitofel, den Giloniet, Davids raad, uit zijn stad, uit Gilo te halen, als hij offeranden offerde. En de verbintenis werd sterk, en het volk kwam toe en vermeerderde bij Absalom.",
                     "notes": [
                         {
@@ -9171,8 +9171,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Als nu de koning met al het volk te voet was uitgegaan, zo bleven zij staan in een verre plaats.",
-                    "html": "Als nu de koning met al het volk te voet was uitgegaan, zo bleven zij staan in een <sup class=\"note-marker\" data-note=\"27\">27</sup>verre plaats.",
+                    "text": "Toen nu de koning met al het volk te voet was uitgegaan, zo bleven zij staan in een verre plaats.",
+                    "html": "Toen nu de koning met al het volk te voet was uitgegaan, zo bleven zij staan in een <sup class=\"note-marker\" data-note=\"27\">27</sup>verre plaats.",
                     "sv1888": "Als nu de koning met al het volk te voet was uitgegaan, zo bleven zij staan in een verre plaats.",
                     "notes": [
                         {
@@ -9318,8 +9318,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "En het hele land huilde met luide stem, als al het volk overging; ook ging de koning over de beek Kidron, en al het volk ging over, recht naar de weg van de woestijn.",
-                    "html": "En het hele <sup class=\"note-marker\" data-note=\"38\">38</sup>land huilde met <sup class=\"note-marker\" data-note=\"39\">39</sup>luide stem, als al het volk <sup class=\"note-marker\" data-note=\"40\">40</sup>overging; ook ging de koning over de <sup class=\"note-marker\" data-note=\"b\">b</sup>beek <sup class=\"note-marker\" data-note=\"41\">41</sup>Kidron, en al het volk ging over, recht <sup class=\"note-marker\" data-note=\"42\">42</sup>naar de weg van <sup class=\"note-marker\" data-note=\"43\">43</sup>de woestijn.",
+                    "text": "En het hele land huilde met luide stem, terwijl al het volk overging; ook ging de koning over de beek Kidron, en al het volk ging over, recht naar de weg van de woestijn.",
+                    "html": "En het hele <sup class=\"note-marker\" data-note=\"38\">38</sup>land huilde met <sup class=\"note-marker\" data-note=\"39\">39</sup>luide stem, terwijl al het volk <sup class=\"note-marker\" data-note=\"40\">40</sup>overging; ook ging de koning over de <sup class=\"note-marker\" data-note=\"b\">b</sup>beek <sup class=\"note-marker\" data-note=\"41\">41</sup>Kidron, en al het volk ging over, recht <sup class=\"note-marker\" data-note=\"42\">42</sup>naar de weg van <sup class=\"note-marker\" data-note=\"43\">43</sup>de woestijn.",
                     "sv1888": "En het ganse land weende met luider stem, als al het volk overging; ook ging de koning over de beek Kidron, en al het volk ging over, recht naar den weg der woestijn.",
                     "notes": [
                         {
@@ -9526,8 +9526,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "En het gebeurde, als David tot op de hoogte kwam, dat hij daar God aanbad; zie, toen ontmoette hem Husai, de Archiet, met zijn rok gescheurd, en aarde op zijn hoofd.",
-                    "html": "En het gebeurde, als David tot op de <sup class=\"note-marker\" data-note=\"57\">57</sup>hoogte kwam, dat hij daar God aanbad; zie, toen ontmoette hem Husai, de Archiet, met zijn rok <sup class=\"note-marker\" data-note=\"58\">58</sup>gescheurd, en aarde op zijn hoofd.",
+                    "text": "En het gebeurde, terwijl David tot op de hoogte kwam, dat hij daar God aanbad; zie, toen ontmoette hem Husai, de Archiet, met zijn rok gescheurd, en aarde op zijn hoofd.",
+                    "html": "En het gebeurde, terwijl David tot op de <sup class=\"note-marker\" data-note=\"57\">57</sup>hoogte kwam, dat hij daar God aanbad; zie, toen ontmoette hem Husai, de Archiet, met zijn rok <sup class=\"note-marker\" data-note=\"58\">58</sup>gescheurd, en aarde op zijn hoofd.",
                     "sv1888": "En het geschiedde, als David tot op de hoogte kwam, dat hij aldaar God aanbad; ziet, toen ontmoette hem Husai, de Archiet, hebbende zijn rok gescheurd, en aarde op zijn hoofd.",
                     "notes": [
                         {
@@ -9637,8 +9637,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Als nu David een weinig van de hoogte was voortgegaan, zie, toen ontmoette hem Ziba, Mefiboseths jongen, met een paar gezadelde ezels, en daarop tweehonderd broden, met honderd stukken rozijnen, en honderd stukken zomervruchten, en een leren zak wijn.",
-                    "html": "Als nu David een weinig van de <sup class=\"note-marker\" data-note=\"1\">1</sup>hoogte was voortgegaan, zie, toen ontmoette hem Ziba, Mefiboseths <sup class=\"note-marker\" data-note=\"2\">2</sup>jongen, met een paar <sup class=\"note-marker\" data-note=\"3\">3</sup>gezadelde ezels, en daarop tweehonderd broden, met honderd stukken rozijnen, en honderd stukken zomervruchten, en een leren zak wijn.",
+                    "text": "Nadat nu David een weinig van de hoogte was voortgegaan, zie, toen ontmoette hem Ziba, Mefiboseths jongen, met een paar gezadelde ezels, en daarop tweehonderd broden, met honderd stukken rozijnen, en honderd stukken zomervruchten, en een leren zak wijn.",
+                    "html": "Nadat nu David een weinig van de <sup class=\"note-marker\" data-note=\"1\">1</sup>hoogte was voortgegaan, zie, toen ontmoette hem Ziba, Mefiboseths <sup class=\"note-marker\" data-note=\"2\">2</sup>jongen, met een paar <sup class=\"note-marker\" data-note=\"3\">3</sup>gezadelde ezels, en daarop tweehonderd broden, met honderd stukken rozijnen, en honderd stukken zomervruchten, en een leren zak wijn.",
                     "sv1888": "Als nu David een weinig van de hoogte was voortgegaan, ziet, toen ontmoette hem Ziba, Mefiboseths jongen, met een paar gezadelde ezelen, en daarop tweehonderd broden, met honderd stukken rozijnen, en honderd stukken zomervruchten, en een lederen zak wijns.",
                     "notes": [
                         {
@@ -9759,8 +9759,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Als nu de koning David tot aan Bahurim kwam, zie, toen kwam van daar een man uit, van het geslacht van het huis van Saul, van wie de naam Simeï was, de zoon van Gera; hij ging steeds voort, en vloekte.",
-                    "html": "Als nu de koning David tot aan <sup class=\"note-marker\" data-note=\"13\">13</sup>Bahurim kwam, zie, toen kwam van daar een man uit, van het geslacht van het huis van Saul, van wie de naam Simeï was, de zoon <sup class=\"note-marker\" data-note=\"14\">14</sup><sup class=\"note-marker\" data-note=\"b\">b</sup>van Gera; hij <sup class=\"note-marker\" data-note=\"15\">15</sup>ging steeds voort, en vloekte.",
+                    "text": "Nadat nu de koning David tot aan Bahurim gekomen was, zie, toen kwam van daar een man uit, van het geslacht van het huis van Saul, van wie de naam Simeï was, de zoon van Gera; hij ging steeds voort, en vloekte.",
+                    "html": "Nadat nu de koning David tot aan <sup class=\"note-marker\" data-note=\"13\">13</sup>Bahurim gekomen was, zie, toen kwam van daar een man uit, van het geslacht van het huis van Saul, van wie de naam Simeï was, de zoon <sup class=\"note-marker\" data-note=\"14\">14</sup><sup class=\"note-marker\" data-note=\"b\">b</sup>van Gera; hij <sup class=\"note-marker\" data-note=\"15\">15</sup>ging steeds voort, en vloekte.",
                     "sv1888": "Als nu de koning David tot aan Bahurim kwam, ziet, toen kwam van daar een man uit, van het geslacht van het huis van Saul, wiens naam was Simeï, de zoon van Gera; hij ging steeds voort, en vloekte.",
                     "notes": [
                         {
@@ -10042,8 +10042,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En het gebeurde, als Husai, de Archiet, Davids vriend, tot Absalom kwam, dat Husai tot Absalom zei: De koning leve, de koning leve!",
-                    "html": "En het gebeurde, als Husai, de Archiet, Davids vriend, tot Absalom kwam, dat Husai tot Absalom zei: <sup class=\"note-marker\" data-note=\"38\">38</sup><span class=\"direct-speech\"><i>De koning leve, de koning leve!</i></span>",
+                    "text": "En het gebeurde, toen Husai, de Archiet, Davids vriend, tot Absalom kwam, dat Husai tot Absalom zei: De koning leve, de koning leve!",
+                    "html": "En het gebeurde, toen Husai, de Archiet, Davids vriend, tot Absalom kwam, dat Husai tot Absalom zei: <sup class=\"note-marker\" data-note=\"38\">38</sup><span class=\"direct-speech\"><i>De koning leve, de koning leve!</i></span>",
                     "sv1888": "En het geschiedde, als Husai, de Archiet, Davids vriend, tot Absalom kwam, dat Husai tot Absalom zeide: De koning leve, de koning leve!",
                     "notes": [
                         {
@@ -10261,8 +10261,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En als Husai tot Absalom inkwam, zo sprak Absalom tot hem, en zei: Zo heeft Achitofel gesproken; zullen wij zijn woord doen? Zo niet, spreekt u.",
-                    "html": "En als Husai tot Absalom inkwam, zo sprak Absalom tot hem, en zei: <sup class=\"note-marker\" data-note=\"7\">7</sup><span class=\"direct-speech\"><i>Zo heeft Achitofel gesproken; zullen wij zijn woord doen? Zo niet, spreekt <sup class=\"note-marker\" data-note=\"8\">8</sup>u.</i></span>",
+                    "text": "En toen Husai tot Absalom inkwam, zo sprak Absalom tot hem, en zei: Zo heeft Achitofel gesproken; zullen wij zijn woord doen? Zo niet, spreekt u.",
+                    "html": "En toen Husai tot Absalom inkwam, zo sprak Absalom tot hem, en zei: <sup class=\"note-marker\" data-note=\"7\">7</sup><span class=\"direct-speech\"><i>Zo heeft Achitofel gesproken; zullen wij zijn woord doen? Zo niet, spreekt <sup class=\"note-marker\" data-note=\"8\">8</sup>u.</i></span>",
                     "sv1888": "En als Husai tot Absalom inkwam, zo sprak Absalom tot hem, zeggende: Aldus heeft Achitofel gesproken; zullen wij zijn woord doen? Zo niet, spreek gij.",
                     "notes": [
                         {
@@ -10611,8 +10611,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Als nu Achitofel zag, dat zijn raad niet gedaan was, zadelde hij de ezel, en maakte zich op, en trok naar zijn huis in zijn stad, en gaf bevel aan zijn huis, en verhing zich. Zo stierf hij, en werd begraven in het graf van zijn vader.",
-                    "html": "Als nu Achitofel zag, dat zijn raad niet gedaan was, zadelde hij de ezel, en maakte zich op, en trok naar zijn huis in zijn <sup class=\"note-marker\" data-note=\"40\">40</sup>stad, en <sup class=\"note-marker\" data-note=\"41\">41</sup>gaf bevel aan zijn huis, en verhing zich. Zo stierf hij, en werd begraven in het graf van zijn vader.",
+                    "text": "Toen nu Achitofel zag, dat zijn raad niet gedaan was, zadelde hij de ezel, en maakte zich op, en trok naar zijn huis in zijn stad, en gaf bevel aan zijn huis, en verhing zich. Zo stierf hij, en werd begraven in het graf van zijn vader.",
+                    "html": "Toen nu Achitofel zag, dat zijn raad niet gedaan was, zadelde hij de ezel, en maakte zich op, en trok naar zijn huis in zijn <sup class=\"note-marker\" data-note=\"40\">40</sup>stad, en <sup class=\"note-marker\" data-note=\"41\">41</sup>gaf bevel aan zijn huis, en verhing zich. Zo stierf hij, en werd begraven in het graf van zijn vader.",
                     "sv1888": "Als nu Achitofel zag, dat zijn raad niet gedaan was, zadelde hij den ezel, en maakte zich op, en toog naar zijn huis in zijn stad, en gaf bevel aan zijn huis, en verhing zich. Alzo stierf hij, en werd begraven in zijns vaders graf.",
                     "notes": [
                         {
@@ -10695,8 +10695,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "En het gebeurde, als David te Mahanaim gekomen was, dat Sobi, de zoon van Nahas, van Rabba van de kinderen van Ammon, en Machir, de zoon van Ammiël, van Lodebar, en Barzillai, de Gileadiet, van Rogelim,",
-                    "html": "En het gebeurde, als David te Mahanaim gekomen was, dat <sup class=\"note-marker\" data-note=\"48\">48</sup>Sobi, de zoon van Nahas, van Rabba van de kinderen van Ammon, en <sup class=\"note-marker\" data-note=\"49\">49</sup>Machir, de zoon van Ammiël, van Lodebar, en <sup class=\"note-marker\" data-note=\"50\">50</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>Barzillai, de Gileadiet, van Rogelim,",
+                    "text": "En het gebeurde, toen David te Mahanaim gekomen was, dat Sobi, de zoon van Nahas, van Rabba van de kinderen van Ammon, en Machir, de zoon van Ammiël, van Lodebar, en Barzillai, de Gileadiet, van Rogelim,",
+                    "html": "En het gebeurde, toen David te Mahanaim gekomen was, dat <sup class=\"note-marker\" data-note=\"48\">48</sup>Sobi, de zoon van Nahas, van Rabba van de kinderen van Ammon, en <sup class=\"note-marker\" data-note=\"49\">49</sup>Machir, de zoon van Ammiël, van Lodebar, en <sup class=\"note-marker\" data-note=\"50\">50</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>Barzillai, de Gileadiet, van Rogelim,",
                     "sv1888": "En het geschiedde, als David te Mahanaim gekomen was, dat Sobi, de zoon van Nahas, van Rabba der kinderen Ammons, en Machir, de zoon van Ammiël, van Lodebar, en Barzillai, de Gileadiet, van Rogelim,",
                     "notes": [
                         {
@@ -10889,8 +10889,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En de koning gebood Joab, en Abisai, en Ithai, en zei: Handel mij voorzichtig met de jongeling, met Absalom. En al het volk hoorde het, als de koning aan al de oversten van Absaloms zaak gebood.",
-                    "html": "En de koning gebood Joab, en Abisai, en Ithai, en zei: <span class=\"direct-speech\"><i>Handel mij voorzichtig met de jongeling, met Absalom.</i></span> En al het volk hoorde het, als de koning aan al de oversten van Absaloms zaak gebood.",
+                    "text": "En de koning gebood Joab, en Abisai, en Ithai, en zei: Handel mij voorzichtig met de jongeling, met Absalom. En al het volk hoorde het, toen de koning aan al de oversten van Absaloms zaak gebood.",
+                    "html": "En de koning gebood Joab, en Abisai, en Ithai, en zei: <span class=\"direct-speech\"><i>Handel mij voorzichtig met de jongeling, met Absalom.</i></span> En al het volk hoorde het, toen de koning aan al de oversten van Absaloms zaak gebood.",
                     "sv1888": "En de koning gebood Joab, en Abisai, en Ithai, zeggende: Handelt mij zachtkens met den jongeling, met Absalom. En al het volk hoorde het, als de koning aan al de oversten van Absaloms zaak gebood.",
                     "notes": [],
                     "references": []
@@ -10954,8 +10954,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Absalom nu ontmoette voor het aangezicht van de knechten van David; en Absalom reed op een muildier; en als het muildier kwam onder de dichte takken van een grote eik, zo werd zijn hoofd vast aan de eik, dat hij hangen bleef tussen de hemel en tussen de aarde, en het muildier, dat onder hem was, ging door.",
-                    "html": "Absalom nu ontmoette voor het aangezicht van de knechten van David; en Absalom reed op een muildier; en als het muildier kwam onder de <sup class=\"note-marker\" data-note=\"13\">13</sup>dichte takken van een grote eik, zo werd <sup class=\"note-marker\" data-note=\"14\">14</sup>zijn hoofd vast aan de eik, dat hij <sup class=\"note-marker\" data-note=\"15\">15</sup>hangen bleef tussen de hemel en tussen de aarde, en het muildier, dat onder hem was, ging door.",
+                    "text": "Absalom nu ontmoette voor het aangezicht van de knechten van David; en Absalom reed op een muildier; en toen het muildier kwam onder de dichte takken van een grote eik, zo werd zijn hoofd vast aan de eik, dat hij hangen bleef tussen de hemel en tussen de aarde, en het muildier, dat onder hem was, ging door.",
+                    "html": "Absalom nu ontmoette voor het aangezicht van de knechten van David; en Absalom reed op een muildier; en toen het muildier kwam onder de <sup class=\"note-marker\" data-note=\"13\">13</sup>dichte takken van een grote eik, zo werd <sup class=\"note-marker\" data-note=\"14\">14</sup>zijn hoofd vast aan de eik, dat hij <sup class=\"note-marker\" data-note=\"15\">15</sup>hangen bleef tussen de hemel en tussen de aarde, en het muildier, dat onder hem was, ging door.",
                     "sv1888": "Absalom nu ontmoette voor het aangezicht der knechten Davids; en Absalom reed op een muildier; en als het muildier kwam onder de dichte takken van een groten eik, zo werd zijn hoofd vast aan den eik, dat hij hangen bleef tussen den hemel en tussen de aarde, en het muildier, dat onder hem was, ging door.",
                     "notes": [
                         {
@@ -10981,8 +10981,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Als dat een man zag, zo gaf hij het Joab te kennen, en zei: Zie, ik heb Absalom zien hangen aan een eik.",
-                    "html": "Als dat een man zag, zo gaf hij het Joab te kennen, en zei: <span class=\"direct-speech\"><i>Zie, ik heb Absalom zien hangen aan een eik.</i></span>",
+                    "text": "Toen dat een man zag, zo gaf hij het Joab te kennen, en zei: Zie, ik heb Absalom zien hangen aan een eik.",
+                    "html": "Toen dat een man zag, zo gaf hij het Joab te kennen, en zei: <span class=\"direct-speech\"><i>Zie, ik heb Absalom zien hangen aan een eik.</i></span>",
                     "sv1888": "Als dat een man zag, zo gaf hij het Joab te kennen, en zeide: Zie, ik heb Absalom zien hangen aan een eik.",
                     "notes": [],
                     "references": []
@@ -11320,8 +11320,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Toen zei de koning: Is het wel met de jongeling, met Absalom? En Ahimaäz zei: Ik zag een groot rumoer, als Joab, de knecht van de koning, en mij uw knecht afzond, maar ik weet niet wat.",
-                    "html": "Toen zei de koning: <sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"direct-speech\"><i>Is het wel met de jongeling, met Absalom?</i></span> En Ahimaäz <sup class=\"note-marker\" data-note=\"46\">46</sup>zei: <span class=\"direct-speech\"><i>Ik zag een groot <sup class=\"note-marker\" data-note=\"47\">47</sup>rumoer, als Joab, de <sup class=\"note-marker\" data-note=\"48\">48</sup>knecht van de koning, en mij uw knecht afzond, maar ik weet niet wat.</i></span>",
+                    "text": "Toen zei de koning: Is het wel met de jongeling, met Absalom? En Ahimaäz zei: Ik zag een groot rumoer, toen Joab, de knecht van de koning, en mij uw knecht afzond, maar ik weet niet wat.",
+                    "html": "Toen zei de koning: <sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"direct-speech\"><i>Is het wel met de jongeling, met Absalom?</i></span> En Ahimaäz <sup class=\"note-marker\" data-note=\"46\">46</sup>zei: <span class=\"direct-speech\"><i>Ik zag een groot <sup class=\"note-marker\" data-note=\"47\">47</sup>rumoer, toen Joab, de <sup class=\"note-marker\" data-note=\"48\">48</sup>knecht van de koning, en mij uw knecht afzond, maar ik weet niet wat.</i></span>",
                     "sv1888": "Toen zeide de koning: Is het wel met den jongeling, met Absalom? En Ahimaäz zeide: Ik zag een groot rumoer, als Joab, den knecht des konings, en mij uw knecht afzond, maar ik weet niet wat.",
                     "notes": [
                         {
@@ -11813,8 +11813,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Als men nu de doorwaadbare plaats overstak, om het huis van de koning over te halen, en te doen, wat goed was in zijn ogen, zo viel Simeï, de zoon van Gera, neer voor het aangezicht van de koning, als hij over de Jordaan voer;",
-                    "html": "Als men nu de <sup class=\"note-marker\" data-note=\"33\">33</sup>doorwaadbare plaats overstak, om <sup class=\"note-marker\" data-note=\"34\">34</sup>het huis van de koning over te halen, en te doen, wat goed was in zijn ogen, zo viel Simeï, de zoon van Gera, neer voor het aangezicht van de koning, <sup class=\"note-marker\" data-note=\"35\">35</sup>als hij over de Jordaan voer;",
+                    "text": "Toen men nu de doorwaadbare plaats overstak, om het huis van de koning over te halen, en te doen, wat goed was in zijn ogen, zo viel Simeï, de zoon van Gera, neer voor het aangezicht van de koning, als hij over de Jordaan voer;",
+                    "html": "Toen men nu de <sup class=\"note-marker\" data-note=\"33\">33</sup>doorwaadbare plaats overstak, om <sup class=\"note-marker\" data-note=\"34\">34</sup>het huis van de koning over te halen, en te doen, wat goed was in zijn ogen, zo viel Simeï, de zoon van Gera, neer voor het aangezicht van de koning, <sup class=\"note-marker\" data-note=\"35\">35</sup>als hij over de Jordaan voer;",
                     "sv1888": "Als nu de pont overvoer, om het huis des konings over te halen, en te doen, wat goed was in zijn ogen, zo viel Simeï, de zoon van Gera, neder voor het aangezicht des konings, als hij over de Jordaan voer;",
                     "notes": [
                         {
@@ -11840,8 +11840,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En hij zei tot de koning: Mijn heer rekene mij niet toe de misdaad, en gedenke niet, wat uw knecht verkeerd gedaan heeft, op die dag, als mijn heer de koning uit Jeruzalem uitging, dat het de koning zich ter harte zou nemen.",
-                    "html": "En hij zei tot de koning: <span class=\"direct-speech\"><i>Mijn heer rekene mij niet toe de misdaad, en gedenke niet, wat uw knecht verkeerd gedaan heeft, op die dag, als mijn heer de koning uit Jeruzalem uitging, dat het de koning <sup class=\"note-marker\" data-note=\"36\">36</sup>zich ter harte zou nemen.</i></span>",
+                    "text": "En hij zei tot de koning: Mijn heer rekene mij niet toe de misdaad, en gedenke niet, wat uw knecht verkeerd gedaan heeft, op die dag dat mijn heer de koning uit Jeruzalem uitging, dat het de koning zich ter harte zou nemen.",
+                    "html": "En hij zei tot de koning: <span class=\"direct-speech\"><i>Mijn heer rekene mij niet toe de misdaad, en gedenke niet, wat uw knecht verkeerd gedaan heeft, op die dag dat mijn heer de koning uit Jeruzalem uitging, dat het de koning <sup class=\"note-marker\" data-note=\"36\">36</sup>zich ter harte zou nemen.</i></span>",
                     "sv1888": "En hij zeide tot den koning: Mijn heer rekene mij niet toe de misdaad, en gedenke niet, wat uw knecht verkeerdelijk gedaan heeft, te dien dage, als mijn heer de koning uit Jeruzalem uitging, dat het de koning zich ter harte zoude nemen.",
                     "notes": [
                         {
@@ -11972,14 +11972,14 @@
                 },
                 {
                     "verse": 25,
-                    "text": "En het gebeurde, als hij te Jeruzalem de koning tegemoet kwam, dat de koning tot hem zei: Waarom bent u niet met mij getrokken, Mefiboseth?",
-                    "html": "En het gebeurde, als hij te <sup class=\"note-marker\" data-note=\"49\">49</sup>Jeruzalem de koning tegemoet kwam, dat de koning tot hem zei: <span class=\"direct-speech\"><i>Waarom bent u niet met mij getrokken, Mefiboseth?</i></span>",
+                    "text": "En het gebeurde, toen hij te Jeruzalem de koning tegemoet kwam, dat de koning tot hem zei: Waarom bent u niet met mij getrokken, Mefiboseth?",
+                    "html": "En het gebeurde, toen hij te <sup class=\"note-marker\" data-note=\"49\">49</sup>Jeruzalem de koning tegemoet kwam, dat de koning tot hem zei: <span class=\"direct-speech\"><i>Waarom bent u niet met mij getrokken, Mefiboseth?</i></span>",
                     "sv1888": "En het geschiedde, als hij te Jeruzalem den koning tegemoet kwam, dat de koning tot hem zeide: Waarom zijt gij niet met mij getogen, Mefiboseth?",
                     "notes": [
                         {
                             "marker": "49",
                             "kind": "explanatory",
-                            "text": "als hij te Jeruzalem: Nadat de koning binnen Jeruzalem gekomen was. Het schijnt dat hij onderweg geen gelegenheid gehad heeft, of zich ontzien heeft de koning aan te spreken. Anders, als Jeruzalem dat is, de inwoners van Jeruzalem de koning tegemoet kwam, waaronder zich Mefiboseth mee gevoegd heeft, om de koning aan de Jordaan te ontmoeten.",
+                            "text": "toen hij te Jeruzalem: Nadat de koning binnen Jeruzalem gekomen was. Het schijnt dat hij onderweg geen gelegenheid gehad heeft, of zich ontzien heeft de koning aan te spreken. Anders, als Jeruzalem dat is, de inwoners van Jeruzalem de koning tegemoet kwam, waaronder zich Mefiboseth mee gevoegd heeft, om de koning aan de Jordaan te ontmoeten.",
                             "sv1888": "als hij te Jeruzalem: Nadat de koning binnen Jeruzalem gekomen was. Het schijnt dat hij onderweg geen gelegenheid gehad heeft, of zich ontzien heeft den koning aan te spreken. Anders, als Jeruzalem dat is, de inwoners van Jeruzalem den koning tegemoet kwam, waaronder zich Mefiboseth mede gevoegd heeft, om den koning aan de Jordaan te ontmoeten."
                         }
                     ],
@@ -12610,8 +12610,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Als zij nu waren bij de grote steen, die bij Gibeon is, zo kwam Amasa voor hun aangezicht. En Joab was omgord over zijn kleed, dat hij aan had, en daarop was een gordel, daar het zwaard aan vastgemaakt was op zijn middel in zijn schede; en als hij voortging, zo viel het uit.",
-                    "html": "Als zij nu waren bij de grote steen, die bij <sup class=\"note-marker\" data-note=\"21\">21</sup>Gibeon is, zo kwam Amasa <sup class=\"note-marker\" data-note=\"22\">22</sup>voor hun aangezicht. En Joab was omgord over zijn <sup class=\"note-marker\" data-note=\"23\">23</sup>kleed, <sup class=\"note-marker\" data-note=\"24\">24</sup>dat hij aan had, en daarop was een gordel, daar het zwaard aan vastgemaakt was op zijn middel in zijn schede; en als <sup class=\"note-marker\" data-note=\"25\">25</sup>hij voortging, zo <sup class=\"note-marker\" data-note=\"26\">26</sup>viel het uit.",
+                    "text": "Toen zij nu waren bij de grote steen, die bij Gibeon is, zo kwam Amasa voor hun aangezicht. En Joab was omgord over zijn kleed, dat hij aan had, en daarop was een gordel, daar het zwaard aan vastgemaakt was op zijn middel in zijn schede; en toen hij voortging, zo viel het uit.",
+                    "html": "Toen zij nu waren bij de grote steen, die bij <sup class=\"note-marker\" data-note=\"21\">21</sup>Gibeon is, zo kwam Amasa <sup class=\"note-marker\" data-note=\"22\">22</sup>voor hun aangezicht. En Joab was omgord over zijn <sup class=\"note-marker\" data-note=\"23\">23</sup>kleed, <sup class=\"note-marker\" data-note=\"24\">24</sup>dat hij aan had, en daarop was een gordel, daar het zwaard aan vastgemaakt was op zijn middel in zijn schede; en toen <sup class=\"note-marker\" data-note=\"25\">25</sup>hij voortging, zo <sup class=\"note-marker\" data-note=\"26\">26</sup>viel het uit.",
                     "sv1888": "Als zij nu waren bij den groten steen, die bij Gibeon is, zo kwam Amasa voor hun aangezicht. En Joab was omgord over zijn kleed, dat hij aan had, en daarop was een gordel, daar het zwaard aan vastgemaakt was op zijn lenden in zijn schede; en als hij voortging, zo viel het uit.",
                     "notes": [
                         {
@@ -12756,8 +12756,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Amasa nu lag in het bloed gewenteld, midden op de straat. Als die man zag, dat al het volk staan bleef, zo deed hij Amasa weg van de straat in het veld, en wierp een kleed op hem, omdat hij zag, dat al wie bij hem kwam, bleef staan.",
-                    "html": "Amasa nu lag in het bloed gewenteld, midden op de straat. Als <sup class=\"note-marker\" data-note=\"37\">37</sup>die man zag, dat al <sup class=\"note-marker\" data-note=\"38\">38</sup>het volk staan bleef, zo deed hij Amasa weg van de straat in het veld, en wierp een kleed op hem, omdat hij zag, dat al wie bij hem kwam, bleef staan.",
+                    "text": "Amasa nu lag in het bloed gewenteld, midden op de straat. Toen die man zag, dat al het volk staan bleef, zo deed hij Amasa weg van de straat in het veld, en wierp een kleed op hem, omdat hij zag, dat al wie bij hem kwam, bleef staan.",
+                    "html": "Amasa nu lag in het bloed gewenteld, midden op de straat. Toen <sup class=\"note-marker\" data-note=\"37\">37</sup>die man zag, dat al <sup class=\"note-marker\" data-note=\"38\">38</sup>het volk staan bleef, zo deed hij Amasa weg van de straat in het veld, en wierp een kleed op hem, omdat hij zag, dat al wie bij hem kwam, bleef staan.",
                     "sv1888": "Amasa nu lag in het bloed gewenteld, midden op de straat. Als die man zag, dat al het volk staan bleef, zo deed hij Amasa weg van de straat in het veld, en wierp een kleed op hem, dewijl hij zag, dat al wie bij hem kwam, bleef staan.",
                     "notes": [
                         {
@@ -13378,8 +13378,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Zo ging David heen, en nam de beenderen van Saul, en de beenderen van Jonathan, zijn zoon, van de burgers van Jabes in Gilead, die ze gestolen hadden van de straat Beth-San, alwaar de Filistijnen ze hadden opgehangen, op de dag als de Filistijnen Saul sloegen op Gilboa.",
-                    "html": "Zo ging David heen, en nam de beenderen van Saul, en de beenderen van Jonathan, zijn zoon, van de burgers van Jabes in Gilead, <sup class=\"note-marker\" data-note=\"c\">c</sup>die ze <sup class=\"note-marker\" data-note=\"24\">24</sup>gestolen hadden van de straat Beth-San, alwaar de Filistijnen ze hadden opgehangen, op de dag als de Filistijnen Saul sloegen op <sup class=\"note-marker\" data-note=\"25\">25</sup>Gilboa.",
+                    "text": "Zo ging David heen, en nam de beenderen van Saul, en de beenderen van Jonathan, zijn zoon, van de burgers van Jabes in Gilead, die ze gestolen hadden van de straat Beth-San, alwaar de Filistijnen ze hadden opgehangen, op de dag dat de Filistijnen Saul sloegen op Gilboa.",
+                    "html": "Zo ging David heen, en nam de beenderen van Saul, en de beenderen van Jonathan, zijn zoon, van de burgers van Jabes in Gilead, <sup class=\"note-marker\" data-note=\"c\">c</sup>die ze <sup class=\"note-marker\" data-note=\"24\">24</sup>gestolen hadden van de straat Beth-San, alwaar de Filistijnen ze hadden opgehangen, op de dag dat de Filistijnen Saul sloegen op <sup class=\"note-marker\" data-note=\"25\">25</sup>Gilboa.",
                     "sv1888": "Zo ging David henen, en nam de beenderen van Saul, en de beenderen van Jonathan, zijn zoon, van de burgeren van Jabes in Gilead, die dezelve gestolen hadden van de straat Beth-san, alwaar de Filistijnen ze hadden opgehangen, ten dage als de Filistijnen Saul sloegen op Gilboa.",
                     "notes": [
                         {
@@ -13701,8 +13701,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "En David sprak de woorden van dit lied tot JAHWEH, op de dag als JAHWEH hem verlost had uit de hand van al zijn vijanden, en uit de hand van Saul.",
-                    "html": "En David sprak de woorden van dit lied tot JAHWEH, op de dag als JAHWEH hem verlost had uit de hand van al zijn vijanden, <sup class=\"note-marker\" data-note=\"1\">1</sup>en uit de hand van Saul.",
+                    "text": "En David sprak de woorden van dit lied tot JAHWEH, op de dag dat JAHWEH hem verlost had uit de hand van al zijn vijanden, en uit de hand van Saul.",
+                    "html": "En David sprak de woorden van dit lied tot JAHWEH, op de dag dat JAHWEH hem verlost had uit de hand van al zijn vijanden, <sup class=\"note-marker\" data-note=\"1\">1</sup>en uit de hand van Saul.",
                     "sv1888": "En David sprak de woorden dezes lieds tot den HEERE, ten dage als de HEERE hem verlost had uit de hand van al zijn vijanden, en uit de hand van Saul.",
                     "notes": [
                         {
@@ -13855,8 +13855,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Als mij bang was, riep ik JAHWEH aan, en riep tot mijn God; en Hij hoorde mijn stem uit Zijn paleis, en mijn geroep kwam in Zijn oren.",
-                    "html": "<span class=\"direct-speech\"><i>Als mij bang was, riep ik JAHWEH aan, en riep tot mijn God; en Hij hoorde mijn stem uit <sup class=\"note-marker\" data-note=\"13\">13</sup>Zijn paleis, en mijn geroep <sup class=\"note-marker\" data-note=\"14\">14</sup>kwam in Zijn oren.</i></span>",
+                    "text": "Toen mij bang was, riep ik JAHWEH aan, en riep tot mijn God; en Hij hoorde mijn stem uit Zijn paleis, en mijn geroep kwam in Zijn oren.",
+                    "html": "<span class=\"direct-speech\"><i>Toen mij bang was, riep ik JAHWEH aan, en riep tot mijn God; en Hij hoorde mijn stem uit <sup class=\"note-marker\" data-note=\"13\">13</sup>Zijn paleis, en mijn geroep <sup class=\"note-marker\" data-note=\"14\">14</sup>kwam in Zijn oren.</i></span>",
                     "sv1888": "Als mij bange was, riep ik den HEERE aan, en riep tot mijn God; en Hij hoorde mijn stem uit Zijn paleis, en mijn geroep kwam in Zijn oren.",
                     "notes": [
                         {
@@ -15695,8 +15695,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Als nu David 's morgens opstond, zo kwam het woord van JAHWEH tot de profeet Gad, Davids ziener, en luidde:",
-                    "html": "Als nu David 's morgens opstond, zo kwam het woord van JAHWEH tot de profeet <sup class=\"note-marker\" data-note=\"22\">22</sup>Gad, Davids <sup class=\"note-marker\" data-note=\"23\">23</sup>ziener, en luidde:",
+                    "text": "Toen nu David 's morgens opstond, zo kwam het woord van JAHWEH tot de profeet Gad, Davids ziener, en luidde:",
+                    "html": "Toen nu David 's morgens opstond, zo kwam het woord van JAHWEH tot de profeet <sup class=\"note-marker\" data-note=\"22\">22</sup>Gad, Davids <sup class=\"note-marker\" data-note=\"23\">23</sup>ziener, en luidde:",
                     "sv1888": "Als nu David des morgens opstond, zo geschiedde het woord des HEEREN tot den profeet Gad, Davids ziener, zeggende:",
                     "notes": [
                         {
@@ -15839,8 +15839,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "En David, als hij de engel zag, die het volk sloeg, sprak tot JAHWEH, en zei: Zie ik, ik heb gezondigd, en ik, ik heb onrecht gehandeld, maar wat hebben deze schapen gedaan? Uw hand zij toch tegen mij en tegen het huis van mijn vader.",
-                    "html": "En David, als hij de engel <sup class=\"note-marker\" data-note=\"37\">37</sup>zag, die het volk sloeg, sprak tot JAHWEH, en zei: <span class=\"direct-speech\"><i>Zie ik, ik heb <sup class=\"note-marker\" data-note=\"38\">38</sup>gezondigd, en ik, ik heb onrecht gehandeld, maar wat hebben deze <sup class=\"note-marker\" data-note=\"39\">39</sup>schapen gedaan? Uw hand zij toch tegen mij en tegen het huis van mijn vader.<sup class=\"note-marker\" data-note=\"40\">40</sup></i></span>",
+                    "text": "En David, toen hij de engel zag, die het volk sloeg, sprak tot JAHWEH, en zei: Zie ik, ik heb gezondigd, en ik, ik heb onrecht gehandeld, maar wat hebben deze schapen gedaan? Uw hand zij toch tegen mij en tegen het huis van mijn vader.",
+                    "html": "En David, toen hij de engel <sup class=\"note-marker\" data-note=\"37\">37</sup>zag, die het volk sloeg, sprak tot JAHWEH, en zei: <span class=\"direct-speech\"><i>Zie ik, ik heb <sup class=\"note-marker\" data-note=\"38\">38</sup>gezondigd, en ik, ik heb onrecht gehandeld, maar wat hebben deze <sup class=\"note-marker\" data-note=\"39\">39</sup>schapen gedaan? Uw hand zij toch tegen mij en tegen het huis van mijn vader.<sup class=\"note-marker\" data-note=\"40\">40</sup></i></span>",
                     "sv1888": "En David, als hij den engel zag, die het volk sloeg, sprak tot den HEERE, en zeide: Zie ik, ik heb gezondigd, en ik, ik heb onrecht gehandeld, maar wat hebben deze schapen gedaan? Uw hand zij toch tegen mij en tegen mijns vaders huis.",
                     "notes": [
                         {

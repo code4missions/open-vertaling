@@ -23,8 +23,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "De geschiedenissen van Nehemia, zoon van Hachalja. En het gebeurde in de maand Chisleu, in het twintigste jaar, als ik te Susan in het paleis was;",
-                    "html": "De <sup class=\"note-marker\" data-note=\"1\">1</sup>geschiedenissen van Nehemia, zoon van Hachalja. En het gebeurde in de maand <sup class=\"note-marker\" data-note=\"2\">2</sup>Chisleu, in het <sup class=\"note-marker\" data-note=\"3\">3</sup>twintigste jaar, als ik te <sup class=\"note-marker\" data-note=\"4\">4</sup>Susan in het paleis was;",
+                    "text": "De geschiedenissen van Nehemia, zoon van Hachalja. En het gebeurde in de maand Chisleu, in het twintigste jaar, toen ik te Susan in het paleis was;",
+                    "html": "De <sup class=\"note-marker\" data-note=\"1\">1</sup>geschiedenissen van Nehemia, zoon van Hachalja. En het gebeurde in de maand <sup class=\"note-marker\" data-note=\"2\">2</sup>Chisleu, in het <sup class=\"note-marker\" data-note=\"3\">3</sup>twintigste jaar, toen ik te <sup class=\"note-marker\" data-note=\"4\">4</sup>Susan in het paleis was;",
                     "sv1888": "De geschiedenissen van Nehemia, zoon van Hachalja. En het geschiedde in de maand Chisleu, in het twintigste jaar, als ik te Susan in het paleis was;",
                     "notes": [
                         {
@@ -98,8 +98,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En het gebeurde, als ik deze woorden hoorde, zo zat ik neer, en huilde, en bedreef rouw, enige dagen; en ik vastte en bad voor het aangezicht van de God van de hemel.",
-                    "html": "En het gebeurde, als ik deze woorden hoorde, zo zat ik neer, en huilde, en bedreef rouw, enige dagen; en ik vastte en bad voor het aangezicht van de God van de hemel.",
+                    "text": "En het gebeurde, toen ik deze woorden hoorde, zo zat ik neer, en huilde, en bedreef rouw, enige dagen; en ik vastte en bad voor het aangezicht van de God van de hemel.",
+                    "html": "En het gebeurde, toen ik deze woorden hoorde, zo zat ik neer, en huilde, en bedreef rouw, enige dagen; en ik vastte en bad voor het aangezicht van de God van de hemel.",
                     "sv1888": "En het geschiedde, als ik deze woorden hoorde, zo zat ik neder, en weende, en bedreef rouw, enige dagen; en ik was vastende en biddende voor het aangezicht van den God des hemels.",
                     "notes": [],
                     "references": []
@@ -353,8 +353,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Toen gebeurde het in de maand Nisan, in het twintigste jaar van de koning Arthahsasta, als er wijn voor zijn aangezicht was, dat ik de wijn opnam, en gaf hem de koning; nu was ik nooit treurig geweest voor zijn aangezicht.",
-                    "html": "Toen gebeurde het in de maand <sup class=\"note-marker\" data-note=\"1\">1</sup>Nisan, in het twintigste jaar van de koning <sup class=\"note-marker\" data-note=\"2\">2</sup>Arthahsasta, als er wijn voor zijn aangezicht was, dat <sup class=\"note-marker\" data-note=\"3\">3</sup>ik de wijn opnam, en gaf hem de koning; nu was ik nooit <sup class=\"note-marker\" data-note=\"4\">4</sup>treurig geweest <sup class=\"note-marker\" data-note=\"5\">5</sup>voor zijn aangezicht.",
+                    "text": "Toen gebeurde het in de maand Nisan, in het twintigste jaar van de koning Arthahsasta, toen er wijn voor zijn aangezicht was, dat ik de wijn opnam, en gaf hem de koning; nu was ik nooit treurig geweest voor zijn aangezicht.",
+                    "html": "Toen gebeurde het in de maand <sup class=\"note-marker\" data-note=\"1\">1</sup>Nisan, in het twintigste jaar van de koning <sup class=\"note-marker\" data-note=\"2\">2</sup>Arthahsasta, toen er wijn voor zijn aangezicht was, dat <sup class=\"note-marker\" data-note=\"3\">3</sup>ik de wijn opnam, en gaf hem de koning; nu was ik nooit <sup class=\"note-marker\" data-note=\"4\">4</sup>treurig geweest <sup class=\"note-marker\" data-note=\"5\">5</sup>voor zijn aangezicht.",
                     "sv1888": "Toen geschiedde het in de maand Nisan, in het twintigste jaar van den koning Arthahsasta, als er wijn voor zijn aangezicht was, dat ik den wijn opnam, en gaf hem den koning; nu was ik nooit treurig geweest voor zijn aangezicht.",
                     "notes": [
                         {
@@ -494,8 +494,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Toen zei de koning tot mij, daar de koningin naast hem zat: Hoe lang zal uw reis wezen, en wanneer zult u terugkomen? En het behaagde de koning, dat hij mij zond, als ik hem zekere tijd gesteld had.",
-                    "html": "Toen zei de koning tot mij, <sup class=\"note-marker\" data-note=\"17\">17</sup>daar de <sup class=\"note-marker\" data-note=\"18\">18</sup>koningin naast hem zat: <span class=\"direct-speech\"><i>Hoe lang zal uw reis wezen, en wanneer zult u terugkomen? En het <sup class=\"note-marker\" data-note=\"19\">19</sup>behaagde de koning, dat hij mij zond, als ik hem zekere <sup class=\"note-marker\" data-note=\"20\">20</sup>tijd gesteld had.</i></span>",
+                    "text": "Toen zei de koning tot mij, daar de koningin naast hem zat: Hoe lang zal uw reis wezen, en wanneer zult u terugkomen? En het behaagde de koning, dat hij mij zond, toen ik hem zekere tijd gesteld had.",
+                    "html": "Toen zei de koning tot mij, <sup class=\"note-marker\" data-note=\"17\">17</sup>daar de <sup class=\"note-marker\" data-note=\"18\">18</sup>koningin naast hem zat: <span class=\"direct-speech\"><i>Hoe lang zal uw reis wezen, en wanneer zult u terugkomen? En het <sup class=\"note-marker\" data-note=\"19\">19</sup>behaagde de koning, dat hij mij zond, toen ik hem zekere <sup class=\"note-marker\" data-note=\"20\">20</sup>tijd gesteld had.</i></span>",
                     "sv1888": "Toen zeide de koning tot mij, daar de koningin nevens hem zat: Hoe lang zal uw reis wezen, en wanneer zult gij wederkomen? En het behaagde den koning, dat hij mij zond, als ik hem zekeren tijd gesteld had.",
                     "notes": [
                         {
@@ -776,8 +776,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Als nu Sanballat, de Horoniet, en Tobia, de Ammonietische knecht, en Gesem, de Arabier, dit hoorden, zo bespotten zij ons, en verachtten ons; en zij zeiden: Wat is dit voor een ding, dat u doet? Wilt u tegen de koning rebelleren?",
-                    "html": "Als nu Sanballat, de Horoniet, en Tobia, de Ammonietische knecht, en Gesem, de Arabier, dit hoorden, zo bespotten zij ons, en verachtten ons; en zij zeiden: <span class=\"direct-speech\"><i>Wat is dit voor een ding, dat u doet? Wilt u tegen de koning rebelleren?</i></span>",
+                    "text": "Toen nu Sanballat, de Horoniet, en Tobia, de Ammonietische knecht, en Gesem, de Arabier, dit hoorden, zo bespotten zij ons, en verachtten ons; en zij zeiden: Wat is dit voor een ding, dat u doet? Wilt u tegen de koning rebelleren?",
+                    "html": "Toen nu Sanballat, de Horoniet, en Tobia, de Ammonietische knecht, en Gesem, de Arabier, dit hoorden, zo bespotten zij ons, en verachtten ons; en zij zeiden: <span class=\"direct-speech\"><i>Wat is dit voor een ding, dat u doet? Wilt u tegen de koning rebelleren?</i></span>",
                     "sv1888": "Als nu Sanballat, de Horoniet, en Tobia, de Ammonietische knecht, en Gesem, de Arabier, dit hoorden, zo bespotten zij ons, en verachtten ons; en zij zeiden: Wat is dit voor een ding, dat gijlieden doet? Wilt gijlieden tegen den koning rebelleren?",
                     "notes": [],
                     "references": []
@@ -1469,8 +1469,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Maar het gebeurde, als Sanballat gehoord had, dat wij de muur bouwden, zo ontbrandde zijn toorn, en hij werd zeer boos; en hij bespotte de Joden.",
-                    "html": "Maar het gebeurde, als <sup class=\"note-marker\" data-note=\"1\">1</sup>Sanballat gehoord had, dat wij de muur bouwden, zo <sup class=\"note-marker\" data-note=\"2\">2</sup>ontbrandde zijn toorn, en hij werd <sup class=\"note-marker\" data-note=\"3\">3</sup>zeer boos; en hij bespotte de Joden.",
+                    "text": "Maar het gebeurde, toen Sanballat gehoord had, dat wij de muur bouwden, zo ontbrandde zijn toorn, en hij werd zeer boos; en hij bespotte de Joden.",
+                    "html": "Maar het gebeurde, toen <sup class=\"note-marker\" data-note=\"1\">1</sup>Sanballat gehoord had, dat wij de muur bouwden, zo <sup class=\"note-marker\" data-note=\"2\">2</sup>ontbrandde zijn toorn, en hij werd <sup class=\"note-marker\" data-note=\"3\">3</sup>zeer boos; en hij bespotte de Joden.",
                     "sv1888": "Maar het geschiedde, als Sanballat gehoord had, dat wij den muur bouwden, zo ontstak hij, en werd zeer toornig; en hij bespotte de Joden.",
                     "notes": [
                         {
@@ -1625,8 +1625,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En het gebeurde, als Sanballat, en Tobia, en de Arabieren, en de Ammonieten, en de Asdodieten hoorden, dat de verbetering aan de muren van Jeruzalem toenam, dat de scheuren begonnen gestopt te worden, zo werden zij zeer toornig;",
-                    "html": "En het gebeurde, als Sanballat, en Tobia, en de Arabieren, en de <sup class=\"note-marker\" data-note=\"18\">18</sup>Ammonieten, en de Asdodieten hoorden, dat de <sup class=\"note-marker\" data-note=\"19\">19</sup>verbetering aan de muren van <sup class=\"note-marker\" data-note=\"20\">20</sup>Jeruzalem toenam, dat de scheuren begonnen gestopt te worden, zo werden zij zeer toornig;",
+                    "text": "En het gebeurde, toen Sanballat, en Tobia, en de Arabieren, en de Ammonieten, en de Asdodieten hoorden, dat de verbetering aan de muren van Jeruzalem toenam, dat de scheuren begonnen gestopt te worden, zo werden zij zeer toornig;",
+                    "html": "En het gebeurde, toen Sanballat, en Tobia, en de Arabieren, en de <sup class=\"note-marker\" data-note=\"18\">18</sup>Ammonieten, en de Asdodieten hoorden, dat de <sup class=\"note-marker\" data-note=\"19\">19</sup>verbetering aan de muren van <sup class=\"note-marker\" data-note=\"20\">20</sup>Jeruzalem toenam, dat de scheuren begonnen gestopt te worden, zo werden zij zeer toornig;",
                     "sv1888": "En het geschiedde, als Sanballat, en Tobia, en de Arabieren, en de Ammonieten, en de Asdodieten hoorden, dat de verbetering aan de muren van Jeruzalem toenam, dat de scheuren begonnen gestopt te worden, zo ontstaken zij zeer;",
                     "notes": [
                         {
@@ -1736,8 +1736,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En het gebeurde, als de Joden, die bij hen woonden, kwamen, dat zij het ons wel tienmaal zeiden, uit al de plaatsen, waardoor u tot ons terugkeert.",
-                    "html": "<span class=\"direct-speech\"><i>En het gebeurde, als de Joden, die bij hen woonden, kwamen, dat zij het ons wel <sup class=\"note-marker\" data-note=\"29\">29</sup>tienmaal zeiden, uit al de plaatsen, <sup class=\"note-marker\" data-note=\"30\">30</sup>waardoor u tot ons terugkeert.</i></span>",
+                    "text": "En het gebeurde, toen de Joden, die bij hen woonden, kwamen, dat zij het ons wel tienmaal zeiden, uit al de plaatsen, waardoor u tot ons terugkeert.",
+                    "html": "<span class=\"direct-speech\"><i>En het gebeurde, toen de Joden, die bij hen woonden, kwamen, dat zij het ons wel <sup class=\"note-marker\" data-note=\"29\">29</sup>tienmaal zeiden, uit al de plaatsen, <sup class=\"note-marker\" data-note=\"30\">30</sup>waardoor u tot ons terugkeert.</i></span>",
                     "sv1888": "En het geschiedde, als de Joden, die bij hen woonden, kwamen, dat zij het ons wel tienmaal zeiden, uit al de plaatsen, door dewelke gij tot ons wederkeert.",
                     "notes": [
                         {
@@ -1821,8 +1821,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Daarna gebeurde het, als onze vijanden hoorden, dat het ons bekend was geworden, en God hun raad teniet gemaakt had, zo keerden wij allen terug tot de muur, ieder tot zijn werk.",
-                    "html": "Daarna gebeurde het, als onze vijanden hoorden, dat het ons bekend was geworden, en God hun raad teniet gemaakt had, zo keerden wij allen terug tot de muur, ieder tot zijn werk.",
+                    "text": "Daarna gebeurde het, toen onze vijanden hoorden, dat het ons bekend was geworden, en God hun raad teniet gemaakt had, zo keerden wij allen terug tot de muur, ieder tot zijn werk.",
+                    "html": "Daarna gebeurde het, toen onze vijanden hoorden, dat het ons bekend was geworden, en God hun raad teniet gemaakt had, zo keerden wij allen terug tot de muur, ieder tot zijn werk.",
                     "sv1888": "Daarna geschiedde het, als onze vijanden hoorden, dat het ons bekend was geworden, en God hun raad te niet gemaakt had, zo keerden wij allen weder tot den muur, een iegelijk tot zijn werk.",
                     "notes": [],
                     "references": []
@@ -2453,8 +2453,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Verder is het gebeurd, als van Sanballat, en Tobia, en van Gesem, de Arabier, en van onze andere vijanden gehoord was, dat ik de muur gebouwd had, en dat geen scheur daarin was overgelaten; ook had ik tot deze tijd toe de deuren niet opgezet in de poorten;",
-                    "html": "Verder is het gebeurd, als van Sanballat, en Tobia, en van Gesem, de Arabier, en van <sup class=\"note-marker\" data-note=\"1\">1</sup>onze andere vijanden gehoord was, dat ik de muur gebouwd had, en dat geen scheur daarin was overgelaten; ook had ik tot deze tijd toe de deuren <sup class=\"note-marker\" data-note=\"2\">2</sup>niet opgezet in de poorten;",
+                    "text": "Verder is het gebeurd, toen van Sanballat, en Tobia, en van Gesem, de Arabier, en van onze andere vijanden gehoord was, dat ik de muur gebouwd had, en dat geen scheur daarin was overgelaten; ook had ik tot deze tijd toe de deuren niet opgezet in de poorten;",
+                    "html": "Verder is het gebeurd, toen van Sanballat, en Tobia, en van Gesem, de Arabier, en van <sup class=\"note-marker\" data-note=\"1\">1</sup>onze andere vijanden gehoord was, dat ik de muur gebouwd had, en dat geen scheur daarin was overgelaten; ook had ik tot deze tijd toe de deuren <sup class=\"note-marker\" data-note=\"2\">2</sup>niet opgezet in de poorten;",
                     "sv1888": "Voorts is het geschied, als van Sanballat, en Tobia, en van Gesem, den Arabier, en van onze andere vijanden gehoord was, dat ik den muur gebouwd had, en dat geen scheur daarin was overgelaten; ook had ik tot dezen tijd toe de deuren niet opgezet in de poorten;",
                     "notes": [
                         {
@@ -2615,14 +2615,14 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Als ik nu kwam in het huis van Semaja, de zoon van Delaja, de zoon van Mehetabeel (hij nu was besloten), zo zei hij: Laat ons samenkomen in het huis van God, in het midden van de tempel, en laat ons de deuren van de tempel toesluiten; want zij zullen komen om u te doden, ja, bij nacht zullen zij komen, om u te doden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"15\">15</sup>Als ik nu kwam in het huis van Semaja, de zoon van <sup class=\"note-marker\" data-note=\"16\">16</sup>Delaja, de zoon van Mehetabeel (hij nu was <sup class=\"note-marker\" data-note=\"17\">17</sup>besloten), zo zei hij: <span class=\"direct-speech\"><i>Laat ons samenkomen in het huis van God, <sup class=\"note-marker\" data-note=\"18\">18</sup>in het midden van de tempel, en laat ons de deuren van de tempel toesluiten; want zij zullen komen om u te doden, ja, bij nacht zullen zij komen, om u te doden.</i></span>",
+                    "text": "Toen ik nu kwam in het huis van Semaja, de zoon van Delaja, de zoon van Mehetabeel (hij nu was besloten), zo zei hij: Laat ons samenkomen in het huis van God, in het midden van de tempel, en laat ons de deuren van de tempel toesluiten; want zij zullen komen om u te doden, ja, bij nacht zullen zij komen, om u te doden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"15\">15</sup>Toen ik nu kwam in het huis van Semaja, de zoon van <sup class=\"note-marker\" data-note=\"16\">16</sup>Delaja, de zoon van Mehetabeel (hij nu was <sup class=\"note-marker\" data-note=\"17\">17</sup>besloten), zo zei hij: <span class=\"direct-speech\"><i>Laat ons samenkomen in het huis van God, <sup class=\"note-marker\" data-note=\"18\">18</sup>in het midden van de tempel, en laat ons de deuren van de tempel toesluiten; want zij zullen komen om u te doden, ja, bij nacht zullen zij komen, om u te doden.</i></span>",
                     "sv1888": "Als ik nu kwam in het huis van Semaja, den zoon van Delaja, den zoon van Mehetabeel (hij nu was besloten), zo zeide hij: Laat ons samenkomen in het huis Gods, in het midden des tempels, en laat ons de deuren des tempels toesluiten; want zij zullen komen om u te doden, ja, bij nacht zullen zij komen, om u te doden.",
                     "notes": [
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "Als ik nu: Het voorgaande hadden de vijanden van buiten gedaan. Hier verhaalt Nehemia wat hem van zijn valse broers is overkomen van binnen.",
+                            "text": "Toen ik nu: Het voorgaande hadden de vijanden van buiten gedaan. Hier verhaalt Nehemia wat hem van zijn valse broers is overkomen van binnen.",
                             "sv1888": "Als ik nu: Het voorgaande hadden de vijanden van buiten gedaan. Hier verhaalt Nehemia wat hem van zijn valse broeders is wedervaren van binnen."
                         },
                         {
@@ -2759,8 +2759,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En het gebeurde, als al onze vijanden dit hoorden, zo vreesden al de heidenen, die rondom ons waren, en zij vervielen zeer in hun ogen; want zij merkten, dat dit werk van onze God gedaan was.",
-                    "html": "En het gebeurde, als al onze vijanden dit hoorden, zo vreesden al de heidenen, die rondom ons waren, en zij <sup class=\"note-marker\" data-note=\"30\">30</sup>vervielen zeer in hun ogen; want zij merkten, dat dit werk van onze God gedaan was.",
+                    "text": "En het gebeurde, toen al onze vijanden dit hoorden, zo vreesden al de heidenen, die rondom ons waren, en zij vervielen zeer in hun ogen; want zij merkten, dat dit werk van onze God gedaan was.",
+                    "html": "En het gebeurde, toen al onze vijanden dit hoorden, zo vreesden al de heidenen, die rondom ons waren, en zij <sup class=\"note-marker\" data-note=\"30\">30</sup>vervielen zeer in hun ogen; want zij merkten, dat dit werk van onze God gedaan was.",
                     "sv1888": "En het geschiedde, als al onze vijanden dit hoorden, zo vreesden al de heidenen, die rondom ons waren, en zij vervielen zeer in hun ogen; want zij merkten, dat dit werk van onzen God gedaan was.",
                     "notes": [
                         {
@@ -2875,8 +2875,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Verder gebeurde het, als de muur gebouwd was, dat ik de deuren oprichtte, en de poortwachters, en de zangers, en de Levieten werden aangesteld.",
-                    "html": "Verder gebeurde het, als de muur gebouwd was, dat ik de <sup class=\"note-marker\" data-note=\"1\">1</sup>deuren oprichtte, en de poortwachters, en de zangers, en de Levieten werden <sup class=\"note-marker\" data-note=\"2\">2</sup>aangesteld.",
+                    "text": "Verder gebeurde het, toen de muur gebouwd was, dat ik de deuren oprichtte, en de poortwachters, en de zangers, en de Levieten werden aangesteld.",
+                    "html": "Verder gebeurde het, toen de muur gebouwd was, dat ik de <sup class=\"note-marker\" data-note=\"1\">1</sup>deuren oprichtte, en de poortwachters, en de zangers, en de Levieten werden <sup class=\"note-marker\" data-note=\"2\">2</sup>aangesteld.",
                     "sv1888": "Voorts geschiedde het, als de muur gebouwd was, dat ik de deuren oprichtte, en de poortiers, en de zangers, en de Levieten werden besteld.",
                     "notes": [
                         {
@@ -3641,8 +3641,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Als nu de zevende maand aankwam, en de Israëlieten in hun steden waren,",
-                    "html": "Als nu de <sup class=\"note-marker\" data-note=\"1\">1</sup>zevende maand aankwam, en de Israëlieten in hun steden waren,",
+                    "text": "Toen nu de zevende maand aankwam, en de Israëlieten in hun steden waren,",
+                    "html": "Toen nu de <sup class=\"note-marker\" data-note=\"1\">1</sup>zevende maand aankwam, en de Israëlieten in hun steden waren,",
                     "sv1888": "Als nu de zevende maand aankwam, en de kinderen Israëls in hun steden waren,",
                     "notes": [
                         {
@@ -3740,8 +3740,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En Ezra opende het boek voor de ogen van het hele volk, want hij was boven al het volk; en als hij het opende, stond al het volk.",
-                    "html": "En Ezra opende het boek voor de ogen van het hele volk, want hij was <sup class=\"note-marker\" data-note=\"10\">10</sup>boven al het volk; en als hij het opende, stond al het volk.",
+                    "text": "En Ezra opende het boek voor de ogen van het hele volk, want hij was boven al het volk; en toen hij het opende, stond al het volk.",
+                    "html": "En Ezra opende het boek voor de ogen van het hele volk, want hij was <sup class=\"note-marker\" data-note=\"10\">10</sup>boven al het volk; en toen hij het opende, stond al het volk.",
                     "sv1888": "En Ezra opende het boek voor de ogen des gansen volks, want hij was boven al het volk; en als hij het opende, stond al het volk.",
                     "notes": [
                         {
@@ -3830,8 +3830,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En Nehemia (deze is Hattirsatha) en Ezra, de priester, de schriftgeleerde, en de Levieten, die het volk onderwezen, zeiden tot al het volk: Deze dag is voor JAHWEH, uw God, heilig; bedrijf dan geen rouw, en ween niet; want al het volk huilde, als zij de woorden van de wet hoorden.",
-                    "html": "En Nehemia (deze is <sup class=\"note-marker\" data-note=\"19\">19</sup>Hattirsatha) en Ezra, de priester, de schriftgeleerde, en de Levieten, die het volk onderwezen, zeiden tot al het volk: <span class=\"direct-speech\"><i>Deze dag is voor JAHWEH, uw God, heilig; bedrijf dan <sup class=\"note-marker\" data-note=\"20\">20</sup>geen rouw, en ween niet; want al het volk huilde, <sup class=\"note-marker\" data-note=\"21\">21</sup>als zij de woorden van de wet hoorden.</i></span>",
+                    "text": "En Nehemia (deze is Hattirsatha) en Ezra, de priester, de schriftgeleerde, en de Levieten, die het volk onderwezen, zeiden tot al het volk: Deze dag is voor JAHWEH, uw God, heilig; bedrijf dan geen rouw, en ween niet; want al het volk huilde, toen zij de woorden van de wet hoorden.",
+                    "html": "En Nehemia (deze is <sup class=\"note-marker\" data-note=\"19\">19</sup>Hattirsatha) en Ezra, de priester, de schriftgeleerde, en de Levieten, die het volk onderwezen, zeiden tot al het volk: <span class=\"direct-speech\"><i>Deze dag is voor JAHWEH, uw God, heilig; bedrijf dan <sup class=\"note-marker\" data-note=\"20\">20</sup>geen rouw, en ween niet; want al het volk huilde, <sup class=\"note-marker\" data-note=\"21\">21</sup>toen zij de woorden van de wet hoorden.</i></span>",
                     "sv1888": "En Nehemia (dezelve is Hattirsatha) en Ezra, de priester, de schriftgeleerde, en de Levieten, die het volk onderwezen, zeiden tot al het volk: Deze dag is den HEERE, uw God, heilig; bedrijft dan geen rouw, en weent niet; want al het volk weende, als zij de woorden der wet hoorden.",
                     "notes": [
                         {
@@ -3849,7 +3849,7 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "als zij de woorden van de wet: Omdat zij uit de wet verstonden, hoe veelvoudig zij die hadden overtreden en Gods rechtvaardige toorn verwekt.",
+                            "text": "toen zij de woorden van de wet: Omdat zij uit de wet verstonden, hoe veelvoudig zij die hadden overtreden en Gods rechtvaardige toorn verwekt.",
                             "sv1888": "als zij de woorden der wet: Verstaande uit de wet, hoe veelvoudiglijk zij die hadden overtreden en Gods rechtvaardigen toorn verwekt."
                         }
                     ],
@@ -4144,8 +4144,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Want als zij opgestaan waren op hun standplaats, zo lazen zij in het wetboek van JAHWEH, van hun God, een vierde deel van de dag; en op een ander vierde deel deden zij belijdenis, en aanbaden JAHWEH, hun God.",
-                    "html": "Want als zij opgestaan waren op hun standplaats, zo <sup class=\"note-marker\" data-note=\"5\">5</sup>lazen zij in het wetboek van JAHWEH, van hun God, een <sup class=\"note-marker\" data-note=\"6\">6</sup>vierde deel van de dag; en op een ander vierde deel deden zij belijdenis, en aanbaden JAHWEH, hun God.",
+                    "text": "Want toen zij opgestaan waren op hun standplaats, zo lazen zij in het wetboek van JAHWEH, van hun God, een vierde deel van de dag; en op een ander vierde deel deden zij belijdenis, en aanbaden JAHWEH, hun God.",
+                    "html": "Want toen zij opgestaan waren op hun standplaats, zo <sup class=\"note-marker\" data-note=\"5\">5</sup>lazen zij in het wetboek van JAHWEH, van hun God, een <sup class=\"note-marker\" data-note=\"6\">6</sup>vierde deel van de dag; en op een ander vierde deel deden zij belijdenis, en aanbaden JAHWEH, hun God.",
                     "sv1888": "Want als zij opgestaan waren op hun standplaats, zo lazen zij in het wetboek des HEEREN, huns Gods, een vierendeel van den dag; en op een ander vierendeel deden zij belijdenis, en aanbaden den HEERE, hun God.",
                     "notes": [
                         {
@@ -4777,8 +4777,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Zelfs, als zij zich een gegoten kalf gemaakt hadden, en gezegd: Dit is uw God, Die u uit Egypte heeft opgevoerd; en grote lasteringen gedaan hadden;",
-                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup><span class=\"direct-speech\"><i>Zelfs, als zij zich een gegoten kalf gemaakt hadden, en gezegd: Dit is uw God, Die u uit Egypte heeft opgevoerd; en grote lasteringen gedaan hadden;</i></span>",
+                    "text": "Zelfs, toen zij zich een gegoten kalf gemaakt hadden, en gezegd: Dit is uw God, Die u uit Egypte heeft opgevoerd; en grote lasteringen gedaan hadden;",
+                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup><span class=\"direct-speech\"><i>Zelfs, toen zij zich een gegoten kalf gemaakt hadden, en gezegd: Dit is uw God, Die u uit Egypte heeft opgevoerd; en grote lasteringen gedaan hadden;</i></span>",
                     "sv1888": "Zelfs, als zij zich een gegoten kalf gemaakt hadden, en gezegd: Dit is uw God, Die u uit Egypte heeft opgevoerd; en grote lasteren gedaan hadden;",
                     "notes": [
                         {
@@ -7490,8 +7490,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Zo gebeurde het, als zij deze wet hoorden, dat zij alle vermengeling van Israël afscheidden.",
-                    "html": "Zo gebeurde het, als zij deze wet hoorden, dat zij alle <sup class=\"note-marker\" data-note=\"6\">6</sup>vermengeling van Israël afscheidden.",
+                    "text": "Zo gebeurde het, toen zij deze wet hoorden, dat zij alle vermengeling van Israël afscheidden.",
+                    "html": "Zo gebeurde het, toen zij deze wet hoorden, dat zij alle <sup class=\"note-marker\" data-note=\"6\">6</sup>vermengeling van Israël afscheidden.",
                     "sv1888": "Zo geschiedde het, als zij deze wet hoorden, dat zij alle vermengeling van Israël afscheidden.",
                     "notes": [
                         {
@@ -7784,8 +7784,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "In dezelfde dagen zag ik in Juda, die persen traden op de sabbat, en die graanschoven inbrachten, die zij op ezels laadden; als ook wijn, druiven en vijgen, en elke last, die zij te Jeruzalem inbrachten op de sabbatdag; en ik betuigde tegen hen op de dag als zij eetwaren verkochten.",
-                    "html": "In dezelfde dagen zag ik in Juda, die <sup class=\"note-marker\" data-note=\"37\">37</sup>persen traden op de sabbat, en die graanschoven inbrachten, die zij op ezels laadden; als ook wijn, druiven en vijgen, en <sup class=\"note-marker\" data-note=\"38\">38</sup>elke last, die zij te Jeruzalem inbrachten op de sabbatdag; en ik <sup class=\"note-marker\" data-note=\"39\">39</sup>betuigde <sup class=\"note-marker\" data-note=\"40\">40</sup>tegen hen op de dag als zij eetwaren verkochten.",
+                    "text": "In dezelfde dagen zag ik in Juda, die persen traden op de sabbat, en die graanschoven inbrachten, die zij op ezels laadden; als ook wijn, druiven en vijgen, en elke last, die zij te Jeruzalem inbrachten op de sabbatdag; en ik betuigde tegen hen op de dag dat zij eetwaren verkochten.",
+                    "html": "In dezelfde dagen zag ik in Juda, die <sup class=\"note-marker\" data-note=\"37\">37</sup>persen traden op de sabbat, en die graanschoven inbrachten, die zij op ezels laadden; als ook wijn, druiven en vijgen, en <sup class=\"note-marker\" data-note=\"38\">38</sup>elke last, die zij te Jeruzalem inbrachten op de sabbatdag; en ik <sup class=\"note-marker\" data-note=\"39\">39</sup>betuigde <sup class=\"note-marker\" data-note=\"40\">40</sup>tegen hen op de dag dat zij eetwaren verkochten.",
                     "sv1888": "In dezelfde dagen zag ik in Juda, die persen traden op den sabbat, en die garven inbrachten, die zij op ezels laadden; als ook wijn, druiven en vijgen, en allen last, dien zij te Jeruzalem inbrachten op den sabbatdag; en ik betuigde tegen hen ten dage, als zij eetwaren verkochten.",
                     "notes": [
                         {
@@ -7907,8 +7907,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Het gebeurde nu, als de poorten van Jeruzalem schaduw gaven, voor de sabbat, dat ik bevel gaf, en de deuren werden gesloten; en ik beval, dat zij ze niet zouden opendoen tot na de sabbat; en ik plaatste van mijn jongens aan de poorten, opdat er geen last zou inkomen op de sabbatdag.",
-                    "html": "Het gebeurde nu, als de poorten van Jeruzalem <sup class=\"note-marker\" data-note=\"48\">48</sup>schaduw gaven, voor de sabbat, dat ik <sup class=\"note-marker\" data-note=\"49\">49</sup>bevel gaf, en de deuren werden gesloten; en ik beval, dat zij ze niet zouden opendoen tot na de sabbat; en ik plaatste van mijn jongens aan de poorten, opdat er geen last zou inkomen op de sabbatdag.",
+                    "text": "Het gebeurde nu, toen de poorten van Jeruzalem schaduw gaven, voor de sabbat, dat ik bevel gaf, en de deuren werden gesloten; en ik beval, dat zij ze niet zouden opendoen tot na de sabbat; en ik plaatste van mijn jongens aan de poorten, opdat er geen last zou inkomen op de sabbatdag.",
+                    "html": "Het gebeurde nu, toen de poorten van Jeruzalem <sup class=\"note-marker\" data-note=\"48\">48</sup>schaduw gaven, voor de sabbat, dat ik <sup class=\"note-marker\" data-note=\"49\">49</sup>bevel gaf, en de deuren werden gesloten; en ik beval, dat zij ze niet zouden opendoen tot na de sabbat; en ik plaatste van mijn jongens aan de poorten, opdat er geen last zou inkomen op de sabbatdag.",
                     "sv1888": "Het geschiedde nu, als de poorten van Jeruzalem schaduw gaven, voor den sabbat, dat ik bevel gaf, en de deuren werden gesloten; en ik beval, dat zij ze niet zouden opendoen tot na den sabbat; en ik stelde van mijn jongens aan de poorten, opdat er geen last zou inkomen op den sabbatdag.",
                     "notes": [
                         {
