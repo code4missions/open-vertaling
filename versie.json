@@ -1,9 +1,9 @@
 {
     "edition": "ov",
     "name": "OpenVertaling",
-    "version": "1.0.125",
-    "publishedAt": "2026-12-07T15:28:32Z",
-    "message": "Keer weer wordt keer terug (voorstel 346 van een lezer). Weer betekent hier terug: het grondwoord is terugkeren (Hebreeuws shuv, Grieks hypostrephō, epistrephō). De aaneengeschreven vorm wederkeren was al terugkeren geworden (W2); de gescheiden vorm keerde weder werd keerde weer en leest nu als opnieuw. Waar het een richting is, ook naar in plaats van in. Waar weer opnieuw betekent, blijft het.",
+    "version": "1.0.126",
+    "publishedAt": "2026-12-07T15:51:36Z",
+    "message": "Kanttekeningnummers in de bijbeltekst op hun plaats gezet (voorstellen 306, 307 en 354 van lezers): bij de import waren nummers verschoven of weggevallen. Elk nummer staat nu voor het woord waar zijn kanttekening over gaat; de tekst zelf is niet veranderd.",
     "license": "CC0 1.0 (publiek domein)",
     "source": "https://openvertaling.nl",
     "books": 82,

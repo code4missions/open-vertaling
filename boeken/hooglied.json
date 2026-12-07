@@ -28,7 +28,7 @@
                 {
                     "verse": 1,
                     "text": "Het Hooglied, dat van Salomo is.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Het Hooglied, dat <sup class=\"note-marker\" data-note=\"2\">2</sup>van Salomo <span class=\"ov-added\">is</span>.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Het Hooglied, <sup class=\"note-marker\" data-note=\"2\">2</sup>dat van Salomo <span class=\"ov-added\">is</span>.",
                     "sv1888": "Het Hooglied, hetwelk van Salomo is.",
                     "notes": [
                         {
@@ -212,7 +212,7 @@
                 {
                     "verse": 5,
                     "text": "Ik ben zwart, maar liefelijk (u dochters van Jeruzalem!), zoals de tenten van Kedar, zoals de gordijnen van Salomo.",
-                    "html": "<sup class=\"note-marker\" data-note=\"21\">21</sup><span class=\"bride-speaks\"><i>Ik <span class=\"ov-added\">ben</span> zwart, maar <sup class=\"note-marker\" data-note=\"22\">22</sup>liefelijk <sup class=\"note-marker\" data-note=\"23\">23</sup>(u dochters van <sup class=\"note-marker\" data-note=\"24\">24</sup>Jeruzalem!), zoals de tenten van <sup class=\"note-marker\" data-note=\"25\">25</sup>Kedar, zoals de gordijnen van Salomo.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"21\">21</sup><span class=\"bride-speaks\"><i>Ik <span class=\"ov-added\">ben</span> zwart, maar <sup class=\"note-marker\" data-note=\"22\">22</sup>liefelijk <sup class=\"note-marker\" data-note=\"23\">23</sup>(u dochters van Jeruzalem!), <sup class=\"note-marker\" data-note=\"24\">24</sup>zoals de tenten van Kedar, <sup class=\"note-marker\" data-note=\"25\">25</sup>zoals de gordijnen van Salomo.</i></span>",
                     "sv1888": "Ik ben zwart, doch liefelijk (gij dochteren van Jeruzalem!), gelijk de tenten van Kedar, gelijk de gordijnen van Salomo.",
                     "notes": [
                         {
@@ -251,7 +251,7 @@
                 {
                     "verse": 6,
                     "text": "Zie mij niet aan, dat ik zwartachtig ben, omdat mij de zon heeft beschenen; de kinderen van mijn moeder waren toornig op mij, zij hebben mij gezet tot een hoederin van de wijngaarden. Mijn wijngaard, die ik heb, heb ik niet gehoed.",
-                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup><span class=\"bride-speaks\"><i>Zie mij niet aan, dat ik zwartachtig <span class=\"ov-added\">ben</span>, omdat mij <sup class=\"note-marker\" data-note=\"27\">27</sup>de zon heeft beschenen; <sup class=\"note-marker\" data-note=\"28\">28</sup>de kinderen van mijn moeder waren toornig op mij<sup class=\"note-marker\" data-note=\"29\">29</sup>, zij hebben mij gezet tot een hoederin <sup class=\"note-marker\" data-note=\"30\">30</sup>van de <sup class=\"note-marker\" data-note=\"31\">31</sup>wijngaarden. Mijn wijngaard, die ik heb, heb ik niet gehoed.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup><span class=\"bride-speaks\"><i>Zie mij niet aan, dat ik zwartachtig <span class=\"ov-added\">ben</span>, omdat mij <sup class=\"note-marker\" data-note=\"27\">27</sup>de zon heeft beschenen; <sup class=\"note-marker\" data-note=\"28\">28</sup>de kinderen van mijn moeder waren toornig op mij<sup class=\"note-marker\" data-note=\"29\">29</sup>, zij hebben mij gezet tot een hoederin <sup class=\"note-marker\" data-note=\"30\">30</sup>van de wijngaarden. <sup class=\"note-marker\" data-note=\"31\">31</sup>Mijn wijngaard, die ik heb, heb ik niet gehoed.</i></span>",
                     "sv1888": "Ziet mij niet aan, dat ik zwartachtig ben, omdat mij de zon heeft beschenen; de kinderen mijner moeder waren tegen mij ontstoken, zij hebben mij gezet tot een hoederin der wijngaarden. Mijn wijngaard, dien ik heb, heb ik niet gehoed.",
                     "notes": [
                         {
@@ -296,7 +296,7 @@
                 {
                     "verse": 7,
                     "text": "Zeg mij aan, U, Die mijn ziel liefheeft, waar U weidt, waar U de kudde legert in de middag; want waarom zou ik zijn als een, die zich bedekt bij de kudden van Uw metgezellen?",
-                    "html": "<sup class=\"note-marker\" data-note=\"32\">32</sup><span class=\"bride-speaks\"><i>Zeg <sup class=\"note-marker\" data-note=\"c\">c</sup>mij aan, <sup class=\"note-marker\" data-note=\"d\">d</sup>U, Die mijn ziel liefheeft, waar <sup class=\"note-marker\" data-note=\"33\">33</sup>U weidt, waar U de kudde legert in de middag; want <sup class=\"note-marker\" data-note=\"34\">34</sup>waarom zou ik zijn als een, die zich bedekt bij de kudden van Uw metgezellen?</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"32\">32</sup><span class=\"bride-speaks\"><i>Zeg <sup class=\"note-marker\" data-note=\"c\">c</sup>mij aan, <sup class=\"note-marker\" data-note=\"d\">d</sup>U, Die mijn ziel liefheeft, <sup class=\"note-marker\" data-note=\"33\">33</sup>waar U weidt, waar U de kudde legert in de middag; want <sup class=\"note-marker\" data-note=\"34\">34</sup>waarom zou ik zijn als een, die zich bedekt bij de kudden van Uw metgezellen?</i></span>",
                     "sv1888": "Zeg mij aan, Gij, Dien mijn ziel liefheeft, waar Gij weidt, waar Gij de kudde legert in den middag; want waarom zou ik zijn als een, die zich bedekt bij de kudden Uwer metgezellen?",
                     "notes": [
                         {
@@ -364,7 +364,7 @@
                 {
                     "verse": 8,
                     "text": "Als u het niet weet, o u mooiste onder de vrouwen! zo ga uit op de voetstappen van de schapen, en weid uw geiten bij de woningen van de herders.",
-                    "html": "<sup class=\"note-marker\" data-note=\"35\">35</sup><span class=\"chorus-speaks\"><i>Als u het niet weet, <sup class=\"note-marker\" data-note=\"e\">e</sup>o u <sup class=\"note-marker\" data-note=\"36\">36</sup>mooiste onder de vrouwen! <sup class=\"note-marker\" data-note=\"37\">37</sup>zo ga uit op de voetstappen van <sup class=\"note-marker\" data-note=\"38\">38</sup>de schapen, en weid uw geiten <sup class=\"note-marker\" data-note=\"39\">39</sup>bij de woningen van de herders.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"35\">35</sup><span class=\"chorus-speaks\"><i>Als u het niet weet, <sup class=\"note-marker\" data-note=\"e\">e</sup>o u <sup class=\"note-marker\" data-note=\"36\">36</sup>mooiste onder de vrouwen! <sup class=\"note-marker\" data-note=\"37\">37</sup>zo ga uit op de voetstappen van de <sup class=\"note-marker\" data-note=\"38\">38</sup>schapen, en weid uw geiten <sup class=\"note-marker\" data-note=\"39\">39</sup>bij de woningen van de herders.</i></span>",
                     "sv1888": "Indien gij het niet weet, o gij schoonste onder de vrouwen! zo ga uit op de voetstappen der schapen, en weid uw geiten bij de woningen der herderen.",
                     "notes": [
                         {
@@ -978,7 +978,7 @@
                 {
                     "verse": 7,
                     "text": "Ik bezweer u, dochters van Jeruzalem! die bij de reeën, of bij de hinden van het veld bent, dat u die liefde niet opwekt, noch wakker maakt, voordat het haar luste!",
-                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"bride-speaks\"><i>Ik bezweer u, <sup class=\"note-marker\" data-note=\"24\">24</sup>dochters van <sup class=\"note-marker\" data-note=\"25\">25</sup>Jeruzalem! die bij de reeën, of bij <sup class=\"note-marker\" data-note=\"26\">26</sup>de hinden van het veld bent, dat u die liefde niet opwekt, noch wakker maakt, <sup class=\"note-marker\" data-note=\"27\">27</sup>voordat het haar luste!</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"bride-speaks\"><i>Ik bezweer u, <sup class=\"note-marker\" data-note=\"24\">24</sup>dochters van Jeruzalem! <sup class=\"note-marker\" data-note=\"25\">25</sup>die bij de reeën, of bij <sup class=\"note-marker\" data-note=\"26\">26</sup>de hinden van het veld bent, dat u die liefde niet opwekt, noch wakker maakt, <sup class=\"note-marker\" data-note=\"27\">27</sup>voordat het haar luste!</i></span>",
                     "sv1888": "Ik bezweer u, gij, dochteren van Jeruzalem! die bij de reeën, of bij de hinden des velds zijt, dat gij die liefde niet opwekt, noch wakker maakt, totdat het dezelve luste!",
                     "notes": [
                         {
@@ -1125,7 +1125,7 @@
                 {
                     "verse": 12,
                     "text": "De bloemen worden gezien in het land, de zangtijd nadert, en de stem van de tortelduif wordt gehoord in ons land.",
-                    "html": "<span class=\"groom-speaks\"><i>De bloemen <sup class=\"note-marker\" data-note=\"40\">40</sup>worden gezien in het land, de zangtijd <sup class=\"note-marker\" data-note=\"41\">41</sup>nadert, en de stem van de tortelduif wordt gehoord in ons land.</i></span>",
+                    "html": "<span class=\"groom-speaks\"><i>De bloemen <sup class=\"note-marker\" data-note=\"40\">40</sup>worden gezien in het land, <sup class=\"note-marker\" data-note=\"41\">41</sup>de zangtijd nadert, en de stem van de tortelduif wordt gehoord in ons land.</i></span>",
                     "sv1888": "De bloemen worden gezien in het land, de zangtijd genaakt, en de stem der tortelduif wordt gehoord in ons land.",
                     "notes": [
                         {
@@ -1257,7 +1257,7 @@
                 {
                     "verse": 15,
                     "text": "Vangt u ons de vossen, de kleine vossen, die de wijngaarden verderven, want onze wijngaarden hebben jonge druifjes.",
-                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><span class=\"groom-speaks\"><i>Vangt u ons <sup class=\"note-marker\" data-note=\"55\">55</sup>de <sup class=\"note-marker\" data-note=\"c\">c</sup>vossen, de kleine vossen, die de wijngaarden verderven, want onze wijngaarden <sup class=\"note-marker\" data-note=\"56\">56</sup>hebben jonge druifjes.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><span class=\"groom-speaks\"><i>Vangt u ons <sup class=\"note-marker\" data-note=\"55\">55</sup>de <sup class=\"note-marker\" data-note=\"c\">c</sup>vossen, de kleine vossen, die de wijngaarden verderven, want onze wijngaarden hebben <sup class=\"note-marker\" data-note=\"56\">56</sup>jonge druifjes.</i></span>",
                     "sv1888": "Vangt gijlieden ons de vossen, de kleine vossen, die de wijngaarden verderven, want onze wijngaarden hebben jonge druifjes.",
                     "notes": [
                         {
@@ -1449,7 +1449,7 @@
                 {
                     "verse": 3,
                     "text": "De wachters, die in de stad omgingen, vonden mij: ik zei: Hebt u Die gezien, Die mijn ziel liefheeft?",
-                    "html": "<sup class=\"note-marker\" data-note=\"6\">6</sup><span class=\"bride-speaks\"><i>De wachters, die in de stad omgingen, vonden mij: <sup class=\"note-marker\" data-note=\"7\">7</sup>ik zei: <span class=\"bride-speaks\"><i>Hebt u Die gezien, Die mijn ziel liefheeft?</i></span></i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"6\">6</sup><span class=\"bride-speaks\"><i>De wachters, die in de stad omgingen, vonden mij: ik zei: <sup class=\"note-marker\" data-note=\"7\">7</sup><span class=\"bride-speaks\"><i>Hebt u Die gezien, Die mijn ziel liefheeft?</i></span></i></span>",
                     "sv1888": "De wachters, die in de stad omgingen, vonden mij: ik zeide: Hebt gij Dien gezien, Dien mijn ziel liefheeft?",
                     "notes": [
                         {
@@ -1616,7 +1616,7 @@
                 {
                     "verse": 8,
                     "text": "Die allemaal zwaarden houden, geleerd ten oorlog, elk met zijn zwaard aan zijn heup, vanwege de schrik in de nacht.",
-                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"chorus-speaks\"><i>Die allemaal zwaarden houden, <sup class=\"note-marker\" data-note=\"25\">25</sup>geleerd ten oorlog, elk <sup class=\"note-marker\" data-note=\"26\">26</sup>met zijn zwaard aan zijn <sup class=\"note-marker\" data-note=\"27\">27</sup>heup, vanwege de schrik in de nacht.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"chorus-speaks\"><i>Die allemaal zwaarden houden, <sup class=\"note-marker\" data-note=\"25\">25</sup>geleerd ten oorlog, elk <sup class=\"note-marker\" data-note=\"26\">26</sup>met zijn zwaard aan zijn heup, <sup class=\"note-marker\" data-note=\"27\">27</sup>vanwege de schrik in de nacht.</i></span>",
                     "sv1888": "Die altemaal zwaarden houden, geleerd ten oorlog, elk hebbende zijn zwaard aan zijn heup, vanwege den schrik des nachts.",
                     "notes": [
                         {
@@ -1684,7 +1684,7 @@
                 {
                     "verse": 10,
                     "text": "De pilaren daarvan maakte hij van zilver, haar vloer van goud, haar gehemelte van purper; het binnenste was bespreid met de liefde van de dochters van Jeruzalem.",
-                    "html": "<sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"chorus-speaks\"><i>De pilaren daarvan maakte hij van zilver, <sup class=\"note-marker\" data-note=\"31\">31</sup>haar vloer van goud, <sup class=\"note-marker\" data-note=\"32\">32</sup>haar gehemelte van purper; het binnenste was <sup class=\"note-marker\" data-note=\"33\">33</sup>bespreid met de liefde van de dochters van Jeruzalem.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"chorus-speaks\"><i>De pilaren daarvan maakte hij van zilver, haar <sup class=\"note-marker\" data-note=\"31\">31</sup>vloer van goud, haar <sup class=\"note-marker\" data-note=\"32\">32</sup>gehemelte van purper; het binnenste was <sup class=\"note-marker\" data-note=\"33\">33</sup>bespreid met de liefde van de dochters van Jeruzalem.</i></span>",
                     "sv1888": "De pilaren derzelve maakte hij van zilver, haar vloer van goud, haar gehemelte van purper; het binnenste was bespreid met de liefde van de dochteren van Jeruzalem.",
                     "notes": [
                         {
@@ -1717,7 +1717,7 @@
                 {
                     "verse": 11,
                     "text": "Ga uit, en aanschouw, dochters van Sion! de koning Salomo, met de kroon, waarmee Hem Zijn moeder kroonde op de dag van Zijn bruiloft, en op de dag van de vreugde van Zijn hart.",
-                    "html": "<sup class=\"note-marker\" data-note=\"34\">34</sup><span class=\"chorus-speaks\"><i>Ga uit, en aanschouw, <sup class=\"note-marker\" data-note=\"35\">35</sup>dochters van Sion! de koning Salomo, met de kroon, <sup class=\"note-marker\" data-note=\"36\">36</sup>waarmee Hem Zijn moeder kroonde op de dag <sup class=\"note-marker\" data-note=\"37\">37</sup>van Zijn bruiloft, en op de dag van de vreugde van Zijn hart.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"34\">34</sup><span class=\"chorus-speaks\"><i>Ga uit, en aanschouw, <sup class=\"note-marker\" data-note=\"35\">35</sup>dochters van Sion! de koning Salomo, met de kroon, <sup class=\"note-marker\" data-note=\"36\">36</sup>waarmee Hem Zijn moeder kroonde op de dag van <sup class=\"note-marker\" data-note=\"37\">37</sup>Zijn bruiloft, en op de dag van de vreugde van Zijn hart.</i></span>",
                     "sv1888": "Gaat uit, en aanschouwt, gij, dochteren van Sion! den koning Salomo, met de kroon, waarmede Hem Zijn moeder kroonde op den dag Zijner bruiloft, en op den dag der vreugde Zijns harten.",
                     "notes": [
                         {
@@ -2062,7 +2062,7 @@
                 {
                     "verse": 8,
                     "text": "Bij Mij van de Libanon af, o bruid! kom bij Mij van de Libanon af; zie van de top van Amana, van de top van Senir en van Hermon, van de woningen van de leeuwinnen, van de bergen van de luipaarden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup><span class=\"groom-speaks\"><i>Bij Mij van de Libanon af, <sup class=\"note-marker\" data-note=\"27\">27</sup>o bruid! kom bij Mij van de <sup class=\"note-marker\" data-note=\"28\">28</sup>Libanon af; zie van de <sup class=\"note-marker\" data-note=\"29\">29</sup>top van <sup class=\"note-marker\" data-note=\"30\">30</sup>Amana, van de top <sup class=\"note-marker\" data-note=\"31\">31</sup>van Senir en <sup class=\"note-marker\" data-note=\"32\">32</sup>van Hermon, van de woningen <sup class=\"note-marker\" data-note=\"33\">33</sup>van de leeuwinnen, van de bergen van de <sup class=\"note-marker\" data-note=\"34\">34</sup>luipaarden.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup><span class=\"groom-speaks\"><i>Bij Mij van de Libanon af, <sup class=\"note-marker\" data-note=\"27\">27</sup>o bruid! kom bij Mij van de <sup class=\"note-marker\" data-note=\"28\">28</sup>Libanon af; zie van de <sup class=\"note-marker\" data-note=\"29\">29</sup>top van <sup class=\"note-marker\" data-note=\"30\">30</sup>Amana, van de top van <sup class=\"note-marker\" data-note=\"31\">31</sup>Senir en van <sup class=\"note-marker\" data-note=\"32\">32</sup>Hermon, van de woningen <sup class=\"note-marker\" data-note=\"33\">33</sup>van de leeuwinnen, <sup class=\"note-marker\" data-note=\"34\">34</sup>van de bergen van de luipaarden.</i></span>",
                     "sv1888": "Bij Mij van den Libanon af, o bruid! kom bij Mij van den Libanon af; zie van den top van Amana, van den top van Senir en van Hermon, van de woningen der leeuwinnen, van de bergen der luipaarden.",
                     "notes": [
                         {
@@ -2176,7 +2176,7 @@
                 {
                     "verse": 10,
                     "text": "Hoe mooi is uw uitnemende liefde, Mijn zus, o bruid! hoeveel beter is uw uitnemende liefde dan wijn, en de reuk van uw oliën dan alle specerijen!",
-                    "html": "<sup class=\"note-marker\" data-note=\"42\">42</sup><span class=\"groom-speaks\"><i>Hoe mooi is uw uitnemende liefde, Mijn zus, o bruid! hoeveel beter is uw uitnemende liefde dan <sup class=\"note-marker\" data-note=\"43\">43</sup>wijn, en de reuk <sup class=\"note-marker\" data-note=\"44\">44</sup>van uw oliën dan alle <sup class=\"note-marker\" data-note=\"45\">45</sup>specerijen!</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"42\">42</sup><span class=\"groom-speaks\"><i>Hoe mooi is uw uitnemende liefde, Mijn zus, o bruid! hoeveel beter is uw uitnemende liefde dan <sup class=\"note-marker\" data-note=\"43\">43</sup>wijn, en de reuk van <sup class=\"note-marker\" data-note=\"44\">44</sup>uw oliën dan alle <sup class=\"note-marker\" data-note=\"45\">45</sup>specerijen!</i></span>",
                     "sv1888": "Hoe schoon is uw uitnemende liefde, Mijn zuster, o bruid! hoeveel beter is uw uitnemende liefde dan wijn, en de reuk uwer oliën dan alle specerijen!",
                     "notes": [
                         {
@@ -2308,7 +2308,7 @@
                 {
                     "verse": 14,
                     "text": "Nardus en saffraan, kalmus en kaneel, met allerlei bomen van wierook, mirre en aloë, en ook alle voornaamste specerijen.",
-                    "html": "<span class=\"groom-speaks\"><i>Nardus en saffraan, <sup class=\"note-marker\" data-note=\"58\">58</sup>kalmus en kaneel, met allerlei <sup class=\"note-marker\" data-note=\"59\">59</sup>bomen van wierook, mirre en <sup class=\"note-marker\" data-note=\"60\">60</sup>aloë, en ook <sup class=\"note-marker\" data-note=\"61\">61</sup>alle voornaamste <sup class=\"note-marker\" data-note=\"62\">62</sup>specerijen.</i></span>",
+                    "html": "<span class=\"groom-speaks\"><i>Nardus en saffraan, <sup class=\"note-marker\" data-note=\"58\">58</sup>kalmus en kaneel, met allerlei <sup class=\"note-marker\" data-note=\"59\">59</sup>bomen van wierook, mirre en <sup class=\"note-marker\" data-note=\"60\">60</sup>aloë, en ook <sup class=\"note-marker\" data-note=\"61\">61</sup>alle voornaamste specerijen.<sup class=\"note-marker\" data-note=\"62\">62</sup></i></span>",
                     "sv1888": "Nardus en saffraan, kalmus en kaneel, met allerlei bomen van wierook, mirre en aloë, mitsgaders alle voornaamste specerijen.",
                     "notes": [
                         {
@@ -2624,7 +2624,7 @@
                 {
                     "verse": 5,
                     "text": "Ik stond op, om mijn Liefste open te doen; en mijn handen drupten van mirre, en mijn vingers van vloeiende mirre, op de handvaten van het slot.",
-                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"bride-speaks\"><i>Ik stond op, om mijn Liefste open te doen; en mijn handen drupten <sup class=\"note-marker\" data-note=\"24\">24</sup>van mirre, en mijn vingers <sup class=\"note-marker\" data-note=\"25\">25</sup>van vloeiende <sup class=\"note-marker\" data-note=\"26\">26</sup>mirre, op de <sup class=\"note-marker\" data-note=\"27\">27</sup>handvaten van het slot.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"bride-speaks\"><i>Ik stond op, om mijn Liefste open te doen; en mijn handen drupten <sup class=\"note-marker\" data-note=\"24\">24</sup>van mirre, en mijn vingers van <sup class=\"note-marker\" data-note=\"25\">25</sup>vloeiende mirre, <sup class=\"note-marker\" data-note=\"26\">26</sup>op de <sup class=\"note-marker\" data-note=\"27\">27</sup>handvaten van het slot.</i></span>",
                     "sv1888": "Ik stond op, om mijn Liefste open te doen; en mijn handen drupten van mirre, en mijn vingers van vloeiende mirre, op de handvaten des slots.",
                     "notes": [
                         {
@@ -2663,7 +2663,7 @@
                 {
                     "verse": 6,
                     "text": "Ik deed mijn Liefste open, maar mijn Liefste was geweken, Hij was doorgegaan; mijn ziel ging uit vanwege Zijn spreken; ik zocht Hem, maar ik vond Hem niet, ik riep Hem, maar Hij antwoordde mij niet.",
-                    "html": "<sup class=\"note-marker\" data-note=\"28\">28</sup><span class=\"bride-speaks\"><i>Ik deed mijn Liefste open, maar mijn Liefste <sup class=\"note-marker\" data-note=\"29\">29</sup>was geweken, Hij was doorgegaan; <sup class=\"note-marker\" data-note=\"30\">30</sup>mijn ziel ging <sup class=\"note-marker\" data-note=\"31\">31</sup>uit vanwege Zijn spreken; <sup class=\"note-marker\" data-note=\"b\">b</sup>ik zocht Hem, maar <sup class=\"note-marker\" data-note=\"32\">32</sup>ik vond Hem niet, ik riep Hem, maar Hij antwoordde mij niet.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"28\">28</sup><span class=\"bride-speaks\"><i>Ik deed mijn Liefste open, maar mijn Liefste <sup class=\"note-marker\" data-note=\"29\">29</sup>was geweken, <sup class=\"note-marker\" data-note=\"30\">30</sup>Hij was doorgegaan; <sup class=\"note-marker\" data-note=\"31\">31</sup>mijn ziel ging uit <sup class=\"note-marker\" data-note=\"32\">32</sup>vanwege Zijn spreken; <sup class=\"note-marker\" data-note=\"b\">b</sup>ik zocht Hem, maar <sup class=\"note-marker\" data-note=\"33\">33</sup>ik vond Hem niet, ik riep Hem, maar Hij antwoordde mij niet.</i></span>",
                     "sv1888": "Ik deed mijn Liefste open, maar mijn Liefste was geweken, Hij was doorgegaan; mijn ziel ging uit vanwege Zijn spreken; ik zocht Hem, maar ik vond Hem niet, ik riep Hem, doch Hij antwoordde mij niet.",
                     "notes": [
                         {
@@ -2722,7 +2722,7 @@
                 {
                     "verse": 7,
                     "text": "De wachters, die in de stad omgingen, vonden mij, zij sloegen mij, zij verwondden mij; de wachters op de muren namen mijn sluier van mij.",
-                    "html": "<span class=\"bride-speaks\"><i>De wachters, die in de stad omgingen, <sup class=\"note-marker\" data-note=\"34\">34</sup>vonden mij, <sup class=\"note-marker\" data-note=\"35\">35</sup>zij sloegen mij, zij verwondden mij; de wachters op de muren namen mijn <sup class=\"note-marker\" data-note=\"36\">36</sup>sluier van mij.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"34\">34</sup><span class=\"bride-speaks\"><i>De wachters, die in de stad omgingen, <sup class=\"note-marker\" data-note=\"35\">35</sup>vonden mij, <sup class=\"note-marker\" data-note=\"36\">36</sup>zij sloegen mij, zij verwondden mij; de wachters op de muren namen mijn <sup class=\"note-marker\" data-note=\"37\">37</sup>sluier van mij.</i></span>",
                     "sv1888": "De wachters, die in de stad omgingen, vonden mij, zij sloegen mij, zij verwondden mij; de wachters op de muren namen mijn sluier van mij.",
                     "notes": [
                         {
@@ -2755,7 +2755,7 @@
                 {
                     "verse": 8,
                     "text": "Ik bezweer u, dochters van Jeruzalem! als u mijn Liefste vindt, wat zult u Hem aanzeggen? Dat ik ziek ben van liefde.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"bride-speaks\"><i>Ik bezweer u, <sup class=\"note-marker\" data-note=\"38\">38</sup>dochters van Jeruzalem! <sup class=\"note-marker\" data-note=\"39\">39</sup>als u mijn Liefste vindt, <sup class=\"note-marker\" data-note=\"40\">40</sup>wat zult u Hem aanzeggen? Dat ik ziek <span class=\"ov-added\">ben</span> van liefde.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><sup class=\"note-marker\" data-note=\"38\">38</sup><span class=\"bride-speaks\"><i>Ik bezweer u, <sup class=\"note-marker\" data-note=\"39\">39</sup>dochters van Jeruzalem! <sup class=\"note-marker\" data-note=\"40\">40</sup>als u mijn Liefste vindt, <sup class=\"note-marker\" data-note=\"41\">41</sup>wat zult u Hem aanzeggen? Dat ik ziek <span class=\"ov-added\">ben</span> van liefde.</i></span>",
                     "sv1888": "Ik bezweer u, gij dochters van Jeruzalem! indien gij mijn Liefste vindt, wat zult gij Hem aanzeggen? Dat ik krank ben van liefde.",
                     "notes": [
                         {
@@ -2802,7 +2802,7 @@
                 {
                     "verse": 9,
                     "text": "Wat is uw Liefste meer dan een ander liefste, o u mooiste onder de vrouwen! wat is uw Liefste meer dan een ander liefste, dat u ons zo bezworen hebt!",
-                    "html": "<span class=\"chorus-speaks\"><i>Wat <span class=\"ov-added\">is</span> uw Liefste meer <sup class=\"note-marker\" data-note=\"42\">42</sup>dan een ander liefste, <sup class=\"note-marker\" data-note=\"43\">43</sup>o u mooiste onder de vrouwen! <sup class=\"note-marker\" data-note=\"44\">44</sup>wat <span class=\"ov-added\">is</span> uw Liefste meer dan een ander liefste, dat u ons zo bezworen hebt!</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"42\">42</sup><span class=\"chorus-speaks\"><i>Wat <span class=\"ov-added\">is</span> uw Liefste meer <sup class=\"note-marker\" data-note=\"43\">43</sup>dan een ander liefste, <sup class=\"note-marker\" data-note=\"44\">44</sup>o u mooiste onder de vrouwen! <sup class=\"note-marker\" data-note=\"45\">45</sup>wat <span class=\"ov-added\">is</span> uw Liefste meer dan een ander liefste, dat u ons zo bezworen hebt!</i></span>",
                     "sv1888": "Wat is uw Liefste meer dan een ander liefste, o gij schoonste onder de vrouwen! wat is uw Liefste meer dan een ander liefste, dat gij ons zo bezworen hebt!",
                     "notes": [
                         {
@@ -2835,7 +2835,7 @@
                 {
                     "verse": 10,
                     "text": "Mijn Liefste is blank en rood, Hij draagt de banier boven tienduizend.",
-                    "html": "<span class=\"bride-speaks\"><i>Mijn Liefste <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"46\">46</sup>blank en rood, <sup class=\"note-marker\" data-note=\"47\">47</sup>Hij draagt de banier <sup class=\"note-marker\" data-note=\"48\">48</sup>boven tienduizend.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"46\">46</sup><span class=\"bride-speaks\"><i>Mijn Liefste <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"47\">47</sup>blank en rood, <sup class=\"note-marker\" data-note=\"48\">48</sup>Hij draagt de banier <sup class=\"note-marker\" data-note=\"49\">49</sup>boven tienduizend.</i></span>",
                     "sv1888": "Mijn Liefste is blank en rood, Hij draagt de banier boven tien duizend.",
                     "notes": [
                         {
@@ -2868,7 +2868,7 @@
                 {
                     "verse": 11,
                     "text": "Zijn hoofd is van het fijnste goud, van het dichtste goud; Zijn haarlokken zijn gekruld, zwart als een raaf.",
-                    "html": "<span class=\"bride-speaks\"><i>Zijn hoofd <span class=\"ov-added\">is</span> van het fijnste goud, van het dichtste goud; Zijn <sup class=\"note-marker\" data-note=\"50\">50</sup>haarlokken <sup class=\"note-marker\" data-note=\"51\">51</sup>zijn gekruld, zwart als een raaf.</i></span>",
+                    "html": "<span class=\"bride-speaks\"><i>Zijn hoofd <span class=\"ov-added\">is</span> van <sup class=\"note-marker\" data-note=\"50\">50</sup>het fijnste goud, van <sup class=\"note-marker\" data-note=\"51\">51</sup>het dichtste goud; Zijn haarlokken zijn <sup class=\"note-marker\" data-note=\"52\">52</sup>gekruld, <sup class=\"note-marker\" data-note=\"53\">53</sup>zwart als een raaf.</i></span>",
                     "sv1888": "Zijn hoofd is van het fijnste goud, van het dichtste goud; Zijn haarlokken zijn gekruld, zwart als een raaf.",
                     "notes": [
                         {
@@ -2901,7 +2901,7 @@
                 {
                     "verse": 12,
                     "text": "Zijn ogen zijn als van de duiven bij de waterstromen, met melk gewassen, staand als in kasjes van de ringen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"bride-speaks\"><i>Zijn ogen zijn als van de duiven <sup class=\"note-marker\" data-note=\"54\">54</sup>bij de waterstromen, met melk gewassen, <sup class=\"note-marker\" data-note=\"55\">55</sup>staand als in kasjes van de ringen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"bride-speaks\"><i>Zijn ogen zijn <sup class=\"note-marker\" data-note=\"54\">54</sup>als van de duiven <sup class=\"note-marker\" data-note=\"55\">55</sup>bij de waterstromen, <sup class=\"note-marker\" data-note=\"56\">56</sup>met melk gewassen, <sup class=\"note-marker\" data-note=\"57\">57</sup>staand als in kasjes van de ringen.</i></span>",
                     "sv1888": "Zijn ogen zijn als der duiven bij de waterstromen, met melk gewassen, staande als in kasjes der ringen.",
                     "notes": [
                         {
@@ -2955,7 +2955,7 @@
                 {
                     "verse": 13,
                     "text": "Zijn wangen zijn als een bed van specerijen, als geurende torentjes; Zijn lippen zijn als leliën, druppend van vloeiende mirre.",
-                    "html": "<span class=\"bride-speaks\"><i>Zijn wangen zijn als een bed van specerijen, als geurende <sup class=\"note-marker\" data-note=\"58\">58</sup>torentjes; Zijn lippen zijn als leliën, druppend van <sup class=\"note-marker\" data-note=\"59\">59</sup>vloeiende mirre.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"58\">58</sup><span class=\"bride-speaks\"><i>Zijn wangen zijn als een bed van specerijen, als <sup class=\"note-marker\" data-note=\"59\">59</sup>geurende torentjes; <sup class=\"note-marker\" data-note=\"60\">60</sup>Zijn lippen zijn als leliën, druppend van <sup class=\"note-marker\" data-note=\"61\">61</sup>vloeiende mirre.</i></span>",
                     "sv1888": "Zijn wangen zijn als een bed van specerijen, als welriekende torentjes; Zijn lippen zijn als leliën, druppende van vloeiende mirre.",
                     "notes": [
                         {
@@ -2988,7 +2988,7 @@
                 {
                     "verse": 14,
                     "text": "Zijn handen zijn als gouden ringen, gevuld met turkoois; Zijn buik is als blinkend elpenbeen, overtrokken met saffieren.",
-                    "html": "<span class=\"bride-speaks\"><i>Zijn handen zijn als gouden ringen, gevuld met turkoois; <sup class=\"note-marker\" data-note=\"62\">62</sup>Zijn buik <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"63\">63</sup>als blinkend <sup class=\"note-marker\" data-note=\"64\">64</sup>elpenbeen, overtrokken met saffieren.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"62\">62</sup><span class=\"bride-speaks\"><i>Zijn handen zijn als gouden ringen, gevuld met <sup class=\"note-marker\" data-note=\"63\">63</sup>turkoois; <sup class=\"note-marker\" data-note=\"64\">64</sup>Zijn buik <span class=\"ov-added\">is</span> als <sup class=\"note-marker\" data-note=\"65\">65</sup>blinkend elpenbeen, <sup class=\"note-marker\" data-note=\"66\">66</sup>overtrokken met saffieren.</i></span>",
                     "sv1888": "Zijn handen zijn als gouden ringen, gevuld met turkoois; Zijn buik is als blinkend elpenbeen, overtogen met saffieren.",
                     "notes": [
                         {
@@ -3027,7 +3027,7 @@
                 {
                     "verse": 15,
                     "text": "Zijn benen zijn als marmeren pilaren, gegrond op voeten van het dichtste goud; Zijn gestalte is als de Libanon, uitverkoren als de ceders.",
-                    "html": "<span class=\"bride-speaks\"><i>Zijn benen zijn als marmeren pilaren, gegrond op voeten van het dichtste goud; Zijn gestalte <span class=\"ov-added\">is</span> als de Libanon, <sup class=\"note-marker\" data-note=\"67\">67</sup>uitverkoren als de ceders.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"67\">67</sup><span class=\"bride-speaks\"><i>Zijn benen zijn als marmeren pilaren, gegrond op voeten van het dichtste goud; Zijn gestalte <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"68\">68</sup>als de Libanon, <sup class=\"note-marker\" data-note=\"69\">69</sup>uitverkoren als de ceders.</i></span>",
                     "sv1888": "Zijn schenkelen zijn als marmeren pilaren, gegrond op voeten van het dichtste goud; Zijn gestalte is als de Libanon, uitverkoren als de cederen.",
                     "notes": [
                         {
@@ -3054,7 +3054,7 @@
                 {
                     "verse": 16,
                     "text": "Zijn gehemelte is enkel zoetigheid, en al wat aan Hem is, is geheel begeerlijk. Zulk een is mijn Liefste; ja, zulk een is mijn Vriend, u dochters van Jeruzalem!",
-                    "html": "<span class=\"bride-speaks\"><i>Zijn gehemelte <span class=\"ov-added\">is</span> enkel zoetigheid, en al wat aan Hem <span class=\"ov-added\">is</span>, <span class=\"ov-added\">is</span> geheel begeerlijk. Zulk een <span class=\"ov-added\">is</span> mijn Liefste; <sup class=\"note-marker\" data-note=\"70\">70</sup>ja, zulk een <span class=\"ov-added\">is</span> mijn Vriend, u dochters van Jeruzalem!</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"70\">70</sup><span class=\"bride-speaks\"><i>Zijn gehemelte <span class=\"ov-added\">is</span> enkel zoetigheid, en <sup class=\"note-marker\" data-note=\"71\">71</sup>al wat aan Hem <span class=\"ov-added\">is</span>, <span class=\"ov-added\">is</span> geheel begeerlijk. Zulk een <span class=\"ov-added\">is</span> mijn Liefste; <sup class=\"note-marker\" data-note=\"72\">72</sup>ja, zulk een <span class=\"ov-added\">is</span> mijn Vriend, u dochters van Jeruzalem!</i></span>",
                     "sv1888": "Zijn gehemelte is enkel zoetigheid, en al wat aan Hem is, is gans begeerlijk. Zulk een is mijn Liefste; ja, zulk een is mijn Vriend, gij dochters van Jeruzalem!",
                     "notes": [
                         {
@@ -3097,7 +3097,7 @@
                 {
                     "verse": 1,
                     "text": "Waar is uw Liefste heengegaan, o u mooiste onder de vrouwen? Waarheen heeft uw Liefste het aangezicht gewend, opdat wij Hem met u zoeken?",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"chorus-speaks\"><i>Waar is uw Liefste heengegaan, o u mooiste onder de vrouwen? Waarheen heeft uw Liefste <sup class=\"note-marker\" data-note=\"2\">2</sup>het aangezicht <sup class=\"note-marker\" data-note=\"3\">3</sup>gewend, opdat wij Hem met u zoeken?</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"chorus-speaks\"><i>Waar is uw Liefste heengegaan, o u mooiste onder de vrouwen? Waarheen heeft uw Liefste <sup class=\"note-marker\" data-note=\"2\">2</sup>het aangezicht gewend, <sup class=\"note-marker\" data-note=\"3\">3</sup>opdat wij Hem met u zoeken?</i></span>",
                     "sv1888": "Waar is uw Liefste heengegaan, o gij schoonste onder de vrouwen? Waarheen heeft uw Liefste het aangezicht gewend, opdat wij Hem met u zoeken?",
                     "notes": [
                         {
@@ -3257,7 +3257,7 @@
                 {
                     "verse": 5,
                     "text": "Wend uw ogen van Mij af, want zij doen Mij geweld aan; uw haar is als een kudde geiten, die het gras van Gilead afscheren.",
-                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup><span class=\"groom-speaks\"><i>Wend uw ogen <sup class=\"note-marker\" data-note=\"18\">18</sup>van Mij af, want <sup class=\"note-marker\" data-note=\"19\">19</sup>zij doen Mij geweld aan; <sup class=\"note-marker\" data-note=\"20\">20</sup>uw haar <span class=\"ov-added\">is</span> als een kudde geiten, die <sup class=\"note-marker\" data-note=\"21\">21</sup>het gras van Gilead afscheren.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup><span class=\"groom-speaks\"><i>Wend uw ogen <sup class=\"note-marker\" data-note=\"18\">18</sup>van Mij af, want <sup class=\"note-marker\" data-note=\"19\">19</sup>zij doen Mij geweld aan; <sup class=\"note-marker\" data-note=\"20\">20</sup>uw haar <span class=\"ov-added\">is</span> als een kudde geiten, die het gras <sup class=\"note-marker\" data-note=\"21\">21</sup>van Gilead afscheren.</i></span>",
                     "sv1888": "Wend uw ogen van Mij af, want zij doen Mij geweld aan; uw haar is als een kudde geiten, die het gras van Gilead afscheren.",
                     "notes": [
                         {
@@ -3326,7 +3326,7 @@
                 {
                     "verse": 8,
                     "text": "Er zijn zestig koninginnen en tachtig bijvrouwen, en maagden zonder getal.",
-                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"groom-speaks\"><i>Er zijn <sup class=\"note-marker\" data-note=\"25\">25</sup>zestig koninginnen en tachtig <sup class=\"note-marker\" data-note=\"26\">26</sup>bijvrouwen, en <sup class=\"note-marker\" data-note=\"27\">27</sup>maagden zonder getal.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"groom-speaks\"><i>Er zijn <sup class=\"note-marker\" data-note=\"25\">25</sup>zestig koninginnen en <sup class=\"note-marker\" data-note=\"26\">26</sup>tachtig <sup class=\"note-marker\" data-note=\"27\">27</sup>bijvrouwen, en <sup class=\"note-marker\" data-note=\"28\">28</sup>maagden zonder getal.</i></span>",
                     "sv1888": "Er zijn zestig koninginnen en tachtig bijwijven, en maagden zonder getal.",
                     "notes": [
                         {
@@ -3365,7 +3365,7 @@
                 {
                     "verse": 9,
                     "text": "Eén enige is Mijn duif, Mijn volmaakte, de enige van haar moeder, zij is de zuivere van degene, die haar gebaard heeft; als de dochters haar zien, zo zullen zij haar welgelukzalig roemen, de koninginnen en de bijvrouwen; en zij zullen haar prijzen.",
-                    "html": "<span class=\"groom-speaks\"><i>Eén enige is Mijn duif, Mijn volmaakte, <sup class=\"note-marker\" data-note=\"29\">29</sup>de enige van haar moeder, zij is <sup class=\"note-marker\" data-note=\"30\">30</sup>de zuivere <sup class=\"note-marker\" data-note=\"31\">31</sup>van degene, die haar gebaard heeft; als <sup class=\"note-marker\" data-note=\"32\">32</sup>de dochters <sup class=\"note-marker\" data-note=\"33\">33</sup>haar zien, zo zullen zij haar welgelukzalig roemen, de koninginnen en de bijvrouwen; en <sup class=\"note-marker\" data-note=\"34\">34</sup>zij <sup class=\"note-marker\" data-note=\"35\">35</sup>zullen haar prijzen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"29\">29</sup><span class=\"groom-speaks\"><i>Eén enige is Mijn duif, Mijn volmaakte, <sup class=\"note-marker\" data-note=\"30\">30</sup>de enige van haar moeder, zij is <sup class=\"note-marker\" data-note=\"31\">31</sup>de zuivere <sup class=\"note-marker\" data-note=\"32\">32</sup>van degene, die haar gebaard heeft; als <sup class=\"note-marker\" data-note=\"33\">33</sup>de dochters <sup class=\"note-marker\" data-note=\"34\">34</sup>haar zien, zo zullen zij haar welgelukzalig roemen, de koninginnen en de bijvrouwen; en zij <sup class=\"note-marker\" data-note=\"35\">35</sup>zullen haar <sup class=\"note-marker\" data-note=\"36\">36</sup>prijzen.</i></span>",
                     "sv1888": "Een enige is Mijn duive, Mijn volmaakte, de enige harer moeder, zij is de zuivere dergenen, die haar gebaard heeft; als de dochters haar zien, zo zullen zij haar welgelukzalig roemen, de koninginnen en de bijwijven; en zij zullen haar prijzen.",
                     "notes": [
                         {
@@ -3422,7 +3422,7 @@
                 {
                     "verse": 10,
                     "text": "Wie is zij, die er uitziet als de dageraad, mooi, zoals de maan, zuiver als de zon, schrikkelijk als slagorden met banieren?",
-                    "html": "<span class=\"chorus-speaks\"><i>Wie <span class=\"ov-added\">is</span> zij, die er <sup class=\"note-marker\" data-note=\"37\">37</sup>uitziet <sup class=\"note-marker\" data-note=\"38\">38</sup>als de dageraad, mooi, zoals <sup class=\"note-marker\" data-note=\"39\">39</sup>de maan, <sup class=\"note-marker\" data-note=\"40\">40</sup>zuiver <sup class=\"note-marker\" data-note=\"41\">41</sup>als de zon, <sup class=\"note-marker\" data-note=\"42\">42</sup>schrikkelijk als slagorden met banieren?</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"37\">37</sup><span class=\"chorus-speaks\"><i>Wie <span class=\"ov-added\">is</span> zij, die er <sup class=\"note-marker\" data-note=\"38\">38</sup>uitziet <sup class=\"note-marker\" data-note=\"39\">39</sup>als de dageraad, mooi, zoals <sup class=\"note-marker\" data-note=\"40\">40</sup>de maan, <sup class=\"note-marker\" data-note=\"41\">41</sup>zuiver <sup class=\"note-marker\" data-note=\"42\">42</sup>als de zon, <sup class=\"note-marker\" data-note=\"43\">43</sup>schrikkelijk als slagorden met banieren?</i></span>",
                     "sv1888": "Wie is zij, die er uitziet als de dageraad, schoon, gelijk de maan, zuiver als de zon, schrikkelijk als slagorden met banieren?",
                     "notes": [
                         {
@@ -3473,7 +3473,7 @@
                 {
                     "verse": 11,
                     "text": "Ik ben tot de notenhof afgegaan om de groene vruchten van de vallei te zien; om te zien, of de wijnstok bloeide, de granaatbomen uitbotten.",
-                    "html": "<span class=\"bride-speaks\"><i>Ik ben tot de <sup class=\"note-marker\" data-note=\"44\">44</sup>notenhof afgegaan om de <sup class=\"note-marker\" data-note=\"45\">45</sup>groene vruchten <sup class=\"note-marker\" data-note=\"46\">46</sup>van de vallei te zien; om te zien, of de <sup class=\"note-marker\" data-note=\"47\">47</sup>wijnstok bloeide, de granaatbomen <sup class=\"note-marker\" data-note=\"48\">48</sup>uitbotten.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"44\">44</sup><span class=\"bride-speaks\"><i>Ik ben tot de <sup class=\"note-marker\" data-note=\"45\">45</sup>notenhof afgegaan om de <sup class=\"note-marker\" data-note=\"46\">46</sup>groene vruchten <sup class=\"note-marker\" data-note=\"47\">47</sup>van de vallei te zien; om te zien, of de <sup class=\"note-marker\" data-note=\"48\">48</sup>wijnstok bloeide, <sup class=\"note-marker\" data-note=\"49\">49</sup>de granaatbomen <sup class=\"note-marker\" data-note=\"50\">50</sup>uitbotten.</i></span>",
                     "sv1888": "Ik ben tot den notenhof afgegaan om de groene vruchten der vallei te zien; om te zien, of de wijnstok bloeide, de granaatbomen uitbotten.",
                     "notes": [
                         {
@@ -3524,7 +3524,7 @@
                 {
                     "verse": 12,
                     "text": "Voordat ik het wist, zette mij mijn ziel op de wagens van mijn vrijwillig volk.",
-                    "html": "<span class=\"bride-speaks\"><i>Voordat ik het wist, zette mij mijn ziel op de wagens <sup class=\"note-marker\" data-note=\"51\">51</sup>van mijn <sup class=\"note-marker\" data-note=\"b\">b</sup>vrijwillig volk.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"51\">51</sup><span class=\"bride-speaks\"><i>Voordat ik het wist, <sup class=\"note-marker\" data-note=\"52\">52</sup>zette mij mijn ziel op de wagens <sup class=\"note-marker\" data-note=\"53\">53</sup>van mijn <sup class=\"note-marker\" data-note=\"b\">b</sup>vrijwillig volk.</i></span>",
                     "sv1888": "Eer ik het wist, zette mij mijn ziel op de wagens van mijn vrijwillig volk.",
                     "notes": [
                         {
@@ -3565,7 +3565,7 @@
                 {
                     "verse": 13,
                     "text": "Keer terug, keer terug, o Sulammith! Keer terug, keer terug, dat wij u mogen aanzien. Wat ziet u de Sulammith aan? Zij is als een rei van twee legers.",
-                    "html": "<span class=\"chorus-speaks\"><i>Keer terug, keer terug, o Sulammith! Keer terug, keer terug, dat <sup class=\"note-marker\" data-note=\"54\">54</sup>wij u mogen <sup class=\"note-marker\" data-note=\"55\">55</sup>aanzien. <sup class=\"note-marker\" data-note=\"56\">56</sup>Wat ziet u de Sulammith aan? Zij is als <sup class=\"note-marker\" data-note=\"57\">57</sup>een rei <sup class=\"note-marker\" data-note=\"58\">58</sup>van twee legers.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><span class=\"chorus-speaks\"><i>Keer terug, keer terug, <sup class=\"note-marker\" data-note=\"55\">55</sup>o Sulammith! Keer terug, keer terug, dat <sup class=\"note-marker\" data-note=\"56\">56</sup>wij u mogen <sup class=\"note-marker\" data-note=\"57\">57</sup>aanzien. <sup class=\"note-marker\" data-note=\"58\">58</sup>Wat ziet u de Sulammith aan? Zij is als <sup class=\"note-marker\" data-note=\"59\">59</sup>een rei <sup class=\"note-marker\" data-note=\"60\">60</sup>van twee legers.</i></span>",
                     "sv1888": "Keer weder, keer weder, o Sulammith! Keer weder, keer weder, dat wij u mogen aanzien. Wat ziet gijlieden de Sulammith aan? Zij is als een rei van twee heiren.",
                     "notes": [
                         {
@@ -3632,7 +3632,7 @@
                 {
                     "verse": 1,
                     "text": "Hoe mooi zijn uw gangen in de schoenen, u prinsendochter! de omdraaiingen van uw heupen zijn als kostbare ketens, het werk van de handen van een kunstenaar.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"groom-speaks\"><i>Hoe mooi zijn <sup class=\"note-marker\" data-note=\"2\">2</sup>uw gangen in de schoenen, <sup class=\"note-marker\" data-note=\"3\">3</sup>u prinsendochter! de <sup class=\"note-marker\" data-note=\"4\">4</sup>omdraaiingen van uw heupen zijn <sup class=\"note-marker\" data-note=\"5\">5</sup>als kostbare ketens, het werk van de handen van een kunstenaar<sup class=\"note-marker\" data-note=\"6\">6</sup>.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"groom-speaks\"><i>Hoe mooi zijn <sup class=\"note-marker\" data-note=\"2\">2</sup>uw gangen in de schoenen, <sup class=\"note-marker\" data-note=\"3\">3</sup>u prinsendochter! de <sup class=\"note-marker\" data-note=\"4\">4</sup>omdraaiingen van uw heupen zijn <sup class=\"note-marker\" data-note=\"5\">5</sup>als kostbare ketens, het werk van de handen <sup class=\"note-marker\" data-note=\"6\">6</sup>van een kunstenaar.</i></span>",
                     "sv1888": "Hoe schoon zijn uw gangen in de schoenen, gij prinsendochter! de omdraaiingen uwer heupen zijn als kostelijke ketens, zijnde het werk van de handen eens kunstenaars.",
                     "notes": [
                         {
@@ -3739,7 +3739,7 @@
                 {
                     "verse": 4,
                     "text": "Uw hals is als een ivoren toren, uw ogen zijn als de vijvers te Hesbon, bij de poort van Bath-Rabbim; uw neus is als de toren van Libanon, die tegen Damascus ziet.",
-                    "html": "<sup class=\"note-marker\" data-note=\"12\">12</sup><span class=\"groom-speaks\"><i>Uw hals is <sup class=\"note-marker\" data-note=\"13\">13</sup>als een ivoren toren, <sup class=\"note-marker\" data-note=\"14\">14</sup>uw ogen zijn als de vijvers te <sup class=\"note-marker\" data-note=\"15\">15</sup>Hesbon, <sup class=\"note-marker\" data-note=\"16\">16</sup>bij de poort van <sup class=\"note-marker\" data-note=\"17\">17</sup>Bath-Rabbim; uw neus is als <sup class=\"note-marker\" data-note=\"18\">18</sup>de toren van Libanon, <sup class=\"note-marker\" data-note=\"19\">19</sup>die tegen <sup class=\"note-marker\" data-note=\"20\">20</sup>Damascus ziet.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"12\">12</sup><span class=\"groom-speaks\"><i>Uw hals is <sup class=\"note-marker\" data-note=\"13\">13</sup>als een ivoren toren, <sup class=\"note-marker\" data-note=\"14\">14</sup>uw ogen zijn als de vijvers te <sup class=\"note-marker\" data-note=\"15\">15</sup>Hesbon, <sup class=\"note-marker\" data-note=\"16\">16</sup>bij de poort van Bath-Rabbim; <sup class=\"note-marker\" data-note=\"17\">17</sup>uw neus is als <sup class=\"note-marker\" data-note=\"18\">18</sup>de toren van Libanon, <sup class=\"note-marker\" data-note=\"19\">19</sup>die tegen <sup class=\"note-marker\" data-note=\"20\">20</sup>Damascus ziet.</i></span>",
                     "sv1888": "Uw hals is als een elpenbenen toren, uw ogen zijn als de vijvers te Hesbon, bij de poort van Bath-rabbim; uw neus is als de toren van Libanon, die tegen Damaskus ziet.",
                     "notes": [
                         {
@@ -3917,7 +3917,7 @@
                 {
                     "verse": 8,
                     "text": "Ik zei: Ik zal op de palmboom klimmen, ik zal zijn takken grijpen; zo zullen dan uw borsten zijn als druiftrossen aan de wijnstok, en de reuk van uw neus als appelen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"31\">31</sup><span class=\"groom-speaks\"><i>Ik zei: Ik zal op de palmboom klimmen, <sup class=\"note-marker\" data-note=\"33\">33</sup>ik zal zijn takken grijpen; <sup class=\"note-marker\" data-note=\"34\">34</sup>zo zullen dan uw borsten zijn als druiftrossen aan de wijnstok, en de reuk <sup class=\"note-marker\" data-note=\"35\">35</sup>van uw neus als <sup class=\"note-marker\" data-note=\"36\">36</sup>appelen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"31\">31</sup><span class=\"groom-speaks\"><i>Ik zei: <sup class=\"note-marker\" data-note=\"32\">32</sup>Ik zal op de palmboom klimmen, <sup class=\"note-marker\" data-note=\"33\">33</sup>ik zal zijn takken grijpen; <sup class=\"note-marker\" data-note=\"34\">34</sup>zo zullen dan uw borsten zijn als druiftrossen aan de wijnstok, en de reuk van <sup class=\"note-marker\" data-note=\"35\">35</sup>uw neus als <sup class=\"note-marker\" data-note=\"36\">36</sup>appelen.</i></span>",
                     "sv1888": "Ik zeide: Ik zal op den palmboom klimmen, ik zal zijn takken grijpen; zo zullen dan uw borsten zijn als druiftrossen aan den wijnstok, en de reuk van uw neus als appelen.",
                     "notes": [
                         {
@@ -4043,7 +4043,7 @@
                 {
                     "verse": 11,
                     "text": "Kom, mijn Liefste! laat ons uitgaan in het veld, laat ons overnachten op de dorpen.",
-                    "html": "<span class=\"bride-speaks\"><i>Kom, mijn Liefste! <sup class=\"note-marker\" data-note=\"44\">44</sup>laat ons uitgaan <sup class=\"note-marker\" data-note=\"45\">45</sup>in het <sup class=\"note-marker\" data-note=\"46\">46</sup>veld, laat ons overnachten op de dorpen.</i></span>",
+                    "html": "<span class=\"bride-speaks\"><i>Kom, mijn Liefste! <sup class=\"note-marker\" data-note=\"44\">44</sup>laat ons uitgaan <sup class=\"note-marker\" data-note=\"45\">45</sup>in het veld, <sup class=\"note-marker\" data-note=\"46\">46</sup>laat ons overnachten <sup class=\"note-marker\" data-note=\"47\">47</sup>op de dorpen.</i></span>",
                     "sv1888": "Kom, mijn Liefste! laat ons uitgaan in het veld, laat ons vernachten op de dorpen.",
                     "notes": [
                         {
@@ -4076,7 +4076,7 @@
                 {
                     "verse": 12,
                     "text": "Laat ons vroeg ons opmaken naar de wijnbergen, laat ons zien, of de wijnstok bloeit, de jonge druifjes zich opendoen, de granaatappelbomen uitbotten; daar zal ik U mijn uitnemende liefde geven.",
-                    "html": "<span class=\"bride-speaks\"><i>Laat ons vroeg ons opmaken <sup class=\"note-marker\" data-note=\"48\">48</sup>naar de wijnbergen, laat ons zien, of de wijnstok bloeit, <sup class=\"note-marker\" data-note=\"49\">49</sup>de jonge druifjes <sup class=\"note-marker\" data-note=\"50\">50</sup>zich opendoen, de granaatappelbomen uitbotten; <sup class=\"note-marker\" data-note=\"51\">51</sup>daar zal ik U <sup class=\"note-marker\" data-note=\"52\">52</sup>mijn uitnemende liefde geven.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"48\">48</sup><span class=\"bride-speaks\"><i>Laat ons vroeg ons opmaken <sup class=\"note-marker\" data-note=\"49\">49</sup>naar de wijnbergen, laat ons zien, of de wijnstok bloeit, <sup class=\"note-marker\" data-note=\"50\">50</sup>de jonge druifjes <sup class=\"note-marker\" data-note=\"51\">51</sup>zich opendoen, de granaatappelbomen uitbotten; <sup class=\"note-marker\" data-note=\"52\">52</sup>daar zal ik U <sup class=\"note-marker\" data-note=\"53\">53</sup>mijn uitnemende liefde geven.</i></span>",
                     "sv1888": "Laat ons vroeg ons opmaken naar de wijnbergen, laat ons zien, of de wijnstok bloeit, de jonge druifjes zich opendoen, de granaatappelbomen uitbotten; daar zal ik U mijn uitnemende liefde geven.",
                     "notes": [
                         {
@@ -4121,7 +4121,7 @@
                 {
                     "verse": 13,
                     "text": "De dudaim geven reuk, en aan onze deuren zijn allerlei edele vruchten, nieuwe en oude; o mijn Liefste! die heb ik voor U weggelegd.",
-                    "html": "<span class=\"bride-speaks\"><i>De dudaim <sup class=\"note-marker\" data-note=\"54\">54</sup>geven reuk, en <sup class=\"note-marker\" data-note=\"55\">55</sup>aan onze deuren zijn <sup class=\"note-marker\" data-note=\"56\">56</sup>allerlei edele vruchten, <sup class=\"note-marker\" data-note=\"57\">57</sup>nieuwe en oude; o mijn Liefste! <sup class=\"note-marker\" data-note=\"58\">58</sup>die heb ik voor U weggelegd.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><span class=\"bride-speaks\"><i>De dudaim <sup class=\"note-marker\" data-note=\"55\">55</sup>geven reuk, en <sup class=\"note-marker\" data-note=\"56\">56</sup>aan onze deuren zijn <sup class=\"note-marker\" data-note=\"57\">57</sup>allerlei edele vruchten, <sup class=\"note-marker\" data-note=\"58\">58</sup>nieuwe en oude; o mijn Liefste! <sup class=\"note-marker\" data-note=\"59\">59</sup>die heb ik voor U weggelegd.</i></span>",
                     "sv1888": "De dudaim geven reuk, en aan onze deuren zijn allerlei edele vruchten, nieuwe en oude; o mijn Liefste! die heb ik voor U weggelegd.",
                     "notes": [
                         {
@@ -4287,7 +4287,7 @@
                 {
                     "verse": 4,
                     "text": "Ik bezweer u, dochters van Jeruzalem! dat u die liefde niet opwekt, noch wakker maakt, voordat het haar lust!",
-                    "html": "<sup class=\"note-marker\" data-note=\"11\">11</sup><sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"bride-speaks\"><i>Ik bezweer u, dochters van <sup class=\"note-marker\" data-note=\"12\">12</sup>Jeruzalem! dat u die liefde niet opwekt, noch wakker maakt, voordat het haar lust!</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"11\">11</sup><sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"bride-speaks\"><i>Ik bezweer u, dochters van Jeruzalem! <sup class=\"note-marker\" data-note=\"12\">12</sup>dat u die liefde niet opwekt, noch wakker maakt, voordat het haar lust!</i></span>",
                     "sv1888": "Ik bezweer u, gij dochteren van Jeruzalem! dat gij die liefde niet opwekt, noch wakker maakt, totdat het dezelve lust!",
                     "notes": [
                         {
@@ -4511,7 +4511,7 @@
                 {
                     "verse": 9,
                     "text": "Zo zij een muur is, wij zullen een paleis van zilver op haar bouwen; en zo zij een deur is, wij zullen haar rondom bezetten met cederen planken.",
-                    "html": "<sup class=\"note-marker\" data-note=\"35\">35</sup><span class=\"chorus-speaks\"><i>Zo <sup class=\"note-marker\" data-note=\"36\">36</sup>zij een <sup class=\"note-marker\" data-note=\"37\">37</sup>muur is, <sup class=\"note-marker\" data-note=\"38\">38</sup>wij zullen <sup class=\"note-marker\" data-note=\"39\">39</sup>een paleis <sup class=\"note-marker\" data-note=\"40\">40</sup>van zilver <sup class=\"note-marker\" data-note=\"41\">41</sup>op haar bouwen; en zo <sup class=\"note-marker\" data-note=\"42\">42</sup>zij een deur is, wij zullen <sup class=\"note-marker\" data-note=\"43\">43</sup>haar rondom <sup class=\"note-marker\" data-note=\"44\">44</sup>bezetten met cederen planken.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"35\">35</sup><span class=\"chorus-speaks\"><i>Zo <sup class=\"note-marker\" data-note=\"36\">36</sup>zij een <sup class=\"note-marker\" data-note=\"37\">37</sup>muur is, <sup class=\"note-marker\" data-note=\"38\">38</sup>wij zullen <sup class=\"note-marker\" data-note=\"39\">39</sup>een paleis <sup class=\"note-marker\" data-note=\"40\">40</sup>van zilver <sup class=\"note-marker\" data-note=\"41\">41</sup>op haar bouwen; en zo <sup class=\"note-marker\" data-note=\"42\">42</sup>zij een deur is, wij zullen haar <sup class=\"note-marker\" data-note=\"43\">43</sup>rondom bezetten <sup class=\"note-marker\" data-note=\"44\">44</sup>met cederen planken.</i></span>",
                     "sv1888": "Zo zij een muur is, wij zullen een paleis van zilver op haar bouwen; en zo zij een deur is, wij zullen haar rondom bezetten met cederen planken.",
                     "notes": [
                         {
@@ -4619,7 +4619,7 @@
                 {
                     "verse": 11,
                     "text": "Salomo had een wijngaard, te Baäl-Hamon; hij gaf deze wijngaard aan de hoeders, een ieder bracht voor de vrucht daarvan duizend zilverlingen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"50\">50</sup><span class=\"bride-speaks\"><i>Salomo had een wijngaard, <sup class=\"note-marker\" data-note=\"51\">51</sup>te Baäl-Hamon; <sup class=\"note-marker\" data-note=\"52\">52</sup>hij gaf deze wijngaard aan <sup class=\"note-marker\" data-note=\"53\">53</sup>de hoeders, een ieder bracht voor de vrucht daarvan duizend <sup class=\"note-marker\" data-note=\"54\">54</sup><sup class=\"note-marker\" data-note=\"55\">55</sup>zilverlingen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"50\">50</sup><span class=\"bride-speaks\"><i>Salomo had een wijngaard, <sup class=\"note-marker\" data-note=\"51\">51</sup>te Baäl-Hamon; <sup class=\"note-marker\" data-note=\"52\">52</sup>hij gaf deze wijngaard aan <sup class=\"note-marker\" data-note=\"53\">53</sup>de hoeders, een ieder bracht voor de vrucht daarvan <sup class=\"note-marker\" data-note=\"54\">54</sup>duizend <sup class=\"note-marker\" data-note=\"55\">55</sup>zilverlingen.</i></span>",
                     "sv1888": "Salomo had een wijngaard, te Baäl-hamon; hij gaf dezen wijngaard aan de hoeders, een ieder bracht voor deszelfs vrucht duizend zilverlingen.",
                     "notes": [
                         {
@@ -4703,7 +4703,7 @@
                 {
                     "verse": 13,
                     "text": "O u bewoonster van de hoven! de metgezellen merken op uw stem; doe ze Mij horen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"61\">61</sup><span class=\"groom-speaks\"><i>O u bewoonster <sup class=\"note-marker\" data-note=\"62\">62</sup>van de hoven! <sup class=\"note-marker\" data-note=\"63\">63</sup>de metgezellen merken op uw stem; doe <sup class=\"note-marker\" data-note=\"64\">64</sup>ze Mij horen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"61\">61</sup><span class=\"groom-speaks\"><i>O u bewoonster <sup class=\"note-marker\" data-note=\"62\">62</sup>van de hoven! <sup class=\"note-marker\" data-note=\"63\">63</sup>de metgezellen merken op uw stem; doe ze <sup class=\"note-marker\" data-note=\"64\">64</sup>Mij horen.</i></span>",
                     "sv1888": "O gij bewoonster der hoven! de metgezellen merken op uw stem; doe ze Mij horen.",
                     "notes": [
                         {

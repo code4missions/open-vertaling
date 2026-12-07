@@ -561,7 +561,7 @@
                 {
                     "verse": 1,
                     "text": "Ik zei in mijn hart: Nu, nu dan, ik zal u beproeven door vreugde; daarom zie het goede aan; maar zie, ook dat was zinloosheid.",
-                    "html": "Ik zei in mijn hart:<sup class=\"note-marker\" data-note=\"1\">1</sup> <span class=\"direct-speech\"><i>Nu, nu dan, ik zal u beproeven door vreugde; daarom <sup class=\"note-marker\" data-note=\"3\">3</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>zie het goede aan; maar zie, <sup class=\"note-marker\" data-note=\"4\">4</sup>ook dat was zinloosheid.</i></span>",
+                    "html": "Ik zei in mijn hart: <sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"direct-speech\"><i>Nu, nu dan, <sup class=\"note-marker\" data-note=\"2\">2</sup>ik zal u beproeven door vreugde; daarom <sup class=\"note-marker\" data-note=\"3\">3</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>zie het goede aan; maar zie, <sup class=\"note-marker\" data-note=\"4\">4</sup>ook dat was zinloosheid.</i></span>",
                     "sv1888": "Ik zeide in mijn hart: Nu, welaan, ik zal u beproeven door vreugde; derhalve zie het goede aan; maar zie, ook dat was ijdelheid.",
                     "notes": [
                         {
@@ -1276,7 +1276,7 @@
                 {
                     "verse": 25,
                     "text": "(Want wie zou ervan eten, of wie zou zich daartoe haasten, meer dan ik zelf?)",
-                    "html": "(Want <sup class=\"note-marker\" data-note=\"69\">69</sup>wie zou ervan eten, of wie zou zich daartoe haasten, meer dan ik zelf?)",
+                    "html": "(Want <sup class=\"note-marker\" data-note=\"69\">69</sup>wie zou ervan eten, of wie zou zich daartoe <sup class=\"note-marker\" data-note=\"70\">70</sup>haasten, meer dan ik zelf?)",
                     "sv1888": "(Want wie zou er van eten, of wie zou zich daartoe haasten, meer dan ik zelf?)",
                     "notes": [
                         {
@@ -4978,7 +4978,7 @@
                 {
                     "verse": 2,
                     "text": "Elk ding overkomt hun, gelijk aan alle anderen; hetzelfde overkomt de rechtvaardige en de goddeloze, de goede en de reine, als de onreine; zo die, die offert, als die, die niet offert; zoals de goede, zo ook de zondaar, die, die zweert, gelijk die, die de eed vreest.",
-                    "html": "<sup class=\"note-marker\" data-note=\"6\">6</sup>Elk ding overkomt hun, gelijk <sup class=\"note-marker\" data-note=\"8\">8</sup>aan alle anderen; <sup class=\"note-marker\" data-note=\"9\">9</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>hetzelfde overkomt de rechtvaardige en de goddeloze, de goede en de reine, als de onreine; zo <sup class=\"note-marker\" data-note=\"10\">10</sup>die, die offert, als die, die niet offert; zoals de goede, zo ook de zondaar, <sup class=\"note-marker\" data-note=\"11\">11</sup>die, die zweert, gelijk die, <sup class=\"note-marker\" data-note=\"12\">12</sup>die de eed vreest.",
+                    "html": "<sup class=\"note-marker\" data-note=\"6\">6</sup>Elk ding <sup class=\"note-marker\" data-note=\"7\">7</sup>overkomt hun, gelijk aan <sup class=\"note-marker\" data-note=\"8\">8</sup>alle anderen; <sup class=\"note-marker\" data-note=\"9\">9</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>hetzelfde overkomt de rechtvaardige en de goddeloze, de goede en de reine, als de onreine; zo <sup class=\"note-marker\" data-note=\"10\">10</sup>die, die offert, als die, die niet offert; zoals de goede, zo ook de zondaar, die, <sup class=\"note-marker\" data-note=\"11\">11</sup>die zweert, gelijk die, <sup class=\"note-marker\" data-note=\"12\">12</sup>die de eed vreest.",
                     "sv1888": "Alle ding wedervaart hun, gelijk aan alle anderen; enerlei wedervaart den rechtvaardige en den goddeloze, den goede en den reine, als den onreine; zo dien, die offert, als dien, die niet offert; gelijk den goede, alzo ook den zondaar, dien, die zweert, gelijk dien, die den eed vreest.",
                     "notes": [
                         {
@@ -5398,7 +5398,7 @@
                 {
                     "verse": 16,
                     "text": "Toen zei ik: Wijsheid is beter dan kracht, hoewel de wijsheid van de arme veracht, en zijn woorden niet waren gehoord geweest.",
-                    "html": "Toen zei ik:<sup class=\"note-marker\" data-note=\"b\">b</sup> <span class=\"direct-speech\"><i>Wijsheid <span class=\"ov-added\">is</span> beter dan kracht, hoewel de wijsheid van de arme veracht, en zijn woorden <sup class=\"note-marker\" data-note=\"53\">53</sup>niet waren gehoord geweest.</i></span>",
+                    "html": "Toen zei ik: <sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"direct-speech\"><i>Wijsheid <span class=\"ov-added\">is</span> beter dan kracht, hoewel de wijsheid van de arme veracht, en zijn woorden <sup class=\"note-marker\" data-note=\"53\">53</sup>niet waren gehoord geweest.</i></span>",
                     "sv1888": "Toen zeide ik: Wijsheid is beter dan kracht, hoewel de wijsheid des armen veracht, en zijn woorden niet waren gehoord geweest.",
                     "notes": [
                         {
@@ -6393,7 +6393,7 @@
                 {
                     "verse": 8,
                     "text": "Maar als de mens veel jaren leeft, en verblijdt zich in die alle, zo laat hem ook gedenken aan de dagen van de duisternis, want die zullen veel zijn; en al wat gekomen is, is zinloosheid.",
-                    "html": "Maar als de mens veel jaren leeft, en verblijdt zich in die alle, zo laat hem ook gedenken <sup class=\"note-marker\" data-note=\"25\">25</sup>aan de dagen van de duisternis, want die zullen veel zijn; <sup class=\"note-marker\" data-note=\"26\">26</sup>en al wat gekomen <span class=\"ov-added\">is</span>,<sup class=\"note-marker\" data-note=\"27\">27</sup> <span class=\"ov-added\">is</span> zinloosheid.",
+                    "html": "Maar als de mens veel jaren leeft, en verblijdt zich in die alle, zo laat hem ook gedenken <sup class=\"note-marker\" data-note=\"25\">25</sup>aan de dagen van de duisternis, want die zullen veel zijn; <sup class=\"note-marker\" data-note=\"26\">26</sup>en al wat gekomen <span class=\"ov-added\">is</span>, <sup class=\"note-marker\" data-note=\"27\">27</sup><span class=\"ov-added\">is</span> zinloosheid.",
                     "sv1888": "Maar indien de mens veel jaren heeft, en verblijdt zich in die allen, zo laat hem ook gedenken aan de dagen der duisternis, want die zullen veel zijn; en al wat gekomen is, is ijdelheid.",
                     "notes": [
                         {

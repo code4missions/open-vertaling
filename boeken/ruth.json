@@ -28,7 +28,7 @@
                 {
                     "verse": 1,
                     "text": "In de dagen, als de richters richtten, zo gebeurde het, dat er honger in het land was; daarom trok een man van Bethlehem-Juda, om als vreemdeling te verkeren in de velden van Moab, hij, en zijn huisvrouw, en zijn twee zonen.",
-                    "html": "In de dagen, als de <sup class=\"note-marker\" data-note=\"1\">1</sup>richters richtten, zo gebeurde het, dat er honger in <sup class=\"note-marker\" data-note=\"2\">2</sup>het land was; daarom trok een man van <sup class=\"note-marker\" data-note=\"3\">3</sup>Bethlehem-Juda, om als vreemdeling te verkeren in de <sup class=\"note-marker\" data-note=\"4\">4</sup>velden van Moab, hij, en zijn huisvrouw, en zijn twee zonen.",
+                    "html": "In de dagen, als de <sup class=\"note-marker\" data-note=\"1\">1</sup>richters richtten, zo gebeurde het, dat er honger in het <sup class=\"note-marker\" data-note=\"2\">2</sup>land was; daarom trok een man van <sup class=\"note-marker\" data-note=\"3\">3</sup>Bethlehem-Juda, om als vreemdeling te verkeren in de <sup class=\"note-marker\" data-note=\"4\">4</sup>velden van Moab, hij, en zijn huisvrouw, en zijn twee zonen.",
                     "sv1888": "In de dagen, als de richters richtten, zo geschiedde het, dat er honger in het land was; daarom toog een man van Bethlehem-juda, om als vreemdeling te verkeren in de velden Moabs, hij, en zijn huisvrouw, en zijn twee zonen.",
                     "notes": [
                         {
@@ -321,7 +321,7 @@
                 {
                     "verse": 15,
                     "text": "Daarom zei zij: Zie, uw schoonzus is teruggekeerd tot haar volk en tot haar goden; keert u ook terug, uw schoonzus na.",
-                    "html": "Daarom zei zij: <span class=\"direct-speech\"><i>Zie, uw <sup class=\"note-marker\" data-note=\"30\">30</sup>schoonzus is teruggekeerd tot haar volk en tot <sup class=\"note-marker\" data-note=\"31\">31</sup>haar goden; keert u ook terug, uw schoonzus na.</i></span>",
+                    "html": "Daarom zei <sup class=\"note-marker\" data-note=\"29\">29</sup>zij: <span class=\"direct-speech\"><i>Zie, uw <sup class=\"note-marker\" data-note=\"30\">30</sup>schoonzus is teruggekeerd tot haar volk en tot <sup class=\"note-marker\" data-note=\"31\">31</sup>haar goden; keert u ook terug, uw schoonzus na.</i></span>",
                     "sv1888": "Daarom zeide zij: Zie, uw zwagerin is wedergekeerd tot haar volk en tot haar goden; keer gij ook weder, uw zwagerin na.",
                     "notes": [
                         {
@@ -502,7 +502,7 @@
                 {
                     "verse": 1,
                     "text": "Naomi nu had een bloedvriend van haar man, een man, geweldig van vermogen, van het geslacht van Elimelech; en zijn naam was Boaz.",
-                    "html": "Naomi nu had een <sup class=\"note-marker\" data-note=\"1\">1</sup>bloedvriend van <sup class=\"note-marker\" data-note=\"2\">2</sup>haar man, een man, geweldig van vermogen, van het geslacht van Elimelech; en zijn naam was <sup class=\"note-marker\" data-note=\"a\">a</sup>Boaz.",
+                    "html": "Naomi nu had een <sup class=\"note-marker\" data-note=\"1\">1</sup>bloedvriend van haar <sup class=\"note-marker\" data-note=\"2\">2</sup>man, een man, geweldig van vermogen, van het geslacht van Elimelech; en zijn naam was <sup class=\"note-marker\" data-note=\"a\">a</sup>Boaz.",
                     "sv1888": "Naomi nu had een bloedvriend van haar man, een man, geweldig van vermogen, van het geslacht van Elimelech; en zijn naam was Boaz.",
                     "notes": [
                         {
@@ -579,7 +579,7 @@
                 {
                     "verse": 4,
                     "text": "En zie, Boaz kwam van Bethlehem, en zei tot de maaiers: JAHWEH zij met u! En zij zeiden tot hem: JAHWEH zegene u!",
-                    "html": "En zie, Boaz kwam van Bethlehem, en zei tot de maaiers: <span class=\"direct-speech\"><i>JAHWEH zij met u!</i></span> En zij zeiden tot hem: <span class=\"direct-speech\"><i>JAHWEH zegene u!</i></span>",
+                    "html": "En zie, Boaz kwam van Bethlehem, en zei tot de maaiers: <span class=\"direct-speech\"><i>JAHWEH zij met u!</i></span> En zij zeiden tot hem: <span class=\"direct-speech\"><i>JAHWEH <sup class=\"note-marker\" data-note=\"7\">7</sup>zegene u!</i></span>",
                     "sv1888": "En ziet, Boaz kwam van Bethlehem, en zeide tot de maaiers: De HEERE zij met ulieden! En zij zeiden tot hem: De HEERE zegene u!",
                     "notes": [
                         {
@@ -756,7 +756,7 @@
                 {
                     "verse": 13,
                     "text": "En zij zei: Laat mij genade vinden in uw ogen, mijn heer, omdat u mij getroost hebt, en omdat u naar het hart van uw dienstmaagd gesproken hebt, hoewel ik niet ben, zoals één van uw dienaressen.",
-                    "html": "En zij zei:<sup class=\"note-marker\" data-note=\"23\">23</sup> <span class=\"direct-speech\"><i>Laat mij genade vinden in uw ogen, mijn heer, omdat u mij getroost hebt, en omdat <sup class=\"note-marker\" data-note=\"24\">24</sup>u naar het hart van uw dienstmaagd gesproken hebt, hoewel ik niet ben, <sup class=\"note-marker\" data-note=\"25\">25</sup>zoals één van uw dienaressen.</i></span>",
+                    "html": "En zij zei: <sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"direct-speech\"><i>Laat mij genade vinden in uw ogen, mijn heer, omdat u mij getroost hebt, en omdat u <sup class=\"note-marker\" data-note=\"24\">24</sup>naar het hart van uw dienstmaagd gesproken hebt, hoewel ik <sup class=\"note-marker\" data-note=\"25\">25</sup>niet ben, zoals één van uw dienaressen.</i></span>",
                     "sv1888": "En zij zeide: Laat mij genade vinden in uw ogen, mijn heer, dewijl gij mij getroost hebt, en dewijl gij naar het hart uwer dienstmaagd gesproken hebt, hoewel ik niet ben, gelijk een uwer dienstmaagden.",
                     "notes": [
                         {
@@ -863,7 +863,7 @@
                 {
                     "verse": 19,
                     "text": "Toen zei haar schoonmoeder tot haar: Waar hebt u vandaag opgeraapt, en waar hebt u gewerkt? Gezegend zij, die u gekend heeft! En zij verhaalde haar schoonmoeder, bij wie zij gewerkt had, en zei: De naam van de man, bij wie ik vandaag gewerkt heb, is Boaz.",
-                    "html": "Toen zei haar schoonmoeder tot haar: <span class=\"direct-speech\"><i>Waar hebt u vandaag opgeraapt, en waar hebt u <sup class=\"note-marker\" data-note=\"33\">33</sup>gewerkt? <sup class=\"note-marker\" data-note=\"34\">34</sup>Gezegend zij, die u <sup class=\"note-marker\" data-note=\"35\">35</sup>gekend heeft!</i></span> En zij verhaalde haar schoonmoeder, bij wie zij gewerkt had, en zei: <span class=\"direct-speech\"><i>De naam van de man, bij wie ik vandaag gewerkt heb, is Boaz.</i></span>",
+                    "html": "Toen zei <sup class=\"note-marker\" data-note=\"32\">32</sup>haar schoonmoeder tot haar: <span class=\"direct-speech\"><i>Waar hebt u vandaag opgeraapt, en waar hebt u <sup class=\"note-marker\" data-note=\"33\">33</sup>gewerkt? <sup class=\"note-marker\" data-note=\"34\">34</sup>Gezegend zij, die u <sup class=\"note-marker\" data-note=\"35\">35</sup>gekend heeft!</i></span> En zij verhaalde haar schoonmoeder, bij wie zij gewerkt had, en zei: <span class=\"direct-speech\"><i>De naam van de man, bij wie ik vandaag gewerkt heb, is Boaz.</i></span>",
                     "sv1888": "Toen zeide haar schoonmoeder tot haar: Waar hebt gij heden opgelezen, en waar hebt gij gewrocht? Gezegend zij, die u gekend heeft! En zij verhaalde haar schoonmoeder, bij wien zij gewrocht had, en zeide: De naam des mans, bij welken ik heden gewrocht heb, is Boaz.",
                     "notes": [
                         {
@@ -935,7 +935,7 @@
                 {
                     "verse": 21,
                     "text": "En Ruth, de Moabietische, zei: Ook, omdat hij tot mij gezegd heeft: U zult u houden bij de jongens, die ik heb, totdat zij de gehele oogst, die ik heb, zullen hebben voltooid.",
-                    "html": "En Ruth, de Moabietische, zei:<sup class=\"note-marker\" data-note=\"41\">41</sup> <span class=\"direct-speech\"><i>Ook, omdat hij tot mij gezegd heeft: U zult u houden bij de jongens, die ik heb, totdat zij de gehele oogst, die ik heb, zullen hebben voltooid.</i></span>",
+                    "html": "En Ruth, de Moabietische, zei: <sup class=\"note-marker\" data-note=\"41\">41</sup><span class=\"direct-speech\"><i>Ook, omdat hij tot mij gezegd heeft: U zult u houden bij de jongens, die ik heb, totdat zij de gehele oogst, die ik heb, zullen hebben voltooid.</i></span>",
                     "sv1888": "En Ruth, de Moabietische, zeide: Ook, omdat hij tot mij gezegd heeft: Gij zult u houden bij de jongens, die ik heb, totdat zij den gansen oogst, die ik heb, zullen hebben voleindigd.",
                     "notes": [
                         {
@@ -1215,7 +1215,7 @@
                 {
                     "verse": 14,
                     "text": "Zo lag zij neer aan zijn voetdeksel tot de morgen toe; en stond op, voordat de één de ander kennen kon; want hij zei: Het worde niet bekend, dat een vrouw op de dorsvloer gekomen is.",
-                    "html": "Zo lag zij neer aan zijn voetdeksel tot de morgen toe; en stond op, voordat de één de ander kennen kon; want hij zei:<sup class=\"note-marker\" data-note=\"20\">20</sup> <span class=\"direct-speech\"><i>Het worde niet bekend, dat een vrouw op de dorsvloer gekomen is.</i></span>",
+                    "html": "Zo lag zij neer aan zijn voetdeksel tot de morgen toe; en stond op, voordat de <sup class=\"note-marker\" data-note=\"19\">19</sup>één de ander kennen kon; want hij zei: <sup class=\"note-marker\" data-note=\"20\">20</sup><span class=\"direct-speech\"><i>Het worde niet bekend, dat een vrouw op de dorsvloer gekomen is.</i></span>",
                     "sv1888": "Alzo lag zij neder aan zijn voetdeksel tot den morgen toe; en zij stond op, eer dat de een den ander kennen kon; want hij zeide: Het worde niet bekend, dat een vrouw op den dorsvloer gekomen is.",
                     "notes": [
                         {
@@ -1251,7 +1251,7 @@
                 {
                     "verse": 16,
                     "text": "Zij nu kwam tot haar schoonmoeder, die zei: Wie bent u, mijn dochter? En zij verhaalde haar alles, wat die man haar gedaan had.",
-                    "html": "Zij nu kwam tot haar schoonmoeder, die zei: <span class=\"direct-speech\"><i>Wie bent u, mijn dochter?</i></span> En zij verhaalde haar alles, wat die man haar gedaan had.",
+                    "html": "Zij nu kwam tot haar schoonmoeder, die zei: <sup class=\"note-marker\" data-note=\"22\">22</sup><span class=\"direct-speech\"><i>Wie bent u, mijn dochter?</i></span> En zij verhaalde haar alles, wat die man haar gedaan had.",
                     "sv1888": "Zij nu kwam tot haar schoonmoeder, dewelke zeide: Wie zijt gij, mijn dochter? En zij verhaalde haar alles, wat die man haar gedaan had.",
                     "notes": [
                         {
@@ -1360,7 +1360,7 @@
                 {
                     "verse": 3,
                     "text": "Toen zei hij tot die losser: Het stuk land, dat van onze broer Elimelech was, heeft Naomi, die uit het land van de Moabieten teruggekomen is, verkocht;",
-                    "html": "Toen zei hij tot die losser: <span class=\"direct-speech\"><i>Het stuk land, dat van <sup class=\"note-marker\" data-note=\"7\">7</sup>onze broer Elimelech was, heeft Naomi, die uit het land van de Moabieten teruggekomen is, <sup class=\"note-marker\" data-note=\"8\">8</sup>verkocht;</i></span>",
+                    "html": "Toen zei hij tot die losser: <span class=\"direct-speech\"><i>Het stuk land, dat van onze <sup class=\"note-marker\" data-note=\"7\">7</sup>broer Elimelech was, heeft Naomi, die uit het land van de Moabieten teruggekomen is, <sup class=\"note-marker\" data-note=\"8\">8</sup>verkocht;</i></span>",
                     "sv1888": "Toen zeide hij tot dien losser: Het stuk lands, dat van onzen broeder Elimelech was, heeft Naomi, die uit der Moabieten land wedergekomen is, verkocht;",
                     "notes": [
                         {
@@ -1381,7 +1381,7 @@
                 {
                     "verse": 4,
                     "text": "En ik heb gezegd: Ik zal het voor uw oor openbaren, en zeggen: Aanvaard het in aanwezigheid van de inwoners, en in aanwezigheid van de oudsten van mijn volk; zo u het zult lossen, los het; en zo men het ook niet zou lossen, verklaar het mij, dat ik het weet; want er is niemand, behalve u, die het lost, en ik na u. Toen zei hij: Ik zal het lossen.",
-                    "html": "<span class=\"direct-speech\"><i>En ik heb <sup class=\"note-marker\" data-note=\"9\">9</sup>gezegd: <sup class=\"note-marker\" data-note=\"10\">10</sup>Ik zal het voor uw oor openbaren, en zeggen:<sup class=\"note-marker\" data-note=\"11\">11</sup> <span class=\"direct-speech\"><i>Aanvaard het in aanwezigheid van de inwoners, en in aanwezigheid van de oudsten van mijn volk; zo u het zult lossen, los het; en zo men het ook niet zou lossen, verklaar het mij, dat ik het weet; want er is niemand, behalve u, die het lost, en ik <sup class=\"note-marker\" data-note=\"12\">12</sup>na u.</i></span></i></span> Toen zei hij: <span class=\"direct-speech\"><i>Ik zal het lossen.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En ik heb <sup class=\"note-marker\" data-note=\"9\">9</sup>gezegd: <sup class=\"note-marker\" data-note=\"10\">10</sup>Ik zal het voor uw oor openbaren, en zeggen: <sup class=\"note-marker\" data-note=\"11\">11</sup><span class=\"direct-speech\"><i>Aanvaard het in aanwezigheid van de inwoners, en in aanwezigheid van de oudsten van mijn volk; zo u het zult lossen, los het; en zo men het ook niet zou lossen, verklaar het mij, dat ik het weet; want er is niemand, behalve u, die het lost, en ik <sup class=\"note-marker\" data-note=\"12\">12</sup>na u.</i></span></i></span> Toen zei hij: <span class=\"direct-speech\"><i>Ik zal het lossen.</i></span>",
                     "sv1888": "En ik heb gezegd: Ik zal het voor uw oor openbaren, zeggende: Aanvaard het in tegenwoordigheid der inwoners, en in tegenwoordigheid der oudsten mijns volks; zo gij het zult lossen, los het; en zo men het ook niet zou lossen, verklaar het mij, dat ik het wete; want er is niemand, behalve gij, die het losse, en ik na u. Toen zeide hij: Ik zal het lossen.",
                     "notes": [
                         {
@@ -1414,7 +1414,7 @@
                 {
                     "verse": 5,
                     "text": "Maar Boaz zei: Op de dag als u het land aanvaardt van de hand van Naomi, zo zult u het ook aanvaarden van Ruth, de Moabietische, de huisvrouw van de verstorvene, om de naam van de verstorvene te verwekken over zijn erfdeel.",
-                    "html": "Maar Boaz zei: <span class=\"direct-speech\"><i>Op de dag als u het land aanvaardt <sup class=\"note-marker\" data-note=\"13\">13</sup>van de hand van Naomi, zo zult u het ook aanvaarden van Ruth, de Moabietische, de huisvrouw van de verstorvene, om de naam van de verstorvene te verwekken over zijn erfdeel.</i></span>",
+                    "html": "Maar Boaz zei: <span class=\"direct-speech\"><i>Op de dag als u het land aanvaardt <sup class=\"note-marker\" data-note=\"13\">13</sup>van de hand van Naomi, zo zult u het ook aanvaarden van Ruth, de Moabietische, de huisvrouw van de <sup class=\"note-marker\" data-note=\"14\">14</sup>verstorvene, om de naam van de verstorvene te verwekken over zijn erfdeel.</i></span>",
                     "sv1888": "Maar Boaz zeide: Ten dage, als gij het land aanvaardt van de hand van Naomi, zo zult gij het ook aanvaarden van Ruth, de Moabietische, de huisvrouw des verstorvenen, om den naam des verstorvenen te verwekken over zijn erfdeel.",
                     "notes": [
                         {
@@ -1456,7 +1456,7 @@
                 {
                     "verse": 7,
                     "text": "Nu was dit vanouds een gewoonheid in Israël, bij de lossing en bij de verwisseling, om de hele zaak te bevestigen, zo trok de man zijn schoen uit en gaf die aan zijn naaste; en dit was tot een getuigenis in Israël.",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>Nu was dit <sup class=\"note-marker\" data-note=\"17\">17</sup>vanouds een gewoonheid in Israël, bij de lossing en bij de <sup class=\"note-marker\" data-note=\"18\">18</sup>verwisseling, om de hele zaak te bevestigen, zo trok de man <sup class=\"note-marker\" data-note=\"19\">19</sup>zijn schoen uit en gaf <sup class=\"note-marker\" data-note=\"20\">20</sup>die aan zijn naaste; en dit was tot <sup class=\"note-marker\" data-note=\"21\">21</sup>een getuigenis in Israël.",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>Nu was dit <sup class=\"note-marker\" data-note=\"17\">17</sup>vanouds een gewoonheid in Israël, bij de lossing en bij de <sup class=\"note-marker\" data-note=\"18\">18</sup>verwisseling, om de hele zaak te bevestigen, zo trok de man <sup class=\"note-marker\" data-note=\"19\">19</sup>zijn schoen uit en gaf die <sup class=\"note-marker\" data-note=\"20\">20</sup>aan zijn naaste; en dit was tot een <sup class=\"note-marker\" data-note=\"21\">21</sup>getuigenis in Israël.",
                     "sv1888": "Nu was dit van ouds een gewoonheid in Israël, bij de lossing en bij de verwisseling, om de ganse zaak te bevestigen, zo trok de man zijn schoen uit en gaf die aan zijn naaste; en dit was tot een getuigenis in Israël.",
                     "notes": [
                         {
@@ -1554,7 +1554,7 @@
                 {
                     "verse": 11,
                     "text": "En al het volk, dat in de poort was, en ook de oudsten zeiden: Wij zijn getuigen; JAHWEH make deze vrouw, die in uw huis komt, als Rachel en als Lea, die beiden het huis van Israël gebouwd hebben; en handel kloek in Efratha, en maak uw naam beroemd in Bethlehem!",
-                    "html": "En al het volk, dat in de poort was, en ook de oudsten zeiden: <span class=\"direct-speech\"><i>Wij zijn getuigen; JAHWEH make deze vrouw, die in uw huis komt, als <sup class=\"note-marker\" data-note=\"b\">b</sup>Rachel en als Lea, die beiden het huis van <sup class=\"note-marker\" data-note=\"25\">25</sup>Israël gebouwd hebben; en <sup class=\"note-marker\" data-note=\"26\">26</sup>handel kloek in Efratha, en <sup class=\"note-marker\" data-note=\"27\">27</sup>maak uw naam beroemd in Bethlehem!</i></span>",
+                    "html": "En al het volk, dat in de poort was, en ook de oudsten zeiden: <span class=\"direct-speech\"><i>Wij zijn getuigen; JAHWEH make deze vrouw, die in uw huis komt, als <sup class=\"note-marker\" data-note=\"b\">b</sup>Rachel en als Lea, die beiden het huis van Israël <sup class=\"note-marker\" data-note=\"25\">25</sup>gebouwd hebben; en <sup class=\"note-marker\" data-note=\"26\">26</sup>handel kloek in Efratha, en <sup class=\"note-marker\" data-note=\"27\">27</sup>maak uw naam beroemd in Bethlehem!</i></span>",
                     "sv1888": "En al het volk, dat in de poort was, mitsgaders de oudsten zeiden: Wij zijn getuigen; de HEERE make deze vrouw, die in uw huis komt, als Rachel en als Lea, die beiden het huis van Israël gebouwd hebben; en handel kloekelijk in Efratha, en maak uw naam vermaard in Bethlehem!",
                     "notes": [
                         {
@@ -1687,7 +1687,7 @@
                 {
                     "verse": 14,
                     "text": "Toen zeiden de vrouwen tot Naomi: Geloofd zij JAHWEH, Die niet heeft nagelaten u vandaag een losser te geven; en zijn naam worde beroemd in Israël!",
-                    "html": "Toen zeiden de vrouwen tot Naomi:<sup class=\"note-marker\" data-note=\"31\">31</sup> <span class=\"direct-speech\"><i>Geloofd zij JAHWEH, <sup class=\"note-marker\" data-note=\"32\">32</sup>Die niet heeft nagelaten u vandaag een <sup class=\"note-marker\" data-note=\"33\">33</sup>losser te geven; en zijn naam worde <sup class=\"note-marker\" data-note=\"34\">34</sup>beroemd in Israël!</i></span>",
+                    "html": "Toen zeiden de vrouwen tot Naomi: <sup class=\"note-marker\" data-note=\"31\">31</sup><span class=\"direct-speech\"><i>Geloofd zij JAHWEH, <sup class=\"note-marker\" data-note=\"32\">32</sup>Die niet heeft nagelaten u vandaag een <sup class=\"note-marker\" data-note=\"33\">33</sup>losser te geven; en zijn naam worde <sup class=\"note-marker\" data-note=\"34\">34</sup>beroemd in Israël!</i></span>",
                     "sv1888": "Toen zeiden de vrouwen tot Naomi: Geloofd zij de HEERE, Die niet heeft nagelaten u heden een losser te geven; en zijn naam worde vermaard in Israël!",
                     "notes": [
                         {

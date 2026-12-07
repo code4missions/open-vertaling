@@ -397,7 +397,7 @@
                 {
                     "verse": 1,
                     "text": "Jozua nu, de zoon van Nun, had twee mannen, die in het geheim spioneren zouden, gezonden van Sittim, en gezegd: Ga heen, bezichtig het land en Jericho. Zij dan gingen, en kwamen in het huis van een vrouw, een hoer, van wie de naam was Rachab, en zij sliepen daar.",
-                    "html": "Jozua nu, de zoon van Nun, had twee mannen, die <sup class=\"note-marker\" data-note=\"1\">1</sup>in het geheim spioneren zouden, gezonden van <sup class=\"note-marker\" data-note=\"2\">2</sup>Sittim, en gezegd: <span class=\"direct-speech\"><i>Ga heen, bezichtig het land en <sup class=\"note-marker\" data-note=\"3\">3</sup>Jericho.</i></span> Zij dan gingen, en kwamen in het huis van een vrouw, een hoer, van wie de naam was Rachab, en zij sliepen daar.",
+                    "html": "Jozua nu, de zoon van Nun, had twee mannen, die <sup class=\"note-marker\" data-note=\"1\">1</sup>in het geheim spioneren zouden, gezonden van <sup class=\"note-marker\" data-note=\"2\">2</sup>Sittim, en gezegd: <span class=\"direct-speech\"><i>Ga heen, bezichtig het land en <sup class=\"note-marker\" data-note=\"3\">3</sup>Jericho.</i></span> Zij dan gingen, en kwamen in het huis <sup class=\"note-marker\" data-note=\"4\">4</sup>van een vrouw, een hoer, van wie de naam was Rachab, en zij sliepen daar.",
                     "sv1888": "Jozua nu, de zoon van Nun, had twee mannen, die heimelijk verspieden zouden, gezonden van Sittim, zeggende: Gaat heen, bezichtigt het land en Jericho. Zij dan gingen, en kwamen ten huize van een vrouw, een hoer, wier naam was Rachab, en zij sliepen daar.",
                     "notes": [
                         {
@@ -475,7 +475,7 @@
                 {
                     "verse": 6,
                     "text": "Maar zij had hen op het dak doen klimmen, en zij had hen verstopt onder de vlasstoppels, die van haar op het dak beschikt waren.",
-                    "html": "Maar zij had hen op het dak doen klimmen, en zij had hen <sup class=\"note-marker\" data-note=\"7\">7</sup>verstopt onder de vlasstoppels, die van haar op het dak beschikt waren.",
+                    "html": "Maar zij had hen op het dak doen klimmen, en zij had hen verstopt <sup class=\"note-marker\" data-note=\"7\">7</sup>onder de vlasstoppels, die van haar op het dak beschikt waren.",
                     "sv1888": "Maar zij had hen op het dak doen klimmen, en zij had hen verstoken onder de vlasstoppelen, die van haar op het dak beschikt waren.",
                     "notes": [
                         {
@@ -649,7 +649,7 @@
                 {
                     "verse": 14,
                     "text": "Toen spraken die mannen tot haar: Onze ziel zij voor u om te sterven, als u deze onze zaak niet te kennen geeft; het zal dan gebeuren, wanneer JAHWEH ons dit land geeft, zo zullen wij aan u goedertierenheid en trouw bewijzen.",
-                    "html": "Toen spraken die mannen tot haar:<sup class=\"note-marker\" data-note=\"15\">15</sup> <span class=\"direct-speech\"><i>Onze ziel zij voor u om te sterven, als <sup class=\"note-marker\" data-note=\"16\">16</sup>u deze onze zaak niet te kennen geeft; het zal dan gebeuren, wanneer JAHWEH ons dit land geeft, zo zullen wij aan u goedertierenheid en trouw <sup class=\"note-marker\" data-note=\"17\">17</sup>bewijzen.</i></span>",
+                    "html": "Toen spraken die mannen tot haar: <sup class=\"note-marker\" data-note=\"15\">15</sup><span class=\"direct-speech\"><i>Onze ziel zij voor u om te sterven, als <sup class=\"note-marker\" data-note=\"16\">16</sup>u deze onze zaak niet te kennen geeft; het zal dan gebeuren, wanneer JAHWEH ons dit land geeft, zo zullen wij aan u goedertierenheid en trouw <sup class=\"note-marker\" data-note=\"17\">17</sup>bewijzen.</i></span>",
                     "sv1888": "Toen spraken die mannen tot haar: Onze ziel zij voor ulieden om te sterven, indien gijlieden deze onze zaak niet te kennen geeft; het zal dan geschieden, wanneer de HEERE ons dit land geeft, zo zullen wij aan u weldadigheid en trouw bewijzen.",
                     "notes": [
                         {
@@ -721,7 +721,7 @@
                 {
                     "verse": 19,
                     "text": "Zo zal het gebeuren, al wie uit de deuren van uw huis naar buiten gaan zal, zijn bloed zij op zijn hoofd, en wij zullen onschuldig zijn; maar al wie bij u in het huis zijn zal, diens bloed zij op ons hoofd, als een hand tegen hem zijn zal!",
-                    "html": "<span class=\"direct-speech\"><i>Zo zal het gebeuren, al wie uit de deuren van uw huis naar buiten gaan <sup class=\"note-marker\" data-note=\"20\">20</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>zal, zijn bloed zij op zijn hoofd, en wij zullen onschuldig zijn; maar al wie bij u in het huis zijn zal, diens bloed zij op ons hoofd, als een hand tegen hem zijn zal!</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Zo zal het gebeuren, al wie uit de deuren van uw huis naar buiten gaan <sup class=\"note-marker\" data-note=\"d\">d</sup>zal, <sup class=\"note-marker\" data-note=\"20\">20</sup>zijn bloed zij op zijn hoofd, en wij zullen onschuldig zijn; maar al wie bij u in het huis zijn zal, diens bloed zij op ons hoofd, als een hand tegen hem zijn zal!</i></span>",
                     "sv1888": "Zo zal het geschieden, al wie uit de deuren van uw huis naar buiten gaan zal, zijn bloed zij op zijn hoofd, en wij zullen onschuldig zijn; maar al wie bij u in het huis zijn zal, diens bloed zij op ons hoofd, indien een hand tegen hem zijn zal!",
                     "notes": [
                         {
@@ -766,7 +766,7 @@
                 {
                     "verse": 22,
                     "text": "Zij dan gingen heen, en kwamen op het gebergte, en bleven daar drie dagen, totdat de vervolgers teruggekeerd waren; want de vervolgers hadden hen op de hele weg gezocht, maar niet gevonden.",
-                    "html": "Zij dan gingen heen, en kwamen op het gebergte, en bleven daar drie dagen, totdat de vervolgers teruggekeerd waren; want de vervolgers hadden <sup class=\"note-marker\" data-note=\"21\">21</sup>hen op de hele weg gezocht, maar niet gevonden.",
+                    "html": "Zij dan gingen heen, en kwamen op het gebergte, en bleven daar drie dagen, totdat de vervolgers teruggekeerd waren; want de vervolgers hadden hen <sup class=\"note-marker\" data-note=\"21\">21</sup>op de hele weg gezocht, maar niet gevonden.",
                     "sv1888": "Zij dan gingen heen, en kwamen op het gebergte, en bleven aldaar drie dagen, totdat de vervolgers wedergekeerd waren; want de vervolgers hadden hen op al den weg gezocht, maar niet gevonden.",
                     "notes": [
                         {
@@ -881,7 +881,7 @@
                 {
                     "verse": 5,
                     "text": "Jozua zei ook tot het volk: Heilig u! want morgen zal JAHWEH wonderen in het midden van u doen.",
-                    "html": "Jozua <sup class=\"note-marker\" data-note=\"4\">4</sup>zei ook tot het volk:<sup class=\"note-marker\" data-note=\"5\">5</sup> <span class=\"direct-speech\"><i>Heilig u! want morgen zal JAHWEH wonderen in het midden van u doen.</i></span>",
+                    "html": "Jozua <sup class=\"note-marker\" data-note=\"4\">4</sup>zei ook tot het volk: <sup class=\"note-marker\" data-note=\"5\">5</sup><span class=\"direct-speech\"><i>Heilig u! want morgen zal JAHWEH <sup class=\"note-marker\" data-note=\"6\">6</sup>wonderen in het midden van u doen.</i></span>",
                     "sv1888": "Jozua zeide ook tot het volk: Heiligt u! want morgen zal de HEERE wonderheden in het midden van ulieden doen.",
                     "notes": [
                         {
@@ -961,7 +961,7 @@
                 {
                     "verse": 10,
                     "text": "Verder zei Jozua: Hieraan zult u weten, dat de levende God in het midden van u is, en dat Hij geheel voor uw aangezicht uitdrijven zal de Kanaänieten, en de Hethieten, en de Hevieten, en de Ferezieten, en de Girgasieten, en de Amorieten en de Jebusieten.",
-                    "html": "Verder zei Jozua:<sup class=\"note-marker\" data-note=\"8\">8</sup> <span class=\"direct-speech\"><i>Hieraan zult u weten, <sup class=\"note-marker\" data-note=\"9\">9</sup>dat de levende God in het midden van u is, en dat Hij geheel voor uw aangezicht uitdrijven zal de Kanaänieten, en de Hethieten, en de Hevieten, en de Ferezieten, en de Girgasieten, en de Amorieten en de Jebusieten.</i></span>",
+                    "html": "Verder zei Jozua: <sup class=\"note-marker\" data-note=\"8\">8</sup><span class=\"direct-speech\"><i>Hieraan zult u weten, <sup class=\"note-marker\" data-note=\"9\">9</sup>dat de levende God in het midden van u is, en dat Hij geheel voor uw aangezicht uitdrijven zal de Kanaänieten, en de Hethieten, en de Hevieten, en de Ferezieten, en de Girgasieten, en de Amorieten en de Jebusieten.</i></span>",
                     "sv1888": "Verder zeide Jozua: Hieraan zult gijlieden bekennen, dat de levende God in het midden van u is, en dat Hij ganselijk voor uw aangezicht uitdrijven zal de Kanaänieten, en de Hethieten, en de Hevieten, en de Ferezieten, en de Girgazieten, en de Amorieten en de Jebusieten.",
                     "notes": [
                         {
@@ -982,7 +982,7 @@
                 {
                     "verse": 11,
                     "text": "Zie, de ark van het verbond van de Heere van de hele aarde gaat door voor uw aangezicht in de Jordaan.",
-                    "html": "<span class=\"direct-speech\"><i>Zie, de ark van het verbond van <sup class=\"note-marker\" data-note=\"10\">10</sup>de Heere van de hele aarde gaat door voor uw aangezicht in de Jordaan.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Zie, de <sup class=\"note-marker\" data-note=\"10\">10</sup>ark van het verbond van de Heere van de hele aarde gaat door voor uw aangezicht in de Jordaan.</i></span>",
                     "sv1888": "Ziet, de ark des verbonds van den Heere der ganse aarde gaat door voor ulieder aangezicht in de Jordaan.",
                     "notes": [
                         {
@@ -1018,7 +1018,7 @@
                 {
                     "verse": 13,
                     "text": "Want het zal gebeuren, met dat de voetzolen van de priesters, die de ark van JAHWEH, de Heere van de hele aarde, dragen, in het water van de Jordaan zullen rusten, zo zullen de wateren van de Jordaan afgesneden worden, te weten de wateren, die van boven afvloeien, en zij zullen op één hoop blijven staan.",
-                    "html": "<span class=\"direct-speech\"><i>Want het zal gebeuren, met dat de voetzolen van de priesters, die de ark van JAHWEH, de Heere van de hele aarde, dragen, in het water van de Jordaan zullen rusten, zo zullen de wateren van de <sup class=\"note-marker\" data-note=\"13\">13</sup>Jordaan afgesneden worden, te weten de wateren, die van boven afvloeien, <sup class=\"note-marker\" data-note=\"b\">b</sup>en zij zullen op één hoop blijven staan.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Want het zal gebeuren, met dat de voetzolen van de priesters, die de ark van JAHWEH, de Heere van de hele aarde, dragen, in het water van de Jordaan zullen rusten, zo zullen de wateren van de Jordaan <sup class=\"note-marker\" data-note=\"13\">13</sup>afgesneden worden, te weten de wateren, die van boven afvloeien, <sup class=\"note-marker\" data-note=\"b\">b</sup>en zij zullen op één hoop blijven staan.</i></span>",
                     "sv1888": "Want het zal geschieden, met dat de voetzolen der priesteren, die de ark van den HEERE, den Heere der ganse aarde, dragen, in het water van de Jordaan zullen rusten, zo zullen de wateren van de Jordaan afgesneden worden, te weten de wateren, die van boven afvlieten, en zij zullen op een hoop blijven staan.",
                     "notes": [
                         {
@@ -1070,7 +1070,7 @@
                 {
                     "verse": 15,
                     "text": "En als zij, die de ark droegen, tot aan de Jordaan gekomen waren, en de voeten van de priesters, die de ark droegen, ingedompeld waren in het uiterste van het water (de Jordaan nu was vol al de dagen van de oogst aan al haar oevers);",
-                    "html": "En als zij, die de ark droegen, tot aan de Jordaan gekomen waren, en de voeten van de priesters, die de ark droegen, ingedompeld waren in het uiterste van het <sup class=\"note-marker\" data-note=\"14\">14</sup>water (de Jordaan nu was <sup class=\"note-marker\" data-note=\"d\">d</sup>vol al de dagen van de <sup class=\"note-marker\" data-note=\"15\">15</sup>oogst aan al haar oevers);",
+                    "html": "En als zij, die de ark droegen, tot aan de Jordaan gekomen waren, en de voeten van de priesters, die de ark droegen, ingedompeld waren in het uiterste van het water <sup class=\"note-marker\" data-note=\"14\">14</sup>(de Jordaan nu was <sup class=\"note-marker\" data-note=\"d\">d</sup>vol al de dagen van de oogst <sup class=\"note-marker\" data-note=\"15\">15</sup>aan al haar oevers);",
                     "sv1888": "En als zij, die de ark droegen, tot aan de Jordaan gekomen waren, en de voeten der priesteren, dragende de ark, ingedoopt waren in het uiterste van het water (de Jordaan nu was vol al de dagen des oogstes aan al haar oevers);",
                     "notes": [
                         {
@@ -1206,7 +1206,7 @@
                 {
                     "verse": 3,
                     "text": "En gebied hun, en zeg: Neem voor u op, van hier uit het midden van de Jordaan, uit de standplaats van de voeten van de priesters, en bereid twaalf stenen, en breng ze met u over, en plaats ze in het kamp, waar u deze nacht zult overnachten.",
-                    "html": "<span class=\"god-speaks\"><i>En gebied hun, en zeg: Neem voor u op, van hier uit het midden van de Jordaan, uit de standplaats van de voeten van de priesters, en bereid twaalf stenen, en breng ze met u over, en plaats <sup class=\"note-marker\" data-note=\"3\">3</sup>ze in het kamp, waar u deze nacht zult overnachten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En gebied hun, en zeg: Neem voor u op, van hier uit het midden van de Jordaan, uit de standplaats van de voeten van de priesters, en bereid twaalf stenen, en breng ze met u over, en plaats ze <sup class=\"note-marker\" data-note=\"3\">3</sup>in het kamp, waar u deze nacht zult overnachten.</i></span>",
                     "sv1888": "En gebiedt hun, zeggende: Neemt voor ulieden op, van hier uit het midden van de Jordaan, uit de standplaats van de voeten der priesteren, en bereidt twaalf stenen, en brengt ze met ulieden over, en stelt ze in het nachtleger, waar gij dezen nacht zult vernachten.",
                     "notes": [
                         {
@@ -1237,7 +1237,7 @@
                 {
                     "verse": 6,
                     "text": "Opdat dit een teken is onder u; wanneer uw kinderen morgen vragen zullen, en zeggen: Wat zijn u deze stenen?",
-                    "html": "<span class=\"direct-speech\"><i>Opdat dit een <sup class=\"note-marker\" data-note=\"4\">4</sup>teken is onder u; wanneer uw kinderen <sup class=\"note-marker\" data-note=\"5\">5</sup>morgen vragen zullen, en zeggen:<sup class=\"note-marker\" data-note=\"6\">6</sup> <span class=\"direct-speech\"><i>Wat zijn u deze stenen?</i></span></i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Opdat dit een <sup class=\"note-marker\" data-note=\"4\">4</sup>teken is onder u; wanneer uw kinderen <sup class=\"note-marker\" data-note=\"5\">5</sup>morgen vragen zullen, en zeggen: <sup class=\"note-marker\" data-note=\"6\">6</sup><span class=\"direct-speech\"><i>Wat zijn u deze stenen?</i></span></i></span>",
                     "sv1888": "Opdat dit een teken zij onder ulieden; wanneer uw kinderen morgen vragen zullen, zeggende: Wat zijn u deze stenen?",
                     "notes": [
                         {
@@ -1388,7 +1388,7 @@
                 {
                     "verse": 13,
                     "text": "Ongeveer veertigduizend toegeruste krijgsmannen trokken er voor het aangezicht van JAHWEH ten strijde, naar de vlakke velden van Jericho.",
-                    "html": "Ongeveer veertigduizend toegeruste krijgsmannen trokken <sup class=\"note-marker\" data-note=\"13\">13</sup>er voor het aangezicht van JAHWEH ten strijde, naar de vlakke velden van Jericho.",
+                    "html": "Ongeveer veertigduizend toegeruste krijgsmannen trokken er <sup class=\"note-marker\" data-note=\"13\">13</sup>voor het aangezicht van JAHWEH ten strijde, naar de vlakke velden van Jericho.",
                     "sv1888": "Omtrent veertig duizend toegeruste krijgsmannen trokken er voor het aangezicht des HEEREN ten strijde, naar de vlakke velden van Jericho.",
                     "notes": [
                         {
@@ -1882,7 +1882,7 @@
                 {
                     "verse": 14,
                     "text": "En Hij zei: Nee, maar Ik ben de Vorst van het leger van JAHWEH: Ik ben nu gekomen! Toen viel Jozua op zijn aangezicht ter aarde en aanbad, en zei tot Hem: Wat spreekt mijn Heere tot Zijn knecht?",
-                    "html": "En Hij zei:<sup class=\"note-marker\" data-note=\"18\">18</sup> <span class=\"god-speaks\"><i>Nee, maar Ik ben <sup class=\"note-marker\" data-note=\"19\">19</sup>de Vorst van het leger van JAHWEH: Ik ben nu gekomen!</i></span> Toen viel Jozua op zijn aangezicht ter aarde en <sup class=\"note-marker\" data-note=\"20\">20</sup>aanbad, en zei tot Hem: <span class=\"direct-speech\"><i>Wat spreekt mijn Heere tot Zijn knecht?</i></span>",
+                    "html": "En Hij zei: <sup class=\"note-marker\" data-note=\"18\">18</sup><span class=\"god-speaks\"><i>Nee, maar Ik ben <sup class=\"note-marker\" data-note=\"19\">19</sup>de Vorst van het leger van JAHWEH: Ik ben nu gekomen!</i></span> Toen viel Jozua op zijn aangezicht ter aarde en <sup class=\"note-marker\" data-note=\"20\">20</sup>aanbad, en zei tot Hem: <span class=\"direct-speech\"><i>Wat spreekt mijn Heere tot Zijn knecht?</i></span>",
                     "sv1888": "En Hij zeide: Neen, maar Ik ben de Vorst van het heir des HEEREN: Ik ben nu gekomen! Toen viel Jozua op zijn aangezicht ter aarde en aanbad, en zeide tot Hem: Wat spreekt mijn Heere tot Zijn knecht?",
                     "notes": [
                         {
@@ -1909,7 +1909,7 @@
                 {
                     "verse": 15,
                     "text": "Toen zei de Vorst van het leger van JAHWEH tot Jozua: Doe uw schoenen uit van uw voeten; want de plaats, waarop u staat, is heilig. En Jozua deed zo.",
-                    "html": "Toen zei de Vorst van het leger van JAHWEH tot Jozua:<sup class=\"note-marker\" data-note=\"21\">21</sup> <span class=\"god-speaks\"><i>Doe uw schoenen uit van uw voeten; want de plaats, waarop u staat, is <sup class=\"note-marker\" data-note=\"22\">22</sup>heilig.</i></span> En Jozua deed zo.",
+                    "html": "Toen zei de Vorst van het leger van JAHWEH tot Jozua: <sup class=\"note-marker\" data-note=\"21\">21</sup><span class=\"god-speaks\"><i>Doe uw schoenen uit van uw voeten; want de plaats, waarop u staat, is <sup class=\"note-marker\" data-note=\"22\">22</sup>heilig.</i></span> En Jozua deed zo.",
                     "sv1888": "Toen zeide de Vorst van het heir des HEEREN tot Jozua: Trek uw schoenen af van uw voeten; want de plaats, waarop gij staat, is heilig. En Jozua deed alzo.",
                     "notes": [
                         {
@@ -1961,7 +1961,7 @@
                 {
                     "verse": 2,
                     "text": "Toen zei JAHWEH tot Jozua: Zie, Ik heb Jericho met haar koning en strijdbare helden in uw hand gegeven.",
-                    "html": "Toen zei JAHWEH tot Jozua: <span class=\"god-speaks\"><i>Zie, Ik heb Jericho met haar koning en strijdbare helden in uw hand gegeven.</i></span>",
+                    "html": "Toen zei <sup class=\"note-marker\" data-note=\"2\">2</sup>JAHWEH tot Jozua: <span class=\"god-speaks\"><i>Zie, Ik heb Jericho met haar koning en strijdbare helden in uw hand gegeven.</i></span>",
                     "sv1888": "Toen zeide de HEERE tot Jozua: Zie, Ik heb Jericho met haar koning en strijdbare helden in uw hand gegeven.",
                     "notes": [
                         {
@@ -2343,7 +2343,7 @@
                 {
                     "verse": 26,
                     "text": "En in die tijd bezwoer hen Jozua, en zei: Vervloekt zij die man voor het aangezicht van JAHWEH, die zich opmaken en deze stad Jericho bouwen zal; dat hij ze grondveste op zijn eerstgeboren zoon, en haar poorten stelle op zijn jongste zoon!",
-                    "html": "En in die tijd <sup class=\"note-marker\" data-note=\"23\">23</sup>bezwoer hen Jozua, en zei: <span class=\"direct-speech\"><i>Vervloekt zij die man voor het aangezicht van JAHWEH, die zich opmaken en deze stad Jericho bouwen zal; dat hij ze grondveste op zijn eerstgeboren zoon, en haar <sup class=\"note-marker\" data-note=\"24\">24</sup>poorten stelle op zijn jongste zoon!</i></span>",
+                    "html": "En in die tijd <sup class=\"note-marker\" data-note=\"23\">23</sup>bezwoer hen Jozua, en zei: <span class=\"direct-speech\"><i>Vervloekt zij die man voor het aangezicht van JAHWEH, die zich opmaken en deze stad Jericho bouwen zal; dat hij ze grondveste <sup class=\"note-marker\" data-note=\"24\">24</sup>op zijn eerstgeboren zoon, en haar poorten stelle op zijn jongste zoon!</i></span>",
                     "sv1888": "En ter zelver tijd bezwoer hen Jozua, zeggende: Vervloekt zij die man voor het aangezicht des HEEREN, die zich opmaken en deze stad Jericho bouwen zal; dat hij ze grondveste op zijn eerstgeborenen zoon, en haar poorten stelle op zijn jongsten zoon!",
                     "notes": [
                         {
@@ -2507,7 +2507,7 @@
                 {
                     "verse": 6,
                     "text": "Toen verscheurde Jozua zijn kleren, en viel op zijn aangezicht ter aarde, voor de ark van JAHWEH, tot de avond toe, hij en de oudsten van Israël; en zij wierpen stof op hun hoofd.",
-                    "html": "Toen <sup class=\"note-marker\" data-note=\"9\">9</sup>verscheurde Jozua zijn kleren, en viel op zijn aangezicht ter aarde, voor de ark van JAHWEH, tot de avond toe, hij en de oudsten van <sup class=\"note-marker\" data-note=\"10\">10</sup>Israël; en zij wierpen stof op hun hoofd.",
+                    "html": "Toen <sup class=\"note-marker\" data-note=\"9\">9</sup>verscheurde Jozua zijn kleren, en viel op zijn aangezicht ter aarde, voor de ark van JAHWEH, tot de avond toe, hij en de oudsten van Israël; <sup class=\"note-marker\" data-note=\"10\">10</sup>en zij wierpen stof op hun hoofd.",
                     "sv1888": "Toen verscheurde Jozua zijn klederen, en viel op zijn aangezicht ter aarde, voor de ark des HEEREN, tot den avond toe, hij en de oudsten van Israël; en zij wierpen stof op hun hoofd.",
                     "notes": [
                         {
@@ -2528,7 +2528,7 @@
                 {
                     "verse": 7,
                     "text": "En Jozua zei: Ach, Adonai JAHWEH! waarom hebt U dit volk door de Jordaan ooit doen gaan, om ons te geven in de hand van de Amorieten, om ons te verderven? Och, dat wij toch tevreden geweest en gebleven waren aan de overzijde van de Jordaan!",
-                    "html": "En Jozua zei: <span class=\"direct-speech\"><i>Ach, Adonai JAHWEH! waarom <sup class=\"note-marker\" data-note=\"11\">11</sup>hebt U dit volk door de Jordaan ooit doen gaan, om ons te geven in de hand van de Amorieten, om ons te verderven? Och, dat wij toch tevreden geweest en gebleven waren aan de overzijde van de Jordaan!</i></span>",
+                    "html": "En Jozua zei: <span class=\"direct-speech\"><i>Ach, Adonai JAHWEH! waarom <sup class=\"note-marker\" data-note=\"11\">11</sup>hebt U dit volk door de Jordaan ooit doen gaan, om ons te geven in de hand van de <sup class=\"note-marker\" data-note=\"12\">12</sup>Amorieten, om ons te verderven? Och, dat wij toch tevreden geweest en gebleven waren aan de overzijde van de Jordaan!</i></span>",
                     "sv1888": "En Jozua zeide: Ach, Heere HEERE! waarom hebt Gij dit volk door de Jordaan ooit doen gaan, om ons te geven in de hand der Amorieten, om ons te verderven? Och, dat wij toch tevreden geweest en gebleven waren aan gene zijde van de Jordaan!",
                     "notes": [
                         {
@@ -2844,7 +2844,7 @@
                 {
                     "verse": 23,
                     "text": "Zij dan namen die dingen uit het midden van de tent, en zij brachten ze tot Jozua en tot al de Israëlieten; en zij stortten ze uit voor het aangezicht van JAHWEH.",
-                    "html": "Zij dan namen die dingen uit het midden van de tent, en zij brachten ze tot Jozua en tot al de Israëlieten; en zij stortten ze <sup class=\"note-marker\" data-note=\"40\">40</sup>uit voor het aangezicht van JAHWEH.",
+                    "html": "Zij dan namen die dingen uit het midden van de tent, en zij brachten ze tot Jozua en tot al de Israëlieten; en zij stortten ze uit <sup class=\"note-marker\" data-note=\"40\">40</sup>voor het aangezicht van JAHWEH.",
                     "sv1888": "Zij dan namen die dingen uit het midden der tent, en zij brachten ze tot Jozua en tot al de kinderen Israëls; en zij stortten ze uit voor het aangezicht des HEEREN.",
                     "notes": [
                         {
@@ -2859,7 +2859,7 @@
                 {
                     "verse": 24,
                     "text": "Toen nam Jozua, en geheel Israël met hem, Achan, de zoon van Zerah, en het zilver, en het sierlijk overkleed, en de gouden tong, en zijn zonen, en zijn dochters, en zijn ossen, en zijn ezels, en zijn vee, en zijn tent, en alles wat hij had; en zij voerden ze naar het dal Achor.",
-                    "html": "Toen nam Jozua, en geheel Israël met hem, Achan, <sup class=\"note-marker\" data-note=\"41\">41</sup>de zoon van Zerah, en het zilver, en het sierlijk overkleed, en de gouden tong, en zijn zonen, en zijn dochters, en zijn ossen, en zijn ezels, en zijn vee, en zijn tent, en alles wat hij had; en zij voerden ze <sup class=\"note-marker\" data-note=\"42\">42</sup>naar het dal Achor.",
+                    "html": "Toen nam Jozua, en geheel Israël met hem, Achan, <sup class=\"note-marker\" data-note=\"41\">41</sup>de zoon van Zerah, en het zilver, en het sierlijk overkleed, en de gouden tong, en zijn zonen, en zijn dochters, en zijn ossen, en zijn ezels, en zijn vee, en zijn tent, en alles wat hij had; en zij voerden ze naar <sup class=\"note-marker\" data-note=\"42\">42</sup>het dal Achor.",
                     "sv1888": "Toen nam Jozua, en gans Israël met hem, Achan, den zoon van Zerah, en het zilver, en het sierlijk overkleed, en de gouden tong, en zijn zonen, en zijn dochteren, en zijn ossen, en zijn ezelen, en zijn vee, en zijn tent, en alles wat hij had; en zij voerden ze naar het dal Achor.",
                     "notes": [
                         {
@@ -2880,7 +2880,7 @@
                 {
                     "verse": 25,
                     "text": "En Jozua zei: Hoe hebt u ons in het ongeluk gestort? JAHWEH zal u beroeren op deze dag! En geheel Israël stenigde hem met stenen, en zij verbrandden hen met vuur, en zij overwierpen hen met stenen.",
-                    "html": "En Jozua zei: <span class=\"direct-speech\"><i>Hoe hebt u ons in het ongeluk gestort? JAHWEH zal u beroeren op deze dag!</i></span> En geheel Israël stenigde <sup class=\"note-marker\" data-note=\"44\">44</sup>hem met stenen, en zij verbrandden hen met vuur, en zij overwierpen hen met stenen.",
+                    "html": "En Jozua zei: <span class=\"direct-speech\"><i>Hoe hebt u ons in het ongeluk <sup class=\"note-marker\" data-note=\"43\">43</sup>gestort? JAHWEH zal u beroeren op deze dag!</i></span> En geheel Israël stenigde <sup class=\"note-marker\" data-note=\"44\">44</sup>hem met stenen, en zij verbrandden hen met vuur, en zij overwierpen hen met stenen.",
                     "sv1888": "En Jozua zeide: Hoe hebt gij ons beroerd? De HEERE zal u beroeren te dezen dage! En gans Israël stenigde hem met stenen, en zij verbrandden hen met vuur, en zij overwierpen hen met stenen.",
                     "notes": [
                         {
@@ -2938,7 +2938,7 @@
                 {
                     "verse": 1,
                     "text": "Toen zei JAHWEH tot Jozua: Vrees niet, en ontzet u niet; neem met u al de soldaten, en maak u op, trek op naar Ai; zie, Ik heb de koning van Ai, en zijn volk, en zijn stad, en zijn land in uw hand gegeven.",
-                    "html": "Toen zei JAHWEH tot Jozua:<sup class=\"note-marker\" data-note=\"a\">a</sup> <span class=\"god-speaks\"><i>Vrees niet, en ontzet u niet; neem met u al de soldaten, en maak u op, trek op naar Ai; zie, Ik heb de koning van Ai, en zijn volk, en zijn stad, en zijn land in uw hand gegeven.</i></span>",
+                    "html": "Toen zei JAHWEH tot Jozua: <sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"god-speaks\"><i>Vrees niet, en ontzet u niet; neem met u al de soldaten, en maak u op, trek op naar Ai; zie, Ik heb de koning van Ai, en zijn volk, en zijn stad, en zijn land in uw hand gegeven.</i></span>",
                     "sv1888": "Toen zeide de HEERE tot Jozua: Vrees niet, en ontzet u niet; neem met u al het krijgsvolk, en maak u op, trek op naar Ai; zie, Ik heb den koning van Ai, en zijn volk, en zijn stad, en zijn land in uw hand gegeven.",
                     "notes": [
                         {
@@ -3196,7 +3196,7 @@
                 {
                     "verse": 18,
                     "text": "Toen sprak JAHWEH tot Jozua: Strek de speer uit, die in uw hand is, naar Ai, want Ik zal hen in uw hand geven. Toen strekte Jozua de speer, die in zijn hand was, naar de stad aan.",
-                    "html": "Toen sprak JAHWEH tot Jozua:<sup class=\"note-marker\" data-note=\"12\">12</sup> <span class=\"god-speaks\"><i>Strek de <sup class=\"note-marker\" data-note=\"13\">13</sup>speer uit, die in uw hand is, naar Ai, want Ik zal hen in uw hand geven.</i></span> Toen strekte Jozua de speer, die in zijn hand was, naar de stad aan.",
+                    "html": "Toen sprak JAHWEH tot Jozua: <sup class=\"note-marker\" data-note=\"12\">12</sup><span class=\"god-speaks\"><i>Strek de <sup class=\"note-marker\" data-note=\"13\">13</sup>speer uit, die in uw hand is, naar Ai, want Ik zal hen in uw hand geven.</i></span> Toen strekte Jozua de speer, die in zijn hand was, naar de stad aan.",
                     "sv1888": "Toen sprak de HEERE tot Jozua: Strek de spies uit, die in uw hand is, naar Ai, want Ik zal hen in uw hand geven. Toen strekte Jozua de spies, die in zijn hand was, naar de stad aan.",
                     "notes": [
                         {
@@ -3255,7 +3255,7 @@
                 {
                     "verse": 22,
                     "text": "Ook kwamen die uit de stad hun tegemoet, zodat zij in het midden van de Israëlieten waren, de één van hier en de ander van daar; en zij sloegen hen, totdat geen overige onder hen overbleef, noch die ontkwam.",
-                    "html": "Ook kwamen <sup class=\"note-marker\" data-note=\"16\">16</sup>die uit de stad <sup class=\"note-marker\" data-note=\"17\">17</sup>hun tegemoet, zodat <sup class=\"note-marker\" data-note=\"18\">18</sup>zij in het midden van de Israëlieten waren, de één van hier en de ander van daar; en <sup class=\"note-marker\" data-note=\"d\">d</sup>zij sloegen hen, <sup class=\"note-marker\" data-note=\"19\">19</sup>totdat geen overige onder hen overbleef, noch die ontkwam.",
+                    "html": "Ook kwamen <sup class=\"note-marker\" data-note=\"16\">16</sup>die uit de stad <sup class=\"note-marker\" data-note=\"17\">17</sup>hun tegemoet, zodat <sup class=\"note-marker\" data-note=\"18\">18</sup>zij in het midden van de Israëlieten waren, de één van hier en de ander van daar; en <sup class=\"note-marker\" data-note=\"d\">d</sup>zij sloegen hen, totdat <sup class=\"note-marker\" data-note=\"19\">19</sup>geen overige onder hen overbleef, noch die ontkwam.",
                     "sv1888": "Ook kwamen die uit de stad hun tegemoet, zodat zij in het midden der Israëlieten waren, deze van hier en gene van daar; en zij sloegen hen, totdat geen overige onder hen overbleef, noch die ontkwam.",
                     "notes": [
                         {
@@ -3664,7 +3664,7 @@
                 {
                     "verse": 1,
                     "text": "En het gebeurde, toen dit hoorden al de koningen, die aan deze zijde van de Jordaan waren, op het gebergte, en in de laagte, en aan alle havens van de grote zee, tegenover de Libanon: de Hethieten, en de Amorieten, de Kanaänieten, de Ferezieten, de Hevieten, en de Jebusieten;",
-                    "html": "En het gebeurde, toen dit hoorden al de koningen, <sup class=\"note-marker\" data-note=\"1\">1</sup>die aan deze zijde van de Jordaan waren, op het gebergte, en in de laagte, en aan alle <sup class=\"note-marker\" data-note=\"2\">2</sup>havens van <sup class=\"note-marker\" data-note=\"3\">3</sup>de grote zee, tegenover de Libanon: de Hethieten, en de Amorieten, de Kanaänieten, de Ferezieten, de Hevieten, en de Jebusieten;<sup class=\"note-marker\" data-note=\"4\">4</sup>",
+                    "html": "En het gebeurde, toen dit hoorden al de koningen, <sup class=\"note-marker\" data-note=\"1\">1</sup>die aan deze zijde van de Jordaan waren, op het gebergte, en in de laagte, en aan alle <sup class=\"note-marker\" data-note=\"2\">2</sup>havens van de <sup class=\"note-marker\" data-note=\"3\">3</sup>grote zee, tegenover de Libanon: de Hethieten, en de Amorieten, de Kanaänieten, de Ferezieten, de Hevieten, en de Jebusieten;<sup class=\"note-marker\" data-note=\"4\">4</sup>",
                     "sv1888": "En het geschiedde, toen dit hoorden al de koningen, die aan deze zijde van de Jordaan waren, op het gebergte, en in de laagte, en aan alle havens der grote zee, tegenover den Libanon: de Hethieten, en de Amorieten, de Kanaänieten, de Ferezieten, de Hevieten, en de Jebusieten;",
                     "notes": [
                         {
@@ -3697,7 +3697,7 @@
                 {
                     "verse": 2,
                     "text": "Zo verzamelden zij zich samen, om eenmoedig tegen Jozua en tegen Israël te strijden.",
-                    "html": "Zo verzamelden zij zich samen, om eenmoedig tegen Jozua en tegen Israël te strijden.",
+                    "html": "Zo verzamelden zij zich samen, om eenmoedig tegen Jozua en tegen Israël te strijden.<sup class=\"note-marker\" data-note=\"5\">5</sup>",
                     "sv1888": "Zo vergaderden zij zich samen, om tegen Jozua en tegen Israël te krijgen, eenmoediglijk.",
                     "notes": [
                         {
@@ -3823,7 +3823,7 @@
                 {
                     "verse": 8,
                     "text": "Zij dan zeiden tot Jozua: Wij zijn uw knechten. Toen zei Jozua tot hen: Wie bent u, en vanwaar komt u?",
-                    "html": "Zij dan zeiden tot Jozua:<sup class=\"note-marker\" data-note=\"17\">17</sup> <span class=\"direct-speech\"><i>Wij zijn uw knechten.</i></span> Toen zei Jozua tot hen: <span class=\"direct-speech\"><i>Wie bent u, en vanwaar komt u?</i></span>",
+                    "html": "Zij dan zeiden tot Jozua: <sup class=\"note-marker\" data-note=\"17\">17</sup><span class=\"direct-speech\"><i>Wij zijn uw knechten.</i></span> Toen zei Jozua tot hen: <span class=\"direct-speech\"><i>Wie bent u, en vanwaar komt u?</i></span>",
                     "sv1888": "Zij dan zeiden tot Jozua: Wij zijn uw knechten. Toen zeide Jozua tot hen: Wie zijt gijlieden, en van waar komt gij?",
                     "notes": [
                         {
@@ -3838,7 +3838,7 @@
                 {
                     "verse": 9,
                     "text": "Zij nu zeiden tot hem: Uw knechten zijn uit een zeer ver land gekomen, om de Naam van JAHWEH, van uw God; want wij hebben Zijn gerucht gehoord, en alles wat Hij in Egypte gedaan heeft;",
-                    "html": "Zij nu zeiden tot hem:<sup class=\"note-marker\" data-note=\"18\">18</sup> <span class=\"direct-speech\"><i>Uw knechten zijn uit een zeer ver land gekomen, <sup class=\"note-marker\" data-note=\"19\">19</sup>om de Naam van JAHWEH, van uw God; want wij hebben Zijn gerucht gehoord, en alles wat Hij in Egypte gedaan heeft;</i></span>",
+                    "html": "Zij nu zeiden tot hem: <sup class=\"note-marker\" data-note=\"18\">18</sup><span class=\"direct-speech\"><i>Uw knechten zijn uit een zeer ver land gekomen, <sup class=\"note-marker\" data-note=\"19\">19</sup>om de Naam van JAHWEH, van uw God; want wij hebben Zijn gerucht gehoord, en alles wat Hij in Egypte gedaan heeft;</i></span>",
                     "sv1888": "Zij nu zeiden tot hem: Uw knechten zijn uit een zeer ver land gekomen, om den Naam des HEEREN, uws Gods; want wij hebben Zijn gerucht gehoord, en alles wat Hij in Egypte gedaan heeft;",
                     "notes": [
                         {
@@ -3927,7 +3927,7 @@
                 {
                     "verse": 14,
                     "text": "Toen namen de mannen van hun reiskost, maar zij baden JAHWEH niet om raad.",
-                    "html": "Toen namen <sup class=\"note-marker\" data-note=\"21\">21</sup>de mannen van hun reiskost, maar zij <sup class=\"note-marker\" data-note=\"22\">22</sup>baden JAHWEH niet om raad.",
+                    "html": "Toen namen <sup class=\"note-marker\" data-note=\"21\">21</sup>de mannen van hun reiskost, maar zij <sup class=\"note-marker\" data-note=\"22\">22</sup><sup class=\"note-marker\" data-note=\"23\">23</sup>baden JAHWEH niet om raad.",
                     "sv1888": "Toen namen de mannen van hun reiskost; en zij vraagden het den mond des HEEREN niet.",
                     "notes": [
                         {
@@ -3954,7 +3954,7 @@
                 {
                     "verse": 15,
                     "text": "En Jozua maakte vrede met hen, en hij maakte een verbond met hen, dat hij hen bij het leven behouden zou; en de oversten van de vergadering zwoeren hun.",
-                    "html": "En Jozua maakte vrede met hen, en hij maakte een verbond met hen, dat hij hen bij het leven behouden zou; en de oversten van de <sup class=\"note-marker\" data-note=\"24\">24</sup>vergadering zwoeren hun.",
+                    "html": "En Jozua maakte vrede met hen, en hij maakte een verbond met hen, dat hij hen bij het leven behouden zou; en de oversten van de vergadering <sup class=\"note-marker\" data-note=\"24\">24</sup>zwoeren hun.",
                     "sv1888": "En Jozua maakte vrede met hen, en hij maakte een verbond met hen, dat hij hen bij het leven behouden zoude; en de oversten der vergadering zwoeren hun.",
                     "notes": [
                         {
@@ -4055,7 +4055,7 @@
                 {
                     "verse": 21,
                     "text": "Verder zeiden de oversten tot hen: Laat hen leven, en laat ze houthouwers en waterputters zijn van de hele gemeenschap, zoals de oversten tot hen gezegd hebben.",
-                    "html": "Verder zeiden de oversten tot <sup class=\"note-marker\" data-note=\"32\">32</sup>hen: <span class=\"direct-speech\"><i>Laat hen leven, en laat ze houthouwers en <sup class=\"note-marker\" data-note=\"33\">33</sup>waterputters zijn van <sup class=\"note-marker\" data-note=\"34\">34</sup>de hele <sup class=\"note-marker\" data-note=\"35\">35</sup>gemeenschap, zoals de oversten tot hen gezegd hebben.</i></span>",
+                    "html": "Verder zeiden de oversten tot <sup class=\"note-marker\" data-note=\"32\">32</sup>hen: <span class=\"direct-speech\"><i>Laat hen leven, en laat ze houthouwers en <sup class=\"note-marker\" data-note=\"33\">33</sup>waterputters zijn van de hele gemeenschap, <sup class=\"note-marker\" data-note=\"34\">34</sup>zoals de oversten <sup class=\"note-marker\" data-note=\"35\">35</sup>tot hen gezegd hebben.</i></span>",
                     "sv1888": "Verder zeiden de oversten tot hen: Laat hen leven, en laat ze houthouwers en waterputters zijn der ganse vergadering, gelijk de oversten tot hen gezegd hebben.",
                     "notes": [
                         {
@@ -4123,7 +4123,7 @@
                 {
                     "verse": 24,
                     "text": "Zij dan antwoordden Jozua, en zeiden: Omdat het aan uw knechten zeker was te kennen gegeven, dat JAHWEH, uw God, Zijn knecht Mozes geboden heeft, dat Hij u al dit land geven, en al de inwoners van het land voor uw aangezicht vernietigen zou, zo vreesden wij om ons leven zeer voor uw aangezichten; daarom hebben wij deze zaak gedaan.",
-                    "html": "Zij dan antwoordden Jozua, en zeiden: <span class=\"direct-speech\"><i>Omdat het aan uw knechten <sup class=\"note-marker\" data-note=\"39\">39</sup>zeker was te kennen gegeven, dat JAHWEH, uw God, Zijn knecht Mozes geboden heeft, dat Hij u al dit land geven, en <sup class=\"note-marker\" data-note=\"b\">b</sup>al de inwoners van het land voor uw aangezicht vernietigen zou, zo vreesden wij <sup class=\"note-marker\" data-note=\"40\">40</sup>om ons leven zeer voor uw aangezichten; daarom hebben wij deze zaak gedaan.</i></span>",
+                    "html": "Zij dan antwoordden Jozua, en zeiden: <span class=\"direct-speech\"><i>Omdat het aan uw knechten <sup class=\"note-marker\" data-note=\"39\">39</sup>zeker was te kennen gegeven, dat JAHWEH, uw God, Zijn knecht Mozes geboden heeft, dat Hij u al dit land geven, en <sup class=\"note-marker\" data-note=\"b\">b</sup>al de inwoners van het land voor uw aangezicht vernietigen zou, zo vreesden wij om <sup class=\"note-marker\" data-note=\"40\">40</sup>ons leven zeer voor uw aangezichten; daarom hebben wij deze zaak gedaan.</i></span>",
                     "sv1888": "Zij dan antwoordden Jozua, en zeiden: Dewijl het aan uw knechten zekerlijk was te kennen gegeven, dat de HEERE, uw God, Zijn knecht Mozes geboden heeft, dat Hij ulieden al dit land geven, en al de inwoners des lands voor ulieder aangezicht verdelgen zoude, zo vreesden wij onzes levens zeer voor ulieder aangezichten; daarom hebben wij deze zaak gedaan.",
                     "notes": [
                         {
@@ -4318,7 +4318,7 @@
                 {
                     "verse": 6,
                     "text": "De mannen nu van Gibeon zonden tot Jozua, in het leger van Gilgal, en zeiden: Trek uw handen niet terug van uw knechten, kom haastig tot ons op, en verlos ons, en help ons; want al de koningen van de Amorieten, die op het gebergte wonen, hebben zich tegen ons verzameld.",
-                    "html": "De mannen nu van Gibeon <sup class=\"note-marker\" data-note=\"5\">5</sup>zonden tot Jozua, in het leger van Gilgal, en zeiden:<sup class=\"note-marker\" data-note=\"6\">6</sup> <span class=\"direct-speech\"><i>Trek uw handen niet terug <sup class=\"note-marker\" data-note=\"7\">7</sup>van uw knechten, kom haastig tot ons op, en verlos ons, en help ons; want al de koningen van de Amorieten, die op het gebergte wonen, hebben zich tegen ons verzameld.</i></span>",
+                    "html": "De mannen nu van Gibeon <sup class=\"note-marker\" data-note=\"5\">5</sup>zonden tot Jozua, in het leger van Gilgal, en zeiden: <sup class=\"note-marker\" data-note=\"6\">6</sup><span class=\"direct-speech\"><i>Trek uw handen niet terug <sup class=\"note-marker\" data-note=\"7\">7</sup>van uw knechten, kom haastig tot ons op, en verlos ons, en help ons; want al de koningen van de Amorieten, die op het gebergte wonen, hebben zich tegen ons verzameld.</i></span>",
                     "sv1888": "De mannen nu van Gibeon zonden tot Jozua, in het leger van Gilgal, zeggende: Trek uw handen niet af van uw knechten, kom haastelijk tot ons op, en verlos ons, en help ons; want al de koningen der Amorieten, die op het gebergte wonen, hebben zich tegen ons vergaderd.",
                     "notes": [
                         {
@@ -6133,7 +6133,7 @@
                 {
                     "verse": 27,
                     "text": "En in het dal, Beth-Haram, en Beth-Nimra, en Sukkoth, en Zefon, wat over was van het koninkrijk van Sihon, de koning te Hesbon, de Jordaan en haar gebied, tot aan het einde van de zee van Cinnereth, over de Jordaan, tegen het oosten.",
-                    "html": "En in het dal, Beth-Haram, en Beth-Nimra, en Sukkoth, en Zefon, wat over was van het koninkrijk van Sihon, de koning te Hesbon, de Jordaan en haar gebied, tot aan het einde van de zee van Cinnereth, over de Jordaan, tegen het oosten.",
+                    "html": "En in het dal, Beth-Haram, en Beth-Nimra, en Sukkoth, en Zefon, wat over was van het koninkrijk van Sihon, de koning te Hesbon, de Jordaan en <sup class=\"note-marker\" data-note=\"22\">22</sup>haar gebied, tot aan het einde van de zee van Cinnereth, over de Jordaan, tegen het oosten.",
                     "sv1888": "En in het dal, Beth-Haram, en Beth-Nimra, en Sukkoth, en Zefon, wat over was van het koninkrijk van Sihon, den koning te Hesbon, de Jordaan en haar landpale, tot aan het einde der zee van Cinnereth, over de Jordaan, tegen het oosten.",
                     "notes": [
                         {
@@ -6192,7 +6192,7 @@
                 {
                     "verse": 31,
                     "text": "En het halve Gilead, en Astharoth, en Edreï, steden van het koninkrijk van Og in Bazan, waren van de kinderen van Machir, de zoon van Manasse, namelijk de helft van de kinderen van Machir, naar hun huisgezinnen.",
-                    "html": "En het halve Gilead, en Astharoth, en Edreï, steden van het koninkrijk van Og in Bazan, waren van de kinderen van Machir, de zoon van Manasse, <sup class=\"note-marker\" data-note=\"26\">26</sup>namelijk de helft van de kinderen van Machir, naar hun huisgezinnen.",
+                    "html": "En het halve Gilead, en Astharoth, en Edreï, steden van het koninkrijk van Og in Bazan, waren van de kinderen van Machir, de zoon van Manasse, namelijk <sup class=\"note-marker\" data-note=\"26\">26</sup>de helft van de kinderen van Machir, naar hun huisgezinnen.",
                     "sv1888": "En het halve Gilead, en Astharoth, en Edreï, steden des koninkrijks van Og in Bazan, waren van de kinderen van Machir, den zoon van Manasse, namelijk de helft der kinderen van Machir, naar hun huisgezinnen.",
                     "notes": [
                         {
@@ -6366,7 +6366,7 @@
                 {
                     "verse": 4,
                     "text": "Want de kinderen van Jozef waren twee stammen, Manasse en Efraïm; en aan de Levieten gaven zij geen deel in het land, maar steden om te bewonen, en hun voorsteden voor hun vee en voor hun bezitting.",
-                    "html": "Want de kinderen van <sup class=\"note-marker\" data-note=\"6\">6</sup>Jozef waren twee stammen, Manasse en Efraïm; en aan de Levieten gaven zij geen deel in het land, maar steden om te bewonen, en <sup class=\"note-marker\" data-note=\"7\">7</sup>hun voorsteden voor hun vee en voor hun bezitting.",
+                    "html": "Want de kinderen van Jozef <sup class=\"note-marker\" data-note=\"6\">6</sup>waren twee stammen, Manasse en Efraïm; en aan de Levieten gaven zij geen deel in het land, maar steden om te bewonen, en <sup class=\"note-marker\" data-note=\"7\">7</sup>hun voorsteden voor hun vee en voor hun bezitting.",
                     "sv1888": "Want de kinderen van Jozef waren twee stammen, Manasse en Efraïm; en aan de Levieten gaven zij geen deel in het land, maar steden om te bewonen, en derzelver voorsteden voor hun vee en voor hun bezitting.",
                     "notes": [
                         {
@@ -6512,7 +6512,7 @@
                 {
                     "verse": 9,
                     "text": "Toen zwoer Mozes op diezelfde dag, en zei: Als niet het land, waarop uw voet getreden heeft, u en uw kinderen als erfdeel zal zijn in eeuwigheid, omdat u volhard hebt JAHWEH, mijn God, na te volgen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup><span class=\"direct-speech\"><i>Toen zwoer Mozes op diezelfde dag, en zei: <span class=\"direct-speech\"><i>Als niet het land, waarop uw voet getreden heeft, u en uw kinderen als erfdeel zal zijn in eeuwigheid, omdat u volhard hebt JAHWEH, mijn God, na te volgen.</i></span></i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup><span class=\"direct-speech\"><i>Toen zwoer Mozes op diezelfde dag, en zei: <sup class=\"note-marker\" data-note=\"18\">18</sup><span class=\"direct-speech\"><i>Als niet het land, waarop uw voet getreden heeft, u en uw kinderen als erfdeel zal zijn in eeuwigheid, omdat u volhard hebt JAHWEH, mijn God, na te volgen.</i></span></i></span>",
                     "sv1888": "Toen zwoer Mozes te dien zelven dage, zeggende: Indien niet het land, waarop uw voet getreden heeft, u en uw kinderen ten erfdeel zal zijn in eeuwigheid, dewijl gij volhard hebt den HEERE, mijn God, na te volgen.",
                     "notes": [
                         {
@@ -7007,7 +7007,7 @@
                 {
                     "verse": 17,
                     "text": "Othniël nu, de zoon van Kenaz, de broer van Kaleb, nam haar in; en hij gaf hem Achsa, zijn dochter, tot een vrouw.",
-                    "html": "Othniël nu, de zoon van Kenaz, de <sup class=\"note-marker\" data-note=\"19\">19</sup>broer van Kaleb, nam haar in; en hij gaf hem Achsa, zijn dochter, tot een vrouw.",
+                    "html": "Othniël nu, <sup class=\"note-marker\" data-note=\"19\">19</sup>de zoon van Kenaz, de broer van Kaleb, nam haar in; en hij gaf hem Achsa, zijn dochter, tot een vrouw.",
                     "sv1888": "Othniël nu, de zoon van Kenaz, den broeder van Kaleb, nam haar in; en hij gaf hem Achsa, zijn dochter, tot een vrouw.",
                     "notes": [
                         {
@@ -7665,7 +7665,7 @@
                 {
                     "verse": 10,
                     "text": "En zij verdreven de Kanaänieten niet, die te Gezer woonden; zo woonden die Kanaänieten in het midden van de Efraïmieten tot op deze dag; maar zij dienden onder belasting.",
-                    "html": "En zij verdreven de Kanaänieten niet, die te Gezer woonden; zo woonden die Kanaänieten in het midden van de <sup class=\"note-marker\" data-note=\"4\">4</sup>Efraïmieten tot op deze dag; <sup class=\"note-marker\" data-note=\"5\">5</sup>maar zij dienden onder belasting.",
+                    "html": "En zij verdreven de Kanaänieten niet, die te Gezer woonden; zo woonden die Kanaänieten in het midden van de Efraïmieten <sup class=\"note-marker\" data-note=\"4\">4</sup>tot op deze dag; <sup class=\"note-marker\" data-note=\"5\">5</sup>maar zij dienden onder belasting.",
                     "sv1888": "En zij verdreven de Kanaänieten niet, die te Gezer woonden; alzo woonden die Kanaänieten in het midden der Efraïmieten tot op dezen dag; maar zij waren onder schatting dienende.",
                     "notes": [
                         {
@@ -7702,7 +7702,7 @@
                 {
                     "verse": 1,
                     "text": "De stam van Manasse had ook een lot, omdat hij de eerstgeborene van Jozef was: te weten Machir, de eerstgeborene van Manasse, de vader van Gilead; omdat hij een soldaat was, zo had hij Gilead en Bazan.",
-                    "html": "De stam van Manasse had ook een lot, omdat hij <sup class=\"note-marker\" data-note=\"a\">a</sup>de eerstgeborene van Jozef was: te weten Machir, de eerstgeborene van Manasse, de vader van <sup class=\"note-marker\" data-note=\"1\">1</sup>Gilead; omdat hij een soldaat was, zo had hij Gilead en Bazan.",
+                    "html": "De stam van Manasse had ook een lot, <sup class=\"note-marker\" data-note=\"1\">1</sup>omdat hij <sup class=\"note-marker\" data-note=\"a\">a</sup>de eerstgeborene van Jozef was: te weten Machir, de eerstgeborene van Manasse, de vader van Gilead; omdat hij een soldaat was, zo had hij Gilead en Bazan.",
                     "sv1888": "De stam van Manasse had ook een lot, omdat hij de eerstgeborene van Jozef was: te weten Machir, de eerstgeborene van Manasse, de vader van Gilead; omdat hij een krijgsman was, zo had hij Gilead en Bazan.",
                     "notes": [
                         {
@@ -7731,7 +7731,7 @@
                 {
                     "verse": 2,
                     "text": "Ook hadden de overgebleven kinderen van Manasse een lot, naar hun huisgezinnen; te weten de kinderen van Abiëzer, en de kinderen van Helek, en de kinderen van Asriël, en de kinderen van Sechem, en de kinderen van Hefer, en de kinderen van Semida. Dit zijn de mannelijke kinderen van Manasse, de zoon van Jozef, naar hun huisgezinnen.",
-                    "html": "Ook hadden <sup class=\"note-marker\" data-note=\"2\">2</sup>de overgebleven kinderen van Manasse een lot, naar hun huisgezinnen; te weten de kinderen van Abiëzer, en de kinderen van Helek, en de kinderen van Asriël, en de kinderen van Sechem, en de kinderen van Hefer, en de kinderen van Semida. Dit zijn de mannelijke kinderen van Manasse, de zoon van <sup class=\"note-marker\" data-note=\"3\">3</sup>Jozef, naar hun huisgezinnen.",
+                    "html": "Ook hadden <sup class=\"note-marker\" data-note=\"2\">2</sup>de overgebleven kinderen van Manasse een lot, <sup class=\"note-marker\" data-note=\"3\">3</sup>naar hun huisgezinnen; te weten de kinderen van Abiëzer, en de kinderen van Helek, en de kinderen van Asriël, en de kinderen van Sechem, en de kinderen van Hefer, en de kinderen van Semida. Dit zijn de mannelijke kinderen van Manasse, de zoon van Jozef, naar hun huisgezinnen.",
                     "sv1888": "Ook hadden de overgebleven kinderen van Manasse een lot, naar hun huisgezinnen; te weten de kinderen van Abiezer, en de kinderen van Helek, en de kinderen van Asriël, en de kinderen van Sechem, en de kinderen van Hefer, en de kinderen van Semida. Dit zijn de mannelijke kinderen van Manasse, den zoon van Jozef, naar hun huisgezinnen.",
                     "notes": [
                         {
@@ -7788,7 +7788,7 @@
                 {
                     "verse": 4,
                     "text": "Deze dan traden toe voor het aangezicht van Eleazar, de priester, en voor het aangezicht van Jozua, de zoon van Nun, en voor het aangezicht van de oversten, en zeiden: JAHWEH heeft Mozes geboden, dat men ons een erfdeel geven zou in het midden van onze broers. Daarom gaf hij hun, naar de mond van JAHWEH, een erfdeel in het midden van de broers van hun vader.",
-                    "html": "Deze dan traden toe voor het aangezicht van Eleazar, de priester, en voor het aangezicht van Jozua, de zoon van Nun, en voor het aangezicht van de oversten, en zeiden:<sup class=\"note-marker\" data-note=\"d\">d</sup> <span class=\"direct-speech\"><i>JAHWEH heeft Mozes geboden, dat men ons een erfdeel geven zou in het midden van onze broers. Daarom gaf hij hun, naar de mond van JAHWEH, een erfdeel in het midden van de broers van hun vader.</i></span>",
+                    "html": "Deze dan traden toe voor het aangezicht van Eleazar, de priester, en voor het aangezicht van Jozua, de zoon van Nun, en voor het aangezicht van de oversten, en zeiden: <sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"direct-speech\"><i>JAHWEH heeft Mozes geboden, dat men ons een erfdeel geven zou in het midden van onze broers. Daarom gaf hij hun, naar de mond van JAHWEH, een erfdeel in het midden van de broers van hun vader.</i></span>",
                     "sv1888": "Dezen dan traden toe voor het aangezicht van Eleazar, den priester, en voor het aangezicht van Jozua, den zoon van Nun, en voor het aangezicht der oversten, zeggende: De HEERE heeft Mozes geboden, dat men ons een erfdeel geven zou in het midden onzer broederen. Daarom gaf hij haar, naar den mond des HEEREN, een erfdeel in het midden der broederen van haar vader.",
                     "notes": [
                         {
@@ -7864,7 +7864,7 @@
                 {
                     "verse": 9,
                     "text": "Daarna komt de grens af naar de beek Kana tegen het zuiden van de beek. Deze steden zijn van Efraïm in het midden van de steden van Manasse; en de grens van Manasse is aan het noorden van de beek, en haar uitgangen zijn aan de zee.",
-                    "html": "Daarna komt de grens af naar de beek Kana tegen het zuiden <sup class=\"note-marker\" data-note=\"6\">6</sup>van de <sup class=\"note-marker\" data-note=\"7\">7</sup>beek. Deze steden zijn van Efraïm in het midden van de steden van Manasse; en de grens van Manasse is aan het noorden van de beek, en haar uitgangen zijn aan de zee.",
+                    "html": "Daarna komt de grens af naar de beek Kana tegen het zuiden <sup class=\"note-marker\" data-note=\"6\">6</sup>van de beek. <sup class=\"note-marker\" data-note=\"7\">7</sup>Deze steden zijn van Efraïm in het midden van de steden van Manasse; en de grens van Manasse is aan het noorden van de beek, en haar uitgangen zijn aan de zee.",
                     "sv1888": "Daarna komt de landpale af naar de beek Kana tegen het zuiden der beek. Deze steden zijn van Efraïm in het midden der steden van Manasse; en de landpale van Manasse is aan het noorden der beek, en haar uitgangen zijn aan de zee.",
                     "notes": [
                         {
@@ -8219,7 +8219,7 @@
                 {
                     "verse": 11,
                     "text": "En het lot van de stam van de kinderen van Benjamin kwam op, naar hun huisgezinnen; en de grens van hun lot ging uit tussen de kinderen van Juda, en tussen de kinderen van Jozef.",
-                    "html": "En het lot van de stam van de kinderen van <sup class=\"note-marker\" data-note=\"10\">10</sup>Benjamin kwam op, naar hun huisgezinnen; en de grens van hun lot ging uit tussen de kinderen van Juda, en tussen de kinderen van Jozef.",
+                    "html": "En het lot van de stam van de kinderen van Benjamin <sup class=\"note-marker\" data-note=\"10\">10</sup>kwam op, naar hun huisgezinnen; en de grens van hun lot ging uit tussen de kinderen van Juda, en tussen de kinderen van Jozef.",
                     "sv1888": "En het lot van den stam der kinderen van Benjamin kwam op, naar hun huisgezinnen; en de landpale van hun lot ging uit tussen de kinderen van Juda, en tussen de kinderen van Jozef.",
                     "notes": [
                         {
@@ -8621,7 +8621,7 @@
                 {
                     "verse": 9,
                     "text": "Het erfdeel van de kinderen van Simeon is onder het snoer van de kinderen van Juda; want het erfdeel van de kinderen van Juda was te groot voor hen; daarom erfden de kinderen van Simeon in het midden van hun erfdeel.",
-                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup>Het erfdeel van de kinderen van Simeon is onder het snoer van de kinderen van Juda; want het erfdeel van de kinderen van <sup class=\"note-marker\" data-note=\"8\">8</sup>Juda was te groot voor hen; daarom erfden de kinderen van Simeon in het midden van hun erfdeel.",
+                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup>Het erfdeel van de kinderen van Simeon is onder het snoer van de kinderen van Juda; want het erfdeel van de kinderen van Juda <sup class=\"note-marker\" data-note=\"8\">8</sup>was te groot voor hen; daarom erfden de kinderen van Simeon in het midden van hun erfdeel.",
                     "sv1888": "Het erfdeel der kinderen van Simeon is onder het snoer der kinderen van Juda; want het erfdeel der kinderen van Juda was te groot voor hen; daarom erfden de kinderen van Simeon in het midden van hun erfdeel.",
                     "notes": [
                         {
@@ -9060,7 +9060,7 @@
                 {
                     "verse": 47,
                     "text": "Maar de grens van de kinderen van Dan was hun te klein uitgekomen; daarom trokken de kinderen van Dan op, en streden tegen Lesem, en namen haar in, en sloegen haar met de scherpte van het zwaard, en erfden haar, en woonden daarin; en zij noemden Lesem Dan, naar de naam van hun vader Dan.",
-                    "html": "Maar de grens van de kinderen van Dan was hun te klein uitgekomen; daarom trokken de kinderen van Dan op, en streden tegen <sup class=\"note-marker\" data-note=\"27\">27</sup>Lesem, en namen haar in, en sloegen <sup class=\"note-marker\" data-note=\"28\">28</sup>haar met de scherpte van het zwaard, en erfden haar, en woonden daarin; en <sup class=\"note-marker\" data-note=\"29\">29</sup>zij noemden Lesem Dan, naar de naam van hun vader Dan.",
+                    "html": "Maar de grens van de kinderen van Dan was hun te klein uitgekomen; daarom trokken de kinderen van Dan op, en streden tegen <sup class=\"note-marker\" data-note=\"27\">27</sup>Lesem, en namen haar in, en sloegen haar <sup class=\"note-marker\" data-note=\"28\">28</sup>met de scherpte van het zwaard, en erfden haar, en woonden daarin; en <sup class=\"note-marker\" data-note=\"29\">29</sup>zij noemden Lesem Dan, naar de naam van hun vader Dan.",
                     "sv1888": "Doch de landpale der kinderen van Dan was hun te klein uitgekomen; daarom togen de kinderen van Dan op, en krijgden tegen Lesem, en namen haar in, en sloegen haar met de scherpte des zwaards, en erfden haar, en woonden daarin; en zij noemden Lesem Dan, naar den naam van hun vader Dan.",
                     "notes": [
                         {
@@ -9153,7 +9153,7 @@
                 {
                     "verse": 2,
                     "text": "Spreek tot de Israëlieten, en zeg: Geef voor u de vrijsteden, waarvan Ik met u gesproken heb door de dienst van Mozes.",
-                    "html": "<span class=\"god-speaks\"><i>Spreek tot de Israëlieten, en zeg: <span class=\"direct-speech\"><i>Geef voor u de vrijsteden, <sup class=\"note-marker\" data-note=\"a\">a</sup>waarvan Ik met u gesproken heb <sup class=\"note-marker\" data-note=\"2\">2</sup>door de dienst van Mozes.</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Spreek tot de Israëlieten, en zeg: <span class=\"direct-speech\"><i>Geef voor u <sup class=\"note-marker\" data-note=\"1\">1</sup>de vrijsteden, <sup class=\"note-marker\" data-note=\"a\">a</sup>waarvan Ik met u gesproken heb <sup class=\"note-marker\" data-note=\"2\">2</sup>door de dienst van Mozes.</i></span></i></span>",
                     "sv1888": "Spreek tot de kinderen Israëls, zeggende: Geeft voor ulieden de vrijsteden, waarvan Ik met ulieden gesproken heb door den dienst van Mozes.",
                     "notes": [
                         {
@@ -9325,7 +9325,7 @@
                 {
                     "verse": 6,
                     "text": "En hij zal in die stad wonen, totdat hij staat voor het aangezicht van de vergadering voor het gericht, totdat de hogepriester sterft, die in die dagen zijn zal; dan zal de moordenaar terugkeren, en komen tot zijn stad, en tot zijn huis, tot de stad, vanwaar hij gevlucht is.",
-                    "html": "<span class=\"god-speaks\"><i>En hij zal in die stad wonen, <sup class=\"note-marker\" data-note=\"12\">12</sup>totdat hij staat voor het aangezicht van de vergadering voor het <sup class=\"note-marker\" data-note=\"13\">13</sup>gericht, totdat de hogepriester sterft, die in die dagen zijn zal; <sup class=\"note-marker\" data-note=\"14\">14</sup>dan zal de moordenaar terugkeren, en komen tot zijn stad, en tot zijn huis, tot de stad, vanwaar hij gevlucht is.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En hij zal in die stad wonen, <sup class=\"note-marker\" data-note=\"12\">12</sup>totdat hij staat voor het aangezicht van de vergadering voor het gericht, <sup class=\"note-marker\" data-note=\"13\">13</sup>totdat de hogepriester sterft, die in die dagen zijn zal; <sup class=\"note-marker\" data-note=\"14\">14</sup>dan zal de moordenaar terugkeren, en komen tot zijn stad, en tot zijn huis, tot de stad, vanwaar hij gevlucht is.</i></span>",
                     "sv1888": "En hij zal in dezelve stad wonen, totdat hij sta voor het aangezicht der vergadering voor het gericht, totdat de hogepriester sterve, die in die dagen zijn zal; dan zal de doodslager wederkeren, en komen tot zijn stad, en tot zijn huis, tot de stad, van waar hij gevloden is.",
                     "notes": [
                         {
@@ -9352,7 +9352,7 @@
                 {
                     "verse": 7,
                     "text": "Toen heiligden zij Kedes in Galilea, op het gebergte van Nafthali, en Sichem op het gebergte van Efraïm, en Kirjath-Arba, deze is Hebron, op het gebergte van Juda.",
-                    "html": "Toen <sup class=\"note-marker\" data-note=\"15\">15</sup>heiligden zij <sup class=\"note-marker\" data-note=\"16\">16</sup>Kedes in Galilea, op het gebergte van Nafthali, en Sichem op het gebergte van Efraïm, en Kirjath-Arba, deze is Hebron, <sup class=\"note-marker\" data-note=\"17\">17</sup>op het gebergte van Juda.",
+                    "html": "Toen <sup class=\"note-marker\" data-note=\"15\">15</sup>heiligden zij <sup class=\"note-marker\" data-note=\"16\">16</sup>Kedes in Galilea, op het gebergte van Nafthali, en <sup class=\"note-marker\" data-note=\"17\">17</sup>Sichem op het gebergte van Efraïm, en <sup class=\"note-marker\" data-note=\"18\">18</sup>Kirjath-Arba, deze is Hebron, <sup class=\"note-marker\" data-note=\"19\">19</sup>op het gebergte van Juda.",
                     "sv1888": "Toen heiligden zij Kedes in Galilea, op het gebergte van Nafthali, en Sichem op het gebergte van Efraïm, en Kirjath-arba, deze is Hebron, op het gebergte van Juda.",
                     "notes": [
                         {
@@ -9391,7 +9391,7 @@
                 {
                     "verse": 8,
                     "text": "En aan de overzijde van de Jordaan, van Jericho naar het oosten, gaven zij Bezer in de woestijn, in het platte land, van de stam van Ruben; en Ramoth in Gilead, van de stam van Gad; en Golan in Bazan, van de stam van Manasse.",
-                    "html": "En aan de overzijde van de Jordaan, van Jericho naar het oosten, gaven zij <sup class=\"note-marker\" data-note=\"c\">c</sup>Bezer in de woestijn, in het platte land, van de stam van Ruben; en Ramoth in Gilead, van de stam van Gad; en Golan in Bazan, van de stam van Manasse.",
+                    "html": "En aan de overzijde van de Jordaan, van Jericho naar het oosten, gaven zij <sup class=\"note-marker\" data-note=\"c\">c</sup><sup class=\"note-marker\" data-note=\"20\">20</sup>Bezer in de woestijn, in het platte land, van de stam van Ruben; en Ramoth in Gilead, van de stam van Gad; en Golan in Bazan, van de stam van Manasse.",
                     "sv1888": "En aan gene zijde van de Jordaan, van Jericho oostwaarts, gaven zij Bezer in de woestijn, in het platte land, van den stam van Ruben; en Ramoth in Gilead, van den stam van Gad; en Golan in Bazan, van den stam van Manasse.",
                     "notes": [
                         {
@@ -9420,7 +9420,7 @@
                 {
                     "verse": 9,
                     "text": "Dit nu zijn de steden, die bestemd waren voor al de Israëlieten, en voor de vreemdeling, die in het midden van hen verkeert, opdat daarheen vlucht al wie een ziel slaat zonder opzet; opdat hij niet sterft door de hand van de bloedwreker, voordat hij voor het aangezicht van de vergadering gestaan zal hebben.",
-                    "html": "Dit nu zijn de steden, die bestemd waren voor al de Israëlieten, en voor de vreemdeling, die in het midden van hen verkeert, opdat daarheen vlucht al wie een ziel slaat zonder opzet; opdat hij niet sterft door de hand van de bloedwreker, voordat hij voor het aangezicht van de vergadering gestaan zal hebben.",
+                    "html": "Dit nu zijn <sup class=\"note-marker\" data-note=\"21\">21</sup>de steden, die bestemd waren voor al de Israëlieten, en voor de vreemdeling, die in het midden van hen verkeert, opdat daarheen vlucht al wie een ziel slaat zonder opzet; opdat hij niet sterft door de hand van de bloedwreker, <sup class=\"note-marker\" data-note=\"22\">22</sup>voordat hij voor het aangezicht van de vergadering gestaan zal hebben.",
                     "sv1888": "Dit nu zijn de steden, die bestemd waren voor al de kinderen Israëls, en voor den vreemdeling, die in het midden van henlieden verkeert, opdat derwaarts vluchte al wie een ziel slaat door dwaling; opdat hij niet sterve door de hand des bloedwrekers, totdat hij voor het aangezicht der vergadering gestaan zal hebben.",
                     "notes": [
                         {
@@ -9559,7 +9559,7 @@
                 {
                     "verse": 6,
                     "text": "En aan de kinderen van Gerson, van de huisgezinnen van de stam van Issaschar, en van de stam van Aser, en van de stam van Nafthali, en van de halve stam van Manasse, in Bazan, bij het lot, dertien steden.",
-                    "html": "En aan de kinderen van Gerson, van de huisgezinnen van de stam van Issaschar, en van de stam van Aser, en van de stam van Nafthali, en van de halve stam van Manasse, in Bazan, bij het <sup class=\"note-marker\" data-note=\"6\">6</sup>lot, dertien steden.",
+                    "html": "En aan de kinderen van Gerson, van de huisgezinnen van de stam van Issaschar, en van de stam van Aser, en van de stam van Nafthali, en van de halve stam van Manasse, in Bazan, bij het lot, <sup class=\"note-marker\" data-note=\"6\">6</sup>dertien steden.",
                     "sv1888": "En aan de kinderen van Gerson, van de huisgezinnen van den stam van Issaschar, en van den stam van Aser, en van den stam van Nafthali, en van den halven stam van Manasse, in Bazan, bij het lot, dertien steden.",
                     "notes": [
                         {
@@ -10149,7 +10149,7 @@
                 {
                     "verse": 7,
                     "text": "Want aan de helft van de stam van Manasse had Mozes een erfdeel gegeven in Bazan; maar aan de andere helft daarvan gaf Jozua een erfdeel bij hun broers, aan deze zijde van de Jordaan naar het westen. Verder ook als Jozua hen liet trekken naar hun tenten, zo zegende hij hen.",
-                    "html": "Want aan de helft van de stam van Manasse had Mozes een erfdeel gegeven in Bazan; maar aan de <sup class=\"note-marker\" data-note=\"3\">3</sup>andere helft daarvan gaf Jozua <sup class=\"note-marker\" data-note=\"4\">4</sup>een erfdeel bij hun broers, aan deze zijde van de <sup class=\"note-marker\" data-note=\"5\">5</sup>Jordaan naar het westen. Verder ook als Jozua hen liet trekken naar hun tenten, zo zegende hij hen.",
+                    "html": "Want aan de helft van de stam van Manasse had Mozes een erfdeel gegeven in Bazan; maar aan de <sup class=\"note-marker\" data-note=\"3\">3</sup>andere helft daarvan gaf Jozua een erfdeel <sup class=\"note-marker\" data-note=\"4\">4</sup>bij hun broers, aan deze zijde van de Jordaan naar het <sup class=\"note-marker\" data-note=\"5\">5</sup>westen. Verder ook als Jozua hen liet trekken naar hun tenten, zo zegende hij hen.",
                     "sv1888": "Want aan de helft van den stam van Manasse had Mozes een erfdeel gegeven in Bazan; maar aan de andere helft van denzelven gaf Jozua een erfdeel bij hun broederen, aan deze zijde van de Jordaan westwaarts. Verder ook als Jozua hen liet trekken naar hun tenten, zo zegende hij hen.",
                     "notes": [
                         {
@@ -10229,7 +10229,7 @@
                 {
                     "verse": 11,
                     "text": "En de Israëlieten hoorden zeggen: Zie, de kinderen van Ruben, en de kinderen van Gad, en de halve stam van Manasse hebben een altaar gebouwd, tegenover het land Kanaän, aan de grenzen van de Jordaan, aan de zijde van de Israëlieten.",
-                    "html": "En de Israëlieten hoorden zeggen: Zie, de kinderen van Ruben, en de kinderen van Gad, en de halve stam van Manasse hebben een altaar gebouwd, tegenover het land Kanaän, aan de grenzen van de <sup class=\"note-marker\" data-note=\"8\">8</sup>Jordaan, aan de zijde van de Israëlieten.",
+                    "html": "En de Israëlieten hoorden zeggen: Zie, de kinderen van Ruben, en de kinderen van Gad, en de halve stam van Manasse hebben een altaar gebouwd, tegenover het land Kanaän, aan de grenzen van de Jordaan, <sup class=\"note-marker\" data-note=\"8\">8</sup>aan de zijde van de Israëlieten.",
                     "sv1888": "En de kinderen Israëls hoorden zeggen: Ziet, de kinderen van Ruben, en de kinderen van Gad, en de halve stam van Manasse hebben een altaar gebouwd, tegenover het land Kanaän, aan de grenzen van de Jordaan, aan de zijde der kinderen Israëls.",
                     "notes": [
                         {
@@ -10349,7 +10349,7 @@
                 {
                     "verse": 19,
                     "text": "Maar toch, als het land van uw bezitting onrein is, kom over in het land van de bezitting van JAHWEH, waar de tabernakel van JAHWEH woont, en neem bezitting in het midden van ons; maar wees niet opstandig tegen JAHWEH, en wees ook niet opstandig tegen ons, door een altaar voor u te bouwen, naast het altaar van JAHWEH, onze God.",
-                    "html": "<span class=\"direct-speech\"><i>Maar toch, <sup class=\"note-marker\" data-note=\"13\">13</sup>als het land van uw bezitting onrein is, kom over in het land van de bezitting van <sup class=\"note-marker\" data-note=\"14\">14</sup>JAHWEH, waar de <sup class=\"note-marker\" data-note=\"15\">15</sup>tabernakel van JAHWEH woont, en neem bezitting in het midden van ons; maar wees niet opstandig tegen JAHWEH, en wees ook niet opstandig tegen ons, door een altaar voor u te bouwen, naast het altaar van JAHWEH, onze God.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Maar toch, <sup class=\"note-marker\" data-note=\"13\">13</sup>als het land van uw bezitting onrein is, kom over in het land van de bezitting van JAHWEH, <sup class=\"note-marker\" data-note=\"14\">14</sup>waar de <sup class=\"note-marker\" data-note=\"15\">15</sup>tabernakel van JAHWEH woont, en neem bezitting in het midden van ons; maar wees niet opstandig tegen JAHWEH, en wees ook niet opstandig tegen ons, door een altaar voor u te bouwen, naast het altaar van JAHWEH, onze God.</i></span>",
                     "sv1888": "Maar toch, indien het land uwer bezitting onrein is, komt over in het land van de bezitting des HEEREN, waar de tabernakel des HEEREN woont, en neemt bezitting in het midden van ons; maar zijt niet wederspannig tegen den HEERE, en zijt ook niet wederspannig tegen ons, een altaar voor u bouwende, behalve het altaar van den HEERE, onzen God.",
                     "notes": [
                         {
@@ -10427,7 +10427,7 @@
                 {
                     "verse": 21,
                     "text": "Toen antwoordden de kinderen van Ruben, en de kinderen van Gad, en de halve stam van Manasse, en zij spraken met de hoofden van de duizenden van Israël:",
-                    "html": "Toen antwoordden de kinderen van Ruben, en de kinderen van Gad, en de halve stam van Manasse, en zij spraken met de hoofden van <sup class=\"note-marker\" data-note=\"23\">23</sup>de duizenden van Israël:",
+                    "html": "Toen antwoordden de kinderen van Ruben, en de kinderen van Gad, en de halve stam van Manasse, en zij spraken met de hoofden van de <sup class=\"note-marker\" data-note=\"23\">23</sup>duizenden van Israël:",
                     "sv1888": "Toen antwoordden de kinderen van Ruben, en de kinderen van Gad, en de halve stam van Manasse, en zij spraken met de hoofden der duizenden van Israël:",
                     "notes": [
                         {
@@ -10442,7 +10442,7 @@
                 {
                     "verse": 22,
                     "text": "De God van de goden, JAHWEH, de God van de goden, JAHWEH, Die weet het; Israël zelf zal het ook weten! Is het door opstandigheid, of is het door overtreding tegen JAHWEH, zo behoud ons vandaag niet;",
-                    "html": "<span class=\"direct-speech\"><i>De <sup class=\"note-marker\" data-note=\"24\">24</sup>God van de goden, JAHWEH, de God van de goden, JAHWEH, Die weet het; Israël zelf zal het ook weten! Is het door opstandigheid, of is het door overtreding tegen JAHWEH, <sup class=\"note-marker\" data-note=\"25\">25</sup>zo behoud ons vandaag niet;</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"direct-speech\"><i>De God van de goden, JAHWEH, de God van de goden, JAHWEH, Die weet het; Israël zelf zal het ook weten! Is het door opstandigheid, of is het door overtreding tegen JAHWEH, <sup class=\"note-marker\" data-note=\"25\">25</sup>zo behoud ons vandaag niet;</i></span>",
                     "sv1888": "De God der goden, de HEERE, de God der goden, de HEERE, Die weet het; Israël zelf zal het ook weten! Is het door wederspannigheid, of is het door overtreding tegen den HEERE, zo behoudt ons heden niet;",
                     "notes": [
                         {
@@ -10492,7 +10492,7 @@
                 {
                     "verse": 24,
                     "text": "En zo wij dit niet uit zorg vanwege deze zaak gedaan hebben, en gezegd: Morgen mochten uw kinderen tot onze kinderen spreken, en zeggen: Wat hebt u met JAHWEH, de God van Israël, te doen?",
-                    "html": "<span class=\"direct-speech\"><i>En zo wij dit niet uit zorg <sup class=\"note-marker\" data-note=\"27\">27</sup>vanwege deze zaak gedaan hebben, en gezegd: <sup class=\"note-marker\" data-note=\"28\">28</sup>Morgen mochten uw kinderen tot onze kinderen spreken, en zeggen:<sup class=\"note-marker\" data-note=\"29\">29</sup> <span class=\"direct-speech\"><i>Wat hebt u met JAHWEH, de God van Israël, te doen?</i></span></i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En zo wij dit niet uit zorg <sup class=\"note-marker\" data-note=\"27\">27</sup>vanwege deze zaak gedaan hebben, en gezegd: <sup class=\"note-marker\" data-note=\"28\">28</sup>Morgen mochten uw kinderen tot onze kinderen spreken, en zeggen: <sup class=\"note-marker\" data-note=\"29\">29</sup><span class=\"direct-speech\"><i>Wat hebt u met JAHWEH, de God van Israël, te doen?</i></span></i></span>",
                     "sv1888": "En zo wij dit niet uit zorg vanwege deze zaak gedaan hebben, zeggende: Morgen mochten uw kinderen tot onze kinderen spreken, zeggende: Wat hebt gij met den HEERE, den God van Israël, te doen?",
                     "notes": [
                         {
@@ -10602,7 +10602,7 @@
                 {
                     "verse": 30,
                     "text": "Toen de priester Pinehas, en de oversten van de vergadering, en de hoofden van de duizenden van Israël, die bij hem waren, de woorden hoorden, die de kinderen van Ruben, en de kinderen van Gad, en de kinderen van Manasse gesproken hadden, zo was het goed in hun ogen.",
-                    "html": "Toen de priester Pinehas, en de oversten van de <sup class=\"note-marker\" data-note=\"33\">33</sup>vergadering, en de hoofden van de duizenden van Israël, die bij hem waren, de woorden hoorden, die de kinderen van Ruben, en de kinderen van Gad, en de kinderen van Manasse gesproken hadden, zo was het goed in hun ogen.",
+                    "html": "Toen de priester Pinehas, en de oversten van de vergadering, <sup class=\"note-marker\" data-note=\"33\">33</sup>en de hoofden van de duizenden van Israël, die bij hem waren, de woorden hoorden, die de kinderen van Ruben, en de kinderen van Gad, en de kinderen van Manasse gesproken hadden, zo was het goed in hun ogen.",
                     "sv1888": "Toen de priester Pinehas, en de oversten der vergadering, en de hoofden der duizenden van Israël, die bij hem waren, de woorden hoorden, die de kinderen van Ruben, en de kinderen van Gad, en de kinderen van Manasse gesproken hadden, zo was het goed in hun ogen.",
                     "notes": [
                         {
@@ -10694,7 +10694,7 @@
                 {
                     "verse": 1,
                     "text": "En het gebeurde na vele dagen, nadat JAHWEH Israël rust gegeven had van al zijn vijanden rondom heen, en Jozua oud geworden [en] op dagen gekomen was;",
-                    "html": "En het gebeurde <sup class=\"note-marker\" data-note=\"1\">1</sup>na vele dagen, nadat JAHWEH Israël rust gegeven had van al zijn vijanden rondom heen, en Jozua oud geworden <sup class=\"note-marker\" data-note=\"2\">2</sup>[en] op dagen gekomen was;",
+                    "html": "En het gebeurde <sup class=\"note-marker\" data-note=\"1\">1</sup>na vele dagen, nadat JAHWEH Israël rust gegeven had van al zijn vijanden rondom heen, en Jozua oud geworden [en] <sup class=\"note-marker\" data-note=\"2\">2</sup>op dagen gekomen was;",
                     "sv1888": "En het geschiedde na vele dagen, nadat de HEERE Israël rust gegeven had van al zijn vijanden rondom heen, en Jozua oud geworden [en] wel bedaagd was;",
                     "notes": [
                         {
@@ -11026,7 +11026,7 @@
                 {
                     "verse": 14,
                     "text": "En zie, ik ga vandaag in de weg van de hele aarde; en u weet in uw hele hart en in uw hele ziel, dat er niet één woord gevallen is van al die goede woorden, die JAHWEH, uw God, over u gesproken heeft; zij zijn u alle overkomen; er is daarvan niet één woord gevallen.",
-                    "html": "<span class=\"direct-speech\"><i>En zie, <sup class=\"note-marker\" data-note=\"14\">14</sup>ik ga <sup class=\"note-marker\" data-note=\"15\">15</sup>vandaag in de weg <sup class=\"note-marker\" data-note=\"16\">16</sup>van de hele aarde; en u weet in uw hele hart en in uw hele ziel, dat er niet één woord <sup class=\"note-marker\" data-note=\"17\">17</sup>gevallen is van al die goede woorden, die JAHWEH, uw God, over u gesproken heeft; zij zijn u alle overkomen; er is daarvan niet één woord gevallen.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En zie, <sup class=\"note-marker\" data-note=\"14\">14</sup>ik ga <sup class=\"note-marker\" data-note=\"15\">15</sup>vandaag in de weg van de <sup class=\"note-marker\" data-note=\"16\">16</sup>hele aarde; en u weet in uw hele hart en in uw hele ziel, dat er niet één woord <sup class=\"note-marker\" data-note=\"17\">17</sup>gevallen is van al die goede woorden, die JAHWEH, uw God, over u gesproken heeft; zij zijn u alle overkomen; er is daarvan niet één woord gevallen.</i></span>",
                     "sv1888": "En ziet, ik ga heden in den weg der ganse aarde; en gij weet in uw ganse hart en in uw ganse ziel, dat er niet een enig woord gevallen is van al die goede woorden, welke de HEERE, uw God, over u gesproken heeft; zij zijn u alle overkomen; er is van dezelve niet een enig woord gevallen.",
                     "notes": [
                         {
@@ -11112,7 +11112,7 @@
                 {
                     "verse": 1,
                     "text": "Daarna verzamelde Jozua al de stammen van Israël te Sichem, en hij riep de oudsten van Israël, en zijn hoofden, en zijn richters, en zijn voormannen; en zij stelden zich voor het aangezicht van God.",
-                    "html": "Daarna verzamelde Jozua al de stammen van <sup class=\"note-marker\" data-note=\"1\">1</sup>Israël te Sichem, en hij riep de oudsten van Israël, en zijn hoofden, en zijn richters, en zijn voormannen; en zij stelden zich <sup class=\"note-marker\" data-note=\"2\">2</sup>voor het aangezicht van God.",
+                    "html": "Daarna verzamelde Jozua al de stammen van Israël <sup class=\"note-marker\" data-note=\"1\">1</sup>te Sichem, en hij riep de oudsten van Israël, en zijn hoofden, en zijn richters, en zijn voormannen; en zij stelden zich <sup class=\"note-marker\" data-note=\"2\">2</sup>voor het aangezicht van God.",
                     "sv1888": "Daarna verzamelde Jozua al de stammen van Israël te Sichem, en hij riep de oudsten van Israël, en deszelfs hoofden, en deszelfs richters, en deszelfs ambtlieden; en zij stelden zich voor het aangezicht van God.",
                     "notes": [
                         {
@@ -11133,7 +11133,7 @@
                 {
                     "verse": 2,
                     "text": "Toen zei Jozua tot het hele volk: Zo zegt JAHWEH, de God van Israël: Aan de overzijde van de rivier hebben uw vaders van ouds gewoond, Terah, de vader van Abraham, en de vader van Nahor; en zij hebben andere goden gediend.",
-                    "html": "Toen zei Jozua <sup class=\"note-marker\" data-note=\"3\">3</sup>tot het hele volk: <span class=\"direct-speech\"><i>Zo zegt JAHWEH, de God van Israël: Aan de overzijde van de rivier hebben uw vaders van ouds gewoond, <sup class=\"note-marker\" data-note=\"b\">b</sup>Terah, de vader van Abraham, en de vader van Nahor; en zij hebben andere goden gediend.</i></span>",
+                    "html": "Toen zei Jozua <sup class=\"note-marker\" data-note=\"3\">3</sup>tot het hele volk: <span class=\"direct-speech\"><i>Zo zegt JAHWEH, de God van Israël: Aan de overzijde <sup class=\"note-marker\" data-note=\"4\">4</sup>van de rivier hebben uw vaders van ouds gewoond, <sup class=\"note-marker\" data-note=\"b\">b</sup>Terah, de vader van Abraham, en de vader van Nahor; en zij hebben andere goden gediend.</i></span>",
                     "sv1888": "Toen zeide Jozua tot het ganse volk: Alzo zegt de HEERE, de God Israëls: Over gene zijde der rivier hebben uw vaders van ouds gewoond, [namelijk] Terah, de vader van Abraham, en de vader van Nahor; en zij hebben andere goden gediend.",
                     "notes": [
                         {
@@ -11497,7 +11497,7 @@
                 {
                     "verse": 12,
                     "text": "En Ik zond horzels voor u heen; die dreven hen weg van uw aangezicht, [zoals] de beide koningen van de Amorieten, niet door uw zwaard, noch door uw boog.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"o\">o</sup>Ik zond <sup class=\"note-marker\" data-note=\"10\">10</sup>horzels voor u heen; die dreven hen weg van uw aangezicht, <sup class=\"note-marker\" data-note=\"11\">11</sup><sup class=\"note-marker\" data-note=\"p\">p</sup>[zoals] de beide koningen van de Amorieten, niet door <sup class=\"note-marker\" data-note=\"12\">12</sup>uw zwaard, noch door uw boog.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"o\">o</sup>Ik zond <sup class=\"note-marker\" data-note=\"10\">10</sup>horzels voor u heen; die dreven hen weg van uw aangezicht, <sup class=\"note-marker\" data-note=\"11\">11</sup><sup class=\"note-marker\" data-note=\"p\">p</sup>[zoals] de beide koningen van de Amorieten, niet door <sup class=\"note-marker\" data-note=\"12\">12</sup>uw zwaard, noch door uw <sup class=\"note-marker\" data-note=\"13\">13</sup>boog.</i></span>",
                     "sv1888": "En Ik zond horzelen voor u heen; die dreven hen weg van ulieder aangezicht, [gelijk] de beide koningen der Amorieten, niet door uw zwaard, noch door uw boog.",
                     "notes": [
                         {
@@ -11564,7 +11564,7 @@
                 {
                     "verse": 13,
                     "text": "Dus heb Ik u een land gegeven, waaraan u niet gewerkt hebt, en steden, die u niet gebouwd hebt, en u woont daarin; u eet van de wijngaarden en olijfbomen, die u niet geplant hebt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup><span class=\"god-speaks\"><i>Dus heb Ik u een land gegeven, waaraan u niet gewerkt hebt, en steden, die u niet gebouwd hebt, en u woont daarin; u eet van de <sup class=\"note-marker\" data-note=\"14\">14</sup>wijngaarden en olijfbomen, die u niet geplant hebt.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup><span class=\"god-speaks\"><i>Dus heb Ik u een land gegeven, waaraan u niet gewerkt hebt, <sup class=\"note-marker\" data-note=\"14\">14</sup>en steden, die u niet gebouwd hebt, en u woont daarin; u eet van de <sup class=\"note-marker\" data-note=\"15\">15</sup>wijngaarden en olijfbomen, die u niet geplant hebt.</i></span>",
                     "sv1888": "Dus heb Ik u een land gegeven, waaraan gij niet gearbeid hebt, en steden, die gij niet gebouwd hebt, en gij woont in dezelve; gij eet van de wijngaarden en olijfbomen, die gij niet geplant hebt.",
                     "notes": [
                         {
@@ -11613,7 +11613,7 @@
                 {
                     "verse": 14,
                     "text": "En nu, vrees JAHWEH, en dien Hem in oprechtheid en in waarheid; en doe weg de goden, die uw vaders gediend hebben, aan de overzijde van de rivier, en in Egypte; en dien JAHWEH.",
-                    "html": "<span class=\"direct-speech\"><i>En nu, vrees JAHWEH, en dien Hem in oprechtheid en in waarheid; en doe weg de goden, die <sup class=\"note-marker\" data-note=\"16\">16</sup>uw vaders gediend hebben, aan de overzijde van de rivier, en in Egypte; en dien JAHWEH.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En nu, vrees JAHWEH, en dien Hem <sup class=\"note-marker\" data-note=\"16\">16</sup>in oprechtheid en in waarheid; en doe weg de goden, die <sup class=\"note-marker\" data-note=\"17\">17</sup>uw vaders gediend hebben, aan de overzijde van de rivier, en in Egypte; en dien JAHWEH.</i></span>",
                     "sv1888": "En nu, vreest den HEERE, en dient Hem in oprechtheid en in waarheid; en doet weg de goden, die uw vaders gediend hebben, aan gene zijde der rivier, en in Egypte; en dient den HEERE.",
                     "notes": [
                         {
@@ -11634,7 +11634,7 @@
                 {
                     "verse": 15,
                     "text": "Maar zo het kwaad is in uw ogen JAHWEH te dienen, kies u vandaag, wie u dienen zult; hetzij de goden, die uw vaders, die aan de andere zijde van de rivier waren, gediend hebben, of de goden van de Amorieten, in wier land u woont; maar wat mij en mijn huis betreft, wij zullen JAHWEH dienen!",
-                    "html": "<span class=\"direct-speech\"><i>Maar zo het kwaad is in uw ogen JAHWEH te dienen, kies u vandaag, wie u dienen zult; hetzij de goden, die uw vaders, die aan de andere zijde van de rivier waren, gediend hebben, of de goden van de Amorieten, in wier land u woont; maar wat mij en mijn huis betreft, wij zullen JAHWEH dienen!</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"18\">18</sup><span class=\"direct-speech\"><i>Maar zo het kwaad is in uw ogen JAHWEH te dienen, kies u vandaag, wie u dienen zult; hetzij de goden, die uw vaders, die aan de andere zijde van de rivier waren, gediend hebben, of de goden van de Amorieten, in wier land u woont; maar wat mij en mijn huis betreft, wij zullen JAHWEH dienen!</i></span>",
                     "sv1888": "Doch zo het kwaad is in uw ogen den HEERE te dienen, kiest u heden, wien gij dienen zult; hetzij de goden, welke uw vaders, die aan de andere zijde der rivier waren, gediend hebben, of de goden der Amorieten, in welker land gij woont; maar aangaande mij, en mijn huis, wij zullen den HEERE dienen!",
                     "notes": [
                         {
@@ -11649,7 +11649,7 @@
                 {
                     "verse": 16,
                     "text": "Toen antwoordde het volk en zei: Het zij verre van ons, dat wij JAHWEH verlaten zouden, om andere goden te dienen.",
-                    "html": "Toen antwoordde het volk en zei: <span class=\"direct-speech\"><i>Het zij verre van ons, dat wij JAHWEH verlaten zouden, om andere goden te dienen.</i></span>",
+                    "html": "Toen antwoordde het volk en zei: <sup class=\"note-marker\" data-note=\"19\">19</sup><span class=\"direct-speech\"><i>Het zij verre van ons, dat wij JAHWEH verlaten zouden, om andere goden te dienen.</i></span>",
                     "sv1888": "Toen antwoordde het volk en zeide: Het zij verre van ons, dat wij den HEERE verlaten zouden, om andere goden te dienen.",
                     "notes": [
                         {
@@ -11672,7 +11672,7 @@
                 {
                     "verse": 18,
                     "text": "En JAHWEH heeft voor ons aangezicht uitgestoten al die volken, zelfs de Amoriet, inwoner van het land. Wij zullen ook JAHWEH dienen, want Hij is onze God.",
-                    "html": "<span class=\"direct-speech\"><i>En JAHWEH heeft voor ons aangezicht uitgestoten al die volken, zelfs de Amoriet, inwoner van het land. Wij zullen ook JAHWEH dienen, want Hij is onze God.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En JAHWEH heeft voor ons aangezicht uitgestoten al die volken, zelfs de Amoriet, inwoner van het land. Wij zullen <sup class=\"note-marker\" data-note=\"20\">20</sup>ook JAHWEH dienen, want Hij is onze God.</i></span>",
                     "sv1888": "En de HEERE heeft voor ons aangezicht uitgestoten al die volken, zelfs den Amoriet, inwoner des lands. Wij zullen ook den HEERE dienen, want Hij is onze God.",
                     "notes": [
                         {
@@ -11687,7 +11687,7 @@
                 {
                     "verse": 19,
                     "text": "Toen zei Jozua tot het volk: U zult JAHWEH niet kunnen dienen, want Hij is een heilig God; Hij is een jaloers God; Hij zal uw overtredingen en uw zonden niet vergeven.",
-                    "html": "Toen zei Jozua tot het volk: <span class=\"direct-speech\"><i>U zult JAHWEH niet kunnen dienen, want Hij is een <sup class=\"note-marker\" data-note=\"21\">21</sup>heilig God; Hij is een jaloers God; Hij zal uw overtredingen en uw zonden niet <sup class=\"note-marker\" data-note=\"22\">22</sup>vergeven.</i></span>",
+                    "html": "Toen zei Jozua tot het volk: <sup class=\"note-marker\" data-note=\"21\">21</sup><span class=\"direct-speech\"><i>U zult JAHWEH niet kunnen dienen, want Hij is een <sup class=\"note-marker\" data-note=\"22\">22</sup>heilig God; Hij is een jaloers God; Hij zal uw overtredingen en uw zonden niet <sup class=\"note-marker\" data-note=\"23\">23</sup>vergeven.</i></span>",
                     "sv1888": "Toen zeide Jozua tot het volk: Gij zult den HEERE niet kunnen dienen, want Hij is een heilig God; Hij is een ijverig God; Hij zal uw overtredingen en uw zonden niet vergeven.",
                     "notes": [
                         {
@@ -11737,7 +11737,7 @@
                 {
                     "verse": 21,
                     "text": "Toen zei het volk tot Jozua: Nee, maar wij zullen JAHWEH dienen.",
-                    "html": "Toen zei het volk tot Jozua: <span class=\"direct-speech\"><i>Nee, maar wij zullen JAHWEH dienen.</i></span>",
+                    "html": "Toen zei het volk tot Jozua: <sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"direct-speech\"><i>Nee, maar wij zullen JAHWEH dienen.</i></span>",
                     "sv1888": "Toen zeide het volk tot Jozua: Neen, maar wij zullen den HEERE dienen.",
                     "notes": [
                         {
@@ -11760,7 +11760,7 @@
                 {
                     "verse": 23,
                     "text": "En nu, doe de vreemde goden weg, die in het midden van u zijn, en neig uw harten tot JAHWEH, de God van Israël.",
-                    "html": "<span class=\"direct-speech\"><i>En nu, doe de vreemde goden weg, die in het midden van u zijn, en neig uw harten tot JAHWEH, de God van Israël.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En nu, doe de <sup class=\"note-marker\" data-note=\"25\">25</sup>vreemde goden weg, die in het midden van u zijn, en neig uw harten tot JAHWEH, de God van Israël.</i></span>",
                     "sv1888": "En nu, doet de vreemde goden weg, die in het midden van u zijn, en neigt uw harten tot den HEERE, den God van Israël.",
                     "notes": [
                         {
@@ -11783,7 +11783,7 @@
                 {
                     "verse": 25,
                     "text": "Zo maakte Jozua op die dag een verbond met het volk; en hij stelde het hun tot een inzetting en recht te Sichem.",
-                    "html": "Zo <sup class=\"note-marker\" data-note=\"s\">s</sup>maakte Jozua op die dag een verbond met het volk; en hij stelde het hun tot een inzetting en recht <sup class=\"note-marker\" data-note=\"26\">26</sup>te Sichem.",
+                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup>Zo <sup class=\"note-marker\" data-note=\"s\">s</sup>maakte Jozua op die dag een verbond met het volk; en hij stelde het hun tot een inzetting en recht <sup class=\"note-marker\" data-note=\"27\">27</sup>te Sichem.",
                     "sv1888": "Alzo maakte Jozua op dienzelven dag een verbond met het volk; en hij stelde het hun tot een inzetting en recht te Sichem.",
                     "notes": [
                         {
@@ -11818,7 +11818,7 @@
                 {
                     "verse": 26,
                     "text": "En Jozua schreef deze woorden in het wetboek van God; en hij nam een grote steen, en hij richtte die daar op onder de eik, die bij het heiligdom van JAHWEH was.",
-                    "html": "En Jozua schreef deze woorden in het wetboek van God; en hij nam een grote steen, en hij richtte die daar op onder <sup class=\"note-marker\" data-note=\"28\">28</sup>de eik, die bij het heiligdom van JAHWEH was.",
+                    "html": "En Jozua schreef deze <sup class=\"note-marker\" data-note=\"28\">28</sup>woorden in het wetboek van God; en hij nam een grote steen, en hij richtte die daar op onder <sup class=\"note-marker\" data-note=\"29\">29</sup>de eik, die bij het heiligdom van JAHWEH was.",
                     "sv1888": "En Jozua schreef deze woorden in het wetboek Gods; en hij nam een groten steen, en hij richtte dien daar op onder den eik, die bij het heiligdom des HEEREN was.",
                     "notes": [
                         {
@@ -11839,7 +11839,7 @@
                 {
                     "verse": 27,
                     "text": "En Jozua zei tot het hele volk: Zie, deze steen zal ons tot een getuigenis zijn; want hij heeft gehoord al de redenen van JAHWEH, die Hij tot ons gesproken heeft; ja, hij zal tot een getuigenis tegen u zijn, opdat u uw God niet liegt.",
-                    "html": "En Jozua zei tot het hele volk: <span class=\"direct-speech\"><i>Zie, deze steen zal ons tot een getuigenis zijn; want hij heeft gehoord al de redenen van JAHWEH, die Hij tot ons gesproken heeft; ja, hij zal tot een getuigenis tegen u zijn, opdat u uw God <sup class=\"note-marker\" data-note=\"30\">30</sup>niet liegt.</i></span>",
+                    "html": "En Jozua zei tot het hele volk: <span class=\"direct-speech\"><i>Zie, deze steen zal ons tot een getuigenis zijn; <sup class=\"note-marker\" data-note=\"30\">30</sup>want hij heeft gehoord al de redenen van JAHWEH, die Hij tot ons gesproken heeft; ja, hij zal tot een getuigenis tegen u zijn, opdat u uw God <sup class=\"note-marker\" data-note=\"31\">31</sup>niet liegt.</i></span>",
                     "sv1888": "En Jozua zeide tot het ganse volk: Ziet, deze steen zal ons tot een getuigenis zijn; want hij heeft gehoord al de redenen des HEEREN, die Hij tot ons gesproken heeft; ja, hij zal tot een getuigenis tegen ulieden zijn, opdat gij uw God niet liegt.",
                     "notes": [
                         {
@@ -11868,7 +11868,7 @@
                 {
                     "verse": 29,
                     "text": "En het gebeurde na deze dingen, dat Jozua, de zoon van Nun, de knecht van JAHWEH, stierf, honderdtien jaren oud.",
-                    "html": "En het gebeurde na deze dingen, dat Jozua, de zoon van Nun, de knecht van JAHWEH, stierf, honderdtien jaren oud.",
+                    "html": "En het gebeurde na deze dingen, dat Jozua, de zoon van Nun, de knecht van JAHWEH, stierf, honderdtien jaren <sup class=\"note-marker\" data-note=\"32\">32</sup>oud.",
                     "sv1888": "En het geschiedde na deze dingen, dat Jozua, de zoon van Nun, de knecht des HEEREN, stierf, oud zijnde honderd en tien jaren.",
                     "notes": [
                         {
@@ -11883,7 +11883,7 @@
                 {
                     "verse": 30,
                     "text": "En zij begroeven hem in het gebied van zijn erfdeel, te Timnath-Serah, die is op een berg van Efraïm, aan het noorden van de berg Gaas.",
-                    "html": "En zij begroeven hem in het gebied van zijn erfdeel, <sup class=\"note-marker\" data-note=\"t\">t</sup>te Timnath-Serah, die is op een berg van Efraïm, aan het noorden van de berg Gaas.",
+                    "html": "En zij begroeven hem in het gebied van zijn erfdeel, <sup class=\"note-marker\" data-note=\"t\">t</sup>te <sup class=\"note-marker\" data-note=\"33\">33</sup>Timnath-Serah, die is op een berg van Efraïm, aan het noorden van de berg Gaas.",
                     "sv1888": "En zij begroeven hem in de landpale zijns erfdeels, te Timnath-serah, welke is op een berg van Efraïm, aan het noorden van den berg Gaas.",
                     "notes": [
                         {
@@ -11919,7 +11919,7 @@
                 {
                     "verse": 31,
                     "text": "Israël nu diende JAHWEH al de dagen van Jozua, en al de dagen van de oudsten, die lang na Jozua leefden, en die al het werk van JAHWEH wisten, dat Hij aan Israël gedaan had.",
-                    "html": "Israël nu diende JAHWEH al de dagen van Jozua, en al de dagen van de oudsten, die lang na Jozua leefden, en die al het werk van JAHWEH <sup class=\"note-marker\" data-note=\"34\">34</sup>wisten, dat Hij aan Israël gedaan had.",
+                    "html": "Israël nu diende JAHWEH al de dagen van Jozua, en al de dagen van de oudsten, <sup class=\"note-marker\" data-note=\"34\">34</sup>die lang na Jozua leefden, en die al het werk van JAHWEH <sup class=\"note-marker\" data-note=\"35\">35</sup>wisten, dat Hij aan Israël gedaan had.",
                     "sv1888": "Israël nu diende den HEERE al de dagen van Jozua, en al de dagen van de oudsten, die lang na Jozua leefden, en die al het werk des HEEREN wisten, hetwelk Hij aan Israël gedaan had.",
                     "notes": [
                         {
@@ -11940,7 +11940,7 @@
                 {
                     "verse": 32,
                     "text": "Zij begroeven ook de beenderen van Jozef, die de Israëlieten uit Egypte opgebracht hadden, te Sichem, in dat stuk veld, dat Jakob gekocht had van de kinderen van Hemor, de vader van Sichem, voor honderd geldstukken, want zij waren aan de kinderen van Jozef ter erfenis geworden.",
-                    "html": "Zij begroeven ook de beenderen van <sup class=\"note-marker\" data-note=\"v\">v</sup>Jozef, die de Israëlieten uit Egypte opgebracht hadden, te Sichem, in dat stuk veld, dat Jakob gekocht had van de kinderen van Hemor, de vader van Sichem, voor <sup class=\"note-marker\" data-note=\"36\">36</sup>honderd geldstukken, want <sup class=\"note-marker\" data-note=\"37\">37</sup>zij waren aan de kinderen van Jozef ter erfenis geworden.",
+                    "html": "Zij begroeven ook de beenderen van <sup class=\"note-marker\" data-note=\"v\">v</sup>Jozef, die de Israëlieten uit Egypte opgebracht hadden, <sup class=\"note-marker\" data-note=\"36\">36</sup>te Sichem, in dat stuk veld, dat Jakob gekocht had van de kinderen van Hemor, de vader van Sichem, voor <sup class=\"note-marker\" data-note=\"37\">37</sup>honderd geldstukken, want <sup class=\"note-marker\" data-note=\"38\">38</sup>zij waren aan de kinderen van Jozef ter erfenis geworden.",
                     "sv1888": "Zij begroeven ook de beenderen van Jozef, die de kinderen Israëls uit Egypte opgebracht hadden, te Sichem, in dat stuk velds, hetwelk Jakob gekocht had van de kinderen van Hemor, den vader van Sichem, voor honderd stukken gelds, want zij waren aan de kinderen van Jozef ter erfenis geworden.",
                     "notes": [
                         {

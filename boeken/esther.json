@@ -1241,7 +1241,7 @@
                 {
                     "verse": 3,
                     "text": "Toen zeiden de knechten van de koning, die in de poort van de koning waren, tot Mordechai: Waarom overtreedt u het gebod van de koning?",
-                    "html": "Toen zeiden de knechten van de koning, die in de poort van de koning waren, tot Mordechai:<sup class=\"note-marker\" data-note=\"7\">7</sup> <span class=\"direct-speech\"><i>Waarom overtreedt u het gebod van de koning?</i></span>",
+                    "html": "Toen zeiden de knechten van de koning, die in de poort van de koning waren, tot Mordechai: <sup class=\"note-marker\" data-note=\"7\">7</sup><span class=\"direct-speech\"><i>Waarom overtreedt u het gebod van de koning?</i></span>",
                     "sv1888": "Toen zeiden de knechten des konings, die in de poort des konings waren, tot Mordechai: Waarom overtreedt gij des konings gebod?",
                     "notes": [
                         {
@@ -1897,7 +1897,7 @@
                 {
                     "verse": 13,
                     "text": "Zo zei Mordechai, dat men Esther ten antwoord zeggen zou: Beeld u niet in, in uw ziel, dat u zult ontkomen in het huis van de koning, meer dan al de andere Joden.",
-                    "html": "Zo zei Mordechai, dat men Esther ten antwoord zeggen zou: <span class=\"direct-speech\"><i>Beeld u niet in, <sup class=\"note-marker\" data-note=\"35\">35</sup>in uw ziel, dat u zult ontkomen <sup class=\"note-marker\" data-note=\"36\">36</sup>in het huis van de koning, meer dan al de andere Joden.</i></span>",
+                    "html": "Zo zei <sup class=\"note-marker\" data-note=\"34\">34</sup>Mordechai, dat men Esther ten antwoord zeggen zou: <span class=\"direct-speech\"><i>Beeld u niet in, <sup class=\"note-marker\" data-note=\"35\">35</sup>in uw ziel, dat u zult ontkomen <sup class=\"note-marker\" data-note=\"36\">36</sup>in het huis van de koning, meer dan al de andere Joden.</i></span>",
                     "sv1888": "Zo zeide Mordechai, dat men Esther wederom zeggen zou: Beeld u niet in, in uw ziel, dat gij zult ontkomen in het huis des konings, meer dan al de andere Joden.",
                     "notes": [
                         {
@@ -2414,7 +2414,7 @@
                 {
                     "verse": 4,
                     "text": "Toen zei de koning: Wie is in het voorhof? (Haman nu was gekomen in het buitenvoorhof van het huis van de koning, om de koning te zeggen, dat men Mordechai zou hangen aan de galg, die hij hem had doen bereiden.)",
-                    "html": " Toen zei de koning: <span class=\"direct-speech\"><i>Wie is <sup class=\"note-marker\" data-note=\"12\">12</sup>in het voorhof?</i></span> (Haman nu was gekomen in het buitenvoorhof van het huis van de koning, om de koning te zeggen, dat men Mordechai zou hangen aan de galg, die hij hem had doen bereiden.)",
+                    "html": " Toen zei de koning: <span class=\"direct-speech\"><i>Wie is <sup class=\"note-marker\" data-note=\"12\">12</sup>in het voorhof?</i></span> (Haman nu was gekomen in het buitenvoorhof van het huis van de koning, <sup class=\"note-marker\" data-note=\"13\">13</sup>om de koning te zeggen, dat men Mordechai zou hangen aan de galg, die hij hem had doen bereiden.)",
                     "sv1888": "Toen zeide de koning: Wie is in het voorhof? (Haman nu was gekomen in het buitenvoorhof van het huis des konings, om den koning te zeggen, dat men Mordechai zou hangen aan de galg, die hij hem had doen bereiden.)",
                     "notes": [
                         {
@@ -2545,7 +2545,7 @@
                 {
                     "verse": 13,
                     "text": "En Haman vertelde aan zijn huisvrouw Zeres en al zijn vrienden al wat hem overkomen was. Toen zeiden hem zijn wijzen, en Zeres, zijn huisvrouw: Als Mordechai, voor wie u bent begonnen te vallen, van het zaad van de Joden is, zo zult u tegen hem niets uitrichten; maar u zult zeker voor zijn aangezicht vallen.",
-                    "html": "En Haman vertelde aan zijn huisvrouw Zeres en al zijn vrienden al wat hem overkomen was. Toen zeiden hem <sup class=\"note-marker\" data-note=\"21\">21</sup>zijn wijzen, en Zeres, zijn huisvrouw:<sup class=\"note-marker\" data-note=\"22\">22</sup> <span class=\"direct-speech\"><i>Als Mordechai, voor wie u bent begonnen te vallen, van het zaad van de Joden is, zo zult u tegen hem niets uitrichten; <sup class=\"note-marker\" data-note=\"23\">23</sup>maar u zult zeker voor zijn aangezicht vallen.</i></span>",
+                    "html": "En Haman vertelde aan zijn huisvrouw Zeres en al zijn vrienden al wat hem overkomen was. Toen zeiden hem <sup class=\"note-marker\" data-note=\"21\">21</sup>zijn wijzen, en Zeres, zijn huisvrouw: <sup class=\"note-marker\" data-note=\"22\">22</sup><span class=\"direct-speech\"><i>Als Mordechai, voor wie u bent begonnen te vallen, van het zaad van de Joden is, zo zult u tegen hem niets uitrichten; <sup class=\"note-marker\" data-note=\"23\">23</sup>maar u zult zeker voor zijn aangezicht vallen.</i></span>",
                     "sv1888": "En Haman vertelde aan zijn huisvrouw Zeres en al zijn vrienden al wat hem wedervaren was. Toen zeiden hem zijn wijzen, en Zeres, zijn huisvrouw: Indien Mordechai, voor wiens aangezicht gij hebt begonnen te vallen, van het zaad der Joden is, zo zult gij tegen hem niet vermogen; maar gij zult gewisselijk voor zijn aangezicht vallen.",
                     "notes": [
                         {
@@ -3566,7 +3566,7 @@
                 {
                     "verse": 13,
                     "text": "Toen zei Esther: Denkt het de koning goed, men late ook morgen de Joden, die te Susan zijn, toe, te doen naar het gebod van vandaag; en men hange de tien zonen van Haman aan de galg.",
-                    "html": "Toen zei Esther: <span class=\"direct-speech\"><i>Denkt het de koning goed, <sup class=\"note-marker\" data-note=\"20\">20</sup>men late ook morgen de Joden, die te Susan zijn, toe, te doen naar het gebod van vandaag; en men hange de tien zonen van <sup class=\"note-marker\" data-note=\"21\">21</sup>Haman aan de galg.</i></span>",
+                    "html": "Toen zei Esther: <sup class=\"note-marker\" data-note=\"19\">19</sup><span class=\"direct-speech\"><i>Denkt het de koning goed, <sup class=\"note-marker\" data-note=\"20\">20</sup>men late ook morgen de Joden, die te Susan zijn, toe, te doen naar het gebod van vandaag; en men hange de tien zonen van Haman <sup class=\"note-marker\" data-note=\"21\">21</sup>aan de galg.</i></span>",
                     "sv1888": "Toen zeide Esther: Dunkt het den koning goed, men late ook morgen den Joden, die te Susan zijn, toe, te doen naar het gebod van heden; en men hange de tien zonen van Haman aan de galg.",
                     "notes": [
                         {

@@ -24,7 +24,7 @@
                 {
                     "verse": 1,
                     "text": "De last van het woord van JAHWEH tot Israël, door de dienst van Maleachi.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>De last van het woord van <sup class=\"note-marker\" data-note=\"2\">2</sup>JAHWEH tot Israël, <sup class=\"note-marker\" data-note=\"3\">3</sup>door de dienst van <sup class=\"note-marker\" data-note=\"4\">4</sup>Maleachi.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>De last van het woord van JAHWEH <sup class=\"note-marker\" data-note=\"2\">2</sup>tot Israël, <sup class=\"note-marker\" data-note=\"3\">3</sup>door de dienst van <sup class=\"note-marker\" data-note=\"4\">4</sup>Maleachi.",
                     "sv1888": "De last van het woord des HEEREN tot Israël, door den dienst van Maleachi.",
                     "notes": [
                         {
@@ -57,7 +57,7 @@
                 {
                     "verse": 2,
                     "text": "Ik heb u liefgehad, zegt JAHWEH; maar u zegt: Waarin hebt U ons liefgehad? Was niet Ezau Jakobs broer? spreekt JAHWEH; toch heb Ik Jakob liefgehad.",
-                    "html": "<span class=\"god-speaks\"><i>Ik heb u liefgehad,</i></span> zegt JAHWEH; maar u zegt: <span class=\"direct-speech\"><i>Waarin hebt U ons liefgehad?<sup class=\"note-marker\" data-note=\"7\">7</sup></i></span> <span class=\"god-speaks\"><i>Was niet Ezau Jakobs broer?</i></span> spreekt JAHWEH; <span class=\"god-speaks\"><i>toch heb Ik Jakob liefgehad.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Ik heb u liefgehad,</i></span> zegt JAHWEH; maar u <sup class=\"note-marker\" data-note=\"5\">5</sup>zegt: <sup class=\"note-marker\" data-note=\"6\">6</sup><span class=\"direct-speech\"><i>Waarin hebt U ons liefgehad?<sup class=\"note-marker\" data-note=\"7\">7</sup></i></span> <span class=\"god-speaks\"><i>Was niet Ezau Jakobs broer?</i></span> spreekt JAHWEH; <sup class=\"note-marker\" data-note=\"8\">8</sup><span class=\"god-speaks\"><i>toch heb Ik Jakob liefgehad.</i></span>",
                     "sv1888": "Ik heb u liefgehad, zegt de HEERE; maar gij zegt: Waarin hebt Gij ons liefgehad? Was niet Ezau Jakobs broeder? spreekt de HEERE; nochtans heb Ik Jakob liefgehad.",
                     "notes": [
                         {
@@ -131,7 +131,7 @@
                 {
                     "verse": 4,
                     "text": "Hoewel Edom zei: Wij zijn verarmd, maar wij zullen de woeste plaatsen weer bouwen; zo zegt JAHWEH van de legermachten: Zullen zij bouwen, zo zal Ik afbreken; en men zal hen noemen: Landpale van de goddeloosheid, en een volk, waarop JAHWEH vergramd is tot in eeuwigheid.",
-                    "html": "Hoewel Edom zei: <span class=\"direct-speech\"><i>Wij zijn verarmd, maar <sup class=\"note-marker\" data-note=\"13\">13</sup>wij zullen de woeste plaatsen weer bouwen;</i></span> zo zegt JAHWEH van de legermachten: <span class=\"god-speaks\"><i>Zullen zij bouwen, zo zal Ik afbreken; en <sup class=\"note-marker\" data-note=\"15\">15</sup>men zal hen noemen: Landpale van de goddeloosheid, en een volk, <sup class=\"note-marker\" data-note=\"16\">16</sup>waarop JAHWEH vergramd is tot in eeuwigheid.</i></span>",
+                    "html": "Hoewel <sup class=\"note-marker\" data-note=\"12\">12</sup>Edom zei: <span class=\"direct-speech\"><i>Wij zijn verarmd, maar <sup class=\"note-marker\" data-note=\"13\">13</sup>wij zullen de woeste plaatsen weer bouwen;</i></span> zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"14\">14</sup><span class=\"god-speaks\"><i>Zullen zij bouwen, zo zal Ik afbreken; en <sup class=\"note-marker\" data-note=\"15\">15</sup>men zal hen noemen: Landpale van de goddeloosheid, en een volk, <sup class=\"note-marker\" data-note=\"16\">16</sup>waarop JAHWEH vergramd is tot in eeuwigheid.</i></span>",
                     "sv1888": "Ofschoon Edom zeide: Wij zijn verarmd, doch wij zullen de woeste plaatsen weder bouwen; alzo zegt de HEERE der heirscharen: Zullen zij bouwen, zo zal Ik afbreken; en men zal hen noemen: Landpale der goddeloosheid, en een volk, op hetwelk de HEERE vergramd is tot in eeuwigheid.",
                     "notes": [
                         {
@@ -170,7 +170,7 @@
                 {
                     "verse": 5,
                     "text": "En uw ogen zullen het zien, en u zult zeggen: JAHWEH zij groot gemaakt, van de gebieden van Israël af!",
-                    "html": "<span class=\"god-speaks\"><i>En uw ogen <sup class=\"note-marker\" data-note=\"17\">17</sup>zullen het zien, en u zult <sup class=\"note-marker\" data-note=\"18\">18</sup>zeggen: </i></span><span class=\"direct-speech\"><i>JAHWEH zij groot gemaakt, <sup class=\"note-marker\" data-note=\"19\">19</sup>van de gebieden van Israël af!</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En uw ogen <sup class=\"note-marker\" data-note=\"17\">17</sup>zullen het zien, en u zult zeggen: </i></span><sup class=\"note-marker\" data-note=\"18\">18</sup><span class=\"direct-speech\"><i>JAHWEH zij groot gemaakt, <sup class=\"note-marker\" data-note=\"19\">19</sup>van de gebieden van Israël af!</i></span>",
                     "sv1888": "En uw ogen zullen het zien, en gijlieden zult zeggen: De HEERE zij groot gemaakt, van de landpale Israëls af!",
                     "notes": [
                         {
@@ -197,7 +197,7 @@
                 {
                     "verse": 6,
                     "text": "Een zoon zal de vader eren, en een knecht zijn heer; ben Ik dan een Vader, waar is Mijn eer? En ben Ik een Heere, waar is Mijn vrees? zegt JAHWEH van de legermachten tot u, o priesters, verachters van Mijn Naam! Maar u zegt: Waarmee verachten wij Uw Naam?",
-                    "html": "<span class=\"god-speaks\"><i>Een zoon <sup class=\"note-marker\" data-note=\"20\">20</sup>zal de vader eren, en een knecht <sup class=\"note-marker\" data-note=\"21\">21</sup>zijn heer; <span class=\"ov-added\">ben</span> Ik dan een Vader, waar is <sup class=\"note-marker\" data-note=\"22\">22</sup>Mijn eer? En <span class=\"ov-added\">ben</span> Ik een Heere, waar is <sup class=\"note-marker\" data-note=\"23\">23</sup>Mijn vrees?</i></span> zegt JAHWEH van de legermachten tot u, <sup class=\"note-marker\" data-note=\"24\">24</sup>o priesters, verachters van Mijn Naam! Maar u zegt: <span class=\"direct-speech\"><i>Waarmee verachten wij Uw Naam?</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Een zoon <sup class=\"note-marker\" data-note=\"20\">20</sup>zal de vader eren, en een knecht <sup class=\"note-marker\" data-note=\"21\">21</sup>zijn heer; <span class=\"ov-added\">ben</span> Ik dan een Vader, waar is <sup class=\"note-marker\" data-note=\"22\">22</sup>Mijn eer? En <span class=\"ov-added\">ben</span> Ik een Heere, waar is <sup class=\"note-marker\" data-note=\"23\">23</sup>Mijn vrees?</i></span> zegt JAHWEH van de legermachten tot u, <sup class=\"note-marker\" data-note=\"24\">24</sup>o priesters, verachters van Mijn Naam! <sup class=\"note-marker\" data-note=\"25\">25</sup>Maar u zegt: <sup class=\"note-marker\" data-note=\"26\">26</sup><span class=\"direct-speech\"><i>Waarmee verachten wij Uw Naam?</i></span>",
                     "sv1888": "Een zoon zal den vader eren, en een knecht zijn heer; ben Ik dan een Vader, waar is Mijn eer? En ben Ik een Heere, waar is Mijn vreze? zegt de HEERE der heirscharen tot u, o priesters, verachters Mijns Naams! Maar gij zegt: Waarmede verachten wij Uw Naam?",
                     "notes": [
                         {
@@ -248,7 +248,7 @@
                 {
                     "verse": 7,
                     "text": "U brengt op Mijn altaar verontreinigd brood, en zegt: Waarmee verontreinigen wij U? Daarmee, dat u zegt: De tafel van JAHWEH is verachtelijk.",
-                    "html": "<span class=\"god-speaks\"><i>U brengt op Mijn altaar <sup class=\"note-marker\" data-note=\"27\">27</sup>verontreinigd <sup class=\"note-marker\" data-note=\"28\">28</sup>brood,</i></span> en <sup class=\"note-marker\" data-note=\"29\">29</sup>zegt: <span class=\"direct-speech\"><i>Waarmee verontreinigen wij <sup class=\"note-marker\" data-note=\"30\">30</sup>U?</i></span> <span class=\"god-speaks\"><i>Daarmee, dat u zegt:</i></span> <span class=\"direct-speech\"><i>De tafel van JAHWEH is verachtelijk.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>U brengt op Mijn altaar <sup class=\"note-marker\" data-note=\"27\">27</sup>verontreinigd <sup class=\"note-marker\" data-note=\"28\">28</sup>brood,</i></span> en <sup class=\"note-marker\" data-note=\"29\">29</sup>zegt: <span class=\"direct-speech\"><i>Waarmee verontreinigen wij <sup class=\"note-marker\" data-note=\"30\">30</sup>U?</i></span> <span class=\"god-speaks\"><i>Daarmee, dat u zegt:</i></span> <sup class=\"note-marker\" data-note=\"31\">31</sup><span class=\"direct-speech\"><i>De tafel van JAHWEH <sup class=\"note-marker\" data-note=\"32\">32</sup>is verachtelijk.</i></span>",
                     "sv1888": "Gij brengt op Mijn altaar verontreinigd brood, en zegt: Waarmede verontreinigen wij U? Daarmede, dat gij zegt: Des HEEREN tafel is verachtelijk.",
                     "notes": [
                         {
@@ -293,7 +293,7 @@
                 {
                     "verse": 8,
                     "text": "Want als u wat blinds aanbrengt om te offeren, het is bij u niet kwaad; en als u wat kreupels of wat kranks aanbrengt, het is niet kwaad! Breng dat toch uw vorst; zal hij een welgevallen aan u hebben? of zal hij uw aangezicht opnemen? zegt JAHWEH van de legermachten.",
-                    "html": "<span class=\"god-speaks\"><i>Want als u <sup class=\"note-marker\" data-note=\"33\">33</sup>wat blinds aanbrengt om te offeren, <sup class=\"note-marker\" data-note=\"34\">34</sup>het is bij u niet kwaad; en als u wat kreupels of wat kranks aanbrengt, het is niet kwaad! <sup class=\"note-marker\" data-note=\"35\">35</sup><sup class=\"note-marker\" data-note=\"36\">36</sup><sup class=\"note-marker\" data-note=\"37\">37</sup>Breng dat toch uw vorst; <sup class=\"note-marker\" data-note=\"38\">38</sup>zal hij een welgevallen aan u hebben? of zal hij <sup class=\"note-marker\" data-note=\"39\">39</sup>uw aangezicht opnemen? </i></span>zegt JAHWEH van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Want als u <sup class=\"note-marker\" data-note=\"33\">33</sup>wat blinds aanbrengt om te offeren, <sup class=\"note-marker\" data-note=\"34\">34</sup>het is bij u niet kwaad; en als u <sup class=\"note-marker\" data-note=\"35\">35</sup>wat kreupels of wat kranks <sup class=\"note-marker\" data-note=\"36\">36</sup>aanbrengt, <sup class=\"note-marker\" data-note=\"37\">37</sup>het is niet kwaad! Breng dat toch uw vorst; <sup class=\"note-marker\" data-note=\"38\">38</sup>zal hij een welgevallen aan u hebben? of zal hij <sup class=\"note-marker\" data-note=\"39\">39</sup>uw aangezicht opnemen? </i></span>zegt JAHWEH van de legermachten.",
                     "sv1888": "Want als gij wat blinds aanbrengt om te offeren, het is bij u niet kwaad; en als gij wat kreupels of wat kranks aanbrengt, het is niet kwaad! Brengt dat toch uw vorst; zal hij een welgevallen aan u hebben? of zal hij uw aangezicht opnemen? zegt de HEERE der heirscharen.",
                     "notes": [
                         {
@@ -371,7 +371,7 @@
                 {
                     "verse": 10,
                     "text": "Wie is er ook onder u, die de deuren om niet toesluit? En u steekt het vuur niet aan op Mijn altaar om niet. Ik heb geen lust aan u, zegt JAHWEH van de legermachten, en het voedseloffer is Mij van uw hand niet aangenaam.",
-                    "html": "<span class=\"god-speaks\"><i>Wie is er <sup class=\"note-marker\" data-note=\"43\">43</sup>ook onder u, die <sup class=\"note-marker\" data-note=\"44\">44</sup>de deuren <sup class=\"note-marker\" data-note=\"45\">45</sup>om <sup class=\"note-marker\" data-note=\"46\">46</sup>niet toesluit? En u steekt het vuur niet aan op Mijn altaar om niet. Ik heb geen lust aan u, </i></span>zegt JAHWEH van de legermachten<span class=\"god-speaks\"><i>, <sup class=\"note-marker\" data-note=\"b\">b</sup>en het voedseloffer is Mij <sup class=\"note-marker\" data-note=\"47\">47</sup>van uw hand niet aangenaam.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Wie is er ook <sup class=\"note-marker\" data-note=\"43\">43</sup>onder u, die <sup class=\"note-marker\" data-note=\"44\">44</sup>de deuren <sup class=\"note-marker\" data-note=\"45\">45</sup>om niet toesluit? <sup class=\"note-marker\" data-note=\"46\">46</sup>En u steekt het vuur niet aan op Mijn altaar om niet. Ik heb geen lust aan u, </i></span>zegt JAHWEH van de legermachten<span class=\"god-speaks\"><i>, <sup class=\"note-marker\" data-note=\"b\">b</sup>en het voedseloffer is Mij <sup class=\"note-marker\" data-note=\"47\">47</sup>van uw hand niet aangenaam.</i></span>",
                     "sv1888": "Wie is er ook onder u, die de deuren om niet toesluit? En gij steekt het vuur niet aan op Mijn altaar om niet. Ik heb geen lust aan u, zegt de HEERE der heirscharen, en het spijsoffer is Mij van uw hand niet aangenaam.",
                     "notes": [
                         {
@@ -472,7 +472,7 @@
                 {
                     "verse": 12,
                     "text": "Maar u ontheiligt die, als u zegt: De tafel van JAHWEH is ontreinigd, en haar inkomen, haar voedsel is verachtelijk.",
-                    "html": "<sup class=\"note-marker\" data-note=\"51\">51</sup><span class=\"god-speaks\"><i>Maar u ontheiligt die, als u zegt:</i></span> <span class=\"direct-speech\"><i>De tafel van JAHWEH is ontreinigd, <sup class=\"note-marker\" data-note=\"54\">54</sup>en <sup class=\"note-marker\" data-note=\"55\">55</sup>haar inkomen, haar voedsel <span class=\"ov-added\">is</span> verachtelijk.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"51\">51</sup><span class=\"god-speaks\"><i>Maar u ontheiligt <sup class=\"note-marker\" data-note=\"52\">52</sup>die, als u zegt:</i></span> <sup class=\"note-marker\" data-note=\"53\">53</sup><span class=\"direct-speech\"><i>De tafel van JAHWEH is ontreinigd, <sup class=\"note-marker\" data-note=\"54\">54</sup>en <sup class=\"note-marker\" data-note=\"55\">55</sup>haar inkomen, haar voedsel <span class=\"ov-added\">is</span> verachtelijk.</i></span>",
                     "sv1888": "Maar gij ontheiligt dien, als gij zegt: Des HEEREN tafel is ontreinigd, en haar inkomen, haar spijs is verachtelijk.",
                     "notes": [
                         {
@@ -630,7 +630,7 @@
                 {
                     "verse": 2,
                     "text": "Als u het niet zult horen, en als u het niet zult ter harte nemen, om Mijn Naam eer te geven, zegt JAHWEH van de legermachten, zo zal Ik de vloek onder u zenden, en Ik zal uw zegeningen vervloeken; ja, Ik heb ook elk daarvan vervloekt, omdat u het niet ter harte neemt.",
-                    "html": "<span class=\"god-speaks\"><i>Als u het niet zult horen, en als u het niet zult <sup class=\"note-marker\" data-note=\"4\">4</sup>ter harte nemen, om Mijn Naam eer te geven, </i></span>zegt JAHWEH van de legermachten<span class=\"god-speaks\"><i>, zo zal Ik de <sup class=\"note-marker\" data-note=\"a\">a</sup>vloek onder u zenden, en Ik zal <sup class=\"note-marker\" data-note=\"5\">5</sup>uw zegeningen vervloeken; ja, Ik heb ook elk daarvan vervloekt, omdat u het <sup class=\"note-marker\" data-note=\"6\">6</sup>niet ter harte neemt.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Als u <sup class=\"note-marker\" data-note=\"3\">3</sup>het niet zult horen, en als u het niet zult <sup class=\"note-marker\" data-note=\"4\">4</sup>ter harte nemen, om Mijn Naam eer te geven, </i></span>zegt JAHWEH van de legermachten<span class=\"god-speaks\"><i>, zo zal Ik de <sup class=\"note-marker\" data-note=\"a\">a</sup>vloek onder u zenden, en Ik zal <sup class=\"note-marker\" data-note=\"5\">5</sup>uw zegeningen vervloeken; ja, Ik heb ook elk daarvan vervloekt, omdat u het <sup class=\"note-marker\" data-note=\"6\">6</sup>niet ter harte neemt.</i></span>",
                     "sv1888": "Indien gij het niet zult horen, en indien gij het niet zult ter harte nemen, om Mijn Naam eer te geven, zegt de HEERE der heirscharen, zo zal Ik den vloek onder u zenden, en Ik zal uw zegeningen vervloeken; ja, Ik heb ook alrede elkeen derzelve vervloekt, omdat gij het niet ter harte neemt.",
                     "notes": [
                         {
@@ -684,7 +684,7 @@
                 {
                     "verse": 3,
                     "text": "Zie, Ik zal u het zaad verderven; en Ik zal mest op uw gezichten strooien, de mest van uw feesten, zodat men u daarmee wegnemen zal.",
-                    "html": "<span class=\"god-speaks\"><i>Zie, <sup class=\"note-marker\" data-note=\"7\">7</sup>Ik zal u het zaad verderven; en <sup class=\"note-marker\" data-note=\"8\">8</sup>Ik zal mest op uw gezichten strooien, de mest <sup class=\"note-marker\" data-note=\"9\">9</sup>van uw feesten, <sup class=\"note-marker\" data-note=\"10\">10</sup>zodat men u daarmee wegnemen zal.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zie, <sup class=\"note-marker\" data-note=\"7\">7</sup>Ik zal u het zaad verderven; en <sup class=\"note-marker\" data-note=\"8\">8</sup>Ik zal mest op uw gezichten strooien, de mest van <sup class=\"note-marker\" data-note=\"9\">9</sup>uw feesten, <sup class=\"note-marker\" data-note=\"10\">10</sup>zodat men u daarmee wegnemen zal.</i></span>",
                     "sv1888": "Ziet, Ik zal u het zaad verderven; en Ik zal drek op uw aangezichten strooien, den drek uwer feesten, zodat men u met denzelven wegnemen zal.",
                     "notes": [
                         {
@@ -717,7 +717,7 @@
                 {
                     "verse": 4,
                     "text": "Dan zult u weten, dat Ik dit gebod tot u gezonden heb; opdat Mijn verbond met Levi is, zegt JAHWEH van de legermachten.",
-                    "html": "<span class=\"god-speaks\"><i>Dan zult u <sup class=\"note-marker\" data-note=\"11\">11</sup>weten, dat Ik dit gebod tot u gezonden <sup class=\"note-marker\" data-note=\"12\">12</sup>heb; opdat Mijn verbond met Levi is, </i></span>zegt JAHWEH van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Dan zult u <sup class=\"note-marker\" data-note=\"11\">11</sup>weten, dat Ik dit gebod tot u gezonden heb; <sup class=\"note-marker\" data-note=\"12\">12</sup>opdat Mijn verbond met Levi is, </i></span>zegt JAHWEH van de legermachten.",
                     "sv1888": "Dan zult gij weten, dat Ik dit gebod tot u gezonden heb; opdat Mijn verbond met Levi zij, zegt de HEERE der heirscharen.",
                     "notes": [
                         {
@@ -885,7 +885,7 @@
                 {
                     "verse": 10,
                     "text": "Hebben wij niet allen één Vader? Heeft niet één God ons geschapen? Waarom handelen wij dan trouweloos de één tegen de ander, en ontheiligen het verbond van onze vaders?",
-                    "html": "<sup class=\"note-marker\" data-note=\"30\">30</sup>Hebben wij niet allen één Vader? Heeft niet één God ons geschapen? <sup class=\"note-marker\" data-note=\"31\">31</sup>Waarom handelen wij dan <sup class=\"note-marker\" data-note=\"32\">32</sup>trouweloos de één tegen de ander, <sup class=\"note-marker\" data-note=\"33\">33</sup>en ontheiligen het verbond van onze vaders?",
+                    "html": "<sup class=\"note-marker\" data-note=\"30\">30</sup>Hebben wij niet allen één Vader? Heeft niet één God ons geschapen? <sup class=\"note-marker\" data-note=\"31\">31</sup>Waarom handelen wij dan trouweloos <sup class=\"note-marker\" data-note=\"32\">32</sup>de één tegen de ander, en ontheiligen <sup class=\"note-marker\" data-note=\"33\">33</sup>het verbond van onze vaders?",
                     "sv1888": "Hebben wij niet allen een Vader? Heeft niet een God ons geschapen? Waarom handelen wij dan trouwelooslijk de een tegen den ander, ontheiligende het verbond onzer vaderen?",
                     "notes": [
                         {
@@ -918,7 +918,7 @@
                 {
                     "verse": 11,
                     "text": "Juda handelt trouweloos, en er wordt een gruwel gedaan in Israël, en in Jeruzalem; want Juda ontheiligt de heiligheid van JAHWEH, die Hij liefheeft; want hij heeft de dochter van een vreemde god getrouwd.",
-                    "html": "Juda handelt trouweloos, en er wordt een gruwel gedaan in Israël, en in Jeruzalem; want Juda ontheiligt <sup class=\"note-marker\" data-note=\"34\">34</sup>de heiligheid van JAHWEH, <sup class=\"note-marker\" data-note=\"35\">35</sup>die Hij liefheeft; <sup class=\"note-marker\" data-note=\"36\">36</sup>want hij heeft de dochter van een vreemde god getrouwd.",
+                    "html": "Juda handelt trouweloos, en er wordt een gruwel gedaan in Israël, en in Jeruzalem; want Juda ontheiligt <sup class=\"note-marker\" data-note=\"34\">34</sup>de heiligheid van JAHWEH, die <sup class=\"note-marker\" data-note=\"35\">35</sup>Hij liefheeft; <sup class=\"note-marker\" data-note=\"36\">36</sup>want hij heeft de dochter van een vreemde god getrouwd.",
                     "sv1888": "Juda handelt trouwelooslijk, en er wordt een gruwel gedaan in Israël, en in Jeruzalem; want Juda ontheiligt de heiligheid des HEEREN, welke Hij liefheeft; want hij heeft de dochter eens vreemden gods getrouwd.",
                     "notes": [
                         {
@@ -945,7 +945,7 @@
                 {
                     "verse": 12,
                     "text": "JAHWEH zal de man, die dat doet, uitroeien uit de hutten van Jakob, die, die waakt, en die, die antwoordt, en die JAHWEH van de legermachten voedseloffer brengt.",
-                    "html": "JAHWEH zal de man, die <sup class=\"note-marker\" data-note=\"37\">37</sup>dat doet, <sup class=\"note-marker\" data-note=\"38\">38</sup>uitroeien uit de hutten van Jakob, die, die waakt, en die, die <sup class=\"note-marker\" data-note=\"39\">39</sup>antwoordt, en die JAHWEH van de legermachten voedseloffer <sup class=\"note-marker\" data-note=\"40\">40</sup>brengt.",
+                    "html": "JAHWEH zal de man, die <sup class=\"note-marker\" data-note=\"37\">37</sup>dat doet, <sup class=\"note-marker\" data-note=\"38\">38</sup>uitroeien uit de hutten van Jakob, die, die waakt, en die, die <sup class=\"note-marker\" data-note=\"39\">39</sup>antwoordt, en die JAHWEH van de legermachten <sup class=\"note-marker\" data-note=\"40\">40</sup>voedseloffer brengt.",
                     "sv1888": "De HEERE zal den man, die zulks doet, uitroeien uit de hutten van Jakob, dien, die waakt, en dien, die antwoordt, en die den HEERE der heirscharen spijsoffer brengt.",
                     "notes": [
                         {
@@ -1011,7 +1011,7 @@
                 {
                     "verse": 14,
                     "text": "U nu zegt: Waarom? Daarom dat JAHWEH een Getuige geweest is, tussen u en tussen de huisvrouw van uw jeugd, met wie u trouweloos handelt; daar zij toch uw gezellin, en de huisvrouw van uw verbond is.",
-                    "html": "U nu zegt:<sup class=\"note-marker\" data-note=\"45\">45</sup> <span class=\"direct-speech\"><i>Waarom?</i></span> Daarom dat JAHWEH een Getuige geweest <span class=\"ov-added\">is</span>, tussen u en tussen <sup class=\"note-marker\" data-note=\"47\">47</sup>de huisvrouw van uw jeugd, met wie u trouweloos handelt; daar zij toch uw gezellin, en <sup class=\"note-marker\" data-note=\"48\">48</sup>de huisvrouw van uw verbond <span class=\"ov-added\">is</span>.",
+                    "html": "U nu zegt: <sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"direct-speech\"><i>Waarom?</i></span> Daarom dat JAHWEH <sup class=\"note-marker\" data-note=\"46\">46</sup>een Getuige geweest <span class=\"ov-added\">is</span>, tussen u en tussen <sup class=\"note-marker\" data-note=\"47\">47</sup>de huisvrouw van uw jeugd, met wie u trouweloos handelt; daar zij toch uw gezellin, en <sup class=\"note-marker\" data-note=\"48\">48</sup>de huisvrouw van uw verbond <span class=\"ov-added\">is</span>.",
                     "sv1888": "Gij nu zegt: Waarom? Daarom dat de HEERE een Getuige geweest is, tussen u en tussen de huisvrouw uwer jeugd, met dewelke gij trouwelooslijk handelt; daar zij toch uw gezellin, en de huisvrouw uws verbonds is.",
                     "notes": [
                         {
@@ -1044,7 +1044,7 @@
                 {
                     "verse": 15,
                     "text": "Heeft Hij niet maar één gemaakt, hoewel Hij van de geest overig had? En waarom maar die ene? Hij zocht een zaad van God. Daarom, wees op uw hoede met uw geest, en dat niemand trouweloos handele tegen de huisvrouw van zijn jeugd.",
-                    "html": "Heeft Hij niet maar één gemaakt, hoewel Hij van de geest overig had? En waarom <sup class=\"note-marker\" data-note=\"49\">49</sup>maar die ene? Hij <sup class=\"note-marker\" data-note=\"50\">50</sup>zocht een zaad <sup class=\"note-marker\" data-note=\"51\">51</sup>van God. <sup class=\"note-marker\" data-note=\"52\">52</sup><sup class=\"note-marker\" data-note=\"53\">53</sup>Daarom, wees op uw hoede <sup class=\"note-marker\" data-note=\"54\">54</sup>met uw geest, en dat niemand trouweloos handele tegen de huisvrouw <sup class=\"note-marker\" data-note=\"55\">55</sup>van zijn jeugd.",
+                    "html": "Heeft <sup class=\"note-marker\" data-note=\"49\">49</sup>Hij niet maar <sup class=\"note-marker\" data-note=\"50\">50</sup>één gemaakt, hoewel <sup class=\"note-marker\" data-note=\"51\">51</sup>Hij van de geest overig had? En waarom maar <sup class=\"note-marker\" data-note=\"52\">52</sup>die ene? <sup class=\"note-marker\" data-note=\"53\">53</sup>Hij zocht een zaad van God. Daarom, wees op uw hoede <sup class=\"note-marker\" data-note=\"54\">54</sup>met uw geest, en dat niemand trouweloos handele tegen de huisvrouw van <sup class=\"note-marker\" data-note=\"55\">55</sup>zijn jeugd.",
                     "sv1888": "Heeft Hij niet maar een gemaakt, hoewel Hij des geestes overig had? En waarom maar dien enen? Hij zocht een zaad Gods. Daarom, wacht u met uw geest, en dat niemand trouwelooslijk handele tegen de huisvrouw zijner jeugd.",
                     "notes": [
                         {
@@ -1134,7 +1134,7 @@
                 {
                     "verse": 17,
                     "text": "U vermoeit JAHWEH met uw woorden; nog zegt u: Waarmee vermoeien wij Hem? Daarmee, dat u zegt: Al wie kwaad doet, is goed in de ogen van JAHWEH, en Hij heeft lust aan zulke mensen; of, waar is de God van het oordeel?",
-                    "html": "U vermoeit JAHWEH met uw woorden; <sup class=\"note-marker\" data-note=\"62\">62</sup>nog zegt u: <span class=\"direct-speech\"><i>Waarmee <sup class=\"note-marker\" data-note=\"63\">63</sup>vermoeien wij Hem?</i></span> Daarmee, dat u zegt: <span class=\"direct-speech\"><i>Al wie kwaad doet,<sup class=\"note-marker\" data-note=\"64\">64</sup> <span class=\"ov-added\">is</span> goed in de ogen van JAHWEH, en Hij heeft lust <sup class=\"note-marker\" data-note=\"65\">65</sup>aan zulke mensen; of, waar <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"66\">66</sup>de God van het oordeel?</i></span>",
+                    "html": "U <sup class=\"note-marker\" data-note=\"61\">61</sup>vermoeit JAHWEH met uw woorden; <sup class=\"note-marker\" data-note=\"62\">62</sup>nog zegt u: <span class=\"direct-speech\"><i>Waarmee <sup class=\"note-marker\" data-note=\"63\">63</sup>vermoeien wij Hem?</i></span> Daarmee, dat u zegt: <span class=\"direct-speech\"><i>Al wie kwaad doet, <sup class=\"note-marker\" data-note=\"64\">64</sup><span class=\"ov-added\">is</span> goed in de ogen van JAHWEH, en Hij heeft lust <sup class=\"note-marker\" data-note=\"65\">65</sup>aan zulke mensen; of, waar <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"66\">66</sup>de God van het oordeel?</i></span>",
                     "sv1888": "Gij vermoeit den HEERE met uw woorden; nog zegt gij: Waarmede vermoeien wij Hem? Daarmede, dat gij zegt: Al wie kwaad doet, is goed in de ogen des HEEREN, en Hij heeft lust aan zodanigen; of, waar is de God des oordeels?",
                     "notes": [
                         {
@@ -1510,7 +1510,7 @@
                 {
                     "verse": 7,
                     "text": "Van de dagen van uw vaders af, bent u afgeweken van Mijn voorschriften, en hebt ze niet bewaard; keer terug tot Mij, en Ik zal tot u terugkeren, zegt JAHWEH van de legermachten; maar u zegt: Waarin zullen wij terugkeren?",
-                    "html": "<span class=\"god-speaks\"><i>Van de dagen van uw vaders af, bent u afgeweken van Mijn voorschriften, en hebt ze <sup class=\"note-marker\" data-note=\"23\">23</sup>niet bewaard<sup class=\"note-marker\" data-note=\"e\">e</sup>; <sup class=\"note-marker\" data-note=\"24\">24</sup>keer terug tot Mij, en Ik zal tot u terugkeren,</i></span> zegt JAHWEH van de legermachten; maar u zegt: <span class=\"direct-speech\"><i>Waarin zullen wij terugkeren?</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Van de dagen van uw vaders af, bent u afgeweken van Mijn voorschriften, en hebt ze <sup class=\"note-marker\" data-note=\"23\">23</sup>niet bewaard<sup class=\"note-marker\" data-note=\"e\">e</sup>; <sup class=\"note-marker\" data-note=\"24\">24</sup>keer terug tot Mij, en Ik zal tot u terugkeren,</i></span> zegt JAHWEH van de legermachten; maar u zegt: <sup class=\"note-marker\" data-note=\"25\">25</sup><span class=\"direct-speech\"><i>Waarin zullen wij terugkeren?</i></span>",
                     "sv1888": "Van uwer vaderen dag af, zijt gij afgeweken van Mijn inzettingen, en hebt ze niet bewaard; keert weder tot Mij, en Ik zal tot u wederkeren, zegt de HEERE der heirscharen; maar gij zegt: Waarin zullen wij wederkeren?",
                     "notes": [
                         {
@@ -1704,7 +1704,7 @@
                 {
                     "verse": 13,
                     "text": "Uw woorden zijn tegen Mij te sterk geworden, zegt JAHWEH; maar u zegt: Wat hebben wij tegen U gesproken?",
-                    "html": "<sup class=\"note-marker\" data-note=\"44\">44</sup><sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>Uw woorden zijn tegen Mij <sup class=\"note-marker\" data-note=\"45\">45</sup>te sterk geworden,</i></span> zegt JAHWEH; maar u zegt: <span class=\"direct-speech\"><i>Wat hebben wij tegen U gesproken?</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"44\">44</sup><sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>Uw woorden zijn tegen Mij <sup class=\"note-marker\" data-note=\"45\">45</sup>te sterk geworden,</i></span> zegt JAHWEH; <sup class=\"note-marker\" data-note=\"46\">46</sup>maar u zegt: <span class=\"direct-speech\"><i>Wat hebben wij tegen U gesproken?</i></span>",
                     "sv1888": "Uw woorden zijn tegen Mij te sterk geworden, zegt de HEERE; maar gij zegt: Wat hebben wij tegen U gesproken?",
                     "notes": [
                         {
@@ -1752,7 +1752,7 @@
                 {
                     "verse": 14,
                     "text": "U zegt: Het is tevergeefs God te dienen; want wat nut is het, dat wij Zijn wacht waarnemen, en dat wij in het zwart gaan, voor het aangezicht van JAHWEH van de legermachten?",
-                    "html": "U zegt:<sup class=\"note-marker\" data-note=\"47\">47</sup> <span class=\"direct-speech\"><i>Het is tevergeefs God te dienen; want wat nut is <sup class=\"note-marker\" data-note=\"48\">48</sup>het, dat wij Zijn wacht waarnemen, en <sup class=\"note-marker\" data-note=\"49\">49</sup>dat wij in het zwart gaan, voor het aangezicht van JAHWEH van de legermachten?</i></span>",
+                    "html": "U zegt: <sup class=\"note-marker\" data-note=\"47\">47</sup><span class=\"direct-speech\"><i>Het is tevergeefs God te dienen; want wat nut is <sup class=\"note-marker\" data-note=\"48\">48</sup>het, dat wij Zijn wacht waarnemen, en <sup class=\"note-marker\" data-note=\"49\">49</sup>dat wij in het zwart gaan, voor het aangezicht van JAHWEH van de legermachten?</i></span>",
                     "sv1888": "Gij zegt: Het is tevergeefs God te dienen; want wat nuttigheid is het, dat wij Zijn wacht waarnemen, en dat wij in het zwart gaan, voor het aangezicht des HEEREN der heirscharen?",
                     "notes": [
                         {

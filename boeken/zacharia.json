@@ -80,7 +80,7 @@
                 {
                     "verse": 3,
                     "text": "Daarom zeg tot hen: Zo zegt JAHWEH van de legermachten: Keer terug tot Mij, spreekt JAHWEH van de legermachten, zo zal Ik tot u terugkeren, zegt JAHWEH van de legermachten.",
-                    "html": "<span class=\"god-speaks\"><i>Daarom zeg tot hen: Zo zegt JAHWEH van de legermachten: <span class=\"god-speaks\"><i>Keer terug tot Mij, spreekt JAHWEH van de legermachten, zo zal Ik tot u terugkeren, zegt</i></span> JAHWEH van de legermachten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Daarom zeg tot hen: Zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"6\">6</sup><span class=\"god-speaks\"><i>Keer terug tot Mij, spreekt JAHWEH van de legermachten, zo zal Ik tot u terugkeren, zegt</i></span> JAHWEH van de legermachten.</i></span>",
                     "sv1888": "Daarom zeg tot hen: Alzo zegt de HEERE der heirscharen: Keert weder tot Mij, spreekt de HEERE der heirscharen, zo zal Ik weder tot ulieden keren, zegt de HEERE der heirscharen.",
                     "notes": [
                         {
@@ -191,7 +191,7 @@
                 {
                     "verse": 6,
                     "text": "Toch Mijn woorden en Mijn voorschriften, die Ik Mijn knechten, de profeten, geboden had, hebben zij uw vaders niet getroffen? zodat zij terugkeerden en zeiden: Zoals JAHWEH van de legermachten gedacht heeft ons te doen, naar onze wegen en naar onze handelingen, zo heeft Hij met ons gedaan.",
-                    "html": "<span class=\"god-speaks\"><i>Toch Mijn woorden en Mijn voorschriften, die Ik Mijn knechten, de profeten, <sup class=\"note-marker\" data-note=\"13\">13</sup>geboden had, <sup class=\"note-marker\" data-note=\"14\">14</sup>hebben zij uw vaders niet getroffen? zodat zij terugkeerden en zeiden:<sup class=\"note-marker\" data-note=\"15\">15</sup><sup class=\"note-marker\" data-note=\"b\">b</sup> <span class=\"direct-speech\"><i>Zoals JAHWEH van de legermachten gedacht heeft ons te doen, naar onze wegen en naar onze handelingen, zo heeft Hij met ons gedaan.</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Toch Mijn woorden en Mijn voorschriften, die Ik Mijn knechten, de profeten, <sup class=\"note-marker\" data-note=\"13\">13</sup>geboden had, <sup class=\"note-marker\" data-note=\"14\">14</sup>hebben zij uw vaders niet getroffen? zodat zij terugkeerden en zeiden: <sup class=\"note-marker\" data-note=\"15\">15</sup><sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"direct-speech\"><i>Zoals JAHWEH van de legermachten gedacht heeft ons te doen, naar onze wegen en naar onze handelingen, zo heeft Hij met ons gedaan.</i></span></i></span>",
                     "sv1888": "Nochtans Mijn woorden en Mijn inzettingen, die Ik Mijn knechten, den profeten, geboden had, hebben zij uw vaders niet getroffen? zodat zij wederkerende zeiden: Gelijk als de HEERE der heirscharen gedacht heeft ons te doen, naar onze wegen en naar onze handelingen, alzo heeft Hij met ons gedaan.",
                     "notes": [
                         {
@@ -325,7 +325,7 @@
                 {
                     "verse": 10,
                     "text": "Toen antwoordde de Man, Die tussen de mirten stond, en zei: Deze zijn het, die JAHWEH uitgezonden heeft, om het land te doorwandelen.",
-                    "html": "Toen antwoordde de Man, Die tussen de mirten stond, en zei: <span class=\"god-speaks\"><i>Deze zijn het, die <sup class=\"note-marker\" data-note=\"27\">27</sup>JAHWEH uitgezonden heeft, <sup class=\"note-marker\" data-note=\"29\">29</sup>om het land te doorwandelen.</i></span>",
+                    "html": "Toen antwoordde de Man, Die tussen de mirten stond, en zei: <span class=\"god-speaks\"><i>Deze zijn het, die <sup class=\"note-marker\" data-note=\"27\">27</sup>JAHWEH <sup class=\"note-marker\" data-note=\"28\">28</sup>uitgezonden heeft, <sup class=\"note-marker\" data-note=\"29\">29</sup>om het land te doorwandelen.</i></span>",
                     "sv1888": "Toen antwoordde de Man, Die tussen de mirten stond, en zeide: Deze zijn het, die de HEERE uitgezonden heeft, om het land te doorwandelen.",
                     "notes": [
                         {
@@ -496,7 +496,7 @@
                 {
                     "verse": 17,
                     "text": "Roep nog, en zeg: Zo zegt JAHWEH van de legermachten: Mijn steden zullen nog uitgespreid worden vanwege het goede; want JAHWEH zal Sion nog troosten, en Hij zal Jeruzalem nog verkiezen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"god-speaks\"><i>Roep nog, en zeg: Zo zegt JAHWEH van de legermachten: <span class=\"god-speaks\"><i>Mijn steden zullen nog uitgespreid worden <sup class=\"note-marker\" data-note=\"47\">47</sup>vanwege het goede; want JAHWEH zal Sion nog troosten, en Hij zal Jeruzalem nog <sup class=\"note-marker\" data-note=\"48\">48</sup>verkiezen.</i></span></i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"god-speaks\"><i>Roep nog, en zeg: Zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"46\">46</sup><span class=\"god-speaks\"><i>Mijn steden zullen nog uitgespreid worden <sup class=\"note-marker\" data-note=\"47\">47</sup>vanwege het goede; want JAHWEH zal Sion nog troosten, en Hij zal Jeruzalem nog <sup class=\"note-marker\" data-note=\"48\">48</sup>verkiezen.</i></span></i></span>",
                     "sv1888": "Roep nog, zeggende: Alzo zegt de HEERE der heirscharen: Mijn steden zullen nog uitgespreid worden vanwege het goede; want de HEERE zal Sion nog troosten, en Hij zal Jeruzalem nog verkiezen.",
                     "notes": [
                         {
@@ -544,7 +544,7 @@
                 {
                     "verse": 19,
                     "text": "En ik zei tot de Engel, Die met mij sprak: Wat zijn deze? En Hij zei tot mij: Dat zijn de hoorns, die Juda, Israël en Jeruzalem verstrooid hebben.",
-                    "html": "En ik zei tot de Engel, Die met mij sprak:<sup class=\"note-marker\" data-note=\"50\">50</sup> <span class=\"direct-speech\"><i>Wat zijn deze?</i></span> En Hij zei tot mij:<sup class=\"note-marker\" data-note=\"51\">51</sup> <span class=\"angel-speaks\"><i>Dat zijn de hoorns, die Juda, Israël en Jeruzalem verstrooid hebben.</i></span>",
+                    "html": "En ik zei tot de Engel, Die met mij sprak: <sup class=\"note-marker\" data-note=\"50\">50</sup><span class=\"direct-speech\"><i>Wat zijn deze?</i></span> En Hij zei tot mij: <sup class=\"note-marker\" data-note=\"51\">51</sup><span class=\"angel-speaks\"><i>Dat zijn de hoorns, die Juda, Israël en Jeruzalem verstrooid hebben.</i></span>",
                     "sv1888": "En ik zeide tot den Engel, Die met mij sprak: Wat zijn deze? En Hij zeide tot mij: Dat zijn de hoornen, welke Juda, Israël en Jeruzalem verstrooid hebben.",
                     "notes": [
                         {
@@ -642,7 +642,7 @@
                 {
                     "verse": 2,
                     "text": "En ik zei: Waar gaat u heen? En hij zei tot mij: Om Jeruzalem te meten; om te zien, hoe groot haar breedte, en hoe groot haar lengte wezen zal.",
-                    "html": "En ik zei: Waar gaat u heen? En hij zei tot mij:<sup class=\"note-marker\" data-note=\"2\">2</sup> <span class=\"direct-speech\"><i>Om Jeruzalem te meten; om te zien, hoe groot haar breedte, en hoe groot haar lengte wezen zal.</i></span>",
+                    "html": "En ik zei: Waar gaat u heen? En hij zei tot mij: <sup class=\"note-marker\" data-note=\"2\">2</sup><span class=\"direct-speech\"><i>Om Jeruzalem te meten; om te zien, hoe groot haar breedte, en hoe groot haar lengte wezen zal.</i></span>",
                     "sv1888": "En ik zeide: Waar gaat gij henen? En hij zeide tot mij: Om Jeruzalem te meten; om te zien, hoe groot haar breedte, en hoe groot haar lengte wezen zal.",
                     "notes": [
                         {
@@ -810,7 +810,7 @@
                 {
                     "verse": 8,
                     "text": "Want zo zegt JAHWEH van de legermachten: Naar de heerlijkheid over u, heeft Hij mij gezonden tot die heidenen, die u beroofd hebben; want die u aanraakt, die raakt Zijn oogappel aan.",
-                    "html": "<span class=\"god-speaks\"><i>Want zo zegt JAHWEH van de legermachten: Naar de heerlijkheid over u, heeft Hij mij gezonden <sup class=\"note-marker\" data-note=\"22\">22</sup>tot die heidenen, die u beroofd hebben; want die u aanraakt, die raakt <sup class=\"note-marker\" data-note=\"23\">23</sup>Zijn oogappel aan.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Want zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"21\">21</sup>Naar de heerlijkheid over u, heeft Hij mij gezonden <sup class=\"note-marker\" data-note=\"22\">22</sup>tot die heidenen, die u beroofd hebben; want die u aanraakt, die raakt <sup class=\"note-marker\" data-note=\"23\">23</sup>Zijn oogappel aan.</i></span>",
                     "sv1888": "Want zo zegt de HEERE der heirscharen: Naar de heerlijkheid over u, heeft Hij mij gezonden tot die heidenen, die ulieden beroofd hebben; want die ulieden aanraakt, die raakt Zijn oogappel aan.",
                     "notes": [
                         {
@@ -1095,7 +1095,7 @@
                 {
                     "verse": 2,
                     "text": "Maar JAHWEH zei tot de satan: JAHWEH bestraffe u, u satan! ja, JAHWEH bestraffe u, Die Jeruzalem verkiest; is deze niet een vuurbrand uit het vuur gerukt?",
-                    "html": "Maar JAHWEH zei tot de satan: <span class=\"god-speaks\"><i>JAHWEH bestraffe u, u satan! ja, JAHWEH bestraffe u, Die Jeruzalem <sup class=\"note-marker\" data-note=\"11\">11</sup>verkiest; <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"12\">12</sup>deze niet <sup class=\"note-marker\" data-note=\"13\">13</sup>een vuurbrand <sup class=\"note-marker\" data-note=\"14\">14</sup>uit het vuur gerukt?</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"8\">8</sup>Maar JAHWEH zei tot de satan: <sup class=\"note-marker\" data-note=\"9\">9</sup><sup class=\"note-marker\" data-note=\"10\">10</sup><span class=\"god-speaks\"><i>JAHWEH bestraffe u, u satan! ja, JAHWEH bestraffe u, Die Jeruzalem <sup class=\"note-marker\" data-note=\"11\">11</sup>verkiest; <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"12\">12</sup>deze niet <sup class=\"note-marker\" data-note=\"13\">13</sup>een vuurbrand <sup class=\"note-marker\" data-note=\"14\">14</sup>uit het vuur gerukt?</i></span>",
                     "sv1888": "Doch de HEERE zeide tot den satan: De HEERE schelde u, gij satan! ja, de HEERE schelde u, Die Jeruzalem verkiest; is deze niet een vuurbrand uit het vuur gerukt?",
                     "notes": [
                         {
@@ -1181,7 +1181,7 @@
                 {
                     "verse": 4,
                     "text": "Toen antwoordde Hij, en sprak tot degenen, die voor Zijn aangezicht stonden, en zei: Doe deze vuile kleren van hem weg. Daarna sprak Hij tot hem: Zie, Ik heb uw ongerechtigheid van u weggenomen, en Ik zal u wisselkleren aandoen.",
-                    "html": "Toen <sup class=\"note-marker\" data-note=\"17\">17</sup>antwoordde <sup class=\"note-marker\" data-note=\"18\">18</sup>Hij, en sprak <sup class=\"note-marker\" data-note=\"19\">19</sup>tot degenen, die voor Zijn aangezicht stonden, en zei: <span class=\"god-speaks\"><i>Doe deze vuile kleren van hem weg.</i></span> Daarna sprak Hij <sup class=\"note-marker\" data-note=\"20\">20</sup>tot hem<sup class=\"note-marker\" data-note=\"b\">b</sup>:<sup class=\"note-marker\" data-note=\"21\">21</sup> <span class=\"god-speaks\"><i>Zie, Ik heb uw ongerechtigheid van u <sup class=\"note-marker\" data-note=\"22\">22</sup>weggenomen, en Ik zal u <sup class=\"note-marker\" data-note=\"23\">23</sup>wisselkleren aandoen.</i></span>",
+                    "html": "Toen <sup class=\"note-marker\" data-note=\"17\">17</sup>antwoordde <sup class=\"note-marker\" data-note=\"18\">18</sup>Hij, en sprak <sup class=\"note-marker\" data-note=\"19\">19</sup>tot degenen, die voor Zijn aangezicht stonden, en zei: <span class=\"god-speaks\"><i>Doe deze vuile kleren van hem weg.</i></span> Daarna sprak Hij <sup class=\"note-marker\" data-note=\"20\">20</sup>tot hem<sup class=\"note-marker\" data-note=\"b\">b</sup>: <sup class=\"note-marker\" data-note=\"21\">21</sup><span class=\"god-speaks\"><i>Zie, Ik heb uw ongerechtigheid van u <sup class=\"note-marker\" data-note=\"22\">22</sup>weggenomen, en Ik zal u <sup class=\"note-marker\" data-note=\"23\">23</sup>wisselkleren aandoen.</i></span>",
                     "sv1888": "Toen antwoordde Hij, en sprak tot degenen, die voor Zijn aangezicht stonden, zeggende: Doet deze vuile klederen van hem weg. Daarna sprak Hij tot hem: Zie, Ik heb uw ongerechtigheid van u weggenomen, en Ik zal u wisselklederen aandoen.",
                     "notes": [
                         {
@@ -1604,7 +1604,7 @@
                 {
                     "verse": 6,
                     "text": "Toen antwoordde Hij, en sprak tot mij, en zei: Dit is het woord van JAHWEH tot Zerubbabel, met de woorden: Niet door kracht noch door geweld, maar door Mijn Geest zal het gebeuren, zegt JAHWEH van de legermachten.",
-                    "html": "Toen antwoordde Hij, en sprak tot mij, en zei:<sup class=\"note-marker\" data-note=\"12\">12</sup> <span class=\"god-speaks\"><i>Dit <span class=\"ov-added\">is</span> het woord van JAHWEH tot Zerubbabel, met de woorden:<sup class=\"note-marker\" data-note=\"13\">13</sup> <span class=\"direct-speech\"><i>Niet door kracht noch door geweld, maar <sup class=\"note-marker\" data-note=\"14\">14</sup>door Mijn Geest <sup class=\"note-marker\" data-note=\"15\">15</sup>zal het gebeuren, zegt JAHWEH van de legermachten.</i></span></i></span>",
+                    "html": "Toen antwoordde Hij, en sprak tot mij, en zei: <sup class=\"note-marker\" data-note=\"12\">12</sup><span class=\"god-speaks\"><i>Dit <span class=\"ov-added\">is</span> het woord van JAHWEH tot Zerubbabel, met de woorden: <sup class=\"note-marker\" data-note=\"13\">13</sup><span class=\"direct-speech\"><i>Niet door kracht noch door geweld, maar <sup class=\"note-marker\" data-note=\"14\">14</sup>door Mijn Geest <sup class=\"note-marker\" data-note=\"15\">15</sup>zal het gebeuren, zegt JAHWEH van de legermachten.</i></span></i></span>",
                     "sv1888": "Toen antwoordde Hij, en sprak tot mij, zeggende: Dit is het woord des HEEREN tot Zerubbabel, zeggende: Niet door kracht noch door geweld, maar door Mijn Geest zal het geschieden, zegt de HEERE der heirscharen.",
                     "notes": [
                         {
@@ -1738,7 +1738,7 @@
                 {
                     "verse": 11,
                     "text": "Verder antwoordde ik, en zei tot Hem: Wat zijn die twee olijfbomen, aan de rechterzijde van de kandelaar, en aan zijn linkerzijde?",
-                    "html": "Verder antwoordde ik, en zei tot Hem:<sup class=\"note-marker\" data-note=\"27\">27</sup> <span class=\"direct-speech\"><i>Wat zijn die twee olijfbomen, aan de rechterzijde van de kandelaar, en aan zijn linkerzijde?</i></span>",
+                    "html": "Verder antwoordde ik, en zei tot Hem: <sup class=\"note-marker\" data-note=\"27\">27</sup><span class=\"direct-speech\"><i>Wat zijn die twee olijfbomen, aan de rechterzijde van de kandelaar, en aan zijn linkerzijde?</i></span>",
                     "sv1888": "Verder antwoordde ik, en zeide tot Hem: Wat zijn die twee olijfbomen, ter rechterzijde des kandelaars, en aan zijn linkerzijde?",
                     "notes": [
                         {
@@ -1886,7 +1886,7 @@
                 {
                     "verse": 3,
                     "text": "Toen zei Hij tot mij: Dit is de vloek, die uitgaan zal over het hele land; want een ieder die steelt, zal van hier, volgens die vloek, uitgeroeid worden; evenzo een ieder die vals zweert, zal van hier, volgens die vloek, uitgeroeid worden.",
-                    "html": "Toen zei Hij tot mij:<sup class=\"note-marker\" data-note=\"6\">6</sup> <span class=\"god-speaks\"><i>Dit <span class=\"ov-added\">is</span> de vloek, die uitgaan zal <sup class=\"note-marker\" data-note=\"7\">7</sup>over het hele land; want een ieder die steelt, zal <sup class=\"note-marker\" data-note=\"8\">8</sup>van hier, volgens die vloek, <sup class=\"note-marker\" data-note=\"9\">9</sup>uitgeroeid worden; evenzo een ieder die vals zweert, zal van hier, volgens die vloek, uitgeroeid worden.</i></span>",
+                    "html": "Toen zei Hij tot mij: <sup class=\"note-marker\" data-note=\"6\">6</sup><span class=\"god-speaks\"><i>Dit <span class=\"ov-added\">is</span> de vloek, die uitgaan zal <sup class=\"note-marker\" data-note=\"7\">7</sup>over het hele land; want een ieder die steelt, zal <sup class=\"note-marker\" data-note=\"8\">8</sup>van hier, volgens die vloek, <sup class=\"note-marker\" data-note=\"9\">9</sup>uitgeroeid worden; evenzo een ieder die <sup class=\"note-marker\" data-note=\"10\">10</sup>vals zweert, zal van hier, volgens die vloek, uitgeroeid worden.</i></span>",
                     "sv1888": "Toen zeide Hij tot mij: Dit is de vloek, die uitgaan zal over het ganse land; want een iegelijk, die steelt, zal van hier, volgens denzelven vloek, uitgeroeid worden; desgelijks een iegelijk, die valselijk zweert, zal van hier, volgens denzelven vloek, uitgeroeid worden.",
                     "notes": [
                         {
@@ -1997,7 +1997,7 @@
                 {
                     "verse": 6,
                     "text": "En ik zei: Wat is dat? En Hij zei: Dit is een efa, die voortkomt. Verder zei Hij: Dit is het oog over hen in het hele land.",
-                    "html": "En ik zei: <span class=\"direct-speech\"><i>Wat <span class=\"ov-added\">is</span> dat?</i></span> En Hij zei: <span class=\"god-speaks\"><i>Dit <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"20\">20</sup>een efa, die voortkomt.</i></span> Verder zei Hij:<sup class=\"note-marker\" data-note=\"21\">21</sup> <span class=\"god-speaks\"><i>Dit <span class=\"ov-added\">is</span> het oog over hen in het hele land.</i></span>",
+                    "html": "En ik zei: <span class=\"direct-speech\"><i>Wat <span class=\"ov-added\">is</span> dat?</i></span> En Hij zei: <span class=\"god-speaks\"><i>Dit <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"20\">20</sup>een efa, die voortkomt.</i></span> Verder zei Hij: <sup class=\"note-marker\" data-note=\"21\">21</sup><span class=\"god-speaks\"><i>Dit <span class=\"ov-added\">is</span> het oog over hen in het hele land.</i></span>",
                     "sv1888": "En ik zeide: Wat is dat? En Hij zeide: Dit is een efa, die voortkomt. Verder zeide Hij: Dit is het oog over henlieden in het ganse land.",
                     "notes": [
                         {
@@ -2039,7 +2039,7 @@
                 {
                     "verse": 8,
                     "text": "En Hij zei: Deze is de goddeloosheid; en Hij wierp ze in het midden van de efa; en Hij wierp het loden gewicht op de mond daarvan.",
-                    "html": "En Hij zei:<sup class=\"note-marker\" data-note=\"24\">24</sup> <span class=\"god-speaks\"><i>Deze <span class=\"ov-added\">is</span> de goddeloosheid; <sup class=\"note-marker\" data-note=\"25\">25</sup></i></span>en Hij wierp ze in het midden van de efa; en Hij wierp <sup class=\"note-marker\" data-note=\"26\">26</sup>het loden gewicht op de mond daarvan.",
+                    "html": "En Hij zei: <sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"god-speaks\"><i>Deze <span class=\"ov-added\">is</span> de goddeloosheid; <sup class=\"note-marker\" data-note=\"25\">25</sup></i></span>en Hij wierp ze in het midden van de efa; en Hij wierp <sup class=\"note-marker\" data-note=\"26\">26</sup>het loden gewicht op de mond <sup class=\"note-marker\" data-note=\"27\">27</sup>daarvan.",
                     "sv1888": "En Hij zeide: Deze is de goddeloosheid; en Hij wierp ze in het midden van de efa; en Hij wierp het loden gewicht op den mond derzelve.",
                     "notes": [
                         {
@@ -2101,7 +2101,7 @@
                 {
                     "verse": 11,
                     "text": "En Hij zei tot mij: Om haar een huis te bouwen in het land Sinear; dat zij daar gevestigd en geplaatst wordt op haar grondvesting.",
-                    "html": "En Hij zei tot mij:<sup class=\"note-marker\" data-note=\"30\">30</sup> <span class=\"god-speaks\"><i>Om haar een huis te bouwen <sup class=\"note-marker\" data-note=\"31\">31</sup>in het land Sinear; dat zij daar gevestigd en geplaatst wordt op haar grondvesting.</i></span>",
+                    "html": "En Hij zei tot mij: <sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"god-speaks\"><i>Om haar een huis te bouwen <sup class=\"note-marker\" data-note=\"31\">31</sup>in het land Sinear; dat zij daar gevestigd en geplaatst wordt op haar grondvesting.</i></span>",
                     "sv1888": "En Hij zeide tot mij: Om haar een huis te bouwen in het land Sinear; dat zij daar gevestigd en gesteld worde op haar grondvesting.",
                     "notes": [
                         {
@@ -2384,7 +2384,7 @@
                 {
                     "verse": 12,
                     "text": "En spreek tot hem, en zeg: Zo spreekt JAHWEH van de legermachten, en zegt: Zie, een Man, Wiens naam is SPRUITE, Die zal uit Zijn plaats spruiten, en Hij zal de tempel van JAHWEH bouwen.",
-                    "html": "<span class=\"god-speaks\"><i>En spreek tot hem, en zeg:</i></span> Zo spreekt JAHWEH van de legermachten, en zegt: <span class=\"god-speaks\"><i>Zie, een Man, Wiens naam <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"27\">27</sup>SPRUITE, Die zal <sup class=\"note-marker\" data-note=\"28\">28</sup>uit Zijn plaats spruiten, en Hij zal <sup class=\"note-marker\" data-note=\"29\">29</sup>de tempel van JAHWEH bouwen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En spreek tot hem, en zeg:</i></span> Zo spreekt JAHWEH van de legermachten, en zegt: <sup class=\"note-marker\" data-note=\"25\">25</sup><span class=\"god-speaks\"><i>Zie, <sup class=\"note-marker\" data-note=\"26\">26</sup>een Man, Wiens naam <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"27\">27</sup>SPRUITE, Die zal <sup class=\"note-marker\" data-note=\"28\">28</sup>uit Zijn plaats spruiten, en Hij zal <sup class=\"note-marker\" data-note=\"29\">29</sup>de tempel van JAHWEH bouwen.</i></span>",
                     "sv1888": "En spreek tot hem, zeggende: Alzo spreekt de HEERE der heirscharen, zeggende: Ziet, een Man, Wiens naam is SPRUITE, Die zal uit Zijn plaats spruiten, en Hij zal des HEEREN tempel bouwen.",
                     "notes": [
                         {
@@ -2623,7 +2623,7 @@
                 {
                     "verse": 5,
                     "text": "Spreek tot het hele volk van dit land, en tot de priesters, en zeg: Toen u vastte en rouwklaagde, in de vijfde en in de zevende maand, namelijk nu zeventig jaren, hebt u Mij, Mij enigszins gevast?",
-                    "html": "<span class=\"god-speaks\"><i>Spreek tot het hele volk van dit land, en tot de priesters, en zeg: <span class=\"direct-speech\"><i>Toen u vastte en rouwklaagde, in de vijfde en <sup class=\"note-marker\" data-note=\"12\">12</sup>in de zevende maand, <sup class=\"note-marker\" data-note=\"13\">13</sup>namelijk nu zeventig jaren, hebt u <sup class=\"note-marker\" data-note=\"14\">14</sup>Mij, Mij <sup class=\"note-marker\" data-note=\"15\">15</sup>enigszins gevast?</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Spreek tot het hele volk van dit land, en tot de priesters, en zeg: <span class=\"direct-speech\"><i>Toen u vastte en rouwklaagde, <sup class=\"note-marker\" data-note=\"11\">11</sup>in de vijfde en <sup class=\"note-marker\" data-note=\"12\">12</sup>in de zevende maand, namelijk <sup class=\"note-marker\" data-note=\"13\">13</sup>nu zeventig jaren, hebt u <sup class=\"note-marker\" data-note=\"14\">14</sup>Mij, Mij <sup class=\"note-marker\" data-note=\"15\">15</sup>enigszins gevast?</i></span></i></span>",
                     "sv1888": "Spreek tot het ganse volk dezes lands, en tot de priesters, zeggende: Toen gij vasttet en rouwklaagdet, in de vijfde en in de zevende maand, namelijk nu zeventig jaren, hebt gijlieden Mij, Mij enigszins gevast?",
                     "notes": [
                         {
@@ -2718,7 +2718,7 @@
                 {
                     "verse": 9,
                     "text": "Zo sprak JAHWEH van de legermachten, en zei: Richt een waarachtig gericht, en doe goedertierenheid en barmhartigheden, de één aan de ander;",
-                    "html": "<span class=\"god-speaks\"><i>Zo sprak JAHWEH van de legermachten, en zei:<sup class=\"note-marker\" data-note=\"22\">22</sup> <span class=\"god-speaks\"><i>Richt <sup class=\"note-marker\" data-note=\"23\">23</sup>een waarachtig gericht, en doe goedertierenheid en barmhartigheden, <sup class=\"note-marker\" data-note=\"24\">24</sup>de één aan de ander;</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zo <sup class=\"note-marker\" data-note=\"21\">21</sup>sprak JAHWEH van de legermachten, en zei: <sup class=\"note-marker\" data-note=\"22\">22</sup><span class=\"god-speaks\"><i>Richt <sup class=\"note-marker\" data-note=\"23\">23</sup>een waarachtig gericht, en doe goedertierenheid en barmhartigheden, <sup class=\"note-marker\" data-note=\"24\">24</sup>de één aan de ander;</i></span></i></span>",
                     "sv1888": "Alzo sprak de HEERE der heirscharen, zeggende: Richt een waarachtig gericht, en doet goedertierenheid en barmhartigheden, de een aan den ander;",
                     "notes": [
                         {
@@ -3021,7 +3021,7 @@
                 {
                     "verse": 4,
                     "text": "Zo zegt JAHWEH van de legermachten: Er zullen nog oude mannen en oude vrouwen zitten op de straten van Jeruzalem; een ieder zal zijn stok in zijn hand hebben vanwege de veelheid van de dagen.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: Er zullen nog oude mannen en oude vrouwen zitten op de straten van Jeruzalem; een ieder zal zijn stok in zijn hand hebben <sup class=\"note-marker\" data-note=\"5\">5</sup>vanwege de veelheid van de dagen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: Er <sup class=\"note-marker\" data-note=\"4\">4</sup>zullen nog oude mannen en oude vrouwen zitten op de straten van Jeruzalem; een ieder zal zijn stok in zijn hand hebben <sup class=\"note-marker\" data-note=\"5\">5</sup>vanwege de veelheid van de dagen.</i></span>",
                     "sv1888": "Alzo zegt de HEERE der heirscharen: Er zullen nog oude mannen en oude vrouwen zitten op de straten van Jeruzalem; een ieder zal zijn stok in zijn hand hebben vanwege de veelheid der dagen.",
                     "notes": [
                         {
@@ -3057,7 +3057,7 @@
                 {
                     "verse": 6,
                     "text": "Zo zegt JAHWEH van de legermachten: Omdat het wonderlijk is in de ogen van het overblijfsel van dit volk in deze dagen, zou het daarom ook in Mijn ogen wonderlijk zijn? spreekt JAHWEH van de legermachten.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: <span class=\"god-speaks\"><i>Omdat <sup class=\"note-marker\" data-note=\"7\">7</sup>het <sup class=\"note-marker\" data-note=\"8\">8</sup>wonderlijk is in de ogen van het overblijfsel van dit volk in deze dagen, zou het daarom ook in Mijn ogen wonderlijk zijn? </i></span> spreekt JAHWEH van de legermachten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: <span class=\"god-speaks\"><i>Omdat <sup class=\"note-marker\" data-note=\"7\">7</sup>het <sup class=\"note-marker\" data-note=\"8\">8</sup>wonderlijk is in de ogen van het overblijfsel van dit volk <sup class=\"note-marker\" data-note=\"9\">9</sup>in deze dagen, zou het daarom ook in Mijn ogen wonderlijk zijn? </i></span> spreekt JAHWEH van de legermachten.</i></span>",
                     "sv1888": "Alzo zegt de HEERE der heirscharen: Omdat het wonderlijk is in de ogen van het overblijfsel dezes volks in deze dagen, zou het daarom ook in Mijn ogen wonderlijk zijn? spreekt de HEERE der heirscharen.",
                     "notes": [
                         {
@@ -3084,7 +3084,7 @@
                 {
                     "verse": 7,
                     "text": "Zo zegt JAHWEH van de legermachten: Zie, Ik zal Mijn volk verlossen uit het land van de opgang, en uit het land van de ondergang van de zon.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: Zie, Ik zal Mijn volk verlossen uit het land van de opgang, en uit het land <sup class=\"note-marker\" data-note=\"11\">11</sup>van de ondergang van de zon.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: Zie, <sup class=\"note-marker\" data-note=\"10\">10</sup>Ik zal Mijn volk verlossen uit het land van de opgang, en uit het land van <sup class=\"note-marker\" data-note=\"11\">11</sup>de ondergang van de zon.</i></span>",
                     "sv1888": "Alzo zegt de HEERE der heirscharen: Ziet, Ik zal Mijn volk verlossen uit het land des opgangs, en uit het land des nedergangs der zon.",
                     "notes": [
                         {
@@ -3126,7 +3126,7 @@
                 {
                     "verse": 9,
                     "text": "Zo zegt JAHWEH van de legermachten: Laat uw handen sterk zijn, u, die in deze dagen deze woorden gehoord hebt uit de mond van de profeten, die geweest zijn op de dag als de grond van het huis van JAHWEH van de legermachten gelegd is, dat de tempel gebouwd zou worden.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: Laat uw handen sterk zijn, u, die in deze dagen deze woorden gehoord hebt uit de mond van de profeten, <sup class=\"note-marker\" data-note=\"15\">15</sup>die geweest zijn op de dag als de grond van het huis van JAHWEH van de legermachten gelegd is, dat de tempel gebouwd zou worden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"14\">14</sup>Laat uw handen sterk zijn, u, die in deze dagen deze woorden gehoord hebt uit de mond van de profeten, <sup class=\"note-marker\" data-note=\"15\">15</sup>die geweest zijn op de dag als de grond van het huis van JAHWEH van de legermachten gelegd is, dat de tempel gebouwd zou worden.</i></span>",
                     "sv1888": "Alzo zegt de HEERE der heirscharen: Laat uw handen sterk zijn, gijlieden, die in deze dagen deze woorden gehoord hebt uit den mond der profeten, die geweest zijn ten dage, als de grond van het huis des HEEREN der heirscharen gelegd is, dat de tempel gebouwd zou worden.",
                     "notes": [
                         {
@@ -3261,7 +3261,7 @@
                 {
                     "verse": 14,
                     "text": "Want zo zegt JAHWEH van de legermachten: Zoals Ik gedacht heb u kwaad te doen, toen Mij uw vaders enorm vertoornden, zegt JAHWEH van de legermachten, en het heeft Mij niet berouwd.",
-                    "html": "<span class=\"god-speaks\"><i>Want zo zegt JAHWEH van de legermachten: Zoals Ik gedacht heb <sup class=\"note-marker\" data-note=\"30\">30</sup>u <sup class=\"note-marker\" data-note=\"31\">31</sup>kwaad te doen, toen Mij uw vaders enorm vertoornden, zegt JAHWEH van de legermachten, en het heeft Mij niet berouwd.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Want zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"29\">29</sup>Zoals Ik gedacht heb <sup class=\"note-marker\" data-note=\"30\">30</sup><sup class=\"note-marker\" data-note=\"31\">31</sup>u kwaad te doen, toen Mij uw vaders enorm vertoornden, zegt JAHWEH van de legermachten, en het heeft Mij niet berouwd.</i></span>",
                     "sv1888": "Want alzo zegt de HEERE der heirscharen: Gelijk als Ik gedacht heb ulieden kwaad te doen, toen Mij uw vaderen grotelijks vertoornden, zegt de HEERE der heirscharen, en het heeft Mij niet berouwd.",
                     "notes": [
                         {
@@ -3382,7 +3382,7 @@
                 {
                     "verse": 19,
                     "text": "Zo zegt JAHWEH van de legermachten: Het vasten van de vierde, en het vasten van de vijfde, en het vasten van de zevende, en het vasten van de tiende maand, zal het huis van Juda tot vreugde, en tot blijdschap, en tot vrolijke hoogtijden wezen; heb dan de waarheid en de vrede lief.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: Het vasten van de vierde, en <sup class=\"note-marker\" data-note=\"35\">35</sup>het vasten van de vijfde, en het vasten <sup class=\"note-marker\" data-note=\"36\">36</sup>van de zevende, en <sup class=\"note-marker\" data-note=\"37\">37</sup>het vasten van de tiende maand, zal <sup class=\"note-marker\" data-note=\"38\">38</sup>het huis van <sup class=\"note-marker\" data-note=\"39\">39</sup>Juda tot vreugde, en tot blijdschap, en tot vrolijke hoogtijden wezen; heb dan de waarheid en de vrede lief.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"34\">34</sup>Het vasten van de vierde, en <sup class=\"note-marker\" data-note=\"35\">35</sup>het vasten van de vijfde, en het vasten van <sup class=\"note-marker\" data-note=\"36\">36</sup>de zevende, en <sup class=\"note-marker\" data-note=\"37\">37</sup>het vasten van de tiende maand, zal <sup class=\"note-marker\" data-note=\"38\">38</sup>het huis van Juda <sup class=\"note-marker\" data-note=\"39\">39</sup>tot vreugde, en tot blijdschap, en tot vrolijke hoogtijden wezen; heb dan de waarheid en de vrede lief.</i></span>",
                     "sv1888": "Alzo zegt de HEERE der heirscharen: Het vasten der vierde, en het vasten der vijfde, en het vasten der zevende, en het vasten der tiende maand, zal den huize van Juda tot vreugde, en tot blijdschap, en tot vrolijke hoogtijden wezen; hebt dan de waarheid en den vrede lief.",
                     "notes": [
                         {
@@ -3427,7 +3427,7 @@
                 {
                     "verse": 20,
                     "text": "Zo zegt JAHWEH van de legermachten: Nog zal het gebeuren, dat de volken, en de inwoners van vele steden komen zullen;",
-                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: Nog zal het gebeuren, dat de volken, en de inwoners van vele steden komen zullen;</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"40\">40</sup>Nog zal het gebeuren, dat de volken, en de inwoners van vele steden komen zullen;</i></span>",
                     "sv1888": "Alzo zegt de HEERE der heirscharen: Nog zal het geschieden, dat de volken, en de inwoners van vele steden komen zullen;",
                     "notes": [
                         {
@@ -3442,7 +3442,7 @@
                 {
                     "verse": 21,
                     "text": "En de inwoners van de ene stad zullen gaan tot de inwoners van de andere, en zeggen: Laat ons vlijtig heengaan, om te smeken het aangezicht van JAHWEH, en om JAHWEH van de legermachten te zoeken; ik zal ook heengaan.",
-                    "html": "<span class=\"god-speaks\"><i>En de inwoners van de ene stad zullen gaan tot de inwoners van de andere, en zeggen:<sup class=\"note-marker\" data-note=\"41\">41</sup> <span class=\"direct-speech\"><i>Laat ons vlijtig heengaan, om te smeken het aangezicht van JAHWEH, en om JAHWEH van de legermachten te zoeken; <sup class=\"note-marker\" data-note=\"42\">42</sup>ik zal ook heengaan.</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En de inwoners van de ene stad zullen gaan tot de inwoners van de andere, en zeggen: <sup class=\"note-marker\" data-note=\"41\">41</sup><span class=\"direct-speech\"><i>Laat ons vlijtig heengaan, om te smeken het aangezicht van JAHWEH, en om JAHWEH van de legermachten te zoeken; <sup class=\"note-marker\" data-note=\"42\">42</sup>ik zal ook heengaan.</i></span></i></span>",
                     "sv1888": "En de inwoners der ene stad zullen gaan tot de inwoners der andere, zeggende: Laat ons vlijtig henengaan, om te smeken het aangezicht des HEEREN, en om den HEERE der heirscharen te zoeken; ik zal ook henengaan.",
                     "notes": [
                         {
@@ -3478,7 +3478,7 @@
                 {
                     "verse": 23,
                     "text": "Zo zegt JAHWEH van de legermachten: Het zal in die dagen gebeuren, dat tien mannen, uit allerlei tongen van de heidenen, grijpen zullen, ja, de slip grijpen zullen van een Joodse man, en zeggen: Wij zullen met u gaan, want wij hebben gehoord, dat God met u is.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: Het zal in die dagen gebeuren, dat <sup class=\"note-marker\" data-note=\"44\">44</sup>tien mannen, uit allerlei tongen van de heidenen, grijpen zullen, ja, <sup class=\"note-marker\" data-note=\"45\">45</sup>de slip grijpen zullen van een Joodse man, en zeggen:<sup class=\"note-marker\" data-note=\"46\">46</sup> <span class=\"direct-speech\"><i>Wij zullen met u gaan, want wij hebben gehoord, dat God met u <span class=\"ov-added\">is</span>.</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zo zegt JAHWEH van de legermachten: Het zal in die dagen gebeuren, dat <sup class=\"note-marker\" data-note=\"44\">44</sup>tien mannen, uit allerlei tongen van de heidenen, grijpen zullen, ja, <sup class=\"note-marker\" data-note=\"45\">45</sup>de slip grijpen zullen van een Joodse man, en zeggen: <sup class=\"note-marker\" data-note=\"46\">46</sup><span class=\"direct-speech\"><i>Wij zullen met u gaan, want wij hebben gehoord, dat God met u <span class=\"ov-added\">is</span>.</i></span></i></span>",
                     "sv1888": "Alzo zegt de HEERE der heirscharen: Het zal in die dagen geschieden, dat tien mannen, uit allerlei tongen der heidenen, grijpen zullen, ja, de slip grijpen zullen van een Joodsen man, zeggende: Wij zullen met ulieden gaan, want wij hebben gehoord, dat God met ulieden is.",
                     "notes": [
                         {
@@ -3920,7 +3920,7 @@
                 {
                     "verse": 11,
                     "text": "U ook aangaande, o Sion! door het bloed van uw verbond, heb Ik uw gebondenen uit de kuil, waar geen water in is, uitgelaten.",
-                    "html": "<span class=\"god-speaks\"><i>U ook aangaande, o Sion! <sup class=\"note-marker\" data-note=\"54\">54</sup>door <sup class=\"note-marker\" data-note=\"a\">a</sup>het bloed van uw verbond, heb Ik uw gebondenen uit de kuil, waar geen water in is, uitgelaten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>U ook aangaande, <sup class=\"note-marker\" data-note=\"53\">53</sup>o Sion! <sup class=\"note-marker\" data-note=\"54\">54</sup>door <sup class=\"note-marker\" data-note=\"a\">a</sup>het bloed van uw verbond, heb Ik uw gebondenen uit de kuil, waar geen water in is, uitgelaten.</i></span>",
                     "sv1888": "U ook aangaande, o Sion! door het bloed uws verbonds, heb Ik uw gebondenen uit den kuil, daar geen water in is, uitgelaten.",
                     "notes": [
                         {
@@ -4764,7 +4764,7 @@
                 {
                     "verse": 4,
                     "text": "Zo zegt JAHWEH, mijn God: Weid deze slachtschapen.",
-                    "html": "Zo zegt JAHWEH, mijn God:<sup class=\"note-marker\" data-note=\"16\">16</sup> <span class=\"god-speaks\"><i>Weid <sup class=\"note-marker\" data-note=\"17\">17</sup>deze slachtschapen.</i></span>",
+                    "html": "Zo zegt JAHWEH, mijn God: <sup class=\"note-marker\" data-note=\"16\">16</sup><span class=\"god-speaks\"><i>Weid <sup class=\"note-marker\" data-note=\"17\">17</sup>deze slachtschapen.</i></span>",
                     "sv1888": "Alzo zegt de HEERE, mijn God: Weidt deze slachtschapen.",
                     "notes": [
                         {
@@ -4785,7 +4785,7 @@
                 {
                     "verse": 5,
                     "text": "Waarvan de bezitters hen doden, en houden het voor geen schuld; en een ieder van degenen, die ze verkopen, zegt: Geloofd zij JAHWEH, dat ik rijk geworden ben! en niemand van degenen, die ze weiden, ontziet ze.",
-                    "html": "Waarvan de bezitters hen doden<sup class=\"note-marker\" data-note=\"18\">18</sup><sup class=\"note-marker\" data-note=\"19\">19</sup>, <sup class=\"note-marker\" data-note=\"20\">20</sup>en houden het voor geen schuld; en <sup class=\"note-marker\" data-note=\"21\">21</sup>een ieder van degenen, die ze verkopen, zegt:<sup class=\"note-marker\" data-note=\"22\">22</sup> <span class=\"direct-speech\"><i>Geloofd zij JAHWEH, dat ik rijk geworden ben! en <sup class=\"note-marker\" data-note=\"23\">23</sup>niemand van degenen, die ze weiden, ontziet ze.</i></span>",
+                    "html": "Waarvan de bezitters hen doden<sup class=\"note-marker\" data-note=\"18\">18</sup><sup class=\"note-marker\" data-note=\"19\">19</sup>, <sup class=\"note-marker\" data-note=\"20\">20</sup>en houden het voor geen schuld; en <sup class=\"note-marker\" data-note=\"21\">21</sup>een ieder van degenen, die ze verkopen, zegt: <sup class=\"note-marker\" data-note=\"22\">22</sup><span class=\"direct-speech\"><i>Geloofd zij JAHWEH, dat ik rijk geworden ben! en <sup class=\"note-marker\" data-note=\"23\">23</sup>niemand van degenen, die ze weiden, ontziet ze.</i></span>",
                     "sv1888": "Welker bezitters hen doden, en houden het voor geen schuld; en een ieder dergenen, die ze verkopen, zegt: Geloofd zij de HEERE, dat ik rijk geworden ben! en niemand van degenen, die ze weiden, verschoont ze.",
                     "notes": [
                         {
@@ -4983,7 +4983,7 @@
                 {
                     "verse": 9,
                     "text": "En ik zei: Ik zal u niet meer weiden; wat sterft, dat sterve, en wat afgesneden is, dat zij afgesneden, en dat de overgeblevenen de één het vlees van de ander verslinden.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"45\">45</sup>ik zei:<sup class=\"note-marker\" data-note=\"46\">46</sup> <span class=\"direct-speech\"><i>Ik zal u niet meer <sup class=\"note-marker\" data-note=\"47\">47</sup>weiden; wat sterft, dat sterve, en wat afgesneden is, dat zij afgesneden, en <sup class=\"note-marker\" data-note=\"48\">48</sup>dat de overgeblevenen de één het vlees van de ander verslinden.</i></span>",
+                    "html": "En <sup class=\"note-marker\" data-note=\"45\">45</sup>ik zei: <sup class=\"note-marker\" data-note=\"46\">46</sup><span class=\"direct-speech\"><i>Ik zal u niet meer <sup class=\"note-marker\" data-note=\"47\">47</sup>weiden; wat sterft, dat sterve, en wat afgesneden is, dat zij afgesneden, en <sup class=\"note-marker\" data-note=\"48\">48</sup>dat de overgeblevenen de één het vlees van de ander verslinden.</i></span>",
                     "sv1888": "En ik zeide: ik zal ulieden niet meer weiden; wat sterft, dat sterve, en wat afgesneden is, dat zij afgesneden, en dat de overgeblevenen de een des anderen vlees verslinden.",
                     "notes": [
                         {
@@ -5130,7 +5130,7 @@
                 {
                     "verse": 13,
                     "text": "Maar JAHWEH zei tot mij: Werp ze heen voor de pottenbakker: een heerlijke prijs, die Ik waard geacht ben geweest van hen! En ik nam die dertig zilverlingen, en wierp ze in het huis van JAHWEH, voor de pottenbakker.",
-                    "html": "Maar JAHWEH zei tot mij: <span class=\"god-speaks\"><i>Werp ze heen <sup class=\"note-marker\" data-note=\"60\">60</sup>voor de pottenbakker: <sup class=\"note-marker\" data-note=\"61\">61</sup>een heerlijke prijs, die Ik waard geacht ben geweest van hen! En ik nam die dertig zilverlingen, en wierp <sup class=\"note-marker\" data-note=\"62\">62</sup>ze in het huis van JAHWEH, voor de pottenbakker.</i></span>",
+                    "html": "Maar JAHWEH zei tot mij: <span class=\"god-speaks\"><i>Werp ze heen <sup class=\"note-marker\" data-note=\"60\">60</sup>voor de pottenbakker: <sup class=\"note-marker\" data-note=\"61\">61</sup>een heerlijke prijs, die Ik waard geacht ben geweest van hen! En ik nam die dertig zilverlingen, en wierp ze <sup class=\"note-marker\" data-note=\"62\">62</sup>in het huis van JAHWEH, <sup class=\"note-marker\" data-note=\"63\">63</sup>voor de pottenbakker.</i></span>",
                     "sv1888": "Doch de HEERE zeide tot mij: Werp ze henen voor den pottenbakker: een heerlijken prijs, dien Ik waard geacht ben geweest van hen! En ik nam die dertig zilverlingen, en wierp ze in het huis des HEEREN, voor den pottenbakker.",
                     "notes": [
                         {
@@ -5184,7 +5184,7 @@
                 {
                     "verse": 15,
                     "text": "Verder zei JAHWEH tot mij: Neem u nog het gereedschap van een dwaze herder.",
-                    "html": "Verder zei JAHWEH tot mij: Neem u <sup class=\"note-marker\" data-note=\"66\">66</sup>nog het gereedschap van een dwaze herder.",
+                    "html": "Verder zei JAHWEH tot mij: Neem u <sup class=\"note-marker\" data-note=\"66\">66</sup>nog het gereedschap van een dwaze herder.<sup class=\"note-marker\" data-note=\"67\">67</sup>",
                     "sv1888": "Verder zeide de HEERE tot mij: Neem u nog eens dwazen herders gereedschap.",
                     "notes": [
                         {
@@ -6033,7 +6033,7 @@
                 {
                     "verse": 6,
                     "text": "En zo iemand tot hem zegt: Wat zijn deze wonden in uw handen? zo zal hij zeggen: Het zijn de wonden, waarmee ik geslagen ben, in het huis van mijn liefhebbers.",
-                    "html": "En zo iemand tot hem zegt:<sup class=\"note-marker\" data-note=\"24\">24</sup> <span class=\"direct-speech\"><i>Wat zijn deze wonden in uw handen? zo zal hij zeggen: <span class=\"direct-speech\"><i>Het zijn de wonden, waarmee ik geslagen ben, in het huis <sup class=\"note-marker\" data-note=\"25\">25</sup>van mijn liefhebbers.</i></span></i></span>",
+                    "html": "En zo iemand tot hem zegt: <sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"direct-speech\"><i>Wat zijn deze wonden in uw handen? zo zal hij zeggen: <span class=\"direct-speech\"><i>Het zijn de wonden, waarmee ik geslagen ben, in het huis <sup class=\"note-marker\" data-note=\"25\">25</sup>van mijn liefhebbers.</i></span></i></span>",
                     "sv1888": "En zo iemand tot hem zegt: Wat zijn deze wonden in uw handen? zo zal hij zeggen: Het zijn de wonden, waarmede ik geslagen ben, in het huis mijner liefhebbers.",
                     "notes": [
                         {
@@ -6108,7 +6108,7 @@
                 {
                     "verse": 8,
                     "text": "En het zal gebeuren in het hele land, spreekt JAHWEH, de twee delen daarin zullen uitgeroeid worden, en de geest geven; maar het derde deel zal daarin overblijven.",
-                    "html": "<span class=\"god-speaks\"><i>En het zal gebeuren in het hele land,</i></span> spreekt JAHWEH,<sup class=\"note-marker\" data-note=\"30\">30</sup> <span class=\"god-speaks\"><i>de twee delen daarin zullen uitgeroeid worden, <sup class=\"note-marker\" data-note=\"31\">31</sup>en de geest geven; maar <sup class=\"note-marker\" data-note=\"32\">32</sup>het derde deel zal daarin overblijven.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En het zal gebeuren in het hele land,</i></span> spreekt JAHWEH, <sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"god-speaks\"><i>de twee delen daarin zullen uitgeroeid worden, <sup class=\"note-marker\" data-note=\"31\">31</sup>en de geest geven; maar <sup class=\"note-marker\" data-note=\"32\">32</sup>het derde deel zal daarin overblijven.</i></span>",
                     "sv1888": "En het zal geschieden in het ganse land, spreekt de HEERE, de twee delen daarin zullen uitgeroeid worden, en den geest geven; maar het derde deel zal daarin overblijven.",
                     "notes": [
                         {
