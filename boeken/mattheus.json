@@ -943,8 +943,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Toen zij nu vertrokken waren, zie, de engel van de Heere verschijnt Jozef in de droom, en zegt: Sta op, en neem tot u het Kind en Zijn moeder, en vlucht in Egypte, en wees daar, totdat ik het u zeggen zal; want Herodes zal het Kind zoeken, om Hem te doden.",
-                    "html": "Toen zij nu vertrokken waren, zie, de engel van de Heere verschijnt Jozef in de droom, en zegt: <span class=\"angel-speaks\"><i>Sta op, en neem tot u het Kind en Zijn moeder, en vlucht in Egypte, en wees daar, totdat ik het u zeggen zal; want Herodes zal het Kind zoeken, om Hem te doden.</i></span>",
+                    "text": "Toen zij nu vertrokken waren, zie, de engel van de Heere verschijnt Jozef in de droom, en zegt: Sta op, en neem tot u het Kind en Zijn moeder, en vlucht naar Egypte, en wees daar, totdat ik het u zeggen zal; want Herodes zal het Kind zoeken, om Hem te doden.",
+                    "html": "Toen zij nu vertrokken waren, zie, de engel van de Heere verschijnt Jozef in de droom, en zegt: <span class=\"angel-speaks\"><i>Sta op, en neem tot u het Kind en Zijn moeder, en vlucht naar Egypte, en wees daar, totdat ik het u zeggen zal; want Herodes zal het Kind zoeken, om Hem te doden.</i></span>",
                     "sv1888": "Toen zij nu vertrokken waren, ziet, de engel des Heeren verschijnt Jozef in den droom, zeggende: Sta op, en neem tot u het Kindeken en Zijn moeder, en vlied in Egypte, en wees aldaar, totdat ik het u zeggen zal; want Herodes zal het Kindeken zoeken, om Hetzelve te doden.",
                     "notes": [],
                     "references": []
@@ -2580,14 +2580,14 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Zalig zijn de vreedzamen; want zij zullen Gods kinderen genoemd worden.",
-                    "html": "<span class=\"god-speaks\"><i>Zalig zijn de <sup class=\"note-marker\" data-note=\"8\">8</sup>vreedzamen; want zij zullen Gods kinderen <sup class=\"note-marker\" data-note=\"9\">9</sup>genoemd worden.</i></span>",
+                    "text": "Zalig zijn de vredestichters; want zij zullen Gods kinderen genoemd worden.",
+                    "html": "<span class=\"god-speaks\"><i>Zalig zijn de <sup class=\"note-marker\" data-note=\"8\">8</sup>vredestichters; want zij zullen Gods kinderen <sup class=\"note-marker\" data-note=\"9\">9</sup>genoemd worden.</i></span>",
                     "sv1888": "Zalig zijn de vreedzamen; want zij zullen Gods kinderen genaamd worden.",
                     "notes": [
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "Grieks: vredemakers; die niet alleen voor zichzelf vreedzaam zijn, maar ook bij anderen de vrede bevorderen; Hebr. 12:14 .",
+                            "text": "Grieks: vredemakers (Statenvertaling: vreedzamen); die niet alleen voor zichzelf vreedzaam zijn, maar ook bij anderen de vrede bevorderen; Hebr. 12:14 .",
                             "sv1888": "Grieks: vredemakers; die niet alleen voor zichzelven vreedzaam zijn, maar ook bij anderen den vrede bevorderen; Hebr. 12:14 . Hebreeën 12:14 : Jaagt den vrede na met allen, en de heiligmaking, zonder welke niemand den Heere zien zal;"
                         },
                         {
@@ -3109,8 +3109,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "U hebt gehoord, dat van de ouden gezegd is: U zult geen overspel doen.",
-                    "html": "<span class=\"god-speaks\"><i>U hebt gehoord, dat van de ouden gezegd is: <sup class=\"note-marker\" data-note=\"q\">q</sup>U zult geen overspel doen.</i></span>",
+                    "text": "U hebt gehoord, dat tot de ouden gezegd is: U zult geen overspel doen.",
+                    "html": "<span class=\"god-speaks\"><i>U hebt gehoord, dat tot de ouden gezegd is: <sup class=\"note-marker\" data-note=\"q\">q</sup>U zult geen overspel doen.</i></span>",
                     "sv1888": "Gij hebt gehoord, dat van de ouden gezegd is: Gij zult geen overspel doen.",
                     "notes": [
                         {
@@ -3317,8 +3317,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Opnieuw hebt u gehoord, dat van de ouden gezegd is: U zult de eed niet breken, maar u zult de Heere uw eden houden.",
-                    "html": "<span class=\"god-speaks\"><i>Opnieuw hebt u gehoord, dat van de ouden gezegd is: <sup class=\"note-marker\" data-note=\"x\">x</sup>U zult <sup class=\"note-marker\" data-note=\"44\">44</sup>de eed niet breken, maar u zult de Heere <sup class=\"note-marker\" data-note=\"45\">45</sup>uw eden houden.</i></span>",
+                    "text": "Opnieuw hebt u gehoord, dat tot de ouden gezegd is: U zult de eed niet breken, maar u zult de Heere uw eden houden.",
+                    "html": "<span class=\"god-speaks\"><i>Opnieuw hebt u gehoord, dat tot de ouden gezegd is: <sup class=\"note-marker\" data-note=\"x\">x</sup>U zult <sup class=\"note-marker\" data-note=\"44\">44</sup>de eed niet breken, maar u zult de Heere <sup class=\"note-marker\" data-note=\"45\">45</sup>uw eden houden.</i></span>",
                     "sv1888": "Wederom hebt gij gehoord, dat van de ouden gezegd is: Gij zult den eed niet breken, maar gij zult den Heere uw eden houden.",
                     "notes": [
                         {
@@ -5136,8 +5136,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Ga in door de nauwe poort; want wijd is de poort, en breed is de weg, die tot het verderf leidt, en velen zijn er, die daardoor ingaan;",
-                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"god-speaks\"><i>Ga in door de nauwe poort; want wijd <span class=\"ov-added\">is</span> de poort, en breed <span class=\"ov-added\">is</span> de weg, die tot het verderf leidt, en velen zijn er, die daardoor ingaan;</i></span>",
+                    "text": "Ga in door de smalle poort; want wijd is de poort, en breed is de weg, die tot het verderf leidt, en velen zijn er, die daardoor ingaan;",
+                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"god-speaks\"><i>Ga in door de smalle poort; want wijd <span class=\"ov-added\">is</span> de poort, en breed <span class=\"ov-added\">is</span> de weg, die tot het verderf leidt, en velen zijn er, die daardoor ingaan;</i></span>",
                     "sv1888": "Gaat in door de enge poort; want wijd is de poort, en breed is de weg, die tot het verderf leidt, en velen zijn er, die door dezelve ingaan;",
                     "notes": [
                         {
@@ -5159,8 +5159,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Want de poort is nauw, en de weg is nauw, die tot het leven leidt, en weinigen zijn er, die hem vinden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>Want de poort <span class=\"ov-added\">is</span> nauw, en de weg<sup class=\"note-marker\" data-note=\"7\">7</sup> <span class=\"ov-added\">is</span> nauw, die tot het leven leidt, en weinigen zijn er, die hem vinden.</i></span>",
+                    "text": "Want de poort is smal, en de weg is nauw, die tot het leven leidt, en weinigen zijn er, die hem vinden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>Want de poort <span class=\"ov-added\">is</span> smal, en de weg<sup class=\"note-marker\" data-note=\"7\">7</sup> <span class=\"ov-added\">is</span> nauw, die tot het leven leidt, en weinigen zijn er, die hem vinden.</i></span>",
                     "sv1888": "Want de poort is eng, en de weg is nauw, die tot het leven leidt, en weinigen zijn er, die denzelven vinden.",
                     "notes": [
                         {
@@ -5265,8 +5265,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Aan hun vruchten zult u hen kennen. Leest men ook een druif van doornen, of vijgen van distelen?",
-                    "html": "<span class=\"god-speaks\"><i>Aan hun <sup class=\"note-marker\" data-note=\"10\">10</sup>vruchten zult u hen kennen. Leest men ook een druif van doornen, of vijgen van distelen?</i></span>",
+                    "text": "Aan hun vruchten zult u hen kennen. Plukt men ook een druif van doornen, of vijgen van distelen?",
+                    "html": "<span class=\"god-speaks\"><i>Aan hun <sup class=\"note-marker\" data-note=\"10\">10</sup>vruchten zult u hen kennen. Plukt men ook een druif van doornen, of vijgen van distelen?</i></span>",
                     "sv1888": "Aan hun vruchten zult gij hen kennen. Leest men ook een druif van doornen, of vijgen van distelen?",
                     "notes": [
                         {
@@ -5548,8 +5548,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Ieder dan, die deze Mijn woorden hoort en die doet, die zal Ik vergelijken bij een voorzichtig man, die zijn huis op een steenrots gebouwd heeft;",
-                    "html": "<sup class=\"note-marker\" data-note=\"s\">s</sup><span class=\"god-speaks\"><i>Ieder dan, die deze Mijn woorden hoort en die doet, die zal Ik vergelijken bij een voorzichtig man, die zijn huis op een steenrots gebouwd heeft;</i></span>",
+                    "text": "Ieder dan, die deze Mijn woorden hoort en die doet, die zal Ik vergelijken met een verstandige man, die zijn huis op een steenrots gebouwd heeft;",
+                    "html": "<sup class=\"note-marker\" data-note=\"s\">s</sup><span class=\"god-speaks\"><i>Ieder dan, die deze Mijn woorden hoort en die doet, die zal Ik vergelijken met een verstandige man, die zijn huis op een steenrots gebouwd heeft;</i></span>",
                     "sv1888": "Een iegelijk dan, die deze Mijn woorden hoort en dezelve doet, dien zal Ik vergelijken bij een voorzichtig man, die zijn huis op een steenrots gebouwd heeft;",
                     "notes": [
                         {
@@ -5613,8 +5613,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "En een ieder die deze Mijn woorden hoort en die niet doet, die zal bij een dwaze man vergeleken worden, die zijn huis op het zand gebouwd heeft;",
-                    "html": "<sup class=\"note-marker\" data-note=\"t\">t</sup><span class=\"god-speaks\"><i>En een ieder die deze Mijn woorden hoort en die niet doet, die zal bij een dwaze man vergeleken worden, die zijn huis op het <sup class=\"note-marker\" data-note=\"21\">21</sup>zand gebouwd heeft;</i></span>",
+                    "text": "En een ieder die deze Mijn woorden hoort en die niet doet, die zal met een dwaze man vergeleken worden, die zijn huis op het zand gebouwd heeft;",
+                    "html": "<sup class=\"note-marker\" data-note=\"t\">t</sup><span class=\"god-speaks\"><i>En een ieder die deze Mijn woorden hoort en die niet doet, die zal met een dwaze man vergeleken worden, die zijn huis op het <sup class=\"note-marker\" data-note=\"21\">21</sup>zand gebouwd heeft;</i></span>",
                     "sv1888": "En een iegelijk, die deze Mijn woorden hoort en dezelve niet doet, die zal bij een dwazen man vergeleken worden, die zijn huis op het zand gebouwd heeft;",
                     "notes": [
                         {
@@ -7035,8 +7035,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Als Hij deze dingen tot hen sprak, zie, een overste kwam en aanbad Hem, en zei: Mijn dochter is nu meteen gestorven, maar kom en leg Uw hand op haar, en zij zal leven.",
-                    "html": "Als Hij deze dingen tot hen sprak, <sup class=\"note-marker\" data-note=\"i\">i</sup>zie, een <sup class=\"note-marker\" data-note=\"25\">25</sup>overste kwam en aanbad Hem, en zei: <span class=\"direct-speech\"><i>Mijn dochter is nu meteen gestorven, maar kom en leg Uw hand op haar, en zij zal <sup class=\"note-marker\" data-note=\"26\">26</sup>leven.</i></span>",
+                    "text": "Als Hij deze dingen tot hen sprak, zie, een overste kwam en aanbad Hem, en zei: Mijn dochter is zojuist gestorven, maar kom en leg Uw hand op haar, en zij zal leven.",
+                    "html": "Als Hij deze dingen tot hen sprak, <sup class=\"note-marker\" data-note=\"i\">i</sup>zie, een <sup class=\"note-marker\" data-note=\"25\">25</sup>overste kwam en aanbad Hem, en zei: <span class=\"direct-speech\"><i>Mijn dochter is zojuist gestorven, maar kom en leg Uw hand op haar, en zij zal <sup class=\"note-marker\" data-note=\"26\">26</sup>leven.</i></span>",
                     "sv1888": "Als Hij deze dingen tot hen sprak, ziet, een overste kwam en aanbad Hem, zeggende: Mijn dochter is nu terstond gestorven, doch kom en leg Uw hand op haar, en zij zal leven.",
                     "notes": [
                         {
@@ -8117,8 +8117,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Voorwaar zeg Ik u: Het zal voor het land van Sodom en Gomorra verdragelijker zijn in de dag van het oordeel, dan die stad.",
-                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>Voorwaar zeg Ik u: Het zal voor het land van Sodom en Gomorra verdragelijker zijn in de dag van het oordeel, dan die stad.</i></span>",
+                    "text": "Voorwaar zeg Ik u: Het zal voor het land van Sodom en Gomorra verdragelijker zijn in de dag van het oordeel, dan voor die stad.",
+                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>Voorwaar zeg Ik u: Het zal voor het land van Sodom en Gomorra verdragelijker zijn in de dag van het oordeel, dan voor die stad.</i></span>",
                     "sv1888": "Voorwaar zeg Ik u: Het zal den lande van Sodom en Gomorra verdragelijker zijn in den dag des oordeels, dan dezelve stad.",
                     "notes": [
                         {
@@ -9758,8 +9758,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Maar Ik zeg u, dat het voor het land van Sodom verdragelijker zal zijn in de dag van het oordeel, dan u.",
-                    "html": "<span class=\"god-speaks\"><i>Maar Ik zeg u, <sup class=\"note-marker\" data-note=\"m\">m</sup>dat het voor het land van Sodom verdragelijker zal zijn in de dag van het oordeel, dan u.</i></span>",
+                    "text": "Maar Ik zeg u, dat het voor het land van Sodom verdragelijker zal zijn in de dag van het oordeel, dan voor u.",
+                    "html": "<span class=\"god-speaks\"><i>Maar Ik zeg u, <sup class=\"note-marker\" data-note=\"m\">m</sup>dat het voor het land van Sodom verdragelijker zal zijn in de dag van het oordeel, dan voor u.</i></span>",
                     "sv1888": "Doch Ik zeg u, dat het den lande van Sodom verdragelijker zal zijn in den dag des oordeels, dan u.",
                     "notes": [
                         {
@@ -17703,8 +17703,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Maar Hij zei tot hen: Allen vatten dit woord niet, maar wie het gegeven is.",
-                    "html": "Maar Hij zei tot hen:<sup class=\"note-marker\" data-note=\"i\">i</sup> <span class=\"god-speaks\"><i>Allen <sup class=\"note-marker\" data-note=\"11\">11</sup>vatten dit woord niet, maar wie het gegeven is.</i></span>",
+                    "text": "Maar Hij zei tot hen: Niet allen vatten dit woord, maar wie het gegeven is.",
+                    "html": "Maar Hij zei tot hen:<sup class=\"note-marker\" data-note=\"i\">i</sup> <span class=\"god-speaks\"><i>Niet <sup class=\"note-marker\" data-note=\"11\">11</sup>allen vatten dit woord, maar wie het gegeven is.</i></span>",
                     "sv1888": "Doch Hij zeide tot hen: Allen vatten dit woord niet, maar dien het gegeven is.",
                     "notes": [
                         {
@@ -20075,8 +20075,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Hoor een andere gelijkenis. Er was een heer van het huis, die een wijngaard plantte, en zette een tuin daarom, en groef een wijnpersbak daarin, en bouwde een toren, en verhuurde die de landbouwers, en reisde buiten 's lands.",
-                    "html": "<span class=\"god-speaks\"><i>Hoor een andere gelijkenis. <sup class=\"note-marker\" data-note=\"s\">s</sup>Er was <sup class=\"note-marker\" data-note=\"35\">35</sup>een heer van het huis, die een wijngaard plantte, en zette een <sup class=\"note-marker\" data-note=\"36\">36</sup>tuin daarom, en groef een <sup class=\"note-marker\" data-note=\"37\">37</sup>wijnpersbak daarin, en bouwde een <sup class=\"note-marker\" data-note=\"38\">38</sup>toren, en <sup class=\"note-marker\" data-note=\"39\">39</sup>verhuurde die de landbouwers, en reisde buiten 's lands.</i></span>",
+                    "text": "Hoor een andere gelijkenis. Er was een heer van het huis, die een wijngaard plantte, en zette een omheining daarom, en groef een wijnpersbak daarin, en bouwde een toren, en verhuurde die de landbouwers, en reisde buiten 's lands.",
+                    "html": "<span class=\"god-speaks\"><i>Hoor een andere gelijkenis. <sup class=\"note-marker\" data-note=\"s\">s</sup>Er was <sup class=\"note-marker\" data-note=\"35\">35</sup>een heer van het huis, die een wijngaard plantte, en zette een <sup class=\"note-marker\" data-note=\"36\">36</sup>omheining daarom, en groef een <sup class=\"note-marker\" data-note=\"37\">37</sup>wijnpersbak daarin, en bouwde een <sup class=\"note-marker\" data-note=\"38\">38</sup>toren, en <sup class=\"note-marker\" data-note=\"39\">39</sup>verhuurde die de landbouwers, en reisde buiten 's lands.</i></span>",
                     "sv1888": "Hoort een andere gelijkenis. Er was een heer des huizes, die een wijngaard plantte, en zette een tuin daarom, en groef een wijnpersbak daarin, en bouwde een toren, en verhuurde dien den landlieden, en reisde buiten 's lands.",
                     "notes": [
                         {
@@ -20094,7 +20094,7 @@
                         {
                             "marker": "36",
                             "kind": "explanatory",
-                            "text": "Of, heining, heg, haag.",
+                            "text": "Statenvertaling: tuin. Of, heining, heg, haag.",
                             "sv1888": "Of, heining, heg, haag."
                         },
                         {
@@ -24805,8 +24805,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Als nu de bruidegom bleef, werden zij allen slaperig, en vielen in slaap.",
-                    "html": "<span class=\"god-speaks\"><i>Als nu de bruidegom bleef, werden zij <sup class=\"note-marker\" data-note=\"4\">4</sup>allen slaperig, en vielen in slaap.</i></span>",
+                    "text": "Als nu de bruidegom uitbleef, werden zij allen slaperig, en vielen in slaap.",
+                    "html": "<span class=\"god-speaks\"><i>Als nu de bruidegom uitbleef, werden zij <sup class=\"note-marker\" data-note=\"4\">4</sup>allen slaperig, en vielen in slaap.</i></span>",
                     "sv1888": "Als nu de bruidegom vertoefde, werden zij allen sluimerig, en vielen in slaap.",
                     "notes": [
                         {

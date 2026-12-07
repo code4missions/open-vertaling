@@ -5064,14 +5064,14 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Daarom sprak hij ook tot de mensen van Pnuël, en zei: Als ik met vrede terugkome, zal ik deze toren afwerpen.",
-                    "html": "Daarom sprak hij ook tot de mensen van Pnuël, en zei: <span class=\"direct-speech\"><i>Als ik met vrede terugkome, zal ik deze <sup class=\"note-marker\" data-note=\"18\">18</sup>toren afwerpen.</i></span>",
+                    "text": "Daarom sprak hij ook tot de mensen van Pnuël, en zei: Als ik met vrede terugkome, zal ik deze toren omwerpen.",
+                    "html": "Daarom sprak hij ook tot de mensen van Pnuël, en zei: <span class=\"direct-speech\"><i>Als ik met vrede terugkome, zal ik deze <sup class=\"note-marker\" data-note=\"18\">18</sup>toren omwerpen.</i></span>",
                     "sv1888": "Daarom sprak hij ook tot de lieden van Pnuël, zeggende: Als ik met vrede wederkome, zal ik deze toren afwerpen.",
                     "notes": [
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "toren afwerpen: Waarop zij zich, als een vastheid, mogen hebben verlaten, en daarom des te trotser gesproken.",
+                            "text": "toren omwerpen: Waarop zij zich, als een vastheid, mogen hebben verlaten, en daarom des te trotser gesproken.",
                             "sv1888": "toren afwerpen: Op welken zij zich, als een vastigheid, mogen hebben verlaten, en daarom te trotser gesproken."
                         }
                     ],
@@ -5209,8 +5209,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "En de toren van Pnuël wierp hij af, en doodde de mensen van de stad.",
-                    "html": "En de toren van Pnuël wierp hij af, en doodde de <sup class=\"note-marker\" data-note=\"28\">28</sup>mensen van de stad.",
+                    "text": "En de toren van Pnuël wierp hij om, en doodde de mensen van de stad.",
+                    "html": "En de toren van Pnuël wierp hij om, en doodde de <sup class=\"note-marker\" data-note=\"28\">28</sup>mensen van de stad.",
                     "sv1888": "En den toren van Pnuël wierp hij af, en doodde de lieden der stad.",
                     "notes": [
                         {

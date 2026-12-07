@@ -4,7 +4,7 @@
 <header>
 <work osisWork="NldOV">
 <title>OpenVertaling</title>
-<description>De Statenvertaling (uitgave 1888, getoetst aan de druk van 1637 en de grondtekst), herzien naar hedendaags Nederlands, met de kanttekeningen van de Statenvertalers.</description>
+<description>De Statenvertaling (de gangbare tekst, getoetst aan de druk van 1637 en de grondtekst), herzien naar hedendaags Nederlands, met de kanttekeningen van de Statenvertalers.</description>
 <publisher>Didache, Dordrecht</publisher>
 <type type="OSIS">Bible</type>
 <identifier type="OSIS">Bible.nl.NldOV</identifier>
@@ -1234,7 +1234,7 @@
 <verse osisID="Exod.35.8"><note type="crossReference" n="g" osisRef="Exod.35.8">Ex. 25:6 .</note>En olie voor het licht, en specerijen ter zalfolie, en tot roking geurende specerijen;</verse>
 <verse osisID="Exod.35.9"><note type="crossReference" n="h" osisRef="Exod.35.9">Ex. 25:7 ; Ex. 28:17 ; idem 28:20 .</note>En sardonixstenen, en vervullende stenen, tot de efod en tot de borstlap.</verse>
 <verse osisID="Exod.35.10">En allen, die wijs van hart zijn onder u, zullen komen, en maken alles, wat de <divineName>HEERE</divineName> geboden heeft:</verse>
-<verse osisID="Exod.35.11"><note type="crossReference" n="i" osisRef="Exod.35.11">Ex. 26:26 .</note>De tabernakel, zijn tent en zijn bedekking, zijn haakjes en zijn planken, zijn richelen, zijn pilaren, en zijn voetstukken;</verse>
+<verse osisID="Exod.35.11"><note type="crossReference" n="i" osisRef="Exod.35.11">Ex. 26:26 .</note>De tabernakel, zijn tent en zijn bedekking, zijn haakjes en zijn planken, zijn dwarsbalken, zijn pilaren, en zijn voetstukken;</verse>
 <verse osisID="Exod.35.12">De ark en haar <note type="explanation" n="7" osisRef="Exod.35.12">Waarmee men de ark droeg van de ene plaats naar de andere.</note>handbomen, het verzoendeksel en het voorhangsel <note type="explanation" n="8" osisRef="Exod.35.12">van de bedekking: Dit deksel was van geitenhaar gemaakt, Ex. 26:7 .</note>van de bedekking;</verse>
 <verse osisID="Exod.35.13">De <note type="crossReference" n="k" osisRef="Exod.35.13">Ex. 25:23 .</note>tafel en haar handbomen, en al haar gereedschap, en <note type="explanation" n="9" osisRef="Exod.35.13">de toonbroden: Zie Ex. 25:30 .</note><note type="crossReference" n="l" osisRef="Exod.35.13">Ex. 25:30 .</note>de toonbroden;</verse>
 <verse osisID="Exod.35.14">En de kandelaar <note type="explanation" n="10" osisRef="Exod.35.14">tot het licht: Anders, van het licht; dat is, licht gevend; zo staat er Ps. 148:3 sterren van het licht; dat is, schijnende sterren.</note>tot het licht, en zijn gereedschap, en zijn lampen, en de olie tot het licht;</verse>
@@ -1412,7 +1412,7 @@
 <verse osisID="Exod.39.31"><note type="crossReference" n="o" osisRef="Exod.39.31">Ex. 28:37 .</note>En zij hechtten een snoer van hemelsblauw daaraan, om aan de tulband van boven te hechten, zoals de <divineName>HEERE</divineName> aan Mozes geboden had.</verse>
 <title canonical="false">Het werk voltooid en aan Mozes getoond</title>
 <verse osisID="Exod.39.32">Zo werd al het werk van de tabernakel, van de tent van de samenkomst voltooid; en de Israëlieten hadden het gemaakt naar alles, wat de <divineName>HEERE</divineName> aan Mozes geboden had; zo hadden zij het gemaakt.</verse>
-<verse osisID="Exod.39.33"><note type="crossReference" n="p" osisRef="Exod.39.33">Ex. 35:11 .</note>Daarna brachten zij de tabernakel tot Mozes, de tent, en al haar gereedschap, haar haakjes, haar planken, haar richelen, en haar pilaren, en haar voetstukken;</verse>
+<verse osisID="Exod.39.33"><note type="crossReference" n="p" osisRef="Exod.39.33">Ex. 35:11 .</note>Daarna brachten zij de tabernakel tot Mozes, de tent, en al haar gereedschap, haar haakjes, haar planken, haar dwarsbalken, en haar pilaren, en haar voetstukken;</verse>
 <verse osisID="Exod.39.34">En de bedekking van roodgeverfde ramsvellen, en de bedekking van dassenvellen, en het voorhangsel van de bedekking;</verse>
 <verse osisID="Exod.39.35">De ark van het getuigenis, en haar handbomen, en het verzoendeksel;</verse>
 <verse osisID="Exod.39.36"><note type="crossReference" n="q" osisRef="Exod.39.36">Ex. 31:8 .</note>De tafel, met al haar gereedschap, en de toonbroden;</verse>
@@ -1445,7 +1445,7 @@
 <verse osisID="Exod.40.16">Mozes nu deed het naar alles, wat hem de <divineName>HEERE</divineName> geboden had; zo deed hij.</verse>
 <title canonical="false">De oprichting van de tabernakel</title>
 <verse osisID="Exod.40.17">En het gebeurde in de eerste maand, <note type="explanation" n="5" osisRef="Exod.40.17">tweede jaar: Te weten, na de uitgang uit Egypte.</note>in <note type="crossReference" n="f" osisRef="Exod.40.17">Num. 7:1 .</note>het tweede jaar, op de eerste van de maand, dat de tabernakel opgericht werd.</verse>
-<verse osisID="Exod.40.18">Want <note type="explanation" n="6" osisRef="Exod.40.18">Te weten, door de handen van de Levieten.</note>Mozes richtte de tabernakel op, en zette zijn voetstukken, en plaatste zijn planken, en zette zijn richelen daaraan, en hij richtte zijn pilaren op.</verse>
+<verse osisID="Exod.40.18">Want <note type="explanation" n="6" osisRef="Exod.40.18">Te weten, door de handen van de Levieten.</note>Mozes richtte de tabernakel op, en zette zijn voetstukken, en plaatste zijn planken, en zette zijn dwarsbalken daaraan, en hij richtte zijn pilaren op.</verse>
 <verse osisID="Exod.40.19">En hij spreidde de tent uit over de tabernakel, en hij zette de bedekking van de tent daar bovenop, zoals de <divineName>HEERE</divineName> aan Mozes geboden had.</verse>
 <verse osisID="Exod.40.20">Verder nam hij, en legde <note type="explanation" n="7" osisRef="Exod.40.20">de getuigenis: Dat is, de twee tafels van de wet van God; Ex. 25:16 .</note>de getuigenis in de ark, en deed de handbomen aan de ark, en hij zette het verzoendeksel boven op de ark.</verse>
 <verse osisID="Exod.40.21">En hij bracht de ark in de tabernakel, en <note type="crossReference" n="g" osisRef="Exod.40.21">Ex. 35:12 .</note>hij hing het voorhangsel van de bedekking op, en bedekte de ark van het getuigenis, zoals de <divineName>HEERE</divineName> aan Mozes geboden had.</verse>

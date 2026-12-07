@@ -26,7 +26,7 @@ Twee onderdelen hebben een eigen bron en eigen voorwaarden:
 | `grondtekst/` (Grieks, Nieuwe Testament) | Textus Receptus, editie Scrivener | publiek domein |
 | `grondtekst/` (Latijn, 4 Ezra) | Clementijnse Vulgaat | publiek domein |
 
-De tekst van de Statenvertaling in de uitgave van 1888 (`sv1888`) is publiek domein. Die uitgave is vers voor vers getoetst aan de eerste druk van 1637 en aan de grondtekst; hoe dat is gedaan, staat op [De Statenvertaling en haar uitgaven](https://openvertaling.nl/views/statenvertaling/statenvertaling.view.html). `sv1888` geeft haar zoals zij luidt; waar zij afwijkt van de druk van 1637 en de grondtekst, volgt de OpenVertaling de druk van 1637.
+`sv1888` is de gangbare tekst van de Statenvertaling (de veldnaam is gebleven; vaak ‘de editie van 1888’ genoemd, maar de volledige uitgave verscheen in 1886); de kanttekeningen in `sv1888` zijn die van de Statenvertalers, in nieuwe spelling naar de druk van 1657. Die tekst is vers voor vers getoetst aan de eerste druk van 1637 en aan de grondtekst; hoe dat is gedaan, staat op [De Statenvertaling en haar uitgaven](https://openvertaling.nl/views/statenvertaling/statenvertaling.view.html). `sv1888` geeft hem zoals hij luidt; waar zij afwijkt van de druk van 1637 en de grondtekst, volgt de OpenVertaling de druk van 1637.
 
 ## Wat staat waar
 
@@ -89,8 +89,8 @@ hoofdstukken, verzen, kanttekeningen en verwijzingen. Wie de tekst overneemt, ka
 | `headings` | De kopjes boven de tekstgedeelten; `verse` is het vers waar het kopje vóór staat. |
 | `text` | De verstekst als platte tekst. |
 | `html` | Dezelfde tekst met opmaak, zie hieronder. |
-| `sv1888` | Hetzelfde vers in de Statenvertaling, uitgave 1888 (kan `null` zijn). |
-| `notes` | De kanttekeningen bij het vers, in volgorde. `marker` is het teken in de tekst; `kind` is `crossref` (een verwijzing naar andere bijbelplaatsen), `explanatory` (uitleg) of `other`. `text` is de kanttekening in hedendaags Nederlands, `sv1888` de kanttekening zoals de uitgave van 1888 haar heeft. |
+| `sv1888` | Hetzelfde vers in de gangbare tekst van de Statenvertaling (kan `null` zijn). |
+| `notes` | De kanttekeningen bij het vers, in volgorde. `marker` is het teken in de tekst; `kind` is `crossref` (een verwijzing naar andere bijbelplaatsen), `explanatory` (uitleg) of `other`. `text` is de kanttekening in hedendaags Nederlands, `sv1888` de kanttekening van de Statenvertalers in nieuwe spelling, naar de druk van 1657. |
 | `references` | De bijbelplaatsen uit de verwijzende kanttekeningen, ontleed: boek (slug), hoofdstuk, vers en eventueel het laatste vers van een reeks. `verse` is `null` als naar een heel hoofdstuk verwezen wordt. |
 
 ### De opmaak in `html`
@@ -159,7 +159,7 @@ Godsnaam als HEERE, met Jezus en Christus. Een programma neemt immers één vast
 | Letter van een acrostichon (Psalm 119) | `\qac … \qac*` | `<hi type="acrostic">` |
 
 De kanttekeningen staan op de plek van hun teken in het vers; in OSIS draagt `n` het teken
-van de Statenvertaling. Niet in deze bestanden: de Statenvertaling 1888, de grondtekst, de
+van de Statenvertaling. Niet in deze bestanden: de gangbare Statenvertaling (`sv1888`), de grondtekst, de
 parallelle plaatsen en wie er spreekt. Alles in `usfm/` en `osis/` valt dus onder CC0.
 
 De boeken volgen de indeling en de versnummers van de Statenvertaling. Bij de apocriefe
