@@ -17179,14 +17179,14 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Daarom wordt het Koninkrijk van de hemelen vergeleken bij een zeker koning, die rekening met zijn dienaren houden wilde.",
-                    "html": "<span class=\"god-speaks\"><i>Daarom wordt het Koninkrijk van de hemelen vergeleken bij een zeker koning, die rekening met zijn dienaren <sup class=\"note-marker\" data-note=\"25\">25</sup>houden wilde.</i></span>",
+                    "text": "Daarom wordt het Koninkrijk van de hemelen vergeleken bij een zeker koning, die met zijn dienaren wilde afrekenen.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom wordt het Koninkrijk van de hemelen vergeleken bij een zeker koning, die met zijn dienaren <sup class=\"note-marker\" data-note=\"25\">25</sup>wilde afrekenen.</i></span>",
                     "sv1888": "Daarom wordt het Koninkrijk der hemelen vergeleken bij een zeker koning, die rekening met zijn dienstknechten houden wilde.",
                     "notes": [
                         {
                             "marker": "25",
                             "kind": "explanatory",
-                            "text": "houden wilde: Grieks, opnemen.",
+                            "text": "wilde afrekenen: Grieks, de rekening opnemen. Statenvertaling: rekening houden wilde.",
                             "sv1888": "houden wilde: Grieks, opnemen."
                         }
                     ],
@@ -17244,16 +17244,16 @@
                 },
                 {
                     "verse": 26,
-                    "text": "De dienaar dan viel neer, aanbad hem, en zei: Heer! wees geduldig over mij, en ik zal u alles betalen.",
-                    "html": "<span class=\"god-speaks\"><i>De dienaar dan viel neer, aanbad hem, en zei: Heer! wees geduldig over mij, en ik zal u alles betalen.</i></span>",
+                    "text": "De dienaar dan viel neer, aanbad hem, en zei: Heer! wees geduldig met mij, en ik zal u alles betalen.",
+                    "html": "<span class=\"god-speaks\"><i>De dienaar dan viel neer, aanbad hem, en zei: Heer! wees geduldig met mij, en ik zal u alles betalen.</i></span>",
                     "sv1888": "De dienstknecht dan, nedervallende, aanbad hem, zeggende: Heer! wees lankmoedig over mij, en ik zal u alles betalen.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 27,
-                    "text": "En de heer van deze dienaar, met barmhartigheid innerlijk bewogen, heeft hem ontslagen, en de schuld hem kwijtgescholden.",
-                    "html": "<span class=\"god-speaks\"><i>En de heer van deze dienaar, met barmhartigheid innerlijk bewogen, heeft hem ontslagen, en de schuld hem kwijtgescholden.</i></span>",
+                    "text": "En de heer van deze dienaar, met barmhartigheid innerlijk bewogen, heeft hem laten gaan, en de schuld hem kwijtgescholden.",
+                    "html": "<span class=\"god-speaks\"><i>En de heer van deze dienaar, met barmhartigheid innerlijk bewogen, heeft hem laten gaan, en de schuld hem kwijtgescholden.</i></span>",
                     "sv1888": "En de heer van dezen dienstknecht, met barmhartigheid innerlijk bewogen zijnde, heeft hem ontslagen, en de schuld hem kwijtgescholden.",
                     "notes": [],
                     "references": []
@@ -17281,8 +17281,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Zijn mededienstknecht dan viel neer aan zijn voeten, bad hem, en zei: Wees geduldig over mij, en ik zal u alles betalen.",
-                    "html": "<span class=\"god-speaks\"><i>Zijn mededienstknecht dan viel neer aan zijn voeten, bad hem, en zei: <span class=\"direct-speech\"><i>Wees geduldig over mij, en ik zal u alles betalen.</i></span></i></span>",
+                    "text": "Zijn mededienstknecht dan viel neer aan zijn voeten, bad hem, en zei: Wees geduldig met mij, en ik zal u alles betalen.",
+                    "html": "<span class=\"god-speaks\"><i>Zijn mededienstknecht dan viel neer aan zijn voeten, bad hem, en zei: <span class=\"direct-speech\"><i>Wees geduldig met mij, en ik zal u alles betalen.</i></span></i></span>",
                     "sv1888": "Zijn mededienstknecht dan, nedervallende aan zijn voeten, bad hem, zeggende: Wees lankmoedig over mij, en ik zal u alles betalen.",
                     "notes": [],
                     "references": []
@@ -25030,8 +25030,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En na een lange tijd kwam de heer van die dienaren, en hield rekening met hen.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"11\">11</sup>na een lange tijd kwam de heer van die dienaren, en hield rekening met hen.</i></span>",
+                    "text": "En na een lange tijd kwam de heer van die dienaren, en rekende met hen af.",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"11\">11</sup>na een lange tijd kwam de heer van die dienaren, en rekende met hen af.</i></span>",
                     "sv1888": "En na een langen tijd kwam de heer van dezelve dienstknechten, en hield rekening met hen.",
                     "notes": [
                         {
