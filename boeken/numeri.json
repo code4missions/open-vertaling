@@ -203,7 +203,7 @@
                 {
                     "verse": 14,
                     "text": "Van Gad, Eljasaf, de zoon van Dehuël.",
-                    "html": "<span class=\"god-speaks\"><i>Van Gad, Eljasaf, de zoon <sup class=\"note-marker\" data-note=\"9\">9</sup>van Dehuël.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Van Gad, Eljasaf, de zoon van <sup class=\"note-marker\" data-note=\"9\">9</sup>Dehuël.</i></span>",
                     "sv1888": "Van Gad, Eljasaf, de zoon van Dehuël.",
                     "notes": [
                         {
@@ -225,14 +225,14 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Deze waren de geroepenen van de vergadering, de oversten van de stammen van hun vaders; zij waren de hoofden van de duizenden van Israël.",
-                    "html": "<span class=\"god-speaks\"><i>Deze waren <sup class=\"note-marker\" data-note=\"10\">10</sup>de geroepenen van de vergadering, de oversten van de stammen van hun vaders; zij waren de <sup class=\"note-marker\" data-note=\"11\">11</sup>hoofden van de <sup class=\"note-marker\" data-note=\"12\">12</sup>duizenden van Israël.</i></span>",
+                    "text": "Deze waren de geroepenen van de gemeenschap, de oversten van de stammen van hun vaders; zij waren de hoofden van de duizenden van Israël.",
+                    "html": "<span class=\"god-speaks\"><i>Deze waren <sup class=\"note-marker\" data-note=\"10\">10</sup>de geroepenen van de gemeenschap, de oversten van de stammen van hun vaders; zij waren de <sup class=\"note-marker\" data-note=\"11\">11</sup>hoofden van de <sup class=\"note-marker\" data-note=\"12\">12</sup>duizenden van Israël.</i></span>",
                     "sv1888": "Dezen waren de geroepenen der vergadering, de oversten der stammen hunner vaderen; zij waren de hoofden der duizenden van Israël.",
                     "notes": [
                         {
                             "marker": "10",
                             "kind": "explanatory",
-                            "text": "de geroepenen van de vergadering: Dat is, de samengeroepenen; te weten, de hoofden en vorsten van het volk van elke stam, die samengeroepen werden, als er enige gewichtige zaken te verhandelen waren. Vergelijk onder, Num. 16:2 , en Num. 26:9 . Anders, vermaarden.",
+                            "text": "de geroepenen van de gemeenschap: Dat is, de samengeroepenen; te weten, de hoofden en vorsten van het volk van elke stam, die samengeroepen werden, als er enige gewichtige zaken te verhandelen waren. Vergelijk onder, Num. 16:2 , en Num. 26:9 . Anders, vermaarden.",
                             "sv1888": "de geroepenen der vergadering: Dat is, de samengeroepenen; te weten, de hoofden en vorsten des volks van elken stam, die samengeroepen werden, als er enige gewichtige zaken te verhandelen waren. Vergelijk onder, Num. 16:2 , en Num. 26:9 . Anders, vermaarden. Numeri 16:2 : En zij stonden op voor het aangezicht van Mozes, mitsgaders tweehonderd en vijftig mannen uit de kinderen Israëls, oversten der vergadering, de geroepenen der samenkomst, mannen van naam. Numeri 26:9 : En de zonen van Eliab waren Nemuël, en Dathan, en Abiram; deze Dathan en Abiram waren de geroepenen der vergadering, die gekijf maakten tegen Mozes en tegen Aäron, in de vergadering van Korach, als zij gekijf tegen den HEERE maakten."
                         },
                         {
@@ -252,8 +252,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Toen namen Mozes en Aäron die mannen, die met namen uitgedrukt zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Toen namen Mozes en Aäron die mannen, die met namen uitgedrukt zijn.</i></span>",
+                    "text": "Toen namen Mozes en Aäron die mannen, die bij namen genoemd zijn.",
+                    "html": "<span class=\"god-speaks\"><i>Toen namen Mozes en Aäron die mannen, die bij namen genoemd zijn.</i></span>",
                     "sv1888": "Toen namen Mozes en Aäron die mannen, welken met namen uitgedrukt zijn.",
                     "notes": [],
                     "references": []
@@ -706,7 +706,7 @@
                 {
                     "verse": 3,
                     "text": "Zij van de banier van het leger van Juda zullen hun kamp opslaan aan de oostzijde, tegen de opgang, naar hun legers; en Nahesson, de zoon van Amminadab, zal de overste van de zonen van Juda zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Zij van de banier van het leger van Juda zullen hun kamp opslaan aan de oostzijde, tegen <sup class=\"note-marker\" data-note=\"4\">4</sup>de opgang, naar hun legers; en Nahesson, de zoon van Amminadab, zal de overste van de zonen van Juda zijn.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zij van de banier van het leger van Juda zullen hun kamp opslaan aan de oostzijde, <sup class=\"note-marker\" data-note=\"4\">4</sup>tegen de opgang, naar hun legers; en Nahesson, de zoon van Amminadab, zal de overste van de zonen van Juda zijn.</i></span>",
                     "sv1888": "Die zich nu legeren zullen oostwaarts tegen den opgang, zal zijn de banier des legers van Juda, naar hun heiren; en Nahesson, de zoon van Amminadab, zal de overste der zonen van Juda zijn.",
                     "notes": [
                         {
@@ -833,7 +833,7 @@
                 {
                     "verse": 14,
                     "text": "Daarbij de stam van Gad; en Eljasaf, de zoon van Rehuël, zal de overste van de zonen van Gad zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Daarbij de stam van Gad; en Eljasaf, de zoon <sup class=\"note-marker\" data-note=\"10\">10</sup>van Rehuël, zal de overste van de zonen van Gad zijn.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Daarbij de stam van Gad; en Eljasaf, de zoon van <sup class=\"note-marker\" data-note=\"10\">10</sup>Rehuël, zal de overste van de zonen van Gad zijn.</i></span>",
                     "sv1888": "Daartoe de stam van Gad; en Eljasaf, de zoon van Rehuël, zal de overste der zonen van Gad zijn.",
                     "notes": [
                         {
@@ -1030,7 +1030,7 @@
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "In het achterste … optrekken: Dat is, in het verreizen zullen zij de achtertocht hebben.",
+                            "text": "In het achterste … optrekken: Dat is, in het verreizen zullen zij de achterhoede hebben.",
                             "sv1888": "In het achterste … optrekken: Dat is, in het verreizen zullen zij den achtertocht hebben."
                         }
                     ],
@@ -1593,7 +1593,7 @@
                 {
                     "verse": 23,
                     "text": "De geslachten van de Gersonieten zullen zich legeren achter de tabernakel, naar het westen.",
-                    "html": "<span class=\"god-speaks\"><i>De geslachten van de Gersonieten zullen zich legeren achter de tabernakel, <sup class=\"note-marker\" data-note=\"15\">15</sup>naar het westen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>De geslachten van de Gersonieten zullen zich legeren achter de tabernakel, naar het <sup class=\"note-marker\" data-note=\"15\">15</sup>westen.</i></span>",
                     "sv1888": "De geslachten der Gersonieten zullen zich legeren achter den tabernakel, westwaarts.",
                     "notes": [
                         {
@@ -1674,7 +1674,7 @@
                 {
                     "verse": 29,
                     "text": "De geslachten van de zonen van Kahath zullen zich legeren aan de zijde van de tabernakel, naar het zuiden.",
-                    "html": "<span class=\"god-speaks\"><i>De geslachten van de zonen van Kahath zullen zich legeren aan de zijde van de <sup class=\"note-marker\" data-note=\"20\">20</sup>tabernakel, naar het zuiden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>De geslachten van de zonen van Kahath zullen zich legeren aan de zijde van de tabernakel, naar het <sup class=\"note-marker\" data-note=\"20\">20</sup>zuiden.</i></span>",
                     "sv1888": "De geslachten der zonen van Kohath zullen zich legeren aan de zijde des tabernakels, zuidwaarts.",
                     "notes": [
                         {
@@ -2178,8 +2178,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Zij zullen ook op de toontafel een kleed van hemelsblauw uitspreiden, en zullen daarop zetten de schotels, en de reukschalen, en de kroezen, en de dekschotels; ook zal het voortdurende brood daarop zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Zij zullen ook <sup class=\"note-marker\" data-note=\"a\">a</sup>op de <sup class=\"note-marker\" data-note=\"9\">9</sup>toontafel een kleed van hemelsblauw uitspreiden, en zullen daarop zetten de <sup class=\"note-marker\" data-note=\"10\">10</sup>schotels, en de <sup class=\"note-marker\" data-note=\"11\">11</sup>reukschalen, en de <sup class=\"note-marker\" data-note=\"12\">12</sup>kroezen, en de <sup class=\"note-marker\" data-note=\"13\">13</sup>dekschotels; ook zal het <sup class=\"note-marker\" data-note=\"14\">14</sup>voortdurende brood daarop zijn.</i></span>",
+                    "text": "Zij zullen ook op de toontafel een kleed van hemelsblauw uitspreiden, en zullen daarop zetten de schotels, en de reukschalen, en de offerbekers, en de dekschotels; ook zal het voortdurende brood daarop zijn.",
+                    "html": "<span class=\"god-speaks\"><i>Zij zullen ook <sup class=\"note-marker\" data-note=\"a\">a</sup>op de <sup class=\"note-marker\" data-note=\"9\">9</sup>toontafel een kleed van hemelsblauw uitspreiden, en zullen daarop zetten de <sup class=\"note-marker\" data-note=\"10\">10</sup>schotels, en de <sup class=\"note-marker\" data-note=\"11\">11</sup>reukschalen, en de <sup class=\"note-marker\" data-note=\"12\">12</sup>offerbekers, en de <sup class=\"note-marker\" data-note=\"13\">13</sup>dekschotels; ook zal het <sup class=\"note-marker\" data-note=\"14\">14</sup>voortdurende brood daarop zijn.</i></span>",
                     "sv1888": "Zij zullen ook op de toontafel een kleed van hemelsblauw uitspreiden, en zullen daarop zetten de schotels, en de reukschalen, en de kroezen, en de dekschotels; ook zal het gedurig brood daarop zijn.",
                     "notes": [
                         {
@@ -2726,8 +2726,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Mozes dan en Aäron, en de oversten van de vergadering telden de zonen van de Kahathieten, naar hun geslachten, en naar het huis van hun vaders:",
-                    "html": "Mozes dan en Aäron, en de oversten van de vergadering telden de zonen van de Kahathieten, naar hun geslachten, en naar het huis van hun vaders:",
+                    "text": "Mozes dan en Aäron, en de oversten van de gemeenschap telden de zonen van de Kahathieten, naar hun geslachten, en naar het huis van hun vaders:",
+                    "html": "Mozes dan en Aäron, en de oversten van de gemeenschap telden de zonen van de Kahathieten, naar hun geslachten, en naar het huis van hun vaders:",
                     "sv1888": "Mozes dan en Aäron, en de oversten der vergadering telden de zonen der Kohathieten, naar hun geslachten, en naar het huis hunner vaderen:",
                     "notes": [],
                     "references": []
@@ -2979,7 +2979,7 @@
                 {
                     "verse": 3,
                     "text": "Van de man tot de vrouw toe zult u hen wegzenden; tot buiten het leger zult u hen wegzenden; opdat zij niet verontreinigen hun legers, in het midden waarvan Ik woon.",
-                    "html": "<sup class=\"note-marker\" data-note=\"3\">3</sup><span class=\"god-speaks\"><i>Van de man tot de vrouw toe zult u hen wegzenden; tot buiten het leger zult u hen wegzenden; opdat <sup class=\"note-marker\" data-note=\"4\">4</sup>zij niet verontreinigen <sup class=\"note-marker\" data-note=\"5\">5</sup><sup class=\"note-marker\" data-note=\"6\">6</sup>hun legers, <sup class=\"note-marker\" data-note=\"7\">7</sup>in het midden waarvan Ik woon.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"3\">3</sup><span class=\"god-speaks\"><i>Van de man tot de vrouw toe zult u hen wegzenden; tot buiten het leger zult u hen wegzenden; opdat <sup class=\"note-marker\" data-note=\"4\">4</sup>zij niet <sup class=\"note-marker\" data-note=\"5\">5</sup>verontreinigen <sup class=\"note-marker\" data-note=\"6\">6</sup>hun legers, <sup class=\"note-marker\" data-note=\"7\">7</sup>in het midden waarvan Ik woon.</i></span>",
                     "sv1888": "Van den man tot de vrouw toe zult gij hen wegzenden; tot buiten het leger zult gij hen wegzenden; opdat zij niet verontreinigen hun legers, in welker midden Ik wone.",
                     "notes": [
                         {
@@ -3418,7 +3418,7 @@
                 {
                     "verse": 24,
                     "text": "En hij zal die vrouw dat bitter water, dat de vervloeking medebrengt, te drinken geven, dat het water, dat de vervloeking medebrengt, in haar tot bitterheden inga.",
-                    "html": "<span class=\"god-speaks\"><i>En hij zal die vrouw dat bitter water, dat <sup class=\"note-marker\" data-note=\"38\">38</sup>de vervloeking medebrengt, te drinken geven, dat het water, dat de vervloeking medebrengt, in haar <sup class=\"note-marker\" data-note=\"39\">39</sup>tot bitterheden inga.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En hij zal die vrouw dat bitter water, dat <sup class=\"note-marker\" data-note=\"37\">37</sup>de vervloeking medebrengt, te drinken geven, dat het water, dat <sup class=\"note-marker\" data-note=\"38\">38</sup>de vervloeking medebrengt, in haar <sup class=\"note-marker\" data-note=\"39\">39</sup>tot bitterheden inga.</i></span>",
                     "sv1888": "En hij zal die vrouw dat bitter water, hetwelk de vervloeking medebrengt, te drinken geven, dat het water, hetwelk de vervloeking medebrengt, in haar tot bitterheden inga.",
                     "notes": [
                         {
@@ -3572,7 +3572,7 @@
                 {
                     "verse": 2,
                     "text": "Spreek tot de Israëlieten, en zeg tot hen: Wanneer een man of een vrouw zich afgescheiden zal hebben, door de gelofte te beloven van een Nazireër, om zich voor JAHWEH af te zonderen;",
-                    "html": "<span class=\"god-speaks\"><i>Spreek tot de Israëlieten, en zeg tot hen: <span class=\"direct-speech\"><i>Wanneer een man of een vrouw zich afgescheiden zal hebben, door de gelofte te beloven van een Nazireër<sup class=\"note-marker\" data-note=\"1\">1</sup>, om zich voor JAHWEH af te zonderen;</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Spreek tot de Israëlieten, en zeg tot hen: <span class=\"direct-speech\"><i>Wanneer een man of een vrouw zich afgescheiden zal hebben, door de gelofte te beloven van een <sup class=\"note-marker\" data-note=\"1\">1</sup>Nazireër, om zich voor JAHWEH af te zonderen;</i></span></i></span>",
                     "sv1888": "Spreek tot de kinderen Israëls, en zeg tot hen: Wanneer een man of een vrouw zich afgescheiden zal hebben, belovende de gelofte eens Nazireërs, om zich den HEERE af te zonderen;",
                     "notes": [
                         {
@@ -3665,7 +3665,7 @@
                 {
                     "verse": 6,
                     "text": "Al de dagen, die hij zich voor JAHWEH zal afgezonderd hebben, zal hij tot het lichaam van een dode niet gaan.",
-                    "html": "<span class=\"god-speaks\"><i>Al de dagen, die hij zich voor JAHWEH zal afgezonderd hebben, zal hij tot het lichaam van een dode <sup class=\"note-marker\" data-note=\"7\">7</sup>niet gaan.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Al de dagen, die hij zich voor JAHWEH zal afgezonderd hebben, zal hij tot het <sup class=\"note-marker\" data-note=\"7\">7</sup>lichaam van een dode niet gaan.</i></span>",
                     "sv1888": "Al de dagen, die hij zich den HEERE zal afgezonderd hebben, zal hij tot het lichaam eens doden niet gaan.",
                     "notes": [
                         {
@@ -3805,7 +3805,7 @@
                 {
                     "verse": 13,
                     "text": "En dit is de wet van de Nazireër: op de dag dat de dagen van zijn Nazireërschap zullen vervuld zijn, zal hij dit brengen tot de deur van de tent van de samenkomst.",
-                    "html": "<span class=\"god-speaks\"><i>En dit is de wet <sup class=\"note-marker\" data-note=\"20\">20</sup>van de Nazireër: op de dag dat de dagen van zijn Nazireërschap zullen vervuld zijn, <sup class=\"note-marker\" data-note=\"21\">21</sup>zal hij dit brengen tot de deur van de tent van de samenkomst.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En dit is de wet <sup class=\"note-marker\" data-note=\"20\">20</sup>van de Nazireër: op de dag dat de dagen van zijn Nazireërschap zullen vervuld zijn, zal hij <sup class=\"note-marker\" data-note=\"21\">21</sup>dit brengen tot de deur van de tent van de samenkomst.</i></span>",
                     "sv1888": "En dit is de wet des Nazireërs: op den dag, als de dagen van zijn Nazireërschap zullen vervuld zijn, zal hij dit brengen tot de deur van de tent der samenkomst.",
                     "notes": [
                         {
@@ -3970,14 +3970,14 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Dit is de wet van de Nazireër, die zijn offergave aan JAHWEH voor zijn Nazireërschap zal beloofd hebben, afgezien van wat zijn hand bekomen zal; naar zijn gelofte, die hij beloofd zal hebben, zo zal hij doen, naar de wet van zijn Nazireërschap.",
-                    "html": "<span class=\"god-speaks\"><i>Dit is de wet van de Nazireër, die zijn offergave aan JAHWEH voor zijn Nazireërschap zal beloofd hebben, <sup class=\"note-marker\" data-note=\"31\">31</sup>afgezien van wat zijn hand bekomen zal; naar zijn gelofte, die hij beloofd zal hebben, zo zal hij doen, <sup class=\"note-marker\" data-note=\"32\">32</sup>naar de wet van zijn Nazireërschap.</i></span>",
+                    "text": "Dit is de wet van de Nazireër, die zijn offergave aan JAHWEH voor zijn Nazireërschap zal beloofd hebben, afgezien van wat zijn hand verkrijgen zal; naar zijn gelofte, die hij beloofd zal hebben, zo zal hij doen, naar de wet van zijn Nazireërschap.",
+                    "html": "<span class=\"god-speaks\"><i>Dit is de wet van de Nazireër, die zijn offergave aan JAHWEH voor zijn Nazireërschap zal beloofd hebben, <sup class=\"note-marker\" data-note=\"31\">31</sup>afgezien van wat zijn hand verkrijgen zal; naar zijn gelofte, die hij beloofd zal hebben, zo zal hij doen, <sup class=\"note-marker\" data-note=\"32\">32</sup>naar de wet van zijn Nazireërschap.</i></span>",
                     "sv1888": "Dit is de wet des Nazireërs, die zijn offerande den HEERE voor zijn Nazireërschap zal beloofd hebben, behalve wat zijn hand bekomen zal; naar zijn gelofte, welke hij beloofd zal hebben, alzo zal hij doen, naar de wet van zijn Nazireërschap.",
                     "notes": [
                         {
                             "marker": "31",
                             "kind": "explanatory",
-                            "text": "afgezien van wat zijn hand bekomen zal: Dat is, uitgezonderd wat hij boven de voorgemelde offergave nog vrijwillig, naar zijn vermogen, beloven en offeren wilde. Meer mocht hij wel doen, maar niet minder, omdat de offergave, die in deze wet voorgeschreven wordt, zowel de armen als de rijken opgelegd is.",
+                            "text": "afgezien van wat zijn hand verkrijgen zal: Dat is, uitgezonderd wat hij boven de voorgemelde offergave nog vrijwillig, naar zijn vermogen, beloven en offeren wilde. Meer mocht hij wel doen, maar niet minder, omdat de offergave, die in deze wet voorgeschreven wordt, zowel de armen als de rijken opgelegd is.",
                             "sv1888": "behalve wat zijn hand bekomen zal: Dat is, uitgenomen hetgeen hij boven de voorgemelde offerande nog vrijwilliglijk, naar zijn vermogen, beloven en offeren wilde. Meer mocht hij wel doen, maar niet minder, zijnde de offerande, die in deze wet voorgeschreven wordt, zowel den armen als den rijken opgelegd."
                         },
                         {
@@ -4413,7 +4413,7 @@
                 {
                     "verse": 18,
                     "text": "Op de tweede dag offerde Nethaneël, de zoon van Zuar, de overste van Issaschar.",
-                    "html": "Op de tweede dag offerde Nethaneël, de zoon <sup class=\"note-marker\" data-note=\"24\">24</sup>van Zuar, de overste van Issaschar.",
+                    "html": "Op de tweede dag offerde Nethaneël, de zoon van <sup class=\"note-marker\" data-note=\"24\">24</sup>Zuar, de overste van Issaschar.",
                     "sv1888": "Op den tweeden dag offerde Nethaneël, de zoon van Zuar, de overste van Issaschar.",
                     "notes": [
                         {
@@ -4436,7 +4436,7 @@
                 {
                     "verse": 20,
                     "text": "En één reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "En <sup class=\"note-marker\" data-note=\"25\">25</sup>één reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "En één <sup class=\"note-marker\" data-note=\"25\">25</sup>reukschaal van tien gouden sikkels, vol reukwerk;",
                     "sv1888": "En een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [
                         {
@@ -4530,7 +4530,7 @@
                 {
                     "verse": 30,
                     "text": "Op de vierde dag offerde de overste van de kinderen van Ruben, Elizur, de zoon van Sedeür.",
-                    "html": "Op de vierde dag offerde de overste van de kinderen van <sup class=\"note-marker\" data-note=\"27\">27</sup>Ruben, Elizur, de zoon van Sedeür.",
+                    "html": "Op de vierde dag offerde de overste van de kinderen van Ruben, <sup class=\"note-marker\" data-note=\"27\">27</sup>Elizur, de zoon van Sedeür.",
                     "sv1888": "Op den vierden dag offerde de overste der kinderen van Ruben, Elizur, de zoon van Sedeur.",
                     "notes": [
                         {
@@ -4736,7 +4736,7 @@
                 {
                     "verse": 54,
                     "text": "Op de achtste dag offerde de overste van de kinderen van Manasse, Gamaliël, de zoon van Pedazur.",
-                    "html": "Op de achtste dag offerde de overste van de kinderen van Manasse, <sup class=\"note-marker\" data-note=\"29\">29</sup>Gamaliël, de zoon <sup class=\"note-marker\" data-note=\"30\">30</sup>van Pedazur.",
+                    "html": "Op de achtste dag offerde de overste van de kinderen van Manasse, <sup class=\"note-marker\" data-note=\"29\">29</sup>Gamaliël, de zoon van <sup class=\"note-marker\" data-note=\"30\">30</sup>Pedazur.",
                     "sv1888": "Op den achtsten dag offerde de overste der kinderen van Manasse, Gamaliël, de zoon van Pedazur.",
                     "notes": [
                         {
@@ -5861,8 +5861,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En wanneer een vreemdeling bij u als vreemdeling verkeert, en hij het pascha voor JAHWEH ook houden zal, naar de inzetting van het pascha, en naar zijn wijze, zo zal hij het houden; het zal één inzetting voor u zijn, zowel voor de vreemdeling als voor de ingezetene van het land.",
-                    "html": "<span class=\"god-speaks\"><i>En wanneer een vreemdeling bij u als vreemdeling verkeert, en hij het pascha voor JAHWEH ook houden zal, naar de inzetting van het pascha, en naar <sup class=\"note-marker\" data-note=\"18\">18</sup>zijn wijze, zo zal hij het houden; <sup class=\"note-marker\" data-note=\"c\">c</sup>het zal één inzetting voor u zijn, zowel voor de vreemdeling als voor de ingezetene van het land.</i></span>",
+                    "text": "En wanneer een vreemdeling bij u als vreemdeling verblijft, en hij het pascha voor JAHWEH ook houden zal, naar de inzetting van het pascha, en naar zijn wijze, zo zal hij het houden; het zal één inzetting voor u zijn, zowel voor de vreemdeling als voor de ingezetene van het land.",
+                    "html": "<span class=\"god-speaks\"><i>En wanneer een vreemdeling bij u als vreemdeling verblijft, en hij het pascha voor JAHWEH ook houden zal, naar de inzetting van het pascha, en naar <sup class=\"note-marker\" data-note=\"18\">18</sup>zijn wijze, zo zal hij het houden; <sup class=\"note-marker\" data-note=\"c\">c</sup>het zal één inzetting voor u zijn, zowel voor de vreemdeling als voor de ingezetene van het land.</i></span>",
                     "sv1888": "En wanneer een vreemdeling bij u als vreemdeling verkeert, en hij het pascha den HEERE ook houden zal, naar de inzetting van het pascha, en naar zijn wijze, alzo zal hij het houden; het zal enerlei inzetting voor ulieden zijn, beiden den vreemdeling en den inboorling des lands.",
                     "notes": [
                         {
@@ -6112,8 +6112,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Maak u twee zilveren trompetten; van dicht werk zult u ze maken; en zij zullen u zijn tot de samenroeping van de vergadering, en tot de optocht van het leger.",
-                    "html": "<span class=\"god-speaks\"><i>Maak u <sup class=\"note-marker\" data-note=\"1\">1</sup>twee zilveren trompetten; van <sup class=\"note-marker\" data-note=\"2\">2</sup>dicht werk zult u ze maken; en zij zullen u zijn <sup class=\"note-marker\" data-note=\"3\">3</sup>tot de samenroeping van de vergadering, en tot de optocht van het leger.</i></span>",
+                    "text": "Maak u twee zilveren trompetten; van dicht werk zult u ze maken; en zij zullen u zijn tot de samenroeping van de gemeenschap, en tot de optocht van het leger.",
+                    "html": "<span class=\"god-speaks\"><i>Maak u <sup class=\"note-marker\" data-note=\"1\">1</sup>twee zilveren trompetten; van <sup class=\"note-marker\" data-note=\"2\">2</sup>dicht werk zult u ze maken; en zij zullen u zijn <sup class=\"note-marker\" data-note=\"3\">3</sup>tot de samenroeping van de gemeenschap, en tot de optocht van het leger.</i></span>",
                     "sv1888": "Maak u twee zilveren trompetten; van dicht werk zult gij ze maken; en zij zullen u zijn tot de samenroeping der vergadering, en tot den optocht der legers.",
                     "notes": [
                         {
@@ -6131,7 +6131,7 @@
                         {
                             "marker": "3",
                             "kind": "explanatory",
-                            "text": "tot de samenroeping van de vergadering: Dat is, om de vergadering samen te roepen, en de legers te doen optrekken.",
+                            "text": "tot de samenroeping van de gemeenschap: Dat is, om de gemeenschap samen te roepen, en de legers te doen optrekken.",
                             "sv1888": "tot de samenroeping der vergadering: Dat is, om de vergadering samen te roepen, en de legers te doen optrekken."
                         }
                     ],
@@ -6241,8 +6241,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Evenzo op de dag van uw vrolijkheid, en in uw vastgestelde hoogtijden, en aan het begin van elke maand, zult u ook met de trompetten blazen over uw brandoffers, en over uw dankoffers; en zij zullen u ter herinnering zijn voor het aangezicht van uw God; Ik ben JAHWEH, uw God!",
-                    "html": "<span class=\"god-speaks\"><i>Evenzo op de dag van uw <sup class=\"note-marker\" data-note=\"11\">11</sup>vrolijkheid, en in uw <sup class=\"note-marker\" data-note=\"12\">12</sup>vastgestelde hoogtijden, en aan het <sup class=\"note-marker\" data-note=\"13\">13</sup>begin van elke maand, zult u ook met de trompetten blazen over uw brandoffers, en over uw dankoffers; en zij zullen u <sup class=\"note-marker\" data-note=\"14\">14</sup>ter herinnering zijn voor het aangezicht van uw God; Ik ben JAHWEH, uw God!</i></span>",
+                    "text": "Evenzo op de dag van uw vrolijkheid, en in uw vastgestelde feesttijden, en aan het begin van elke maand, zult u ook met de trompetten blazen over uw brandoffers, en over uw dankoffers; en zij zullen u ter herinnering zijn voor het aangezicht van uw God; Ik ben JAHWEH, uw God!",
+                    "html": "<span class=\"god-speaks\"><i>Evenzo op de dag van uw <sup class=\"note-marker\" data-note=\"11\">11</sup>vrolijkheid, en in uw <sup class=\"note-marker\" data-note=\"12\">12</sup>vastgestelde feesttijden, en aan het <sup class=\"note-marker\" data-note=\"13\">13</sup>begin van elke maand, zult u ook met de trompetten blazen over uw brandoffers, en over uw dankoffers; en zij zullen u <sup class=\"note-marker\" data-note=\"14\">14</sup>ter herinnering zijn voor het aangezicht van uw God; Ik ben JAHWEH, uw God!</i></span>",
                     "sv1888": "Desgelijks ten dage uwer vrolijkheid, en in uw gezette hoogtijden, en in de beginselen uwer maanden, zult gij ook met de trompetten blazen over uw brandofferen, en over uw dankofferen; en zij zullen u ter gedachtenis zijn voor het aangezicht uws Gods; Ik ben de HEERE, uw God!",
                     "notes": [
                         {
@@ -6254,7 +6254,7 @@
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "vastgestelde hoogtijden: Waarin hun de eerlijke vreugde niet alleen toegelaten, maar ook bevolen was; Deut. 16:14 .",
+                            "text": "vastgestelde feesttijden: Waarin hun de eerlijke vreugde niet alleen toegelaten, maar ook bevolen was; Deut. 16:14 .",
                             "sv1888": "gezette hoogtijden: In welke hun de eerlijke vreugde niet alleen toegelaten, maar ook bevolen was; Deut. 16:14 . Deuteronomium 16:14 : En gij zult vrolijk zijn op uw feest, gij, en uw zoon, en uw dochter, en uw dienstknecht, en uw dienstmaagd, en de Leviet, en de vreemdeling, en de wees, en de weduwe, die in uw poorten zijn."
                         },
                         {
@@ -6512,7 +6512,7 @@
                         {
                             "marker": "27",
                             "kind": "explanatory",
-                            "text": "die al de legers samensloot: Hebreeuws, vergaderende al de legers. Dit werd zo gesteld, omdat de stam Dan met de twee anderen hem bijgevoegd, de achtertocht maakten, en zo al de voorgaanden als het ware besloten heeft, opdat niemand zou achterblijven. Zo werd ook van de achtertocht gesproken Joz. 6:13 .",
+                            "text": "die al de legers samensloot: Hebreeuws, vergaderende al de legers. Dit werd zo gesteld, omdat de stam Dan met de twee anderen hem bijgevoegd, de achterhoede vormden, en zo al de voorgaanden als het ware besloten heeft, opdat niemand zou achterblijven. Zo werd ook van de achtertocht gesproken Joz. 6:13 .",
                             "sv1888": "samensluitende al de legers: Hebreeuws, vergaderende al de legers. Dit werd aldus gesteld, omdat de stam Dan met de twee anderen hem bijgevoegd, den achtertocht maakten, en alzo al de voorgaanden gelijk besloten heeft, opdat niemand zou achterblijven. Aldus werd ook van den achtertocht gesproken Joz. 6:13 . Jozua 6:13 : En de zeven priesters, dragende de zeven ramsbazuinen voor de ark des HEEREN, gingen voort, en bliezen met de bazuinen; en de toegerusten gingen voor hun aangezichten, en de achtertocht volgde de ark des HEEREN na, terwijl men ging en blies met de bazuinen."
                         }
                     ],
@@ -6881,7 +6881,7 @@
                 {
                     "verse": 6,
                     "text": "Maar nu is onze ziel dor, er is helemaal niets, behalve dit Man voor onze ogen!",
-                    "html": "Maar nu is onze <sup class=\"note-marker\" data-note=\"8\">8</sup><sup class=\"note-marker\" data-note=\"9\">9</sup>ziel dor, er is helemaal niets, <sup class=\"note-marker\" data-note=\"10\">10</sup>behalve dit Man voor onze ogen!",
+                    "html": "Maar nu is onze <sup class=\"note-marker\" data-note=\"8\">8</sup>ziel <sup class=\"note-marker\" data-note=\"9\">9</sup>dor, er is helemaal niets, <sup class=\"note-marker\" data-note=\"10\">10</sup>behalve dit Man voor onze ogen!",
                     "sv1888": "Maar nu is onze ziel dor, er is niet met al, behalve dit Man voor onze ogen!",
                     "notes": [
                         {
@@ -7615,7 +7615,7 @@
                 {
                     "verse": 5,
                     "text": "Toen kwam JAHWEH af in de wolkkolom, en stond aan de deur van de tent; daarna riep Hij Aäron en Mirjam; en zij beiden kwamen uit.",
-                    "html": "Toen <sup class=\"note-marker\" data-note=\"6\">6</sup>kwam JAHWEH af in de wolkkolom, <sup class=\"note-marker\" data-note=\"7\">7</sup>en stond aan de deur van de tent; daarna riep Hij Aäron en Mirjam; en zij beiden kwamen uit.",
+                    "html": "Toen <sup class=\"note-marker\" data-note=\"6\">6</sup>kwam JAHWEH af in de <sup class=\"note-marker\" data-note=\"7\">7</sup>wolkkolom, en stond aan de deur van de tent; daarna riep Hij Aäron en Mirjam; en zij beiden kwamen uit.",
                     "sv1888": "Toen kwam de HEERE af in de wolkkolom, en stond aan de deur der tent; daarna riep Hij Aäron en Mirjam; en zij beiden kwamen uit.",
                     "notes": [
                         {
@@ -7826,7 +7826,7 @@
                 {
                     "verse": 16,
                     "text": "Maar daarna verreisde het volk van Hazeroth, en zij sloegen hun kamp op in de woestijn van Paran.",
-                    "html": "Maar daarna verreisde het volk van Hazeroth, en zij sloegen hun kamp op in de woestijn <sup class=\"note-marker\" data-note=\"17\">17</sup>van Paran.",
+                    "html": "Maar daarna verreisde het volk van Hazeroth, en zij sloegen hun kamp op in de woestijn van <sup class=\"note-marker\" data-note=\"17\">17</sup>Paran.",
                     "sv1888": "Maar daarna verreisde het volk van Hazeroth, en zij legerden zich in de woestijn van Paran.",
                     "notes": [
                         {
@@ -7908,7 +7908,7 @@
                 {
                     "verse": 4,
                     "text": "En dit zijn hun namen: van de stam van Ruben, Sammua, de zoon van Zaccur.",
-                    "html": "En dit zijn hun namen: van de stam van <sup class=\"note-marker\" data-note=\"5\">5</sup>Ruben, Sammua, de zoon van Zaccur.",
+                    "html": "En dit zijn hun namen: van de stam van Ruben, <sup class=\"note-marker\" data-note=\"5\">5</sup>Sammua, de zoon van Zaccur.",
                     "sv1888": "En dit zijn hun namen: van den stam van Ruben, Sammua, de zoon van Zaccur.",
                     "notes": [
                         {
@@ -7947,7 +7947,7 @@
                 {
                     "verse": 8,
                     "text": "Van de stam van Efraïm, Hosea, de zoon van Nun.",
-                    "html": "Van de stam van <sup class=\"note-marker\" data-note=\"6\">6</sup>Efraïm, Hosea, de zoon van Nun.",
+                    "html": "Van de stam van Efraïm, <sup class=\"note-marker\" data-note=\"6\">6</sup>Hosea, de zoon van Nun.",
                     "sv1888": "Van den stam van Efraïm, Hosea, de zoon van Nun.",
                     "notes": [
                         {
@@ -8010,7 +8010,7 @@
                 {
                     "verse": 15,
                     "text": "Van de stam van Gad, Guël, de zoon van Machi.",
-                    "html": "Van de stam van <sup class=\"note-marker\" data-note=\"7\">7</sup>Gad, Guël, de zoon van Machi.",
+                    "html": "Van de stam van Gad, <sup class=\"note-marker\" data-note=\"7\">7</sup>Guël, de zoon van Machi.",
                     "sv1888": "Van den stam van Gad, Guël, de zoon van Machi.",
                     "notes": [
                         {
@@ -8025,7 +8025,7 @@
                 {
                     "verse": 16,
                     "text": "Dit zijn de namen van de mannen, die Mozes zond, om dat land te bespioneren; en Mozes noemde Hosea, de zoon van Nun, Jozua.",
-                    "html": "Dit zijn de namen <sup class=\"note-marker\" data-note=\"8\">8</sup>van de mannen, die Mozes zond, <sup class=\"note-marker\" data-note=\"9\">9</sup>om dat land te bespioneren; en Mozes noemde Hosea, de zoon van Nun, Jozua.",
+                    "html": "Dit zijn de namen van <sup class=\"note-marker\" data-note=\"8\">8</sup>de mannen, die Mozes zond, <sup class=\"note-marker\" data-note=\"9\">9</sup>om dat land te bespioneren; en Mozes noemde Hosea, de zoon van Nun, Jozua.",
                     "sv1888": "Dit zijn de namen der mannen, die Mozes zond, om dat land te verspieden; en Mozes noemde Hosea, den zoon van Nun, Jozua.",
                     "notes": [
                         {
@@ -8202,8 +8202,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "En zij gingen heen, en kwamen tot Mozes en tot Aäron, en tot de hele gemeenschap van de Israëlieten, in de woestijn van Paran, naar Kades; en brachten bescheid weer aan hen, en aan de hele gemeenschap, en lieten hun de vrucht van het land zien.",
-                    "html": "En zij gingen heen, en kwamen tot Mozes en tot Aäron, en tot de hele gemeenschap van de Israëlieten, in de woestijn <sup class=\"note-marker\" data-note=\"23\">23</sup>van Paran, naar <sup class=\"note-marker\" data-note=\"24\">24</sup>Kades; en brachten bescheid weer aan hen, en aan de hele gemeenschap, en lieten hun de vrucht van het land zien.",
+                    "text": "En zij gingen heen, en kwamen tot Mozes en tot Aäron, en tot de hele gemeenschap van de Israëlieten, in de woestijn van Paran, naar Kades; en brachten bericht weer aan hen, en aan de hele gemeenschap, en lieten hun de vrucht van het land zien.",
+                    "html": "En zij gingen heen, en kwamen tot Mozes en tot Aäron, en tot de hele gemeenschap van de Israëlieten, in de woestijn van <sup class=\"note-marker\" data-note=\"23\">23</sup>Paran, naar <sup class=\"note-marker\" data-note=\"24\">24</sup>Kades; en brachten bericht weer aan hen, en aan de hele gemeenschap, en lieten hun de vrucht van het land zien.",
                     "sv1888": "En zij gingen heen, en kwamen tot Mozes en tot Aäron, en tot de gehele vergadering der kinderen Israëls, in de woestijn van Paran, naar Kades; en brachten bescheid weder aan hen, en aan de gehele vergadering, en lieten hun de vrucht des lands zien.",
                     "notes": [
                         {
@@ -8388,20 +8388,20 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Wij hebben ook daar de gevallenen gezien, de kinderen van Enak, van de gevallenen; en wij waren als sprinkhanen in onze ogen, zo waren wij ook in hun ogen.",
-                    "html": "<span class=\"direct-speech\"><i>Wij hebben ook daar <sup class=\"note-marker\" data-note=\"40\">40</sup>de gevallenen gezien, de kinderen van Enak, <sup class=\"note-marker\" data-note=\"41\">41</sup>van de gevallenen; en wij waren als sprinkhanen in onze ogen, zo waren wij ook in hun ogen.</i></span>",
+                    "text": "Wij hebben ook daar de reuzen gezien, de kinderen van Enak, van de reuzen; en wij waren als sprinkhanen in onze ogen, zo waren wij ook in hun ogen.",
+                    "html": "<span class=\"direct-speech\"><i>Wij hebben ook daar <sup class=\"note-marker\" data-note=\"40\">40</sup>de reuzen gezien, de kinderen van Enak, <sup class=\"note-marker\" data-note=\"41\">41</sup>van de reuzen; en wij waren als sprinkhanen in onze ogen, zo waren wij ook in hun ogen.</i></span>",
                     "sv1888": "Wij hebben ook daar de reuzen gezien, de kinderen van Enak, van de reuzen; en wij waren als sprinkhanen in onze ogen, alzo waren wij ook in hun ogen.",
                     "notes": [
                         {
                             "marker": "40",
                             "kind": "explanatory",
-                            "text": "de gevallenen gezien: Hebreeuws, Nephilim. Zie van dit woord Gen. 6:4 .",
+                            "text": "de reuzen gezien: Hebreeuws, Nephilim. Zie van dit woord Gen. 6:4 .",
                             "sv1888": "de reuzen gezien: Hebreeuws, Nephilim. Zie van dit woord Gen. 6:4 . Genesis 6:4 : In die dagen waren er reuzen op de aarde, en ook daarna, als Gods zonen tot de dochteren der mensen ingegaan waren, en zich kinderen gewonnen hadden; deze zijn de geweldigen, die van ouds geweest zijn, mannen van name."
                         },
                         {
                             "marker": "41",
                             "kind": "explanatory",
-                            "text": "van de gevallenen: Te weten, afkomstig.",
+                            "text": "van de reuzen: Te weten, afkomstig.",
                             "sv1888": "van de reuzen: Te weten, afkomstig."
                         }
                     ],
@@ -9042,8 +9042,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Hoe lang zal Ik bij deze boze vergadering zijn, die tegen Mij morren? Ik heb gehoord het geklaag van de Israëlieten, waarmee zij tegen Mij morren.",
-                    "html": "<sup class=\"note-marker\" data-note=\"35\">35</sup><span class=\"god-speaks\"><i>Hoe <sup class=\"note-marker\" data-note=\"i\">i</sup>lang zal Ik bij deze boze vergadering zijn, die tegen Mij morren? Ik heb gehoord het geklaag van de Israëlieten, waarmee zij tegen Mij morren.</i></span>",
+                    "text": "Hoe lang zal Ik bij deze boze gemeenschap zijn, die tegen Mij morren? Ik heb gehoord het geklaag van de Israëlieten, waarmee zij tegen Mij morren.",
+                    "html": "<sup class=\"note-marker\" data-note=\"35\">35</sup><span class=\"god-speaks\"><i>Hoe <sup class=\"note-marker\" data-note=\"i\">i</sup>lang zal Ik bij deze boze gemeenschap zijn, die tegen Mij morren? Ik heb gehoord het geklaag van de Israëlieten, waarmee zij tegen Mij morren.</i></span>",
                     "sv1888": "Hoe lang zal Ik bij deze boze vergadering zijn, die tegen Mij zijn murmurerende? Ik heb gehoord de murmureringen van de kinderen Israëls, waarmede zij tegen Mij zijn murmurerende.",
                     "notes": [
                         {
@@ -9055,7 +9055,7 @@
                         {
                             "marker": "35",
                             "kind": "explanatory",
-                            "text": "Hoe lang zal Ik : Zie gelijke manier van spreken Matt. 17:17 . Anders, hoelang zal Ik deze boze vergadering [verdragen of vergeven] die tegen Mij, enz. Of, hoelang zal Ik deze boze vergadering die tegen Mij murmureert, [en] de murmurering van de kinderen van Israël, waarmee, enz. horen?",
+                            "text": "Hoe lang zal Ik : Zie gelijke manier van spreken Matt. 17:17 . Anders, hoelang zal Ik deze boze gemeenschap [verdragen of vergeven] die tegen Mij, enz. Of, hoelang zal Ik deze boze gemeenschap die tegen Mij murmureert, [en] de murmurering van de kinderen van Israël, waarmee, enz. horen?",
                             "sv1888": "Hoe lang zal Ik : Zie gelijke manier van spreken Matth. 17:17 . Anders, hoelang zal Ik deze boze vergadering [verdragen of vergeven] die tegen Mij, enz. Of, hoelang zal Ik deze boze vergadering die tegen Mij is murmurerende, [en] de murmurering der kinderen Israëls, waarmede, enz. horen? Mattheüs 17:17 : En Jezus, antwoordende, zeide: O, ongelovig en verkeerd geslacht, hoe lang zal Ik nog met ulieden zijn, hoe lang zal Ik u nog verdragen? Brengt hem Mij hier."
                         }
                     ],
@@ -9262,14 +9262,14 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Ik, JAHWEH, heb gesproken: zo Ik dit aan deze hele boze vergadering van degenen, die zich tegen Mij verzameld hebben, niet doe, zij zullen in deze woestijn teniet worden, en zullen daar sterven!",
-                    "html": "<span class=\"god-speaks\"><i>Ik, JAHWEH, heb gesproken: <sup class=\"note-marker\" data-note=\"46\">46</sup>zo Ik dit aan deze hele boze vergadering van degenen, die zich tegen Mij verzameld hebben, niet doe, zij zullen in deze woestijn teniet worden, en zullen daar sterven!</i></span>",
+                    "text": "Ik, JAHWEH, heb gesproken: zo Ik dit aan deze hele boze gemeenschap van degenen, die zich tegen Mij verzameld hebben, niet doe, zij zullen in deze woestijn teniet worden, en zullen daar sterven!",
+                    "html": "<span class=\"god-speaks\"><i>Ik, JAHWEH, heb gesproken: <sup class=\"note-marker\" data-note=\"46\">46</sup>zo Ik dit aan deze hele boze gemeenschap van degenen, die zich tegen Mij verzameld hebben, niet doe, zij zullen in deze woestijn teniet worden, en zullen daar sterven!</i></span>",
                     "sv1888": "Ik, de HEERE, heb gesproken: zo Ik dit aan deze ganse boze vergadering dergenen, die zich tegen Mij verzameld hebben, niet doe, zij zullen in deze woestijn te niet worden, en zullen daar sterven!",
                     "notes": [
                         {
                             "marker": "46",
                             "kind": "explanatory",
-                            "text": "zo Ik dit aan deze hele boze vergadering: Zie boven, vers 23 .",
+                            "text": "zo Ik dit aan deze hele boze gemeenschap: Zie boven, vers 23 .",
                             "sv1888": "zo Ik dit aan deze ganse boze vergadering: Zie boven, vers 23 . Numeri 14:23 : Zo zij het land, hetwelk Ik aan hun vaderen gezworen heb, zien zullen. Ja, geen van die Mij getergd hebben, zullen dat zien!"
                         }
                     ],
@@ -9503,8 +9503,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "En u een vuuroffer voor JAHWEH zult doen, een brandoffer, of slachtoffer, om af te zonderen een gelofte, of in een vrijwillig offer, of in uw vastgestelde hoogtijden, om JAHWEH een liefelijke reuk te maken, van runderen of van klein vee;",
-                    "html": "<span class=\"god-speaks\"><i>En u een vuuroffer voor JAHWEH zult doen, een brandoffer, of slachtoffer, <sup class=\"note-marker\" data-note=\"2\">2</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>om af te zonderen een gelofte, of in een vrijwillig offer, of in uw vastgestelde <sup class=\"note-marker\" data-note=\"3\">3</sup>hoogtijden, om JAHWEH <sup class=\"note-marker\" data-note=\"b\">b</sup>een liefelijke reuk te maken, van runderen of van klein vee;</i></span>",
+                    "text": "En u een vuuroffer voor JAHWEH zult doen, een brandoffer, of slachtoffer, om af te zonderen een gelofte, of in een vrijwillig offer, of in uw vastgestelde feesttijden, om JAHWEH een liefelijke reuk te maken, van runderen of van klein vee;",
+                    "html": "<span class=\"god-speaks\"><i>En u een vuuroffer voor JAHWEH zult doen, een brandoffer, of slachtoffer, <sup class=\"note-marker\" data-note=\"2\">2</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>om af te zonderen een gelofte, of in een vrijwillig offer, of in uw vastgestelde <sup class=\"note-marker\" data-note=\"3\">3</sup>feesttijden, om JAHWEH <sup class=\"note-marker\" data-note=\"b\">b</sup>een liefelijke reuk te maken, van runderen of van klein vee;</i></span>",
                     "sv1888": "En gij een vuuroffer den HEERE zult doen, een brandoffer, of slachtoffer, om af te zonderen een gelofte, of in een vrijwillig offer, of in uw gezette hoogtijden, om den HEERE een liefelijken reuk te maken, van runderen of van klein vee;",
                     "notes": [
                         {
@@ -9679,14 +9679,14 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Wanneer ook een vreemdeling bij u als vreemdeling verkeert, of die in het midden van u is, in uw generaties, en hij een vuuroffer zal bereiden tot een liefelijke reuk voor JAHWEH; zoals u zult doen, zo zal hij doen.",
-                    "html": "<span class=\"god-speaks\"><i>Wanneer ook een <sup class=\"note-marker\" data-note=\"8\">8</sup>vreemdeling bij u als vreemdeling verkeert, of die in het <sup class=\"note-marker\" data-note=\"9\">9</sup>midden van u is, in uw generaties, en hij een vuuroffer zal bereiden tot een liefelijke reuk voor JAHWEH; zoals u zult doen, zo zal hij doen.</i></span>",
+                    "text": "Wanneer ook een vreemdeling bij u als vreemdeling verblijft, of die in het midden van u is, in uw generaties, en hij een vuuroffer zal bereiden tot een liefelijke reuk voor JAHWEH; zoals u zult doen, zo zal hij doen.",
+                    "html": "<span class=\"god-speaks\"><i>Wanneer ook een <sup class=\"note-marker\" data-note=\"8\">8</sup>vreemdeling bij u als vreemdeling verblijft, of die in het <sup class=\"note-marker\" data-note=\"9\">9</sup>midden van u is, in uw generaties, en hij een vuuroffer zal bereiden tot een liefelijke reuk voor JAHWEH; zoals u zult doen, zo zal hij doen.</i></span>",
                     "sv1888": "Wanneer ook een vreemdeling bij u als vreemdeling verkeert, of die in het midden van u is, in uw geslachten, en hij een vuuroffer zal bereiden tot een liefelijken reuk den HEERE; gelijk als gij zult doen, alzo zal hij doen.",
                     "notes": [
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "vreemdeling bij u als vreemdeling verkeert: Die zijn vaste woonplaats buiten uw land heeft, slechts voor zekere tijd onder u verkeert, en tot de ware religie bekeerd is, zoals de zaak zelf uitwijst.",
+                            "text": "vreemdeling bij u als vreemdeling verblijft: Die zijn vaste woonplaats buiten uw land heeft, slechts voor zekere tijd onder u verkeert, en tot de ware religie bekeerd is, zoals de zaak zelf uitwijst.",
                             "sv1888": "vreemdeling bij u als vreemdeling verkeert: Hebbende zijn vaste woonplaats buiten uw land, slechts voor zekeren tijd onder u verkerende, en tot de ware religie bekeerd zijnde, gelijk de zaak zelve uitwijst."
                         },
                         {
@@ -9700,8 +9700,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "U, gemeente, het zij u en de vreemdeling, die als vreemdeling bij u verkeert, één inzetting: ter eeuwige inzetting bij uw generaties, zoals u, zo zal de vreemdeling voor het aangezicht van JAHWEH zijn.",
-                    "html": "<span class=\"god-speaks\"><i>U, gemeente, het zij u en <sup class=\"note-marker\" data-note=\"d\">d</sup>de vreemdeling, die als vreemdeling bij u verkeert, één inzetting: <sup class=\"note-marker\" data-note=\"10\">10</sup>ter eeuwige inzetting bij uw generaties, <sup class=\"note-marker\" data-note=\"11\">11</sup>zoals u, zo zal de vreemdeling voor het aangezicht van JAHWEH zijn.</i></span>",
+                    "text": "U, gemeente, het zij u en de vreemdeling, die als vreemdeling bij u verblijft, één inzetting: ter eeuwige inzetting bij uw generaties, zoals u, zo zal de vreemdeling voor het aangezicht van JAHWEH zijn.",
+                    "html": "<span class=\"god-speaks\"><i>U, gemeente, het zij u en <sup class=\"note-marker\" data-note=\"d\">d</sup>de vreemdeling, die als vreemdeling bij u verblijft, één inzetting: <sup class=\"note-marker\" data-note=\"10\">10</sup>ter eeuwige inzetting bij uw generaties, <sup class=\"note-marker\" data-note=\"11\">11</sup>zoals u, zo zal de vreemdeling voor het aangezicht van JAHWEH zijn.</i></span>",
                     "sv1888": "Gij, gemeente, het zij ulieden en den vreemdeling, die als vreemdeling bij u verkeert, enerlei inzetting: ter eeuwige inzetting bij uw geslachten, gelijk gijlieden, alzo zal de vreemdeling voor des HEEREN aangezicht zijn.",
                     "notes": [
                         {
@@ -9742,8 +9742,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Eén wet en één recht zal u zijn, en de vreemdeling, die bij u als vreemdeling verkeert.",
-                    "html": "<span class=\"god-speaks\"><i>Eén wet en één recht zal u zijn, en de vreemdeling, die bij u als vreemdeling verkeert.</i></span>",
+                    "text": "Eén wet en één recht zal u zijn, en de vreemdeling, die bij u als vreemdeling verblijft.",
+                    "html": "<span class=\"god-speaks\"><i>Eén wet en één recht zal u zijn, en de vreemdeling, die bij u als vreemdeling verblijft.</i></span>",
                     "sv1888": "Enerlei wet en enerlei recht zal ulieden zijn, en den vreemdeling, die bij ulieden als vreemdeling verkeert.",
                     "notes": [],
                     "references": []
@@ -9820,20 +9820,20 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Zo zal het gebeuren, als iets bij dwaling gedaan, en voor de ogen van de vergadering verborgen is, dat de hele gemeenschap één stier, een jong rund, zal bereiden als brandoffer, tot een liefelijke reuk voor JAHWEH, met zijn voedseloffer en zijn drankoffer, naar de wijze; en één geitenbok als zondoffer.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zal het gebeuren, als iets bij dwaling <sup class=\"note-marker\" data-note=\"14\">14</sup>gedaan, en voor de ogen van <sup class=\"note-marker\" data-note=\"15\">15</sup>de vergadering <sup class=\"note-marker\" data-note=\"16\">16</sup>verborgen is, dat de hele gemeenschap één stier, een jong rund, zal bereiden als brandoffer, tot een liefelijke reuk voor JAHWEH, met zijn voedseloffer en zijn drankoffer, naar de wijze; en één geitenbok als zondoffer.</i></span>",
+                    "text": "Zo zal het gebeuren, als iets bij dwaling gedaan, en voor de ogen van de gemeenschap verborgen is, dat de hele gemeenschap één stier, een jong rund, zal bereiden als brandoffer, tot een liefelijke reuk voor JAHWEH, met zijn voedseloffer en zijn drankoffer, naar de wijze; en één geitenbok als zondoffer.",
+                    "html": "<span class=\"god-speaks\"><i>Zo zal het gebeuren, als iets bij dwaling <sup class=\"note-marker\" data-note=\"14\">14</sup>gedaan, en voor de ogen van <sup class=\"note-marker\" data-note=\"15\">15</sup>de gemeenschap <sup class=\"note-marker\" data-note=\"16\">16</sup>verborgen is, dat de hele gemeenschap één stier, een jong rund, zal bereiden als brandoffer, tot een liefelijke reuk voor JAHWEH, met zijn voedseloffer en zijn drankoffer, naar de wijze; en één geitenbok als zondoffer.</i></span>",
                     "sv1888": "Zo zal het geschieden, indien iets bij dwaling gedaan, en voor de ogen der vergadering verborgen is, dat de ganse vergadering een var, een jong rund, zal bereiden ten brandoffer, tot een liefelijken reuk den HEERE, met zijn spijsoffer en zijn drankoffer, naar de wijze; en een geitenbok ten zondoffer.",
                     "notes": [
                         {
                             "marker": "14",
                             "kind": "explanatory",
-                            "text": "Te weten, van de hele vergadering.",
+                            "text": "Te weten, van de hele gemeenschap.",
                             "sv1888": "Te weten, van de ganse vergadering."
                         },
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "Dit verstaan sommigen van bijzondere vergaderingen of gemeenten, die in het land Kanaän in steden en dorpen dan zouden zijn, en dat, Lev. 4:13 , enz. van de hele vergadering, daar zij buiten Kanaän in het leger bijeen was, gesproken is, met bevel van alleen een jong rund als zondoffer te offeren, buiten het leger te voeren en te verbranden, Lev. 4:21 ; maar hier wordt een jong rund als brandoffer en een geitenbok als zondoffer bevolen.",
+                            "text": "Dit verstaan sommigen van bijzondere vergaderingen of gemeenten, die in het land Kanaän in steden en dorpen dan zouden zijn, en dat, Lev. 4:13 , enz. van de hele gemeenschap, daar zij buiten Kanaän in het leger bijeen was, gesproken is, met bevel van alleen een jong rund als zondoffer te offeren, buiten het leger te voeren en te verbranden, Lev. 4:21 ; maar hier wordt een jong rund als brandoffer en een geitenbok als zondoffer bevolen.",
                             "sv1888": "Dit verstaan sommigen van bijzondere vergaderingen of gemeenten, die in het land Kanaän in steden en dorpen alsdan zouden zijn, en dat, Lev. 4:13 , enz. van de ganse vergadering, daar zij buiten Kanaän in het leger bijeen was, gesproken is, met bevel van alleenlijk een jong rund ten zondoffer te offeren, buiten het leger te voeren en te verbranden, Lev. 4:21 ; maar hier wordt een jong rund ten brandoffer en een geitenbok ten zondoffer bevolen. Leviticus 4:13 : Indien nu de gehele vergadering van Israël afgedwaald zal zijn, en de zaak voor de ogen der gemeente verborgen is, en zij iets gedaan zullen hebben tegen enige van alle geboden des HEEREN, dat niet zoude gedaan worden, en zijn schuldig geworden; Leviticus 4:21 : Daarna zal hij dien var tot buiten het leger uitvoeren, en zal hem verbranden, gelijk als hij den eersten var verbrand heeft; het is een zondoffer der gemeente."
                         },
                         {
@@ -9862,8 +9862,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Het zal dan aan de hele gemeenschap van de Israëlieten vergeven worden, ook de vreemdeling, die in het midden van hen als vreemdeling verkeert; want het is het hele volk door dwaling overkomen.",
-                    "html": "<span class=\"god-speaks\"><i>Het zal dan aan de hele gemeenschap van de Israëlieten vergeven worden, ook de vreemdeling, die in het midden van hen als vreemdeling verkeert; want het is het hele volk door dwaling overkomen.</i></span>",
+                    "text": "Het zal dan aan de hele gemeenschap van de Israëlieten vergeven worden, ook de vreemdeling, die in het midden van hen als vreemdeling verblijft; want het is het hele volk door dwaling overkomen.",
+                    "html": "<span class=\"god-speaks\"><i>Het zal dan aan de hele gemeenschap van de Israëlieten vergeven worden, ook de vreemdeling, die in het midden van hen als vreemdeling verblijft; want het is het hele volk door dwaling overkomen.</i></span>",
                     "sv1888": "Het zal dan aan de ganse vergadering der kinderen Israëls vergeven worden, ook den vreemdeling, die in het midden van henlieden als vreemdeling verkeert; want het is het ganse volk door dwaling overkomen.",
                     "notes": [],
                     "references": []
@@ -9913,8 +9913,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "De ingezetene van de Israëlieten, en de vreemdeling, die in hun midden als vreemdeling verkeert, één wet zal u zijn, voor degene, die het door afdwaling doet.",
-                    "html": "<span class=\"god-speaks\"><i>De ingezetene van de Israëlieten, en de vreemdeling, die in hun midden als vreemdeling verkeert, één wet zal u zijn, voor degene, die het door afdwaling doet.</i></span>",
+                    "text": "De ingezetene van de Israëlieten, en de vreemdeling, die in hun midden als vreemdeling verblijft, één wet zal u zijn, voor degene, die het door afdwaling doet.",
+                    "html": "<span class=\"god-speaks\"><i>De ingezetene van de Israëlieten, en de vreemdeling, die in hun midden als vreemdeling verblijft, één wet zal u zijn, voor degene, die het door afdwaling doet.</i></span>",
                     "sv1888": "Den inboorling der kinderen Israëls, en den vreemdeling, die in hunlieder midden als vreemdeling verkeert, enerlei wet zal ulieden zijn, dengene, die het door afdwaling doet.",
                     "notes": [],
                     "references": []
@@ -9942,8 +9942,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Want zij heeft het woord van JAHWEH veracht en Zijn gebod vernietigd; die ziel zal geheel uitgeroeid worden; haar ongerechtigheid is op haar.",
-                    "html": "<span class=\"god-speaks\"><i>Want zij heeft het woord van JAHWEH veracht en Zijn gebod vernietigd; die ziel zal geheel uitgeroeid worden; haar ongerechtigheid <sup class=\"note-marker\" data-note=\"22\">22</sup>is op haar.</i></span>",
+                    "text": "Want zij heeft het woord van JAHWEH veracht en Zijn gebod verbroken; die ziel zal geheel uitgeroeid worden; haar ongerechtigheid is op haar.",
+                    "html": "<span class=\"god-speaks\"><i>Want zij heeft het woord van JAHWEH veracht en Zijn gebod verbroken; die ziel zal geheel uitgeroeid worden; haar ongerechtigheid <sup class=\"note-marker\" data-note=\"22\">22</sup>is op haar.</i></span>",
                     "sv1888": "Want zij heeft het woord des HEEREN veracht en Zijn gebod vernietigd; diezelve ziel zal ganselijk uitgeroeid worden; haar ongerechtigheid is op haar.",
                     "notes": [
                         {
@@ -10198,8 +10198,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En zij stonden op voor het aangezicht van Mozes, en ook tweehonderdvijftig mannen uit de Israëlieten, oversten van de vergadering, de geroepenen van de samenkomst, mannen van naam.",
-                    "html": "En zij <sup class=\"note-marker\" data-note=\"4\">4</sup>stonden op voor het aangezicht van Mozes, en ook tweehonderdvijftig mannen uit de Israëlieten, <sup class=\"note-marker\" data-note=\"5\">5</sup>oversten van de vergadering, <sup class=\"note-marker\" data-note=\"6\">6</sup>de geroepenen van de samenkomst, <sup class=\"note-marker\" data-note=\"7\">7</sup>mannen van naam.",
+                    "text": "En zij stonden op voor het aangezicht van Mozes, en ook tweehonderdvijftig mannen uit de Israëlieten, oversten van de gemeenschap, de geroepenen van de samenkomst, mannen van naam.",
+                    "html": "En zij <sup class=\"note-marker\" data-note=\"4\">4</sup>stonden op voor het aangezicht van Mozes, en ook tweehonderdvijftig mannen uit de Israëlieten, <sup class=\"note-marker\" data-note=\"5\">5</sup>oversten van de gemeenschap, <sup class=\"note-marker\" data-note=\"6\">6</sup>de geroepenen van de samenkomst, <sup class=\"note-marker\" data-note=\"7\">7</sup>mannen van naam.",
                     "sv1888": "En zij stonden op voor het aangezicht van Mozes, mitsgaders tweehonderd en vijftig mannen uit de kinderen Israëls, oversten der vergadering, de geroepenen der samenkomst, mannen van naam.",
                     "notes": [
                         {
@@ -10211,7 +10211,7 @@
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "oversten van de vergadering: Zulke mensen hadden zij aan zich getrokken, om hun voornemen bij de gemeente aanzienlijk te maken.",
+                            "text": "oversten van de gemeenschap: Zulke mensen hadden zij aan zich getrokken, om hun voornemen bij de gemeente aanzienlijk te maken.",
                             "sv1888": "oversten der vergadering: Zodanigen hadden zij aan zich getrokken, om hun voornemen bij de gemeente aanzienlijk te maken."
                         },
                         {
@@ -10231,8 +10231,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "En zij verzamelden zich tegen Mozes, en tegen Aäron, en zeiden tot hen: Het is te veel voor u, want deze hele vergadering, zij allen, zijn heilig, en JAHWEH is in het midden van hen; waarom dan verheft u zich over de gemeente van JAHWEH?",
-                    "html": "En zij verzamelden zich tegen Mozes, en tegen Aäron, en zeiden tot hen: <sup class=\"note-marker\" data-note=\"8\">8</sup><span class=\"direct-speech\"><i>Het is te veel voor u, want deze hele vergadering, zij allen, zijn heilig, en JAHWEH is in het midden van hen; waarom dan verheft <sup class=\"note-marker\" data-note=\"9\">9</sup>u zich over de gemeente van JAHWEH?</i></span>",
+                    "text": "En zij verzamelden zich tegen Mozes, en tegen Aäron, en zeiden tot hen: Het is te veel voor u, want deze hele gemeenschap, zij allen, zijn heilig, en JAHWEH is in het midden van hen; waarom dan verheft u zich over de gemeente van JAHWEH?",
+                    "html": "En zij verzamelden zich tegen Mozes, en tegen Aäron, en zeiden tot hen: <sup class=\"note-marker\" data-note=\"8\">8</sup><span class=\"direct-speech\"><i>Het is te veel voor u, want deze hele gemeenschap, zij allen, zijn heilig, en JAHWEH is in het midden van hen; waarom dan verheft <sup class=\"note-marker\" data-note=\"9\">9</sup>u zich over de gemeente van JAHWEH?</i></span>",
                     "sv1888": "En zij vergaderden zich tegen Mozes, en tegen Aäron, en zeiden tot hen: Het is te veel voor u, want deze ganse vergadering, zij allen, zijn heilig, en de HEERE is in het midden van hen; waarom dan verheft gijlieden u over de gemeente des HEEREN?",
                     "notes": [
                         {
@@ -10267,8 +10267,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En hij sprak tot Korach, en tot zijn hele vergadering, en zei: Morgen vroeg dan zal JAHWEH bekend maken, wie de Zijne, en de heilige is, die Hij tot Zich zal doen naderen; en wie Hij gekozen zal hebben, die zal Hij tot Zich doen naderen.",
-                    "html": "En hij <sup class=\"note-marker\" data-note=\"11\">11</sup>sprak tot Korach, en tot zijn hele <sup class=\"note-marker\" data-note=\"12\">12</sup>vergadering, en zei: <span class=\"direct-speech\"><i>Morgen vroeg dan zal JAHWEH bekend maken, <sup class=\"note-marker\" data-note=\"13\">13</sup>wie de Zijne, en de heilige is, die Hij tot Zich zal doen naderen; en wie Hij <sup class=\"note-marker\" data-note=\"14\">14</sup>gekozen zal hebben, die zal Hij tot Zich doen naderen.</i></span>",
+                    "text": "En hij sprak tot Korach, en tot zijn hele aanhang, en zei: Morgen vroeg dan zal JAHWEH bekend maken, wie de Zijne, en de heilige is, die Hij tot Zich zal doen naderen; en wie Hij gekozen zal hebben, die zal Hij tot Zich doen naderen.",
+                    "html": "En hij <sup class=\"note-marker\" data-note=\"11\">11</sup>sprak tot Korach, en tot zijn hele <sup class=\"note-marker\" data-note=\"12\">12</sup>aanhang, en zei: <span class=\"direct-speech\"><i>Morgen vroeg dan zal JAHWEH bekend maken, <sup class=\"note-marker\" data-note=\"13\">13</sup>wie de Zijne, en de heilige is, die Hij tot Zich zal doen naderen; en wie Hij <sup class=\"note-marker\" data-note=\"14\">14</sup>gekozen zal hebben, die zal Hij tot Zich doen naderen.</i></span>",
                     "sv1888": "En hij sprak tot Korach, en tot zijn ganse vergadering, zeggende: Morgen vroeg dan zal de HEERE bekend maken, wie de Zijne, en de heilige is, dien Hij tot Zich zal doen naderen; en wien Hij verkoren zal hebben, dien zal Hij tot Zich doen naderen.",
                     "notes": [
                         {
@@ -10300,8 +10300,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Doe dit: neem u wierookvaten, Korach en zijn hele vergadering;",
-                    "html": "<span class=\"direct-speech\"><i>Doe dit: neem u wierookvaten, Korach en zijn hele vergadering;</i></span>",
+                    "text": "Doe dit: neem u wierookvaten, Korach en zijn hele aanhang;",
+                    "html": "<span class=\"direct-speech\"><i>Doe dit: neem u wierookvaten, Korach en zijn hele aanhang;</i></span>",
                     "sv1888": "Doet dit: neemt u wierookvaten, Korach en zijn ganse vergadering;",
                     "notes": [],
                     "references": []
@@ -10337,8 +10337,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Is het u te weinig, dat de God van Israël u van de gemeenschap van Israël heeft afgescheiden, om u tot Zich te doen naderen; om de dienst van de tabernakel van JAHWEH te bedienen, en te staan voor het aangezicht van de vergadering, om hen te dienen?",
-                    "html": "<span class=\"direct-speech\"><i>Is het u te weinig, dat de God van Israël u van de gemeenschap van Israël heeft afgescheiden, om u tot Zich te <sup class=\"note-marker\" data-note=\"17\">17</sup>doen naderen; om de dienst van de tabernakel van JAHWEH te bedienen, en te staan voor het aangezicht van de vergadering, om hen te dienen?</i></span>",
+                    "text": "Is het u te weinig, dat de God van Israël u van de gemeenschap van Israël heeft afgescheiden, om u tot Zich te doen naderen; om de dienst van de tabernakel van JAHWEH te bedienen, en te staan voor het aangezicht van de gemeenschap, om hen te dienen?",
+                    "html": "<span class=\"direct-speech\"><i>Is het u te weinig, dat de God van Israël u van de gemeenschap van Israël heeft afgescheiden, om u tot Zich te <sup class=\"note-marker\" data-note=\"17\">17</sup>doen naderen; om de dienst van de tabernakel van JAHWEH te bedienen, en te staan voor het aangezicht van de gemeenschap, om hen te dienen?</i></span>",
                     "sv1888": "Is het u te weinig, dat de God van Israël u van de vergadering van Israël heeft afgescheiden, om ulieden tot Zich te doen naderen; om den dienst van des HEEREN tabernakel te bedienen, en te staan voor het aangezicht der vergadering, om hen te dienen?",
                     "notes": [
                         {
@@ -10360,8 +10360,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Daarom u, en uw hele vergadering, u bent verzameld tegen JAHWEH, want Aäron, wat is hij, dat u tegen hem mort?",
-                    "html": "<span class=\"direct-speech\"><i>Daarom u, en uw hele vergadering, u bent verzameld tegen JAHWEH, want Aäron, wat is hij, dat u tegen hem mort?</i></span>",
+                    "text": "Daarom u, en uw hele aanhang, u bent verzameld tegen JAHWEH, want Aäron, wat is hij, dat u tegen hem mort?",
+                    "html": "<span class=\"direct-speech\"><i>Daarom u, en uw hele aanhang, u bent verzameld tegen JAHWEH, want Aäron, wat is hij, dat u tegen hem mort?</i></span>",
                     "sv1888": "Daarom gij, en uw ganse vergadering, gij zijt vergaderd tegen den HEERE, want Aäron, wat is hij, dat gij tegen hem murmureert?",
                     "notes": [],
                     "references": []
@@ -10472,8 +10472,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Verder zei Mozes tot Korach: U, en uw hele vergadering, wees voor het aangezicht van JAHWEH; u, en zij, ook Aäron, op morgen.",
-                    "html": "Verder zei Mozes tot Korach: <span class=\"direct-speech\"><i>U, en uw hele vergadering, wees voor het aangezicht van JAHWEH; u, en zij, ook Aäron, op morgen.</i></span>",
+                    "text": "Verder zei Mozes tot Korach: U, en uw hele aanhang, wees voor het aangezicht van JAHWEH; u, en zij, ook Aäron, op morgen.",
+                    "html": "Verder zei Mozes tot Korach: <span class=\"direct-speech\"><i>U, en uw hele aanhang, wees voor het aangezicht van JAHWEH; u, en zij, ook Aäron, op morgen.</i></span>",
                     "sv1888": "Voorts zeide Mozes tot Korach: Gij, en uw ganse vergadering, weest voor het aangezicht des HEEREN; gij, en zij, ook Aäron, op morgen.",
                     "notes": [],
                     "references": []
@@ -10496,8 +10496,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En Korach deed de hele gemeenschap tegen hen verzamelen, aan de deur van de tent van de samenkomst. Toen verscheen de heerlijkheid van JAHWEH aan deze hele vergadering.",
-                    "html": "En Korach deed de hele gemeenschap tegen <sup class=\"note-marker\" data-note=\"27\">27</sup>hen verzamelen, aan de deur van de tent van de samenkomst. Toen verscheen de <sup class=\"note-marker\" data-note=\"28\">28</sup>heerlijkheid van JAHWEH aan deze hele vergadering.",
+                    "text": "En Korach deed de hele gemeenschap tegen hen verzamelen, aan de deur van de tent van de samenkomst. Toen verscheen de heerlijkheid van JAHWEH aan deze hele gemeenschap.",
+                    "html": "En Korach deed de hele gemeenschap tegen <sup class=\"note-marker\" data-note=\"27\">27</sup>hen verzamelen, aan de deur van de tent van de samenkomst. Toen verscheen de <sup class=\"note-marker\" data-note=\"28\">28</sup>heerlijkheid van JAHWEH aan deze hele gemeenschap.",
                     "sv1888": "En Korach deed de ganse vergadering tegen hen verzamelen, aan de deur van de tent der samenkomst. Toen verscheen de heerlijkheid des HEEREN aan deze ganse vergadering.",
                     "notes": [
                         {
@@ -10525,8 +10525,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Scheid u af uit het midden van deze vergadering, en Ik zal hen als in een ogenblik verteren!",
-                    "html": "<span class=\"god-speaks\"><i>Scheid u af uit het midden van deze vergadering, en Ik zal hen als in een <sup class=\"note-marker\" data-note=\"29\">29</sup>ogenblik verteren!</i></span>",
+                    "text": "Scheid u af uit het midden van deze gemeenschap, en Ik zal hen als in een ogenblik verteren!",
+                    "html": "<span class=\"god-speaks\"><i>Scheid u af uit het midden van deze gemeenschap, en Ik zal hen als in een <sup class=\"note-marker\" data-note=\"29\">29</sup>ogenblik verteren!</i></span>",
                     "sv1888": "Scheidt u af uit het midden van deze vergadering, en Ik zal hen als in een ogenblik verteren!",
                     "notes": [
                         {
@@ -10540,8 +10540,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Maar zij vielen op hun aangezichten, en zeiden: O God! God van de geesten van alle vlees! één man zal gezondigd hebben, en zult U Zich over deze hele vergadering enorm vertoornen?",
-                    "html": "Maar zij vielen op hun aangezichten, en zeiden: <span class=\"direct-speech\"><i>O God! God <sup class=\"note-marker\" data-note=\"c\">c</sup>van de <sup class=\"note-marker\" data-note=\"30\">30</sup>geesten van alle <sup class=\"note-marker\" data-note=\"31\">31</sup>vlees! <sup class=\"note-marker\" data-note=\"32\">32</sup>één man zal gezondigd hebben, en zult U Zich over deze hele vergadering enorm vertoornen?</i></span>",
+                    "text": "Maar zij vielen op hun aangezichten, en zeiden: O God! God van de geesten van alle vlees! één man zal gezondigd hebben, en zult U Zich over deze hele gemeenschap enorm vertoornen?",
+                    "html": "Maar zij vielen op hun aangezichten, en zeiden: <span class=\"direct-speech\"><i>O God! God <sup class=\"note-marker\" data-note=\"c\">c</sup>van de <sup class=\"note-marker\" data-note=\"30\">30</sup>geesten van alle <sup class=\"note-marker\" data-note=\"31\">31</sup>vlees! <sup class=\"note-marker\" data-note=\"32\">32</sup>één man zal gezondigd hebben, en zult U Zich over deze hele gemeenschap enorm vertoornen?</i></span>",
                     "sv1888": "Maar zij vielen op hun aangezichten, en zeiden: O God! God der geesten van alle vlees! een enig man zal gezondigd hebben, en zult Gij U over deze ganse vergadering grotelijks vertoornen?",
                     "notes": [
                         {
@@ -10596,8 +10596,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Spreek tot deze vergadering, en zeg: Ga op van rondom de woning van Korach, Dathan en Abiram.",
-                    "html": "<span class=\"god-speaks\"><i>Spreek tot deze vergadering, en zeg: <span class=\"direct-speech\"><i>Ga op van rondom de woning van Korach, Dathan en Abiram.</i></span></i></span>",
+                    "text": "Spreek tot deze gemeenschap, en zeg: Ga op van rondom de woning van Korach, Dathan en Abiram.",
+                    "html": "<span class=\"god-speaks\"><i>Spreek tot deze gemeenschap, en zeg: <span class=\"direct-speech\"><i>Ga op van rondom de woning van Korach, Dathan en Abiram.</i></span></i></span>",
                     "sv1888": "Spreek tot deze vergadering, zeggende: Gaat op van rondom de woning van Korach, Dathan en Abiram.",
                     "notes": [],
                     "references": []
@@ -10612,8 +10612,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "En hij sprak tot de vergadering, en zei: Wijk toch af van de tenten van deze goddeloze mannen, en raak niets aan van wat hun is, opdat u niet misschien te gronde gaat in al hun zonden.",
-                    "html": "En hij sprak tot de vergadering, en zei: <span class=\"direct-speech\"><i>Wijk toch af van de tenten van deze goddeloze mannen, en raak niets aan van wat hun is, opdat u niet misschien te gronde gaat <sup class=\"note-marker\" data-note=\"33\">33</sup>in al hun zonden.</i></span>",
+                    "text": "En hij sprak tot de gemeenschap, en zei: Wijk toch af van de tenten van deze goddeloze mannen, en raak niets aan van wat hun is, opdat u niet misschien te gronde gaat in al hun zonden.",
+                    "html": "En hij sprak tot de gemeenschap, en zei: <span class=\"direct-speech\"><i>Wijk toch af van de tenten van deze goddeloze mannen, en raak niets aan van wat hun is, opdat u niet misschien te gronde gaat <sup class=\"note-marker\" data-note=\"33\">33</sup>in al hun zonden.</i></span>",
                     "sv1888": "En hij sprak tot de vergadering, zeggende: Wijkt toch af van de tenten dezer goddeloze mannen, en roert niets aan van hetgeen hunner is, opdat gij niet misschien verdaan wordt in al hun zonden.",
                     "notes": [
                         {
@@ -10764,7 +10764,7 @@
                 {
                     "verse": 33,
                     "text": "En zij voeren neer, zij en alles wat van hen was, levend naar het dodenrijk; en de aarde overdekte hen, en zij kwamen om uit het midden van de gemeente.",
-                    "html": "En zij voeren neer, zij en <sup class=\"note-marker\" data-note=\"42\">42</sup>alles wat van hen was, levend naar het <sup class=\"note-marker\" data-note=\"43\">43</sup>dodenrijk; en de aarde overdekte hen, en zij kwamen om uit het midden van de gemeente.",
+                    "html": "En zij voeren neer, zij en <sup class=\"note-marker\" data-note=\"42\">42</sup>alles wat van hen was, levend <sup class=\"note-marker\" data-note=\"43\">43</sup>naar het dodenrijk; en de aarde overdekte hen, en zij kwamen om uit het midden van de gemeente.",
                     "sv1888": "En zij voeren neder, zij en alles wat hunner was, levend ter helle; en de aarde overdekte hen, en zij kwamen om uit het midden der gemeente.",
                     "notes": [
                         {
@@ -10871,8 +10871,8 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Ter nagedachtenis voor de Israëlieten, opdat niemand vreemds, die niet uit het zaad van Aäron is, nadert om reukwerk aan te steken voor het aangezicht van JAHWEH; opdat hij niet wordt als Korach, en zijn vergadering, zoals hem JAHWEH door de dienst van Mozes gesproken had.",
-                    "html": "<span class=\"god-speaks\"><i>Ter nagedachtenis voor de Israëlieten, opdat niemand vreemds, die niet uit het zaad van Aäron is, nadert om reukwerk aan te steken voor het aangezicht van JAHWEH; opdat hij niet <sup class=\"note-marker\" data-note=\"50\">50</sup>wordt als Korach, en zijn vergadering, zoals hem JAHWEH door de <sup class=\"note-marker\" data-note=\"51\">51</sup>dienst van Mozes <sup class=\"note-marker\" data-note=\"52\">52</sup>gesproken had.</i></span>",
+                    "text": "Ter nagedachtenis voor de Israëlieten, opdat niemand vreemds, die niet uit het zaad van Aäron is, nadert om reukwerk aan te steken voor het aangezicht van JAHWEH; opdat hij niet wordt als Korach, en zijn aanhang, zoals hem JAHWEH door de dienst van Mozes gesproken had.",
+                    "html": "<span class=\"god-speaks\"><i>Ter nagedachtenis voor de Israëlieten, opdat niemand vreemds, die niet uit het zaad van Aäron is, nadert om reukwerk aan te steken voor het aangezicht van JAHWEH; opdat hij niet <sup class=\"note-marker\" data-note=\"50\">50</sup>wordt als Korach, en zijn aanhang, zoals hem JAHWEH door de <sup class=\"note-marker\" data-note=\"51\">51</sup>dienst van Mozes <sup class=\"note-marker\" data-note=\"52\">52</sup>gesproken had.</i></span>",
                     "sv1888": "Ter nagedachtenis voor de kinderen Israëls, opdat niemand vreemds, die niet uit het zaad van Aäron is, nadere om reukwerk aan te steken voor het aangezicht des HEEREN; opdat hij niet worde als Korach, en zijn vergadering, gelijk als hem de HEERE door den dienst van Mozes gesproken had.",
                     "notes": [
                         {
@@ -10906,8 +10906,8 @@
                 },
                 {
                     "verse": 42,
-                    "text": "En het gebeurde, toen de vergadering zich verzamelde tegen Mozes en Aäron, en zich wendde naar de tent van de samenkomst, zie, zo bedekte haar die wolk; en de heerlijkheid van JAHWEH verscheen.",
-                    "html": "En het gebeurde, toen de vergadering zich verzamelde tegen Mozes en Aäron, en zich wendde naar de tent van de samenkomst, zie, zo bedekte haar die <sup class=\"note-marker\" data-note=\"53\">53</sup>wolk; en de heerlijkheid van JAHWEH verscheen.",
+                    "text": "En het gebeurde, toen de gemeenschap zich verzamelde tegen Mozes en Aäron, en zich wendde naar de tent van de samenkomst, zie, zo bedekte haar die wolk; en de heerlijkheid van JAHWEH verscheen.",
+                    "html": "En het gebeurde, toen de gemeenschap zich verzamelde tegen Mozes en Aäron, en zich wendde naar de tent van de samenkomst, zie, zo bedekte haar die <sup class=\"note-marker\" data-note=\"53\">53</sup>wolk; en de heerlijkheid van JAHWEH verscheen.",
                     "sv1888": "En het geschiedde, als de vergadering zich verzamelde tegen Mozes en Aäron, en zich wendde naar de tent der samenkomst, ziet, zo bedekte haar die wolk; en de heerlijkheid des HEEREN verscheen.",
                     "notes": [
                         {
@@ -10937,8 +10937,8 @@
                 },
                 {
                     "verse": 45,
-                    "text": "Maak u op uit het midden van deze vergadering, en Ik zal hen verteren, als in een ogenblik! Toen vielen zij op hun aangezichten.",
-                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><span class=\"god-speaks\"><i>Maak u op uit het midden van deze vergadering, en Ik zal hen verteren, als in een ogenblik! Toen vielen <sup class=\"note-marker\" data-note=\"55\">55</sup>zij op hun aangezichten.</i></span>",
+                    "text": "Maak u op uit het midden van deze gemeenschap, en Ik zal hen verteren, als in een ogenblik! Toen vielen zij op hun aangezichten.",
+                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><span class=\"god-speaks\"><i>Maak u op uit het midden van deze gemeenschap, en Ik zal hen verteren, als in een ogenblik! Toen vielen <sup class=\"note-marker\" data-note=\"55\">55</sup>zij op hun aangezichten.</i></span>",
                     "sv1888": "Maak u op uit het midden van deze vergadering, en Ik zal hen verteren, als in een ogenblik! Toen vielen zij op hun aangezichten.",
                     "notes": [
                         {
@@ -10958,8 +10958,8 @@
                 },
                 {
                     "verse": 46,
-                    "text": "En Mozes zei tot Aäron: Neem het wierookvat, en doe vuur daarin van het altaar, en leg reukwerk daarop, ga haastig tot de vergadering, en doe over hen verzoening; want een grote toorn is van voor het aangezicht van JAHWEH uitgegaan, de plaag heeft aangevangen.",
-                    "html": "En Mozes zei tot Aäron: <span class=\"direct-speech\"><i>Neem het wierookvat, en doe vuur daarin van het altaar, en leg reukwerk daarop, ga haastig tot de vergadering, en <sup class=\"note-marker\" data-note=\"56\">56</sup>doe over hen verzoening; want een grote <sup class=\"note-marker\" data-note=\"57\">57</sup>toorn is van voor het aangezicht van JAHWEH uitgegaan, de plaag heeft aangevangen.</i></span>",
+                    "text": "En Mozes zei tot Aäron: Neem het wierookvat, en doe vuur daarin van het altaar, en leg reukwerk daarop, ga haastig tot de gemeenschap, en doe over hen verzoening; want een grote toorn is van voor het aangezicht van JAHWEH uitgegaan, de plaag heeft aangevangen.",
+                    "html": "En Mozes zei tot Aäron: <span class=\"direct-speech\"><i>Neem het wierookvat, en doe vuur daarin van het altaar, en leg reukwerk daarop, ga haastig tot de gemeenschap, en <sup class=\"note-marker\" data-note=\"56\">56</sup>doe over hen verzoening; want een grote <sup class=\"note-marker\" data-note=\"57\">57</sup>toorn is van voor het aangezicht van JAHWEH uitgegaan, de plaag heeft aangevangen.</i></span>",
                     "sv1888": "En Mozes zeide tot Aäron: Neem het wierookvat, en doe vuur daarin van het altaar, en leg reukwerk daarop, haastelijk gaande tot de vergadering, doe over hen verzoening; want een grote toorn is van voor het aangezicht des HEEREN uitgegaan, de plaag heeft aangevangen.",
                     "notes": [
                         {
@@ -12234,8 +12234,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En die de as van deze vaars verzameld heeft, zal zijn kleren wassen, en onrein zijn tot aan de avond. Dit zal de Israëlieten, en de vreemdeling, die in het midden van hen als vreemdeling verkeert, tot een eeuwige inzetting zijn.",
-                    "html": "<span class=\"god-speaks\"><i>En die de as van deze vaars verzameld heeft, zal zijn kleren wassen, en onrein zijn tot aan de avond. Dit zal de Israëlieten, en de vreemdeling, die in het midden van hen als vreemdeling verkeert, tot een eeuwige inzetting zijn.</i></span>",
+                    "text": "En die de as van deze vaars verzameld heeft, zal zijn kleren wassen, en onrein zijn tot aan de avond. Dit zal de Israëlieten, en de vreemdeling, die in het midden van hen als vreemdeling verblijft, tot een eeuwige inzetting zijn.",
+                    "html": "<span class=\"god-speaks\"><i>En die de as van deze vaars verzameld heeft, zal zijn kleren wassen, en onrein zijn tot aan de avond. Dit zal de Israëlieten, en de vreemdeling, die in het midden van hen als vreemdeling verblijft, tot een eeuwige inzetting zijn.</i></span>",
                     "sv1888": "En die de as dezer vaars verzameld heeft, zal zijn klederen wassen, en onrein zijn tot aan den avond. Dit zal den kinderen Israëls, en den vreemdeling, die in het midden van henlieden als vreemdeling verkeert, tot een eeuwige inzetting zijn.",
                     "notes": [],
                     "references": []
@@ -12363,7 +12363,7 @@
                 {
                     "verse": 16,
                     "text": "En al wie in het open veld een, die met het zwaard verslagen is, of een dode, of het gebeente van een mens, of een graf zal aangeraakt hebben, zal zeven dagen onrein zijn.",
-                    "html": "<span class=\"god-speaks\"><i>En al wie in het open veld een, die met het zwaard verslagen is, of een dode, of het gebeente van een mens<sup class=\"note-marker\" data-note=\"17\">17</sup>, of een graf zal aangeraakt hebben, zal zeven dagen onrein zijn.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En al wie in het open veld een, die met het zwaard verslagen is, of een dode, of het gebeente van een <sup class=\"note-marker\" data-note=\"17\">17</sup>mens, of een graf zal aangeraakt hebben, zal zeven dagen onrein zijn.</i></span>",
                     "sv1888": "En al wie in het open veld een, die met het zwaard verslagen is, of een dode, of het gebeente eens mensen, of een graf zal aangeroerd hebben, zal zeven dagen onrein zijn.",
                     "notes": [
                         {
@@ -12402,7 +12402,7 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "levend water: Dat is, springend, lopend of vlietend, genomen uit een fontein of rivier. Zie Gen. 26:19 ; Lev. 14:5 .",
+                            "text": "levend water: Dat is, springend, lopend of vlietend, genomen uit een bron of rivier. Zie Gen. 26:19 ; Lev. 14:5 .",
                             "sv1888": "levend water: Dat is, springende, lopende of vlietende, genomen uit een fontein of rivier. Zie Gen. 26:19 ; Lev. 14:5 . Genesis 26:19 : De knechten van Izak dan groeven in dat dal, en zij vonden aldaar een put van levend water. Leviticus 14:5 : De priester zal ook gebieden, dat men den ene vogel slachte, in een aarden vat, over levend water."
                         }
                     ],
@@ -12532,8 +12532,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En er was geen water voor de vergadering; toen verzamelden zij zich tegen Mozes en tegen Aäron.",
-                    "html": "En er was geen water voor de vergadering; toen verzamelden zij zich tegen Mozes en tegen Aäron.",
+                    "text": "En er was geen water voor de gemeenschap; toen verzamelden zij zich tegen Mozes en tegen Aäron.",
+                    "html": "En er was geen water voor de gemeenschap; toen verzamelden zij zich tegen Mozes en tegen Aäron.",
                     "sv1888": "En er was geen water voor de vergadering; toen vergaderden zij zich tegen Mozes en tegen Aäron.",
                     "notes": [],
                     "references": []
@@ -12634,8 +12634,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Neem die staf, en verzamel de vergadering, u en Aäron, uw broer, en spreekt u tot de steenrots voor hun ogen, zo zal zij hun water geven; zo zult u hun water voortbrengen uit de steenrots, en u zult de vergadering en haar beesten drenken.",
-                    "html": "<span class=\"god-speaks\"><i>Neem <sup class=\"note-marker\" data-note=\"9\">9</sup>die staf, en verzamel de vergadering, u en Aäron, uw broer, en spreekt u tot de steenrots voor hun ogen, zo zal zij hun water geven; <sup class=\"note-marker\" data-note=\"b\">b</sup>zo zult u hun water voortbrengen uit de steenrots, en u zult de vergadering en haar beesten drenken.</i></span>",
+                    "text": "Neem die staf, en verzamel de gemeenschap, u en Aäron, uw broer, en spreekt u tot de steenrots voor hun ogen, zo zal zij hun water geven; zo zult u hun water voortbrengen uit de steenrots, en u zult de gemeenschap en haar beesten drenken.",
+                    "html": "<span class=\"god-speaks\"><i>Neem <sup class=\"note-marker\" data-note=\"9\">9</sup>die staf, en verzamel de gemeenschap, u en Aäron, uw broer, en spreekt u tot de steenrots voor hun ogen, zo zal zij hun water geven; <sup class=\"note-marker\" data-note=\"b\">b</sup>zo zult u hun water voortbrengen uit de steenrots, en u zult de gemeenschap en haar beesten drenken.</i></span>",
                     "sv1888": "Neem dien staf, en verzamel de vergadering, gij en Aäron, uw broeder, en spreekt gijlieden tot de steenrots voor hun ogen, zo zal zij hun water geven; alzo zult gij hun water voortbrengen uit de steenrots, en gij zult de vergadering en haar beesten drenken.",
                     "notes": [
                         {
@@ -12767,8 +12767,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Toen hief Mozes zijn hand op, en hij sloeg de steenrots tweemaal met zijn staf; en er kwam veel water uit, zodat de vergadering dronk, en haar beesten.",
-                    "html": "Toen hief Mozes zijn hand op, en hij sloeg de <sup class=\"note-marker\" data-note=\"14\">14</sup>steenrots <sup class=\"note-marker\" data-note=\"15\">15</sup>tweemaal met zijn staf; <sup class=\"note-marker\" data-note=\"e\">e</sup>en er kwam veel water uit, <sup class=\"note-marker\" data-note=\"f\">f</sup>zodat de vergadering dronk, en haar beesten.",
+                    "text": "Toen hief Mozes zijn hand op, en hij sloeg de steenrots tweemaal met zijn staf; en er kwam veel water uit, zodat de gemeenschap dronk, en haar beesten.",
+                    "html": "Toen hief Mozes zijn hand op, en hij sloeg de <sup class=\"note-marker\" data-note=\"14\">14</sup>steenrots <sup class=\"note-marker\" data-note=\"15\">15</sup>tweemaal met zijn staf; <sup class=\"note-marker\" data-note=\"e\">e</sup>en er kwam veel water uit, <sup class=\"note-marker\" data-note=\"f\">f</sup>zodat de gemeenschap dronk, en haar beesten.",
                     "sv1888": "Toen hief Mozes zijn hand op, en hij sloeg de steenrots tweemaal met zijn staf; en er kwam veel waters uit, zodat de vergadering dronk, en haar beesten.",
                     "notes": [
                         {
@@ -13503,7 +13503,7 @@
                 {
                     "verse": 8,
                     "text": "En JAHWEH zei tot Mozes: Maak u een vurige slang, en plaats ze op een stang; en het zal gebeuren, dat al wie gebeten is, als hij haar aanziet, zo zal hij leven.",
-                    "html": "En JAHWEH zei tot Mozes: <span class=\"god-speaks\"><i>Maak u <sup class=\"note-marker\" data-note=\"14\">14</sup>een vurige slang, en plaats ze op een <sup class=\"note-marker\" data-note=\"15\">15</sup>stang; en het zal gebeuren, <sup class=\"note-marker\" data-note=\"c\">c</sup>dat al wie gebeten is, als hij haar <sup class=\"note-marker\" data-note=\"16\">16</sup>aanziet, zo zal hij leven.</i></span>",
+                    "html": "En JAHWEH zei tot Mozes: <span class=\"god-speaks\"><i>Maak u <sup class=\"note-marker\" data-note=\"14\">14</sup>een vurige slang, en plaats ze op een <sup class=\"note-marker\" data-note=\"15\">15</sup>stang; en het zal gebeuren, <sup class=\"note-marker\" data-note=\"c\">c</sup>dat al wie gebeten is, als hij haar aanziet, <sup class=\"note-marker\" data-note=\"16\">16</sup>zo zal hij leven.</i></span>",
                     "sv1888": "En de HEERE zeide tot Mozes: Maak u een vurige slang, en stel ze op een stang; en het zal geschieden, dat al wie gebeten is, als hij haar aanziet, zo zal hij leven.",
                     "notes": [
                         {
@@ -13846,7 +13846,7 @@
                 {
                     "verse": 23,
                     "text": "Maar Sihon liet Israël niet toe, door zijn gebied door te trekken; maar Sihon verzamelde al zijn volk, en hij ging uit, Israël tegemoet, naar de woestijn, en hij kwam te Jahza, en streed tegen Israël;",
-                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>Maar Sihon liet Israël niet toe, door zijn gebied door te trekken; maar Sihon verzamelde al zijn volk, en hij ging uit, Israël tegemoet, naar de woestijn, en hij kwam te Jahza, en streed <sup class=\"note-marker\" data-note=\"33\">33</sup>tegen Israël;",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>Maar Sihon liet Israël niet toe, door zijn gebied door te trekken; maar Sihon verzamelde al zijn volk, en hij ging uit, Israël tegemoet, naar de woestijn, en hij kwam te <sup class=\"note-marker\" data-note=\"33\">33</sup>Jahza, en streed tegen Israël;",
                     "sv1888": "Doch Sihon liet Israël niet toe, door zijn landpale door te trekken; maar Sihon vergaderde al zijn volk, en hij ging uit, Israël tegemoet, naar de woestijn, en hij kwam te Jahza, en streed tegen Israël;",
                     "notes": [
                         {
@@ -15366,7 +15366,7 @@
                 {
                     "verse": 20,
                     "text": "Zie, ik heb ontvangen te zegenen; omdat Hij zegent, zo zal ik het niet keren.",
-                    "html": "<span class=\"direct-speech\"><i>Zie, ik heb <sup class=\"note-marker\" data-note=\"18\">18</sup>ontvangen te <sup class=\"note-marker\" data-note=\"19\">19</sup>zegenen; <sup class=\"note-marker\" data-note=\"20\">20</sup>omdat Hij zegent, zo zal ik het niet keren.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Zie, ik heb <sup class=\"note-marker\" data-note=\"18\">18</sup>ontvangen te <sup class=\"note-marker\" data-note=\"19\">19</sup>zegenen; omdat <sup class=\"note-marker\" data-note=\"20\">20</sup>Hij zegent, zo zal ik het niet keren.</i></span>",
                     "sv1888": "Zie, ik heb ontvangen te zegenen; dewijl Hij zegent, zo zal ik het niet keren.",
                     "notes": [
                         {
@@ -16177,7 +16177,7 @@
                 {
                     "verse": 24,
                     "text": "En de schepen van de oever van de Chitteers, die zullen Assur onderdrukken, zij zullen ook Heber onderdrukken; en hij zal ook ten verderve zijn.",
-                    "html": "<span class=\"direct-speech\"><i>En de schepen van de <sup class=\"note-marker\" data-note=\"48\">48</sup>oever <sup class=\"note-marker\" data-note=\"49\">49</sup>van de Chitteers, die zullen Assur onderdrukken, zij zullen ook <sup class=\"note-marker\" data-note=\"50\">50</sup>Heber onderdrukken; en <sup class=\"note-marker\" data-note=\"51\">51</sup>hij zal ook ten verderve zijn.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En de schepen van de <sup class=\"note-marker\" data-note=\"48\">48</sup>oever van de <sup class=\"note-marker\" data-note=\"49\">49</sup>Chitteers, die zullen Assur onderdrukken, zij zullen ook <sup class=\"note-marker\" data-note=\"50\">50</sup>Heber onderdrukken; en <sup class=\"note-marker\" data-note=\"51\">51</sup>hij zal ook ten verderve zijn.</i></span>",
                     "sv1888": "En de schepen van den oever der Chitteers, die zullen Assur plagen, zij zullen ook Heber plagen; en hij zal ook ten verderve zijn.",
                     "notes": [
                         {
@@ -16443,8 +16443,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Toen Pinehas, de zoon van Eleazar, de zoon van Aäron, de priester, dat zag, zo stond hij op uit het midden van de vergadering, en nam een speer in zijn hand;",
-                    "html": "Toen Pinehas, de zoon van Eleazar, de zoon van Aäron, de priester, <sup class=\"note-marker\" data-note=\"e\">e</sup>dat zag, zo stond hij op uit het midden van de vergadering, en nam een speer in zijn hand;",
+                    "text": "Toen Pinehas, de zoon van Eleazar, de zoon van Aäron, de priester, dat zag, zo stond hij op uit het midden van de gemeenschap, en nam een speer in zijn hand;",
+                    "html": "Toen Pinehas, de zoon van Eleazar, de zoon van Aäron, de priester, <sup class=\"note-marker\" data-note=\"e\">e</sup>dat zag, zo stond hij op uit het midden van de gemeenschap, en nam een speer in zijn hand;",
                     "sv1888": "Toen Pinehas, de zoon van Eleazar, den zoon van Aäron, den priester, dat zag, zo stond hij op uit het midden der vergadering, en nam een spies in zijn hand;",
                     "notes": [
                         {
@@ -16894,8 +16894,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "En de zonen van Eliab waren Nemuël, en Dathan, en Abiram; deze Dathan en Abiram waren de geroepenen van de vergadering, die ruzie maakten met Mozes en tegen Aäron, in de vergadering van Korach, toen zij zich tegen JAHWEH verzetten.",
-                    "html": "En de zonen van Eliab waren Nemuël, en Dathan, en Abiram; <sup class=\"note-marker\" data-note=\"d\">d</sup>deze Dathan en Abiram waren de <sup class=\"note-marker\" data-note=\"12\">12</sup>geroepenen van de vergadering, die ruzie maakten met Mozes en tegen Aäron, <sup class=\"note-marker\" data-note=\"13\">13</sup>in de vergadering van Korach, toen zij zich tegen JAHWEH verzetten.",
+                    "text": "En de zonen van Eliab waren Nemuël, en Dathan, en Abiram; deze Dathan en Abiram waren de geroepenen van de gemeenschap, die ruzie maakten met Mozes en tegen Aäron, in de aanhang van Korach, toen zij zich tegen JAHWEH verzetten.",
+                    "html": "En de zonen van Eliab waren Nemuël, en Dathan, en Abiram; <sup class=\"note-marker\" data-note=\"d\">d</sup>deze Dathan en Abiram waren de <sup class=\"note-marker\" data-note=\"12\">12</sup>geroepenen van de gemeenschap, die ruzie maakten met Mozes en tegen Aäron, <sup class=\"note-marker\" data-note=\"13\">13</sup>in de aanhang van Korach, toen zij zich tegen JAHWEH verzetten.",
                     "sv1888": "En de zonen van Eliab waren Nemuël, en Dathan, en Abiram; deze Dathan en Abiram waren de geroepenen der vergadering, die gekijf maakten tegen Mozes en tegen Aäron, in de vergadering van Korach, als zij gekijf tegen den HEERE maakten.",
                     "notes": [
                         {
@@ -16907,13 +16907,13 @@
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "geroepenen van de vergadering: Zie boven, Num. 1:16 , en Num. 16:2 .",
+                            "text": "geroepenen van de gemeenschap: Zie boven, Num. 1:16 , en Num. 16:2 .",
                             "sv1888": "geroepenen der vergadering: Zie boven, Num. 1:16 , en Num. 16:2 . Numeri 1:16 : Dezen waren de geroepenen der vergadering, de oversten der stammen hunner vaderen; zij waren de hoofden der duizenden van Israël. Numeri 16:2 : En zij stonden op voor het aangezicht van Mozes, mitsgaders tweehonderd en vijftig mannen uit de kinderen Israëls, oversten der vergadering, de geroepenen der samenkomst, mannen van naam."
                         },
                         {
                             "marker": "13",
                             "kind": "explanatory",
-                            "text": "in de vergadering van Korach: Versta, die muitige en oproerige samenspanning, waarvan Korach het hoofd geweest was. Zie boven, Num. 16:1 , 16:2 , 16:3 .",
+                            "text": "in de aanhang van Korach: Statenvertaling: vergadering. Versta, die muitige en oproerige samenspanning, waarvan Korach het hoofd geweest was. Zie boven, Num. 16:1 , 16:2 , 16:3 .",
                             "sv1888": "in de vergadering van Korach: Versta, die muitige en oproerige samenrotting, waarvan Korach het hoofd geweest was. Zie boven, Num. 16:1 , 16:2 , 16:3 . Numeri 16:1 : Korach nu, de zoon van Jizhar, zoon van Kohath, zoon van Levi, nam tot zich zo Dathan als Abiram, zonen van Eliab, en On, den zoon van Peleth, zonen van Ruben. Numeri 16:2 : En zij stonden op voor het aangezicht van Mozes, mitsgaders tweehonderd en vijftig mannen uit de kinderen Israëls, oversten der vergadering, de geroepenen der samenkomst, mannen van naam. Numeri 16:3 : En zij vergaderden zich tegen Mozes, en tegen Aäron, en zeiden tot hen: Het is te veel voor u, want deze ganse vergadering, zij allen, zijn heilig, en de HEERE is in het midden van hen; waarom dan verheft gijlieden u over de gemeente des HEEREN?"
                         }
                     ],
@@ -16929,8 +16929,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En de aarde haar mond opendeed, en verslond hen met Korach, als die vergadering stierf, toen het vuur tweehonderdvijftig mannen verteerde, en werden tot een teken.",
-                    "html": "En de aarde haar mond <sup class=\"note-marker\" data-note=\"14\">14</sup>opendeed, en verslond hen <sup class=\"note-marker\" data-note=\"15\">15</sup>met Korach, als die vergadering stierf, toen het vuur tweehonderdvijftig mannen verteerde, en werden <sup class=\"note-marker\" data-note=\"16\">16</sup>tot een teken.",
+                    "text": "En de aarde haar mond opendeed, en verslond hen met Korach, als die aanhang stierf, toen het vuur tweehonderdvijftig mannen verteerde, en werden tot een teken.",
+                    "html": "En de aarde haar mond <sup class=\"note-marker\" data-note=\"14\">14</sup>opendeed, en verslond hen <sup class=\"note-marker\" data-note=\"15\">15</sup>met Korach, als die aanhang stierf, toen het vuur tweehonderdvijftig mannen verteerde, en werden <sup class=\"note-marker\" data-note=\"16\">16</sup>tot een teken.",
                     "sv1888": "En de aarde haar mond opendeed, en verslond hen met Korach, als die vergadering stierf, toen het vuur tweehonderd en vijftig mannen verteerde, en werden tot een teken.",
                     "notes": [
                         {
@@ -17982,8 +17982,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Onze vader is gestorven in de woestijn, en hij is niet geweest in het midden van de vergadering van degenen, die zich tegen JAHWEH verzameld hebben in de vergadering van Korach; maar hij is in zijn zonde gestorven, en had geen zonen.",
-                    "html": "<span class=\"direct-speech\"><i>Onze vader <sup class=\"note-marker\" data-note=\"b\">b</sup>is gestorven in de woestijn, <sup class=\"note-marker\" data-note=\"c\">c</sup>en hij is <sup class=\"note-marker\" data-note=\"3\">3</sup>niet geweest in het midden van de vergadering van degenen, die zich tegen JAHWEH <sup class=\"note-marker\" data-note=\"4\">4</sup>verzameld hebben in de vergadering van Korach; maar hij is <sup class=\"note-marker\" data-note=\"5\">5</sup>in zijn zonde gestorven, en had geen zonen.</i></span>",
+                    "text": "Onze vader is gestorven in de woestijn, en hij is niet geweest in het midden van de aanhang van degenen, die zich tegen JAHWEH verzameld hebben in de aanhang van Korach; maar hij is in zijn zonde gestorven, en had geen zonen.",
+                    "html": "<span class=\"direct-speech\"><i>Onze vader <sup class=\"note-marker\" data-note=\"b\">b</sup>is gestorven in de woestijn, <sup class=\"note-marker\" data-note=\"c\">c</sup>en hij is <sup class=\"note-marker\" data-note=\"3\">3</sup>niet geweest in het midden van de aanhang van degenen, die zich tegen JAHWEH <sup class=\"note-marker\" data-note=\"4\">4</sup>verzameld hebben in de aanhang van Korach; maar hij is <sup class=\"note-marker\" data-note=\"5\">5</sup>in zijn zonde gestorven, en had geen zonen.</i></span>",
                     "sv1888": "Onze vader is gestorven in de woestijn, en hij is niet geweest in het midden der vergadering dergenen, die zich tegen den HEERE vergaderd hebben in de vergadering van Korach; maar hij is in zijn zonde gestorven, en had geen zonen.",
                     "notes": [
                         {
@@ -18007,7 +18007,7 @@
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "verzameld hebben in de vergadering van Korach: Te weten, door de samenspanning en muiterij, waarvan wij lezen boven, Num. 16:1 , 16:2 , 16:3 , enz.",
+                            "text": "verzameld hebben in de aanhang van Korach: Statenvertaling: vergadering. Te weten, door de samenspanning en muiterij, waarvan wij lezen boven, Num. 16:1 , 16:2 , 16:3 , enz.",
                             "sv1888": "vergaderd hebben in de vergadering van Korach: Te weten, door de samenrotting en muiterij, van welke wij lezen boven, Num. 16:1 , 16:2 , 16:3 , enz. Numeri 16:1 : Korach nu, de zoon van Jizhar, zoon van Kohath, zoon van Levi, nam tot zich zo Dathan als Abiram, zonen van Eliab, en On, den zoon van Peleth, zonen van Ruben. Numeri 16:2 : En zij stonden op voor het aangezicht van Mozes, mitsgaders tweehonderd en vijftig mannen uit de kinderen Israëls, oversten der vergadering, de geroepenen der samenkomst, mannen van naam. Numeri 16:3 : En zij vergaderden zich tegen Mozes, en tegen Aäron, en zeiden tot hen: Het is te veel voor u, want deze ganse vergadering, zij allen, zijn heilig, en de HEERE is in het midden van hen; waarom dan verheft gijlieden u over de gemeente des HEEREN?"
                         },
                         {
@@ -18233,8 +18233,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Aangezien u tegen Mijn mond opstandig bent geweest in de woestijn Zin, in de twisting van de vergadering, om Mij aan de wateren voor hun ogen te heiligen. Dat zijn de wateren van Meriba, van Kades, in de woestijn Zin.",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>Aangezien u tegen Mijn mond opstandig bent geweest in de <sup class=\"note-marker\" data-note=\"15\">15</sup>woestijn Zin, in de twisting van de <sup class=\"note-marker\" data-note=\"h\">h</sup>vergadering, om Mij aan de wateren voor hun ogen te <sup class=\"note-marker\" data-note=\"16\">16</sup>heiligen. Dat zijn de wateren <sup class=\"note-marker\" data-note=\"17\">17</sup>van Meriba, van Kades, in de woestijn Zin.</i></span>",
+                    "text": "Aangezien u tegen Mijn mond opstandig bent geweest in de woestijn Zin, in de twisting van de gemeenschap, om Mij aan de wateren voor hun ogen te heiligen. Dat zijn de wateren van Meriba, van Kades, in de woestijn Zin.",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>Aangezien u tegen Mijn mond opstandig bent geweest in de woestijn <sup class=\"note-marker\" data-note=\"15\">15</sup>Zin, in de twisting van de <sup class=\"note-marker\" data-note=\"h\">h</sup>gemeenschap, om Mij aan de wateren voor hun ogen te <sup class=\"note-marker\" data-note=\"16\">16</sup>heiligen. Dat zijn de wateren <sup class=\"note-marker\" data-note=\"17\">17</sup>van Meriba, van Kades, in de woestijn Zin.</i></span>",
                     "sv1888": "Naardien gijlieden Mijn mond wederspannig zijt geweest in de woestijn Zin, in de twisting der vergadering, om Mij aan de wateren voor hun ogen te heiligen. Dat zijn de wateren van Meriba, van Kades, in de woestijn Zin.",
                     "notes": [
                         {
@@ -18288,8 +18288,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Dat JAHWEH, de God van de geesten van alle vlees, een man stelle over deze vergadering.",
-                    "html": "<span class=\"direct-speech\"><i>Dat JAHWEH, <sup class=\"note-marker\" data-note=\"18\">18</sup><sup class=\"note-marker\" data-note=\"i\">i</sup>de God van de geesten van alle vlees, een man stelle over deze vergadering.</i></span>",
+                    "text": "Dat JAHWEH, de God van de geesten van alle vlees, een man stelle over deze gemeenschap.",
+                    "html": "<span class=\"direct-speech\"><i>Dat JAHWEH, <sup class=\"note-marker\" data-note=\"18\">18</sup><sup class=\"note-marker\" data-note=\"i\">i</sup>de God van de geesten van alle vlees, een man stelle over deze gemeenschap.</i></span>",
                     "sv1888": "Dat de HEERE, de God der geesten van alle vlees, een man stelle over deze vergadering.",
                     "notes": [
                         {
@@ -18324,8 +18324,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Die voor hun aangezicht uitga, en die voor hun aangezicht inga, en die hen uitleide, en die hen inleide; opdat de vergadering van JAHWEH niet is als schapen, die geen herder hebben.",
-                    "html": "<span class=\"direct-speech\"><i>Die <sup class=\"note-marker\" data-note=\"19\">19</sup>voor hun aangezicht uitga, en die voor hun aangezicht inga, en die hen <sup class=\"note-marker\" data-note=\"20\">20</sup>uitleide, en die hen inleide; <sup class=\"note-marker\" data-note=\"k\">k</sup>opdat de vergadering van JAHWEH niet is als schapen, die geen herder hebben.</i></span>",
+                    "text": "Die voor hun aangezicht uitga, en die voor hun aangezicht inga, en die hen uitleide, en die hen inleide; opdat de gemeenschap van JAHWEH niet is als schapen, die geen herder hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Die <sup class=\"note-marker\" data-note=\"19\">19</sup>voor hun aangezicht uitga, en die voor hun aangezicht inga, en die hen <sup class=\"note-marker\" data-note=\"20\">20</sup>uitleide, en die hen inleide; <sup class=\"note-marker\" data-note=\"k\">k</sup>opdat de gemeenschap van JAHWEH niet is als schapen, die geen herder hebben.</i></span>",
                     "sv1888": "Die voor hun aangezicht uitga, en die voor hun aangezicht inga, en die hen uitleide, en die hen inleide; opdat de vergadering des HEEREN niet zij als schapen, die geen herder hebben.",
                     "notes": [
                         {
@@ -18437,7 +18437,7 @@
                 {
                     "verse": 20,
                     "text": "En leg op hem van uw heerlijkheid, opdat zij horen, te weten de hele gemeenschap van de Israëlieten.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"24\">24</sup>leg op hem van uw <sup class=\"note-marker\" data-note=\"25\">25</sup>heerlijkheid, opdat zij horen, <sup class=\"note-marker\" data-note=\"26\">26</sup>te weten de hele gemeenschap van de Israëlieten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"24\">24</sup>leg op hem van uw <sup class=\"note-marker\" data-note=\"25\">25</sup>heerlijkheid, opdat zij <sup class=\"note-marker\" data-note=\"26\">26</sup>horen, te weten de hele gemeenschap van de Israëlieten.</i></span>",
                     "sv1888": "En leg op hem van uw heerlijkheid, opdat zij horen, te weten de ganse vergadering der kinderen Israëls.",
                     "notes": [
                         {
@@ -19010,8 +19010,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Achtervolgens deze dingen zult u overdag, zeven dagen lang, het voedsel van het vuuroffer bereiden tot een liefelijke reuk voor JAHWEH; boven dat voortdurende brandoffer zal het bereid worden, met zijn drankoffer.",
-                    "html": "<span class=\"god-speaks\"><i>Achtervolgens deze dingen zult u overdag, zeven dagen lang, het voedsel van het vuuroffer bereiden tot een liefelijke reuk voor JAHWEH; boven dat voortdurende brandoffer zal het bereid worden, met zijn drankoffer.</i></span>",
+                    "text": "Op deze wijze zult u overdag, zeven dagen lang, het voedsel van het vuuroffer bereiden tot een liefelijke reuk voor JAHWEH; boven dat voortdurende brandoffer zal het bereid worden, met zijn drankoffer.",
+                    "html": "<span class=\"god-speaks\"><i>Op deze wijze zult u overdag, zeven dagen lang, het voedsel van het vuuroffer bereiden tot een liefelijke reuk voor JAHWEH; boven dat voortdurende brandoffer zal het bereid worden, met zijn drankoffer.</i></span>",
                     "sv1888": "Achtervolgens deze dingen zult gij des daags, zeven dagen lang, de spijze des vuuroffers bereiden tot een liefelijken reuk den HEERE; boven dat gedurig brandoffer zal het bereid worden, met zijn drankoffer.",
                     "notes": [],
                     "references": []
@@ -19567,8 +19567,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Op de achtste dag zult u een verbodsdag hebben; geen dienstwerk zult u doen.",
-                    "html": "<span class=\"god-speaks\"><i>Op de achtste dag <sup class=\"note-marker\" data-note=\"d\">d</sup>zult u een <sup class=\"note-marker\" data-note=\"20\">20</sup>verbodsdag hebben; geen dienstwerk zult u doen.</i></span>",
+                    "text": "Op de achtste dag zult u een plechtige samenkomst hebben; geen dienstwerk zult u doen.",
+                    "html": "<span class=\"god-speaks\"><i>Op de achtste dag <sup class=\"note-marker\" data-note=\"d\">d</sup>zult u een <sup class=\"note-marker\" data-note=\"20\">20</sup>plechtige samenkomst hebben; geen dienstwerk zult u doen.</i></span>",
                     "sv1888": "Op den achtsten dag zult gij een verbodsdag hebben; geen dienstwerk zult gij doen.",
                     "notes": [
                         {
@@ -19580,7 +19580,7 @@
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "verbodsdag hebben: Hebreeuws, verbod, of, ophouding. Omdat op die dag alle dienstwerk verboden was. Zie Lev. 23:36 . Dit was de grote dag van het feest, waarop Christus stond in de tempel, en riep de dorstige zielen tot hem, en beloofde hun verkwikking; Joh. 7:37 .",
+                            "text": "plechtige samenkomst hebben: Hebreeuws, verbod, of, ophouding. Omdat op die dag alle dienstwerk verboden was. Zie Lev. 23:36 . Dit was de grote dag van het feest, waarop Christus stond in de tempel, en riep de dorstige zielen tot hem, en beloofde hun verkwikking; Joh. 7:37 .",
                             "sv1888": "verbodsdag hebben: Hebreeuws, verbod, of, ophouding. Omdat op dien dag alle dienstwerk verboden was. Zie Lev. 23:36 . Dit was de grote dag van het feest, op welken Christus stond in den tempel, en riep de dorstige zielen tot hem, belovende dezelve verkwikking; Joh. 7:37 . Leviticus 23:36 : Zeven dagen zult gij den HEERE vuurofferen offeren; op den achtsten dag zult gij een heilige samenroeping hebben, en zult den HEERE vuuroffer offeren; het is een verbodsdag; gij zult geen dienstwerk doen. Johannes 7:37 : En op den laatsten dag, zijnde de grote dag van het feest, stond Jezus en riep, zeggende: Zo iemand dorst, die kome tot Mij en drinke."
                         }
                     ],
@@ -19620,8 +19620,8 @@
                 },
                 {
                     "verse": 39,
-                    "text": "Deze dingen zult u voor JAHWEH doen op uw vastgestelde hoogtijden; naast uw geloften, en uw vrijwillige offers, met uw brandoffers, en met uw voedseloffers en met uw drankoffers, en met uw dankoffers.",
-                    "html": "<span class=\"god-speaks\"><i>Deze dingen zult u voor JAHWEH doen op uw vastgestelde hoogtijden; naast uw <sup class=\"note-marker\" data-note=\"21\">21</sup>geloften, en uw vrijwillige offers, met uw brandoffers, en met uw voedseloffers en met uw drankoffers, en met uw dankoffers.</i></span>",
+                    "text": "Deze dingen zult u voor JAHWEH doen op uw vastgestelde feesttijden; naast uw geloften, en uw vrijwillige offers, met uw brandoffers, en met uw voedseloffers en met uw drankoffers, en met uw dankoffers.",
+                    "html": "<span class=\"god-speaks\"><i>Deze dingen zult u voor JAHWEH doen op uw vastgestelde feesttijden; naast uw <sup class=\"note-marker\" data-note=\"21\">21</sup>geloften, en uw vrijwillige offers, met uw brandoffers, en met uw voedseloffers en met uw drankoffers, en met uw dankoffers.</i></span>",
                     "sv1888": "Deze dingen zult gij den HEERE doen op uw gezette hoogtijden; behalve uw geloften, en uw vrijwillige offeren, met uw brandofferen, en met uw spijsofferen en met uw drankofferen, en met uw dankofferen.",
                     "notes": [
                         {
@@ -20198,8 +20198,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Maar Mozes en Eleazar, de priester, en alle oversten van de vergadering, gingen uit hen tegemoet, tot buiten voor het leger.",
-                    "html": "Maar Mozes en Eleazar, de priester, en alle oversten van de vergadering, gingen uit hen tegemoet, tot buiten voor het leger.",
+                    "text": "Maar Mozes en Eleazar, de priester, en alle oversten van de gemeenschap, gingen uit hen tegemoet, tot buiten voor het leger.",
+                    "html": "Maar Mozes en Eleazar, de priester, en alle oversten van de gemeenschap, gingen uit hen tegemoet, tot buiten voor het leger.",
                     "sv1888": "Maar Mozes en Eleazar, de priester, en alle oversten der vergadering, gingen uit hen tegemoet, tot buiten voor het leger.",
                     "notes": [],
                     "references": []
@@ -20229,8 +20229,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Zie, deze waren, door de raad van Bileam, voor de Israëlieten, om oorzaak van de overtreding tegen JAHWEH te geven, in de zaak van Peor; waardoor die plaag werd onder de vergadering van JAHWEH.",
-                    "html": "<span class=\"direct-speech\"><i>Zie, deze waren, door <sup class=\"note-marker\" data-note=\"e\">e</sup>de <sup class=\"note-marker\" data-note=\"15\">15</sup>raad van Bileam, voor de Israëlieten, om oorzaak van de overtreding tegen JAHWEH te geven, in de zaak van Peor; waardoor <sup class=\"note-marker\" data-note=\"16\">16</sup>die plaag werd onder de vergadering van JAHWEH.</i></span>",
+                    "text": "Zie, deze waren, door de raad van Bileam, voor de Israëlieten, om oorzaak van de overtreding tegen JAHWEH te geven, in de zaak van Peor; waardoor die plaag werd onder de gemeenschap van JAHWEH.",
+                    "html": "<span class=\"direct-speech\"><i>Zie, deze waren, door <sup class=\"note-marker\" data-note=\"e\">e</sup>de <sup class=\"note-marker\" data-note=\"15\">15</sup>raad van Bileam, voor de Israëlieten, om oorzaak van de overtreding tegen JAHWEH te geven, in de zaak van Peor; waardoor <sup class=\"note-marker\" data-note=\"16\">16</sup>die plaag werd onder de gemeenschap van JAHWEH.</i></span>",
                     "sv1888": "Ziet, deze waren, door den raad van Bileam, den kinderen Israëls, om oorzake der overtreding tegen den HEERE te geven, in de zaak van Peor; waardoor die plaag werd onder de vergadering des HEEREN.",
                     "notes": [
                         {
@@ -20465,8 +20465,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Neem het aantal op van de buit van de gevangenen van mensen en van beesten; u en Eleazar, de priester, en de familiehoofden van de vergadering.",
-                    "html": "<span class=\"god-speaks\"><i>Neem het aantal op van de buit <sup class=\"note-marker\" data-note=\"28\">28</sup>van de gevangenen van mensen en van beesten; u en Eleazar, de priester, en de familiehoofden van de vergadering.</i></span>",
+                    "text": "Neem het aantal op van de buit van de gevangenen van mensen en van beesten; u en Eleazar, de priester, en de familiehoofden van de gemeenschap.",
+                    "html": "<span class=\"god-speaks\"><i>Neem het aantal op van de buit <sup class=\"note-marker\" data-note=\"28\">28</sup>van de gevangenen van mensen en van beesten; u en Eleazar, de priester, en de familiehoofden van de gemeenschap.</i></span>",
                     "sv1888": "Neem op de som van den buit der gevangenen van mensen en van beesten; gij en Eleazar, de priester, en de hoofden van de vaderen der vergadering.",
                     "notes": [
                         {
@@ -20735,14 +20735,14 @@
                 },
                 {
                     "verse": 43,
-                    "text": "(Het halve deel nu van de vergadering was, uit de schapen, driehonderdzevenendertigduizend vijfhonderd;",
-                    "html": "<span class=\"god-speaks\"><i>(Het <sup class=\"note-marker\" data-note=\"43\">43</sup>halve deel nu van de vergadering was, uit de schapen, driehonderdzevenendertigduizend vijfhonderd;</i></span>",
+                    "text": "(Het halve deel nu van de gemeenschap was, uit de schapen, driehonderdzevenendertigduizend vijfhonderd;",
+                    "html": "<span class=\"god-speaks\"><i>(Het <sup class=\"note-marker\" data-note=\"43\">43</sup>halve deel nu van de gemeenschap was, uit de schapen, driehonderdzevenendertigduizend vijfhonderd;</i></span>",
                     "sv1888": "(Het halve deel nu der vergadering was, uit de schapen, driehonderd zeven en dertig duizend en vijfhonderd;",
                     "notes": [
                         {
                             "marker": "43",
                             "kind": "explanatory",
-                            "text": "halve deel nu van de vergadering was: Hebreeuws, de helft van de vergadering; dat is, het halve deel, dat de vergadering toekwam.",
+                            "text": "halve deel nu van de gemeenschap was: Hebreeuws, de helft van de gemeenschap; dat is, het halve deel, dat de gemeenschap toekwam.",
                             "sv1888": "halve deel nu der vergadering was: Hebreeuws, de helft der vergadering; dat is, het halve deel, dat de vergadering toekwam."
                         }
                     ],
@@ -20972,8 +20972,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zo kwamen de kinderen van Gad en de kinderen van Ruben, en spraken tot Mozes, en tot Eleazar, de priester, en tot de oversten van de vergadering, en zeiden:",
-                    "html": "Zo kwamen de kinderen van Gad en de kinderen van Ruben, en spraken tot Mozes, en tot Eleazar, de priester, en tot de oversten van de vergadering, en zeiden:",
+                    "text": "Zo kwamen de kinderen van Gad en de kinderen van Ruben, en spraken tot Mozes, en tot Eleazar, de priester, en tot de oversten van de gemeenschap, en zeiden:",
+                    "html": "Zo kwamen de kinderen van Gad en de kinderen van Ruben, en spraken tot Mozes, en tot Eleazar, de priester, en tot de oversten van de gemeenschap, en zeiden:",
                     "sv1888": "Zo kwamen de kinderen van Gad en de kinderen van Ruben, en spraken tot Mozes, en tot Eleazar, den priester, en tot de oversten der vergadering, zeggende:",
                     "notes": [],
                     "references": []
@@ -21242,7 +21242,7 @@
                 {
                     "verse": 17,
                     "text": "Maar wij zelf zullen ons toerusten, en ons haasten voor het aangezicht van de Israëlieten, totdat wij hen aan hun plaats zullen gebracht hebben; en onze kinderen zullen blijven in de versterkte steden, vanwege de inwoners van het land.",
-                    "html": "<span class=\"direct-speech\"><i>Maar wij zelf zullen ons <sup class=\"note-marker\" data-note=\"19\">19</sup>toerusten, <sup class=\"note-marker\" data-note=\"20\">20</sup>en ons haasten voor het aangezicht van de Israëlieten, totdat wij hen aan hun plaats zullen gebracht hebben; en onze kinderen zullen blijven in de versterkte steden, <sup class=\"note-marker\" data-note=\"21\">21</sup>vanwege de inwoners van het land.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Maar wij zelf zullen ons <sup class=\"note-marker\" data-note=\"19\">19</sup>toerusten, en ons <sup class=\"note-marker\" data-note=\"20\">20</sup>haasten voor het aangezicht van de Israëlieten, totdat wij hen aan hun plaats zullen gebracht hebben; en onze kinderen zullen blijven in de versterkte steden, <sup class=\"note-marker\" data-note=\"21\">21</sup>vanwege de inwoners van het land.</i></span>",
                     "sv1888": "Maar wij zelven zullen ons toerusten, haastende voor het aangezicht der kinderen Israëls, totdat wij hen aan hun plaats zullen gebracht hebben; en onze kinderen zullen blijven in de vaste steden, vanwege de inwoners des lands.",
                     "notes": [
                         {
@@ -21890,8 +21890,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "En zij verreisden van Mara, en kwamen te Elim; in Elim nu waren twaalf waterfonteinen en zeventig palmbomen, en zij sloegen hun kamp op daar.",
-                    "html": "En zij verreisden van Mara, en kwamen te <sup class=\"note-marker\" data-note=\"e\">e</sup>Elim; in Elim nu waren twaalf waterfonteinen en zeventig palmbomen, en zij sloegen hun kamp op daar.",
+                    "text": "En zij verreisden van Mara, en kwamen te Elim; in Elim nu waren twaalf waterbronnen en zeventig palmbomen, en zij sloegen hun kamp op daar.",
+                    "html": "En zij verreisden van Mara, en kwamen te <sup class=\"note-marker\" data-note=\"e\">e</sup>Elim; in Elim nu waren twaalf waterbronnen en zeventig palmbomen, en zij sloegen hun kamp op daar.",
                     "sv1888": "En zij verreisden van Mara, en kwamen te Elim; in Elim nu waren twaalf waterfonteinen en zeventig palmbomen, en zij legerden zich aldaar.",
                     "notes": [
                         {
@@ -21922,7 +21922,7 @@
                 {
                     "verse": 11,
                     "text": "En zij verreisden van de Schelfzee, en sloegen hun kamp op in de woestijn Sin.",
-                    "html": "En zij verreisden van de Schelfzee, en <sup class=\"note-marker\" data-note=\"f\">f</sup>sloegen hun kamp op in de <sup class=\"note-marker\" data-note=\"9\">9</sup>woestijn Sin.",
+                    "html": "En zij verreisden van de Schelfzee, en <sup class=\"note-marker\" data-note=\"f\">f</sup>sloegen hun kamp op in de woestijn <sup class=\"note-marker\" data-note=\"9\">9</sup>Sin.",
                     "sv1888": "En zij verreisden van de Schelfzee, en legerden zich in de woestijn Sin.",
                     "notes": [
                         {
@@ -22408,7 +22408,7 @@
                 {
                     "verse": 44,
                     "text": "En zij verreisden van Oboth, en sloegen hun kamp op aan de heuvels van Abarim, in het gebied van Moab.",
-                    "html": "En zij verreisden van Oboth, en sloegen hun kamp op aan de heuvels <sup class=\"note-marker\" data-note=\"16\">16</sup>van Abarim, in het gebied van Moab.",
+                    "html": "En zij verreisden van Oboth, en sloegen hun kamp op aan de heuvels van <sup class=\"note-marker\" data-note=\"16\">16</sup>Abarim, in het gebied van Moab.",
                     "sv1888": "En zij verreisden van Oboth, en legerden zich aan de heuvelen van Abarim, in de landpale van Moab.",
                     "notes": [
                         {
@@ -22583,8 +22583,8 @@
                 },
                 {
                     "verse": 54,
-                    "text": "En u zult het land in erfelijke bezitting nemen door het lot, naar uw geslachten; voor hen, die veel zijn, zult u hun erfenis groter maken, en voor hen, die weinig zijn, zult u hun erfenis kleiner maken; waarheen voor iemand het lot zal uitgaan, dat zal hij hebben; naar de stammen van uw vaders zult u de erfenis nemen.",
-                    "html": "<span class=\"god-speaks\"><i>En u zult het land in erfelijke bezitting nemen door het lot, naar uw geslachten; <sup class=\"note-marker\" data-note=\"t\">t</sup>voor hen, <sup class=\"note-marker\" data-note=\"24\">24</sup>die veel zijn, zult u hun erfenis groter maken, en voor hen, die weinig zijn, zult u hun erfenis kleiner maken; waarheen voor <sup class=\"note-marker\" data-note=\"25\">25</sup>iemand het lot zal uitgaan, dat zal hij hebben; naar de stammen van uw vaders zult u de erfenis nemen.</i></span>",
+                    "text": "En u zult het land in erfelijke bezitting nemen door het lot, naar uw geslachten; voor hen, die veel zijn, zult u hun erfenis groter maken, en voor hen, die weinig zijn, zult u hun erfenis kleiner maken; waarheen voor iemand het lot zal uitkomen, dat zal hij hebben; naar de stammen van uw vaders zult u de erfenis nemen.",
+                    "html": "<span class=\"god-speaks\"><i>En u zult het land in erfelijke bezitting nemen door het lot, naar uw geslachten; <sup class=\"note-marker\" data-note=\"t\">t</sup>voor hen, <sup class=\"note-marker\" data-note=\"24\">24</sup>die veel zijn, zult u hun erfenis groter maken, en voor hen, die weinig zijn, zult u hun erfenis kleiner maken; waarheen voor <sup class=\"note-marker\" data-note=\"25\">25</sup>iemand het lot zal uitkomen, dat zal hij hebben; naar de stammen van uw vaders zult u de erfenis nemen.</i></span>",
                     "sv1888": "En gij zult het land in erfelijke bezitting nemen door het lot, naar uw geslachten; dengenen, die veel zijn, zult gij hun erfenis meerder maken, en dien, die weinig zijn, zult gij hun erfenis minder maken; waarheen voor iemand het lot zal uitgaan, dat zal hij hebben; naar de stammen uwer vaderen zult gij de erfenis nemen.",
                     "notes": [
                         {
@@ -22602,7 +22602,7 @@
                         {
                             "marker": "25",
                             "kind": "explanatory",
-                            "text": "voor iemand het lot zal uitgaan: Hebreeuws, hem.",
+                            "text": "voor iemand het lot zal uitkomen: Hebreeuws, hem.",
                             "sv1888": "voor iemand het lot zal uitgaan: Hebreeuws, hem."
                         }
                     ],
@@ -22619,7 +22619,7 @@
                 {
                     "verse": 55,
                     "text": "Maar als u de inwoners van het land niet voor uw aangezicht uit de bezitting zult verdrijven, zo zal het gebeuren, dat, die u van hen zult laten overblijven, tot doornen zullen zijn in uw ogen, en tot prikkels in uw zijden, en u zullen benauwen op het land, waarin u woont.",
-                    "html": "<span class=\"god-speaks\"><i>Maar als u de inwoners van het land niet voor uw aangezicht uit de bezitting zult verdrijven, zo zal het gebeuren, dat, die u van hen zult laten overblijven, <sup class=\"note-marker\" data-note=\"v\">v</sup>tot <sup class=\"note-marker\" data-note=\"26\">26</sup>doornen zullen zijn in uw ogen, en tot prikkels in uw zijden, en u <sup class=\"note-marker\" data-note=\"27\">27</sup>zullen benauwen op het land, waarin u woont.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar als u de inwoners van het land niet voor uw aangezicht uit de bezitting zult verdrijven, zo zal het gebeuren, dat, die u van hen zult laten overblijven, <sup class=\"note-marker\" data-note=\"v\">v</sup>tot <sup class=\"note-marker\" data-note=\"26\">26</sup>doornen zullen zijn in uw ogen, en tot prikkels in uw zijden, en u zullen <sup class=\"note-marker\" data-note=\"27\">27</sup>benauwen op het land, waarin u woont.</i></span>",
                     "sv1888": "Maar indien gij de inwoners des lands niet voor uw aangezicht uit de bezitting zult verdrijven, zo zal het geschieden, dat, die gij van hen zult laten overblijven, tot doornen zullen zijn in uw ogen, en tot prikkelen in uw zijden, en u zullen benauwen op het land, waarin gij woont.",
                     "notes": [
                         {
@@ -23341,8 +23341,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En deze steden zullen u tot een toevlucht zijn voor de bloedwreker; opdat de moordenaar niet sterft, voordat hij voor de vergadering aan het gericht gestaan heeft.",
-                    "html": "<span class=\"god-speaks\"><i>En deze steden zullen u tot een toevlucht zijn voor de <sup class=\"note-marker\" data-note=\"13\">13</sup>bloedwreker; opdat de moordenaar niet sterft, <sup class=\"note-marker\" data-note=\"14\">14</sup>voordat hij voor de vergadering aan het gericht gestaan heeft.</i></span>",
+                    "text": "En deze steden zullen u tot een toevlucht zijn voor de bloedwreker; opdat de moordenaar niet sterft, voordat hij voor de gemeenschap aan het gericht gestaan heeft.",
+                    "html": "<span class=\"god-speaks\"><i>En deze steden zullen u tot een toevlucht zijn voor de <sup class=\"note-marker\" data-note=\"13\">13</sup>bloedwreker; opdat de moordenaar niet <sup class=\"note-marker\" data-note=\"14\">14</sup>sterft, voordat hij voor de gemeenschap aan het gericht gestaan heeft.</i></span>",
                     "sv1888": "En deze steden zullen u tot een toevlucht zijn voor den bloedwreker; opdat de doodslager niet sterve, totdat hij voor de vergadering aan het gericht gestaan hebbe.",
                     "notes": [
                         {
@@ -23371,7 +23371,7 @@
                 {
                     "verse": 14,
                     "text": "Drie van deze steden zult u geven op deze zijde van de Jordaan, en drie van deze steden zult u geven in het land Kanaän; vrijsteden zullen het zijn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"god-speaks\"><i>Drie van deze steden zult u geven op deze zijde van de Jordaan, en drie van deze steden zult u geven in het <sup class=\"note-marker\" data-note=\"15\">15</sup>land Kanaän; vrijsteden zullen het zijn.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"god-speaks\"><i>Drie van deze steden zult u geven op deze zijde van de Jordaan, en drie van deze steden zult u geven in het land <sup class=\"note-marker\" data-note=\"15\">15</sup>Kanaän; vrijsteden zullen het zijn.</i></span>",
                     "sv1888": "Drie dezer vrijsteden zult gij geven op deze zijde van de Jordaan, en drie dezer steden zult gij geven in het land Kanaän; vrijsteden zullen het zijn.",
                     "notes": [
                         {
@@ -23546,16 +23546,16 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Zo zal de vergadering richten tussen degene die geslagen heeft, en tussen de bloedwreker, naar deze zelfde bepalingen.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zal de vergadering richten tussen degene die geslagen heeft, en tussen de bloedwreker, naar deze zelfde bepalingen.</i></span>",
+                    "text": "Zo zal de gemeenschap richten tussen degene die geslagen heeft, en tussen de bloedwreker, naar deze zelfde bepalingen.",
+                    "html": "<span class=\"god-speaks\"><i>Zo zal de gemeenschap richten tussen degene die geslagen heeft, en tussen de bloedwreker, naar deze zelfde bepalingen.</i></span>",
                     "sv1888": "Zo zal de vergadering richten tussen den slager, en tussen den bloedwreker, naar deze zelve rechten.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 25,
-                    "text": "En de vergadering zal de moordenaar redden uit de hand van de bloedwreker, en de vergadering zal hem doen terugkeren tot zijn vrijstad, waarheen hij gevlucht was; en hij zal daarin blijven tot de dood van de hogepriester, die men met de heilige olie gezalfd heeft.",
-                    "html": "<span class=\"god-speaks\"><i>En de vergadering zal de <sup class=\"note-marker\" data-note=\"24\">24</sup>moordenaar redden uit de hand van de bloedwreker, en de vergadering zal hem doen terugkeren tot zijn vrijstad, waarheen hij gevlucht was; en hij zal daarin blijven tot de <sup class=\"note-marker\" data-note=\"25\">25</sup>dood van de hogepriester, die men met de <sup class=\"note-marker\" data-note=\"26\">26</sup>heilige olie gezalfd heeft.</i></span>",
+                    "text": "En de gemeenschap zal de moordenaar redden uit de hand van de bloedwreker, en de gemeenschap zal hem doen terugkeren tot zijn vrijstad, waarheen hij gevlucht was; en hij zal daarin blijven tot de dood van de hogepriester, die men met de heilige olie gezalfd heeft.",
+                    "html": "<span class=\"god-speaks\"><i>En de gemeenschap zal de <sup class=\"note-marker\" data-note=\"24\">24</sup>moordenaar redden uit de hand van de bloedwreker, en de gemeenschap zal hem doen terugkeren tot zijn vrijstad, waarheen hij gevlucht was; en hij zal daarin blijven tot de <sup class=\"note-marker\" data-note=\"25\">25</sup>dood van de hogepriester, die men met de <sup class=\"note-marker\" data-note=\"26\">26</sup>heilige olie gezalfd heeft.</i></span>",
                     "sv1888": "En de vergadering zal den doodslager redden uit den hand des bloedwrekers, en de vergadering zal hem doen wederkeren tot zijn vrijstad, waarheen hij gevloden was; en hij zal daarin blijven tot den dood des hogepriesters, dien men met de heilige olie gezalfd heeft.",
                     "notes": [
                         {
@@ -23781,7 +23781,7 @@
                 {
                     "verse": 2,
                     "text": "En zeiden: JAHWEH heeft mijn heer geboden, dat land door het lot aan de Israëlieten in erfenis te geven; en mijn heer is door JAHWEH geboden, de erfenis van onze broer Zelafead te geven aan zijn dochters.",
-                    "html": "En zeiden: <sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"direct-speech\"><i>JAHWEH heeft <sup class=\"note-marker\" data-note=\"3\">3</sup>mijn heer <sup class=\"note-marker\" data-note=\"4\">4</sup>geboden, dat land door het lot aan de Israëlieten in erfenis te geven; <sup class=\"note-marker\" data-note=\"b\">b</sup>en mijn heer is door JAHWEH <sup class=\"note-marker\" data-note=\"5\">5</sup>geboden, de erfenis van <sup class=\"note-marker\" data-note=\"6\">6</sup>onze <sup class=\"note-marker\" data-note=\"7\">7</sup>broer Zelafead te geven aan zijn dochters.</i></span>",
+                    "html": "En zeiden: <sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"direct-speech\"><i>JAHWEH heeft <sup class=\"note-marker\" data-note=\"3\">3</sup>mijn heer <sup class=\"note-marker\" data-note=\"4\">4</sup>geboden, dat land door het lot aan de Israëlieten in erfenis te geven; <sup class=\"note-marker\" data-note=\"b\">b</sup>en mijn heer is door JAHWEH <sup class=\"note-marker\" data-note=\"5\">5</sup>geboden, de erfenis van onze <sup class=\"note-marker\" data-note=\"6\">6</sup>broer <sup class=\"note-marker\" data-note=\"7\">7</sup>Zelafead te geven aan zijn dochters.</i></span>",
                     "sv1888": "En zeiden: De HEERE heeft mijn heer geboden, dat land door het lot aan de kinderen Israëls in erfenis te geven; en mijn heer is door den HEERE geboden, de erfenis van onzen broeder Zelafead te geven aan zijn dochteren.",
                     "notes": [
                         {

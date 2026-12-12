@@ -168,7 +168,7 @@
                 {
                     "verse": 8,
                     "text": "Zo zei Naomi tot haar twee schoondochters: Ga heen, keer terug, ieder tot het huis van haar moeder; JAHWEH doe bij u goedertierenheid, zoals u gedaan hebt bij de doden, en bij mij.",
-                    "html": "Zo zei Naomi tot haar twee schoondochters: <span class=\"direct-speech\"><i>Ga heen, keer terug, ieder tot het <sup class=\"note-marker\" data-note=\"14\">14</sup>huis van haar moeder; JAHWEH doe bij u goedertierenheid, zoals u gedaan hebt bij de <sup class=\"note-marker\" data-note=\"15\">15</sup>doden, en bij mij.</i></span>",
+                    "html": "Zo zei Naomi tot haar twee schoondochters: <span class=\"direct-speech\"><i>Ga heen, keer terug, ieder tot het huis van haar <sup class=\"note-marker\" data-note=\"14\">14</sup>moeder; JAHWEH doe bij u goedertierenheid, zoals u gedaan hebt bij de <sup class=\"note-marker\" data-note=\"15\">15</sup>doden, en bij mij.</i></span>",
                     "sv1888": "Zo zeide Naomi tot haar twee schoondochters: Gaat heen, keert weder, een iegelijk tot het huis van haar moeder; de HEERE doe bij u weldadigheid, gelijk als gij gedaan hebt bij de doden, en bij mij.",
                     "notes": [
                         {
@@ -189,7 +189,7 @@
                 {
                     "verse": 9,
                     "text": "JAHWEH geve u, dat u rust vindt, ieder in het huis van haar man! En toen zij hen kuste, hieven zij hun stem op en huilden;",
-                    "html": "<span class=\"direct-speech\"><i>JAHWEH geve u, dat u <sup class=\"note-marker\" data-note=\"16\">16</sup>rust vindt, ieder in het <sup class=\"note-marker\" data-note=\"17\">17</sup>huis van haar man!</i></span> En toen zij <sup class=\"note-marker\" data-note=\"18\">18</sup>hen kuste, hieven zij hun stem op en huilden;",
+                    "html": "<span class=\"direct-speech\"><i>JAHWEH geve u, dat u <sup class=\"note-marker\" data-note=\"16\">16</sup>rust vindt, ieder in het huis van haar <sup class=\"note-marker\" data-note=\"17\">17</sup>man!</i></span> En toen zij hen <sup class=\"note-marker\" data-note=\"18\">18</sup>kuste, hieven zij hun stem op en huilden;",
                     "sv1888": "De HEERE geve u, dat gij ruste vindt, een iegelijk in het huis van haar man! En als zij haar kuste, hieven zij haar stem op en weenden;",
                     "notes": [
                         {
@@ -782,8 +782,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Toen het nu etenstijd was, zei Boaz tot haar: Kom hier bij, en eet van het brood, en dompel uw stuk brood in de azijn. Zo zat zij neer aan de zijde van de maaiers, en hij langde haar geroosterd koren, en zij at, en werd verzadigd, en hield over.",
-                    "html": "Toen het nu etenstijd was, zei Boaz tot haar: <span class=\"direct-speech\"><i>Kom hier bij, en eet van het brood, en dompel uw stuk brood in de azijn.</i></span> Zo zat zij neer aan de zijde van de maaiers, en hij langde haar geroosterd <sup class=\"note-marker\" data-note=\"26\">26</sup>koren, en zij at, en werd verzadigd, <sup class=\"note-marker\" data-note=\"27\">27</sup>en hield over.",
+                    "text": "Toen het nu etenstijd was, zei Boaz tot haar: Kom hier bij, en eet van het brood, en dompel uw stuk brood in de azijn. Zo zat zij neer aan de zijde van de maaiers, en hij reikte haar geroosterd koren aan, en zij at, en werd verzadigd, en hield over.",
+                    "html": "Toen het nu etenstijd was, zei Boaz tot haar: <span class=\"direct-speech\"><i>Kom hier bij, en eet van het brood, en dompel uw stuk brood in de azijn.</i></span> Zo zat zij neer aan de zijde van de maaiers, en hij reikte haar geroosterd <sup class=\"note-marker\" data-note=\"26\">26</sup>koren aan, en zij at, en werd verzadigd, <sup class=\"note-marker\" data-note=\"27\">27</sup>en hield over.",
                     "sv1888": "Als het nu etenstijd was, zeide Boaz tot haar: Kom hier bij, en eet van het brood, en doop uw bete in den azijn. Zo zat zij neder aan de zijde van de maaiers, en hij langde haar geroost koren, en zij at, en werd verzadigd, en hield over.",
                     "notes": [
                         {
@@ -949,14 +949,14 @@
                 },
                 {
                     "verse": 22,
-                    "text": "En Naomi zei tot haar schoondochter Ruth: Het is goed, mijn dochter, dat u met zijn maagden uitgaat, opdat zij u niet tegenvallen in een ander veld.",
-                    "html": "En Naomi zei tot haar schoondochter Ruth: <span class=\"direct-speech\"><i>Het is goed, mijn dochter, dat u met zijn maagden uitgaat, opdat zij u niet <sup class=\"note-marker\" data-note=\"42\">42</sup>tegenvallen in een ander veld.</i></span>",
+                    "text": "En Naomi zei tot haar schoondochter Ruth: Het is goed, mijn dochter, dat u met zijn maagden uitgaat, opdat zij u niet lastigvallen in een ander veld.",
+                    "html": "En Naomi zei tot haar schoondochter Ruth: <span class=\"direct-speech\"><i>Het is goed, mijn dochter, dat u met zijn maagden uitgaat, opdat zij u niet <sup class=\"note-marker\" data-note=\"42\">42</sup>lastigvallen in een ander veld.</i></span>",
                     "sv1888": "En Naomi zeide tot haar schoondochter Ruth: Het is goed, mijn dochter, dat gij met zijn maagden uitgaat, opdat zij u niet tegenvallen in een ander veld.",
                     "notes": [
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "tegenvallen in een ander veld: Zij wil zeggen: blijf voortaan waar u zo wel bent bejegend, en ga op geen ander veld, waar u kwalijk zou mogen bejegend worden.",
+                            "text": "lastigvallen in een ander veld: Zij wil zeggen: blijf voortaan waar u zo wel bent bejegend, en ga op geen ander veld, waar u kwalijk zou mogen bejegend worden.",
                             "sv1888": "tegenvallen in een ander veld: Zij wil zeggen: blijf voortaan waar gij zo wel zijt bejegend, en ga op geen ander veld, waar gij kwalijk zoudt mogen bejegend worden."
                         }
                     ],
@@ -1435,7 +1435,7 @@
                 {
                     "verse": 6,
                     "text": "Toen zei die losser: Ik zal het voor mij niet kunnen lossen, opdat ik mijn erfdeel niet misschien verderf; lost u mijn lossing voor u; want ik zal niet kunnen lossen.",
-                    "html": "Toen zei die losser: <span class=\"direct-speech\"><i>Ik zal het voor mij niet kunnen lossen, opdat ik mijn erfdeel niet misschien verderf; <sup class=\"note-marker\" data-note=\"15\">15</sup>lost u <sup class=\"note-marker\" data-note=\"16\">16</sup>mijn lossing voor u; want ik zal niet kunnen lossen.</i></span>",
+                    "html": "Toen zei die losser: <span class=\"direct-speech\"><i>Ik zal het voor mij niet kunnen lossen, opdat ik mijn erfdeel niet misschien <sup class=\"note-marker\" data-note=\"15\">15</sup>verderf; lost u <sup class=\"note-marker\" data-note=\"16\">16</sup>mijn lossing voor u; want ik zal niet kunnen lossen.</i></span>",
                     "sv1888": "Toen zeide die losser: Ik zal het voor mij niet kunnen lossen, opdat ik mijn erfdeel niet misschien verderve; los gij mijn lossing voor u; want ik zal niet kunnen lossen.",
                     "notes": [
                         {
@@ -1455,8 +1455,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Nu was dit vanouds een gewoonheid in Israël, bij de lossing en bij de verwisseling, om de hele zaak te bevestigen, zo trok de man zijn schoen uit en gaf die aan zijn naaste; en dit was tot een getuigenis in Israël.",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>Nu was dit <sup class=\"note-marker\" data-note=\"17\">17</sup>vanouds een gewoonheid in Israël, bij de lossing en bij de <sup class=\"note-marker\" data-note=\"18\">18</sup>verwisseling, om de hele zaak te bevestigen, zo trok de man <sup class=\"note-marker\" data-note=\"19\">19</sup>zijn schoen uit en gaf die <sup class=\"note-marker\" data-note=\"20\">20</sup>aan zijn naaste; en dit was tot een <sup class=\"note-marker\" data-note=\"21\">21</sup>getuigenis in Israël.",
+                    "text": "Nu was dit vanouds een gewoonte in Israël, bij de lossing en bij de verwisseling, om de hele zaak te bevestigen, zo trok de man zijn schoen uit en gaf die aan zijn naaste; en dit was tot een getuigenis in Israël.",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>Nu was dit <sup class=\"note-marker\" data-note=\"17\">17</sup>vanouds een gewoonte in Israël, bij de lossing en bij de <sup class=\"note-marker\" data-note=\"18\">18</sup>verwisseling, om de hele zaak te bevestigen, zo trok de man <sup class=\"note-marker\" data-note=\"19\">19</sup>zijn schoen uit en gaf die <sup class=\"note-marker\" data-note=\"20\">20</sup>aan zijn naaste; en dit was tot een <sup class=\"note-marker\" data-note=\"21\">21</sup>getuigenis in Israël.",
                     "sv1888": "Nu was dit van ouds een gewoonheid in Israël, bij de lossing en bij de verwisseling, om de ganse zaak te bevestigen, zo trok de man zijn schoen uit en gaf die aan zijn naaste; en dit was tot een getuigenis in Israël.",
                     "notes": [
                         {

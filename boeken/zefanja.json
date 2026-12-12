@@ -28,7 +28,7 @@
                 {
                     "verse": 1,
                     "text": "Het woord van JAHWEH, dat gebeurd is tot Zefanja, de zoon van Cuschi, de zoon van Gedalja, de zoon van Amarja, de zoon van Hizkia; in de dagen van Josia, de zoon van Amon, de koning van Juda.",
-                    "html": "Het woord van JAHWEH, dat gebeurd is tot <sup class=\"note-marker\" data-note=\"1\">1</sup>Zefanja, de zoon <sup class=\"note-marker\" data-note=\"2\">2</sup>van Cuschi, de zoon van Gedalja, de zoon van Amarja, de zoon van Hizkia; <sup class=\"note-marker\" data-note=\"3\">3</sup>in de dagen van Josia, de zoon van Amon, de koning van Juda.",
+                    "html": "Het woord van JAHWEH, dat gebeurd is tot <sup class=\"note-marker\" data-note=\"1\">1</sup>Zefanja, de zoon van <sup class=\"note-marker\" data-note=\"2\">2</sup>Cuschi, de zoon van Gedalja, de zoon van Amarja, de zoon van Hizkia; <sup class=\"note-marker\" data-note=\"3\">3</sup>in de dagen van Josia, de zoon van Amon, de koning van Juda.",
                     "sv1888": "Het woord des HEEREN, hetwelk geschied is tot Zefanja, den zoon van Cuschi, den zoon van Gedalja, den zoon van Amarja, den zoon van Hizkia; in de dagen van Josia, den zoon van Amon, den koning van Juda.",
                     "notes": [
                         {
@@ -334,8 +334,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En er zal op die dag, spreekt JAHWEH, een stem van het gekrijt zijn van de Vispoort af, en een gehuil van het tweede gedeelte, en een grote breuk van de heuvels af.",
-                    "html": "<span class=\"god-speaks\"><i>En er zal <sup class=\"note-marker\" data-note=\"34\">34</sup>op die dag, spreekt JAHWEH, <sup class=\"note-marker\" data-note=\"35\">35</sup>een stem van het gekrijt zijn van <sup class=\"note-marker\" data-note=\"36\">36</sup>de Vispoort af, en een gehuil van <sup class=\"note-marker\" data-note=\"37\">37</sup>het tweede gedeelte, en <sup class=\"note-marker\" data-note=\"38\">38</sup>een grote breuk <sup class=\"note-marker\" data-note=\"39\">39</sup>van de heuvels af.</i></span>",
+                    "text": "En er zal op die dag, spreekt JAHWEH, een stem van het geschreeuw zijn van de Vispoort af, en een gehuil van het tweede gedeelte, en een grote ondergang van de heuvels af.",
+                    "html": "<span class=\"god-speaks\"><i>En er zal <sup class=\"note-marker\" data-note=\"34\">34</sup>op die dag, spreekt JAHWEH, <sup class=\"note-marker\" data-note=\"35\">35</sup>een stem van het geschreeuw zijn van <sup class=\"note-marker\" data-note=\"36\">36</sup>de Vispoort af, en een gehuil van <sup class=\"note-marker\" data-note=\"37\">37</sup>het tweede gedeelte, en <sup class=\"note-marker\" data-note=\"38\">38</sup>een grote ondergang <sup class=\"note-marker\" data-note=\"39\">39</sup>van de heuvels af.</i></span>",
                     "sv1888": "En er zal te dien dage, spreekt de HEERE, een stem des gekrijts zijn van de Vispoort af, en een gehuil van het tweede gedeelte, en een grote breuk van de heuvelen af.",
                     "notes": [
                         {
@@ -347,7 +347,7 @@
                         {
                             "marker": "35",
                             "kind": "explanatory",
-                            "text": "een stem van het gekrijt zijn: Te weten, van de burgers te Jeruzalem, dat ontstaat uit de inval of overval van de Chaldeeën.",
+                            "text": "een stem van het geschreeuw zijn: Te weten, van de burgers te Jeruzalem, dat ontstaat uit de inval of overval van de Chaldeeën.",
                             "sv1888": "een stem des gekrijts zijn: Te weten, der burgers te Jeruzalem, onderstaande uit den inval of overval der Chaldeën."
                         },
                         {
@@ -365,7 +365,7 @@
                         {
                             "marker": "38",
                             "kind": "explanatory",
-                            "text": "een grote breuk: Dat is, een grote jammer, ellende, moordgeschrei. Als men met zulk geweld roept en schreeuwt, dat bijna de keel scheurt of kraakt, en dat er de lucht van breekt en scheurt.",
+                            "text": "een grote ondergang: Hebreeuws, breuk; dat is, een grote jammer, ellende, moordgeschrei. Als men met zulk geweld roept en schreeuwt, dat bijna de keel scheurt of kraakt, en dat er de lucht van breekt en scheurt.",
                             "sv1888": "een grote breuk: Dat is, een grote jammer, ellende, moordgeschrei. Als men met zulk geweld roept en schreeuwt, dat schier de keel scheurt of kraakt, en dat er de lucht van breekt en scheurt."
                         },
                         {
@@ -413,7 +413,7 @@
                 {
                     "verse": 12,
                     "text": "En het zal gebeuren in die tijd, Ik zal Jeruzalem met lantaarns doorzoeken; en Ik zal bezoeking doen over de mannen, die stijf geworden zijn op hun droesem, die in hun hart zeggen: JAHWEH doet geen goed, en Hij doet geen kwaad.",
-                    "html": "<span class=\"god-speaks\"><i>En het zal gebeuren in die tijd, <sup class=\"note-marker\" data-note=\"44\">44</sup>Ik zal Jeruzalem <sup class=\"note-marker\" data-note=\"45\">45</sup>met lantaarns doorzoeken; en Ik zal bezoeking doen over <sup class=\"note-marker\" data-note=\"46\">46</sup>de mannen, <sup class=\"note-marker\" data-note=\"47\">47</sup>die stijf geworden zijn op hun droesem, die in hun hart <sup class=\"note-marker\" data-note=\"48\">48</sup>zeggen: <span class=\"direct-speech\"><i>JAHWEH doet geen goed, en Hij doet geen kwaad.</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En het zal gebeuren in die tijd, <sup class=\"note-marker\" data-note=\"44\">44</sup>Ik zal Jeruzalem <sup class=\"note-marker\" data-note=\"45\">45</sup>met lantaarns doorzoeken; en Ik zal bezoeking doen over <sup class=\"note-marker\" data-note=\"46\">46</sup>de mannen, <sup class=\"note-marker\" data-note=\"47\">47</sup>die stijf geworden zijn op hun droesem, die in hun hart zeggen: <sup class=\"note-marker\" data-note=\"48\">48</sup><span class=\"direct-speech\"><i>JAHWEH doet geen goed, en Hij doet geen kwaad.</i></span></i></span>",
                     "sv1888": "En het zal geschieden te dien tijde, Ik zal Jeruzalem met lantaarnen doorzoeken; en Ik zal bezoeking doen over de mannen, die stijf geworden zijn op hun droesem, die in hun hart zeggen: De HEERE doet geen goed, en Hij doet geen kwaad.",
                     "notes": [
                         {
@@ -1146,8 +1146,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Dit is die stad, die opspringt van vreugde, die zeker woont, die in haar hart zegt: Ik ben het, en buiten mij is geen meer; hoe is zij geworden tot woestheid, een rustplaats van de dieren! Een ieder, die daardoor trekt, zal ze aanfluiten, hij zal zijn hand bewegen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><span class=\"god-speaks\"><i>Dit is die stad, die opspringt van vreugde, <sup class=\"note-marker\" data-note=\"55\">55</sup>die zeker woont, die in haar hart zegt: <sup class=\"note-marker\" data-note=\"56\">56</sup><span class=\"direct-speech\"><i>Ik ben het, en buiten mij is geen meer; <sup class=\"note-marker\" data-note=\"57\">57</sup>hoe is zij geworden tot woestheid, een rustplaats van de dieren! Een ieder, die daardoor trekt, <sup class=\"note-marker\" data-note=\"58\">58</sup>zal ze aanfluiten, hij zal zijn hand <sup class=\"note-marker\" data-note=\"59\">59</sup>bewegen.</i></span></i></span>",
+                    "text": "Dit is die stad, die opspringt van vreugde, die zorgeloos woont, die in haar hart zegt: Ik ben het, en buiten mij is geen meer; hoe is zij geworden tot woestheid, een rustplaats van de dieren! Een ieder, die daardoor trekt, zal ze aanfluiten, hij zal zijn hand bewegen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><span class=\"god-speaks\"><i>Dit is die stad, die opspringt van vreugde, <sup class=\"note-marker\" data-note=\"55\">55</sup>die zorgeloos woont, die in haar hart zegt: <sup class=\"note-marker\" data-note=\"56\">56</sup><span class=\"direct-speech\"><i>Ik ben het, en buiten mij is geen meer; <sup class=\"note-marker\" data-note=\"57\">57</sup>hoe is zij geworden tot woestheid, een rustplaats van de dieren! Een ieder, die daardoor trekt, <sup class=\"note-marker\" data-note=\"58\">58</sup>zal ze aanfluiten, hij zal zijn hand <sup class=\"note-marker\" data-note=\"59\">59</sup>bewegen.</i></span></i></span>",
                     "sv1888": "Dit is die stad, die opspringt van vreugde, die zeker woont, die in haar hart zegt: Ik ben het, en buiten mij is geen meer; hoe is zij geworden tot woestheid, een rustplaats van het gedierte! Een ieder, die daardoor trekt, zal ze aanfluiten, hij zal zijn hand bewegen.",
                     "notes": [
                         {
@@ -1159,7 +1159,7 @@
                         {
                             "marker": "55",
                             "kind": "explanatory",
-                            "text": "die zeker woont: Die gerust is en niemand vreest.",
+                            "text": "die zorgeloos woont: Die gerust is en niemand vreest.",
                             "sv1888": "die zeker woont: Die gerust is en niemand vreest."
                         },
                         {
@@ -1211,14 +1211,14 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Wee de ijselijke, en de bevlekte, de verdrukkende stad!",
-                    "html": "Wee <sup class=\"note-marker\" data-note=\"1\">1</sup>de ijselijke, en <sup class=\"note-marker\" data-note=\"2\">2</sup>de bevlekte, <sup class=\"note-marker\" data-note=\"3\">3</sup>de verdrukkende stad!",
+                    "text": "Wee de vervuilde, en de bevlekte, de verdrukkende stad!",
+                    "html": "Wee <sup class=\"note-marker\" data-note=\"1\">1</sup>de vervuilde, en <sup class=\"note-marker\" data-note=\"2\">2</sup>de bevlekte, <sup class=\"note-marker\" data-note=\"3\">3</sup>de verdrukkende stad!",
                     "sv1888": "Wee der ijselijke, en der bevlekte, der verdrukkende stad!",
                     "notes": [
                         {
                             "marker": "1",
                             "kind": "explanatory",
-                            "text": "de ijselijke: Of, vervuilde, lasterlijke, of gierige. Anders: wee de krop, dat is, de stad die een grote krop heeft, die alles verslindt, zoals de roofvogels, die alles wat zij vinden inslokken, hetzij ruw of rauw.",
+                            "text": "de vervuilde: Of, ijselijke, lasterlijke, of gierige. Anders: wee de krop, dat is, de stad die een grote krop heeft, die alles verslindt, zoals de roofvogels, die alles wat zij vinden inslokken, hetzij ruw of rauw.",
                             "sv1888": "der ijselijke: Of, vervuilde, lasterlijke, of gierige. Anders: wee den krop, dat is, de stad die een groten krop heeft, die alles verslindt, gelijk de roofvogels, die alles wat zij vinden inslokken, hetzij ruw of rauw."
                         },
                         {

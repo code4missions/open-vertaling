@@ -32,7 +32,7 @@
                 {
                     "verse": 1,
                     "text": "Daar was een man van Ramathaim-Zofim, van het gebergte van Efraïm, van wie de naam Elkana was, een zoon van Jerocham, de zoon van Elihu, de zoon van Tochu, de zoon van Zuf, een Efrathiet.",
-                    "html": "Daar was een man van <sup class=\"note-marker\" data-note=\"1\">1</sup>Ramathaim-Zofim, <sup class=\"note-marker\" data-note=\"2\">2</sup>van het gebergte <sup class=\"note-marker\" data-note=\"3\">3</sup>van Efraïm, van wie de naam Elkana was, een zoon van Jerocham, de zoon van Elihu, de zoon van Tochu, de zoon van Zuf, een <sup class=\"note-marker\" data-note=\"4\">4</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>Efrathiet.",
+                    "html": "Daar was een man van <sup class=\"note-marker\" data-note=\"1\">1</sup>Ramathaim-Zofim, <sup class=\"note-marker\" data-note=\"2\">2</sup>van het gebergte van <sup class=\"note-marker\" data-note=\"3\">3</sup>Efraïm, van wie de naam Elkana was, een zoon van Jerocham, de zoon van Elihu, de zoon van Tochu, de zoon van Zuf, een <sup class=\"note-marker\" data-note=\"4\">4</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>Efrathiet.",
                     "sv1888": "Daar was een man van Ramathaim-zofim, van het gebergte van Efraïm, wiens naam was Elkana, een zoon van Jerocham, den zoon van Elihu, den zoon van Tochu, den zoon van Zuf, een Efrathiet.",
                     "notes": [
                         {
@@ -667,7 +667,7 @@
                 {
                     "verse": 28,
                     "text": "Daarom heb ik hem ook aan JAHWEH overgegeven al de dagen, die hij wezen zal; hij is van JAHWEH gebeden. En hij aanbad daar JAHWEH.",
-                    "html": "<span class=\"direct-speech\"><i>Daarom heb ik hem ook aan JAHWEH overgegeven <sup class=\"note-marker\" data-note=\"51\">51</sup><sup class=\"note-marker\" data-note=\"52\">52</sup>al de dagen, die hij wezen zal; hij is van JAHWEH gebeden.</i></span> En <sup class=\"note-marker\" data-note=\"53\">53</sup>hij aanbad daar JAHWEH.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom heb ik hem ook aan JAHWEH <sup class=\"note-marker\" data-note=\"51\">51</sup>overgegeven <sup class=\"note-marker\" data-note=\"52\">52</sup>al de dagen, die hij wezen zal; hij is van JAHWEH gebeden.</i></span> En <sup class=\"note-marker\" data-note=\"53\">53</sup>hij aanbad daar JAHWEH.",
                     "sv1888": "Daarom heb ik hem ook den HEERE overgegeven al de dagen, die hij wezen zal; hij is van den HEERE gebeden. En hij bad aldaar den HEERE aan.",
                     "notes": [
                         {
@@ -1199,20 +1199,20 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En sloeg in de teil, of in de ketel, of in de pan, of in de pot; al wat de krauwel optrok, dat nam de priester voor zich. Zo deden zij aan al de Israëlieten, die te Silo kwamen.",
-                    "html": "En sloeg in de teil, of in de ketel, of in de pan, of in de pot; <sup class=\"note-marker\" data-note=\"31\">31</sup>al wat de krauwel optrok, dat nam de priester <sup class=\"note-marker\" data-note=\"32\">32</sup>voor zich. Zo deden zij aan <sup class=\"note-marker\" data-note=\"33\">33</sup>al de Israëlieten, die te Silo kwamen.",
+                    "text": "En sloeg in het wasvat, of in de ketel, of in de pan, of in de pot; al wat de vork optrok, dat nam de priester voor zich. Zo deden zij aan al de Israëlieten, die te Silo kwamen.",
+                    "html": "En sloeg in het wasvat, of in de ketel, of in de pan, of in de pot; <sup class=\"note-marker\" data-note=\"31\">31</sup>al wat de vork optrok, dat nam de priester <sup class=\"note-marker\" data-note=\"32\">32</sup>voor zich. Zo deden zij aan <sup class=\"note-marker\" data-note=\"33\">33</sup>al de Israëlieten, die te Silo kwamen.",
                     "sv1888": "En sloeg in de teile, of in den ketel, of in de pan, of in den pot; al wat de krauwel optrok, dat nam de priester voor zich. Alzo deden zij aan al de Israëlieten, die te Silo kwamen.",
                     "notes": [
                         {
                             "marker": "31",
                             "kind": "explanatory",
-                            "text": "al wat de krauwel optrok: God had de priesters zekere delen of stukken van de beesten, die geofferd werden, tot hun voedsel gegeven; te weten, de borst en de rechterschouder, Ex. 29:27 , 29:28 , en Lev. 7:31 , 7:32 , 7:33 , maar zij mochten niet nemen wat hun beliefde, of wat de gaffel hun gaf; ook moest het deel, dat de priesters toekwam, eerst voor de Heer opgeheven en bewogen worden; Lev. 7:34 .",
+                            "text": "al wat de vork optrok: God had de priesters zekere delen of stukken van de beesten, die geofferd werden, tot hun voedsel gegeven; te weten, de borst en de rechterschouder, Ex. 29:27 , 29:28 , en Lev. 7:31 , 7:32 , 7:33 , maar zij mochten niet nemen wat hun beliefde, of wat de gaffel hun gaf; ook moest het deel, dat de priesters toekwam, eerst voor de Heer opgeheven en bewogen worden; Lev. 7:34 .",
                             "sv1888": "al wat de krauwel optrok: God had den priesters zekere delen of stukken der beesten, die geofferd werden, tot hun spijs gegeven; te weten, de borst en den rechterschouder, Exod. 29:27 , 29:28 , en Lev. 7:31 , 7:32 , 7:33 , maar zij mochten niet nemen wat hun beliefde, of wat de gaffel hun gaaf; ook moest het deel, hetwelk den priesters toekwam, eerst voor den Heere opgeheven en bewogen worden; Lev. 7:34 . Exodus 29:27 : En gij zult de borst des beweegoffers heiligen, en den schouder des hefoffers, die bewogen, en die opgeheven zal zijn van den ram des vuloffers, van hetgeen dat Aärons, en van hetgeen dat zijner zonen is. Exodus 29:28 : En het zal voor Aäron en zijn zonen zijn tot een eeuwige inzetting vanwege de kinderen Israëls; want het is een hefoffer; en het hefoffer vanwege de kinderen Israëls zal zijn van hun dankofferen; hun hefoffer zal voor den HEERE zijn. Leviticus 7:31 : En de priester zal dat vet op het altaar aansteken; doch de borst zal voor Aäron en zijn zonen zijn. Leviticus 7:32 : Gij zult ook den rechterschouder tot een hefoffer den priester geven, uit uw dankofferen. Leviticus 7:33 : Wie uit de zonen van Aäron het bloed des dankoffers en het vet offert, dien zal de rechterschouder ten dele zijn. Leviticus 7:34 : Want de beweegborst en den hefschouder heb Ik van de kinderen Israëls uit hun dankofferen genomen, en heb dezelve aan Aäron, den priester, en aan zijn zonen, tot een eeuwige inzetting gegeven, van de kinderen Israëls."
                         },
                         {
                             "marker": "32",
                             "kind": "explanatory",
-                            "text": "voor zich: Of, daarmee; te weten, met de krauwel.",
+                            "text": "voor zich: Of, daarmee; te weten, met de vork.",
                             "sv1888": "voor zich: Of, daarmede; te weten, met den krauwel."
                         },
                         {
@@ -2058,8 +2058,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En JAHWEH zei tot Samuël: Zie, Ik doe één ding in Israël, dat al wie het horen zal, hem zullen zijn beide oren klinken.",
-                    "html": "En JAHWEH zei tot Samuël: <span class=\"god-speaks\"><i>Zie, Ik doe <sup class=\"note-marker\" data-note=\"12\">12</sup>één ding in Israël, dat al wie het horen zal<sup class=\"note-marker\" data-note=\"b\">b</sup>, <sup class=\"note-marker\" data-note=\"13\">13</sup>hem zullen zijn beide oren klinken.</i></span>",
+                    "text": "En JAHWEH zei tot Samuël: Zie, Ik doe één ding in Israël, dat al wie het horen zal, hem zullen zijn beide oren tuiten.",
+                    "html": "En JAHWEH zei tot Samuël: <span class=\"god-speaks\"><i>Zie, Ik doe <sup class=\"note-marker\" data-note=\"12\">12</sup>één ding in Israël, dat al wie het horen zal<sup class=\"note-marker\" data-note=\"b\">b</sup>, <sup class=\"note-marker\" data-note=\"13\">13</sup>hem zullen zijn beide oren tuiten.</i></span>",
                     "sv1888": "En de HEERE zeide tot Samuël: Zie, Ik doe een ding in Israël, dat al wie het horen zal, dien zullen zijn beide oren klinken.",
                     "notes": [
                         {
@@ -2157,7 +2157,7 @@
                 {
                     "verse": 14,
                     "text": "Daarom dan heb Ik het huis van Eli gezworen: Zo de ongerechtigheid van het huis van Eli tot in eeuwigheid zal verzoend worden door slachtoffer of door voedseloffer!",
-                    "html": "<span class=\"god-speaks\"><i>Daarom dan heb Ik het huis van Eli gezworen: Zo de ongerechtigheid van <sup class=\"note-marker\" data-note=\"18\">18</sup>het huis van Eli tot in eeuwigheid <sup class=\"note-marker\" data-note=\"19\">19</sup>zal verzoend worden door slachtoffer of door voedseloffer!</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Daarom dan heb Ik het huis van Eli gezworen: <sup class=\"note-marker\" data-note=\"18\">18</sup>Zo de ongerechtigheid van het huis van Eli tot in eeuwigheid <sup class=\"note-marker\" data-note=\"19\">19</sup>zal verzoend worden door slachtoffer of door voedseloffer!</i></span>",
                     "sv1888": "Daarom dan heb Ik het huis van Eli gezworen: Zo de ongerechtigheid van het huis van Eli tot in eeuwigheid zal verzoend worden door slachtoffer of door spijsoffer!",
                     "notes": [
                         {
@@ -2289,7 +2289,7 @@
                 {
                     "verse": 1,
                     "text": "En het woord van Samuël kwam tot geheel Israël. En Israël trok uit, de Filistijnen tegemoet, ten strijde, en sloeg zijn kamp op bij Eben-Haëzer, maar de Filistijnen sloegen hun kamp op bij Afek.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"1\">1</sup>het woord van Samuël kwam tot geheel Israël. En Israël trok uit, de Filistijnen tegemoet, ten strijde, en sloeg zijn kamp op bij Eben-Haëzer, maar de Filistijnen sloegen hun kamp op <sup class=\"note-marker\" data-note=\"2\">2</sup>bij Afek.<sup class=\"note-marker\" data-note=\"3\">3</sup>",
+                    "html": "En <sup class=\"note-marker\" data-note=\"1\">1</sup>het woord van Samuël kwam tot geheel Israël. En Israël trok uit, de Filistijnen tegemoet, ten strijde, en sloeg zijn kamp op bij <sup class=\"note-marker\" data-note=\"2\">2</sup>Eben-Haëzer, maar de Filistijnen sloegen hun kamp op bij <sup class=\"note-marker\" data-note=\"3\">3</sup>Afek.",
                     "sv1888": "En het woord van Samuël geschiedde aan gans Israël. En Israël toog uit, den Filistijnen tegemoet, ten strijde, en legerde zich bij Eben-Haëzer, maar de Filistijnen legerden zich bij Afek.",
                     "notes": [
                         {
@@ -2343,7 +2343,7 @@
                 {
                     "verse": 3,
                     "text": "Toen het volk terug in het leger gekomen was, zo zeiden de oudsten van Israël: Waarom heeft ons JAHWEH vandaag geslagen voor het aangezicht van de Filistijnen? Laat ons van Silo tot ons nemen de ark van het verbond van JAHWEH, en laat die in het midden van ons komen, opdat zij ons verlost van de hand van onze vijanden.",
-                    "html": "Toen het volk terug in het leger gekomen was, zo zeiden de oudsten van Israël: <span class=\"direct-speech\"><i>Waarom heeft ons JAHWEH vandaag geslagen voor het aangezicht van de <sup class=\"note-marker\" data-note=\"7\">7</sup>Filistijnen? Laat ons van Silo tot ons nemen de ark van het verbond van JAHWEH, en laat die in het midden van ons komen, opdat zij ons verlost van de hand van onze vijanden.</i></span>",
+                    "html": "Toen het volk terug in het leger gekomen was, zo zeiden de oudsten van Israël: <span class=\"direct-speech\"><i>Waarom heeft ons JAHWEH vandaag geslagen voor het aangezicht van de Filistijnen? <sup class=\"note-marker\" data-note=\"7\">7</sup>Laat ons van Silo tot ons nemen de ark van het verbond van JAHWEH, en laat die in het midden van ons komen, opdat zij ons verlost van de hand van onze vijanden.</i></span>",
                     "sv1888": "Als het volk wederom in het leger gekomen was, zo zeiden de oudsten van Israël: Waarom heeft ons de HEERE heden geslagen voor het aangezicht der Filistijnen? Laat ons van Silo tot ons nemen de ark des verbonds des HEEREN, en laat die in het midden van ons komen, opdat zij ons verlosse van de hand onzer vijanden.",
                     "notes": [
                         {
@@ -3135,8 +3135,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Waarom toch zou u uw hart verzwaren, zoals de Egyptenaren en Farao hun hart verzwaard hebben? Hebben zij niet, toen Hij wonderlijk met hen gehandeld had, hen laten trekken, dat zij heengingen?",
-                    "html": "Waarom toch zou u uw hart verzwaren, zoals de <sup class=\"note-marker\" data-note=\"14\">14</sup>Egyptenaren en Farao hun hart verzwaard hebben? Hebben zij niet, <sup class=\"note-marker\" data-note=\"15\">15</sup>toen Hij <sup class=\"note-marker\" data-note=\"a\">a</sup>wonderlijk met <sup class=\"note-marker\" data-note=\"16\">16</sup>hen gehandeld had, <sup class=\"note-marker\" data-note=\"17\">17</sup>hen laten trekken, dat zij <sup class=\"note-marker\" data-note=\"18\">18</sup>heengingen?",
+                    "text": "Waarom toch zou u uw hart onvermurwbaar maken, zoals de Egyptenaren en Farao hun hart onvermurwbaar gemaakt hebben? Hebben zij niet, toen Hij wonderlijk met hen gehandeld had, hen laten trekken, dat zij heengingen?",
+                    "html": "Waarom toch zou u uw hart onvermurwbaar maken, zoals <sup class=\"note-marker\" data-note=\"14\">14</sup>de Egyptenaren en Farao hun hart onvermurwbaar gemaakt hebben? Hebben zij niet, <sup class=\"note-marker\" data-note=\"15\">15</sup>toen Hij <sup class=\"note-marker\" data-note=\"a\">a</sup>wonderlijk met <sup class=\"note-marker\" data-note=\"16\">16</sup>hen gehandeld had, <sup class=\"note-marker\" data-note=\"17\">17</sup>hen laten trekken, dat zij <sup class=\"note-marker\" data-note=\"18\">18</sup>heengingen?",
                     "sv1888": "Waarom toch zoudt gijlieden uw hart verzwaren, gelijk de Egyptenaars en Farao hun hart verzwaard hebben? Hebben zij niet, toen Hij wonderlijk met hen gehandeld had, hen laten trekken, dat zij heengingen?",
                     "notes": [
                         {
@@ -3387,8 +3387,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Ook gouden muizen, naar het getal van alle steden van de Filistijnen, onder de vijf vorsten, van de versterkte steden af tot aan de landvlekken; en tot aan Abel, de grote steen, waarop zij de ark van JAHWEH neergesteld hadden, die tot op deze dag is op de akker van Jozua, de Beth-Semiet.",
-                    "html": "Ook gouden muizen, naar het getal van alle steden van de Filistijnen, onder de vijf vorsten, van de versterkte steden af tot aan de landvlekken; en tot aan <sup class=\"note-marker\" data-note=\"36\">36</sup>Abel, de grote steen, waarop zij de ark van JAHWEH neergesteld hadden, <sup class=\"note-marker\" data-note=\"37\">37</sup>die tot op deze dag is op de akker van Jozua, de Beth-Semiet.",
+                    "text": "Ook gouden muizen, naar het getal van alle steden van de Filistijnen, onder de vijf vorsten, van de versterkte steden af tot aan de onbemuurde dorpen; en tot aan Abel, de grote steen, waarop zij de ark van JAHWEH neergesteld hadden, die tot op deze dag is op de akker van Jozua, de Beth-Semiet.",
+                    "html": "Ook gouden muizen, naar het getal van alle steden van de Filistijnen, onder de vijf vorsten, van de versterkte steden af tot aan de onbemuurde dorpen; en tot aan <sup class=\"note-marker\" data-note=\"36\">36</sup>Abel, de grote steen, waarop zij de ark van JAHWEH neergesteld hadden, <sup class=\"note-marker\" data-note=\"37\">37</sup>die tot op deze dag is op de akker van Jozua, de Beth-Semiet.",
                     "sv1888": "Ook gouden muizen, naar het getal van alle steden der Filistijnen, onder de vijf vorsten, van de vaste steden af tot aan de landvlekken; en tot aan Abel, den groten steen, op denwelken zij de ark des HEEREN nedergesteld hadden, die tot op dezen dag is op den akker van Jozua, den Beth-semiet.",
                     "notes": [
                         {
@@ -4215,7 +4215,7 @@
                 {
                     "verse": 15,
                     "text": "En uw zaad, en uw wijngaarden zal hij vertienen, en hij zal ze aan zijn hovelingen, en aan zijn knechten geven.",
-                    "html": "<span class=\"direct-speech\"><i>En <sup class=\"note-marker\" data-note=\"21\">21</sup>uw zaad, en uw wijngaarden zal hij vertienen, en hij zal ze aan <sup class=\"note-marker\" data-note=\"22\">22</sup>zijn hovelingen, en aan zijn knechten geven.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En <sup class=\"note-marker\" data-note=\"21\">21</sup>uw zaad, en uw wijngaarden zal hij vertienen, en hij zal ze aan zijn <sup class=\"note-marker\" data-note=\"22\">22</sup>hovelingen, en aan zijn knechten geven.</i></span>",
                     "sv1888": "En uw zaad, en uw wijngaarden zal hij vertienen, en hij zal ze aan zijn hovelingen, en aan zijn knechten geven.",
                     "notes": [
                         {
@@ -4387,7 +4387,7 @@
                 {
                     "verse": 4,
                     "text": "Hij dan ging door het gebergte van Efraïm, en hij ging door het land van Salisa, maar zij vonden ze niet; daarna gingen zij door het land van Sahalim, maar zij waren er niet; verder ging hij door het land van Jemini, maar zij vonden ze niet.",
-                    "html": "Hij dan ging door het gebergte van Efraïm, en hij ging door het land <sup class=\"note-marker\" data-note=\"5\">5</sup>van Salisa, maar zij vonden ze niet; daarna gingen zij door het land <sup class=\"note-marker\" data-note=\"6\">6</sup>van Sahalim, maar zij waren er niet; verder ging hij <sup class=\"note-marker\" data-note=\"7\">7</sup>door het land van Jemini, maar zij vonden ze niet.",
+                    "html": "Hij dan ging door het gebergte van Efraïm, en hij ging door het land van <sup class=\"note-marker\" data-note=\"5\">5</sup>Salisa, maar zij vonden ze niet; daarna gingen zij door het land van <sup class=\"note-marker\" data-note=\"6\">6</sup>Sahalim, maar zij waren er niet; verder ging hij <sup class=\"note-marker\" data-note=\"7\">7</sup>door het land van Jemini, maar zij vonden ze niet.",
                     "sv1888": "Hij dan ging door het gebergte van Efraïm, en hij ging door het land van Salisa, maar zij vonden ze niet; daarna gingen zij door het land van Sahalim, maar zij waren er niet; verder ging hij door het land van Jemini, doch zij vonden ze niet.",
                     "notes": [
                         {
@@ -4629,7 +4629,7 @@
                 {
                     "verse": 14,
                     "text": "Zo gingen zij op in de stad. Toen zij in het midden van de stad kwamen, zie, zo ging Samuël uit hun tegemoet, om op te gaan naar de hoogte.",
-                    "html": "Zo gingen zij op in de stad. Toen zij in het midden van de stad kwamen, zie, <sup class=\"note-marker\" data-note=\"28\">28</sup>zo ging Samuël uit hun tegemoet, om op te gaan naar de hoogte.",
+                    "html": "Zo gingen zij op in de stad. Toen zij in het midden van de stad kwamen, zie, zo <sup class=\"note-marker\" data-note=\"28\">28</sup>ging Samuël uit hun tegemoet, om op te gaan naar de hoogte.",
                     "sv1888": "Alzo gingen zij op in de stad. Toen zij in het midden der stad kwamen, ziet, zo ging Samuël uit hun tegemoet, om op te gaan naar de hoogte.",
                     "notes": [
                         {
@@ -4678,8 +4678,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Morgen ongeveer deze tijd zal Ik tot u zenden een man uit het land van Benjamin, die zult u tot voorganger zalven over Mijn volk Israël; en hij zal Mijn volk verlossen uit de hand van de Filistijnen, want Ik heb Mijn volk aangezien, omdat het geroep daarvan tot Mij gekomen is.",
-                    "html": "<span class=\"god-speaks\"><i>Morgen ongeveer deze tijd zal Ik <sup class=\"note-marker\" data-note=\"31\">31</sup>tot u zenden een man uit het land van Benjamin, die zult u tot voorganger zalven over Mijn volk Israël; en hij zal Mijn volk verlossen uit de hand van de Filistijnen, want Ik heb Mijn volk aangezien, omdat het geroep daarvan tot Mij gekomen is.</i></span>",
+                    "text": "Morgen ongeveer deze tijd zal Ik tot u zenden een man uit het land van Benjamin, die zult u tot vorst zalven over Mijn volk Israël; en hij zal Mijn volk verlossen uit de hand van de Filistijnen, want Ik heb Mijn volk aangezien, omdat het geroep daarvan tot Mij gekomen is.",
+                    "html": "<span class=\"god-speaks\"><i>Morgen ongeveer deze tijd zal Ik <sup class=\"note-marker\" data-note=\"31\">31</sup>tot u zenden een man uit het land van Benjamin, die zult u tot vorst zalven over Mijn volk Israël; en hij zal Mijn volk verlossen uit de hand van de Filistijnen, want Ik heb Mijn volk aangezien, omdat het geroep daarvan tot Mij gekomen is.</i></span>",
                     "sv1888": "Morgen omtrent dezen tijd zal Ik tot u zenden een man uit het land van Benjamin, dien zult gij ten voorganger zalven over Mijn volk Israël; en hij zal Mijn volk verlossen uit der Filistijnen hand, want Ik heb Mijn volk aangezien, dewijl deszelfs geroep tot Mij gekomen is.",
                     "notes": [
                         {
@@ -4938,8 +4938,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Toen nam Samuël een oliekruik, en goot ze uit op zijn hoofd, en kuste hem, en zei: Is het niet zo, dat JAHWEH u tot een voorganger over Zijn erfdeel gezalfd heeft?",
-                    "html": "Toen nam Samuël een <sup class=\"note-marker\" data-note=\"1\">1</sup>oliekruik, en <sup class=\"note-marker\" data-note=\"2\">2</sup>goot ze uit op zijn hoofd, en <sup class=\"note-marker\" data-note=\"3\">3</sup>kuste hem, en zei: <span class=\"direct-speech\"><i>Is het niet zo, dat JAHWEH u <sup class=\"note-marker\" data-note=\"a\">a</sup>tot een voorganger <sup class=\"note-marker\" data-note=\"4\">4</sup>over Zijn erfdeel gezalfd heeft?</i></span>",
+                    "text": "Toen nam Samuël een oliekruik, en goot ze uit op zijn hoofd, en kuste hem, en zei: Is het niet zo, dat JAHWEH u tot een vorst over Zijn erfdeel gezalfd heeft?",
+                    "html": "Toen nam Samuël een <sup class=\"note-marker\" data-note=\"1\">1</sup>oliekruik, en <sup class=\"note-marker\" data-note=\"2\">2</sup>goot ze uit op zijn hoofd, en <sup class=\"note-marker\" data-note=\"3\">3</sup>kuste hem, en zei: <span class=\"direct-speech\"><i>Is het niet zo, dat JAHWEH u <sup class=\"note-marker\" data-note=\"a\">a</sup>tot een vorst <sup class=\"note-marker\" data-note=\"4\">4</sup>over Zijn erfdeel gezalfd heeft?</i></span>",
                     "sv1888": "Toen nam Samuël een oliekruik, en goot ze uit op zijn hoofd, en kuste hem, en zeide: Is het niet alzo, dat de HEERE u tot een voorganger over Zijn erfdeel gezalfd heeft?",
                     "notes": [
                         {
@@ -5070,8 +5070,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Daarna zult u komen op de heuvel van God, waar bezettingen van de Filistijnen zijn; en het zal gebeuren, als u daar in de stad komt, zo zult u ontmoeten een hoop profeten, die van de hoogte afkomen, en voor hun aangezichten luiten, en trommels, en pijpen, en harpen, en zij zullen profeteren.",
-                    "html": "<span class=\"direct-speech\"><i>Daarna zult u komen <sup class=\"note-marker\" data-note=\"10\">10</sup>op de heuvel van God, waar bezettingen van de Filistijnen zijn<sup class=\"note-marker\" data-note=\"11\">11</sup>; en het zal gebeuren, als u daar in de stad komt, zo zult u ontmoeten <sup class=\"note-marker\" data-note=\"12\">12</sup>een hoop profeten, <sup class=\"note-marker\" data-note=\"c\">c</sup>die van de hoogte afkomen, en voor hun aangezichten <sup class=\"note-marker\" data-note=\"13\">13</sup>luiten, en trommels, en pijpen, en harpen, en zij <sup class=\"note-marker\" data-note=\"14\">14</sup>zullen <sup class=\"note-marker\" data-note=\"d\">d</sup>profeteren.</i></span>",
+                    "text": "Daarna zult u komen op de heuvel van God, waar bezettingen van de Filistijnen zijn; en het zal gebeuren, als u daar in de stad komt, zo zult u ontmoeten een hoop profeten, die van de hoogte afkomen, en voor hun aangezichten luiten, en trommels, en fluiten, en harpen, en zij zullen profeteren.",
+                    "html": "<span class=\"direct-speech\"><i>Daarna zult u komen <sup class=\"note-marker\" data-note=\"10\">10</sup>op de heuvel van God, waar bezettingen van de Filistijnen zijn<sup class=\"note-marker\" data-note=\"11\">11</sup>; en het zal gebeuren, als u daar in de stad komt, zo zult u ontmoeten <sup class=\"note-marker\" data-note=\"12\">12</sup>een hoop profeten, <sup class=\"note-marker\" data-note=\"c\">c</sup>die van de hoogte afkomen, en voor hun aangezichten <sup class=\"note-marker\" data-note=\"13\">13</sup>luiten, en trommels, en fluiten, en harpen, en zij <sup class=\"note-marker\" data-note=\"14\">14</sup>zullen <sup class=\"note-marker\" data-note=\"d\">d</sup>profeteren.</i></span>",
                     "sv1888": "Daarna zult gij komen op den heuvel Gods, waar der Filistijnen bezettingen zijn; en het zal geschieden, als gij aldaar in de stad komt, zo zult gij ontmoeten een hoop profeten, van de hoogte afkomende, en voor hun aangezichten luiten, en trommelen, en pijpen, en harpen, en zij zullen profeteren.",
                     "notes": [
                         {
@@ -5107,7 +5107,7 @@
                         {
                             "marker": "13",
                             "kind": "explanatory",
-                            "text": "luiten, en trommels, en pijpen, en harpen: Met deze muziekinstrumenten verkwikten zij zich en verwekten hun geest om te profeteren. Zie een dergelijk exempel 2 Kon. 3:15 . In het Hebreeuws, כִנּ֔וֹר, staan deze woorden in het eenvoudig getal.",
+                            "text": "luiten, en trommels, en fluiten, en harpen: Met deze muziekinstrumenten verkwikten zij zich en verwekten hun geest om te profeteren. Zie een dergelijk exempel 2 Kon. 3:15 . In het Hebreeuws, כִנּ֔וֹר, staan deze woorden in het eenvoudig getal.",
                             "sv1888": "luiten, en trommelen, en pijpen, en harpen: Met deze muziekinstrumenten verkwikten zij zich en verwekten hun geest om te profeteren. Zie een dergelijk exempel 2 Kon. 3:15 . In het Hebreeuws, כִנּ֔וֹר, staan deze woorden in het eenvoudig getal. 2 Koningen 3:15 : Nu dan, brengt mij een speelman. En het geschiedde, als de speelman op de snaren speelde, dat de hand des HEEREN op hem kwam."
                         },
                         {
@@ -5468,8 +5468,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Toen nu Samuël al de stammen van Israël had doen naderen, zo is de stam van Benjamin geraakt.",
-                    "html": "Toen nu Samuël al de stammen van Israël <sup class=\"note-marker\" data-note=\"35\">35</sup>had doen naderen, <sup class=\"note-marker\" data-note=\"l\">l</sup>zo is de stam van Benjamin <sup class=\"note-marker\" data-note=\"36\">36</sup>geraakt.",
+                    "text": "Toen nu Samuël al de stammen van Israël had doen naderen, zo is de stam van Benjamin aangewezen.",
+                    "html": "Toen nu Samuël al de stammen van Israël <sup class=\"note-marker\" data-note=\"35\">35</sup>had doen naderen, <sup class=\"note-marker\" data-note=\"l\">l</sup>zo is de stam van Benjamin <sup class=\"note-marker\" data-note=\"36\">36</sup>aangewezen.",
                     "sv1888": "Toen nu Samuël al de stammen van Israël had doen naderen, zo is de stam van Benjamin geraakt.",
                     "notes": [
                         {
@@ -5503,8 +5503,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Toen hij de stam van Benjamin deed aankomen naar zijn geslachten, zo werd het geslacht van Matri geraakt; en Saul, de zoon van Kis, werd geraakt. En zij zochten hem, maar hij werd niet gevonden.",
-                    "html": "Toen hij de stam van Benjamin deed aankomen naar zijn geslachten, zo werd het geslacht van Matri geraakt; en Saul, de zoon van Kis, werd geraakt. En zij zochten hem, maar hij werd niet gevonden.",
+                    "text": "Toen hij de stam van Benjamin deed aankomen naar zijn geslachten, zo werd het geslacht van Matri aangewezen; en Saul, de zoon van Kis, werd aangewezen. En zij zochten hem, maar hij werd niet gevonden.",
+                    "html": "Toen hij de stam van Benjamin deed aankomen naar zijn geslachten, zo werd het geslacht van Matri aangewezen; en Saul, de zoon van Kis, werd aangewezen. En zij zochten hem, maar hij werd niet gevonden.",
                     "sv1888": "Toen hij den stam van Benjamin deed aankomen naar zijn geslachten, zo werd het geslacht van Matri geraakt; en Saul, de zoon van Kis, werd geraakt. En zij zochten hem, maar hij werd niet gevonden.",
                     "notes": [],
                     "references": []
@@ -5804,8 +5804,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En hij nam een paar runderen, en hieuw ze in stukken, en hij zond ze in alle gebied van Israël door de hand van de boden, en zei: Die niet zelf uittrekt achter Saul en achter Samuël, zo zal men zijn runderen doen. Toen viel de vrees voor JAHWEH op het volk, en zij gingen uit als één man.",
-                    "html": "En hij nam een paar runderen, en hieuw ze in stukken, en hij <sup class=\"note-marker\" data-note=\"11\">11</sup>zond ze in alle gebied van Israël door de hand van de <sup class=\"note-marker\" data-note=\"12\">12</sup>boden, en zei: <span class=\"direct-speech\"><i>Die niet zelf uittrekt achter Saul en achter <sup class=\"note-marker\" data-note=\"13\">13</sup>Samuël, zo zal men zijn runderen doen.</i></span> Toen viel <sup class=\"note-marker\" data-note=\"14\">14</sup>de vrees voor JAHWEH op het volk, en zij <sup class=\"note-marker\" data-note=\"a\">a</sup>gingen uit als één man.",
+                    "text": "En hij nam een paar runderen, en hakte ze in stukken, en hij zond ze in alle gebied van Israël door de hand van de boden, en zei: Die niet zelf uittrekt achter Saul en achter Samuël, zo zal men zijn runderen doen. Toen viel de vrees voor JAHWEH op het volk, en zij gingen uit als één man.",
+                    "html": "En hij nam een paar runderen, en hakte ze in stukken, en hij <sup class=\"note-marker\" data-note=\"11\">11</sup>zond ze in alle gebied van Israël door de hand van de <sup class=\"note-marker\" data-note=\"12\">12</sup>boden, en zei: <span class=\"direct-speech\"><i>Die niet zelf uittrekt achter Saul en achter <sup class=\"note-marker\" data-note=\"13\">13</sup>Samuël, zo zal men zijn runderen doen.</i></span> Toen viel <sup class=\"note-marker\" data-note=\"14\">14</sup>de vrees voor JAHWEH op het volk, en zij <sup class=\"note-marker\" data-note=\"a\">a</sup>gingen uit als één man.",
                     "sv1888": "En hij nam een paar runderen, en hieuw ze in stukken, en hij zond ze in alle landpalen van Israël door de hand der boden, zeggende: Die niet zelf uittrekt achter Saul en achter Samuël, alzo zal men zijn runderen doen. Toen viel de vreze des HEEREN op het volk, en zij gingen uit als een enig man.",
                     "notes": [
                         {
@@ -5908,8 +5908,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Het gebeurde nu op de volgende dag, dat Saul het volk stelde in drie hopen, en zij kwamen in het midden van het leger, in de morgenwake, en zij sloegen Ammon, totdat de dag heet werd; en het gebeurde, dat de overigen zo verstrooid werden, dat er onder hen geen twee samen bleven.",
-                    "html": "Het gebeurde nu <sup class=\"note-marker\" data-note=\"20\">20</sup>op de volgende dag, dat Saul het volk stelde in drie <sup class=\"note-marker\" data-note=\"21\">21</sup>hopen, en zij kwamen in het midden <sup class=\"note-marker\" data-note=\"22\">22</sup>van het leger, in <sup class=\"note-marker\" data-note=\"23\">23</sup>de morgenwake, en zij sloegen Ammon, totdat de dag heet werd; en het gebeurde, dat de overigen zo verstrooid werden, dat er onder hen geen twee samen bleven.",
+                    "text": "Het gebeurde nu op de volgende dag, dat Saul het volk stelde in drie groepen, en zij kwamen in het midden van het leger, in de morgenwake, en zij sloegen Ammon, totdat de dag heet werd; en het gebeurde, dat de overigen zo verstrooid werden, dat er onder hen geen twee samen bleven.",
+                    "html": "Het gebeurde nu <sup class=\"note-marker\" data-note=\"20\">20</sup>op de volgende dag, dat Saul het volk stelde in drie <sup class=\"note-marker\" data-note=\"21\">21</sup>groepen, en zij kwamen in het midden <sup class=\"note-marker\" data-note=\"22\">22</sup>van het leger, in <sup class=\"note-marker\" data-note=\"23\">23</sup>de morgenwake, en zij sloegen Ammon, totdat de dag heet werd; en het gebeurde, dat de overigen zo verstrooid werden, dat er onder hen geen twee samen bleven.",
                     "sv1888": "Het geschiedde nu des anderen daags, dat Saul het volk stelde in drie hopen, en zij kwamen in het midden des legers, in de morgenwake, en zij sloegen Ammon, totdat de dag heet werd; en het geschiedde, dat de overigen alzo verstrooid werden, dat er onder hen geen twee te zamen bleven.",
                     "notes": [
                         {
@@ -6284,8 +6284,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En JAHWEH zond Jerubbaäl, en Bedan, en Jeftha, en Samuël, en Hij rukte u uit de hand van uw vijanden rondom, zodat u zeker woonde.",
-                    "html": "<span class=\"direct-speech\"><i>En JAHWEH zond <sup class=\"note-marker\" data-note=\"14\">14</sup><sup class=\"note-marker\" data-note=\"g\">g</sup>Jerubbaäl, en <sup class=\"note-marker\" data-note=\"15\">15</sup><sup class=\"note-marker\" data-note=\"h\">h</sup>Bedan, en <sup class=\"note-marker\" data-note=\"i\">i</sup>Jeftha, en Samuël, en Hij rukte u uit de hand van uw vijanden rondom, zodat u zeker woonde.</i></span>",
+                    "text": "En JAHWEH zond Jerubbaäl, en Bedan, en Jeftha, en Samuël, en Hij rukte u uit de hand van uw vijanden rondom, zodat u veilig woonde.",
+                    "html": "<span class=\"direct-speech\"><i>En JAHWEH zond <sup class=\"note-marker\" data-note=\"14\">14</sup><sup class=\"note-marker\" data-note=\"g\">g</sup>Jerubbaäl, en <sup class=\"note-marker\" data-note=\"15\">15</sup><sup class=\"note-marker\" data-note=\"h\">h</sup>Bedan, en <sup class=\"note-marker\" data-note=\"i\">i</sup>Jeftha, en Samuël, en Hij rukte u uit de hand van uw vijanden rondom, zodat u veilig woonde.</i></span>",
                     "sv1888": "En de HEERE zond Jerubbaäl, en Bedan, en Jeftha, en Samuël, en Hij rukte u uit de hand uwer vijanden rondom, alzo dat gij zeker woondet.",
                     "notes": [
                         {
@@ -6750,8 +6750,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Toen de mannen van Israël zagen, dat zij in nood waren (want het volk was benauwd), zo verborg zich het volk in de grotten, en in de doornbossen, en in de steenklippen, en in de vestingen, en in de putten.",
-                    "html": "Toen de mannen van Israël zagen, dat zij in nood waren (want het volk was benauwd), zo verborg zich <sup class=\"note-marker\" data-note=\"16\">16</sup>het volk in de grotten, en in de doornbossen, en in de steenklippen, en in de vestingen, en in de putten.",
+                    "text": "Toen de mannen van Israël zagen, dat zij in nood waren (want het volk was benauwd), zo verborg zich het volk in de grotten, en in de doornbossen, en in de steenrotsen, en in de vestingen, en in de putten.",
+                    "html": "Toen de mannen van Israël zagen, dat zij in nood waren (want het volk was benauwd), zo verborg zich <sup class=\"note-marker\" data-note=\"16\">16</sup>het volk in de grotten, en in de doornbossen, en in de steenrotsen, en in de vestingen, en in de putten.",
                     "sv1888": "Toen de mannen van Israël zagen, dat zij in nood waren (want het volk was benauwd), zo verborg zich het volk in de spelonken, en in de doornbossen, en in de steenklippen, en in de vestingen, en in de putten.",
                     "notes": [
                         {
@@ -6924,8 +6924,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Maar nu zal uw rijk niet bestaan. JAHWEH heeft Zich een man gezocht naar Zijn hart, en JAHWEH heeft hem geboden een voorganger te zijn over Zijn volk, omdat u niet gehouden hebt, wat JAHWEH u geboden had.",
-                    "html": "<span class=\"direct-speech\"><i>Maar nu zal uw rijk niet bestaan. <sup class=\"note-marker\" data-note=\"33\">33</sup>JAHWEH heeft Zich <sup class=\"note-marker\" data-note=\"34\">34</sup>een man gezocht naar Zijn hart, en JAHWEH <sup class=\"note-marker\" data-note=\"35\">35</sup>heeft hem geboden een voorganger te zijn over Zijn volk, omdat u niet gehouden hebt, wat JAHWEH u geboden had.</i></span>",
+                    "text": "Maar nu zal uw rijk niet bestaan. JAHWEH heeft Zich een man gezocht naar Zijn hart, en JAHWEH heeft hem geboden een vorst te zijn over Zijn volk, omdat u niet gehouden hebt, wat JAHWEH u geboden had.",
+                    "html": "<span class=\"direct-speech\"><i>Maar nu zal uw rijk niet bestaan. <sup class=\"note-marker\" data-note=\"33\">33</sup>JAHWEH heeft Zich <sup class=\"note-marker\" data-note=\"34\">34</sup>een man gezocht naar Zijn hart, en JAHWEH <sup class=\"note-marker\" data-note=\"35\">35</sup>heeft hem geboden een vorst te zijn over Zijn volk, omdat u niet gehouden hebt, wat JAHWEH u geboden had.</i></span>",
                     "sv1888": "Maar nu zal uw rijk niet bestaan. De HEERE heeft Zich een man gezocht naar Zijn hart, en de HEERE heeft hem geboden een voorganger te zijn over Zijn volk, omdat gij niet gehouden hebt, wat u de HEERE geboden had.",
                     "notes": [
                         {
@@ -7103,7 +7103,7 @@
                 {
                     "verse": 23,
                     "text": "En het leger van de Filistijnen trok naar de doortocht van Michmas.",
-                    "html": "En het leger van de <sup class=\"note-marker\" data-note=\"47\">47</sup>Filistijnen trok naar <sup class=\"note-marker\" data-note=\"48\">48</sup>de doortocht van Michmas.",
+                    "html": "En het <sup class=\"note-marker\" data-note=\"47\">47</sup>leger van de Filistijnen trok naar <sup class=\"note-marker\" data-note=\"48\">48</sup>de doortocht van Michmas.",
                     "sv1888": "En der Filistijnen leger toog naar den doortocht van Michmas.",
                     "notes": [
                         {
@@ -7151,8 +7151,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Het gebeurde nu op één dag, dat Jonathan, de zoon van Saul, tot de jongen, die zijn wapenen droeg, zei: Kom, en laat ons tot de bezetting van de Filistijnen overgaan, die aan de overzijde is; maar hij gaf het zijn vader niet te kennen.",
-                    "html": "Het gebeurde nu op één dag, dat Jonathan, de zoon van Saul, tot de jongen, die zijn wapenen droeg, zei: <span class=\"direct-speech\"><i>Kom, en laat ons tot de bezetting van de Filistijnen overgaan, die aan de overzijde is; <sup class=\"note-marker\" data-note=\"1\">1</sup></i></span>maar hij gaf het zijn vader niet te kennen.",
+                    "text": "Het gebeurde nu op één dag, dat Jonathan, de zoon van Saul, tot de jongen, die zijn wapens droeg, zei: Kom, en laat ons tot de bezetting van de Filistijnen overgaan, die aan de overzijde is; maar hij gaf het zijn vader niet te kennen.",
+                    "html": "Het gebeurde nu op één dag, dat Jonathan, de zoon van Saul, tot de jongen, die zijn wapens droeg, zei: <span class=\"direct-speech\"><i>Kom, en laat ons tot de bezetting van de Filistijnen overgaan, die aan de overzijde is; <sup class=\"note-marker\" data-note=\"1\">1</sup></i></span>maar hij gaf het zijn vader niet te kennen.",
                     "sv1888": "Het geschiedde nu op een dag, dat Jonathan, de zoon van Saul, tot den jongen, die zijn wapenen droeg, zeide: Kom, en laat ons tot de bezetting der Filistijnen overgaan, welke aan gene zijde is; doch hij gaf het zijn vader niet te kennen.",
                     "notes": [
                         {
@@ -7202,7 +7202,7 @@
                 {
                     "verse": 3,
                     "text": "En Ahia, de zoon van Ahitub, de broer van Ikabod, de zoon van Pinehas, de zoon van Eli, was priester van JAHWEH, te Silo, en droeg de efod; maar het volk wist niet, dat Jonathan heengegaan was.",
-                    "html": "En Ahia, de zoon van Ahitub, de broer <sup class=\"note-marker\" data-note=\"4\">4</sup>van Ikabod, de zoon van Pinehas, de zoon van Eli, <sup class=\"note-marker\" data-note=\"5\">5</sup>was priester van JAHWEH, te Silo, <sup class=\"note-marker\" data-note=\"6\">6</sup>en droeg de <sup class=\"note-marker\" data-note=\"7\">7</sup>efod; maar <sup class=\"note-marker\" data-note=\"8\">8</sup>het volk wist niet, dat Jonathan heengegaan was.",
+                    "html": "En Ahia, de zoon van Ahitub, de broer van <sup class=\"note-marker\" data-note=\"4\">4</sup>Ikabod, de zoon van Pinehas, de zoon van Eli, <sup class=\"note-marker\" data-note=\"5\">5</sup>was priester van JAHWEH, te Silo, <sup class=\"note-marker\" data-note=\"6\">6</sup>en droeg de <sup class=\"note-marker\" data-note=\"7\">7</sup>efod; maar <sup class=\"note-marker\" data-note=\"8\">8</sup>het volk wist niet, dat Jonathan heengegaan was.",
                     "sv1888": "En Ahia, de zoon van Ahitub, den broeder van Ikabod, den zoon van Pinehas, den zoon van Eli, was priester des HEEREN, te Silo, dragende den efod; doch het volk wist niet, dat Jonathan heengegaan was.",
                     "notes": [
                         {
@@ -7240,14 +7240,14 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Er was nu tussen de doortochten, waar Jonathan zocht door te gaan tot de bezetting van de Filistijnen, een scherpte van een steenklip aan deze zijde, en een scherpte van een steenklip aan de overzijde; en de naam van de ene was Bozes, en de naam van de andere Sene.",
-                    "html": "Er was nu tussen de doortochten, waar Jonathan zocht door te gaan tot de bezetting van de Filistijnen, een <sup class=\"note-marker\" data-note=\"9\">9</sup>scherpte van een steenklip aan deze zijde, en een scherpte van een steenklip aan <sup class=\"note-marker\" data-note=\"10\">10</sup>de overzijde; en de naam van de ene was Bozes, en de naam van de <sup class=\"note-marker\" data-note=\"11\">11</sup>andere Sene.",
+                    "text": "Er was nu tussen de doortochten, waar Jonathan zocht door te gaan tot de bezetting van de Filistijnen, een scherpte van een steenrots aan deze zijde, en een scherpte van een steenrots aan de overzijde; en de naam van de ene was Bozes, en de naam van de andere Sene.",
+                    "html": "Er was nu tussen de doortochten, waar Jonathan zocht door te gaan tot de bezetting van de Filistijnen, een <sup class=\"note-marker\" data-note=\"9\">9</sup>scherpte van een steenrots aan deze zijde, en een scherpte van een steenrots aan <sup class=\"note-marker\" data-note=\"10\">10</sup>de overzijde; en de naam van de ene was Bozes, en de naam van de <sup class=\"note-marker\" data-note=\"11\">11</sup>andere Sene.",
                     "sv1888": "Er was nu tussen de doortochten, waar Jonathan zocht door te gaan tot der Filistijnen bezetting, een scherpte van een steenklip aan deze zijde, en een scherpte van een steenklip aan gene zijde; en de naam der ene was Bozes, en de naam der andere Sene.",
                     "notes": [
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "scherpte van een steenklip: Hebreeuws; tand; en zo in het volgende.",
+                            "text": "scherpte van een steenrots: Hebreeuws; tand; en zo in het volgende.",
                             "sv1888": "scherpte van een steenklip: Hebreeuws; tand; en zo in het volgende."
                         },
                         {
@@ -7275,8 +7275,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Jonathan nu zei tot de jongen, die zijn wapenen droeg: Kom, en laat ons tot de bezetting van deze onbesnedenen overgaan; misschien zal JAHWEH voor ons werken; want bij JAHWEH is geen verhindering, om te verlossen door velen of door weinigen.",
-                    "html": "Jonathan nu zei tot de jongen, die zijn wapenen droeg: <span class=\"direct-speech\"><i>Kom, en laat ons tot de bezetting <sup class=\"note-marker\" data-note=\"12\">12</sup>van deze onbesnedenen overgaan; <sup class=\"note-marker\" data-note=\"13\">13</sup>misschien zal JAHWEH <sup class=\"note-marker\" data-note=\"14\">14</sup>voor ons werken; want bij JAHWEH is geen verhindering, om te verlossen door velen of <sup class=\"note-marker\" data-note=\"15\">15</sup>door weinigen.</i></span>",
+                    "text": "Jonathan nu zei tot de jongen, die zijn wapens droeg: Kom, en laat ons tot de bezetting van deze onbesnedenen overgaan; misschien zal JAHWEH voor ons werken; want bij JAHWEH is geen verhindering, om te verlossen door velen of door weinigen.",
+                    "html": "Jonathan nu zei tot de jongen, die zijn wapens droeg: <span class=\"direct-speech\"><i>Kom, en laat ons tot de bezetting <sup class=\"note-marker\" data-note=\"12\">12</sup>van deze onbesnedenen overgaan; <sup class=\"note-marker\" data-note=\"13\">13</sup>misschien zal JAHWEH <sup class=\"note-marker\" data-note=\"14\">14</sup>voor ons werken; want bij JAHWEH is geen verhindering, om te verlossen door velen of <sup class=\"note-marker\" data-note=\"15\">15</sup>door weinigen.</i></span>",
                     "sv1888": "Jonathan nu zeide tot den jongen, die zijn wapenen droeg: Kom, en laat ons tot de bezetting dezer onbesnedenen overgaan; misschien zal de HEERE voor ons werken; want bij den HEERE is geen verhindering, om te verlossen door velen of door weinigen.",
                     "notes": [
                         {
@@ -7478,8 +7478,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Toen nu de wachters van Saul te Gibeä-Benjamins zagen, dat, zie, de menigte versmolt, en doorging, en geklopt werd;",
-                    "html": "Toen nu de wachters van Saul te Gibeä-Benjamins zagen, dat, zie, de <sup class=\"note-marker\" data-note=\"31\">31</sup>menigte versmolt, en doorging, en geklopt werd;",
+                    "text": "Toen nu de wachters van Saul te Gibeä-Benjamins zagen, dat, zie, de menigte versmolt, en doorging, en verslagen werd;",
+                    "html": "Toen nu de wachters van Saul te Gibeä-Benjamins zagen, dat, zie, de <sup class=\"note-marker\" data-note=\"31\">31</sup>menigte versmolt, en doorging, en verslagen werd;",
                     "sv1888": "Als nu de wachters van Saul te Gibea-benjamins zagen, dat, ziet, de menigte versmolt, en doorging, en geklopt werd;",
                     "notes": [
                         {
@@ -7984,8 +7984,8 @@
                 },
                 {
                     "verse": 41,
-                    "text": "Saul nu sprak tot JAHWEH, de God van Israël: Toon de onschuldige. Toen werden Jonathan en Saul geraakt, en het volk ging vrijuit.",
-                    "html": "Saul nu sprak tot JAHWEH, <span class=\"direct-speech\"><i>de God van Israël: <sup class=\"note-marker\" data-note=\"76\">76</sup>Toon de onschuldige.</i></span> Toen werden Jonathan en <sup class=\"note-marker\" data-note=\"77\">77</sup>Saul geraakt, en het volk ging <sup class=\"note-marker\" data-note=\"78\">78</sup>vrijuit.",
+                    "text": "Saul nu sprak tot JAHWEH, de God van Israël: Toon de onschuldige. Toen werden Jonathan en Saul aangewezen, en het volk ging vrijuit.",
+                    "html": "Saul nu sprak tot JAHWEH, <span class=\"direct-speech\"><i>de God van Israël: <sup class=\"note-marker\" data-note=\"76\">76</sup>Toon de onschuldige.</i></span> Toen werden Jonathan en <sup class=\"note-marker\" data-note=\"77\">77</sup>Saul aangewezen, en het volk ging <sup class=\"note-marker\" data-note=\"78\">78</sup>vrijuit.",
                     "sv1888": "Saul nu sprak tot den HEERE, den God Israëls: Toon den onschuldige. Toen werd Jonathan en Saul geraakt, en het volk ging vrijuit.",
                     "notes": [
                         {
@@ -7997,7 +7997,7 @@
                         {
                             "marker": "77",
                             "kind": "explanatory",
-                            "text": "Saul geraakt: Te weten, door het lot. Getroffen worden, en vrijuitgaan, worden hier tegen elkaar gesteld.",
+                            "text": "Saul aangewezen: Te weten, door het lot. Getroffen worden, en vrijuitgaan, worden hier tegen elkaar gesteld.",
                             "sv1888": "Saul geraakt: Te weten, door het lot. Getroffen worden, en vrijuitgaan, worden hier tegen elkander gesteld."
                         },
                         {
@@ -8011,14 +8011,14 @@
                 },
                 {
                     "verse": 42,
-                    "text": "Toen zei Saul: Werp het lot tussen mij en tussen mijn zoon Jonathan. Toen werd Jonathan geraakt.",
-                    "html": "Toen zei Saul: <span class=\"direct-speech\"><i>Werp het lot tussen mij en tussen mijn zoon Jonathan. Toen <sup class=\"note-marker\" data-note=\"79\">79</sup>werd Jonathan geraakt.</i></span>",
+                    "text": "Toen zei Saul: Werp het lot tussen mij en tussen mijn zoon Jonathan. Toen werd Jonathan aangewezen.",
+                    "html": "Toen zei Saul: <span class=\"direct-speech\"><i>Werp het lot tussen mij en tussen mijn zoon Jonathan. Toen <sup class=\"note-marker\" data-note=\"79\">79</sup>werd Jonathan aangewezen.</i></span>",
                     "sv1888": "Toen zeide Saul: Werpt het lot tussen mij en tussen mijn zoon Jonathan. Toen werd Jonathan geraakt.",
                     "notes": [
                         {
                             "marker": "79",
                             "kind": "explanatory",
-                            "text": "werd Jonathan geraakt: Saul bidt vers 41 : Toon de onschuldige, en wil zeggen de schuldige. Maar God toont hier die, die inderdaad onschuldig was, naar luid van Sauls woorden.",
+                            "text": "werd Jonathan aangewezen: Saul bidt vers 41 : Toon de onschuldige, en wil zeggen de schuldige. Maar God toont hier die, die inderdaad onschuldig was, naar luid van Sauls woorden.",
                             "sv1888": "werd Jonathan geraakt: Saul bidt vers 41 : Toon den onschuldige, willende zeggen den schuldige. Maar God toont hier dien, die inderdaad onschuldig was, naar luid van Sauls woorden. 1 Samuël 14:41 : Saul nu sprak tot den HEERE, den God Israëls: Toon den onschuldige. Toen werd Jonathan en Saul geraakt, en het volk ging vrijuit."
                         }
                     ],
@@ -8146,8 +8146,8 @@
                 },
                 {
                     "verse": 49,
-                    "text": "De zonen van Saul nu waren: Jonathan, en Isvi, en Malchi-Sua; en de namen van zijn twee dochters waren deze: de naam van de eerstgeborene was Merab, en de naam van de kleinste Michal.",
-                    "html": "De zonen van Saul nu waren: Jonathan, en <sup class=\"note-marker\" data-note=\"91\">91</sup>Isvi, en Malchi-Sua; en de namen van zijn twee dochters waren deze: de naam van de eerstgeborene was Merab, en de naam van de <sup class=\"note-marker\" data-note=\"92\">92</sup>kleinste Michal.",
+                    "text": "De zonen van Saul nu waren: Jonathan, en Isvi, en Malchi-Sua; en de namen van zijn twee dochters waren deze: de naam van de eerstgeborene was Merab, en de naam van de jongste Michal.",
+                    "html": "De zonen van Saul nu waren: Jonathan, en <sup class=\"note-marker\" data-note=\"91\">91</sup>Isvi, en Malchi-Sua; en de namen van zijn twee dochters waren deze: de naam van de eerstgeborene was Merab, en de naam van de <sup class=\"note-marker\" data-note=\"92\">92</sup>jongste Michal.",
                     "sv1888": "De zonen van Saul nu waren: Jonathan, en Isvi, en Malchi-sua; en de namen zijner twee dochteren waren deze: de naam der eerstgeborene was Merab, en de naam der kleinste Michal.",
                     "notes": [
                         {
@@ -8159,7 +8159,7 @@
                         {
                             "marker": "92",
                             "kind": "explanatory",
-                            "text": "Of, jongste.",
+                            "text": "Statenvertaling: kleinste.",
                             "sv1888": "Of, jongste."
                         }
                     ],
@@ -8450,8 +8450,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Maar Saul en het hele volk spaarde Agag, en de beste schapen, en runderen, en de naast beste, en de lammeren, en al wat best was, en zij wilden ze niet verbannen; maar alle ding, dat verachtzaam, en dat verdwijnende was, verbanden zij.",
-                    "html": "Maar Saul en het hele volk <sup class=\"note-marker\" data-note=\"11\">11</sup>spaarde Agag, en de beste schapen, en runderen, en de <sup class=\"note-marker\" data-note=\"12\">12</sup>naast beste, en <sup class=\"note-marker\" data-note=\"13\">13</sup>de lammeren, en al wat best was, en zij wilden ze niet verbannen; maar alle ding, dat verachtzaam, en dat <sup class=\"note-marker\" data-note=\"14\">14</sup>verdwijnende was, verbanden zij.",
+                    "text": "Maar Saul en het hele volk spaarde Agag, en de beste schapen, en runderen, en de naast beste, en de lammeren, en al wat best was, en zij wilden ze niet verbannen; maar alle ding, dat verachtelijk, en dat wegkwijnende was, verbanden zij.",
+                    "html": "Maar Saul en het hele volk <sup class=\"note-marker\" data-note=\"11\">11</sup>spaarde Agag, en de beste schapen, en runderen, en de <sup class=\"note-marker\" data-note=\"12\">12</sup>naast beste, en <sup class=\"note-marker\" data-note=\"13\">13</sup>de lammeren, en al wat best was, en zij wilden ze niet verbannen; maar alle ding, dat verachtelijk, en dat <sup class=\"note-marker\" data-note=\"14\">14</sup>wegkwijnende was, verbanden zij.",
                     "sv1888": "Doch Saul en het ganse volk verschoonde Agag, en de beste schapen, en runderen, en de naast beste, en de lammeren, en al wat best was, en zij wilden ze niet verbannen; maar alle ding, dat verachtzaam, en dat verdwijnende was, verbanden zij.",
                     "notes": [
                         {
@@ -8475,7 +8475,7 @@
                         {
                             "marker": "14",
                             "kind": "explanatory",
-                            "text": "dat verdwijnende was: Hebreeuws, הֶחֱרִֽימוּ, dat smolt; dat is, dat in zichzelf verging en als versmolt.",
+                            "text": "dat wegkwijnende was: Of, verdwijnende. Hebreeuws, וְנָמֵ֖ס, dat smolt; dat is, dat in zichzelf verging en als versmolt.",
                             "sv1888": "dat verdwijnende was: Hebreeuws, הֶחֱרִֽימוּ, dat smolt; dat is, dat in zichzelven verging en als versmolt."
                         }
                     ],
@@ -8910,14 +8910,14 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Maar Samuël zei: Zoals uw zwaard de vrouwen van haar kinderen beroofd heeft, zo zal uw moeder van haar kinderen beroofd worden onder de vrouwen. Toen hieuw Samuël Agag in stukken, voor het aangezicht van JAHWEH te Gilgal.",
-                    "html": "Maar Samuël zei: <span class=\"direct-speech\"><i>Zoals uw zwaard de vrouwen van haar kinderen beroofd heeft, zo zal uw moeder van haar kinderen beroofd worden onder de vrouwen. <sup class=\"note-marker\" data-note=\"47\">47</sup></i></span>Toen hieuw Samuël Agag in stukken, voor het aangezicht van JAHWEH te Gilgal.",
+                    "text": "Maar Samuël zei: Zoals uw zwaard de vrouwen van haar kinderen beroofd heeft, zo zal uw moeder van haar kinderen beroofd worden onder de vrouwen. Toen hakte Samuël Agag in stukken, voor het aangezicht van JAHWEH te Gilgal.",
+                    "html": "Maar Samuël zei: <span class=\"direct-speech\"><i>Zoals uw zwaard de vrouwen van haar kinderen beroofd heeft, zo zal uw moeder van haar kinderen beroofd worden onder de vrouwen. <sup class=\"note-marker\" data-note=\"47\">47</sup></i></span>Toen hakte Samuël Agag in stukken, voor het aangezicht van JAHWEH te Gilgal.",
                     "sv1888": "Maar Samuël zeide: Gelijk als uw zwaard de vrouwen van haar kinderen beroofd heeft, alzo zal uw moeder van haar kinderen beroofd worden onder de vrouwen. Toen hieuw Samuël Agag in stukken, voor het aangezicht des HEEREN te Gilgal.",
                     "notes": [
                         {
                             "marker": "47",
                             "kind": "explanatory",
-                            "text": "Toen hieuw Samuël Agag in stukken: Zie dergelijk exempel in de profeet Elia, 1 Kon. 18:40 , en 2 Kon. 1:10 , 1:12 . Deze profeten zijn hiertoe bewogen door een inwendige roering en ingeving van God, zodat dit door iedereen niet mag nagevolgd worden, van wie het eigenlijk de beroeping niet is het zwaard van de justitie te gebruiken.",
+                            "text": "Toen hakte Samuël Agag in stukken: Zie dergelijk exempel in de profeet Elia, 1 Kon. 18:40 , en 2 Kon. 1:10 , 1:12 . Deze profeten zijn hiertoe bewogen door een inwendige roering en ingeving van God, zodat dit door iedereen niet mag nagevolgd worden, van wie het eigenlijk de beroeping niet is het zwaard van de justitie te gebruiken.",
                             "sv1888": "Toen hieuw Samuël Agag in stukken: Zie dergelijk exempel in den profeet Elia, 1 Kon. 18:40 , en 2 Kon. 1:10 , 1:12 . Deze profeten zijn hiertoe bewogen door een inwendige roering en ingeving Gods, zodat dit door een iegelijk niet mag nagevolgd worden, wiens beroeping het eigenlijk niet is het zwaard der justitie te gebruiken. 1 Koningen 18:40 : En Elia zeide tot hen: Grijpt de profeten van Baäl, dat niemand van hen ontkome. En zij grepen ze; en Elia voerde hen af naar de beek Kison, en slachtte hen aldaar. 2 Koningen 1:10 : Maar Elia antwoordde en sprak tot den hoofdman van vijftigen: Indien ik dan een man Gods ben, zo dale vuur van den hemel, en vertere u en uw vijftigen. Toen daalde vuur van den hemel, en verteerde hem en zijn vijftigen. 2 Koningen 1:12 : En Elia antwoordde en sprak tot hem: Ben ik een man Gods, zo dale vuur van den hemel, en vertere u en uw vijftigen. Toen daalde vuur Gods van den hemel en verteerde hem en zijn vijftigen."
                         }
                     ],
@@ -9240,8 +9240,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Verder zei Samuël tot Isaï: Zijn dit al de jongemannen? En hij zei: De kleinste is nog overig, en zie, hij weidt de schapen. Samuël nu zei tot Isaï: Zend heen en laat hem halen; want wij zullen niet rondom aanzitten, voordat hij hier zal gekomen zijn.",
-                    "html": "Verder zei Samuël tot Isaï: <sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"direct-speech\"><i>Zijn dit al de jongemannen?</i></span> En hij zei: <span class=\"direct-speech\"><i>De kleinste is nog overig, en zie, hij <sup class=\"note-marker\" data-note=\"b\">b</sup>weidt de schapen.</i></span> Samuël nu zei tot Isaï: <span class=\"direct-speech\"><i>Zend heen en laat hem halen; want wij zullen niet <sup class=\"note-marker\" data-note=\"24\">24</sup>rondom aanzitten, voordat hij hier zal gekomen zijn.</i></span>",
+                    "text": "Verder zei Samuël tot Isaï: Zijn dit al de jongemannen? En hij zei: De jongste is nog overig, en zie, hij weidt de schapen. Samuël nu zei tot Isaï: Zend heen en laat hem halen; want wij zullen niet rondom aanzitten, voordat hij hier zal gekomen zijn.",
+                    "html": "Verder zei Samuël tot Isaï: <sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"direct-speech\"><i>Zijn dit al de jongemannen?</i></span> En hij zei: <span class=\"direct-speech\"><i>De jongste is nog overig, en zie, hij <sup class=\"note-marker\" data-note=\"b\">b</sup>weidt de schapen.</i></span> Samuël nu zei tot Isaï: <span class=\"direct-speech\"><i>Zend heen en laat hem halen; want wij zullen niet <sup class=\"note-marker\" data-note=\"24\">24</sup>rondom aanzitten, voordat hij hier zal gekomen zijn.</i></span>",
                     "sv1888": "Voorts zeide Samuël tot Isaï: Zijn dit al de jongelingen? En hij zeide: De kleinste is nog overig, en zie, hij weidt de schapen. Samuël nu zeide tot Isaï: Zend heen en laat hem halen; want wij zullen niet rondom aanzitten, totdat hij hier zal gekomen zijn.",
                     "notes": [
                         {
@@ -9751,16 +9751,16 @@
                 },
                 {
                     "verse": 13,
-                    "text": "En de drie grootste zonen van Isaï gingen heen; zij volgden Saul na in de oorlog. De namen nu van zijn drie zonen, die in de oorlog gingen, waren: Eliab, de eerstgeborene, en zijn tweede Abinadab, en de derde Samma.",
-                    "html": "En de drie grootste zonen van Isaï gingen heen; zij volgden Saul na in de oorlog. De namen nu van zijn drie zonen, die in de oorlog gingen, waren: Eliab, de eerstgeborene, en zijn tweede Abinadab, en de derde Samma.",
+                    "text": "En de drie oudste zonen van Isaï gingen heen; zij volgden Saul na in de oorlog. De namen nu van zijn drie zonen, die in de oorlog gingen, waren: Eliab, de eerstgeborene, en zijn tweede Abinadab, en de derde Samma.",
+                    "html": "En de drie oudste zonen van Isaï gingen heen; zij volgden Saul na in de oorlog. De namen nu van zijn drie zonen, die in de oorlog gingen, waren: Eliab, de eerstgeborene, en zijn tweede Abinadab, en de derde Samma.",
                     "sv1888": "En de drie grootste zonen van Isaï gingen heen; zij volgden Saul na in den krijg. De namen nu zijner drie zonen, die in den krijg gingen, waren: Eliab, de eerstgeborene, en zijn tweede Abinadab, en de derde Samma.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 14,
-                    "text": "En David was de kleinste; en de drie grootsten waren Saul nagevolgd.",
-                    "html": "En David was de <sup class=\"note-marker\" data-note=\"15\">15</sup>kleinste; en de drie grootsten waren Saul nagevolgd.",
+                    "text": "En David was de jongste; en de drie oudsten waren Saul nagevolgd.",
+                    "html": "En David was de <sup class=\"note-marker\" data-note=\"15\">15</sup>jongste; en de drie oudsten waren Saul nagevolgd.",
                     "sv1888": "En David was de kleinste; en de drie grootsten waren Saul nagevolgd.",
                     "notes": [
                         {
@@ -9817,8 +9817,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "En Isaï zei tot zijn zoon David: Neem toch voor uw broers een efa van dit geroosterd koren, en deze tien broden, en breng ze terloops in het leger tot uw broers.",
-                    "html": "En Isaï zei tot zijn zoon David: <span class=\"direct-speech\"><i>Neem <sup class=\"note-marker\" data-note=\"18\">18</sup>toch voor uw broers <sup class=\"note-marker\" data-note=\"19\">19</sup>een efa van dit geroosterd koren, en deze tien broden, en breng ze terloops in het leger tot uw broers.</i></span>",
+                    "text": "En Isaï zei tot zijn zoon David: Neem toch voor uw broers een efa van dit geroosterd koren, en deze tien broden, en breng ze haastig in het leger tot uw broers.",
+                    "html": "En Isaï zei tot zijn zoon David: <span class=\"direct-speech\"><i>Neem <sup class=\"note-marker\" data-note=\"18\">18</sup>toch voor uw broers <sup class=\"note-marker\" data-note=\"19\">19</sup>een efa van dit geroosterd koren, en deze tien broden, en breng ze haastig in het leger tot uw broers.</i></span>",
                     "sv1888": "En Isaï zeide tot zijn zoon David: Neem toch voor uw broeders een efa van dit geroost koren, en deze tien broden, en breng ze terloops in het leger tot uw broederen.",
                     "notes": [
                         {
@@ -9839,7 +9839,7 @@
                 {
                     "verse": 18,
                     "text": "Maar breng deze tien melkkazen aan de oversten over duizend; en u zult uw broers bezoeken, of het hun welga, en u zult van hen een teken van leven meenemen.",
-                    "html": "<span class=\"direct-speech\"><i>Maar breng deze tien <sup class=\"note-marker\" data-note=\"20\">20</sup>melkkazen aan de oversten over duizend; en u zult uw broers bezoeken, of het hun welga, en u zult van hen een teken van leven <sup class=\"note-marker\" data-note=\"21\">21</sup>meenemen.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Maar breng deze tien <sup class=\"note-marker\" data-note=\"20\">20</sup>melkkazen aan de oversten over duizend; en u zult uw broers bezoeken, of het hun welga, en <sup class=\"note-marker\" data-note=\"21\">21</sup>u zult van hen een teken van leven meenemen.</i></span>",
                     "sv1888": "Maar breng deze tien melkkazen aan de oversten over duizend; en gij zult uw broederen bezoeken, of het hun welga, en gij zult van hen pand medenemen.",
                     "notes": [
                         {
@@ -9931,8 +9931,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Toen hij met hen sprak, zie, zo kwam de kampvechter op; zijn naam was Goliath, de Filistijn van Gath, uit het leger van de Filistijnen, en hij sprak achtereenvolgens die woorden; en David hoorde ze.",
-                    "html": "Toen hij met hen sprak, zie, zo kwam de kampvechter <sup class=\"note-marker\" data-note=\"26\">26</sup>op; zijn naam was Goliath, de Filistijn van Gath, uit het leger van <sup class=\"note-marker\" data-note=\"27\">27</sup>de Filistijnen, en hij sprak <sup class=\"note-marker\" data-note=\"28\">28</sup>achtereenvolgens die woorden; en David hoorde ze.",
+                    "text": "Toen hij met hen sprak, zie, zo kwam de kampvechter op; zijn naam was Goliath, de Filistijn van Gath, uit het leger van de Filistijnen, en hij sprak dezelfde woorden; en David hoorde ze.",
+                    "html": "Toen hij met hen sprak, zie, zo kwam de kampvechter <sup class=\"note-marker\" data-note=\"26\">26</sup>op; zijn naam was Goliath, de Filistijn van Gath, uit het <sup class=\"note-marker\" data-note=\"27\">27</sup>leger van de Filistijnen, en hij sprak <sup class=\"note-marker\" data-note=\"28\">28</sup>dezelfde woorden; en David hoorde ze.",
                     "sv1888": "Toen hij met hen sprak, ziet, zo kwam de kampvechter op; zijn naam was Goliath, de Filistijn van Gath, uit het heir der Filistijnen, en hij sprak achtereenvolgens die woorden; en David hoorde ze.",
                     "notes": [
                         {
@@ -9950,7 +9950,7 @@
                         {
                             "marker": "28",
                             "kind": "explanatory",
-                            "text": "die woorden: Te weten, die in vers 8 staan.",
+                            "text": "dezelfde woorden: Te weten, die in vers 8 staan.",
                             "sv1888": "die woorden: Te weten, die in vers 8 staan."
                         }
                     ],
@@ -9996,16 +9996,16 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Opnieuw zei hem het volk achtervolgens dat woord, met de woorden: Zo zal men de man doen, die hem slaat.",
-                    "html": "Opnieuw zei hem het volk achtervolgens dat woord, met de woorden: <span class=\"direct-speech\"><i>Zo zal men de man doen, die hem slaat.</i></span>",
+                    "text": "Opnieuw zei hem het volk hetzelfde woord, met de woorden: Zo zal men de man doen, die hem slaat.",
+                    "html": "Opnieuw zei hem het volk hetzelfde woord, met de woorden: <span class=\"direct-speech\"><i>Zo zal men de man doen, die hem slaat.</i></span>",
                     "sv1888": "Wederom zeide hem het volk achtervolgens dat woord, zeggende: Alzo zal men den man doen, die hem slaat.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 28,
-                    "text": "Toen Eliab, zijn grootste broer, hem tot die mannen hoorde spreken, zo ontbrandde de toorn van Eliab tegen David, en hij zei: Waarom bent u nu afgekomen, en onder wie hebt u de weinige schapen in de woestijn gelaten? Ik ken uw overmoed, en de boosheid van uw hart wel; want u bent afgekomen, opdat u de strijd zou zien.",
-                    "html": "Toen Eliab, zijn grootste broer, hem tot die mannen hoorde spreken, zo ontbrandde de toorn van Eliab tegen David, en hij zei: <span class=\"direct-speech\"><i>Waarom bent u nu afgekomen, en onder wie hebt u de weinige schapen in de woestijn gelaten? Ik ken uw overmoed, en de boosheid van uw hart wel; want u bent afgekomen, opdat u de strijd zou zien.</i></span>",
+                    "text": "Toen Eliab, zijn oudste broer, hem tot die mannen hoorde spreken, zo ontbrandde de toorn van Eliab tegen David, en hij zei: Waarom bent u nu afgekomen, en onder wie hebt u de weinige schapen in de woestijn gelaten? Ik ken uw overmoed, en de boosheid van uw hart wel; want u bent afgekomen, opdat u de strijd zou zien.",
+                    "html": "Toen Eliab, zijn oudste broer, hem tot die mannen hoorde spreken, zo ontbrandde de toorn van Eliab tegen David, en hij zei: <span class=\"direct-speech\"><i>Waarom bent u nu afgekomen, en onder wie hebt u de weinige schapen in de woestijn gelaten? Ik ken uw overmoed, en de boosheid van uw hart wel; want u bent afgekomen, opdat u de strijd zou zien.</i></span>",
                     "sv1888": "Als Eliab, zijn grootste broeder, hem tot die mannen hoorde spreken, zo ontstak de toorn van Eliab tegen David, en hij zeide: Waarom zijt gij nu afgekomen, en onder wien hebt gij de weinige schapen in de woestijn gelaten? Ik ken uw vermetelheid, en de boosheid uws harten wel; want gij zijt afgekomen, opdat gij den strijd zaagt.",
                     "notes": [],
                     "references": []
@@ -10033,14 +10033,14 @@
                 },
                 {
                     "verse": 30,
-                    "text": "En hij wendde zich af van hem naar een ander toe, en hij zei achtereenvolgens dat woord; en het volk gaf hem weer antwoord, achtervolgens de eerste woorden.",
-                    "html": "En hij wendde zich af van hem naar een ander toe, <sup class=\"note-marker\" data-note=\"33\">33</sup>en hij zei achtereenvolgens dat woord; en het volk gaf hem weer antwoord, achtervolgens de eerste woorden.",
+                    "text": "En hij wendde zich af van hem naar een ander toe, en hij zei hetzelfde woord; en het volk gaf hem weer antwoord, met dezelfde woorden als eerst.",
+                    "html": "En hij wendde zich af van hem naar een ander toe, <sup class=\"note-marker\" data-note=\"33\">33</sup>en hij zei hetzelfde woord; en het volk gaf hem weer antwoord, met dezelfde woorden als eerst.",
                     "sv1888": "En hij wendde zich af van dien naar een anderen toe, en hij zeide achtereenvolgens dat woord; en het volk gaf hem weder antwoord, achtervolgens de eerste woorden.",
                     "notes": [
                         {
                             "marker": "33",
                             "kind": "explanatory",
-                            "text": "en hij zei achtereenvolgens dat woord: David heeft dikwijls verscheidene personen gevraagd, deels om de zekerheid van de zaak volkomen te vernemen, deels om zijn genegenheid om met deze Filistijn te kampen, bekend te maken, opdat het zo voor de koning mocht komen.",
+                            "text": "en hij zei hetzelfde woord: David heeft dikwijls verscheidene personen gevraagd, deels om de zekerheid van de zaak volkomen te vernemen, deels om zijn genegenheid om met deze Filistijn te kampen, bekend te maken, opdat het zo voor de koning mocht komen.",
                             "sv1888": "en hij zeide achtervolgens dat woord: David heeft dikwijls verscheidene personen gevraagd, eensdeels om de zekerheid der zaak volkomenlijk te vernemen, anderdeels om zijn genegenheid om met dezen Flistijn te kampen, ruchtbaar te maken, opdat het alzo voor den koning mocht komen."
                         }
                     ],
@@ -10368,8 +10368,8 @@
                 },
                 {
                     "verse": 51,
-                    "text": "Daarom liep David, en stond op de Filistijn, en nam zijn zwaard, en hij trok het uit zijn schede, en hij doodde hem, en hij hieuw hem het hoofd daarmee af. Toen de Filistijnen zagen, dat hun held dood was, zo vluchtten zij.",
-                    "html": "Daarom liep David, en stond op de Filistijn, en nam zijn zwaard, en hij trok het uit zijn schede, en hij doodde hem, en hij hieuw hem het hoofd daarmee af. Toen de Filistijnen zagen, dat hun held dood was, zo vluchtten zij.",
+                    "text": "Daarom liep David, en stond op de Filistijn, en nam zijn zwaard, en hij trok het uit zijn schede, en hij doodde hem, en hij hakte hem het hoofd daarmee af. Toen de Filistijnen zagen, dat hun held dood was, zo vluchtten zij.",
+                    "html": "Daarom liep David, en stond op de Filistijn, en nam zijn zwaard, en hij trok het uit zijn schede, en hij doodde hem, en hij hakte hem het hoofd daarmee af. Toen de Filistijnen zagen, dat hun held dood was, zo vluchtten zij.",
                     "sv1888": "Daarom liep David, en stond op den Filistijn, en nam zijn zwaard, en hij trok het uit zijn schede, en hij doodde hem, en hij hieuw hem het hoofd daarmede af. Toen de Filistijnen zagen, dat hun geweldigste dood was, zo vluchtten zij.",
                     "notes": [],
                     "references": []
@@ -10412,14 +10412,14 @@
                 },
                 {
                     "verse": 54,
-                    "text": "Daarna nam David het hoofd van de Filistijn, en bracht het naar Jeruzalem; maar zijn wapenen legde hij in zijn tent.",
-                    "html": "Daarna nam David het hoofd van de Filistijn, en bracht het naar Jeruzalem; maar zijn <sup class=\"note-marker\" data-note=\"61\">61</sup>wapenen legde hij in zijn tent.",
+                    "text": "Daarna nam David het hoofd van de Filistijn, en bracht het naar Jeruzalem; maar zijn wapens legde hij in zijn tent.",
+                    "html": "Daarna nam David het hoofd van de Filistijn, en bracht het naar Jeruzalem; maar zijn <sup class=\"note-marker\" data-note=\"61\">61</sup>wapens legde hij in zijn tent.",
                     "sv1888": "Daarna nam David het hoofd van den Filistijn, en bracht het naar Jeruzalem; maar zijn wapenen leide hij in zijn tent.",
                     "notes": [
                         {
                             "marker": "61",
                             "kind": "explanatory",
-                            "text": "Te weten, Goliaths wapenen, die David hem had afgenomen. Maar Goliaths zwaard heeft David, voordat hij koning werd, in de tent van de samenkomst te Nob gelegd. Zie onder, 1 Sam. 21:9 .",
+                            "text": "Te weten, Goliaths wapens, die David hem had afgenomen. Maar Goliaths zwaard heeft David, voordat hij koning werd, in de tent van de samenkomst te Nob gelegd. Zie onder, 1 Sam. 21:9 .",
                             "sv1888": "Te weten, Goliaths wapenen, die David hem had afgenomen. Maar Goliaths zwaard heeft David, eer hij koning werd, in de tent der samenkomst te Nob gelegd. Zie onder, 1 Sam. 21:9 . 1 Samuël 21:9 : Toen zeide de priester: Het zwaard van Goliath, den Filistijn, denwelken gij sloegt in het eikendal, zie, dat is hier, gewonden in een kleed, achter den efod; indien gij u dat nemen wilt, zo neem het, want hier is geen ander dan dit. David nu zeide: Er is zijns gelijke niet; geef het mij."
                         }
                     ],
@@ -10557,8 +10557,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En David trok uit, overal, waar Saul hem zond; hij gedroeg zich voorzichtig, en Saul zette hem over de soldaten; en hij was aangenaam in de ogen van het hele volk, en ook in de ogen van de knechten van Saul.",
-                    "html": "En David trok uit, overal, waar Saul hem zond; hij gedroeg zich voorzichtig, en Saul zette hem over de soldaten; en hij was <sup class=\"note-marker\" data-note=\"7\">7</sup>aangenaam in de ogen van het hele volk, en ook in de ogen van de knechten van Saul.",
+                    "text": "En David trok uit, overal, waar Saul hem zond; hij gedroeg zich verstandig, en Saul zette hem over de soldaten; en hij was aangenaam in de ogen van het hele volk, en ook in de ogen van de knechten van Saul.",
+                    "html": "En David trok uit, overal, waar Saul hem zond; hij gedroeg zich verstandig, en Saul zette hem over de soldaten; en hij was <sup class=\"note-marker\" data-note=\"7\">7</sup>aangenaam in de ogen van het hele volk, en ook in de ogen van de knechten van Saul.",
                     "sv1888": "En David toog uit, overal, waar Saul hem zond; hij gedroeg zich voorzichtiglijk, en Saul zette hem over de krijgslieden; en hij was aangenaam in de ogen des gansen volks, en ook in de ogen der knechten van Saul.",
                     "notes": [
                         {
@@ -10767,16 +10767,16 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En David gedroeg zich voorzichtig op al zijn wegen; en JAHWEH was met hem.",
-                    "html": "En David gedroeg zich voorzichtig op al zijn wegen; en JAHWEH was met hem.",
+                    "text": "En David gedroeg zich verstandig op al zijn wegen; en JAHWEH was met hem.",
+                    "html": "En David gedroeg zich verstandig op al zijn wegen; en JAHWEH was met hem.",
                     "sv1888": "En David gedroeg zich voorzichtiglijk op al zijn wegen; en de HEERE was met hem.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 15,
-                    "text": "Toen nu Saul zag, dat hij zich zeer voorzichtig gedroeg, vreesde hij voor zijn aangezicht.",
-                    "html": "Toen nu Saul zag, dat hij zich zeer voorzichtig gedroeg, <sup class=\"note-marker\" data-note=\"23\">23</sup>vreesde hij voor zijn aangezicht.",
+                    "text": "Toen nu Saul zag, dat hij zich zeer verstandig gedroeg, vreesde hij voor zijn aangezicht.",
+                    "html": "Toen nu Saul zag, dat hij zich zeer verstandig gedroeg, <sup class=\"note-marker\" data-note=\"23\">23</sup>vreesde hij voor zijn aangezicht.",
                     "sv1888": "Toen nu Saul zag, dat hij zich zeer voorzichtiglijk gedroeg, vreesde hij voor zijn aangezicht.",
                     "notes": [
                         {
@@ -10811,14 +10811,14 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Daarom zei Saul tot David: Zie, mijn grootste dochter Merab zal ik u tot een vrouw geven; alleen, wees mij een dapper zoon, en voer de oorlog van JAHWEH. Want Saul zei: Dat mijn hand niet tegen hem zij, maar dat de hand van de Filistijnen tegen hem zij.",
-                    "html": "Daarom zei Saul tot David: <span class=\"direct-speech\"><i>Zie, <sup class=\"note-marker\" data-note=\"26\">26</sup>mijn grootste dochter Merab zal ik u tot een vrouw geven; alleen, wees mij <sup class=\"note-marker\" data-note=\"27\">27</sup>een dapper zoon, en voer <sup class=\"note-marker\" data-note=\"28\">28</sup>de oorlog van JAHWEH.</i></span> Want Saul <sup class=\"note-marker\" data-note=\"29\">29</sup>zei: <sup class=\"note-marker\" data-note=\"30\">30</sup>Dat mijn hand niet tegen hem zij, maar dat de hand van de Filistijnen tegen hem zij.",
+                    "text": "Daarom zei Saul tot David: Zie, mijn oudste dochter Merab zal ik u tot een vrouw geven; alleen, wees mij een dapper zoon, en voer de oorlog van JAHWEH. Want Saul zei: Dat mijn hand niet tegen hem zij, maar dat de hand van de Filistijnen tegen hem zij.",
+                    "html": "Daarom zei Saul tot David: <span class=\"direct-speech\"><i>Zie, <sup class=\"note-marker\" data-note=\"26\">26</sup>mijn oudste dochter Merab zal ik u tot een vrouw geven; alleen, wees mij <sup class=\"note-marker\" data-note=\"27\">27</sup>een dapper zoon, en voer <sup class=\"note-marker\" data-note=\"28\">28</sup>de oorlog van JAHWEH.</i></span> Want Saul <sup class=\"note-marker\" data-note=\"29\">29</sup>zei: <sup class=\"note-marker\" data-note=\"30\">30</sup>Dat mijn hand niet tegen hem zij, maar dat de hand van de Filistijnen tegen hem zij.",
                     "sv1888": "Derhalve zeide Saul tot David: Zie, mijn grootste dochter Merab zal ik u tot een vrouw geven; alleenlijk, wees mij een dapper zoon, en voer den krijg des HEEREN. Want Saul zeide: Dat mijn hand niet tegen hem zij, maar dat de hand der Filistijnen tegen hem zij.",
                     "notes": [
                         {
                             "marker": "26",
                             "kind": "explanatory",
-                            "text": "mijn grootste dochter Merab: Omdat Saul David niet openlijk durfde doden, en God hem in de oorlog bewaarde, zo zoekt hij hem, onder een schijn van liefde en vriendschap, in het net te krijgen en om te brengen.",
+                            "text": "mijn oudste dochter Merab: Omdat Saul David niet openlijk durfde doden, en God hem in de oorlog bewaarde, zo zoekt hij hem, onder een schijn van liefde en vriendschap, in het net te krijgen en om te brengen.",
                             "sv1888": "mijn grootste dochter Merab: Omdat Saul David niet openlijk durfde doden, en God hem in den krijg bewaarde, zo zoekt hij hem, onder een schijn van liefde en vriendschap, in het net te krijgen en om te brengen."
                         },
                         {
@@ -10921,8 +10921,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "En Saul gebood zijn knechten: Spreek met David in het geheime, en zeg: Zie, de koning heeft lust aan u, en al zijn knechten hebben u lief; word dan nu de schoonzoon van de koning.",
-                    "html": "En Saul gebood zijn knechten: Spreek met David <sup class=\"note-marker\" data-note=\"37\">37</sup>in het geheime, en zeg: <span class=\"direct-speech\"><i>Zie, de koning heeft lust aan u, en al zijn knechten hebben u lief; word dan nu de schoonzoon van de koning.</i></span>",
+                    "text": "En Saul gebood zijn knechten: Spreek met David in het geheime, en zeg: Zie, de koning heeft behagen in u, en al zijn knechten hebben u lief; word dan nu de schoonzoon van de koning.",
+                    "html": "En Saul gebood zijn knechten: Spreek met David <sup class=\"note-marker\" data-note=\"37\">37</sup>in het geheime, en zeg: <span class=\"direct-speech\"><i>Zie, de koning heeft behagen in u, en al zijn knechten hebben u lief; word dan nu de schoonzoon van de koning.</i></span>",
                     "sv1888": "En Saul gebood zijn knechten: Spreekt met David in het heimelijke, zeggende: Zie, de koning heeft lust aan u, en al zijn knechten hebben u lief; word dan nu des konings schoonzoon.",
                     "notes": [
                         {
@@ -10936,14 +10936,14 @@
                 },
                 {
                     "verse": 23,
-                    "text": "En de knechten van Saul spraken deze woorden voor de oren van David. Toen zei David: Is dat licht in uw ogen, de schoonzoon van de koning te worden, daar ik een arm en verachtzaam man ben?",
-                    "html": "En de knechten van Saul spraken deze woorden voor de oren van David. Toen zei David: <span class=\"direct-speech\"><i>Is dat licht in uw ogen, de schoonzoon van de koning te worden, <sup class=\"note-marker\" data-note=\"38\">38</sup>daar ik een arm en verachtzaam man ben?</i></span>",
+                    "text": "En de knechten van Saul spraken deze woorden voor de oren van David. Toen zei David: Is dat licht in uw ogen, de schoonzoon van de koning te worden, daar ik een arm en gering man ben?",
+                    "html": "En de knechten van Saul spraken deze woorden voor de oren van David. Toen zei David: <span class=\"direct-speech\"><i>Is dat licht in uw ogen, de schoonzoon van de koning te worden, <sup class=\"note-marker\" data-note=\"38\">38</sup>daar ik een arm en gering man ben?</i></span>",
                     "sv1888": "En de knechten van Saul spraken deze woorden voor de oren van David. Toen zeide David: Is dat licht in ulieder ogen, des konings schoonzoon te worden, daar ik een arm en verachtzaam man ben?",
                     "notes": [
                         {
                             "marker": "38",
                             "kind": "explanatory",
-                            "text": "daar ik een arm en verachtzaam man ben: Hij wil zeggen: Omdat ik een arm gezel ben, in vergelijking met de koning, zo heb ik de macht niet om een bruidsgift te geven, zoals de dochter van een koning toestaat. Want de mannen ontvingen in die tijd geen bruidsgift van de vrouw, maar zij gaven de bruidsgiften. Zie Gen. 34:12 ; Ex. 22:16 , 22:17 . Deze bruidsgift was tenminste vijftig sikkels zilver, Deut. 22:29 . Dat is wat meer dan twaalf en een half onsen zilvers, dat is twaalf rijksdaalders en een halve (ƒ 31,25).",
+                            "text": "daar ik een arm en gering man ben: Hij wil zeggen: Omdat ik een arm gezel ben, in vergelijking met de koning, zo heb ik de macht niet om een bruidsgift te geven, zoals de dochter van een koning toestaat. Want de mannen ontvingen in die tijd geen bruidsgift van de vrouw, maar zij gaven de bruidsgiften. Zie Gen. 34:12 ; Ex. 22:16 , 22:17 . Deze bruidsgift was tenminste vijftig sikkels zilver, Deut. 22:29 . Dat is wat meer dan twaalf en een half onsen zilvers, dat is twaalf rijksdaalders en een halve (ƒ 31,25).",
                             "sv1888": "daar ik een arm en verachtzaam man ben: Hij wil zeggen: Dewijl ik een arm gezel ben, in vergelijking met den koning, zo heb ik de macht niet om een bruidsgift te geven, gelijk eens konings dochter toestaat. Want de mannen ontvingen te dien tijde geen bruidsgift van de vrouw, maar zij gaven de bruidsgiften. Zie Gen. 34:12 ; Exod. 22:16 , 22:17 . Deze bruidsgift was tenminste vijftig sikkelen zilvers, Deut. 22:29 . Dat is wat meer dan twaalf en een half onsen zilvers, dat is twaalf rijksdaalders en een halve (ƒ 31,25). Genesis 34:12 : Vergroot zeer over mij den bruidschat en het geschenk; en ik zal geven, gelijk als gij tot mij zult zeggen; geef mij slechts de jonge dochter tot een vrouw. Exodus 22:16 : Wanneer nu iemand een maagd verlokt, die niet ondertrouwd is, en hij ligt bij haar, die zal haar zonder uitstel een bruidschat geven, dat zij hem ter vrouwe zij. Exodus 22:17 : Indien haar vader ganselijk weigert haar aan hem te geven, zo zal hij geld geven naar den bruidschat der maagden. Deuteronomium 22:29 : Zo zal de man, die bij haar gelegen heeft, den vader van de jonge dochter vijftig zilverlingen geven, en zij zal hem ter vrouwe zijn, omdat hij haar vernederd heeft; hij zal ze niet mogen laten gaan al zijn dagen."
                         }
                     ],
@@ -11049,7 +11049,7 @@
                 {
                     "verse": 30,
                     "text": "Als de vorsten van de Filistijnen uittrokken, zo gebeurde het, als zij uittrokken, dat David kloeker was, dan al de knechten van Saul; zodat zijn naam zeer geacht was.",
-                    "html": "Als de vorsten van de <sup class=\"note-marker\" data-note=\"44\">44</sup>Filistijnen uittrokken, zo gebeurde het, als zij uittrokken, dat David kloeker was, dan al de knechten van Saul; zodat zijn naam zeer geacht was.",
+                    "html": "Als de vorsten van de Filistijnen <sup class=\"note-marker\" data-note=\"44\">44</sup>uittrokken, zo gebeurde het, als zij uittrokken, dat David kloeker was, dan al de knechten van Saul; zodat zijn naam zeer geacht was.",
                     "sv1888": "Als de vorsten der Filistijnen uittogen, zo geschiedde het, als zij uittogen, dat David kloeker was, dan al de knechten van Saul; zodat zijn naam zeer geacht was.",
                     "notes": [
                         {
@@ -11776,7 +11776,7 @@
                 {
                     "verse": 12,
                     "text": "En Jonathan zei tot David: JAHWEH, de God van Israël, als ik mijn vader onderzocht zal hebben ongeveer deze tijd, morgen of overmorgen, en zie, het is goed voor David, en ik dan tot u niet zend, en voor uw oor openbaar;",
-                    "html": "En Jonathan zei tot David: <sup class=\"note-marker\" data-note=\"25\">25</sup><span class=\"direct-speech\"><i>JAHWEH, de God van Israël, als ik mijn vader onderzocht zal hebben ongeveer deze tijd, morgen <sup class=\"note-marker\" data-note=\"26\">26</sup>of overmorgen, en zie, het is goed voor David, en ik dan tot u niet zend, en voor uw oor openbaar;</i></span>",
+                    "html": "En Jonathan zei tot David: <sup class=\"note-marker\" data-note=\"25\">25</sup><span class=\"direct-speech\"><i>JAHWEH, de God van Israël, als ik mijn vader onderzocht zal hebben ongeveer deze tijd, morgen of <sup class=\"note-marker\" data-note=\"26\">26</sup>overmorgen, en zie, het is goed voor David, en ik dan tot u niet zend, en voor uw oor openbaar;</i></span>",
                     "sv1888": "En Jonathan zeide tot David: De HEERE, de God Israëls, indien ik mijn vader onderzocht zal hebben omtrent dezen tijd, morgen of overmorgen, en zie, het is goed voor David, en ik dan tot u niet zende, en voor uw oor openbare;",
                     "notes": [
                         {
@@ -12041,7 +12041,7 @@
                 {
                     "verse": 24,
                     "text": "David nu verborg zich in het veld; en toen de nieuwe maan was, zat de koning bij het voedsel, om te eten.",
-                    "html": "David nu <sup class=\"note-marker\" data-note=\"49\">49</sup>verborg zich in het veld; en toen de nieuwe maan was, zat de koning bij het voedsel<sup class=\"note-marker\" data-note=\"50\">50</sup>, om te eten.",
+                    "html": "David nu <sup class=\"note-marker\" data-note=\"49\">49</sup>verborg zich in het veld; en toen de nieuwe maan was, zat de koning bij <sup class=\"note-marker\" data-note=\"50\">50</sup>het voedsel, om te eten.",
                     "sv1888": "David nu verborg zich in het veld; en als het nieuwe maan was, zat de koning bij de spijze, om te eten.",
                     "notes": [
                         {
@@ -12310,14 +12310,14 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Toen gaf Jonathan zijn gereedschap aan de jongen, die hij had; en hij zei tot hem: Ga heen, breng het in de stad.",
-                    "html": "Toen gaf Jonathan zijn <sup class=\"note-marker\" data-note=\"71\">71</sup>gereedschap aan de jongen, die hij had; en hij zei tot hem: <span class=\"direct-speech\"><i>Ga heen, breng het in de stad.</i></span>",
+                    "text": "Toen gaf Jonathan zijn wapens aan de jongen, die hij had; en hij zei tot hem: Ga heen, breng het in de stad.",
+                    "html": "Toen gaf Jonathan zijn <sup class=\"note-marker\" data-note=\"71\">71</sup>wapens aan de jongen, die hij had; en hij zei tot hem: <span class=\"direct-speech\"><i>Ga heen, breng het in de stad.</i></span>",
                     "sv1888": "Toen gaf Jonathan zijn gereedschap aan den jongen, dien hij had; en hij zeide tot hem: Ga heen, breng het in de stad.",
                     "notes": [
                         {
                             "marker": "71",
                             "kind": "explanatory",
-                            "text": "gereedschap aan de jongen: Anders, wapenen, vaten; dat is, gereedschap, als zijn boog, koker en pijlen. Hiermee verzond Jonathan zijn jongen naar de stad, opdat hij, als hij alleen was, des te vrijer met David mocht spreken.",
+                            "text": "wapens aan de jongen: Statenvertaling: gereedschap. Anders, vaten; dat is, gereedschap, als zijn boog, koker en pijlen. Hiermee verzond Jonathan zijn jongen naar de stad, opdat hij, als hij alleen was, des te vrijer met David mocht spreken.",
                             "sv1888": "gereedschap aan den jongen: Anders, wapenen, vaten; dat is, gereedschap, als zijn boog, koker en pijlen. Hiermede verzond Jonathan zijn jongen naar de stad, opdat hij, alleen zijnde, des te vrijer met David mocht spreken."
                         }
                     ],
@@ -12614,8 +12614,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "En David zei tot Achimelech: Is hier onder uw hand geen speer of zwaard? Want ik heb noch mijn zwaard noch ook mijn wapenen in mijn hand genomen, omdat de zaak van de koning haastig was.",
-                    "html": "En David zei tot Achimelech: <span class=\"direct-speech\"><i>Is hier onder uw hand geen speer of zwaard? Want ik heb noch mijn zwaard noch ook mijn wapenen in mijn hand genomen, omdat de zaak van de koning haastig was.</i></span>",
+                    "text": "En David zei tot Achimelech: Is hier onder uw hand geen speer of zwaard? Want ik heb noch mijn zwaard noch ook mijn wapens in mijn hand genomen, omdat de zaak van de koning haastig was.",
+                    "html": "En David zei tot Achimelech: <span class=\"direct-speech\"><i>Is hier onder uw hand geen speer of zwaard? Want ik heb noch mijn zwaard noch ook mijn wapens in mijn hand genomen, omdat de zaak van de koning haastig was.</i></span>",
                     "sv1888": "En David zeide tot Achimelech: Is hier onder uw hand geen spies of zwaard? Want ik heb noch mijn zwaard noch ook mijn wapenen in mijn hand genomen, dewijl de zaak des konings haastig was.",
                     "notes": [],
                     "references": []
@@ -12702,8 +12702,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Daarom veranderde hij zijn gezicht voor hun ogen, en hij maakte zichzelf gek onder hun handen; en hij bekrabbelde de deuren van de poort, en hij liet zijn zever in zijn baard aflopen.",
-                    "html": "Daarom veranderde hij <sup class=\"note-marker\" data-note=\"27\">27</sup>zijn gezicht voor hun ogen, en hij maakte zichzelf gek <sup class=\"note-marker\" data-note=\"28\">28</sup>onder hun handen; en <sup class=\"note-marker\" data-note=\"29\">29</sup>hij bekrabbelde de deuren van de poort, en hij liet zijn zever in zijn baard aflopen.",
+                    "text": "Daarom veranderde hij zijn gezicht voor hun ogen, en hij maakte zichzelf gek onder hun handen; en hij bekrabbelde de deuren van de poort, en hij liet zijn speeksel in zijn baard aflopen.",
+                    "html": "Daarom veranderde hij <sup class=\"note-marker\" data-note=\"27\">27</sup>zijn gezicht voor hun ogen, en hij maakte zichzelf gek <sup class=\"note-marker\" data-note=\"28\">28</sup>onder hun handen; en <sup class=\"note-marker\" data-note=\"29\">29</sup>hij bekrabbelde de deuren van de poort, en hij liet zijn speeksel in zijn baard aflopen.",
                     "sv1888": "Daarom veranderde hij zijn gelaat voor hun ogen, en hij maakte zichzelven gek onder hun handen; en hij bekrabbelde de deuren der poort, en hij liet zijn zever in zijn baard aflopen.",
                     "notes": [
                         {
@@ -12769,7 +12769,7 @@
                 {
                     "verse": 1,
                     "text": "Toen ging David van daar, en ontkwam in de grot van Adullam. En zijn broers hoorden het, en het hele huis van zijn vader, en kwamen daarheen tot hem af.",
-                    "html": "Toen ging David van daar, en ontkwam in de grot <sup class=\"note-marker\" data-note=\"1\">1</sup>van Adullam. En zijn broers hoorden het, en het hele huis van zijn vader, en kwamen daarheen tot hem af.",
+                    "html": "Toen ging David van daar, en ontkwam in de grot van <sup class=\"note-marker\" data-note=\"1\">1</sup>Adullam. En zijn broers hoorden het, en het hele huis van zijn vader, en kwamen daarheen tot hem af.",
                     "sv1888": "Toen ging David van daar, en ontkwam in de spelonk van Adullam. En zijn broeders hoorden het, en het ganse huis zijns vaders, en kwamen derwaarts tot hem af.",
                     "notes": [
                         {
@@ -12909,8 +12909,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Dat u zich allen tegen mij verbonden hebt, en niemand voor mijn oor openbaart, dat mijn zoon een verbond gemaakt heeft met de zoon van Isaï; en niemand is onder u, die het wee doet van mijnentwege, en die het voor mijn oor openbaart; want mijn zoon heeft mijn knecht tegen mij opgewekt, tot iemand die lagen legt, zoals het op deze dag is.",
-                    "html": "Dat u zich allen tegen mij verbonden hebt, en niemand <sup class=\"note-marker\" data-note=\"14\">14</sup>voor mijn oor openbaart, dat <sup class=\"note-marker\" data-note=\"15\">15</sup>mijn zoon een verbond gemaakt heeft met de zoon van Isaï; en niemand is onder u, die het wee doet van mijnentwege, en die het voor mijn oor openbaart; want <sup class=\"note-marker\" data-note=\"16\">16</sup>mijn zoon heeft mijn knecht tegen mij opgewekt, tot iemand die lagen legt, zoals het op deze dag is.",
+                    "text": "Dat u zich allen tegen mij verbonden hebt, en niemand voor mijn oor openbaart, dat mijn zoon een verbond gemaakt heeft met de zoon van Isaï; en niemand is onder u, die om mij bedroefd is, en die het voor mijn oor openbaart; want mijn zoon heeft mijn knecht tegen mij opgewekt, tot iemand die lagen legt, zoals het op deze dag is.",
+                    "html": "Dat u zich allen tegen mij verbonden hebt, en niemand <sup class=\"note-marker\" data-note=\"14\">14</sup>voor mijn oor openbaart, dat <sup class=\"note-marker\" data-note=\"15\">15</sup>mijn zoon een verbond gemaakt heeft met de zoon van Isaï; en niemand is onder u, die om mij bedroefd is, en die het voor mijn oor openbaart; want <sup class=\"note-marker\" data-note=\"16\">16</sup>mijn zoon heeft mijn knecht tegen mij opgewekt, tot iemand die lagen legt, zoals het op deze dag is.",
                     "sv1888": "Dat gij u allen tegen mij verbonden hebt, en niemand voor mijn oor openbaart, dat mijn zoon een verbond gemaakt heeft met den zoon van Isaï; en niemand is onder ulieden, dien het wee doet van mijnentwege, en die het voor mijn oor openbaart; want mijn zoon heeft mijn knecht tegen mij opgewekt, tot een lagenlegger, gelijk het te dezen dage is.",
                     "notes": [
                         {
@@ -13341,8 +13341,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Toen aan Saul te kennen gegeven werd, dat David te Kehila gekomen was, zo zei Saul: God heeft hem in mijn hand overgegeven, want hij is besloten, nu hij gekomen is in een stad met poorten en grendels.",
-                    "html": "Toen aan Saul te kennen gegeven werd, dat David te Kehila gekomen was, zo zei Saul: <span class=\"direct-speech\"><i>God heeft hem in mijn hand <sup class=\"note-marker\" data-note=\"12\">12</sup>overgegeven, want hij is besloten, nu hij gekomen is in <sup class=\"note-marker\" data-note=\"13\">13</sup>een stad met poorten en grendels.</i></span>",
+                    "text": "Toen aan Saul te kennen gegeven werd, dat David te Kehila gekomen was, zo zei Saul: God heeft hem in mijn hand overgegeven, want hij is ingesloten, nu hij gekomen is in een stad met poorten en grendels.",
+                    "html": "Toen aan Saul te kennen gegeven werd, dat David te Kehila gekomen was, zo zei Saul: <span class=\"direct-speech\"><i>God heeft hem in mijn hand <sup class=\"note-marker\" data-note=\"12\">12</sup>overgegeven, want hij is ingesloten, nu hij gekomen is in <sup class=\"note-marker\" data-note=\"13\">13</sup>een stad met poorten en grendels.</i></span>",
                     "sv1888": "Als aan Saul te kennen gegeven werd, dat David te Kehila gekomen was, zo zeide Saul: God heeft hem in mijn hand overgegeven, want hij is besloten, komende in een stad met poorten en grendelen.",
                     "notes": [
                         {
@@ -13664,8 +13664,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Daarom zie toe, en verneem naar alle schuilplaatsen, waarin hij schuilt; kom dan weer tot mij met vast bescheid, zo zal ik met u gaan; en het zal gebeuren, zo hij in het land is, zo zal ik hem naspeuren onder alle duizenden van Juda.",
-                    "html": "Daarom zie toe, en verneem naar alle schuilplaatsen, waarin hij schuilt; kom dan weer tot mij met vast bescheid, zo zal ik met u gaan; en het zal gebeuren, zo hij in het land is, zo zal ik hem naspeuren onder alle duizenden van Juda.",
+                    "text": "Daarom zie toe, en verneem naar alle schuilplaatsen, waarin hij schuilt; kom dan weer tot mij met zekerheid, zo zal ik met u gaan; en het zal gebeuren, zo hij in het land is, zo zal ik hem naspeuren onder alle duizenden van Juda.",
+                    "html": "Daarom zie toe, en verneem naar alle schuilplaatsen, waarin hij schuilt; kom dan weer tot mij met zekerheid, zo zal ik met u gaan; en het zal gebeuren, zo hij in het land is, zo zal ik hem naspeuren onder alle duizenden van Juda.",
                     "sv1888": "Daarom ziet toe, en verneemt naar alle schuilplaatsen, in dewelke hij schuilt; komt dan weder tot mij met vast bescheid, zo zal ik met ulieden gaan; en het zal geschieden, zo hij in het land is, zo zal ik hem naspeuren onder alle duizenden van Juda.",
                     "notes": [],
                     "references": []
@@ -14069,8 +14069,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En u hebt mij vandaag aangewezen, dat u mij goed gedaan hebt; want JAHWEH had mij in uw hand besloten, en u hebt mij niet gedood.",
-                    "html": "<span class=\"direct-speech\"><i>En u hebt mij vandaag aangewezen, dat u mij goed gedaan hebt; want JAHWEH had mij in uw hand besloten, en u hebt mij niet gedood.</i></span>",
+                    "text": "En u hebt mij vandaag aangewezen, dat u mij goed gedaan hebt; want JAHWEH had mij in uw hand overgeleverd, en u hebt mij niet gedood.",
+                    "html": "<span class=\"direct-speech\"><i>En u hebt mij vandaag aangewezen, dat u mij goed gedaan hebt; want JAHWEH had mij in uw hand overgeleverd, en u hebt mij niet gedood.</i></span>",
                     "sv1888": "En gij hebt mij heden aangewezen, dat gij mij goed gedaan hebt; want de HEERE had mij in uw hand besloten, en gij hebt mij niet gedood.",
                     "notes": [],
                     "references": []
@@ -14395,14 +14395,14 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Toen keerden zich de jongemannen van David naar hun weg; en zij keerden terug, en kwamen, en boodschapten hem achtervolgens al deze woorden.",
-                    "html": "Toen keerden zich de jongemannen van David naar hun weg; en zij keerden terug, en kwamen, en boodschapten <sup class=\"note-marker\" data-note=\"20\">20</sup>hem achtervolgens al deze woorden.",
+                    "text": "Toen keerden zich de jongemannen van David naar hun weg; en zij keerden terug, en kwamen, en boodschapten hem al deze woorden.",
+                    "html": "Toen keerden zich de jongemannen van David naar hun weg; en zij keerden terug, en kwamen, en boodschapten <sup class=\"note-marker\" data-note=\"20\">20</sup>hem al deze woorden.",
                     "sv1888": "Toen keerden zich de jongelingen van David naar hun weg; en zij keerden weder, en kwamen, en boodschapten hem achtervolgens al deze woorden.",
                     "notes": [
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "hem achtervolgens al deze woorden: Te weten, David.",
+                            "text": "hem al deze woorden: Te weten, David.",
                             "sv1888": "hem achtervolgens al deze woorden: Te weten, David."
                         }
                     ],
@@ -14410,8 +14410,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "David dan zei tot zijn mannen: Ieder gorde zijn zwaard aan. Toen gordde ieder zijn zwaard aan, en David gordde ook zijn zwaard aan; en zij trokken op achter David, ongeveer vierhonderd man, en daar bleven er tweehonderd bij het gereedschap.",
-                    "html": "David dan zei tot zijn mannen: <span class=\"direct-speech\"><i>Ieder gorde zijn zwaard aan. Toen gordde ieder zijn zwaard aan, en David gordde ook zijn zwaard aan; en zij trokken op achter David, ongeveer vierhonderd man, en daar bleven er tweehonderd bij het <sup class=\"note-marker\" data-note=\"21\">21</sup>gereedschap.</i></span>",
+                    "text": "David dan zei tot zijn mannen: Ieder gorde zijn zwaard aan. Toen gordde ieder zijn zwaard aan, en David gordde ook zijn zwaard aan; en zij trokken op achter David, ongeveer vierhonderd man, en daar bleven er tweehonderd bij de bagage.",
+                    "html": "David dan zei tot zijn mannen: <span class=\"direct-speech\"><i>Ieder gorde zijn zwaard aan. Toen gordde ieder zijn zwaard aan, en David gordde ook zijn zwaard aan; en zij trokken op achter David, ongeveer vierhonderd man, en daar bleven er tweehonderd bij de <sup class=\"note-marker\" data-note=\"21\">21</sup>bagage.</i></span>",
                     "sv1888": "David dan zeide tot zijn mannen: Een iegelijk gorde zijn zwaard aan. Toen gordde een iegelijk zijn zwaard aan, en David gordde ook zijn zwaard aan; en zij togen op achter David, omtrent vierhonderd man, en daar bleven er tweehonderd bij het gereedschap.",
                     "notes": [
                         {
@@ -14731,8 +14731,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Wanneer een mens opstaan zal om u te vervolgen, en om uw ziel te zoeken, zo zal de ziel van mijn heer ingebonden zijn in het bundeltje van de levenden bij JAHWEH, uw God; maar de ziel van uw vijanden zal Hij slingeren uit het midden van de holligheid van de slinger.",
-                    "html": "<span class=\"direct-speech\"><i>Wanneer een mens opstaan zal om u te vervolgen, en om uw ziel te zoeken, zo zal de <sup class=\"note-marker\" data-note=\"51\">51</sup>ziel van mijn heer ingebonden zijn in het bundeltje van de levenden bij JAHWEH, uw God; maar de ziel van uw vijanden zal Hij slingeren <sup class=\"note-marker\" data-note=\"52\">52</sup>uit het midden van de holligheid van de slinger.</i></span>",
+                    "text": "Wanneer een mens opstaan zal om u te vervolgen, en om uw ziel te zoeken, zo zal de ziel van mijn heer ingebonden zijn in het bundeltje van de levenden bij JAHWEH, uw God; maar de ziel van uw vijanden zal Hij slingeren uit het midden van de holte van de slinger.",
+                    "html": "<span class=\"direct-speech\"><i>Wanneer een mens opstaan zal om u te vervolgen, en om uw ziel te zoeken, zo zal de <sup class=\"note-marker\" data-note=\"51\">51</sup>ziel van mijn heer ingebonden zijn in het bundeltje van de levenden bij JAHWEH, uw God; maar de ziel van uw vijanden zal Hij slingeren <sup class=\"note-marker\" data-note=\"52\">52</sup>uit het midden van de holte van de slinger.</i></span>",
                     "sv1888": "Wanneer een mens opstaan zal om u te vervolgen, en om uw ziel te zoeken, zo zal de ziel mijns heren ingebonden zijn in het bundeltje der levenden bij den HEERE, uw God; maar de ziel uwer vijanden zal Hij slingeren uit het midden van de holligheid des slingers.",
                     "notes": [
                         {
@@ -14744,7 +14744,7 @@
                         {
                             "marker": "52",
                             "kind": "explanatory",
-                            "text": "uit het midden van de holligheid van de slinger: Of, in, te weten, zijnde. Alsof de ziel, zoals een steen, in de slinger lag.",
+                            "text": "uit het midden van de holte van de slinger: Of, in, te weten, zijnde. Alsof de ziel, zoals een steen, in de slinger lag.",
                             "sv1888": "uit het midden van de holligheid des slingers: Of, in, te weten, zijnde. Alsof de ziel, gelijk een steen, in den slinger lag."
                         }
                     ],
@@ -14752,16 +14752,16 @@
                 },
                 {
                     "verse": 30,
-                    "text": "En het zal gebeuren, als JAHWEH mijn heer naar al het goede doen zal, dat Hij over u gesproken heeft, en Hij u gebieden zal een voorganger te zijn over Israël;",
-                    "html": "<span class=\"direct-speech\"><i>En het zal gebeuren, als JAHWEH mijn heer naar al het goede doen zal, dat Hij over u gesproken heeft, en Hij u gebieden zal een voorganger te zijn over Israël;</i></span>",
+                    "text": "En het zal gebeuren, als JAHWEH mijn heer naar al het goede doen zal, dat Hij over u gesproken heeft, en Hij u gebieden zal een vorst te zijn over Israël;",
+                    "html": "<span class=\"direct-speech\"><i>En het zal gebeuren, als JAHWEH mijn heer naar al het goede doen zal, dat Hij over u gesproken heeft, en Hij u gebieden zal een vorst te zijn over Israël;</i></span>",
                     "sv1888": "En het zal geschieden, als de HEERE mijn heer naar al het goede doen zal, dat Hij over u gesproken heeft, en Hij u gebieden zal een voorganger te zijn over Israël;",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 31,
-                    "text": "Zo zal dit u, mijn heer, niet zijn tot wankeling, noch aanstoot van het hart, te weten, dat u bloed zonder oorzaak zou vergoten hebben, en dat mijn heer zichzelf zou verlost hebben; en als JAHWEH mijn heer weldoen zal, zo zult u uw dienstmaagd gedenken.",
-                    "html": "<sup class=\"note-marker\" data-note=\"53\">53</sup><span class=\"direct-speech\"><i>Zo zal dit u, mijn heer, niet zijn tot wankeling, noch aanstoot van het hart, te weten, dat u bloed zonder oorzaak zou vergoten hebben, en dat mijn heer zichzelf zou verlost hebben; en als JAHWEH mijn heer weldoen zal, zo <sup class=\"note-marker\" data-note=\"54\">54</sup>zult u uw dienstmaagd gedenken.</i></span>",
+                    "text": "Zo zal dit u, mijn heer, niet zijn tot struikeling, noch aanstoot van het hart, te weten, dat u bloed zonder oorzaak zou vergoten hebben, en dat mijn heer zichzelf zou verlost hebben; en als JAHWEH mijn heer weldoen zal, zo zult u uw dienstmaagd gedenken.",
+                    "html": "<sup class=\"note-marker\" data-note=\"53\">53</sup><span class=\"direct-speech\"><i>Zo zal dit u, mijn heer, niet zijn tot struikeling, noch aanstoot van het hart, te weten, dat u bloed zonder oorzaak zou vergoten hebben, en dat mijn heer zichzelf zou verlost hebben; en als JAHWEH mijn heer weldoen zal, zo <sup class=\"note-marker\" data-note=\"54\">54</sup>zult u uw dienstmaagd gedenken.</i></span>",
                     "sv1888": "Zo zal dit u, mijn heer, niet zijn tot wankeling, noch aanstoot des harten, te weten, dat gij bloed zonder oorzaak zoudt vergoten hebben, en dat mijn heer zichzelven zou verlost hebben; en als de HEERE mijn heer weldoen zal, zo zult gij uwer dienstmaagd gedenken.",
                     "notes": [
                         {
@@ -15130,7 +15130,7 @@
                 {
                     "verse": 6,
                     "text": "Toen antwoordde David, en sprak tot Achimelech, de Hethiet, en tot Abisai, de zoon van Zeruja, de broer van Joab, en zei: Wie zal met mij tot Saul in het leger afgaan? Toen zei Abisai: Ik zal met u afgaan.",
-                    "html": "Toen <sup class=\"note-marker\" data-note=\"5\">5</sup>antwoordde David, en sprak tot Achimelech, de <sup class=\"note-marker\" data-note=\"6\">6</sup>Hethiet, en tot Abisai, de zoon <sup class=\"note-marker\" data-note=\"7\">7</sup>van Zeruja, de broer van Joab, en zei: <span class=\"direct-speech\"><i>Wie zal met mij tot Saul in het leger afgaan?</i></span> Toen zei Abisai: <span class=\"direct-speech\"><i>Ik zal met u afgaan.</i></span>",
+                    "html": "Toen <sup class=\"note-marker\" data-note=\"5\">5</sup>antwoordde David, en sprak tot Achimelech, de <sup class=\"note-marker\" data-note=\"6\">6</sup>Hethiet, en tot Abisai, de zoon van <sup class=\"note-marker\" data-note=\"7\">7</sup>Zeruja, de broer van Joab, en zei: <span class=\"direct-speech\"><i>Wie zal met mij tot Saul in het leger afgaan?</i></span> Toen zei Abisai: <span class=\"direct-speech\"><i>Ik zal met u afgaan.</i></span>",
                     "sv1888": "Toen antwoordde David, en sprak tot Achimelech, den Hethiet, en tot Abisai, den zoon van Zeruja, den broeder van Joab, zeggende: Wie zal met mij tot Saul in het leger afgaan? Toen zeide Abisai: Ik zal met u afgaan.",
                     "notes": [
                         {
@@ -15171,8 +15171,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Toen zei Abisai tot David: God heeft vandaag uw vijand in uw hand besloten; laat mij toch hem nu met de speer op eenmaal ter aarde slaan, en ik zal het hem niet voor de tweede keer doen.",
-                    "html": "Toen zei Abisai tot David: <span class=\"direct-speech\"><i>God heeft vandaag uw vijand in uw hand besloten; laat mij toch hem nu met de speer <sup class=\"note-marker\" data-note=\"9\">9</sup>op eenmaal ter aarde slaan, en ik zal het hem niet voor de tweede keer doen.</i></span>",
+                    "text": "Toen zei Abisai tot David: God heeft vandaag uw vijand in uw hand overgeleverd; laat mij toch hem nu met de speer op eenmaal ter aarde slaan, en ik zal het hem niet voor de tweede keer doen.",
+                    "html": "Toen zei Abisai tot David: <span class=\"direct-speech\"><i>God heeft vandaag uw vijand in uw hand overgeleverd; laat mij toch hem nu met de speer <sup class=\"note-marker\" data-note=\"9\">9</sup>op eenmaal ter aarde slaan, en ik zal het hem niet voor de tweede keer doen.</i></span>",
                     "sv1888": "Toen zeide Abisai tot David: God heeft heden uw vijand in uw hand besloten; laat mij toch hem nu met de spies op eenmaal ter aarde slaan, en ik zal het hem niet ten tweeden male doen.",
                     "notes": [
                         {
@@ -15633,7 +15633,7 @@
                 {
                     "verse": 6,
                     "text": "Toen gaf Achis hem op die dag Ziklag; daarom is Ziklag van de koningen van Juda geweest tot op deze dag.",
-                    "html": "Toen gaf Achis hem op die dag Ziklag<sup class=\"note-marker\" data-note=\"10\">10</sup>; daarom is Ziklag van de koningen van Juda geweest tot op deze dag.",
+                    "html": "Toen gaf Achis hem op die dag <sup class=\"note-marker\" data-note=\"10\">10</sup>Ziklag; daarom is Ziklag van de koningen van Juda geweest tot op deze dag.",
                     "sv1888": "Toen gaf Achis te dien dage Ziklag; daarom is Ziklag van de koningen van Juda geweest tot op dezen dag.",
                     "notes": [
                         {
@@ -15862,7 +15862,7 @@
                 {
                     "verse": 3,
                     "text": "Samuël nu was gestorven, en geheel Israël had rouw over hem bedreven; en zij hadden hem begraven te Rama, te weten in zijn stad. En Saul had uit het land weggedaan de waarzeggers en dodenbezweerders.",
-                    "html": "<sup class=\"note-marker\" data-note=\"5\">5</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>Samuël nu was gestorven, en geheel Israël had rouw over hem bedreven; en zij hadden hem begraven te Rama, te weten in <sup class=\"note-marker\" data-note=\"6\">6</sup>zijn stad. En Saul had <sup class=\"note-marker\" data-note=\"7\">7</sup>uit het land weggedaan de waarzeggers <sup class=\"note-marker\" data-note=\"8\">8</sup>en <sup class=\"note-marker\" data-note=\"9\">9</sup>dodenbezweerders.",
+                    "html": "<sup class=\"note-marker\" data-note=\"5\">5</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>Samuël nu was gestorven, en geheel Israël had rouw over hem bedreven; en zij hadden hem begraven te Rama, te weten in <sup class=\"note-marker\" data-note=\"6\">6</sup>zijn stad. En Saul had <sup class=\"note-marker\" data-note=\"7\">7</sup>uit het land weggedaan de <sup class=\"note-marker\" data-note=\"8\">8</sup>waarzeggers en <sup class=\"note-marker\" data-note=\"9\">9</sup>dodenbezweerders.",
                     "sv1888": "Samuël nu was gestorven, en gans Israël had rouw over hem bedreven; en zij hadden hem begraven te Rama, te weten in zijn stad. En Saul had uit het land weggedaan de waarzeggers en duivelskunstenaars.",
                     "notes": [
                         {
@@ -15997,14 +15997,14 @@
                 },
                 {
                     "verse": 8,
-                    "text": "En Saul verstelde zich, en trok andere kleren aan, en ging heen, en twee mannen met hem, en zij kwamen in de nacht tot de vrouw, en hij zei: Voorzeg mij toch door de waarzeggende geest, en doe mij opkomen, die ik tot u zeggen zal.",
-                    "html": "En Saul <sup class=\"note-marker\" data-note=\"18\">18</sup>verstelde zich, en trok andere kleren aan, en ging heen, en twee mannen met hem, en zij kwamen in de nacht tot de vrouw, en hij zei: <span class=\"direct-speech\"><i>Voorzeg mij toch door de waarzeggende geest, en <sup class=\"note-marker\" data-note=\"19\">19</sup>doe mij opkomen, die ik tot u zeggen zal.</i></span>",
+                    "text": "En Saul vermomde zich, en trok andere kleren aan, en ging heen, en twee mannen met hem, en zij kwamen in de nacht tot de vrouw, en hij zei: Voorzeg mij toch door de waarzeggende geest, en doe mij opkomen, die ik tot u zeggen zal.",
+                    "html": "En Saul <sup class=\"note-marker\" data-note=\"18\">18</sup>vermomde zich, en trok andere kleren aan, en ging heen, en twee mannen met hem, en zij kwamen in de nacht tot de vrouw, en hij zei: <span class=\"direct-speech\"><i>Voorzeg mij toch door de waarzeggende geest, en <sup class=\"note-marker\" data-note=\"19\">19</sup>doe mij opkomen, die ik tot u zeggen zal.</i></span>",
                     "sv1888": "En Saul verstelde zich, en trok andere klederen aan, en ging heen, en twee mannen met hem, en zij kwamen des nachts tot de vrouw, en hij zeide: Voorzeg mij toch door den waarzeggenden geest, en doe mij opkomen, dien ik tot u zeggen zal.",
                     "notes": [
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "verstelde zich: Of, veranderde zich, maakte zich onbekend, verkleedde zich. Vergelijk 1 Kon. 22:30 . Te weten, opdat deze vrouw hem niet kennen zou.",
+                            "text": "vermomde zich: Statenvertaling: verstelde zich. Of, veranderde zich, maakte zich onbekend, verkleedde zich. Vergelijk 1 Kon. 22:30 . Te weten, opdat deze vrouw hem niet kennen zou.",
                             "sv1888": "verstelde zich: Of, veranderde zich, maakte zich onbekend, verkleedde zich. Vergelijk 1 Kon. 22:30 . Te weten, opdat deze vrouw hem niet kennen zou. 1 Koningen 22:30 : En de koning van Israël zeide tot Josafat: Als ik mij versteld heb, zal ik in den strijd komen; maar gij, trek uw klederen aan. Alzo verstelde zich de koning van Israël, en kwam in den strijd."
                         },
                         {
@@ -16199,14 +16199,14 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Zoals u naar de stem van JAHWEH niet gehoord hebt, en de hitte van Zijn toorn niet uitgericht hebt tegen Amalek; daarom heeft JAHWEH u deze zaak gedaan op deze dag.",
-                    "html": "<span class=\"direct-speech\"><i>Zoals u naar de stem van JAHWEH niet gehoord hebt, en de hitte van Zijn toorn niet <sup class=\"note-marker\" data-note=\"37\">37</sup>uitgericht hebt tegen Amalek; daarom heeft JAHWEH u deze zaak gedaan <sup class=\"note-marker\" data-note=\"38\">38</sup>op deze dag.</i></span>",
+                    "text": "Zoals u naar de stem van JAHWEH niet gehoord hebt, en de hitte van Zijn toorn niet uitgevoerd hebt tegen Amalek; daarom heeft JAHWEH u deze zaak gedaan op deze dag.",
+                    "html": "<span class=\"direct-speech\"><i>Zoals u naar de stem van JAHWEH niet gehoord hebt, en de hitte van Zijn toorn niet <sup class=\"note-marker\" data-note=\"37\">37</sup>uitgevoerd hebt tegen Amalek; daarom heeft JAHWEH u deze zaak gedaan <sup class=\"note-marker\" data-note=\"38\">38</sup>op deze dag.</i></span>",
                     "sv1888": "Gelijk als gij naar de stem des HEEREN niet gehoord hebt, en de hittigheid Zijns toorns niet uitgericht hebt tegen Amalek; daarom heeft de HEERE u deze zaak gedaan te dezen dage.",
                     "notes": [
                         {
                             "marker": "37",
                             "kind": "explanatory",
-                            "text": "uitgericht hebt: Hebreeuws, עֲמָלֵ֑ק, gedaan.",
+                            "text": "uitgevoerd hebt: Hebreeuws, עָשִׂ֥יתָ, gedaan.",
                             "sv1888": "uitgericht hebt: Hebreeuws, עֲמָלֵ֑ק, gedaan."
                         },
                         {
@@ -16339,8 +16339,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "De Filistijnen nu hadden al hun legers verzameld te Afek; en de Israëlieten sloegen hun kamp op bij de fontein, die bij Jizreël is.",
-                    "html": "De Filistijnen nu hadden al hun legers verzameld te <sup class=\"note-marker\" data-note=\"1\">1</sup>Afek; en de Israëlieten sloegen hun kamp op bij de fontein, die bij <sup class=\"note-marker\" data-note=\"2\">2</sup>Jizreël is.",
+                    "text": "De Filistijnen nu hadden al hun legers verzameld te Afek; en de Israëlieten sloegen hun kamp op bij de bron, die bij Jizreël is.",
+                    "html": "De Filistijnen nu hadden al hun legers verzameld te <sup class=\"note-marker\" data-note=\"1\">1</sup>Afek; en de Israëlieten sloegen hun kamp op bij de bron, die bij <sup class=\"note-marker\" data-note=\"2\">2</sup>Jizreël is.",
                     "sv1888": "De Filistijnen nu hadden al hun legers vergaderd te Afek; en de Israëlieten legerden zich bij de fontein, die bij Jizreël is.",
                     "notes": [
                         {
@@ -16360,8 +16360,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En de vorsten van de Filistijnen trokken daarheen met honderden, en met duizenden; maar David en zijn mannen trokken met Achis in de achtertocht.",
-                    "html": "En de vorsten van de Filistijnen trokken daarheen met honderden, en met duizenden; maar David en zijn mannen trokken met Achis in de achtertocht.",
+                    "text": "En de vorsten van de Filistijnen trokken daarheen met honderden, en met duizenden; maar David en zijn mannen trokken met Achis in de achterhoede.",
+                    "html": "En de vorsten van de Filistijnen trokken daarheen met honderden, en met duizenden; maar David en zijn mannen trokken met Achis in de achterhoede.",
                     "sv1888": "En de vorsten der Filistijnen togen daarheen met honderden, en met duizenden; doch David met zijn mannen togen met Achis in den achtertocht.",
                     "notes": [],
                     "references": []
@@ -16991,8 +16991,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Wie zou toch u in deze zaak horen? Want zoals het deel van degenen is, die in de strijd mee afgedaald zijn, zo zal ook het deel van degenen zijn, die bij het gereedschap gebleven zijn; zij zullen gelijk delen.",
-                    "html": "<span class=\"direct-speech\"><i>Wie zou toch u in deze zaak horen? Want zoals het deel van degenen is, die in de strijd mee afgedaald zijn, zo zal ook het deel van degenen zijn, die bij het gereedschap gebleven zijn; <sup class=\"note-marker\" data-note=\"33\">33</sup>zij zullen gelijk delen.</i></span>",
+                    "text": "Wie zou toch u in deze zaak horen? Want zoals het deel van degenen is, die in de strijd mee afgedaald zijn, zo zal ook het deel van degenen zijn, die bij de bagage gebleven zijn; zij zullen gelijk delen.",
+                    "html": "<span class=\"direct-speech\"><i>Wie zou toch u in deze zaak horen? Want zoals het deel van degenen is, die in de strijd mee afgedaald zijn, zo zal ook het deel van degenen zijn, die bij de bagage gebleven zijn; <sup class=\"note-marker\" data-note=\"33\">33</sup>zij zullen gelijk delen.</i></span>",
                     "sv1888": "Wie zou toch ulieden in deze zaak horen? Want gelijk het deel dergenen is, die in den strijd mede afgetogen zijn, alzo zal ook het deel dergenen zijn, die bij het gereedschap gebleven zijn; zij zullen gelijkelijk delen.",
                     "notes": [
                         {
@@ -17318,14 +17318,14 @@
                 },
                 {
                     "verse": 9,
-                    "text": "En zij hieuwen zijn hoofd af, en zij trokken zijn wapenen uit, en zij zonden ze in het land van de Filistijnen rondom, om te boodschappen in het huis van hun afgoden, en onder het volk.",
-                    "html": "En zij hieuwen zijn hoofd af, en zij trokken zijn wapenen uit, en zij <sup class=\"note-marker\" data-note=\"12\">12</sup>zonden ze in het land van de Filistijnen rondom, <sup class=\"note-marker\" data-note=\"13\">13</sup>om te <sup class=\"note-marker\" data-note=\"a\">a</sup>boodschappen in het huis van hun <sup class=\"note-marker\" data-note=\"14\">14</sup>afgoden, en onder het volk.",
+                    "text": "En zij hakten zijn hoofd af, en zij trokken zijn wapens uit, en zij zonden ze in het land van de Filistijnen rondom, om te boodschappen in het huis van hun afgoden, en onder het volk.",
+                    "html": "En zij hakten zijn hoofd af, en zij trokken zijn wapens uit, en zij <sup class=\"note-marker\" data-note=\"12\">12</sup>zonden ze in het land van de Filistijnen rondom, <sup class=\"note-marker\" data-note=\"13\">13</sup>om te <sup class=\"note-marker\" data-note=\"a\">a</sup>boodschappen in het huis van hun <sup class=\"note-marker\" data-note=\"14\">14</sup>afgoden, en onder het volk.",
                     "sv1888": "En zij hieuwen zijn hoofd af, en zij togen zijn wapenen uit, en zij zonden ze in der Filistijnen land rondom, om te boodschappen in het huis hunner afgoden, en onder het volk.",
                     "notes": [
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "zonden ze in het land van de Filistijnen: Te weten, het hoofd en de wapenen van Saul.",
+                            "text": "zonden ze in het land van de Filistijnen: Te weten, het hoofd en de wapens van Saul.",
                             "sv1888": "zonden ze in der Filistijnen land: Te weten, het hoofd en de wapenen van Saul."
                         },
                         {
@@ -17359,8 +17359,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En zij legden zijn wapenen in het huis van Astharoth; en zijn lichaam hechtten zij aan de muur te Beth-San.",
-                    "html": "En zij legden zijn wapenen in het huis van <sup class=\"note-marker\" data-note=\"15\">15</sup>Astharoth; en zijn lichaam hechtten zij <sup class=\"note-marker\" data-note=\"16\">16</sup>aan de muur te <sup class=\"note-marker\" data-note=\"17\">17</sup>Beth-San.",
+                    "text": "En zij legden zijn wapens in het huis van Astharoth; en zijn lichaam maakten zij vast aan de muur te Beth-San.",
+                    "html": "En zij legden zijn wapens in het huis van <sup class=\"note-marker\" data-note=\"15\">15</sup>Astharoth; en zijn lichaam maakten zij vast <sup class=\"note-marker\" data-note=\"16\">16</sup>aan de muur te <sup class=\"note-marker\" data-note=\"17\">17</sup>Beth-San.",
                     "sv1888": "En zij leiden zijn wapenen in het huis van Astharoth; en zijn lichaam hechtten zij aan den muur te Beth-san.",
                     "notes": [
                         {
@@ -17372,7 +17372,7 @@
                         {
                             "marker": "16",
                             "kind": "explanatory",
-                            "text": "zij aan de muur: Te weten, in de straat, die bij de stadsmuur was, zoals af te nemen is uit 2 Sam. 21:12 .",
+                            "text": "zij vast aan de muur: Te weten, in de straat, die bij de stadsmuur was, zoals af te nemen is uit 2 Sam. 21:12 .",
                             "sv1888": "zij aan den muur: Te weten, in de straat, die bij den stadsmuur was, gelijk af te nemen is uit 2 Sam. 21:12 . 2 Samuël 21:12 : Zo ging David henen, en nam de beenderen van Saul, en de beenderen van Jonathan, zijn zoon, van de burgeren van Jabes in Gilead, die dezelve gestolen hadden van de straat Beth-san, alwaar de Filistijnen ze hadden opgehangen, ten dage als de Filistijnen Saul sloegen op Gilboa."
                         },
                         {
@@ -17401,14 +17401,14 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Zo maakten zich op alle strijdbare mannen, en gingen de hele nacht, en zij namen het lichaam van Saul, en de lichamen van zijn zonen, van de muur te Beth-San; en zij kwamen te Jabes, en brandden ze daar.",
-                    "html": "Zo maakten zich op alle strijdbare mannen, en gingen de hele nacht, en zij namen het lichaam van Saul, en de lichamen van zijn zonen, van de muur te Beth-San; en zij kwamen te Jabes, en <sup class=\"note-marker\" data-note=\"19\">19</sup>brandden ze daar.",
+                    "text": "Zo maakten zich op alle strijdbare mannen, en gingen de hele nacht, en zij namen het lichaam van Saul, en de lichamen van zijn zonen, van de muur te Beth-San; en zij kwamen te Jabes, en verbrandden ze daar.",
+                    "html": "Zo maakten zich op alle strijdbare mannen, en gingen de hele nacht, en zij namen het lichaam van Saul, en de lichamen van zijn zonen, van de muur te Beth-San; en zij kwamen te Jabes, en <sup class=\"note-marker\" data-note=\"19\">19</sup>verbrandden ze daar.",
                     "sv1888": "Zo maakten zich op alle strijdbare mannen, en gingen den gehelen nacht, en zij namen het lichaam van Saul, en de lichamen zijner zonen, van den muur te Beth-san; en zij kwamen te Jabes, en brandden ze aldaar.",
                     "notes": [
                         {
                             "marker": "19",
                             "kind": "explanatory",
-                            "text": "brandden ze daar: Zo deze lichamen enige dagen waren onbegraven geweest en in de zon gehangen hadden, zo waren zij buiten alle twijfel verdorven en stinkende geworden, zodat men ze met balsemen niet zou hebben kunnen bewaren. Daarom hebben zij het vlees verbrand en de beenderen begraven, en verhoedden zo dat die dode lichamen meer gehoond en beschimpt, en ook weer opgegraven konden worden. Vergelijk Amos 6:10 , met de aantekeningen. Anders, zij brandden bij, of over hen; te weten, enige specerijen, dat ziet op de manier vroeger gebruikt aan de lichamen van de koningen. Zie 2 Kron. 16:14 ; Jer. 34:5 .",
+                            "text": "verbrandden ze daar: Zo deze lichamen enige dagen waren onbegraven geweest en in de zon gehangen hadden, zo waren zij buiten alle twijfel verdorven en stinkende geworden, zodat men ze met balsemen niet zou hebben kunnen bewaren. Daarom hebben zij het vlees verbrand en de beenderen begraven, en verhoedden zo dat die dode lichamen meer gehoond en beschimpt, en ook weer opgegraven konden worden. Vergelijk Amos 6:10 , met de aantekeningen. Anders, zij brandden bij, of over hen; te weten, enige specerijen, dat ziet op de manier vroeger gebruikt aan de lichamen van de koningen. Zie 2 Kron. 16:14 ; Jer. 34:5 .",
                             "sv1888": "brandden ze aldaar: Alzo deze lichamen enige dagen waren onbegraven geweest en in de zon gehangen hadden, zo waren zij buiten alle twijfel verdorven en stinkende geworden, alzo dat men ze met balsemen niet zou hebben kunnen bewaren. Daarom hebben zij het vlees verbrand en de beenderen begraven, verhoedende alzo dat die dode lichamen meer gehoond en beschimpt, en ook weder opgegraven konden worden. Vergelijk Amos 6:10 , met de aantekeningen. Anders, zij brandden bij, of over hen; te weten, enige specerijen, hetwelk ziet op de manier eertijds gebruikt aan der koningen lichamen. Zie 2 Kron. 16:14 ; Jer. 34:5 . Amos 6:10 : En de naaste vriend zal een iegelijk van die opnemen, of die hem verbrandt, om de beenderen uit het huis uit te brengen, en zal zeggen tot dien, die binnen de zijden van het huis is: Zijn er nog meer bij u? En hij zal zeggen: Niemand. Dan zal hij zeggen: Zwijg! want zij waren niet om des HEEREN Naam te vermelden. 2 Kronieken 16:14 : En zij begroeven hem in zijn graf, dat hij voor zich gegraven had in de stad Davids, en leiden hem op het bed, hetwelk hij gevuld had met specerijen, en dat van verscheidene soorten, naar apothekerskunst toebereid; en zij brandden over hem een gans grote branding. Jeremia 34:5 : Gij zult sterven in vrede, en naar de brandingen van uw vaderen, de vorige koningen, die voor u geweest zijn, alzo zullen zij over u branden, en u beklagen, zeggende: Och heer! want Ik heb het woord gesproken, spreekt de HEERE."
                         }
                     ],

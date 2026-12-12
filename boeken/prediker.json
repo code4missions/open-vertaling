@@ -24,7 +24,7 @@
                 {
                     "verse": 1,
                     "text": "De woorden van de prediker, de zoon van David, de koning te Jeruzalem.",
-                    "html": "De woorden van de prediker, de zoon van David, de <sup class=\"note-marker\" data-note=\"1\">1</sup>koning te Jeruzalem.",
+                    "html": "De woorden van de prediker, de zoon van David, de koning <sup class=\"note-marker\" data-note=\"1\">1</sup>te Jeruzalem.",
                     "sv1888": "De woorden van den prediker, den zoon van David, den koning te Jeruzalem.",
                     "notes": [
                         {
@@ -770,7 +770,7 @@
                 {
                     "verse": 8,
                     "text": "Ik verzamelde mij ook zilver en goud, en kleinoden van de koningen en van de gewesten; ik verschafte mij zangers en zangeressen, en wellustigheden van de mensenkinderen, snarenspel, ja, allerlei snarenspel.",
-                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup>Ik verzamelde mij ook zilver en goud, en kleinoden <sup class=\"note-marker\" data-note=\"24\">24</sup>van de koningen en van de <sup class=\"note-marker\" data-note=\"25\">25</sup>gewesten; ik verschafte mij zangers en zangeressen, en wellustigheden van de mensenkinderen, <sup class=\"note-marker\" data-note=\"26\">26</sup>snarenspel, ja, allerlei snarenspel.",
+                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup>Ik verzamelde mij ook zilver en goud, en kleinoden <sup class=\"note-marker\" data-note=\"24\">24</sup>van de koningen en van de gewesten; <sup class=\"note-marker\" data-note=\"25\">25</sup>ik verschafte mij zangers en zangeressen, en wellustigheden van de mensenkinderen, <sup class=\"note-marker\" data-note=\"26\">26</sup>snarenspel, ja, allerlei snarenspel.",
                     "sv1888": "Ik vergaderde mij ook zilver en goud, en kleinoden der koningen en der landschappen; ik bestelde mij zangers en zangeressen, en wellustigheden der mensenkinderen, snarenspel, ja, allerlei snarenspel.",
                     "notes": [
                         {
@@ -1190,7 +1190,7 @@
                 {
                     "verse": 24,
                     "text": "Is het dan niet goed voor de mens, dat hij eet en drinkt, en dat hij zijn ziel het goede doet genieten in zijn arbeid? Ik heb ook gezien, dat dat van de hand van God is.",
-                    "html": "<sup class=\"note-marker\" data-note=\"62\">62</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>Is <sup class=\"note-marker\" data-note=\"63\">63</sup>het dan niet goed voor de mens, <sup class=\"note-marker\" data-note=\"64\">64</sup>dat hij eet en drinkt, en dat hij <sup class=\"note-marker\" data-note=\"65\">65</sup>zijn ziel <sup class=\"note-marker\" data-note=\"66\">66</sup>het goede doet genieten <sup class=\"note-marker\" data-note=\"67\">67</sup>in zijn arbeid? Ik heb ook gezien, <sup class=\"note-marker\" data-note=\"68\">68</sup>dat dat van de hand van God is.",
+                    "html": "<sup class=\"note-marker\" data-note=\"62\">62</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>Is het dan <sup class=\"note-marker\" data-note=\"63\">63</sup>niet goed voor de mens, <sup class=\"note-marker\" data-note=\"64\">64</sup>dat hij eet en drinkt, en dat hij <sup class=\"note-marker\" data-note=\"65\">65</sup>zijn ziel <sup class=\"note-marker\" data-note=\"66\">66</sup>het goede doet genieten <sup class=\"note-marker\" data-note=\"67\">67</sup>in zijn arbeid? Ik heb ook gezien, <sup class=\"note-marker\" data-note=\"68\">68</sup>dat dat van de hand van God is.",
                     "sv1888": "Is het dan niet goed voor den mens, dat hij ete en drinke, en dat hij zijn ziel het goede doe genieten in zijn arbeid? Ik heb ook gezien, dat zulks van de hand Gods is.",
                     "notes": [
                         {
@@ -1604,7 +1604,7 @@
                 {
                     "verse": 11,
                     "text": "Hij heeft ieder ding mooi gemaakt op zijn tijd; ook heeft Hij de eeuw in hun hart gelegd, zonder dat een mens het werk, dat God gemaakt heeft, kan uitvinden, van het begin tot het einde toe.",
-                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup>Hij heeft ieder ding <sup class=\"note-marker\" data-note=\"18\">18</sup>mooi gemaakt op zijn tijd; ook heeft Hij de eeuw in hun hart <sup class=\"note-marker\" data-note=\"19\">19</sup>gelegd, <sup class=\"note-marker\" data-note=\"20\">20</sup>zonder dat een mens het werk, dat God gemaakt heeft, <sup class=\"note-marker\" data-note=\"21\">21</sup>kan uitvinden, <sup class=\"note-marker\" data-note=\"22\">22</sup>van het begin tot het einde toe.",
+                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup>Hij heeft ieder ding <sup class=\"note-marker\" data-note=\"18\">18</sup>mooi gemaakt op zijn tijd; ook heeft Hij <sup class=\"note-marker\" data-note=\"19\">19</sup>de eeuw <sup class=\"note-marker\" data-note=\"20\">20</sup>in hun hart gelegd, zonder dat een mens het werk, dat God gemaakt heeft, <sup class=\"note-marker\" data-note=\"21\">21</sup>kan uitvinden, <sup class=\"note-marker\" data-note=\"22\">22</sup>van het begin tot het einde toe.",
                     "sv1888": "Hij heeft ieder ding schoon gemaakt op zijn tijd; ook heeft Hij de eeuw in hun hart gelegd, zonder dat een mens het werk, dat God gemaakt heeft, kan uitvinden, van het begin tot het einde toe.",
                     "notes": [
                         {
@@ -1691,7 +1691,7 @@
                 {
                     "verse": 14,
                     "text": "Ik weet, dat al wat God doet, dat zal in eeuwigheid zijn, en er is niet toe te doen, noch is er af te doen; en God doet dat, opdat men vreest voor Zijn aangezicht.",
-                    "html": "Ik weet, dat al wat God doet, dat zal in <sup class=\"note-marker\" data-note=\"27\">27</sup>eeuwigheid zijn, en er is niet toe te doen, noch is er af te doen; en God doet dat, opdat men vreest voor Zijn aangezicht.",
+                    "html": "Ik weet, dat al wat God doet, dat zal in eeuwigheid <sup class=\"note-marker\" data-note=\"27\">27</sup>zijn, en er is niet toe te doen, noch is er af te doen; en God doet dat, opdat men vreest voor Zijn aangezicht.",
                     "sv1888": "Ik weet, dat al wat God doet, dat zal in der eeuwigheid zijn, en er is niet toe te doen, noch is er af te doen; en God doet dat, opdat men vreze voor Zijn aangezicht.",
                     "notes": [
                         {
@@ -1997,7 +1997,7 @@
                 {
                     "verse": 4,
                     "text": "Verder zag ik al de arbeid en alle geschikkelijkheid van het werk, dat het de mens afgunst van zijn naaste aanbrengt. Dat is ook zinloosheid en kwelling van de geest.",
-                    "html": "Verder <sup class=\"note-marker\" data-note=\"5\">5</sup>zag ik al de arbeid en alle geschikkelijkheid van het <sup class=\"note-marker\" data-note=\"6\">6</sup>werk, dat het de mens afgunst van zijn naaste aanbrengt. Dat is ook zinloosheid en kwelling van de geest.",
+                    "html": "Verder <sup class=\"note-marker\" data-note=\"5\">5</sup>zag ik al de arbeid en alle geschikkelijkheid van het werk, <sup class=\"note-marker\" data-note=\"6\">6</sup>dat het de mens afgunst van zijn naaste aanbrengt. Dat is ook zinloosheid en kwelling van de geest.",
                     "sv1888": "Verder zag ik al den arbeid en alle geschikkelijkheid des werks, dat het den mens nijd van zijn naaste aanbrengt. Dat is ook ijdelheid en kwelling des geestes.",
                     "notes": [
                         {
@@ -2176,7 +2176,7 @@
                 {
                     "verse": 11,
                     "text": "Ook, als twee samen liggen, zo hebben zij warmte; maar hoe zou één alleen warm worden?",
-                    "html": "Ook, als twee <sup class=\"note-marker\" data-note=\"21\">21</sup>samen liggen, zo hebben zij warmte; maar hoe zou één alleen warm worden?",
+                    "html": "Ook, als twee samen <sup class=\"note-marker\" data-note=\"21\">21</sup>liggen, zo hebben zij warmte; maar hoe zou één alleen warm worden?",
                     "sv1888": "Ook, indien twee te zamen liggen, zo hebben zij warmte; maar hoe zou een alleen warm worden?",
                     "notes": [
                         {
@@ -2501,7 +2501,7 @@
                 {
                     "verse": 5,
                     "text": "Laat uw mond niet toe, dat hij uw vlees zou doen zondigen; en zeg niet voor het aangezicht van de engel, dat het een dwaling was; waarom zou God enorm toornen, omwille van uw stem, en verderven het werk van uw handen?",
-                    "html": "Laat uw mond niet toe, dat hij <sup class=\"note-marker\" data-note=\"7\">7</sup>uw vlees <sup class=\"note-marker\" data-note=\"8\">8</sup>zou doen zondigen; <sup class=\"note-marker\" data-note=\"9\">9</sup>en zeg niet voor het aangezicht <sup class=\"note-marker\" data-note=\"10\">10</sup>van de engel, dat het <sup class=\"note-marker\" data-note=\"11\">11</sup>een dwaling was; <sup class=\"note-marker\" data-note=\"12\">12</sup>waarom zou God enorm toornen, <sup class=\"note-marker\" data-note=\"13\">13</sup>omwille van uw stem, en <sup class=\"note-marker\" data-note=\"14\">14</sup>verderven het werk van uw handen?",
+                    "html": "Laat uw mond niet toe, dat hij <sup class=\"note-marker\" data-note=\"7\">7</sup>uw vlees <sup class=\"note-marker\" data-note=\"8\">8</sup>zou doen zondigen; <sup class=\"note-marker\" data-note=\"9\">9</sup>en zeg niet voor het aangezicht van <sup class=\"note-marker\" data-note=\"10\">10</sup>de engel, dat het <sup class=\"note-marker\" data-note=\"11\">11</sup>een dwaling was; <sup class=\"note-marker\" data-note=\"12\">12</sup>waarom zou God enorm toornen, <sup class=\"note-marker\" data-note=\"13\">13</sup>omwille van uw stem, en <sup class=\"note-marker\" data-note=\"14\">14</sup>verderven het werk van uw handen?",
                     "sv1888": "Laat uw mond niet toe, dat hij uw vlees zou doen zondigen; en zeg niet voor het aangezicht des engels, dat het een dwaling was; waarom zou God grotelijks toornen, om uwer stemme wille, en verderven het werk uwer handen?",
                     "notes": [
                         {
@@ -3078,7 +3078,7 @@
                 {
                     "verse": 3,
                     "text": "Als een man honderd kinderen verwekte, en vele jaren leefde, zodat de dagen van zijn jaren veel waren, maar zijn ziel niet verzadigd werd van het goed, en hij ook geen begrafenis had; ik zeg, dat een miskraam beter is dan hij.",
-                    "html": "Als een man <sup class=\"note-marker\" data-note=\"5\">5</sup>honderd kinderen verwekte, en vele jaren leefde, zodat de dagen van zijn jaren veel waren, maar zijn ziel niet verzadigd werd van het goed, en hij <sup class=\"note-marker\" data-note=\"6\">6</sup>ook <sup class=\"note-marker\" data-note=\"7\">7</sup>geen begrafenis had; <sup class=\"note-marker\" data-note=\"8\">8</sup>ik zeg, dat een miskraam beter is dan hij.",
+                    "html": "Als een man <sup class=\"note-marker\" data-note=\"5\">5</sup>honderd kinderen verwekte, en vele jaren leefde, zodat de dagen van zijn jaren veel waren, maar zijn ziel niet verzadigd werd van het <sup class=\"note-marker\" data-note=\"6\">6</sup>goed, en <sup class=\"note-marker\" data-note=\"7\">7</sup>hij ook geen begrafenis had; <sup class=\"note-marker\" data-note=\"8\">8</sup>ik zeg, dat een miskraam beter is dan hij.",
                     "sv1888": "Indien een man honderd kinderen gewon, en vele jaren leefde, zodat de dagen zijner jaren veel waren, doch zijn ziel niet verzadigd werd van het goed, en hij ook geen begrafenis had; ik zeg, dat een misdracht beter is dan hij.",
                     "notes": [
                         {
@@ -3192,7 +3192,7 @@
                 {
                     "verse": 6,
                     "text": "Ja, al leefde hij ook tweemaal duizend jaren, en het goede niet zag; gaan zij niet allen naar één plaats?",
-                    "html": "Ja, al leefde <sup class=\"note-marker\" data-note=\"16\">16</sup>hij ook tweemaal duizend jaren, en het goede niet zag; <sup class=\"note-marker\" data-note=\"17\">17</sup><sup class=\"note-marker\" data-note=\"18\">18</sup>gaan zij niet allen <sup class=\"note-marker\" data-note=\"19\">19</sup>naar één plaats?",
+                    "html": "Ja, al leefde <sup class=\"note-marker\" data-note=\"16\">16</sup>hij ook tweemaal duizend jaren, en het goede niet <sup class=\"note-marker\" data-note=\"17\">17</sup>zag; <sup class=\"note-marker\" data-note=\"18\">18</sup>gaan zij niet allen <sup class=\"note-marker\" data-note=\"19\">19</sup>naar één plaats?",
                     "sv1888": "Ja, al leefde hij schoon tweemaal duizend jaren, en het goede niet zag; gaan zij niet allen naar een plaats?",
                     "notes": [
                         {
@@ -3279,7 +3279,7 @@
                 {
                     "verse": 9,
                     "text": "Beter is het aanzien van de ogen, dan het wandelen van de begeerlijkheid. Dit is ook zinloosheid en kwelling van de geest.",
-                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup>Beter <span class=\"ov-added\">is</span> het aanzien van de ogen, dan het wandelen van de <sup class=\"note-marker\" data-note=\"27\">27</sup>begeerlijkheid. Dit <span class=\"ov-added\">is</span> ook zinloosheid en kwelling van de geest.",
+                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup>Beter <span class=\"ov-added\">is</span> het aanzien van de ogen, dan het wandelen van de begeerlijkheid. <sup class=\"note-marker\" data-note=\"27\">27</sup>Dit <span class=\"ov-added\">is</span> ook zinloosheid en kwelling van de geest.",
                     "sv1888": "Beter is het aanzien der ogen, dan het wandelen der begeerlijkheid. Dit is ook ijdelheid en kwelling des geestes.",
                     "notes": [
                         {
@@ -3348,7 +3348,7 @@
                 {
                     "verse": 12,
                     "text": "Want wie weet, wat goed is voor de mens in dit leven, gedurende het getal van de dagen van het leven van zijn zinloosheid, die hij doorbrengt als een schaduw? Want wie kan de mens aanzeggen, wat na hem wezen zal onder de zon?",
-                    "html": "Want <sup class=\"note-marker\" data-note=\"33\">33</sup>wie weet, <sup class=\"note-marker\" data-note=\"34\">34</sup>wat goed <span class=\"ov-added\">is</span> voor de mens in dit leven, gedurende het getal van de dagen van het leven van zijn <sup class=\"note-marker\" data-note=\"35\">35</sup>zinloosheid, die hij doorbrengt <sup class=\"note-marker\" data-note=\"b\">b</sup>als een schaduw? Want <sup class=\"note-marker\" data-note=\"c\">c</sup>wie kan de mens <sup class=\"note-marker\" data-note=\"36\">36</sup>aanzeggen, wat na hem wezen zal onder de zon?",
+                    "html": "Want <sup class=\"note-marker\" data-note=\"33\">33</sup>wie weet, <sup class=\"note-marker\" data-note=\"34\">34</sup>wat goed <span class=\"ov-added\">is</span> voor de mens in dit leven, gedurende het getal van de dagen van het leven van zijn zinloosheid, <sup class=\"note-marker\" data-note=\"35\">35</sup>die hij doorbrengt <sup class=\"note-marker\" data-note=\"b\">b</sup>als een schaduw? Want <sup class=\"note-marker\" data-note=\"c\">c</sup>wie kan de mens <sup class=\"note-marker\" data-note=\"36\">36</sup>aanzeggen, wat na hem wezen zal onder de zon?",
                     "sv1888": "Want wie weet, wat goed is voor den mens in dit leven, gedurende het getal der dagen van het leven zijner ijdelheid, welke hij doorbrengt als een schaduw? Want wie kan den mens aanzeggen, wat na hem wezen zal onder de zon?",
                     "notes": [
                         {
@@ -3479,7 +3479,7 @@
                 {
                     "verse": 2,
                     "text": "Het is beter te gaan in het klaaghuis, dan te gaan in het huis van de maaltijd; want daarin is het einde van alle mensen, en de levende legt het in zijn hart.",
-                    "html": "Het is beter te gaan in het klaaghuis, dan te gaan in het huis van de maaltijd; <sup class=\"note-marker\" data-note=\"4\">4</sup>want daarin <sup class=\"note-marker\" data-note=\"5\">5</sup>is het einde van alle mensen, en de levende <sup class=\"note-marker\" data-note=\"6\">6</sup>legt het in zijn hart.",
+                    "html": "Het is beter te gaan in het klaaghuis, dan te gaan in het huis van de maaltijd; want <sup class=\"note-marker\" data-note=\"4\">4</sup>daarin <sup class=\"note-marker\" data-note=\"5\">5</sup>is het einde van alle mensen, en de levende <sup class=\"note-marker\" data-note=\"6\">6</sup>legt het in zijn hart.",
                     "sv1888": "Het is beter te gaan in het klaaghuis, dan te gaan in het huis des maaltijds; want in hetzelve is het einde aller mensen, en de levende legt het in zijn hart.",
                     "notes": [
                         {
@@ -3506,7 +3506,7 @@
                 {
                     "verse": 3,
                     "text": "Het treuren is beter dan het lachen; want door het verdriet van het aangezicht wordt het hart gebeterd.",
-                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup>Het treuren <span class=\"ov-added\">is</span> beter dan het lachen; want door <sup class=\"note-marker\" data-note=\"8\">8</sup>het verdriet van <sup class=\"note-marker\" data-note=\"9\">9</sup>het aangezicht wordt het hart gebeterd.",
+                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup>Het treuren <span class=\"ov-added\">is</span> beter dan het lachen; want door <sup class=\"note-marker\" data-note=\"8\">8</sup>het verdriet van het aangezicht <sup class=\"note-marker\" data-note=\"9\">9</sup>wordt het hart gebeterd.",
                     "sv1888": "Het treuren is beter dan het lachen; want door de droefheid des aangezichts wordt het hart gebeterd.",
                     "notes": [
                         {
@@ -3779,7 +3779,7 @@
                 {
                     "verse": 14,
                     "text": "Geniet het goede op de dag van de voorspoed, maar op de dag van de tegenspoed, zie toe; want God maakt ook de één tegenover de ander, omdat de mens niet zou vinden iets, dat na hem zal zijn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"29\">29</sup>Geniet het goede op de dag <sup class=\"note-marker\" data-note=\"30\">30</sup>van de voorspoed, maar op de dag <sup class=\"note-marker\" data-note=\"31\">31</sup>van de <sup class=\"note-marker\" data-note=\"32\">32</sup>tegenspoed, zie toe; want God maakt ook <sup class=\"note-marker\" data-note=\"33\">33</sup>de één tegenover de ander, omdat de mens niet zou vinden iets, dat <sup class=\"note-marker\" data-note=\"34\">34</sup>na hem zal zijn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"29\">29</sup>Geniet het goede op de dag <sup class=\"note-marker\" data-note=\"30\">30</sup>van de voorspoed, maar op de dag <sup class=\"note-marker\" data-note=\"31\">31</sup>van de tegenspoed, <sup class=\"note-marker\" data-note=\"32\">32</sup>zie toe; want God maakt ook <sup class=\"note-marker\" data-note=\"33\">33</sup>de één tegenover de ander, omdat de mens niet zou vinden iets, dat <sup class=\"note-marker\" data-note=\"34\">34</sup>na hem zal zijn.",
                     "sv1888": "Geniet het goede ten dage des voorspoeds, maar ten dage des tegenspoeds, zie toe; want God maakt ook den een tegenover den ander, ter oorzake dat de mens niet zou vinden iets, dat na hem zal zijn.",
                     "notes": [
                         {
@@ -4007,7 +4007,7 @@
                 {
                     "verse": 22,
                     "text": "Want uw hart heeft ook veelmalen bekend, dat u ook anderen gevloekt hebt.",
-                    "html": "Want <sup class=\"note-marker\" data-note=\"48\">48</sup>uw hart heeft ook veelmalen bekend, dat u ook anderen gevloekt <sup class=\"note-marker\" data-note=\"49\">49</sup>hebt.",
+                    "html": "Want <sup class=\"note-marker\" data-note=\"48\">48</sup>uw hart heeft ook veelmalen bekend, dat u ook <sup class=\"note-marker\" data-note=\"49\">49</sup>anderen gevloekt hebt.",
                     "sv1888": "Want uw hart heeft ook veelmalen bekend, dat gij ook anderen gevloekt hebt.",
                     "notes": [
                         {
@@ -4027,8 +4027,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Dit alles heb ik met wijsheid verzocht; ik zei: Ik zal wijsheid bekomen, maar zij was nog ver van mij.",
-                    "html": "Dit alles heb ik met wijsheid verzocht; <sup class=\"note-marker\" data-note=\"50\">50</sup>ik zei: <span class=\"direct-speech\"><i>Ik zal wijsheid bekomen, maar <sup class=\"note-marker\" data-note=\"51\">51</sup>zij <span class=\"ov-added\">was</span> nog ver van mij.</i></span>",
+                    "text": "Dit alles heb ik met wijsheid beproefd; ik zei: Ik zal wijsheid verwerven, maar zij was nog ver van mij.",
+                    "html": "Dit alles heb ik met wijsheid beproefd; <sup class=\"note-marker\" data-note=\"50\">50</sup>ik zei: <span class=\"direct-speech\"><i>Ik zal wijsheid verwerven, maar <sup class=\"note-marker\" data-note=\"51\">51</sup>zij <span class=\"ov-added\">was</span> nog ver van mij.</i></span>",
                     "sv1888": "Dit alles heb ik met wijsheid verzocht; ik zeide: Ik zal wijsheid bekomen, maar zij was nog verre van mij.",
                     "notes": [
                         {
@@ -4064,7 +4064,7 @@
                 {
                     "verse": 25,
                     "text": "Ik keerde mij om, en mijn hart, om te weten, en om na te sporen, en te zoeken wijsheid en een sluitrede; en om te weten de goddeloosheid van de zotheid, en de dwaasheid van de onzinnigheden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"53\">53</sup>Ik keerde mij om, en mijn hart, om te weten, en om na te sporen, en te zoeken wijsheid en <sup class=\"note-marker\" data-note=\"54\">54</sup>een sluitrede; en <sup class=\"note-marker\" data-note=\"e\">e</sup>om te weten de goddeloosheid van de <sup class=\"note-marker\" data-note=\"55\">55</sup>zotheid, en de dwaasheid van de onzinnigheden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"53\">53</sup>Ik keerde mij om, en mijn hart, om te weten, en om na te sporen, en te zoeken wijsheid en <sup class=\"note-marker\" data-note=\"54\">54</sup>een sluitrede; en <sup class=\"note-marker\" data-note=\"e\">e</sup>om te weten de goddeloosheid van de zotheid, <sup class=\"note-marker\" data-note=\"55\">55</sup>en de dwaasheid van de onzinnigheden.",
                     "sv1888": "Ik keerde mij om, en mijn hart, om te weten, en om na te sporen, en te zoeken wijsheid en een sluitrede; en om te weten de goddeloosheid der zotheid, en de dwaasheid der onzinnigheden.",
                     "notes": [
                         {
@@ -4112,7 +4112,7 @@
                 {
                     "verse": 26,
                     "text": "En ik vond een bitterder ding, dan de dood: een vrouw, van wie het hart netten en garen, en haar handen banden zijn; wie goed is voor Gods aangezicht, zal van haar ontkomen; daarentegen de zondaar zal van haar gevangen worden.",
-                    "html": "En ik vond <sup class=\"note-marker\" data-note=\"f\">f</sup>een bitterder ding, dan de dood: een vrouw, van wie het hart netten en garen<sup class=\"note-marker\" data-note=\"56\">56</sup>, en haar handen banden zijn; <sup class=\"note-marker\" data-note=\"57\">57</sup>wie goed is voor Gods aangezicht, zal van haar ontkomen; daarentegen <sup class=\"note-marker\" data-note=\"58\">58</sup>de <sup class=\"note-marker\" data-note=\"g\">g</sup>zondaar zal van haar gevangen worden.",
+                    "html": "En ik vond <sup class=\"note-marker\" data-note=\"f\">f</sup>een bitterder ding, dan de dood: een vrouw, van wie het hart <sup class=\"note-marker\" data-note=\"56\">56</sup>netten en garen, en haar handen banden zijn; <sup class=\"note-marker\" data-note=\"57\">57</sup>wie goed is voor Gods aangezicht, zal van haar ontkomen; daarentegen <sup class=\"note-marker\" data-note=\"58\">58</sup>de <sup class=\"note-marker\" data-note=\"g\">g</sup>zondaar zal van haar gevangen worden.",
                     "sv1888": "En ik vond een bitterder ding, dan de dood: een vrouw, welker hart netten en garen, en haar handen banden zijn; wie goed is voor Gods aangezicht, zal van haar ontkomen; daarentegen de zondaar zal van haar gevangen worden.",
                     "notes": [
                         {
@@ -4335,7 +4335,7 @@
                 {
                     "verse": 2,
                     "text": "Ik zeg: Neem acht op het bevel van de koning, vanwege de eed aan God.",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>Ik zeg: <sup class=\"note-marker\" data-note=\"5\">5</sup>Neem acht <sup class=\"note-marker\" data-note=\"6\">6</sup>op het bevel <sup class=\"note-marker\" data-note=\"7\">7</sup>van de koning, vanwege de eed aan God.",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>Ik zeg: <sup class=\"note-marker\" data-note=\"5\">5</sup>Neem acht <sup class=\"note-marker\" data-note=\"6\">6</sup>op het bevel van de koning, <sup class=\"note-marker\" data-note=\"7\">7</sup>vanwege de eed aan God.",
                     "sv1888": "Ik zeg: Neem acht op den mond des konings; doch naar de gelegenheid van den eed Gods.",
                     "notes": [
                         {
@@ -4375,7 +4375,7 @@
                 {
                     "verse": 3,
                     "text": "Haast u niet weg te gaan van zijn aangezicht; blijf niet staande in een kwade zaak; want al wat hem lust, doet hij.",
-                    "html": "Haast u niet weg te gaan <sup class=\"note-marker\" data-note=\"8\">8</sup>van zijn <sup class=\"note-marker\" data-note=\"9\">9</sup>aangezicht; blijf niet staande in een kwade zaak; want <sup class=\"note-marker\" data-note=\"10\">10</sup>al wat <sup class=\"note-marker\" data-note=\"11\">11</sup>hem lust, doet hij.",
+                    "html": "Haast u niet weg te gaan <sup class=\"note-marker\" data-note=\"8\">8</sup>van zijn aangezicht; <sup class=\"note-marker\" data-note=\"9\">9</sup>blijf niet staande in een kwade zaak; want <sup class=\"note-marker\" data-note=\"10\">10</sup>al wat <sup class=\"note-marker\" data-note=\"11\">11</sup>hem lust, doet hij.",
                     "sv1888": "Haast u niet weg te gaan van zijn aangezicht; blijf niet staande in een kwade zaak; want al wat hem lust, doet hij.",
                     "notes": [
                         {
@@ -4515,8 +4515,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Er is geen mens, die heerschappij heeft over de geest, om de geest in te houden; en hij heeft geen heerschappij over de dag van de dood; ook geen geweer in deze strijd; ook zal de goddeloosheid haar meesters niet verlossen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Er is geen mens, <sup class=\"note-marker\" data-note=\"21\">21</sup>die heerschappij heeft over de geest, <sup class=\"note-marker\" data-note=\"22\">22</sup>om de geest <sup class=\"note-marker\" data-note=\"23\">23</sup>in te houden; en hij heeft geen heerschappij <sup class=\"note-marker\" data-note=\"24\">24</sup>over de dag van de dood; <sup class=\"note-marker\" data-note=\"25\">25</sup>ook geen geweer <sup class=\"note-marker\" data-note=\"26\">26</sup>in deze strijd; ook zal de <sup class=\"note-marker\" data-note=\"27\">27</sup>goddeloosheid haar meesters niet verlossen.",
+                    "text": "Er is geen mens, die heerschappij heeft over de geest, om de geest in te houden; en hij heeft geen heerschappij over de dag van de dood; ook geen wapen in deze strijd; ook zal de goddeloosheid haar meesters niet verlossen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Er is geen mens, <sup class=\"note-marker\" data-note=\"21\">21</sup>die heerschappij heeft over de geest, <sup class=\"note-marker\" data-note=\"22\">22</sup>om de geest <sup class=\"note-marker\" data-note=\"23\">23</sup>in te houden; en hij heeft geen heerschappij <sup class=\"note-marker\" data-note=\"24\">24</sup>over de dag van de dood; ook <sup class=\"note-marker\" data-note=\"25\">25</sup>geen wapen <sup class=\"note-marker\" data-note=\"26\">26</sup>in deze strijd; ook zal de <sup class=\"note-marker\" data-note=\"27\">27</sup>goddeloosheid haar meesters niet verlossen.",
                     "sv1888": "Er is geen mens, die heerschappij heeft over den geest, om den geest in te houden; en hij heeft geen heerschappij over den dag des doods; ook geen geweer in dezen strijd; ook zal de goddeloosheid haar meesters niet verlossen.",
                     "notes": [
                         {
@@ -4769,7 +4769,7 @@
                 {
                     "verse": 14,
                     "text": "Er is nog een zinloosheid, die op aarde gebeurt: dat er zijn rechtvaardigen, wie het overkomt naar het werk van de goddelozen, en er zijn goddelozen, wie het overkomt naar het werk van de rechtvaardigen. Ik zeg, dat dit ook zinloosheid is.",
-                    "html": "Er is nog een zinloosheid, die op aarde gebeurt: dat er zijn rechtvaardigen, wie het <sup class=\"note-marker\" data-note=\"39\">39</sup>overkomt <sup class=\"note-marker\" data-note=\"40\">40</sup>naar het werk van de goddelozen, en er zijn goddelozen, wie het overkomt naar het werk van de <sup class=\"note-marker\" data-note=\"41\">41</sup>rechtvaardigen. Ik <sup class=\"note-marker\" data-note=\"42\">42</sup>zeg, dat dit ook zinloosheid <span class=\"ov-added\">is</span>.",
+                    "html": "Er is nog een zinloosheid, die op aarde gebeurt: dat er zijn rechtvaardigen, wie het <sup class=\"note-marker\" data-note=\"39\">39</sup>overkomt <sup class=\"note-marker\" data-note=\"40\">40</sup>naar het werk van de goddelozen, en er zijn goddelozen, wie het overkomt naar het werk van de rechtvaardigen. <sup class=\"note-marker\" data-note=\"41\">41</sup>Ik zeg, <sup class=\"note-marker\" data-note=\"42\">42</sup>dat dit ook zinloosheid <span class=\"ov-added\">is</span>.",
                     "sv1888": "Er is nog een ijdelheid, die op aarde geschiedt: dat er zijn rechtvaardigen, dien het wedervaart naar het werk der goddelozen, en er zijn goddelozen, dien het wedervaart naar het werk der rechtvaardigen. Ik zeg, dat dit ook ijdelheid is.",
                     "notes": [
                         {
@@ -4871,7 +4871,7 @@
                 {
                     "verse": 16,
                     "text": "Toen ik mijn hart begaf, om wijsheid te weten, en om aan te zien de bezigheid, die op de aarde gebeurt, dat men ook, overdag of in de nacht, de slaap niet ziet met zijn ogen;",
-                    "html": "Toen ik mijn hart begaf, om wijsheid te weten, en om aan te zien de bezigheid, die op de aarde gebeurt, dat men ook, overdag of in <sup class=\"note-marker\" data-note=\"46\">46</sup>de nacht, de slaap niet ziet met zijn ogen;",
+                    "html": "Toen ik mijn hart begaf, om wijsheid te weten, en om aan te zien de bezigheid, die op de aarde gebeurt, dat men ook, overdag of in de nacht, <sup class=\"note-marker\" data-note=\"46\">46</sup>de slaap niet ziet met zijn ogen;",
                     "sv1888": "Als ik mijn hart begaf, om wijsheid te weten, en om aan te zien de bezigheid, die op de aarde geschiedt, dat men ook, des daags of des nachts, den slaap niet ziet met zijne ogen;",
                     "notes": [
                         {
@@ -4939,7 +4939,7 @@
                 {
                     "verse": 1,
                     "text": "Zeker, dit alles heb ik in mijn hart gelegd, opdat ik dit alles duidelijk mocht verstaan, dat de rechtvaardigen, en de wijzen, en hun werken in de hand van God zijn; ook liefde, ook haat, weet de mens niet uit al wat voor zijn aangezicht is.",
-                    "html": "Zeker, dit alles heb ik in mijn hart <sup class=\"note-marker\" data-note=\"1\">1</sup>gelegd, opdat ik dit alles <sup class=\"note-marker\" data-note=\"2\">2</sup>duidelijk mocht verstaan, dat de rechtvaardigen, en de wijzen, en hun werken <sup class=\"note-marker\" data-note=\"3\">3</sup>in de hand van God zijn; ook liefde, ook <sup class=\"note-marker\" data-note=\"4\">4</sup>haat, weet de mens niet uit al wat voor <sup class=\"note-marker\" data-note=\"5\">5</sup>zijn aangezicht is.",
+                    "html": "Zeker, dit alles heb ik in mijn hart <sup class=\"note-marker\" data-note=\"1\">1</sup>gelegd, opdat ik dit alles <sup class=\"note-marker\" data-note=\"2\">2</sup>duidelijk mocht verstaan, dat de rechtvaardigen, en de wijzen, en hun werken <sup class=\"note-marker\" data-note=\"3\">3</sup>in de hand van God zijn; ook liefde, ook haat, <sup class=\"note-marker\" data-note=\"4\">4</sup>weet de mens niet uit al wat voor <sup class=\"note-marker\" data-note=\"5\">5</sup>zijn aangezicht is.",
                     "sv1888": "Zekerlijk, dit alles heb ik in mijn hart gelegd, opdat ik dit alles klaarlijk mocht verstaan, dat de rechtvaardigen, en de wijzen, en hun werken in de hand Gods zijn; ook liefde, ook haat, weet de mens niet uit al hetgeen voor zijn aangezicht is.",
                     "notes": [
                         {
@@ -5050,7 +5050,7 @@
                 {
                     "verse": 3,
                     "text": "Dit is een kwaad onder alles, wat onder de zon gebeurt, dat hetzelfde ding allen overkomt, en dat ook het hart van de mensenkinderen vol boosheid is, en dat er in hun leven onzinnigheden zijn in hun hart; en daarna moeten zij naar de doden toe.",
-                    "html": "<sup class=\"note-marker\" data-note=\"13\">13</sup>Dit <span class=\"ov-added\">is</span> een kwaad onder alles, wat onder de zon gebeurt, dat hetzelfde <sup class=\"note-marker\" data-note=\"14\">14</sup>ding <sup class=\"note-marker\" data-note=\"15\">15</sup>allen overkomt, en dat ook het hart van de mensenkinderen vol boosheid <span class=\"ov-added\">is</span>, en dat <sup class=\"note-marker\" data-note=\"16\">16</sup>er in hun leven onzinnigheden zijn in hun hart; en <sup class=\"note-marker\" data-note=\"17\">17</sup>daarna moeten zij naar de doden toe.<sup class=\"note-marker\" data-note=\"18\">18</sup>",
+                    "html": "<sup class=\"note-marker\" data-note=\"13\">13</sup>Dit <span class=\"ov-added\">is</span> een kwaad onder alles, wat onder de zon gebeurt, dat hetzelfde <sup class=\"note-marker\" data-note=\"14\">14</sup>ding <sup class=\"note-marker\" data-note=\"15\">15</sup>allen overkomt, en dat ook het hart van de mensenkinderen vol boosheid <span class=\"ov-added\">is</span>, en dat er <sup class=\"note-marker\" data-note=\"16\">16</sup>in hun leven onzinnigheden zijn in hun hart; en <sup class=\"note-marker\" data-note=\"17\">17</sup>daarna moeten zij naar de doden toe.<sup class=\"note-marker\" data-note=\"18\">18</sup>",
                     "sv1888": "Dit is een kwaad onder alles, wat onder de zon geschiedt, dat enerlei ding allen wedervaart, en dat ook het hart der mensenkinderen vol boosheid is, en dat er in hun leven onzinnigheden zijn in hun hart; en daarna moeten zij naar de doden toe.",
                     "notes": [
                         {
@@ -5342,7 +5342,7 @@
                 {
                     "verse": 12,
                     "text": "Ook weet de mens zijn tijd niet. Zoals de vissen die in een schadelijk net gevangen worden, en zoals de vogels die met de strik gevangen worden, zo worden de kinderen van de mensen in een kwade tijd verstrikt, wanneer die hen plotseling overvalt.",
-                    "html": "Ook weet de mens zijn tijd <sup class=\"note-marker\" data-note=\"49\">49</sup>niet. Zoals de vissen die in een <sup class=\"note-marker\" data-note=\"50\">50</sup>schadelijk net gevangen worden, en zoals de vogels die met de strik gevangen worden, zo worden de kinderen van de mensen in een kwade tijd verstrikt, wanneer die hen plotseling overvalt.",
+                    "html": "Ook weet de mens <sup class=\"note-marker\" data-note=\"49\">49</sup>zijn tijd niet. Zoals de vissen die in een <sup class=\"note-marker\" data-note=\"50\">50</sup>schadelijk net gevangen worden, en zoals de vogels die met de strik gevangen worden, zo worden de kinderen van de mensen in een kwade tijd verstrikt, wanneer die hen plotseling overvalt.",
                     "sv1888": "Dat ook de mens zijn tijd niet weet, gelijk de vissen, die gevangen worden met het boze net; en gelijk de vogelen, die gevangen worden met den strik; gelijk die, alzo worden de kinderen der mensen verstrikt, ter bozer tijd, wanneer derzelve haastelijk over hen valt.",
                     "notes": [
                         {
@@ -5818,7 +5818,7 @@
                 {
                     "verse": 12,
                     "text": "De woorden van een wijze mond zijn aangenaam; maar de lippen van een zot verslinden hemzelf.",
-                    "html": "De woorden van een wijze <sup class=\"note-marker\" data-note=\"37\">37</sup>mond zijn aangenaam; maar de lippen van een <sup class=\"note-marker\" data-note=\"38\">38</sup>zot verslinden hemzelf.",
+                    "html": "De woorden van een wijze mond <sup class=\"note-marker\" data-note=\"37\">37</sup>zijn aangenaam; maar de lippen van een zot <sup class=\"note-marker\" data-note=\"38\">38</sup>verslinden hemzelf.",
                     "sv1888": "De woorden van een wijzen mond zijn aangenaam; maar de lippen van een zot verslinden hemzelven.",
                     "notes": [
                         {
@@ -5837,8 +5837,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Het begin van de woorden van zijn mond is dwaasheid, en het einde van zijn mond is boze dolligheid.",
-                    "html": "Het begin van de woorden van zijn mond <span class=\"ov-added\">is</span> dwaasheid, en het einde <sup class=\"note-marker\" data-note=\"39\">39</sup>van zijn mond<sup class=\"note-marker\" data-note=\"40\">40</sup> <span class=\"ov-added\">is</span> boze dolligheid.",
+                    "text": "Het begin van de woorden van zijn mond is dwaasheid, en het einde van zijn mond is boze waanzin.",
+                    "html": "Het begin van de woorden van zijn mond <span class=\"ov-added\">is</span> dwaasheid, en het einde <sup class=\"note-marker\" data-note=\"39\">39</sup>van zijn mond<sup class=\"note-marker\" data-note=\"40\">40</sup> <span class=\"ov-added\">is</span> boze waanzin.",
                     "sv1888": "Het begin der woorden zijns monds is dwaasheid, en het einde zijns monds is boze dolligheid.",
                     "notes": [
                         {
@@ -5878,7 +5878,7 @@
                 {
                     "verse": 15,
                     "text": "De arbeid van de zotten maakt ieder van hen moe; omdat zij niet weten naar de stad te gaan.",
-                    "html": "De arbeid van de zotten <sup class=\"note-marker\" data-note=\"43\">43</sup>maakt ieder van hen moe; <sup class=\"note-marker\" data-note=\"44\">44</sup>omdat zij niet weten naar de stad te gaan.",
+                    "html": "De arbeid van de zotten maakt <sup class=\"note-marker\" data-note=\"43\">43</sup>ieder van hen moe; <sup class=\"note-marker\" data-note=\"44\">44</sup>omdat zij niet weten naar de stad te gaan.",
                     "sv1888": "De arbeid der zotten maakt een iegelijk van hen moede; dewijl zij niet weten naar de stad te gaan.",
                     "notes": [
                         {
@@ -5898,11 +5898,11 @@
                 {
                     "verse": 16,
                     "text": "Wee u, land! waarvan de koning een kind is, en waarvan de vorsten 's morgens eten!",
-                    "html": "Wee u, <sup class=\"note-marker\" data-note=\"45\">45</sup>land! waarvan de koning een kind is<sup class=\"note-marker\" data-note=\"46\">46</sup>, en waarvan de vorsten 's morgens eten<sup class=\"note-marker\" data-note=\"47\">47</sup><sup class=\"note-marker\" data-note=\"48\">48</sup><sup class=\"note-marker\" data-note=\"49\">49</sup>!",
+                    "html": "Wee u, <sup class=\"note-marker\" data-note=\"45\">45</sup>land! <sup class=\"note-marker\" data-note=\"b\">b</sup>waarvan de koning <sup class=\"note-marker\" data-note=\"46\">46</sup>een kind is, en waarvan de <sup class=\"note-marker\" data-note=\"47\">47</sup>vorsten <sup class=\"note-marker\" data-note=\"c\">c</sup><sup class=\"note-marker\" data-note=\"48\">48</sup>'s morgens <sup class=\"note-marker\" data-note=\"49\">49</sup>eten!",
                     "sv1888": "Wee u, land! welks koning een kind is, en welks vorsten tot in den morgenstond eten!",
                     "notes": [
                         {
-                            "marker": "a[b]",
+                            "marker": "b",
                             "kind": "crossref",
                             "text": "Jes. 3:3, 4. Hos. 13:11. Amos 6:4."
                         },
@@ -5919,7 +5919,7 @@
                             "sv1888": "46 een kind is: Hetzij in jaren, of in verstand."
                         },
                         {
-                            "marker": "b[c]",
+                            "marker": "c",
                             "kind": "crossref",
                             "text": "Jes. 5:11."
                         },
@@ -5982,7 +5982,7 @@
                 {
                     "verse": 17,
                     "text": "Welgelukzalig bent u, land! waarvan de koning een zoon van de edelen is, en waarvan de vorsten op de juiste tijd eten, om zich te versterken en niet om zich te bedrinken.",
-                    "html": "Welgelukzalig bent u, land! waarvan de koning een zoon van de edelen is<sup class=\"note-marker\" data-note=\"50\">50</sup>, en waarvan de vorsten op de juiste tijd eten<sup class=\"note-marker\" data-note=\"51\">51</sup>, <sup class=\"note-marker\" data-note=\"52\">52</sup>om zich te versterken en niet om zich te bedrinken.",
+                    "html": "Welgelukzalig bent u, land! waarvan de koning <sup class=\"note-marker\" data-note=\"50\">50</sup>een zoon van de edelen is, en waarvan de vorsten <sup class=\"note-marker\" data-note=\"51\">51</sup>op de juiste tijd eten, <sup class=\"note-marker\" data-note=\"52\">52</sup>om zich te versterken en niet om zich te bedrinken.",
                     "sv1888": "Welgelukzalig zijt gij, land! welks koning een zoon der edelen is, en welks vorsten ter rechter tijd eten, tot sterkte en niet tot drinkerij.",
                     "notes": [
                         {
@@ -6007,8 +6007,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Door grote luiheid verzwakt het gebint, en door slapheid van de handen wordt het huis lek.",
-                    "html": "Door <sup class=\"note-marker\" data-note=\"53\">53</sup>grote luiheid <sup class=\"note-marker\" data-note=\"54\">54</sup>verzwakt het gebint, en <sup class=\"note-marker\" data-note=\"55\">55</sup>door slapheid van de handen <sup class=\"note-marker\" data-note=\"56\">56</sup>wordt het huis lek.",
+                    "text": "Door grote luiheid verzwakt het balkwerk, en door slapheid van de handen wordt het huis lek.",
+                    "html": "Door <sup class=\"note-marker\" data-note=\"53\">53</sup>grote luiheid <sup class=\"note-marker\" data-note=\"54\">54</sup>verzwakt het balkwerk, en <sup class=\"note-marker\" data-note=\"55\">55</sup>door slapheid van de handen <sup class=\"note-marker\" data-note=\"56\">56</sup>wordt het huis lek.",
                     "sv1888": "Door grote luiheid verzwakt het gebint, en door slapheid der handen wordt het huis doorlekkende.",
                     "notes": [
                         {
@@ -6078,7 +6078,7 @@
                 {
                     "verse": 20,
                     "text": "Vloek de koning niet, zelfs in uw gedachten, en vloek de rijke niet in het binnenste van uw slaapkamer; want het gevogelte van de hemel zou de stem wegvoeren, en het gevleugelde zou het woord te kennen geven.",
-                    "html": "Vloek de koning niet, zelfs <sup class=\"note-marker\" data-note=\"62\">62</sup>in uw gedachten, en vloek de rijke niet in het binnenste van uw slaapkamer; <sup class=\"note-marker\" data-note=\"63\">63</sup>want het gevogelte van de hemel <sup class=\"note-marker\" data-note=\"64\">64</sup>zou de stem wegvoeren, en <sup class=\"note-marker\" data-note=\"65\">65</sup>het gevleugelde zou <sup class=\"note-marker\" data-note=\"66\">66</sup>het woord <sup class=\"note-marker\" data-note=\"67\">67</sup>te kennen geven.",
+                    "html": "Vloek de koning niet, zelfs <sup class=\"note-marker\" data-note=\"62\">62</sup>in uw gedachten, en vloek de rijke niet in het binnenste van uw slaapkamer; <sup class=\"note-marker\" data-note=\"63\">63</sup>want het gevogelte van de hemel zou de stem <sup class=\"note-marker\" data-note=\"64\">64</sup>wegvoeren, en <sup class=\"note-marker\" data-note=\"65\">65</sup>het gevleugelde zou <sup class=\"note-marker\" data-note=\"66\">66</sup>het woord <sup class=\"note-marker\" data-note=\"67\">67</sup>te kennen geven.",
                     "sv1888": "Vloek den koning niet, zelfs in uw gedachten, en vloek den rijke niet in het binnenste uwer slaapkamer; want het gevogelte des hemels zou de stem wegvoeren, en het gevleugelde zou het woord te kennen geven.",
                     "notes": [
                         {
@@ -6254,7 +6254,7 @@
                 {
                     "verse": 5,
                     "text": "Zoals u niet weet, welke de weg van de wind zij, of hoe de beenderen zijn in de buik van een zwangere vrouw, zo weet u het werk van God niet, Die het alles maakt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Zoals <sup class=\"note-marker\" data-note=\"12\">12</sup>u niet weet, welke de weg van de wind zij, of <sup class=\"note-marker\" data-note=\"13\">13</sup><sup class=\"note-marker\" data-note=\"c\">c</sup>hoe de beenderen zijn in de buik van <sup class=\"note-marker\" data-note=\"14\">14</sup>een zwangere vrouw, zo <sup class=\"note-marker\" data-note=\"15\">15</sup>weet u het werk van God niet, <sup class=\"note-marker\" data-note=\"16\">16</sup>Die het alles maakt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Zoals u niet weet, <sup class=\"note-marker\" data-note=\"12\">12</sup>welke de weg van de wind zij, of <sup class=\"note-marker\" data-note=\"c\">c</sup>hoe <sup class=\"note-marker\" data-note=\"13\">13</sup>de beenderen zijn in de buik van <sup class=\"note-marker\" data-note=\"14\">14</sup>een zwangere vrouw, zo <sup class=\"note-marker\" data-note=\"15\">15</sup>weet u het werk van God niet, <sup class=\"note-marker\" data-note=\"16\">16</sup>Die het alles maakt.",
                     "sv1888": "Gelijk gij niet weet, welke de weg des winds zij, of hoedanig de beenderen zijn in den buik van een zwangere vrouw, alzo weet gij het werk Gods niet, Die het alles maakt.",
                     "notes": [
                         {
@@ -6393,7 +6393,7 @@
                 {
                     "verse": 8,
                     "text": "Maar als de mens veel jaren leeft, en verblijdt zich in die alle, zo laat hem ook gedenken aan de dagen van de duisternis, want die zullen veel zijn; en al wat gekomen is, is zinloosheid.",
-                    "html": "Maar als de mens veel jaren leeft, en verblijdt zich in die alle, zo laat hem ook gedenken <sup class=\"note-marker\" data-note=\"25\">25</sup>aan de dagen van de duisternis, want die zullen veel zijn; <sup class=\"note-marker\" data-note=\"26\">26</sup>en al wat gekomen <span class=\"ov-added\">is</span>, <sup class=\"note-marker\" data-note=\"27\">27</sup><span class=\"ov-added\">is</span> zinloosheid.",
+                    "html": "Maar als de mens veel jaren leeft, en verblijdt zich in die alle, zo laat hem ook gedenken <sup class=\"note-marker\" data-note=\"25\">25</sup>aan de dagen van de duisternis, want die zullen veel zijn; en <sup class=\"note-marker\" data-note=\"26\">26</sup>al wat gekomen <span class=\"ov-added\">is</span>, <sup class=\"note-marker\" data-note=\"27\">27</sup><span class=\"ov-added\">is</span> zinloosheid.",
                     "sv1888": "Maar indien de mens veel jaren heeft, en verblijdt zich in die allen, zo laat hem ook gedenken aan de dagen der duisternis, want die zullen veel zijn; en al wat gekomen is, is ijdelheid.",
                     "notes": [
                         {
@@ -6562,7 +6562,7 @@
                 {
                     "verse": 3,
                     "text": "In de dag, wanneer de wachters van het huis zullen beven, en de sterke mannen zichzelf zullen krommen, en de maalsters zullen stilstaan, omdat zij minder geworden zijn, en die door de vensters zien, verduisterd zullen worden;",
-                    "html": "In de dag, wanneer <sup class=\"note-marker\" data-note=\"7\">7</sup>de wachters van het huis zullen beven, en <sup class=\"note-marker\" data-note=\"8\">8</sup>de sterke mannen zichzelf zullen krommen, en <sup class=\"note-marker\" data-note=\"9\">9</sup>de maalsters <sup class=\"note-marker\" data-note=\"10\">10</sup>zullen stilstaan, omdat zij <sup class=\"note-marker\" data-note=\"11\">11</sup>minder geworden zijn, en <sup class=\"note-marker\" data-note=\"12\">12</sup>die door de vensters zien, verduisterd zullen worden;",
+                    "html": "In de dag, wanneer <sup class=\"note-marker\" data-note=\"7\">7</sup>de wachters van het huis zullen beven, en <sup class=\"note-marker\" data-note=\"8\">8</sup>de sterke mannen zichzelf zullen krommen, en <sup class=\"note-marker\" data-note=\"9\">9</sup>de maalsters zullen <sup class=\"note-marker\" data-note=\"10\">10</sup>stilstaan, omdat zij <sup class=\"note-marker\" data-note=\"11\">11</sup>minder geworden zijn, en <sup class=\"note-marker\" data-note=\"12\">12</sup>die door de vensters zien, verduisterd zullen worden;",
                     "sv1888": "In den dag, wanneer de wachters des huizes zullen beven, en de sterke mannen zichzelven zullen krommen, en de maalsters zullen stilstaan, omdat zij minder geworden zijn, en die door de vensteren zien, verduisterd zullen worden;",
                     "notes": [
                         {
@@ -6607,7 +6607,7 @@
                 {
                     "verse": 4,
                     "text": "En de twee deuren naar de straat zullen gesloten worden, als er is een nederig geluid van de maling, en hij opstaat op de stem van het vogeltje, en al de zangeressen neergebogen zullen worden.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"13\">13</sup>de twee deuren <sup class=\"note-marker\" data-note=\"14\">14</sup>naar de straat <sup class=\"note-marker\" data-note=\"15\">15</sup>zullen gesloten worden, <sup class=\"note-marker\" data-note=\"16\">16</sup>als er is een nederig geluid <sup class=\"note-marker\" data-note=\"17\">17</sup>van de maling, en <sup class=\"note-marker\" data-note=\"18\">18</sup>hij <sup class=\"note-marker\" data-note=\"19\">19</sup>opstaat <sup class=\"note-marker\" data-note=\"20\">20</sup>op de stem van het vogeltje, en al <sup class=\"note-marker\" data-note=\"21\">21</sup>de zangeressen <sup class=\"note-marker\" data-note=\"22\">22</sup>neergebogen zullen worden.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"13\">13</sup>de twee deuren <sup class=\"note-marker\" data-note=\"14\">14</sup>naar de straat <sup class=\"note-marker\" data-note=\"15\">15</sup>zullen gesloten worden, <sup class=\"note-marker\" data-note=\"16\">16</sup>als er is een nederig geluid van <sup class=\"note-marker\" data-note=\"17\">17</sup>de maling, en <sup class=\"note-marker\" data-note=\"18\">18</sup>hij <sup class=\"note-marker\" data-note=\"19\">19</sup>opstaat <sup class=\"note-marker\" data-note=\"20\">20</sup>op de stem van het vogeltje, en al <sup class=\"note-marker\" data-note=\"21\">21</sup>de zangeressen <sup class=\"note-marker\" data-note=\"22\">22</sup>neergebogen zullen worden.",
                     "sv1888": "En de twee deuren naar de straat zullen gesloten worden, als er is een nederig geluid der maling, en hij opstaat op de stem van het vogeltje, en al de zangeressen nedergebogen zullen worden.",
                     "notes": [
                         {
@@ -6676,7 +6676,7 @@
                 {
                     "verse": 5,
                     "text": "Ook wanneer zij voor de hoogte zullen vrezen, en dat er verschrikkingen zullen zijn op de weg, en de amandelboom zal bloeien, en dat de sprinkhaan zichzelf een last zal wezen, en dat de lust zal vergaan; want de mens gaat naar zijn eeuwig huis, en de rouwklagers zullen in de straat omgaan.",
-                    "html": "Ook <sup class=\"note-marker\" data-note=\"23\">23</sup>wanneer zij <sup class=\"note-marker\" data-note=\"24\">24</sup>voor de hoogte zullen vrezen, en dat <sup class=\"note-marker\" data-note=\"25\">25</sup>er verschrikkingen zullen zijn op de weg, <sup class=\"note-marker\" data-note=\"26\">26</sup>en de amandelboom zal <sup class=\"note-marker\" data-note=\"27\">27</sup>bloeien, en dat de sprinkhaan zichzelf een last zal wezen, en dat <sup class=\"note-marker\" data-note=\"28\">28</sup>de lust zal vergaan; <sup class=\"note-marker\" data-note=\"29\">29</sup>want de mens gaat <sup class=\"note-marker\" data-note=\"30\">30</sup>naar zijn eeuwig huis, en <sup class=\"note-marker\" data-note=\"31\">31</sup>de rouwklagers zullen in de straat omgaan.",
+                    "html": "Ook wanneer <sup class=\"note-marker\" data-note=\"23\">23</sup>zij <sup class=\"note-marker\" data-note=\"24\">24</sup>voor de hoogte zullen vrezen, en dat er <sup class=\"note-marker\" data-note=\"25\">25</sup>verschrikkingen zullen zijn op de weg, <sup class=\"note-marker\" data-note=\"26\">26</sup>en de amandelboom zal bloeien, <sup class=\"note-marker\" data-note=\"27\">27</sup>en dat de sprinkhaan zichzelf een last zal wezen, en dat <sup class=\"note-marker\" data-note=\"28\">28</sup>de lust zal vergaan; <sup class=\"note-marker\" data-note=\"29\">29</sup>want de mens gaat <sup class=\"note-marker\" data-note=\"30\">30</sup>naar zijn eeuwig huis, en <sup class=\"note-marker\" data-note=\"31\">31</sup>de rouwklagers zullen in de straat omgaan.",
                     "sv1888": "Ook wanneer zij voor de hoogte zullen vrezen, en dat er verschrikkingen zullen zijn op den weg, en de amandelboom zal bloeien, en dat de sprinkhaan zichzelven een last zal wezen, en dat de lust zal vergaan; want de mens gaat naar zijn eeuwig huis, en de rouwklagers zullen in de straat omgaan.",
                     "notes": [
                         {
@@ -6738,8 +6738,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Voordat het zilveren koord ontketend wordt, en de gulden schaal in stukken gestoten wordt, en de kruik aan de springader gebroken wordt, en het rad aan de waterput in stukken gestoten wordt;",
-                    "html": "<sup class=\"note-marker\" data-note=\"32\">32</sup>Voordat het zilveren koord ontketend wordt, en <sup class=\"note-marker\" data-note=\"33\">33</sup>de gulden schaal in stukken gestoten wordt, en <sup class=\"note-marker\" data-note=\"34\">34</sup>de kruik aan de springader gebroken wordt, en <sup class=\"note-marker\" data-note=\"35\">35</sup>het rad aan de waterput in stukken gestoten wordt;",
+                    "text": "Voordat het zilveren koord ontketend wordt, en de gouden schaal in stukken gestoten wordt, en de kruik aan de springader gebroken wordt, en het rad aan de waterput in stukken gestoten wordt;",
+                    "html": "<sup class=\"note-marker\" data-note=\"32\">32</sup>Voordat het zilveren koord ontketend wordt, en <sup class=\"note-marker\" data-note=\"33\">33</sup>de gouden schaal in stukken gestoten wordt, en <sup class=\"note-marker\" data-note=\"34\">34</sup>de kruik aan de springader gebroken wordt, en <sup class=\"note-marker\" data-note=\"35\">35</sup>het rad aan de waterput in stukken gestoten wordt;",
                     "sv1888": "Eer dat het zilveren koord ontketend wordt, en de gulden schaal in stukken gestoten wordt, en de kruik aan de springader gebroken wordt, en het rad aan den bornput in stukken gestoten wordt;",
                     "notes": [
                         {
@@ -6995,7 +6995,7 @@
                 {
                     "verse": 12,
                     "text": "En wat daarboven is, mijn zoon! wees gewaarschuwd; aan het maken van veel boeken is geen einde, en veel lezen is vermoeiing van het vlees.",
-                    "html": "En wat daarboven <sup class=\"note-marker\" data-note=\"53\">53</sup>is, mijn zoon! wees gewaarschuwd; <sup class=\"note-marker\" data-note=\"54\">54</sup>aan het maken van veel boeken is geen einde, en <sup class=\"note-marker\" data-note=\"55\">55</sup>veel lezen <sup class=\"note-marker\" data-note=\"56\">56</sup>is vermoeiing <sup class=\"note-marker\" data-note=\"57\">57</sup>van het vlees.",
+                    "html": "En wat daarboven <sup class=\"note-marker\" data-note=\"53\">53</sup>is, mijn zoon! wees gewaarschuwd; aan het maken <sup class=\"note-marker\" data-note=\"54\">54</sup>van veel boeken is geen einde, en <sup class=\"note-marker\" data-note=\"55\">55</sup>veel lezen <sup class=\"note-marker\" data-note=\"56\">56</sup>is vermoeiing <sup class=\"note-marker\" data-note=\"57\">57</sup>van het vlees.",
                     "sv1888": "En wat boven dezelve is, mijn zoon! wees gewaarschuwd; van vele boeken te maken is geen einde, en veel lezens is vermoeiing des vleses.",
                     "notes": [
                         {

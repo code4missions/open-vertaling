@@ -630,7 +630,7 @@
                 {
                     "verse": 11,
                     "text": "Die zei: Ik ben de Alfa en de Omega, de Eerste en de Laatste; en wat u ziet, schrijf dat in een boek, en zend het aan de zeven Gemeenten, die in Azië zijn, namelijk naar Efeze, en naar Smyrna, en naar Pergamus, en naar Thyatire, en naar Sardis, en naar Filadelfia, en naar Laodicea.",
-                    "html": "Die zei: <sup class=\"note-marker\" data-note=\"31\">31</sup><span class=\"god-speaks\"><i>Ik ben de Alfa en de Omega, de Eerste en de Laatste; en wat u ziet, schrijf dat in <sup class=\"note-marker\" data-note=\"32\">32</sup>een boek, en zend het aan de zeven Gemeenten, die in Azië zijn, namelijk <sup class=\"note-marker\" data-note=\"33\">33</sup>naar Efeze, en naar Smyrna, en naar Pergamus, en naar Thyatire, en naar Sardis, en naar Filadelfia, en naar Laodicea.</i></span>",
+                    "html": "Die zei: <sup class=\"note-marker\" data-note=\"31\">31</sup><span class=\"god-speaks\"><i>Ik ben de Alfa en de Omega, de Eerste en de Laatste; en wat u ziet, schrijf dat in <sup class=\"note-marker\" data-note=\"32\">32</sup>een boek, en zend het aan de zeven Gemeenten, die in Azië zijn, namelijk naar <sup class=\"note-marker\" data-note=\"33\">33</sup>Efeze, en naar Smyrna, en naar Pergamus, en naar Thyatire, en naar Sardis, en naar Filadelfia, en naar Laodicea.</i></span>",
                     "sv1888": "Zeggende: Ik ben de Alfa en de Omega, de Eerste en de Laatste; en hetgeen gij ziet, schrijf dat in een boek, en zend het aan de zeven Gemeenten, die in Azië zijn, namelijk naar Efeze, en naar Smyrna, en naar Pergamus, en naar Thyatire, en naar Sardis, en naar Filadelfia, en naar Laodicea.",
                     "notes": [
                         {
@@ -1108,7 +1108,7 @@
                 {
                     "verse": 1,
                     "text": "Schrijf aan de engel van de Gemeente van Efeze: Dit zegt Hij, Die de zeven sterren in Zijn rechterhand houdt, Die in het midden van de zeven gouden kandelaren wandelt:",
-                    "html": "<span class=\"god-speaks\"><i>Schrijf aan <sup class=\"note-marker\" data-note=\"1\">1</sup>de engel van <sup class=\"note-marker\" data-note=\"2\">2</sup>de Gemeente van Efeze: Dit zegt <sup class=\"note-marker\" data-note=\"3\">3</sup>Hij, Die de zeven sterren in Zijn rechterhand houdt, Die in het midden van de zeven gouden kandelaren <sup class=\"note-marker\" data-note=\"4\">4</sup>wandelt:</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Schrijf aan <sup class=\"note-marker\" data-note=\"1\">1</sup>de engel van de Gemeente van <sup class=\"note-marker\" data-note=\"2\">2</sup>Efeze: Dit zegt <sup class=\"note-marker\" data-note=\"3\">3</sup>Hij, Die de zeven sterren in Zijn rechterhand houdt, Die in het midden van de zeven gouden kandelaren <sup class=\"note-marker\" data-note=\"4\">4</sup>wandelt:</i></span>",
                     "sv1888": "Schrijf aan den engel der Gemeente van Efeze: Dit zegt Hij, Die de zeven sterren in Zijn rechterhand houdt, Die in het midden der zeven gouden kandelaren wandelt:",
                     "notes": [
                         {
@@ -1141,7 +1141,7 @@
                 {
                     "verse": 2,
                     "text": "Ik weet uw werken, en uw arbeid, en uw volharding, en dat u de kwaden niet kunt dragen; en dat u beproefd hebt degenen, die uitgeven, dat zij apostelen zijn, en zij zijn het niet; en hebt ze leugenaars bevonden;",
-                    "html": "<sup class=\"note-marker\" data-note=\"5\">5</sup><span class=\"god-speaks\"><i>Ik weet uw werken, en <sup class=\"note-marker\" data-note=\"6\">6</sup>uw arbeid, en <sup class=\"note-marker\" data-note=\"7\">7</sup>uw volharding, en dat u <sup class=\"note-marker\" data-note=\"8\">8</sup>de kwaden niet kunt dragen; en dat <sup class=\"note-marker\" data-note=\"9\">9</sup>u beproefd hebt degenen, die uitgeven, <sup class=\"note-marker\" data-note=\"10\">10</sup>dat zij apostelen zijn, en zij zijn het niet; en hebt ze leugenaars bevonden;</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"5\">5</sup><span class=\"god-speaks\"><i>Ik weet uw werken, en <sup class=\"note-marker\" data-note=\"6\">6</sup>uw arbeid, en <sup class=\"note-marker\" data-note=\"7\">7</sup>uw volharding, en dat u <sup class=\"note-marker\" data-note=\"8\">8</sup>de kwaden niet kunt dragen; en dat u <sup class=\"note-marker\" data-note=\"9\">9</sup>beproefd hebt degenen, die uitgeven, <sup class=\"note-marker\" data-note=\"10\">10</sup>dat zij apostelen zijn, en zij zijn het niet; en hebt ze leugenaars bevonden;</i></span>",
                     "sv1888": "Ik weet uw werken, en uw arbeid, en uw lijdzaamheid, en dat gij de kwaden niet kunt dragen; en dat gij beproefd hebt degenen, die uitgeven, dat zij apostelen zijn, en zij zijn het niet; en hebt ze leugenaars bevonden;",
                     "notes": [
                         {
@@ -1242,7 +1242,7 @@
                 {
                     "verse": 6,
                     "text": "Maar dit hebt u, dat u de werken van de Nikolaïeten haat, die Ik ook haat.",
-                    "html": "<span class=\"god-speaks\"><i>Maar dit hebt u, dat u de werken <sup class=\"note-marker\" data-note=\"16\">16</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>van de Nikolaïeten haat, die Ik ook haat.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar dit hebt u, dat u de werken <sup class=\"note-marker\" data-note=\"a\">a</sup>van <sup class=\"note-marker\" data-note=\"16\">16</sup>de Nikolaïeten haat, die Ik ook haat.</i></span>",
                     "sv1888": "Maar dit hebt gij, dat gij de werken der Nikolaïeten haat, welke Ik ook haat.",
                     "notes": [
                         {
@@ -1791,7 +1791,7 @@
                 {
                     "verse": 20,
                     "text": "Maar Ik heb enige weinige dingen tegen u, dat u de vrouw Izebel, die zichzelf zegt een profetes te zijn, laat leren, en Mijn dienaren verleiden, dat zij ontucht plegen en afgodenoffer eten.",
-                    "html": "<span class=\"god-speaks\"><i>Maar Ik heb <sup class=\"note-marker\" data-note=\"55\">55</sup>enige weinige dingen tegen u, dat u <sup class=\"note-marker\" data-note=\"56\">56</sup>de vrouw <sup class=\"note-marker\" data-note=\"i\">i</sup>Izebel, die zichzelf zegt een profetes te zijn, laat leren, en Mijn dienaren verleiden, dat zij ontucht plegen en afgodenoffer eten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar Ik heb enige <sup class=\"note-marker\" data-note=\"55\">55</sup>weinige dingen tegen u, dat u <sup class=\"note-marker\" data-note=\"56\">56</sup>de vrouw <sup class=\"note-marker\" data-note=\"i\">i</sup>Izebel, die zichzelf zegt een profetes te zijn, laat leren, en Mijn dienaren verleiden, dat zij ontucht plegen en afgodenoffer eten.</i></span>",
                     "sv1888": "Maar Ik heb enige weinige dingen tegen u, dat gij de vrouw Jezabel, die zich zelve zegt een profetes te zijn, laat leren, en Mijn dienstknechten verleiden, dat zij hoereren en afgodenoffer eten.",
                     "notes": [
                         {
@@ -2014,7 +2014,7 @@
                 {
                     "verse": 24,
                     "text": "Maar Ik zeg u, en tot de anderen, die te Thyatire zijn, zovelen als er deze leer niet hebben, en die de diepten van de satan niet gekend hebben, zoals zij zeggen: Ik zal u geen andere last opleggen;",
-                    "html": "<span class=\"god-speaks\"><i>Maar Ik zeg u, en tot de anderen, die te Thyatire zijn, zovelen als er deze leer niet hebben, en die de <sup class=\"note-marker\" data-note=\"63\">63</sup>diepten van de satan niet gekend hebben, zoals <sup class=\"note-marker\" data-note=\"64\">64</sup>zij zeggen: Ik zal u <sup class=\"note-marker\" data-note=\"65\">65</sup>geen andere last opleggen;</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar Ik zeg u, en tot de anderen, die te Thyatire zijn, zovelen als er deze leer niet hebben, en die de <sup class=\"note-marker\" data-note=\"63\">63</sup>diepten van de satan <sup class=\"note-marker\" data-note=\"64\">64</sup>niet gekend hebben, zoals zij zeggen: Ik zal u <sup class=\"note-marker\" data-note=\"65\">65</sup>geen andere last opleggen;</i></span>",
                     "sv1888": "Doch Ik zeg ulieden, en tot de anderen, die te Thyatire zijn, zovelen, als er deze leer niet hebben, en die de diepten des satans niet gekend hebben, gelijk zij zeggen: Ik zal u geen anderen last opleggen;",
                     "notes": [
                         {
@@ -4321,7 +4321,7 @@
                 {
                     "verse": 10,
                     "text": "En zij riepen met luide stem, en zeiden: Hoelang, o heilige en waarachtige Heerser, oordeelt en wreekt U ons bloed niet van degenen, die op de aarde wonen?",
-                    "html": "En zij riepen met luide stem, <sup class=\"note-marker\" data-note=\"20\">20</sup>en zeiden: <span class=\"direct-speech\"><i>Hoelang, o heilige en waarachtige Heerser, oordeelt en wreekt U ons bloed niet van degenen, die op de aarde wonen?</i></span>",
+                    "html": "En zij riepen met luide stem, en zeiden: <sup class=\"note-marker\" data-note=\"20\">20</sup><span class=\"direct-speech\"><i>Hoelang, o heilige en waarachtige Heerser, oordeelt en wreekt U ons bloed niet van degenen, die op de aarde wonen?</i></span>",
                     "sv1888": "En zij riepen met grote stem, zeggende: Hoelang, o heilige en waarachtige Heerser, oordeelt en wreekt Gij ons bloed niet van degenen, die op de aarde wonen?",
                     "notes": [
                         {
@@ -4883,8 +4883,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Want het Lam, Dat in het midden van de troon is, zal hen weiden, en zal hun een Leidsman zijn tot levende fonteinen van de wateren; en God zal alle tranen van hun ogen afwissen.",
-                    "html": "<span class=\"direct-speech\"><i>Want het Lam, Dat in het midden van de troon is, zal <sup class=\"note-marker\" data-note=\"f\">f</sup>hen weiden, en zal hun een Leidsman zijn tot <sup class=\"note-marker\" data-note=\"29\">29</sup>levende fonteinen van de wateren; en God zal alle tranen van hun ogen <sup class=\"note-marker\" data-note=\"30\">30</sup><sup class=\"note-marker\" data-note=\"g\">g</sup>afwissen.</i></span>",
+                    "text": "Want het Lam, Dat in het midden van de troon is, zal hen weiden, en zal hun een Leidsman zijn tot levende bronnen van de wateren; en God zal alle tranen van hun ogen afwissen.",
+                    "html": "<span class=\"direct-speech\"><i>Want het Lam, Dat in het midden van de troon is, zal <sup class=\"note-marker\" data-note=\"f\">f</sup>hen weiden, en zal hun een Leidsman zijn tot <sup class=\"note-marker\" data-note=\"29\">29</sup>levende bronnen van de wateren; en God zal alle tranen van hun ogen <sup class=\"note-marker\" data-note=\"30\">30</sup><sup class=\"note-marker\" data-note=\"g\">g</sup>afwissen.</i></span>",
                     "sv1888": "Want het Lam, Dat in het midden des troons is, zal hen weiden, en zal hun een Leidsman zijn tot levende fonteinen der wateren; en God zal alle tranen van hun ogen afwissen.",
                     "notes": [
                         {
@@ -4896,7 +4896,7 @@
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "levende fonteinen van de wateren: Dat is de volheid van de gaven van de Heilige Geest. Zie Johannes 4:14 , en Johannes 7:38 , en Openbaring 22:1 .",
+                            "text": "levende bronnen van de wateren: Dat is de volheid van de gaven van de Heilige Geest. Zie Johannes 4:14 , en Johannes 7:38 , en Openbaring 22:1 .",
                             "sv1888": "levende fonteinen der wateren: Dat is de volheid der gaven van den Heiligen Geest. Zie Joh. 4:14 , en Joh. 7:38 , en Openb. 22:1 . Johannes 4:14 : Maar zo wie gedronken zal hebben van het water, dat Ik hem geven zal, dien zal in eeuwigheid niet dorsten; maar het water, dat Ik hem zal geven, zal in hem worden een fontein van water, springende tot in het eeuwige leven. Johannes 7:38 : Die in Mij gelooft, gelijkerwijs de Schrift zegt, stromen des levenden waters zullen uit zijn buik vloeien. Openbaring 22:1 : En hij toonde mij een zuivere rivier van het water des levens, klaar als kristal, voortkomende uit den troon Gods, en des Lams."
                         },
                         {
@@ -5190,14 +5190,14 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En de derde engel heeft gebazuind, en er is een grote ster, brandend als een fakkel, gevallen uit de hemel, en is gevallen op het derde deel van de rivieren, en op de fonteinen van de wateren.",
-                    "html": "En de derde engel heeft gebazuind, <sup class=\"note-marker\" data-note=\"19\">19</sup>en er is een grote ster, brandend als een fakkel, gevallen uit de hemel, en is gevallen op het derde deel van de rivieren, en op de fonteinen van de wateren.",
+                    "text": "En de derde engel heeft gebazuind, en er is een grote ster, brandend als een fakkel, gevallen uit de hemel, en is gevallen op het derde deel van de rivieren, en op de bronnen van de wateren.",
+                    "html": "En de derde engel heeft gebazuind, <sup class=\"note-marker\" data-note=\"19\">19</sup>en er is een grote ster, brandend als een fakkel, gevallen uit de hemel, en is gevallen op het derde deel van de rivieren, en op de bronnen van de wateren.",
                     "sv1888": "En de derde engel heeft gebazuind, en er is een grote ster, brandende als een fakkel, gevallen uit den hemel, en is gevallen op het derde deel der rivieren, en op de fonteinen der wateren.",
                     "notes": [
                         {
                             "marker": "19",
                             "kind": "explanatory",
-                            "text": "en er is een grote ster: Hierdoor wordt geschikt verstaan de derde hoofdketterij, die rond het jaar 425 haar begin heeft gehad door Nestorius, bisschop van Konstantinopel, een welsprekende en aanzienlijke bisschop, die de twee naturen in Christus verdeelde, en twee personen van Christus maakte; namelijk een die mens en een die God was, om welk aanzien hij een grote ster wordt genoemd, brandend als een fakkel. En hoewel zijn leer de Arianen scheen te weerspreken, zo was zij toch bitter als alsem, waarbij ook de verleidende leer, Hebreeën 12:15 , wordt vergeleken; en verbreidde zich over vele volken, zoals fonteinen en rivieren plegen, totdat zij op de synode van Efeze door al de Kerken is veroordeeld.",
+                            "text": "en er is een grote ster: Hierdoor wordt geschikt verstaan de derde hoofdketterij, die rond het jaar 425 haar begin heeft gehad door Nestorius, bisschop van Konstantinopel, een welsprekende en aanzienlijke bisschop, die de twee naturen in Christus verdeelde, en twee personen van Christus maakte; namelijk een die mens en een die God was, om welk aanzien hij een grote ster wordt genoemd, brandend als een fakkel. En hoewel zijn leer de Arianen scheen te weerspreken, zo was zij toch bitter als alsem, waarbij ook de verleidende leer, Hebreeën 12:15 , wordt vergeleken; en verbreidde zich over vele volken, zoals bronnen en rivieren plegen, totdat zij op de synode van Efeze door al de Kerken is veroordeeld.",
                             "sv1888": "en er is een grote ster: Hierdoor wordt geschikt verstaan de derde hoofdketterij, die omtrent het jaar 425 haar begin heeft gehad door Nestorius, bisschop van Konstantinopel, een welsprekende en aanzienlijke bisschop, die de twee naturen in Christus verdeelde, en twee personen van Christus maakte; namelijk een die mens en een die God was, om welk aanzien hij een grote ster wordt genoemd, brandende als een fakkel. En hoewel zijn leer de Arianen scheen te wederspreken, zo was zij nochtans bitter als alsem, waarbij ook de verleidende leer, Hebr. 12:15 , wordt vergeleken; en verbreidde zich over vele volken, gelijk fonteinen en rivieren plegen, totdat zij op de synode van Efeze door al de Kerken is veroordeeld. Hebreeën 12:15 : Toeziende, dat niet iemand verachtere van de genade Gods; dat niet enige wortel der bitterheid, opwaarts spruitende, beroerte make en door dezelve velen ontreinigd worden."
                         }
                     ],
@@ -8122,7 +8122,7 @@
                 {
                     "verse": 1,
                     "text": "En ik zag, en zie, het Lam stond op de berg Sion, en met Hem honderdvierenveertigduizend, die de Naam van Zijn Vader geschreven hadden aan hun voorhoofden.",
-                    "html": "En ik zag, en zie, <sup class=\"note-marker\" data-note=\"1\">1</sup>het Lam <sup class=\"note-marker\" data-note=\"2\">2</sup>stond op de berg Sion, en met Hem <sup class=\"note-marker\" data-note=\"3\">3</sup><sup class=\"note-marker\" data-note=\"a\">a</sup><sup class=\"note-marker\" data-note=\"4\">4</sup>honderdvierenveertigduizend, die de Naam van Zijn Vader geschreven hadden aan hun voorhoofden.",
+                    "html": "En ik zag, en zie, <sup class=\"note-marker\" data-note=\"1\">1</sup>het Lam <sup class=\"note-marker\" data-note=\"2\">2</sup>stond op de berg Sion, en met Hem <sup class=\"note-marker\" data-note=\"3\">3</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>honderdvierenveertigduizend, <sup class=\"note-marker\" data-note=\"4\">4</sup>die de Naam van Zijn Vader geschreven hadden aan hun voorhoofden.",
                     "sv1888": "En ik zag, en ziet, het Lam stond op den berg Sion, en met Hem honderd vier en veertig duizend, hebbende den Naam Zijns Vaders geschreven aan hun voorhoofden.",
                     "notes": [
                         {
@@ -8373,8 +8373,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En zei met een luide stem: Vrees God, en geef Hem heerlijkheid, want het uur van Zijn oordeel is gekomen; en aanbid Hem, Die de hemel, en de aarde, en de zee, en de fonteinen van de wateren gemaakt heeft.",
-                    "html": "En zei met een luide stem: <sup class=\"note-marker\" data-note=\"18\">18</sup><span class=\"angel-speaks\"><i>Vrees God, en geef Hem heerlijkheid, want <sup class=\"note-marker\" data-note=\"19\">19</sup>het uur van Zijn oordeel is gekomen; en aanbid Hem, <sup class=\"note-marker\" data-note=\"h\">h</sup>Die de hemel, en de aarde, en de zee, en <sup class=\"note-marker\" data-note=\"20\">20</sup>de fonteinen van de wateren gemaakt heeft.</i></span>",
+                    "text": "En zei met een luide stem: Vrees God, en geef Hem heerlijkheid, want het uur van Zijn oordeel is gekomen; en aanbid Hem, Die de hemel, en de aarde, en de zee, en de bronnen van de wateren gemaakt heeft.",
+                    "html": "En zei met een luide stem: <sup class=\"note-marker\" data-note=\"18\">18</sup><span class=\"angel-speaks\"><i>Vrees God, en geef Hem heerlijkheid, want <sup class=\"note-marker\" data-note=\"19\">19</sup>het uur van Zijn oordeel is gekomen; en aanbid Hem, <sup class=\"note-marker\" data-note=\"h\">h</sup>Die de hemel, en de aarde, en de zee, en <sup class=\"note-marker\" data-note=\"20\">20</sup>de bronnen van de wateren gemaakt heeft.</i></span>",
                     "sv1888": "Zeggende met een grote stem: Vreest God, en geeft Hem heerlijkheid, want de ure Zijns oordeels is gekomen; en aanbidt Hem, Die den hemel, en de aarde, en de zee, en de fonteinen der wateren gemaakt heeft.",
                     "notes": [
                         {
@@ -8398,7 +8398,7 @@
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "de fonteinen: Welk wonderwerk van God de Schrift ook elders zo verhaalt; Psalm 104:10 ; en Psalm 114:8 .",
+                            "text": "de bronnen: Welk wonderwerk van God de Schrift ook elders zo verhaalt; Psalm 104:10 ; en Psalm 114:8 .",
                             "sv1888": "de fonteinen: Welk wonderwerk van God de Schrift ook elders zo verhaalt; Ps. 104:10 ; en Ps. 114:8 . Psalmen 104:10 : Die de fonteinen uitzendt door de dalen, dat zij tussen de gebergten henen wandelen. Psalmen 114:8 : Die den rotssteen veranderde in een watervloed, den keisteen in een waterfontein."
                         }
                     ],
@@ -9526,14 +9526,14 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En de derde engel goot zijn schaal uit in de rivieren en in de fonteinen van de wateren; en de wateren werden bloed.",
-                    "html": "En de derde engel goot zijn schaal uit <sup class=\"note-marker\" data-note=\"8\">8</sup>in de rivieren en in de fonteinen van de wateren; en de wateren werden bloed.",
+                    "text": "En de derde engel goot zijn schaal uit in de rivieren en in de bronnen van de wateren; en de wateren werden bloed.",
+                    "html": "En de derde engel goot zijn schaal uit <sup class=\"note-marker\" data-note=\"8\">8</sup>in de rivieren en in de bronnen van de wateren; en de wateren werden bloed.",
                     "sv1888": "En de derde engel goot zijn fiool uit in de rivieren en in de fonteinen der wateren; en de wateren werden bloed.",
                     "notes": [
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "in de rivieren: Hierdoor verstaan enigen de verkering en vervalsing van Gods woord, dat bij klare waterfonteinen en rivieren in de heilige Schrift wordt vergeleken. En zo zou hierdoor een kracht van de dwaling en geestelijke blindheid over hen door Gods rechtvaardig oordeel worden betekend. Maar daar dit lang tevoren is begonnen, en hier van de laatste plagen wordt gesproken, waardoor het rijk van de antichrist afbreuk heeft geleden, en eindelijk te gronde zal gaan; zo wordt het door anderen wel zo geschikt verstaan van hun geestelijke rechtbank, hoven, verenigingen, vergaderingen, gezelschappen, scholen en dergelijke, die de antichrist in alle landen van zijn rijk heeft opgericht, en als rivieren verdeeld om zijn stoel en zijn rijk daarmee te bevestigen, die ook in bloed zijn veranderd, toen die in deze Gereformeerde koninkrijken en landen uitgeroeid zijn en verboden zodat niemand daarin kon blijven, of zijn bijgelovigheden verder gebruiken; die dingen zullen, zoals zij in sommige plaatsen reeds gebeurd zijn, ook in het toekomende meer en meer gebeuren, wanneer de andere koningen hun macht aan het beest zullen onttrekken, zoals hierna Openbaring 17:16 , wordt voorzegd.",
+                            "text": "in de rivieren: Hierdoor verstaan enigen de verkering en vervalsing van Gods woord, dat bij klare waterbronnen en rivieren in de heilige Schrift wordt vergeleken. En zo zou hierdoor een kracht van de dwaling en geestelijke blindheid over hen door Gods rechtvaardig oordeel worden betekend. Maar daar dit lang tevoren is begonnen, en hier van de laatste plagen wordt gesproken, waardoor het rijk van de antichrist afbreuk heeft geleden, en eindelijk te gronde zal gaan; zo wordt het door anderen wel zo geschikt verstaan van hun geestelijke rechtbank, hoven, verenigingen, vergaderingen, gezelschappen, scholen en dergelijke, die de antichrist in alle landen van zijn rijk heeft opgericht, en als rivieren verdeeld om zijn stoel en zijn rijk daarmee te bevestigen, die ook in bloed zijn veranderd, toen die in deze Gereformeerde koninkrijken en landen uitgeroeid zijn en verboden zodat niemand daarin kon blijven, of zijn bijgelovigheden verder gebruiken; die dingen zullen, zoals zij in sommige plaatsen reeds gebeurd zijn, ook in het toekomende meer en meer gebeuren, wanneer de andere koningen hun macht aan het beest zullen onttrekken, zoals hierna Openbaring 17:16 , wordt voorzegd.",
                             "sv1888": "in de rivieren: Hierdoor verstaan enigen de verkering en vervalsing van Gods woord, hetwelk bij klare waterfonteinen en rivieren in de heilige Schrift wordt vergeleken. En zo zou hierdoor een kracht der dwaling en geestelijke blindheid over hen door Gods rechtvaardig oordeel worden betekend. Doch daar dit lang tevoren is begonnen, en hier van de laatste plagen wordt gesproken, waardoor het rijk van den antichrist afbreuk heeft geleden, en eindelijk te gronde zal gaan; zo wordt het door anderen wel zo geschikt verstaan van hun geestelijke rechtbank, hoven, verenigingen, vergaderingen, gezelschappen, scholen en dergelijke, die de antichrist in alle landen van zijn rijk heeft opgericht, en als rivieren verdeeld om zijn stoel en zijn rijk daarmee te bevestigen, die ook in bloed zijn veranderd, toen die in deze Gereformeerde koninkrijken en landen uitgeroeid zijn en verboden zo dat niemand daarin kon blijven, of zijn bijgelovigheden verder gebruiken; welke dingen, gelijk zij in sommige plaatsen reeds geschied zijn, ook in het toekomende meer en meer zullen geschieden, wanneer de andere koningen hunne macht het beest zullen onttrekken, gelijk hierna Openb. 17:16 , worden voorzegd. Openbaring 17:16 : En de tien hoornen, die gij gezien hebt op het beest, die zullen de hoer haten, en zullen haar woest maken, en naakt; en zij zullen haar vlees eten, en zullen haar met vuur verbranden."
                         }
                     ],
@@ -9548,7 +9548,7 @@
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "de engel van de wateren: Dat is, die de schalen over de rivieren en waterfonteinen had uitgegoten, zoals hiervoor, Openbaring 14:18 , de engel van het vuur wordt genoemd, die de macht over het vuur had ontvangen, om de goddelozen te straffen.",
+                            "text": "de engel van de wateren: Dat is, die de schalen over de rivieren en waterbronnen had uitgegoten, zoals hiervoor, Openbaring 14:18 , de engel van het vuur wordt genoemd, die de macht over het vuur had ontvangen, om de goddelozen te straffen.",
                             "sv1888": "den engel der wateren: Dat is, die de fiolen over de rivieren en waterfonteinen had uitgegoten, gelijk hiervoor, Openb. 14:18 , de engel des vuurs wordt genoemd, die de macht over het vuur had ontvangen, om de goddelozen te straffen. Openbaring 14:18 : En een andere engel kwam uit van het altaar, die macht had over het vuur; en hij riep met een groot geroep, tot dengene, die de scherpe sikkel had, zeggende: Zend uw scherpe sikkel, en snijd af de druiftakken van den wijngaard der aarde, want zijn druiven zijn rijp."
                         },
                         {
@@ -9943,7 +9943,7 @@
                 {
                     "verse": 16,
                     "text": "En zij hebben hen verzameld in de plaats, die in het Hebreeuws genoemd wordt Armageddon.",
-                    "html": "En zij hebben hen verzameld in de plaats, die in het Hebreeuws genoemd <sup class=\"note-marker\" data-note=\"27\">27</sup>wordt Armageddon.",
+                    "html": "En zij hebben hen verzameld in de plaats, die in het Hebreeuws genoemd wordt <sup class=\"note-marker\" data-note=\"27\">27</sup>Armageddon.",
                     "sv1888": "En zij hebben hen vergaderd in de plaats, welke in het Hebreeuws genaamd wordt Armageddon.",
                     "notes": [
                         {
@@ -10372,7 +10372,7 @@
                 {
                     "verse": 5,
                     "text": "En op haar voorhoofd was een naam geschreven, namelijk Geheim; het grote Babylon, de moeder van de ontucht en van de gruwelijke dingen van de aarde.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"14\">14</sup>op haar voorhoofd <span class=\"ov-added\">was</span> een naam geschreven, <sup class=\"note-marker\" data-note=\"15\">15</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>namelijk <sup class=\"note-marker\" data-note=\"16\">16</sup>Geheim; het grote Babylon, <sup class=\"note-marker\" data-note=\"17\">17</sup>de moeder van de ontucht en <sup class=\"note-marker\" data-note=\"18\">18</sup>van de gruwelijke dingen van de aarde.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"14\">14</sup>op haar voorhoofd <span class=\"ov-added\">was</span> een naam geschreven, <sup class=\"note-marker\" data-note=\"d\">d</sup>namelijk <sup class=\"note-marker\" data-note=\"15\">15</sup><sup class=\"note-marker\" data-note=\"16\">16</sup>Geheim; het grote Babylon, <sup class=\"note-marker\" data-note=\"17\">17</sup>de moeder van de ontucht en <sup class=\"note-marker\" data-note=\"18\">18</sup>van de gruwelijke dingen van de aarde.",
                     "sv1888": "En op haar voorhoofd was een naam geschreven, namelijk Verborgenheid; het grote Babylon, de moeder der hoererijen en der gruwelen der aarde.",
                     "notes": [
                         {
@@ -11024,7 +11024,7 @@
                 {
                     "verse": 3,
                     "text": "Omdat uit de wijn van de toorn van haar ontucht alle volken gedronken hebben, en de koningen van de aarde met haar ontucht gepleegd hebben, en de kooplieden van de aarde rijk zijn geworden uit de kracht van haar weelde.",
-                    "html": "<span class=\"direct-speech\"><i>Omdat uit de <sup class=\"note-marker\" data-note=\"d\">d</sup>wijn van de toorn <sup class=\"note-marker\" data-note=\"6\">6</sup>van haar ontucht alle volken gedronken hebben, <sup class=\"note-marker\" data-note=\"e\">e</sup>en de koningen van de aarde met haar ontucht gepleegd hebben, en <sup class=\"note-marker\" data-note=\"7\">7</sup>de kooplieden van de aarde rijk zijn geworden uit de kracht van haar weelde.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Omdat uit de <sup class=\"note-marker\" data-note=\"d\">d</sup>wijn van de toorn van haar <sup class=\"note-marker\" data-note=\"6\">6</sup>ontucht alle volken gedronken hebben, <sup class=\"note-marker\" data-note=\"e\">e</sup>en de koningen van de aarde met haar ontucht gepleegd hebben, en <sup class=\"note-marker\" data-note=\"7\">7</sup>de kooplieden van de aarde rijk zijn geworden uit de kracht van haar weelde.</i></span>",
                     "sv1888": "Dewijl uit den wijn des toorns harer hoererij alle volken gedronken hebben, en de koningen der aarde met haar gehoereerd hebben, en de kooplieden der aarde rijk zijn geworden uit de kracht harer weelde.",
                     "notes": [
                         {
@@ -12113,7 +12113,7 @@
                 {
                     "verse": 8,
                     "text": "En haar is gegeven, dat zij bekleed wordt met rein en blinkend fijn lijnwaad; want dit fijn lijnwaad zijn de rechtvaardigmakingen van de heiligen.",
-                    "html": "<span class=\"direct-speech\"><i>En haar is gegeven, dat zij bekleed wordt met rein en blinkend fijn lijnwaad; want dit fijn <sup class=\"note-marker\" data-note=\"16\">16</sup>lijnwaad zijn <sup class=\"note-marker\" data-note=\"17\">17</sup>de rechtvaardigmakingen van de heiligen.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En haar is gegeven, dat zij bekleed wordt met rein en blinkend fijn lijnwaad; want dit fijn lijnwaad <sup class=\"note-marker\" data-note=\"16\">16</sup>zijn <sup class=\"note-marker\" data-note=\"17\">17</sup>de rechtvaardigmakingen van de heiligen.</i></span>",
                     "sv1888": "En haar is gegeven, dat zij bekleed worde met rein en blinkend fijn lijnwaad; want dit fijn lijnwaad zijn de rechtvaardigmakingen der heiligen.",
                     "notes": [
                         {
@@ -12296,7 +12296,7 @@
                 {
                     "verse": 12,
                     "text": "En Zijn ogen waren als een vlam van vuur, en op Zijn hoofd waren vele koninklijke hoeden; en Hij had een naam geschreven, die niemand wist, dan Hij Zelf.",
-                    "html": "En Zijn ogen waren <sup class=\"note-marker\" data-note=\"29\">29</sup><sup class=\"note-marker\" data-note=\"k\">k</sup>als een vlam van vuur, en op Zijn hoofd waren <sup class=\"note-marker\" data-note=\"30\">30</sup>vele koninklijke hoeden; en Hij had <sup class=\"note-marker\" data-note=\"31\">31</sup>een naam geschreven, die <sup class=\"note-marker\" data-note=\"32\">32</sup>niemand wist, dan Hij Zelf.",
+                    "html": "En Zijn ogen waren <sup class=\"note-marker\" data-note=\"29\">29</sup><sup class=\"note-marker\" data-note=\"k\">k</sup>als een vlam van vuur, en op Zijn hoofd waren <sup class=\"note-marker\" data-note=\"30\">30</sup>vele koninklijke hoeden; en Hij had <sup class=\"note-marker\" data-note=\"31\">31</sup>een naam geschreven, die niemand <sup class=\"note-marker\" data-note=\"32\">32</sup>wist, dan Hij Zelf.",
                     "sv1888": "En Zijn ogen waren als een vlam vuurs, en op Zijn hoofd waren vele koninklijke hoeden; en Hij had een naam geschreven, die niemand wist, dan Hij Zelf.",
                     "notes": [
                         {
@@ -13890,8 +13890,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En Hij sprak tot mij: Het is gebeurd. Ik ben de Alfa en de Omega, het Begin en het Einde. Ik zal de dorstige geven uit de fontein van het water van het leven voor niet.",
-                    "html": "En Hij sprak tot mij: <sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"god-speaks\"><i>Het is <sup class=\"note-marker\" data-note=\"14\">14</sup>gebeurd. <sup class=\"note-marker\" data-note=\"15\">15</sup><sup class=\"note-marker\" data-note=\"i\">i</sup>Ik ben de Alfa en de Omega, het Begin en het Einde. <sup class=\"note-marker\" data-note=\"16\">16</sup><sup class=\"note-marker\" data-note=\"k\">k</sup>Ik zal de dorstige geven uit de fontein van het water van het leven <sup class=\"note-marker\" data-note=\"17\">17</sup>voor niet.</i></span>",
+                    "text": "En Hij sprak tot mij: Het is gebeurd. Ik ben de Alfa en de Omega, het Begin en het Einde. Ik zal de dorstige geven uit de bron van het water van het leven voor niet.",
+                    "html": "En Hij sprak tot mij: <sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"god-speaks\"><i>Het is <sup class=\"note-marker\" data-note=\"14\">14</sup>gebeurd. <sup class=\"note-marker\" data-note=\"15\">15</sup><sup class=\"note-marker\" data-note=\"i\">i</sup>Ik ben de Alfa en de Omega, het Begin en het Einde. <sup class=\"note-marker\" data-note=\"16\">16</sup><sup class=\"note-marker\" data-note=\"k\">k</sup>Ik zal de dorstige geven uit de bron van het water van het leven <sup class=\"note-marker\" data-note=\"17\">17</sup>voor niet.</i></span>",
                     "sv1888": "En Hij sprak tot mij: Het is geschied. Ik ben de Alfa en de Omega, het Begin en het Einde. Ik zal den dorstige geven uit de fontein van het water des levens voor niet.",
                     "notes": [
                         {
@@ -14410,8 +14410,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "En de twaalf poorten waren twaalf parels, een iedere poort was elk uit een parel; en de straat van de stad was zuiver goud; gelijk glorierijk glas.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"44\">44</sup>de twaalf poorten <span class=\"ov-added\">waren</span> twaalf parels, een iedere poort was elk uit een parel; en <sup class=\"note-marker\" data-note=\"45\">45</sup>de straat van de stad <span class=\"ov-added\">was</span> zuiver goud; gelijk glorierijk glas.",
+                    "text": "En de twaalf poorten waren twaalf parels, een iedere poort was elk uit een parel; en de straat van de stad was zuiver goud; gelijk doorzichtig glas.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"44\">44</sup>de twaalf poorten <span class=\"ov-added\">waren</span> twaalf parels, een iedere poort was elk uit een parel; en <sup class=\"note-marker\" data-note=\"45\">45</sup>de straat van de stad <span class=\"ov-added\">was</span> zuiver goud; gelijk doorzichtig glas.",
                     "sv1888": "En de twaalf poorten waren twaalf paarlen, een iedere poort was elk uit een paarl; en de straat der stad was zuiver goud; gelijk doorluchtig glas.",
                     "notes": [
                         {
@@ -14599,8 +14599,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "En in haar zal niet inkomen iets, dat ontreinigt, en gruwelijkheid doet, en leugen spreekt; maar die geschreven zijn in het boek van het leven van het Lam.",
-                    "html": "En in haar zal niet inkomen iets, dat ontreinigt, en gruwelijkheid <sup class=\"note-marker\" data-note=\"54\">54</sup>doet, en leugen spreekt; maar die geschreven zijn <sup class=\"note-marker\" data-note=\"a\">a</sup>in <sup class=\"note-marker\" data-note=\"55\">55</sup>het boek van het leven van het Lam.",
+                    "text": "En in haar zal niet inkomen iets, dat ontreinigt, en gruwelijke dingen doet, en leugen spreekt; maar die geschreven zijn in het boek van het leven van het Lam.",
+                    "html": "En in haar zal niet inkomen iets, dat <sup class=\"note-marker\" data-note=\"54\">54</sup>ontreinigt, en gruwelijke dingen doet, en leugen spreekt; maar die geschreven zijn <sup class=\"note-marker\" data-note=\"a\">a</sup>in <sup class=\"note-marker\" data-note=\"55\">55</sup>het boek van het leven van het Lam.",
                     "sv1888": "En in haar zal niet inkomen iets, dat ontreinigt, en gruwelijkheid doet, en leugen spreekt; maar die geschreven zijn in het boek des levens des Lams.",
                     "notes": [
                         {
@@ -14988,7 +14988,7 @@
                 {
                     "verse": 7,
                     "text": "Zie, Ik kom haastig; zalig is hij, die de woorden van de profetie van dit boek bewaart.",
-                    "html": "<span class=\"god-speaks\"><i>Zie, <sup class=\"note-marker\" data-note=\"23\">23</sup>Ik kom haastig; <sup class=\"note-marker\" data-note=\"g\">g</sup>zalig <span class=\"ov-added\">is</span> hij, die de woorden van de profetie van dit <sup class=\"note-marker\" data-note=\"24\">24</sup>boek bewaart.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zie, <sup class=\"note-marker\" data-note=\"23\">23</sup>Ik kom haastig; <sup class=\"note-marker\" data-note=\"g\">g</sup>zalig <span class=\"ov-added\">is</span> hij, die de woorden van de profetie van dit boek <sup class=\"note-marker\" data-note=\"24\">24</sup>bewaart.</i></span>",
                     "sv1888": "Zie, Ik kom haastiglijk; zalig is hij, die de woorden der profetie dezes boeks bewaart.",
                     "notes": [
                         {

@@ -914,7 +914,7 @@
                 {
                     "verse": 18,
                     "text": "Niemand heeft ooit God gezien; de eniggeboren Zoon, Die in de schoot van de Vader is, Die heeft Hem ons verklaard.",
-                    "html": "<sup class=\"note-marker\" data-note=\"s\">s</sup>Niemand heeft ooit God <sup class=\"note-marker\" data-note=\"48\">48</sup>gezien; de eniggeboren Zoon, <sup class=\"note-marker\" data-note=\"t\">t</sup>Die <sup class=\"note-marker\" data-note=\"49\">49</sup>in de schoot van de Vader is, Die heeft <sup class=\"note-marker\" data-note=\"50\">50</sup><sup class=\"note-marker\" data-note=\"51\">51</sup>Hem ons verklaard.",
+                    "html": "<sup class=\"note-marker\" data-note=\"s\">s</sup>Niemand heeft ooit God <sup class=\"note-marker\" data-note=\"48\">48</sup>gezien; de eniggeboren Zoon, <sup class=\"note-marker\" data-note=\"t\">t</sup>Die <sup class=\"note-marker\" data-note=\"49\">49</sup>in de schoot van de Vader is, Die heeft <sup class=\"note-marker\" data-note=\"50\">50</sup>Hem ons <sup class=\"note-marker\" data-note=\"51\">51</sup>verklaard.",
                     "sv1888": "Niemand heeft ooit God gezien; de eniggeboren Zoon, Die in den schoot des Vaders is, Die heeft Hem ons verklaard.",
                     "notes": [
                         {
@@ -1591,8 +1591,8 @@
                 },
                 {
                     "verse": 39,
-                    "text": "Wat zoekt u? En zij zeiden tot Hem: Rabbi! (dat is te zeggen, overgezet, Meester) waar woont U?",
-                    "html": "<i><span class=\"god-speaks\"><i>Wat zoekt u?</i></span></i> En zij zeiden tot Hem: <span class=\"direct-speech\"><i>Rabbi! (dat is te zeggen, overgezet, <sup class=\"note-marker\" data-note=\"79\">79</sup>Meester) waar <sup class=\"note-marker\" data-note=\"80\">80</sup>woont U?</i></span>",
+                    "text": "Wat zoekt u? En zij zeiden tot Hem: Rabbi! (dat is te zeggen, vertaald, Meester) waar woont U?",
+                    "html": "<i><span class=\"god-speaks\"><i>Wat zoekt u?</i></span></i> En zij zeiden tot Hem: <span class=\"direct-speech\"><i>Rabbi! (dat is te zeggen, vertaald, <sup class=\"note-marker\" data-note=\"79\">79</sup>Meester) waar <sup class=\"note-marker\" data-note=\"80\">80</sup>woont U?</i></span>",
                     "sv1888": "Wat zoekt gij? En zij zeiden tot Hem: Rabbi! (hetwelk is te zeggen, overgezet zijnde, Meester) waar woont Gij?",
                     "notes": [
                         {
@@ -1635,8 +1635,8 @@
                 },
                 {
                     "verse": 42,
-                    "text": "Deze vond eerst zijn broer Simon, en zei tot hem: Wij hebben gevonden de Messias, dat is, overgezet, de Christus.",
-                    "html": "Deze vond eerst <sup class=\"note-marker\" data-note=\"82\">82</sup>zijn broer Simon, en zei tot hem: <span class=\"direct-speech\"><i>Wij hebben gevonden de Messias, dat is, overgezet, de <sup class=\"note-marker\" data-note=\"83\">83</sup>Christus.</i></span>",
+                    "text": "Deze vond eerst zijn broer Simon, en zei tot hem: Wij hebben gevonden de Messias, dat is, vertaald, de Christus.",
+                    "html": "Deze vond eerst <sup class=\"note-marker\" data-note=\"82\">82</sup>zijn broer Simon, en zei tot hem: <span class=\"direct-speech\"><i>Wij hebben gevonden de Messias, dat is, vertaald, de <sup class=\"note-marker\" data-note=\"83\">83</sup>Christus.</i></span>",
                     "sv1888": "Deze vond eerst zijn broeder Simon, en zeide tot hem: Wij hebben gevonden den Messias, hetwelk is, overgezet zijnde, de Christus.",
                     "notes": [
                         {
@@ -1656,8 +1656,8 @@
                 },
                 {
                     "verse": 43,
-                    "text": "En hij leidde hem tot Jezus. En Jezus zag hem aan, en zei: U bent Simon, de zoon van Jonas; u zult genoemd worden Cefas, dat overgezet wordt als Petrus.",
-                    "html": "En hij leidde hem tot Jezus. En Jezus zag hem aan, en zei: <span class=\"god-speaks\"><i>U bent Simon, de zoon van <sup class=\"note-marker\" data-note=\"84\">84</sup>Jonas; u <sup class=\"note-marker\" data-note=\"g\">g</sup>zult genoemd worden Cefas, dat overgezet wordt als <sup class=\"note-marker\" data-note=\"85\">85</sup>Petrus.</i></span>",
+                    "text": "En hij leidde hem tot Jezus. En Jezus zag hem aan, en zei: U bent Simon, de zoon van Jonas; u zult genoemd worden Cefas, dat vertaald wordt als Petrus.",
+                    "html": "En hij leidde hem tot Jezus. En Jezus zag hem aan, en zei: <span class=\"god-speaks\"><i>U bent Simon, de zoon van Jonas; <sup class=\"note-marker\" data-note=\"84\">84</sup>u <sup class=\"note-marker\" data-note=\"g\">g</sup>zult genoemd worden Cefas, dat vertaald wordt als <sup class=\"note-marker\" data-note=\"85\">85</sup>Petrus.</i></span>",
                     "sv1888": "En hij leidde hem tot Jezus. En Jezus, hem aanziende, zeide: Gij zijt Simon, de zoon van Jonas; gij zult genaamd worden Cefas, hetwelk overgezet wordt Petrus.",
                     "notes": [
                         {
@@ -2618,7 +2618,7 @@
                 {
                     "verse": 1,
                     "text": "En er was een mens uit de Farizeeën, wiens naam Nicodemus was, een overste van de Joden;",
-                    "html": "En er was een mens uit de Farizeeën, wiens <sup class=\"note-marker\" data-note=\"a\">a</sup>naam <sup class=\"note-marker\" data-note=\"1\">1</sup>Nicodemus <span class=\"ov-added\">was</span>, een overste van de Joden;",
+                    "html": "En er was een mens uit de Farizeeën, wiens <sup class=\"note-marker\" data-note=\"a\">a</sup>naam Nicodemus <span class=\"ov-added\">was</span>, <sup class=\"note-marker\" data-note=\"1\">1</sup>een overste van de Joden;",
                     "sv1888": "En er was een mens uit de Farizeën, wiens naam was Nicodemus, een overste der Joden;",
                     "notes": [
                         {
@@ -2792,7 +2792,7 @@
                 {
                     "verse": 6,
                     "text": "Wat uit het vlees geboren is, dat is vlees; en wat uit de Geest geboren is, dat is geest.",
-                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>Wat uit het vlees <sup class=\"note-marker\" data-note=\"9\">9</sup>geboren is, dat is <sup class=\"note-marker\" data-note=\"10\">10</sup>vlees; en wat uit de Geest geboren is, dat is <sup class=\"note-marker\" data-note=\"11\">11</sup>geest.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>Wat <sup class=\"note-marker\" data-note=\"9\">9</sup>uit het vlees geboren is, dat is <sup class=\"note-marker\" data-note=\"10\">10</sup>vlees; en wat uit de Geest geboren is, dat is <sup class=\"note-marker\" data-note=\"11\">11</sup>geest.</i></span>",
                     "sv1888": "Hetgeen uit het vlees geboren is, dat is vlees; en hetgeen uit den Geest geboren is, dat is geest.",
                     "notes": [
                         {
@@ -3224,7 +3224,7 @@
                 {
                     "verse": 17,
                     "text": "Want God heeft Zijn Zoon niet gezonden in de wereld, opdat Hij de wereld veroordelen zou, maar opdat de wereld door Hem zou behouden worden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup><span class=\"god-speaks\"><i>Want God heeft Zijn Zoon niet gezonden in de wereld, <sup class=\"note-marker\" data-note=\"30\">30</sup>opdat Hij <sup class=\"note-marker\" data-note=\"31\">31</sup>de wereld veroordelen zou, maar opdat de wereld door Hem zou behouden worden.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup><span class=\"god-speaks\"><i>Want God heeft Zijn Zoon niet gezonden in de wereld, opdat Hij de wereld <sup class=\"note-marker\" data-note=\"30\">30</sup>veroordelen zou, maar opdat <sup class=\"note-marker\" data-note=\"31\">31</sup>de wereld door Hem zou behouden worden.</i></span>",
                     "sv1888": "Want God heeft Zijn Zoon niet gezonden in de wereld, opdat Hij de wereld veroordelen zou, maar opdat de wereld door Hem zou behouden worden.",
                     "notes": [
                         {
@@ -4154,8 +4154,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En daar was de fontein van Jakob. Jezus dan, vermoeid van de reis, zat zo neer naast de fontein. Het was ongeveer het zesde uur.",
-                    "html": "En daar was <sup class=\"note-marker\" data-note=\"7\">7</sup>de fontein van Jakob. Jezus dan, vermoeid van de reis, zat zo neer naast de fontein. Het was ongeveer het <sup class=\"note-marker\" data-note=\"8\">8</sup>zesde uur.",
+                    "text": "En daar was de bron van Jakob. Jezus dan, vermoeid van de reis, zat zo neer naast de bron. Het was ongeveer het zesde uur.",
+                    "html": "En daar was <sup class=\"note-marker\" data-note=\"7\">7</sup>de bron van Jakob. Jezus dan, vermoeid van de reis, zat zo neer naast de bron. Het was ongeveer het <sup class=\"note-marker\" data-note=\"8\">8</sup>zesde uur.",
                     "sv1888": "En aldaar was de fontein Jakobs. Jezus dan, vermoeid zijnde van de reize, zat alzo neder nevens de fontein. Het was omtrent de zesde ure.",
                     "notes": [
                         {
@@ -4329,8 +4329,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Maar zo wie gedronken zal hebben van het water, dat Ik hem geven zal, die zal in eeuwigheid niet dorsten; maar het water, dat Ik hem zal geven, zal in hem worden een fontein van water, dat springt tot in het eeuwige leven.",
-                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>Maar zo wie gedronken zal hebben van het water, dat Ik hem geven zal, die zal in eeuwigheid niet dorsten; <sup class=\"note-marker\" data-note=\"g\">g</sup>maar het water, dat Ik hem zal geven, zal in hem worden een fontein van water, dat springt tot in het eeuwige leven.</i></span>",
+                    "text": "Maar zo wie gedronken zal hebben van het water, dat Ik hem geven zal, die zal in eeuwigheid niet dorsten; maar het water, dat Ik hem zal geven, zal in hem worden een bron van water, dat springt tot in het eeuwige leven.",
+                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>Maar zo wie gedronken zal hebben van het water, dat Ik hem geven zal, die zal in eeuwigheid niet dorsten; <sup class=\"note-marker\" data-note=\"g\">g</sup>maar het water, dat Ik hem zal geven, zal in hem worden een bron van water, dat springt tot in het eeuwige leven.</i></span>",
                     "sv1888": "Maar zo wie gedronken zal hebben van het water, dat Ik hem geven zal, dien zal in eeuwigheid niet dorsten; maar het water, dat Ik hem zal geven, zal in hem worden een fontein van water, springende tot in het eeuwige leven.",
                     "notes": [
                         {
@@ -4893,7 +4893,7 @@
                 {
                     "verse": 38,
                     "text": "Ik heb u uitgezonden, om te maaien, wat u niet bearbeid hebt; anderen hebben het bearbeid, en u bent tot hun arbeid ingegaan.",
-                    "html": "<span class=\"god-speaks\"><i>Ik heb <sup class=\"note-marker\" data-note=\"38\">38</sup>u uitgezonden, om te maaien, wat u niet bearbeid hebt; anderen hebben het bearbeid, en u <sup class=\"note-marker\" data-note=\"39\">39</sup>bent tot hun arbeid ingegaan.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Ik heb <sup class=\"note-marker\" data-note=\"38\">38</sup>u uitgezonden, om te maaien, wat u niet bearbeid hebt; <sup class=\"note-marker\" data-note=\"39\">39</sup>anderen hebben het bearbeid, en u bent tot hun arbeid ingegaan.</i></span>",
                     "sv1888": "Ik heb u uitgezonden, om te maaien, hetgeen gij niet bearbeid hebt; anderen hebben het bearbeid, en gij zijt tot hun arbeid ingegaan.",
                     "notes": [
                         {
@@ -5910,7 +5910,7 @@
                 {
                     "verse": 25,
                     "text": "Voorwaar, voorwaar zeg Ik u: Het uur komt, en is nu, wanneer de doden zullen horen de stem van de Zoon van God, en die ze gehoord hebben, zullen leven.",
-                    "html": "<span class=\"god-speaks\"><i>Voorwaar, voorwaar zeg Ik u: <sup class=\"note-marker\" data-note=\"26\">26</sup>Het uur komt, en is nu, <sup class=\"note-marker\" data-note=\"p\">p</sup>wanneer <sup class=\"note-marker\" data-note=\"27\">27</sup>de doden zullen horen de stem van de Zoon van God, en die <sup class=\"note-marker\" data-note=\"28\">28</sup>ze gehoord hebben, zullen <sup class=\"note-marker\" data-note=\"29\">29</sup>leven.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Voorwaar, voorwaar zeg Ik u: <sup class=\"note-marker\" data-note=\"26\">26</sup>Het uur komt, en is nu, <sup class=\"note-marker\" data-note=\"p\">p</sup>wanneer <sup class=\"note-marker\" data-note=\"27\">27</sup>de doden zullen horen de stem van de Zoon van God, en die ze <sup class=\"note-marker\" data-note=\"28\">28</sup>gehoord hebben, zullen <sup class=\"note-marker\" data-note=\"29\">29</sup>leven.</i></span>",
                     "sv1888": "Voorwaar, voorwaar zeg Ik u: De ure komt, en is nu, wanneer de doden zullen horen de stem des Zoons Gods, en die ze gehoord hebben, zullen leven.",
                     "notes": [
                         {
@@ -6259,7 +6259,7 @@
                 {
                     "verse": 34,
                     "text": "Maar Ik neem geen getuigenis van een mens; maar dit zeg Ik, opdat u zou behouden worden.",
-                    "html": "<span class=\"god-speaks\"><i>Maar Ik neem geen getuigenis <sup class=\"note-marker\" data-note=\"45\">45</sup>van een mens; maar dit zeg <sup class=\"note-marker\" data-note=\"46\">46</sup>Ik, opdat u zou behouden worden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar Ik neem geen getuigenis <sup class=\"note-marker\" data-note=\"45\">45</sup>van een mens; maar dit zeg Ik, <sup class=\"note-marker\" data-note=\"46\">46</sup>opdat u zou behouden worden.</i></span>",
                     "sv1888": "Doch Ik neem geen getuigenis van een mens; maar dit zeg Ik, opdat gijlieden zoudt behouden worden.",
                     "notes": [
                         {
@@ -6349,7 +6349,7 @@
                 {
                     "verse": 37,
                     "text": "En de Vader, Die Mij gezonden heeft, Die heeft Zelf van Mij getuigd. U hebt noch Zijn stem ooit gehoord, noch Zijn gedaante gezien.",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"god-speaks\"><i>En de Vader, Die Mij gezonden heeft, Die heeft Zelf van Mij <sup class=\"note-marker\" data-note=\"51\">51</sup><sup class=\"note-marker\" data-note=\"52\">52</sup>getuigd. U hebt noch Zijn stem ooit gehoord, <sup class=\"note-marker\" data-note=\"b\">b</sup>noch Zijn gedaante gezien.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"god-speaks\"><i>En de Vader, Die Mij gezonden heeft, Die heeft Zelf van Mij <sup class=\"note-marker\" data-note=\"51\">51</sup>getuigd. <sup class=\"note-marker\" data-note=\"52\">52</sup>U hebt noch Zijn stem ooit gehoord, <sup class=\"note-marker\" data-note=\"b\">b</sup>noch Zijn gedaante gezien.</i></span>",
                     "sv1888": "En de Vader, Die Mij gezonden heeft, Die heeft Zelf van Mij getuigd. Gij hebt noch Zijn stem ooit gehoord, noch Zijn gedaante gezien.",
                     "notes": [
                         {
@@ -6489,7 +6489,7 @@
                 {
                     "verse": 39,
                     "text": "Onderzoek de Schriften; want u denkt in deze het eeuwige leven te hebben; en die zijn het, die van Mij getuigen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"53\">53</sup><span class=\"god-speaks\"><i>Onderzoek de Schriften; want u denkt in deze <sup class=\"note-marker\" data-note=\"54\">54</sup>het eeuwige leven te hebben; en <sup class=\"note-marker\" data-note=\"d\">d</sup>die zijn het, die van Mij getuigen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"53\">53</sup><span class=\"god-speaks\"><i><sup class=\"note-marker\" data-note=\"c\">c</sup>Onderzoek de Schriften; want u denkt in deze <sup class=\"note-marker\" data-note=\"54\">54</sup>het eeuwige leven te hebben; en <sup class=\"note-marker\" data-note=\"d\">d</sup>die zijn het, die van Mij getuigen.</i></span>",
                     "sv1888": "Onderzoekt de Schriften; want gij meent in dezelve het eeuwige leven te hebben; en die zijn het, die van Mij getuigen.",
                     "notes": [
                         {
@@ -6499,7 +6499,7 @@
                             "sv1888": "53 Onderzoekt de: Of, gij onderzoekt."
                         },
                         {
-                            "marker": "e[c]",
+                            "marker": "c",
                             "kind": "crossref",
                             "text": "Jes. 34:16. Luk. 16:29. Hand. 17:11."
                         },
@@ -7032,7 +7032,7 @@
                 {
                     "verse": 11,
                     "text": "En Jezus nam de broden, en toen Hij gedankt had, deelde Hij ze de discipelen, en de discipelen aan degenen, die neergezeten waren; evenzo ook van de visjes, zoveel zij wilden.",
-                    "html": "En Jezus nam de broden, <sup class=\"note-marker\" data-note=\"d\">d</sup>en <sup class=\"note-marker\" data-note=\"13\">13</sup>toen Hij gedankt had, deelde Hij ze de discipelen, en de discipelen aan degenen, die neergezeten waren; evenzo ook van de visjes, zoveel <sup class=\"note-marker\" data-note=\"14\">14</sup>zij wilden.",
+                    "html": "En Jezus nam de broden, <sup class=\"note-marker\" data-note=\"d\">d</sup>en toen Hij <sup class=\"note-marker\" data-note=\"13\">13</sup>gedankt had, deelde Hij ze de discipelen, en de discipelen aan degenen, die neergezeten waren; evenzo ook van de visjes, zoveel <sup class=\"note-marker\" data-note=\"14\">14</sup>zij wilden.",
                     "sv1888": "En Jezus nam de broden, en gedankt hebbende, deelde Hij ze den discipelen, en de discipelen dengenen, die nedergezeten waren; desgelijks ook van de visjes, zoveel zij wilden.",
                     "notes": [
                         {
@@ -7090,7 +7090,7 @@
                 {
                     "verse": 14,
                     "text": "Toen de mensen dan het teken zagen, dat Jezus gedaan had, zeiden zij: Deze is werkelijk de Profeet, Die in de wereld komen zou.",
-                    "html": "Toen de mensen dan het teken zagen, dat Jezus gedaan had, zeiden zij: <sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"direct-speech\"><i>Deze is werkelijk <sup class=\"note-marker\" data-note=\"16\">16</sup>de Profeet, Die in de <sup class=\"note-marker\" data-note=\"17\">17</sup>wereld komen zou.</i></span>",
+                    "html": "Toen de mensen dan het teken zagen, dat Jezus gedaan had, zeiden zij: <sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"direct-speech\"><i>Deze is werkelijk <sup class=\"note-marker\" data-note=\"16\">16</sup>de Profeet, Die in de wereld <sup class=\"note-marker\" data-note=\"17\">17</sup>komen zou.</i></span>",
                     "sv1888": "De mensen dan, gezien hebbende het teken, dat Jezus gedaan had, zeiden: Deze is waarlijk de Profeet, Die in de wereld komen zou.",
                     "notes": [
                         {
@@ -7219,7 +7219,7 @@
                 {
                     "verse": 19,
                     "text": "En toen zij ongeveer vijfentwintig of dertig stadiën gevaren waren, zagen zij Jezus wandelen op de zee, en komen bij het schip; en zij werden bevreesd.",
-                    "html": "En toen zij ongeveer vijfentwintig of dertig <sup class=\"note-marker\" data-note=\"22\">22</sup>stadiën <sup class=\"note-marker\" data-note=\"23\">23</sup>gevaren waren, zagen zij Jezus wandelen <sup class=\"note-marker\" data-note=\"24\">24</sup>op de zee, en komen bij het schip; en zij werden bevreesd.",
+                    "html": "En toen zij ongeveer vijfentwintig of dertig <sup class=\"note-marker\" data-note=\"22\">22</sup>stadiën <sup class=\"note-marker\" data-note=\"23\">23</sup>gevaren waren, zagen zij Jezus <sup class=\"note-marker\" data-note=\"24\">24</sup>wandelen op de zee, en komen bij het schip; en zij werden bevreesd.",
                     "sv1888": "En als zij omtrent vijf en twintig of dertig stadiën gevaren waren, zagen zij Jezus, wandelende op de zee, en komende bij het schip; en zij werden bevreesd.",
                     "notes": [
                         {
@@ -7343,7 +7343,7 @@
                 {
                     "verse": 27,
                     "text": "Werk niet om het voedsel, dat vergaat, maar om het voedsel, dat blijft tot in het eeuwige leven, dat de Zoon des mensen u geven zal; want Deze heeft God de Vader verzegeld.",
-                    "html": "<sup class=\"note-marker\" data-note=\"31\">31</sup><sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>Werk niet om het voedsel, dat vergaat, maar <sup class=\"note-marker\" data-note=\"32\">32</sup>om het voedsel, dat blijft tot in het eeuwige leven, dat de Zoon des mensen u geven zal; <sup class=\"note-marker\" data-note=\"h\">h</sup>want Deze heeft God de Vader <sup class=\"note-marker\" data-note=\"33\">33</sup>verzegeld.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"31\">31</sup><sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>Werk niet om het voedsel, dat vergaat, maar om <sup class=\"note-marker\" data-note=\"32\">32</sup>het voedsel, dat blijft tot in het eeuwige leven, dat de Zoon des mensen u geven zal; <sup class=\"note-marker\" data-note=\"h\">h</sup>want Deze heeft God de Vader <sup class=\"note-marker\" data-note=\"33\">33</sup>verzegeld.</i></span>",
                     "sv1888": "Werkt niet om de spijs, die vergaat, maar om de spijs, die blijft tot in het eeuwige leven, welke de Zoon des mensen ulieden geven zal; want Dezen heeft God de Vader verzegeld.",
                     "notes": [
                         {
@@ -7848,7 +7848,7 @@
                 {
                     "verse": 39,
                     "text": "En dit is de wil van de Vader, Die Mij gezonden heeft, dat al wat Hij Mij gegeven heeft, Ik daaruit niet verlies, maar het opwek ten uitersten dage.",
-                    "html": "<span class=\"god-speaks\"><i>En dit is de wil van de Vader, Die Mij gezonden heeft, <sup class=\"note-marker\" data-note=\"p\">p</sup>dat al wat Hij Mij gegeven heeft, Ik daaruit <sup class=\"note-marker\" data-note=\"51\">51</sup>niet verlies, maar het opwek <sup class=\"note-marker\" data-note=\"52\">52</sup>ten uitersten dage.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En dit is de wil van de Vader, Die Mij gezonden heeft, <sup class=\"note-marker\" data-note=\"p\">p</sup>dat al wat Hij Mij gegeven heeft, Ik daaruit <sup class=\"note-marker\" data-note=\"51\">51</sup>niet verlies, maar het <sup class=\"note-marker\" data-note=\"52\">52</sup>opwek ten uitersten dage.</i></span>",
                     "sv1888": "En dit is de wil des Vaders, Die Mij gezonden heeft, dat al wat Hij Mij gegeven heeft, Ik daaruit niet verlieze, maar hetzelve opwekke ten uitersten dage.",
                     "notes": [
                         {
@@ -8205,7 +8205,7 @@
                 {
                     "verse": 49,
                     "text": "Uw vaders hebben het Manna gegeten in de woestijn, en zij zijn gestorven.",
-                    "html": "<sup class=\"note-marker\" data-note=\"y\">y</sup><span class=\"god-speaks\"><i>Uw vaders hebben het Manna gegeten in de <sup class=\"note-marker\" data-note=\"62\">62</sup>woestijn, en zij zijn gestorven.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"y\">y</sup><span class=\"god-speaks\"><i>Uw vaders hebben het Manna gegeten in de woestijn, <sup class=\"note-marker\" data-note=\"62\">62</sup>en zij zijn gestorven.</i></span>",
                     "sv1888": "Uw vaders hebben het Manna gegeten in de woestijn, en zij zijn gestorven.",
                     "notes": [
                         {
@@ -8347,7 +8347,7 @@
                 {
                     "verse": 53,
                     "text": "Jezus dan zei tot hen: Voorwaar, voorwaar zeg Ik u: Tenzij dat u het vlees van de Zoon des mensen eet, en Zijn bloed drinkt, zo hebt u geen leven in uzelf.",
-                    "html": "Jezus dan zei tot hen: <span class=\"god-speaks\"><i>Voorwaar, voorwaar zeg Ik <sup class=\"note-marker\" data-note=\"67\">67</sup>u: Tenzij dat u het vlees van de Zoon des mensen eet, en Zijn bloed drinkt, zo hebt u geen leven in uzelf.</i></span>",
+                    "html": "Jezus dan zei tot hen: <span class=\"god-speaks\"><i>Voorwaar, voorwaar zeg Ik u: <sup class=\"note-marker\" data-note=\"67\">67</sup>Tenzij dat u het vlees van de Zoon des mensen eet, en Zijn bloed drinkt, zo hebt u geen leven in uzelf.</i></span>",
                     "sv1888": "Jezus dan zeide tot hen: Voorwaar, voorwaar zeg Ik ulieden: Tenzij dat gij het vlees des Zoons des mensen eet, en Zijn bloed drinkt, zo hebt gij geen leven in uzelven.",
                     "notes": [
                         {
@@ -8506,7 +8506,7 @@
                 {
                     "verse": 60,
                     "text": "Velen dan van Zijn discipelen, toen zij dit hoorden, zeiden: Deze rede is hard; wie kan deze horen?",
-                    "html": "Velen dan van Zijn discipelen, toen zij dit hoorden, <sup class=\"note-marker\" data-note=\"75\">75</sup>zeiden: <span class=\"direct-speech\"><i>Deze rede is hard; wie kan deze horen?</i></span>",
+                    "html": "Velen dan van Zijn discipelen, toen zij dit hoorden, zeiden: <sup class=\"note-marker\" data-note=\"75\">75</sup><span class=\"direct-speech\"><i>Deze rede is hard; wie kan deze horen?</i></span>",
                     "sv1888": "Velen dan van Zijn discipelen, dit horende, zeiden: Deze rede is hard; wie kan dezelve horen?",
                     "notes": [
                         {
@@ -9348,7 +9348,7 @@
                 {
                     "verse": 15,
                     "text": "En de Joden verwonderden zich, en zeiden: Hoe weet Deze de Schriften, daar Hij ze niet geleerd heeft?",
-                    "html": "En de Joden verwonderden zich, en zeiden: <span class=\"direct-speech\"><i>Hoe weet Deze <sup class=\"note-marker\" data-note=\"25\">25</sup>de Schriften, daar Hij <sup class=\"note-marker\" data-note=\"26\">26</sup>ze niet geleerd heeft?</i></span>",
+                    "html": "En de Joden verwonderden zich, en zeiden: <span class=\"direct-speech\"><i>Hoe weet Deze <sup class=\"note-marker\" data-note=\"25\">25</sup>de Schriften, daar Hij ze <sup class=\"note-marker\" data-note=\"26\">26</sup>niet geleerd heeft?</i></span>",
                     "sv1888": "En de Joden verwonderden zich, zeggende: Hoe weet Deze de Schriften, daar Hij ze niet geleerd heeft?",
                     "notes": [
                         {
@@ -9628,7 +9628,7 @@
                 {
                     "verse": 22,
                     "text": "Daarom heeft Mozes u de besnijdenis gegeven (niet dat zij uit Mozes is, maar uit de vaders), en u besnijdt een mens op de sabbat.",
-                    "html": "<sup class=\"note-marker\" data-note=\"38\">38</sup><span class=\"god-speaks\"><i>Daarom heeft Mozes u de <sup class=\"note-marker\" data-note=\"39\">39</sup><sup class=\"note-marker\" data-note=\"o\">o</sup>besnijdenis gegeven (niet dat <sup class=\"note-marker\" data-note=\"40\">40</sup>zij uit Mozes is, maar <sup class=\"note-marker\" data-note=\"41\">41</sup><sup class=\"note-marker\" data-note=\"p\">p</sup>uit de vaders), en u besnijdt een mens <sup class=\"note-marker\" data-note=\"42\">42</sup>op de sabbat.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"38\">38</sup><span class=\"god-speaks\"><i>Daarom heeft Mozes u de <sup class=\"note-marker\" data-note=\"39\">39</sup><sup class=\"note-marker\" data-note=\"o\">o</sup>besnijdenis gegeven (niet dat zij <sup class=\"note-marker\" data-note=\"40\">40</sup>uit Mozes is, maar <sup class=\"note-marker\" data-note=\"41\">41</sup><sup class=\"note-marker\" data-note=\"p\">p</sup>uit de vaders), en u besnijdt een mens <sup class=\"note-marker\" data-note=\"42\">42</sup>op de sabbat.</i></span>",
                     "sv1888": "Daarom heeft Mozes ulieden de besnijdenis gegeven (niet dat zij uit Mozes is, maar uit de vaderen), en gij besnijdt een mens op den sabbat.",
                     "notes": [
                         {
@@ -10914,7 +10914,7 @@
                 {
                     "verse": 9,
                     "text": "Maar toen zij dit hoorden, en van hun geweten overtuigd waren, gingen zij uit, de een na de ander, te beginnen van de oudsten tot de laatsten; en Jezus werd alleen gelaten; en de vrouw, die in het midden stond.",
-                    "html": "Maar <sup class=\"note-marker\" data-note=\"9\">9</sup>toen zij dit hoorden, en van hun geweten overtuigd waren, gingen zij uit, de een na de ander, te beginnen van de oudsten tot de laatsten; en Jezus werd <sup class=\"note-marker\" data-note=\"10\">10</sup>alleen gelaten; en de vrouw, die in het midden stond.",
+                    "html": "Maar toen <sup class=\"note-marker\" data-note=\"9\">9</sup>zij dit hoorden, en van hun geweten overtuigd waren, gingen zij uit, de een na de ander, te beginnen van de oudsten tot de laatsten; en Jezus werd <sup class=\"note-marker\" data-note=\"10\">10</sup>alleen gelaten; en de vrouw, die in het midden stond.",
                     "sv1888": "Maar zij, dit horende, en van hun geweten overtuigd zijnde, gingen uit, de een na den andere, beginnende van de oudsten tot de laatsten; en Jezus werd alleen gelaten; en de vrouw in het midden staande.",
                     "notes": [
                         {
@@ -11424,7 +11424,7 @@
                 {
                     "verse": 22,
                     "text": "De Joden dan zeiden: Zal Hij ook Zichzelf doden, omdat Hij zegt: Waar Ik heenga, kunt u niet komen?",
-                    "html": "De Joden dan zeiden: <span class=\"direct-speech\"><i>Zal Hij <sup class=\"note-marker\" data-note=\"34\">34</sup>ook Zichzelf doden, omdat Hij zegt: <span class=\"direct-speech\"><i>Waar Ik heenga, kunt u niet komen?</i></span></i></span>",
+                    "html": "De Joden dan zeiden: <span class=\"direct-speech\"><i>Zal Hij ook <sup class=\"note-marker\" data-note=\"34\">34</sup>Zichzelf doden, omdat Hij zegt: <span class=\"direct-speech\"><i>Waar Ik heenga, kunt u niet komen?</i></span></i></span>",
                     "sv1888": "De Joden dan zeiden: Zal Hij ook Zichzelven doden, omdat Hij zegt: Waar Ik heenga, kunt gijlieden niet komen?",
                     "notes": [
                         {
@@ -12132,7 +12132,7 @@
                 {
                     "verse": 43,
                     "text": "Waarom kent u Mijn spraak niet? Het is, omdat u Mijn woord niet kunt horen.",
-                    "html": "<span class=\"god-speaks\"><i>Waarom kent u Mijn spraak niet? Het is, omdat <sup class=\"note-marker\" data-note=\"65\">65</sup>u Mijn woord niet kunt horen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Waarom kent u Mijn spraak niet? Het is, omdat u <sup class=\"note-marker\" data-note=\"65\">65</sup>Mijn woord niet kunt horen.</i></span>",
                     "sv1888": "Waarom kent gij Mijn spraak niet? Het is, omdat gij Mijn woord niet kunt horen.",
                     "notes": [
                         {
@@ -12518,7 +12518,7 @@
                 {
                     "verse": 56,
                     "text": "Abraham, uw vader, heeft met verheuging verlangd, opdat hij Mijn dag zien zou; en hij heeft hem gezien, en is verblijd geweest.",
-                    "html": "<span class=\"god-speaks\"><i>Abraham, uw vader, heeft <sup class=\"note-marker\" data-note=\"86\">86</sup>met verheuging <sup class=\"note-marker\" data-note=\"n\">n</sup>verlangd, opdat hij <sup class=\"note-marker\" data-note=\"87\">87</sup>Mijn dag zien zou; en hij heeft <sup class=\"note-marker\" data-note=\"88\">88</sup>hem gezien, en is <sup class=\"note-marker\" data-note=\"89\">89</sup>verblijd <sup class=\"note-marker\" data-note=\"90\">90</sup>geweest.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Abraham, uw vader, heeft <sup class=\"note-marker\" data-note=\"86\">86</sup>met verheuging <sup class=\"note-marker\" data-note=\"n\">n</sup>verlangd, opdat hij <sup class=\"note-marker\" data-note=\"87\">87</sup>Mijn dag zien zou; en hij heeft hem <sup class=\"note-marker\" data-note=\"88\">88</sup>gezien, en is <sup class=\"note-marker\" data-note=\"89\">89</sup>verblijd <sup class=\"note-marker\" data-note=\"90\">90</sup>geweest.</i></span>",
                     "sv1888": "Abraham, uw vader, heeft met verheuging verlangd, opdat hij Mijn dag zien zou; en hij heeft hem gezien, en is verblijd geweest.",
                     "notes": [
                         {
@@ -12621,7 +12621,7 @@
                 {
                     "verse": 59,
                     "text": "Zij namen dan stenen op, dat zij ze op Hem wierpen. Maar Jezus verborg Zich, en ging uit de tempel, en ging door het midden van hen; en ging zo voorbij.",
-                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup>Zij namen dan stenen op, dat zij <sup class=\"note-marker\" data-note=\"94\">94</sup>ze op Hem wierpen. Maar Jezus verborg Zich, en ging uit de tempel, <sup class=\"note-marker\" data-note=\"95\">95</sup>en ging door het midden van hen; en ging zo voorbij.",
+                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup>Zij namen dan stenen op, dat zij ze <sup class=\"note-marker\" data-note=\"94\">94</sup>op Hem wierpen. Maar Jezus verborg Zich, en ging uit de tempel, <sup class=\"note-marker\" data-note=\"95\">95</sup>en ging door het midden van hen; en ging zo voorbij.",
                     "sv1888": "Zij namen dan stenen op, dat zij ze op Hem wierpen. Maar Jezus verborg Zich, en ging uit den tempel, gaande door het midden van hen; en ging alzo voorbij.",
                     "notes": [
                         {
@@ -12712,7 +12712,7 @@
                 {
                     "verse": 2,
                     "text": "En Zijn discipelen vroegen Hem, en zeiden: Rabbi, wie heeft er gezondigd, deze, of zijn ouders, dat hij blind zou geboren worden?",
-                    "html": "En Zijn discipelen vroegen Hem, en zeiden: <span class=\"direct-speech\"><i>Rabbi, wie heeft <sup class=\"note-marker\" data-note=\"2\">2</sup>er <sup class=\"note-marker\" data-note=\"3\">3</sup>gezondigd, deze, of zijn ouders, dat hij blind zou geboren worden?</i></span>",
+                    "html": "En Zijn discipelen vroegen Hem, en zeiden: <span class=\"direct-speech\"><i>Rabbi, wie heeft er <sup class=\"note-marker\" data-note=\"2\">2</sup>gezondigd, <sup class=\"note-marker\" data-note=\"3\">3</sup>deze, of zijn ouders, dat hij blind zou geboren worden?</i></span>",
                     "sv1888": "En Zijn discipelen vraagden Hem, zeggende: Rabbi, wie heeft er gezondigd, deze, of zijn ouders, dat hij blind zou geboren worden?",
                     "notes": [
                         {
@@ -12914,8 +12914,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En zei tot hem: Ga heen, was u in het badwater Siloam (dat overgezet wordt: uitgezonden). Hij dan ging heen en waste zich, en kwam ziende.",
-                    "html": "En zei tot hem: <span class=\"god-speaks\"><i>Ga heen, was u in het <sup class=\"note-marker\" data-note=\"12\">12</sup>badwater Siloam</i></span> (dat overgezet wordt: uitgezonden). Hij dan ging heen en waste zich, en kwam ziende.",
+                    "text": "En zei tot hem: Ga heen, was u in het badwater Siloam (dat vertaald wordt: uitgezonden). Hij dan ging heen en waste zich, en kwam ziende.",
+                    "html": "En zei tot hem: <span class=\"god-speaks\"><i>Ga heen, was u in het <sup class=\"note-marker\" data-note=\"12\">12</sup>badwater Siloam</i></span> (dat vertaald wordt: uitgezonden). Hij dan ging heen en waste zich, en kwam ziende.",
                     "sv1888": "En zeide tot hem: Ga heen, was u in het badwater Siloam (hetwelk overgezet wordt: uitgezonden). Hij dan ging heen en wies zich, en kwam ziende.",
                     "notes": [
                         {
@@ -13084,7 +13084,7 @@
                 {
                     "verse": 16,
                     "text": "Sommigen dan uit de Farizeeën zeiden: Deze Mens is van God niet, want Hij houdt de sabbat niet. Anderen zeiden: Hoe kan een mens, die een zondaar is, zulke tekenen doen? En er was tweedracht onder hen.",
-                    "html": "Sommigen dan uit de Farizeeën zeiden: <sup class=\"note-marker\" data-note=\"19\">19</sup><span class=\"direct-speech\"><i>Deze Mens is van God niet, want Hij <sup class=\"note-marker\" data-note=\"20\">20</sup>houdt de sabbat niet. <sup class=\"note-marker\" data-note=\"21\">21</sup></i></span>Anderen zeiden: <sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"direct-speech\"><i>Hoe kan een mens, <sup class=\"note-marker\" data-note=\"22\">22</sup>die een zondaar is, zulke tekenen doen? <sup class=\"note-marker\" data-note=\"h\">h</sup></i></span>En er was tweedracht onder hen.",
+                    "html": "Sommigen dan uit de Farizeeën zeiden: <sup class=\"note-marker\" data-note=\"19\">19</sup><span class=\"direct-speech\"><i>Deze Mens is van God niet, want Hij <sup class=\"note-marker\" data-note=\"20\">20</sup>houdt de sabbat niet. <sup class=\"note-marker\" data-note=\"21\">21</sup></i></span>Anderen zeiden: <sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"direct-speech\"><i>Hoe kan een mens, die <sup class=\"note-marker\" data-note=\"22\">22</sup>een zondaar is, zulke tekenen doen? <sup class=\"note-marker\" data-note=\"h\">h</sup></i></span>En er was tweedracht onder hen.",
                     "sv1888": "Sommigen dan uit de Farizeën zeiden: Deze Mens is van God niet, want Hij houdt den sabbat niet. Anderen zeiden: Hoe kan een mens, die een zondaar is, zulke tekenen doen? En er was tweedracht onder hen.",
                     "notes": [
                         {
@@ -13420,7 +13420,7 @@
                 {
                     "verse": 31,
                     "text": "En wij weten, dat God de zondaars niet hoort; maar zo iemand godvruchtig is, en Zijn wil doet, die hoort Hij.",
-                    "html": "<sup class=\"note-marker\" data-note=\"n\">n</sup><span class=\"direct-speech\"><i>En wij weten, dat God <sup class=\"note-marker\" data-note=\"34\">34</sup>de zondaars niet hoort; <sup class=\"note-marker\" data-note=\"35\">35</sup>maar zo iemand godvruchtig is, en Zijn wil doet, die hoort Hij.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"n\">n</sup><span class=\"direct-speech\"><i>En wij weten, dat God <sup class=\"note-marker\" data-note=\"34\">34</sup>de zondaars niet <sup class=\"note-marker\" data-note=\"35\">35</sup>hoort; maar zo iemand godvruchtig is, en Zijn wil doet, die hoort Hij.</i></span>",
                     "sv1888": "En wij weten, dat God de zondaars niet hoort; maar zo iemand godvruchtig is, en Zijn wil doet, dien hoort Hij.",
                     "notes": [
                         {
@@ -13497,7 +13497,7 @@
                 {
                     "verse": 33,
                     "text": "Als Deze van God niet was, Hij zou niets kunnen doen.",
-                    "html": "<span class=\"direct-speech\"><i>Als Deze van God niet was, <sup class=\"note-marker\" data-note=\"38\">38</sup>Hij zou <sup class=\"note-marker\" data-note=\"39\">39</sup>niets kunnen doen.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Als Deze van God niet <sup class=\"note-marker\" data-note=\"38\">38</sup>was, Hij zou <sup class=\"note-marker\" data-note=\"39\">39</sup>niets kunnen doen.</i></span>",
                     "sv1888": "Indien Deze van God niet ware, Hij zou niets kunnen doen.",
                     "notes": [
                         {
@@ -13923,7 +13923,7 @@
                 {
                     "verse": 10,
                     "text": "De dief komt niet, dan opdat hij steelt, en slacht, en verderft; Ik ben gekomen, opdat zij het leven hebben, en overvloed hebben.",
-                    "html": "<span class=\"god-speaks\"><i>De dief komt <sup class=\"note-marker\" data-note=\"19\">19</sup>niet, dan opdat hij steelt, en slacht, en verderft; Ik ben gekomen, opdat zij het leven hebben, en <sup class=\"note-marker\" data-note=\"20\">20</sup>overvloed hebben.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>De dief <sup class=\"note-marker\" data-note=\"19\">19</sup>komt niet, dan opdat hij steelt, en slacht, en verderft; Ik ben gekomen, opdat zij het leven hebben, en <sup class=\"note-marker\" data-note=\"20\">20</sup>overvloed hebben.</i></span>",
                     "sv1888": "De dief komt niet, dan opdat hij stele, en slachte, en verderve; Ik ben gekomen, opdat zij het leven hebben, en overvloed hebben.",
                     "notes": [
                         {
@@ -15161,7 +15161,7 @@
                 {
                     "verse": 8,
                     "text": "De discipelen zeiden tot Hem: Rabbi! de Joden hebben U nu onlangs gezocht te stenigen, en gaat U opnieuw daarheen?",
-                    "html": "De discipelen zeiden tot Hem: <span class=\"direct-speech\"><i>Rabbi! <sup class=\"note-marker\" data-note=\"c\">c</sup>de Joden hebben U <sup class=\"note-marker\" data-note=\"9\">9</sup>nu onlangs gezocht te stenigen, en gaat U opnieuw <sup class=\"note-marker\" data-note=\"10\">10</sup>daarheen?</i></span>",
+                    "html": "De discipelen zeiden tot Hem: <span class=\"direct-speech\"><i>Rabbi! <sup class=\"note-marker\" data-note=\"c\">c</sup>de Joden hebben U <sup class=\"note-marker\" data-note=\"9\">9</sup>nu onlangs gezocht te stenigen, en gaat <sup class=\"note-marker\" data-note=\"10\">10</sup>U opnieuw daarheen?</i></span>",
                     "sv1888": "De discipelen zeiden tot Hem: Rabbi! de Joden hebben U nu onlangs gezocht te stenigen, en gaat Gij wederom derwaarts?",
                     "notes": [
                         {
@@ -15731,7 +15731,7 @@
                 {
                     "verse": 33,
                     "text": "Jezus dan, toen Hij haar zag huilen, en de Joden, die met haar kwamen, ook huilen, werd zeer bewogen in de geest, en ontroerde Zichzelf;",
-                    "html": "Jezus dan, toen Hij haar zag huilen, en de Joden, die met haar kwamen, ook huilen, werd zeer <sup class=\"note-marker\" data-note=\"36\">36</sup>bewogen in de geest, en <sup class=\"note-marker\" data-note=\"37\">37</sup>ontroerde Zichzelf;",
+                    "html": "Jezus dan, toen Hij haar zag huilen, en de Joden, die met haar kwamen, ook huilen, werd <sup class=\"note-marker\" data-note=\"36\">36</sup>zeer bewogen in de geest, en <sup class=\"note-marker\" data-note=\"37\">37</sup>ontroerde Zichzelf;",
                     "sv1888": "Jezus dan, als Hij haar zag wenen, en de Joden, die met haar kwamen, ook wenen, werd zeer bewogen in den geest, en ontroerde Zichzelven;",
                     "notes": [
                         {
@@ -16815,7 +16815,7 @@
                 {
                     "verse": 21,
                     "text": "Deze dan gingen tot Filippus, die van Bethsaïda in Galilea was, en baden hem, en zeiden: Heere, wij wilden Jezus wel zien.",
-                    "html": "Deze dan gingen tot Filippus, <sup class=\"note-marker\" data-note=\"m\">m</sup>die van Bethsaïda in Galilea was, en baden hem, en zeiden: <span class=\"direct-speech\"><i>Heere, wij <sup class=\"note-marker\" data-note=\"23\">23</sup>wilden Jezus <sup class=\"note-marker\" data-note=\"24\">24</sup>wel zien.</i></span>",
+                    "html": "Deze dan gingen tot Filippus, <sup class=\"note-marker\" data-note=\"m\">m</sup>die van Bethsaïda in Galilea was, en baden hem, en zeiden: <span class=\"direct-speech\"><i>Heere, wij <sup class=\"note-marker\" data-note=\"23\">23</sup>wilden Jezus wel <sup class=\"note-marker\" data-note=\"24\">24</sup>zien.</i></span>",
                     "sv1888": "Dezen dan gingen tot Filippus, die van Bethsaida in Galilea was, en baden hem, zeggende: Heere, wij wilden Jezus wel zien.",
                     "notes": [
                         {
@@ -17022,7 +17022,7 @@
                 {
                     "verse": 27,
                     "text": "Nu is Mijn ziel ontroerd; en wat zal Ik zeggen? Vader, verlos Mij uit dit uur! Maar hierom ben Ik in dit uur gekomen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup><span class=\"god-speaks\"><i>Nu is Mijn ziel <sup class=\"note-marker\" data-note=\"30\">30</sup>ontroerd; en wat zal Ik zeggen? Vader, verlos Mij uit dit <sup class=\"note-marker\" data-note=\"31\">31</sup>uur! Maar hierom ben Ik in dit uur gekomen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup><span class=\"god-speaks\"><i>Nu is Mijn ziel <sup class=\"note-marker\" data-note=\"30\">30</sup>ontroerd; en wat zal Ik zeggen? Vader, verlos Mij uit <sup class=\"note-marker\" data-note=\"31\">31</sup>dit uur! Maar hierom ben Ik in dit uur gekomen.</i></span>",
                     "sv1888": "Nu is Mijn ziel ontroerd; en wat zal Ik zeggen? Vader, verlos Mij uit deze ure! Maar hierom ben Ik in deze ure gekomen.",
                     "notes": [
                         {
@@ -17071,7 +17071,7 @@
                 {
                     "verse": 28,
                     "text": "Vader, verheerlijk Uw Naam. Er kwam dan een stem uit de hemel, en zei: En Ik heb Hem verheerlijkt, en Ik zal Hem opnieuw verheerlijken.",
-                    "html": "<span class=\"god-speaks\"><i>Vader, <sup class=\"note-marker\" data-note=\"32\">32</sup>verheerlijk Uw Naam.</i></span> Er kwam dan een stem uit de hemel, en zei: <span class=\"god-speaks\"><i>En Ik heb <sup class=\"note-marker\" data-note=\"33\">33</sup>Hem verheerlijkt, en Ik <sup class=\"note-marker\" data-note=\"34\">34</sup>zal Hem opnieuw verheerlijken.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Vader, <sup class=\"note-marker\" data-note=\"32\">32</sup>verheerlijk Uw Naam.</i></span> Er kwam dan een stem uit de hemel, en zei: <span class=\"god-speaks\"><i>En Ik heb Hem <sup class=\"note-marker\" data-note=\"33\">33</sup>verheerlijkt, en Ik <sup class=\"note-marker\" data-note=\"34\">34</sup>zal Hem opnieuw verheerlijken.</i></span>",
                     "sv1888": "Vader, verheerlijk Uw Naam. Er kwam dan een stem uit den hemel, zeggende: En Ik heb Hem verheerlijkt, en Ik zal Hem wederom verheerlijken.",
                     "notes": [
                         {
@@ -17098,7 +17098,7 @@
                 {
                     "verse": 29,
                     "text": "De menigte dan, die daar stond, en dit hoorde, zei, dat er een donderslag gebeurd was. Anderen zeiden: Een engel heeft tot Hem gesproken.",
-                    "html": "De menigte dan, die daar stond, en dit hoorde, zei, <i>dat <sup class=\"note-marker\" data-note=\"35\">35</sup>er een donderslag gebeurd was.</i> Anderen zeiden: <span class=\"direct-speech\"><i>Een engel heeft tot Hem gesproken.</i></span>",
+                    "html": "De menigte dan, die daar stond, en dit hoorde, zei, <i>dat er <sup class=\"note-marker\" data-note=\"35\">35</sup>een donderslag gebeurd was.</i> Anderen zeiden: <span class=\"direct-speech\"><i>Een engel heeft tot Hem gesproken.</i></span>",
                     "sv1888": "De schare dan, die daar stond, en dit hoorde, zeide, dat er een donderslag geschied was. Anderen zeiden: Een engel heeft tot Hem gesproken.",
                     "notes": [
                         {
@@ -17204,7 +17204,7 @@
                 {
                     "verse": 32,
                     "text": "En Ik, zo wanneer Ik van de aarde zal verhoogd zijn, zal hen allen tot Mij trekken.",
-                    "html": "<sup class=\"note-marker\" data-note=\"x\">x</sup><span class=\"god-speaks\"><i>En Ik, <sup class=\"note-marker\" data-note=\"39\">39</sup>zo wanneer Ik van de aarde zal verhoogd zijn, zal <sup class=\"note-marker\" data-note=\"40\">40</sup>hen allen tot Mij <sup class=\"note-marker\" data-note=\"41\">41</sup>trekken.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"x\">x</sup><span class=\"god-speaks\"><i>En Ik, <sup class=\"note-marker\" data-note=\"39\">39</sup>zo wanneer Ik van de aarde zal verhoogd zijn, zal hen <sup class=\"note-marker\" data-note=\"40\">40</sup>allen tot Mij <sup class=\"note-marker\" data-note=\"41\">41</sup>trekken.</i></span>",
                     "sv1888": "En Ik, zo wanneer Ik van de aarde zal verhoogd zijn, zal hen allen tot Mij trekken.",
                     "notes": [
                         {
@@ -17470,7 +17470,7 @@
                 {
                     "verse": 36,
                     "text": "Terwijl u het Licht hebt, geloof in het Licht, opdat u kinderen van het Licht mag zijn. Deze dingen sprak Jezus; en Hij ging weg, en verborg Zich van hen.",
-                    "html": "<span class=\"god-speaks\"><i>Terwijl u het Licht hebt, geloof in het Licht, opdat u kinderen van het Licht mag zijn.</i></span> Deze dingen sprak Jezus; en <sup class=\"note-marker\" data-note=\"45\">45</sup>Hij ging weg, en verborg Zich van hen.",
+                    "html": "<span class=\"god-speaks\"><i>Terwijl u het Licht hebt, geloof in het Licht, opdat u kinderen van het Licht mag zijn.</i></span> Deze dingen sprak Jezus; en Hij ging <sup class=\"note-marker\" data-note=\"45\">45</sup>weg, en verborg Zich van hen.",
                     "sv1888": "Terwijl gij het Licht hebt, gelooft in het Licht, opdat gij kinderen des Lichts moogt zijn. Deze dingen sprak Jezus; en weggaande verborg Hij Zich van hen.",
                     "notes": [
                         {
@@ -17493,7 +17493,7 @@
                 {
                     "verse": 38,
                     "text": "Opdat het woord van Jesaja, de profeet, vervuld werd, dat hij gesproken heeft: Heere, wie heeft onze prediking geloofd, en aan wie is de arm van de Heere geopenbaard?",
-                    "html": "Opdat het woord van Jesaja, de profeet, vervuld werd, dat hij gesproken heeft: <sup class=\"note-marker\" data-note=\"b\">b</sup>Heere, <sup class=\"note-marker\" data-note=\"46\">46</sup>wie heeft onze <sup class=\"note-marker\" data-note=\"47\">47</sup>prediking geloofd, en aan wie is de <sup class=\"note-marker\" data-note=\"48\">48</sup>arm van de <sup class=\"note-marker\" data-note=\"49\">49</sup>Heere geopenbaard?",
+                    "html": "Opdat het woord van Jesaja, de profeet, vervuld werd, dat hij gesproken heeft: <sup class=\"note-marker\" data-note=\"b\">b</sup>Heere, <sup class=\"note-marker\" data-note=\"46\">46</sup>wie heeft onze <sup class=\"note-marker\" data-note=\"47\">47</sup>prediking geloofd, en aan wie is de <sup class=\"note-marker\" data-note=\"48\">48</sup>arm van de Heere <sup class=\"note-marker\" data-note=\"49\">49</sup>geopenbaard?",
                     "sv1888": "Opdat het woord van Jesaja, den profeet, vervuld werd, dat hij gesproken heeft: Heere, wie heeft onze prediking geloofd, en wien is de arm des Heeren geopenbaard?",
                     "notes": [
                         {
@@ -18072,7 +18072,7 @@
                 {
                     "verse": 1,
                     "text": "En voor het feest van het pascha, toen Jezus wist, dat Zijn uur gekomen was, dat Hij uit deze wereld zou overgaan tot de Vader, zoals Hij de Zijnen, die in de wereld waren, liefgehad had, zo heeft Hij hen liefgehad tot het einde.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"1\">1</sup>voor <sup class=\"note-marker\" data-note=\"a\">a</sup>het feest van het pascha, toen Jezus wist, dat Zijn uur gekomen was, dat Hij uit deze wereld <sup class=\"note-marker\" data-note=\"2\">2</sup>zou overgaan tot de Vader, zoals Hij de Zijnen, die in de wereld waren, liefgehad had, zo heeft Hij hen liefgehad <sup class=\"note-marker\" data-note=\"3\">3</sup>tot het einde.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"1\">1</sup>voor <sup class=\"note-marker\" data-note=\"a\">a</sup>het feest van het pascha, toen Jezus wist, dat Zijn uur gekomen was, dat Hij uit deze wereld zou <sup class=\"note-marker\" data-note=\"2\">2</sup>overgaan tot de Vader, zoals Hij de Zijnen, die in de wereld waren, liefgehad had, zo heeft Hij hen liefgehad <sup class=\"note-marker\" data-note=\"3\">3</sup>tot het einde.",
                     "sv1888": "En voor het feest van het pascha, Jezus wetende, dat Zijn ure gekomen was, dat Hij uit deze wereld zou overgaan tot den Vader, alzo Hij de Zijnen, die in de wereld waren, liefgehad had, zo heeft Hij hen liefgehad tot het einde.",
                     "notes": [
                         {
@@ -18127,7 +18127,7 @@
                 {
                     "verse": 2,
                     "text": "En nadat het avondmaal gedaan was, toen nu de duivel in het hart van Judas, Simons zoon, Iskariot, gegeven had, dat hij Hem verraden zou,",
-                    "html": "En nadat het <sup class=\"note-marker\" data-note=\"4\">4</sup>avondmaal gedaan was, toen <sup class=\"note-marker\" data-note=\"b\">b</sup>nu de duivel in het hart van Judas, Simons zoon, <sup class=\"note-marker\" data-note=\"5\">5</sup>Iskariot, gegeven had, dat hij Hem verraden zou,",
+                    "html": "En nadat het <sup class=\"note-marker\" data-note=\"4\">4</sup>avondmaal gedaan was, toen <sup class=\"note-marker\" data-note=\"b\">b</sup>nu de duivel in het hart van Judas, Simons zoon, Iskariot, <sup class=\"note-marker\" data-note=\"5\">5</sup>gegeven had, dat hij Hem verraden zou,",
                     "sv1888": "En als het avondmaal gedaan was, toen nu de duivel in het hart van Judas, Simons zoon, Iskariot, gegeven had, dat hij Hem verraden zou,",
                     "notes": [
                         {
@@ -18218,7 +18218,7 @@
                 {
                     "verse": 4,
                     "text": "Stond op van het avondmaal, en legde Zijn kleren af, nam een linnen doek, en omgordde Zichzelf.",
-                    "html": "Stond op van het avondmaal, en legde <sup class=\"note-marker\" data-note=\"7\">7</sup>Zijn kleren af, nam een linnen doek, <sup class=\"note-marker\" data-note=\"8\">8</sup>en omgordde Zichzelf.",
+                    "html": "Stond op van het avondmaal, en legde Zijn <sup class=\"note-marker\" data-note=\"7\">7</sup>kleren af, nam een linnen doek, en <sup class=\"note-marker\" data-note=\"8\">8</sup>omgordde Zichzelf.",
                     "sv1888": "Stond op van het avondmaal, en legde Zijn klederen af, en nemende een linnen doek, omgordde Zichzelven.",
                     "notes": [
                         {
@@ -18777,8 +18777,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "En één van Zijn discipelen zat aan in de schoot van Jezus, die Jezus liefhad.",
-                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup>En één van Zijn discipelen <sup class=\"note-marker\" data-note=\"29\">29</sup>zat aan in de schoot van <sup class=\"note-marker\" data-note=\"30\">30</sup>Jezus, die Jezus liefhad.",
+                    "text": "En één van Zijn discipelen zat aan in de schoot van Jezus, die door Jezus werd liefgehad.",
+                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup>En één van Zijn discipelen <sup class=\"note-marker\" data-note=\"29\">29</sup>zat aan in de schoot van Jezus, <sup class=\"note-marker\" data-note=\"30\">30</sup>die door Jezus werd liefgehad.",
                     "sv1888": "En een van Zijn discipelen was aanzittende in den schoot van Jezus, welken Jezus liefhad.",
                     "notes": [
                         {
@@ -18796,7 +18796,7 @@
                         {
                             "marker": "30",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: Johannes, die de Heer Christus bijzonder liefhad; zo beschrijft hij ook zichzelf. Joh. 21:20, 24.",
+                            "text": "Dat wil zeggen: Johannes, die door de Heer Christus bijzonder werd liefgehad; zo beschrijft hij ook zichzelf. Joh. 21:20, 24.",
                             "sv1888": "30 welken Jezus liefhad: Dat is, Johannes, dien de Heere Christus bijzonderlijk liefhad; alzo beschrijft hij ook zichzelven Joh. 21:20, 21:24. Johannes 21:20: En Petrus, zich omkerende, zag den discipel volgen, welken Jezus liefhad, die ook in het avondmaal op Zijn borst gevallen was, en gezegd had: Heere! wie is het, die U verraden zal? Johannes 21:24: Deze is de discipel, die van deze dingen getuigt, en deze dingen geschreven heeft; en wij weten, dat zijn getuigenis waarachtig is."
                         }
                     ],
@@ -18835,7 +18835,7 @@
                 {
                     "verse": 25,
                     "text": "En deze viel op de borst van Jezus, en zei tot Hem: Heere, wie is het?",
-                    "html": "En deze viel <sup class=\"note-marker\" data-note=\"31\">31</sup>op de borst van Jezus, en zei tot Hem: <span class=\"direct-speech\"><i>Heere, wie is het?</i></span>",
+                    "html": "En deze <sup class=\"note-marker\" data-note=\"31\">31</sup>viel op de borst van Jezus, en zei tot Hem: <span class=\"direct-speech\"><i>Heere, wie is het?</i></span>",
                     "sv1888": "En deze, vallende op de borst van Jezus, zeide tot Hem: Heere, wie is het?",
                     "notes": [
                         {
@@ -19007,7 +19007,7 @@
                 {
                     "verse": 33,
                     "text": "Kinderen, nog een kleine tijd ben Ik bij u. U zult Mij zoeken, en zoals Ik de Joden gezegd heb: Waar Ik heenga, kunt u niet komen; zo zeg Ik u nu ook.",
-                    "html": "<span class=\"god-speaks\"><i>Kinderen, nog een kleine tijd ben Ik bij u. <sup class=\"note-marker\" data-note=\"t\">t</sup>U zult Mij <sup class=\"note-marker\" data-note=\"42\">42</sup>zoeken, en zoals Ik de Joden gezegd <sup class=\"note-marker\" data-note=\"43\">43</sup>heb: Waar Ik heenga, kunt u niet komen; <sup class=\"note-marker\" data-note=\"44\">44</sup>zo zeg Ik u nu ook.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Kinderen, nog een kleine tijd ben Ik bij u. <sup class=\"note-marker\" data-note=\"t\">t</sup>U zult Mij <sup class=\"note-marker\" data-note=\"42\">42</sup>zoeken, en zoals Ik de Joden gezegd heb: <sup class=\"note-marker\" data-note=\"43\">43</sup>Waar Ik heenga, kunt u niet komen; <sup class=\"note-marker\" data-note=\"44\">44</sup>zo zeg Ik u nu ook.</i></span>",
                     "sv1888": "Kinderkens, nog een kleinen tijd ben Ik bij u. Gij zult Mij zoeken, en gelijk Ik den Joden gezegd heb: Waar Ik heenga, kunt gij niet komen; alzo zeg Ik ulieden nu ook.",
                     "notes": [
                         {
@@ -19307,7 +19307,7 @@
                 {
                     "verse": 1,
                     "text": "Laat uw hart niet ontroerd worden; u gelooft in God, geloof ook in Mij.",
-                    "html": "<span class=\"god-speaks\"><i>Laat uw hart niet ontroerd <sup class=\"note-marker\" data-note=\"1\">1</sup>worden; <sup class=\"note-marker\" data-note=\"2\">2</sup>u gelooft in God, geloof ook in Mij.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Laat uw hart niet <sup class=\"note-marker\" data-note=\"1\">1</sup>ontroerd worden; <sup class=\"note-marker\" data-note=\"2\">2</sup>u gelooft in God, geloof ook in Mij.</i></span>",
                     "sv1888": "Uw hart worde niet ontroerd; gijlieden gelooft in God, gelooft ook in Mij.",
                     "notes": [
                         {
@@ -19950,7 +19950,7 @@
                 {
                     "verse": 17,
                     "text": "Namelijk de Geest van de waarheid, Die de wereld niet kan ontvangen; want zij ziet Hem niet, en kent Hem niet; maar u kent Hem; want Hij blijft bij u, en zal in u zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Namelijk de Geest <sup class=\"note-marker\" data-note=\"33\">33</sup>van <sup class=\"note-marker\" data-note=\"34\">34</sup>de waarheid, Die de wereld niet kan ontvangen; want zij <sup class=\"note-marker\" data-note=\"35\">35</sup>ziet Hem niet, en kent Hem niet; maar u kent Hem; want Hij <sup class=\"note-marker\" data-note=\"36\">36</sup>blijft <sup class=\"note-marker\" data-note=\"37\">37</sup>bij u, en <sup class=\"note-marker\" data-note=\"38\">38</sup>zal in u zijn.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Namelijk de Geest <sup class=\"note-marker\" data-note=\"33\">33</sup>van de waarheid, Die <sup class=\"note-marker\" data-note=\"34\">34</sup>de wereld niet kan ontvangen; want zij <sup class=\"note-marker\" data-note=\"35\">35</sup>ziet Hem niet, en kent Hem niet; maar u kent Hem; want Hij <sup class=\"note-marker\" data-note=\"36\">36</sup>blijft <sup class=\"note-marker\" data-note=\"37\">37</sup>bij u, en <sup class=\"note-marker\" data-note=\"38\">38</sup>zal in u zijn.</i></span>",
                     "sv1888": "Namelijk den Geest der waarheid, Welken de wereld niet kan ontvangen; want zij ziet Hem niet, en kent Hem niet; maar gij kent Hem; want Hij blijft bij ulieden, en zal in u zijn.",
                     "notes": [
                         {
@@ -20192,7 +20192,7 @@
                 {
                     "verse": 25,
                     "text": "Deze dingen heb Ik tot u gesproken, terwijl Ik bij u blijf.",
-                    "html": "<span class=\"god-speaks\"><i>Deze dingen heb Ik tot u gesproken, <sup class=\"note-marker\" data-note=\"52\">52</sup>terwijl Ik bij u blijf.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Deze dingen heb Ik tot u gesproken, terwijl Ik <sup class=\"note-marker\" data-note=\"52\">52</sup>bij u blijf.</i></span>",
                     "sv1888": "Deze dingen heb Ik tot u gesproken, bij u blijvende.",
                     "notes": [
                         {
@@ -20270,7 +20270,7 @@
                 {
                     "verse": 27,
                     "text": "Vrede laat Ik u, Mijn vrede geef Ik u; niet zoals de wereld hem geeft, geef Ik hem u. Laat uw hart niet ontroerd worden en niet versaagd zijn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><sup class=\"note-marker\" data-note=\"r\">r</sup><span class=\"god-speaks\"><i>Vrede laat Ik u, <sup class=\"note-marker\" data-note=\"55\">55</sup>Mijn vrede geef Ik u; niet zoals de wereld hem geeft, geef Ik hem u. Laat uw hart niet ontroerd <sup class=\"note-marker\" data-note=\"56\">56</sup>worden en niet versaagd zijn.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"54\">54</sup><sup class=\"note-marker\" data-note=\"r\">r</sup><span class=\"god-speaks\"><i>Vrede laat Ik u, <sup class=\"note-marker\" data-note=\"55\">55</sup>Mijn vrede geef Ik u; niet zoals de wereld hem geeft, geef Ik hem u. Laat uw hart niet <sup class=\"note-marker\" data-note=\"56\">56</sup>ontroerd worden en niet versaagd zijn.</i></span>",
                     "sv1888": "Vrede laat Ik u, Mijn vrede geef Ik u; niet gelijkerwijs de wereld hem geeft, geef Ik hem u. Uw hart worde niet ontroerd en zij niet versaagd.",
                     "notes": [
                         {
@@ -20522,7 +20522,7 @@
                 {
                     "verse": 2,
                     "text": "Alle rank, die in Mij geen vrucht draagt, die neemt Hij weg; en al wie vrucht draagt, die reinigt Hij, opdat zij meer vrucht draagt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"3\">3</sup><sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"god-speaks\"><i>Alle rank, die in Mij geen <sup class=\"note-marker\" data-note=\"4\">4</sup>vrucht draagt, die <sup class=\"note-marker\" data-note=\"5\">5</sup>neemt Hij weg; en al wie vrucht draagt, die reinigt Hij, <sup class=\"note-marker\" data-note=\"6\">6</sup>opdat zij meer vrucht draagt.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"3\">3</sup><sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"god-speaks\"><i>Alle rank, die in Mij geen <sup class=\"note-marker\" data-note=\"4\">4</sup>vrucht draagt, die <sup class=\"note-marker\" data-note=\"5\">5</sup>neemt Hij weg; en al wie vrucht draagt, die <sup class=\"note-marker\" data-note=\"6\">6</sup>reinigt Hij, opdat zij meer vrucht draagt.</i></span>",
                     "sv1888": "Alle rank, die in Mij geen vrucht draagt, die neemt Hij weg; en al wie vrucht draagt, die reinigt Hij, opdat zij meer vrucht drage.",
                     "notes": [
                         {
@@ -20652,7 +20652,7 @@
                 {
                     "verse": 6,
                     "text": "Zo iemand in Mij niet blijft, die is buiten geworpen, zoals de rank, en is verdord; en men verzamelt deze, en men werpt ze in het vuur, en zij worden verbrand.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>Zo iemand in Mij niet blijft, <sup class=\"note-marker\" data-note=\"d\">d</sup>die is <sup class=\"note-marker\" data-note=\"14\">14</sup>buiten geworpen, zoals <sup class=\"note-marker\" data-note=\"15\">15</sup>de rank, en <sup class=\"note-marker\" data-note=\"16\">16</sup>is verdord; en men <sup class=\"note-marker\" data-note=\"17\">17</sup>verzamelt deze, en men werpt ze <sup class=\"note-marker\" data-note=\"18\">18</sup>in het vuur, en zij worden verbrand.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>Zo iemand in Mij niet blijft, <sup class=\"note-marker\" data-note=\"d\">d</sup>die is <sup class=\"note-marker\" data-note=\"14\">14</sup>buiten geworpen, zoals <sup class=\"note-marker\" data-note=\"15\">15</sup>de rank, en <sup class=\"note-marker\" data-note=\"16\">16</sup>is verdord; en men <sup class=\"note-marker\" data-note=\"17\">17</sup>verzamelt deze, en men werpt ze in <sup class=\"note-marker\" data-note=\"18\">18</sup>het vuur, en zij worden verbrand.</i></span>",
                     "sv1888": "Zo iemand in Mij niet blijft, die is buiten geworpen, gelijkerwijs de rank, en is verdord; en men vergadert dezelve, en men werpt ze in het vuur, en zij worden verbrand.",
                     "notes": [
                         {
@@ -21186,7 +21186,7 @@
                 {
                     "verse": 16,
                     "text": "U hebt Mij niet uitverkoren, maar Ik heb u uitverkoren, en Ik heb u gesteld, dat u zou heengaan en vrucht dragen, en dat uw vrucht blijft; opdat, zo wat u van de Vader begeren zult in Mijn Naam, Hij u dat geeft.",
-                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>U hebt Mij niet uitverkoren, maar Ik heb u uitverkoren, en Ik <sup class=\"note-marker\" data-note=\"38\">38</sup>heb u <sup class=\"note-marker\" data-note=\"39\">39</sup>gesteld, dat u <sup class=\"note-marker\" data-note=\"40\">40</sup>zou <sup class=\"note-marker\" data-note=\"m\">m</sup>heengaan <sup class=\"note-marker\" data-note=\"41\">41</sup>en vrucht dragen, en dat uw vrucht blijft; opdat, zo <sup class=\"note-marker\" data-note=\"42\">42</sup>wat u van de Vader begeren zult in Mijn Naam, Hij u dat geeft.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>U hebt Mij niet <sup class=\"note-marker\" data-note=\"38\">38</sup>uitverkoren, maar Ik heb u <sup class=\"note-marker\" data-note=\"39\">39</sup>uitverkoren, en Ik heb u <sup class=\"note-marker\" data-note=\"40\">40</sup>gesteld, dat u zou <sup class=\"note-marker\" data-note=\"m\">m</sup><sup class=\"note-marker\" data-note=\"41\">41</sup>heengaan en vrucht dragen, en dat uw vrucht blijft; opdat, zo <sup class=\"note-marker\" data-note=\"42\">42</sup>wat u van de Vader begeren zult in Mijn Naam, Hij u dat geeft.</i></span>",
                     "sv1888": "Gij hebt Mij niet uitverkoren, maar Ik heb u uitverkoren, en Ik heb u gesteld, dat gij zoudt heengaan en vrucht dragen, en dat uw vrucht blijve; opdat, zo wat gij van den Vader begeren zult in Mijn Naam, Hij u dat geve.",
                     "notes": [
                         {
@@ -21864,7 +21864,7 @@
                 {
                     "verse": 4,
                     "text": "Maar deze dingen heb Ik tot u gesproken, opdat, wanneer het uur zal gekomen zijn, u deze mag gedenken, dat Ik ze u gezegd heb; maar deze dingen heb Ik u van het begin niet gezegd, omdat Ik bij u was.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>Maar deze dingen heb Ik tot u gesproken, opdat, wanneer het uur zal gekomen zijn, u deze mag gedenken, dat Ik ze u gezegd heb; maar deze dingen heb Ik u van het begin <sup class=\"note-marker\" data-note=\"5\">5</sup>niet gezegd, omdat Ik bij u was.<sup class=\"note-marker\" data-note=\"6\">6</sup></i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>Maar deze dingen heb Ik tot u gesproken, opdat, wanneer het uur zal gekomen zijn, u deze mag gedenken, dat Ik ze u gezegd heb; maar deze dingen heb Ik u van het begin <sup class=\"note-marker\" data-note=\"5\">5</sup>niet gezegd, omdat Ik bij u <sup class=\"note-marker\" data-note=\"6\">6</sup>was.</i></span>",
                     "sv1888": "Maar deze dingen heb Ik tot u gesproken, opdat, wanneer de ure zal gekomen zijn, gij dezelve moogt gedenken, dat Ik ze u gezegd heb; doch deze dingen heb Ik u van het begin niet gezegd, omdat Ik bij ulieden was.",
                     "notes": [
                         {
@@ -22602,7 +22602,7 @@
                 {
                     "verse": 27,
                     "text": "Want de Vader Zelf heeft u lief, omdat u Mij liefgehad hebt, en hebt geloofd, dat Ik van God ben uitgegaan.",
-                    "html": "<span class=\"god-speaks\"><i>Want de Vader Zelf heeft u lief, <sup class=\"note-marker\" data-note=\"53\">53</sup>omdat <sup class=\"note-marker\" data-note=\"54\">54</sup>u Mij liefgehad hebt, <sup class=\"note-marker\" data-note=\"n\">n</sup>en hebt geloofd, dat Ik van God ben uitgegaan.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Want de Vader Zelf heeft u lief, <sup class=\"note-marker\" data-note=\"53\">53</sup>omdat u Mij liefgehad hebt, <sup class=\"note-marker\" data-note=\"n\">n</sup>en hebt geloofd, dat Ik <sup class=\"note-marker\" data-note=\"54\">54</sup>van God ben uitgegaan.</i></span>",
                     "sv1888": "Want de Vader Zelf heeft u lief, dewijl gij Mij liefgehad hebt, en hebt geloofd, dat Ik van God ben uitgegaan.",
                     "notes": [
                         {
@@ -22612,21 +22612,16 @@
                             "sv1888": "53 dewijl gij Mij: Dit moet alzo niet verstaan worden, dat de liefde der apostelen tot Christus ene oorzaak zou zijn, die de liefde des Vaders tot hen zou verdienen, alzo de liefde Gods ene oorzaak is waarom wij God en Christus liefhebben, 1 Joh. 4:19; maar dat deze hunne liefde tot Christus een vrucht en kenteken is van de liefde, die de Vader hun toedraagt. Zie Luk. 7:47. 1 Johannes 4:19: Wij hebben Hem lief, omdat Hij ons eerst liefgehad heeft. Lukas 7:47: Daarom zeg Ik u: Haar zonden zijn haar vergeven, die vele waren; want zij heeft veel liefgehad; maar dien weinig vergeven wordt, die heeft weinig lief."
                         },
                         {
-                            "marker": "54",
-                            "kind": "explanatory",
-                            "text": "Dat wil zeggen: niet alleen geboren van de Vader, maar ook van hem gezonden in de wereld, om het werk van de zaligmaking te volbrengen.",
-                            "sv1888": "54 ben uitgegaan: Dat is, niet alleen geboren van den Vader, maar ook van Hem gezonden in de wereld, om het werk der zaligmaking uit te richten."
-                        },
-                        {
                             "marker": "n",
                             "kind": "crossref",
                             "text": "Joh. 17:8.",
                             "sv1888": "Joh. 17:8. Johannes 17:8: Want de woorden, die Gij Mij gegeven hebt, heb Ik hun gegeven, en zij hebben ze ontvangen, en zij hebben waarlijk bekend, dat Ik van U uitgegaan ben, en hebben geloofd, dat Gij Mij gezonden hebt."
                         },
                         {
-                            "marker": "45[]",
+                            "marker": "54",
                             "kind": "explanatory",
-                            "text": "45[]"
+                            "text": "Dat wil zeggen: niet alleen geboren van de Vader, maar ook van hem gezonden in de wereld, om het werk van de zaligmaking te volbrengen.",
+                            "sv1888": "54 ben uitgegaan: Dat is, niet alleen geboren van den Vader, maar ook van Hem gezonden in de wereld, om het werk der zaligmaking uit te richten."
                         }
                     ],
                     "references": [
@@ -23252,7 +23247,7 @@
                 {
                     "verse": 8,
                     "text": "Want de woorden, die U Mij gegeven hebt, heb Ik hun gegeven, en zij hebben ze ontvangen, en zij hebben werkelijk bekend, dat Ik van U uitgegaan ben, en hebben geloofd, dat U Mij gezonden hebt.",
-                    "html": "<span class=\"god-speaks\"><i>Want <sup class=\"note-marker\" data-note=\"19\">19</sup>de woorden, die U Mij gegeven hebt, heb Ik hun gegeven, en zij hebben <sup class=\"note-marker\" data-note=\"20\">20</sup>ze <sup class=\"note-marker\" data-note=\"g\">g</sup>ontvangen, en zij hebben werkelijk bekend, dat Ik <sup class=\"note-marker\" data-note=\"21\">21</sup>van U uitgegaan ben, en hebben geloofd, dat U Mij <sup class=\"note-marker\" data-note=\"22\">22</sup>gezonden hebt.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Want <sup class=\"note-marker\" data-note=\"19\">19</sup>de woorden, die U Mij gegeven hebt, heb Ik hun gegeven, en zij hebben ze <sup class=\"note-marker\" data-note=\"g\">g</sup><sup class=\"note-marker\" data-note=\"20\">20</sup>ontvangen, en zij hebben werkelijk bekend, dat Ik <sup class=\"note-marker\" data-note=\"21\">21</sup>van U uitgegaan ben, en hebben geloofd, dat U Mij <sup class=\"note-marker\" data-note=\"22\">22</sup>gezonden hebt.</i></span>",
                     "sv1888": "Want de woorden, die Gij Mij gegeven hebt, heb Ik hun gegeven, en zij hebben ze ontvangen, en zij hebben waarlijk bekend, dat Ik van U uitgegaan ben, en hebben geloofd, dat Gij Mij gezonden hebt.",
                     "notes": [
                         {
@@ -23355,7 +23350,7 @@
                 {
                     "verse": 11,
                     "text": "En Ik ben niet meer in de wereld, maar deze zijn in de wereld, en Ik kom tot U, Heilige Vader, bewaar ze in Uw Naam, die U Mij gegeven hebt, opdat zij één zijn, zoals Wij.",
-                    "html": "<span class=\"god-speaks\"><i>En Ik <sup class=\"note-marker\" data-note=\"27\">27</sup>ben niet meer in de wereld, maar deze <sup class=\"note-marker\" data-note=\"28\">28</sup>zijn in de wereld, en Ik kom tot U, Heilige Vader, <sup class=\"note-marker\" data-note=\"29\">29</sup>bewaar <sup class=\"note-marker\" data-note=\"30\">30</sup>ze in Uw Naam, die U Mij gegeven hebt, opdat zij <sup class=\"note-marker\" data-note=\"31\">31</sup>één zijn, zoals Wij.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En Ik <sup class=\"note-marker\" data-note=\"27\">27</sup>ben niet meer in de wereld, maar deze <sup class=\"note-marker\" data-note=\"28\">28</sup>zijn in de wereld, en Ik kom tot U, Heilige Vader, <sup class=\"note-marker\" data-note=\"29\">29</sup>bewaar ze <sup class=\"note-marker\" data-note=\"30\">30</sup>in Uw Naam, die U Mij gegeven hebt, opdat zij <sup class=\"note-marker\" data-note=\"31\">31</sup>één zijn, zoals Wij.</i></span>",
                     "sv1888": "En Ik ben niet meer in de wereld, maar deze zijn in de wereld, en Ik kome tot U, Heilige Vader, bewaar ze in Uw Naam, die Gij Mij gegeven hebt, opdat zij een zijn, gelijk als Wij.",
                     "notes": [
                         {
@@ -23394,7 +23389,7 @@
                 {
                     "verse": 12,
                     "text": "Toen Ik met hen in de wereld was, bewaarde Ik ze in Uw Naam. Die U Mij gegeven hebt, heb Ik bewaard, en niemand uit hen is verloren gegaan, dan de zoon van de verderfenis, opdat de Schrift vervuld wordt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup><span class=\"god-speaks\"><i>Toen Ik met hen in de wereld was, <sup class=\"note-marker\" data-note=\"32\">32</sup>bewaarde Ik ze in Uw Naam. <sup class=\"note-marker\" data-note=\"k\">k</sup>Die U Mij gegeven hebt, heb Ik bewaard, en niemand uit hen is verloren gegaan, <sup class=\"note-marker\" data-note=\"33\">33</sup>dan de zoon van de <sup class=\"note-marker\" data-note=\"34\">34</sup>verderfenis, opdat <sup class=\"note-marker\" data-note=\"l\">l</sup>de Schrift vervuld wordt.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup><span class=\"god-speaks\"><i>Toen Ik met hen in de wereld was, <sup class=\"note-marker\" data-note=\"32\">32</sup>bewaarde Ik ze in Uw Naam. <sup class=\"note-marker\" data-note=\"k\">k</sup>Die U Mij gegeven hebt, heb Ik bewaard, en niemand uit hen is verloren gegaan, <sup class=\"note-marker\" data-note=\"33\">33</sup>dan de zoon van de verderfenis, <sup class=\"note-marker\" data-note=\"34\">34</sup>opdat <sup class=\"note-marker\" data-note=\"l\">l</sup>de Schrift vervuld wordt.</i></span>",
                     "sv1888": "Toen Ik met hen in de wereld was, bewaarde Ik ze in Uw Naam. Die Gij Mij gegeven hebt, heb Ik bewaard, en niemand uit hen is verloren gegaan, dan de zoon der verderfenis, opdat de Schrift vervuld worde.",
                     "notes": [
                         {
@@ -23509,7 +23504,7 @@
                 {
                     "verse": 14,
                     "text": "Ik heb hun Uw woord gegeven; en de wereld heeft ze gehaat, omdat zij van de wereld niet zijn, zoals Ik van de wereld niet ben.",
-                    "html": "<span class=\"god-speaks\"><i>Ik heb hun <sup class=\"note-marker\" data-note=\"38\">38</sup>Uw woord gegeven; <sup class=\"note-marker\" data-note=\"m\">m</sup>en de wereld heeft <sup class=\"note-marker\" data-note=\"39\">39</sup>ze gehaat, omdat zij <sup class=\"note-marker\" data-note=\"40\">40</sup>van de wereld niet zijn, zoals Ik <sup class=\"note-marker\" data-note=\"41\">41</sup>van de wereld niet ben.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Ik heb hun <sup class=\"note-marker\" data-note=\"38\">38</sup>Uw woord gegeven; <sup class=\"note-marker\" data-note=\"m\">m</sup>en de wereld heeft ze <sup class=\"note-marker\" data-note=\"39\">39</sup>gehaat, omdat zij <sup class=\"note-marker\" data-note=\"40\">40</sup>van de wereld niet zijn, zoals Ik <sup class=\"note-marker\" data-note=\"41\">41</sup>van de wereld niet ben.</i></span>",
                     "sv1888": "Ik heb hun Uw woord gegeven; en de wereld heeft ze gehaat, omdat zij van de wereld niet zijn, gelijk als Ik van de wereld niet ben.",
                     "notes": [
                         {
@@ -23633,7 +23628,7 @@
                 {
                     "verse": 18,
                     "text": "Zoals U Mij gezonden hebt in de wereld, zo heb Ik hen ook in de wereld gezonden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup><span class=\"god-speaks\"><i>Zoals U Mij gezonden hebt in de wereld, <sup class=\"note-marker\" data-note=\"48\">48</sup>zo heb Ik hen ook in de wereld gezonden.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup><span class=\"god-speaks\"><i>Zoals U Mij gezonden hebt in de wereld, zo heb Ik hen ook in de wereld <sup class=\"note-marker\" data-note=\"48\">48</sup>gezonden.</i></span>",
                     "sv1888": "Gelijkerwijs Gij Mij gezonden hebt in de wereld, alzo heb Ik hen ook in de wereld gezonden.",
                     "notes": [
                         {
@@ -23732,7 +23727,7 @@
                 {
                     "verse": 21,
                     "text": "Opdat zij allen één zijn, zoals U, Vader, in Mij, en Ik in U, dat ook zij in Ons één zijn; opdat de wereld gelooft, dat U Mij gezonden hebt.",
-                    "html": "<span class=\"god-speaks\"><i>Opdat zij allen <sup class=\"note-marker\" data-note=\"q\">q</sup>één zijn, zoals U, Vader, in Mij, en Ik in U, dat ook zij <sup class=\"note-marker\" data-note=\"53\">53</sup>in Ons één zijn; opdat de wereld gelooft, dat <sup class=\"note-marker\" data-note=\"54\">54</sup>U Mij gezonden hebt.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Opdat zij allen <sup class=\"note-marker\" data-note=\"q\">q</sup>één zijn, zoals U, Vader, in Mij, en Ik in U, dat ook zij <sup class=\"note-marker\" data-note=\"53\">53</sup>in Ons één zijn; opdat <sup class=\"note-marker\" data-note=\"54\">54</sup>de wereld gelooft, dat U Mij gezonden hebt.</i></span>",
                     "sv1888": "Opdat zij allen een zijn, gelijkerwijs Gij, Vader, in Mij, en Ik in U, dat ook zij in Ons een zijn; opdat de wereld gelove, dat Gij Mij gezonden hebt.",
                     "notes": [
                         {
@@ -23951,7 +23946,7 @@
                 {
                     "verse": 26,
                     "text": "En Ik heb hun Uw Naam bekend gemaakt, en zal Hem bekend maken; opdat de liefde, waarmee U Mij liefgehad hebt, in hen is, en Ik in hen.",
-                    "html": "<span class=\"god-speaks\"><i>En Ik heb hun Uw Naam bekend gemaakt, en zal <sup class=\"note-marker\" data-note=\"67\">67</sup>Hem bekend maken; opdat de liefde, waarmee U Mij liefgehad hebt, <sup class=\"note-marker\" data-note=\"68\">68</sup>in hen is, en <sup class=\"note-marker\" data-note=\"69\">69</sup>Ik in hen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En Ik heb hun Uw Naam bekend gemaakt, en zal Hem <sup class=\"note-marker\" data-note=\"67\">67</sup>bekend maken; opdat de liefde, waarmee U Mij liefgehad hebt, <sup class=\"note-marker\" data-note=\"68\">68</sup>in hen is, en <sup class=\"note-marker\" data-note=\"69\">69</sup>Ik in hen.</i></span>",
                     "sv1888": "En Ik heb hun Uw Naam bekend gemaakt, en zal Hem bekend maken; opdat de liefde, waarmede Gij Mij liefgehad hebt, in hen zij, en Ik in hen.",
                     "notes": [
                         {
@@ -24068,8 +24063,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Judas dan nam de bende soldaten en enige dienaren van de overpriesters en Farizeeën, en kwam daar met lantaarnen, en fakkelen, en wapenen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Judas dan nam <sup class=\"note-marker\" data-note=\"4\">4</sup>de bende soldaten en enige <sup class=\"note-marker\" data-note=\"5\">5</sup>dienaren van de overpriesters en Farizeeën, en kwam daar met lantaarnen, en <sup class=\"note-marker\" data-note=\"6\">6</sup>fakkelen, en wapenen.",
+                    "text": "Judas dan nam de legerafdeling soldaten en enige dienaren van de overpriesters en Farizeeën, en kwam daar met lantaarnen, en fakkelen, en wapens.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Judas dan nam <sup class=\"note-marker\" data-note=\"4\">4</sup>de legerafdeling soldaten en enige dienaren <sup class=\"note-marker\" data-note=\"5\">5</sup>van de overpriesters en Farizeeën, en kwam daar met lantaarnen, en <sup class=\"note-marker\" data-note=\"6\">6</sup>fakkelen, en wapens.",
                     "sv1888": "Judas dan, genomen hebbende de bende krijgsknechten en enige dienaars van de overpriesters en Farizeën, kwam aldaar met lantaarnen, en fakkelen, en wapenen.",
                     "notes": [
                         {
@@ -24177,7 +24172,7 @@
                 {
                     "verse": 8,
                     "text": "Jezus antwoordde: Ik heb u gezegd, dat Ik het ben. Als u dan Mij zoekt, zo laat deze heengaan.",
-                    "html": "Jezus antwoordde: <span class=\"god-speaks\"><i>Ik heb u gezegd, dat Ik het ben. Als u dan Mij zoekt, zo <sup class=\"note-marker\" data-note=\"10\">10</sup>laat <sup class=\"note-marker\" data-note=\"11\">11</sup>deze heengaan.</i></span>",
+                    "html": "Jezus antwoordde: <span class=\"god-speaks\"><i>Ik heb u gezegd, dat Ik het ben. Als u dan Mij zoekt, zo laat <sup class=\"note-marker\" data-note=\"10\">10</sup>deze <sup class=\"note-marker\" data-note=\"11\">11</sup>heengaan.</i></span>",
                     "sv1888": "Jezus antwoordde: Ik heb u gezegd, dat Ik het ben. Indien gij dan Mij zoekt, zo laat dezen heengaan.",
                     "notes": [
                         {
@@ -24246,8 +24241,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Simon Petrus dan, die een zwaard had, trok het uit, en sloeg de dienaar van de hogepriester, en hieuw zijn rechteroor af. En de naam van de dienaar was Malchus.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Simon Petrus dan, <sup class=\"note-marker\" data-note=\"14\">14</sup>die een zwaard had, trok het uit, en sloeg de dienaar van de hogepriester, en hieuw zijn rechteroor <sup class=\"note-marker\" data-note=\"15\">15</sup>af. En de naam van de dienaar was Malchus.",
+                    "text": "Simon Petrus dan, die een zwaard had, trok het uit, en sloeg de dienaar van de hogepriester, en hakte zijn rechteroor af. En de naam van de dienaar was Malchus.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Simon Petrus dan, <sup class=\"note-marker\" data-note=\"14\">14</sup>die een zwaard had, trok het uit, en sloeg de dienaar van de hogepriester, en hakte zijn rechteroor <sup class=\"note-marker\" data-note=\"15\">15</sup>af. En de naam van de dienaar was Malchus.",
                     "sv1888": "Simon Petrus dan, hebbende een zwaard, trok hetzelve uit, en sloeg des hogepriesters dienstknecht, en hieuw zijn rechteroor af. En de naam van den dienstknecht was Malchus.",
                     "notes": [
                         {
@@ -24337,8 +24332,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "De bende dan, en de overste over duizend, en de dienaren van de Joden namen Jezus gezamenlijk, en bonden Hem;",
-                    "html": "De bende dan, en de overste over duizend, en de dienaren <sup class=\"note-marker\" data-note=\"18\">18</sup>van de Joden namen Jezus gezamenlijk, en bonden Hem;",
+                    "text": "De legerafdeling dan, en de overste over duizend, en de dienaren van de Joden namen Jezus gezamenlijk, en bonden Hem;",
+                    "html": "De legerafdeling dan, en de overste over duizend, en de dienaren <sup class=\"note-marker\" data-note=\"18\">18</sup>van de Joden namen Jezus gezamenlijk, en bonden Hem;",
                     "sv1888": "De bende dan, en de overste over duizend, en de dienaars der Joden namen Jezus gezamenlijk, en bonden Hem;",
                     "notes": [
                         {
@@ -24635,8 +24630,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "En toen Hij dit zei, gaf één van de dienaren, die daarbij stond, Jezus een kinnebakslag, en zei: Antwoordt U zo de hogepriester?",
-                    "html": "En toen Hij dit zei, gaf één van de dienaren, die daarbij stond, <sup class=\"note-marker\" data-note=\"m\">m</sup>Jezus <sup class=\"note-marker\" data-note=\"32\">32</sup>een kinnebakslag, en zei: <span class=\"direct-speech\"><i>Antwoordt U zo de hogepriester?</i></span>",
+                    "text": "En toen Hij dit zei, gaf één van de dienaren, die daarbij stond, Jezus een slag in het gezicht, en zei: Antwoordt U zo de hogepriester?",
+                    "html": "En toen Hij dit zei, gaf één van de dienaren, die daarbij stond, <sup class=\"note-marker\" data-note=\"m\">m</sup>Jezus <sup class=\"note-marker\" data-note=\"32\">32</sup>een slag in het gezicht, en zei: <span class=\"direct-speech\"><i>Antwoordt U zo de hogepriester?</i></span>",
                     "sv1888": "En als Hij dit zeide, gaf een van de dienaren, die daarbij stond, Jezus een kinnebakslag, zeggende: Antwoordt Gij alzo den hogepriester?",
                     "notes": [
                         {
@@ -24942,7 +24937,7 @@
                 {
                     "verse": 32,
                     "text": "Opdat het woord van Jezus vervuld werd, dat Hij gezegd had, om te betekenen, wat voor dood Hij sterven zou.",
-                    "html": "<sup class=\"note-marker\" data-note=\"s\">s</sup>Opdat het woord van Jezus vervuld werd, dat Hij gezegd had, <sup class=\"note-marker\" data-note=\"44\">44</sup>om te betekenen, wat voor dood Hij sterven zou.",
+                    "html": "<sup class=\"note-marker\" data-note=\"s\">s</sup>Opdat het woord van Jezus vervuld werd, dat Hij <sup class=\"note-marker\" data-note=\"44\">44</sup>gezegd had, om te betekenen, wat voor dood Hij sterven zou.",
                     "sv1888": "Opdat het woord van Jezus vervuld wierd, dat Hij gezegd had, betekenende, hoedanigen dood Hij sterven zoude.",
                     "notes": [
                         {
@@ -25353,8 +25348,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "En zeiden: Wees gegroet, U Koning van de Joden! En zij gaven Hem kinnebakslagen.",
-                    "html": "En zeiden: <span class=\"direct-speech\"><i>Wees gegroet, U Koning van de Joden!</i></span> En zij gaven Hem <sup class=\"note-marker\" data-note=\"4\">4</sup>kinnebakslagen.",
+                    "text": "En zeiden: Wees gegroet, U Koning van de Joden! En zij gaven Hem slagen in het gezicht.",
+                    "html": "En zeiden: <span class=\"direct-speech\"><i>Wees gegroet, U Koning van de Joden!</i></span> En zij gaven Hem <sup class=\"note-marker\" data-note=\"4\">4</sup>slagen in het gezicht.",
                     "sv1888": "En zeiden: Wees gegroet, Gij Koning der Joden! En zij gaven Hem kinnebakslagen.",
                     "notes": [
                         {
@@ -25557,7 +25552,7 @@
                 {
                     "verse": 12,
                     "text": "Van toen af zocht Pilatus Hem los te laten; maar de Joden riepen, en zeiden: Als u Deze loslaat, zo bent u niet de vriend van de keizer; ieder, die zichzelf koning maakt, weerspreekt de keizer.",
-                    "html": "Van toen af <sup class=\"note-marker\" data-note=\"19\">19</sup>zocht Pilatus Hem los te laten; maar de Joden riepen, en zeiden: <span class=\"direct-speech\"><i>Als u Deze loslaat, <sup class=\"note-marker\" data-note=\"20\">20</sup>zo bent u niet de vriend van de keizer; ieder, die zichzelf koning maakt, <sup class=\"note-marker\" data-note=\"21\">21</sup>weerspreekt de keizer.</i></span>",
+                    "html": "Van toen af <sup class=\"note-marker\" data-note=\"19\">19</sup>zocht Pilatus Hem los te laten; maar de Joden riepen, en zeiden: <span class=\"direct-speech\"><i>Als u Deze loslaat, zo <sup class=\"note-marker\" data-note=\"20\">20</sup>bent u niet de vriend van de keizer; ieder, die zichzelf koning maakt, <sup class=\"note-marker\" data-note=\"21\">21</sup>weerspreekt de keizer.</i></span>",
                     "sv1888": "Van toen af zocht Pilatus Hem los te laten; maar de Joden riepen, zeggende: Indien gij Dezen loslaat, zo zijt gij des keizers vriend niet; een iegelijk, die zichzelven koning maakt, wederspreekt den keizer.",
                     "notes": [
                         {
@@ -25598,7 +25593,7 @@
                 {
                     "verse": 13,
                     "text": "Toen Pilatus dan dit woord hoorde, bracht hij Jezus uit, en zat neer op de rechterstoel, in de plaats, genoemd Lithostrotos, en in het Hebreeuws Gabbatha.",
-                    "html": "Toen Pilatus dan dit woord hoorde, bracht hij Jezus <sup class=\"note-marker\" data-note=\"22\">22</sup>uit, en zat neer op de rechterstoel, in de plaats, genoemd <sup class=\"note-marker\" data-note=\"23\">23</sup>Lithostrotos, en in <sup class=\"note-marker\" data-note=\"24\">24</sup>het <sup class=\"note-marker\" data-note=\"25\">25</sup>Hebreeuws Gabbatha.",
+                    "html": "Toen Pilatus dan dit woord hoorde, bracht hij Jezus <sup class=\"note-marker\" data-note=\"22\">22</sup>uit, en zat neer op de rechterstoel, in de plaats, genoemd <sup class=\"note-marker\" data-note=\"23\">23</sup>Lithostrotos, en in <sup class=\"note-marker\" data-note=\"24\">24</sup>het Hebreeuws <sup class=\"note-marker\" data-note=\"25\">25</sup>Gabbatha.",
                     "sv1888": "Als Pilatus dan dit woord hoorde, bracht hij Jezus uit, en zat neder op den rechterstoel, in de plaats, genaamd Lithostrotos, en in het Hebreeuws Gabbatha.",
                     "notes": [
                         {
@@ -25725,7 +25720,7 @@
                 {
                     "verse": 17,
                     "text": "En Hij droeg Zijn kruis, en ging uit naar de plaats, genoemd Hoofdschedelplaats, die in het Hebreeuws genoemd wordt Golgotha;",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>En Hij droeg <sup class=\"note-marker\" data-note=\"29\">29</sup>Zijn kruis, en ging <sup class=\"note-marker\" data-note=\"30\">30</sup>uit naar de plaats, genoemd Hoofdschedelplaats, die <sup class=\"note-marker\" data-note=\"31\">31</sup>in het Hebreeuws genoemd wordt Golgotha;",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>En Hij droeg <sup class=\"note-marker\" data-note=\"29\">29</sup>Zijn kruis, en ging <sup class=\"note-marker\" data-note=\"30\">30</sup>uit naar de plaats, genoemd Hoofdschedelplaats, die in het <sup class=\"note-marker\" data-note=\"31\">31</sup>Hebreeuws genoemd wordt Golgotha;",
                     "sv1888": "En Hij, dragende Zijn kruis, ging uit naar de plaats, genaamd Hoofdschedelplaats, welke in het Hebreeuws genaamd wordt Golgotha;",
                     "notes": [
                         {
@@ -25864,7 +25859,7 @@
                 {
                     "verse": 20,
                     "text": "Dit opschrift dan lazen velen van de Joden; want de plaats, waar Jezus gekruisigd werd, was nabij de stad; en het was geschreven in het Hebreeuws, in het Grieks, en in het Latijn.",
-                    "html": "Dit opschrift dan lazen velen van de Joden; want de plaats, waar Jezus gekruisigd werd, was nabij de stad; en het was geschreven in het Hebreeuws, in het Grieks, <sup class=\"note-marker\" data-note=\"36\">36</sup>en in het Latijn.",
+                    "html": "Dit opschrift dan lazen velen van de Joden; want de plaats, waar Jezus gekruisigd werd, was nabij de stad; en het was geschreven in het Hebreeuws, in het Grieks, en <sup class=\"note-marker\" data-note=\"36\">36</sup>in het Latijn.",
                     "sv1888": "Dit opschrift dan lazen velen van de Joden; want de plaats, waar Jezus gekruist werd, was nabij de stad; en het was geschreven in het Hebreeuws, in het Grieks, en in het Latijn.",
                     "notes": [
                         {
@@ -25887,7 +25882,7 @@
                 {
                     "verse": 22,
                     "text": "Pilatus antwoordde: Wat ik geschreven heb, dat heb ik geschreven.",
-                    "html": "Pilatus antwoordde: <span class=\"direct-speech\"><i>Wat ik geschreven heb, dat heb ik geschreven.<sup class=\"note-marker\" data-note=\"37\">37</sup></i></span>",
+                    "html": "Pilatus antwoordde: <span class=\"direct-speech\"><i>Wat ik geschreven heb, <sup class=\"note-marker\" data-note=\"37\">37</sup>dat heb ik geschreven.</i></span>",
                     "sv1888": "Pilatus antwoordde: Wat ik geschreven heb, dat heb ik geschreven.",
                     "notes": [
                         {
@@ -25980,7 +25975,7 @@
                 {
                     "verse": 25,
                     "text": "En bij het kruis van Jezus stonden Zijn moeder en de zus van Zijn moeder, Maria, de vrouw van Klopas, en Maria Magdalena.",
-                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup>En bij het kruis van Jezus stonden Zijn moeder en de zus van Zijn moeder, Maria, <sup class=\"note-marker\" data-note=\"41\">41</sup>de <sup class=\"note-marker\" data-note=\"42\">42</sup>vrouw van Klopas, en Maria Magdalena.",
+                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup>En bij het kruis van Jezus stonden Zijn moeder en de zus van Zijn moeder, <sup class=\"note-marker\" data-note=\"41\">41</sup>Maria, de <sup class=\"note-marker\" data-note=\"42\">42</sup>vrouw van Klopas, en Maria Magdalena.",
                     "sv1888": "En bij het kruis van Jezus stonden Zijn moeder en Zijner moeders zuster, Maria, de vrouw van Klopas, en Maria Magdalena.",
                     "notes": [
                         {
@@ -26170,7 +26165,7 @@
                 {
                     "verse": 31,
                     "text": "De Joden dan, opdat de lichamen niet aan het kruis zouden blijven op de sabbat, omdat het de voorbereiding was (want die dag van de sabbat was groot), baden Pilatus, dat hun benen zouden gebroken, en zij weggenomen worden.",
-                    "html": "De Joden dan, opdat de lichamen niet aan het kruis zouden blijven op de sabbat, omdat het de voorbereiding was (want <sup class=\"note-marker\" data-note=\"52\">52</sup>die dag van de sabbat was groot), baden Pilatus, dat <sup class=\"note-marker\" data-note=\"53\">53</sup>hun benen zouden gebroken, en zij <sup class=\"note-marker\" data-note=\"54\">54</sup>weggenomen worden.",
+                    "html": "De Joden dan, opdat de lichamen niet aan het kruis zouden blijven op de sabbat, omdat het de voorbereiding was <sup class=\"note-marker\" data-note=\"52\">52</sup>(want die dag van de sabbat was groot), baden Pilatus, dat <sup class=\"note-marker\" data-note=\"53\">53</sup>hun benen zouden gebroken, en zij <sup class=\"note-marker\" data-note=\"54\">54</sup>weggenomen worden.",
                     "sv1888": "De Joden dan, opdat de lichamen niet aan het kruis zouden blijven op den sabbat, dewijl het de voorbereiding was (want die dag des sabbats was groot), baden Pilatus, dat hun benen zouden gebroken, en zij weggenomen worden.",
                     "notes": [
                         {
@@ -26213,7 +26208,7 @@
                 {
                     "verse": 34,
                     "text": "Maar één van de soldaten doorstak Zijn zijde met een speer, en meteen kwam er bloed en water uit.",
-                    "html": "Maar één van de <sup class=\"note-marker\" data-note=\"55\">55</sup>soldaten doorstak Zijn zijde met een speer, en meteen <sup class=\"note-marker\" data-note=\"p\">p</sup>kwam er bloed en <sup class=\"note-marker\" data-note=\"56\">56</sup>water uit.",
+                    "html": "Maar één van de soldaten <sup class=\"note-marker\" data-note=\"55\">55</sup>doorstak Zijn zijde met een speer, en meteen <sup class=\"note-marker\" data-note=\"p\">p</sup>kwam er bloed en <sup class=\"note-marker\" data-note=\"56\">56</sup>water uit.",
                     "sv1888": "Maar een der krijgsknechten doorstak Zijn zijde met een speer, en terstond kwam er bloed en water uit.",
                     "notes": [
                         {
@@ -26248,7 +26243,7 @@
                 {
                     "verse": 35,
                     "text": "En die het gezien heeft, die heeft het getuigd, en zijn getuigenis is waarachtig; en hij weet, dat hij zegt, wat waar is, opdat ook u geloven mag.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"57\">57</sup>die het gezien heeft, die heeft het <sup class=\"note-marker\" data-note=\"58\">58</sup>getuigd, en zijn getuigenis is waarachtig; en hij weet, dat hij <sup class=\"note-marker\" data-note=\"59\">59</sup>zegt, wat waar is, opdat ook u <sup class=\"note-marker\" data-note=\"60\">60</sup>geloven mag.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"57\">57</sup>die het gezien heeft, die heeft het <sup class=\"note-marker\" data-note=\"58\">58</sup>getuigd, en zijn getuigenis is waarachtig; en hij weet, dat hij zegt, <sup class=\"note-marker\" data-note=\"59\">59</sup>wat waar is, opdat ook u <sup class=\"note-marker\" data-note=\"60\">60</sup>geloven mag.",
                     "sv1888": "En die het gezien heeft, die heeft het getuigd, en zijn getuigenis is waarachtig; en hij weet, dat hij zegt, hetgeen waar is, opdat ook gij geloven moogt.",
                     "notes": [
                         {
@@ -26534,7 +26529,7 @@
                 {
                     "verse": 1,
                     "text": "En op de eerste dag van de week ging Maria Magdalena vroeg, terwijl het nog donker was, naar het graf; en zag de steen van het graf weggenomen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>En <sup class=\"note-marker\" data-note=\"1\">1</sup>op de eerste dag van de week <sup class=\"note-marker\" data-note=\"2\">2</sup>ging Maria Magdalena <sup class=\"note-marker\" data-note=\"3\">3</sup>vroeg, terwijl het nog donker was, naar het graf; en zag <sup class=\"note-marker\" data-note=\"4\">4</sup>de steen van het graf weggenomen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>En <sup class=\"note-marker\" data-note=\"1\">1</sup>op de eerste dag van de week ging <sup class=\"note-marker\" data-note=\"2\">2</sup>Maria Magdalena <sup class=\"note-marker\" data-note=\"3\">3</sup>vroeg, terwijl het nog donker was, naar het graf; en zag <sup class=\"note-marker\" data-note=\"4\">4</sup>de steen van het graf weggenomen.",
                     "sv1888": "En op den eersten dag der week ging Maria Magdalena vroeg, als het nog duister was, naar het graf; en zag den steen van het graf weggenomen.",
                     "notes": [
                         {
@@ -26594,8 +26589,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zij liep dan, en kwam tot Simon Petrus en tot de andere discipel, die Jezus liefhad, en zei tot hen: Zij hebben de Heere weggenomen uit het graf, en wij weten niet, waar zij Hem gelegd hebben.",
-                    "html": "Zij liep dan, en kwam tot Simon Petrus en tot de andere discipel, die Jezus liefhad, en zei tot hen: <span class=\"direct-speech\"><i>Zij hebben de Heere <sup class=\"note-marker\" data-note=\"5\">5</sup>weggenomen uit het graf, en <sup class=\"note-marker\" data-note=\"6\">6</sup>wij weten niet, waar zij Hem gelegd hebben.</i></span>",
+                    "text": "Zij liep dan, en kwam tot Simon Petrus en tot de andere discipel, die door Jezus werd liefgehad, en zei tot hen: Zij hebben de Heere weggenomen uit het graf, en wij weten niet, waar zij Hem gelegd hebben.",
+                    "html": "Zij liep dan, en kwam tot Simon Petrus en tot de andere discipel, die door Jezus werd liefgehad, en zei tot hen: <span class=\"direct-speech\"><i>Zij hebben de Heere <sup class=\"note-marker\" data-note=\"5\">5</sup>weggenomen uit het graf, en <sup class=\"note-marker\" data-note=\"6\">6</sup>wij weten niet, waar zij Hem gelegd hebben.</i></span>",
                     "sv1888": "Zij liep dan, en kwam tot Simon Petrus en tot den anderen discipel, welken Jezus liefhad, en zeide tot hen: Zij hebben den Heere weggenomen uit het graf, en wij weten niet, waar zij Hem gelegd hebben.",
                     "notes": [
                         {
@@ -26970,7 +26965,7 @@
                 {
                     "verse": 16,
                     "text": "Jezus zei tot haar: Maria! Zij keerde zich om, en zei tot Hem: Rabbouni, dat is gezegd, Meester.",
-                    "html": "Jezus zei tot haar: <span class=\"god-speaks\"><i>Maria!</i></span> Zij keerde zich <sup class=\"note-marker\" data-note=\"21\">21</sup>om, en zei tot Hem: <sup class=\"note-marker\" data-note=\"22\">22</sup><span class=\"direct-speech\"><i>Rabbouni, dat is gezegd, Meester.</i></span>",
+                    "html": "Jezus zei tot haar: <span class=\"god-speaks\"><i>Maria!</i></span> Zij <sup class=\"note-marker\" data-note=\"21\">21</sup>keerde zich om, en zei tot Hem: <sup class=\"note-marker\" data-note=\"22\">22</sup><span class=\"direct-speech\"><i>Rabbouni, dat is gezegd, Meester.</i></span>",
                     "sv1888": "Jezus zeide tot haar: Maria! Zij, zich omkerende, zeide tot Hem: Rabbouni, hetwelk is gezegd, Meester.",
                     "notes": [
                         {
@@ -26991,7 +26986,7 @@
                 {
                     "verse": 17,
                     "text": "Jezus zei tot haar: Raak Mij niet aan, want Ik ben nog niet opgevaren tot Mijn Vader; maar ga heen tot Mijn broeders, en zeg hun: Ik vaar op tot Mijn Vader en uw Vader, en tot Mijn God en uw God.",
-                    "html": "Jezus zei tot haar: <sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"god-speaks\"><i>Raak Mij niet aan, <sup class=\"note-marker\" data-note=\"24\">24</sup>want Ik ben nog niet opgevaren tot Mijn Vader; maar ga heen <sup class=\"note-marker\" data-note=\"i\">i</sup>tot Mijn <sup class=\"note-marker\" data-note=\"25\">25</sup>broeders, en zeg hun: <sup class=\"note-marker\" data-note=\"26\">26</sup><sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"direct-speech\"><i>Ik vaar op tot <sup class=\"note-marker\" data-note=\"27\">27</sup>Mijn Vader en <sup class=\"note-marker\" data-note=\"28\">28</sup>uw Vader, en <sup class=\"note-marker\" data-note=\"29\">29</sup>tot Mijn God en <sup class=\"note-marker\" data-note=\"30\">30</sup>uw God.</i></span></i></span>",
+                    "html": "Jezus zei tot haar: <sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"god-speaks\"><i>Raak Mij niet aan, <sup class=\"note-marker\" data-note=\"24\">24</sup>want Ik ben nog niet opgevaren tot Mijn Vader; maar ga heen <sup class=\"note-marker\" data-note=\"i\">i</sup>tot Mijn <sup class=\"note-marker\" data-note=\"25\">25</sup>broeders, en zeg hun: <sup class=\"note-marker\" data-note=\"26\">26</sup><sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"direct-speech\"><i>Ik vaar op tot <sup class=\"note-marker\" data-note=\"27\">27</sup>Mijn Vader en <sup class=\"note-marker\" data-note=\"28\">28</sup>uw Vader, en tot <sup class=\"note-marker\" data-note=\"29\">29</sup>Mijn God en <sup class=\"note-marker\" data-note=\"30\">30</sup>uw God.</i></span></i></span>",
                     "sv1888": "Jezus zeide tot haar: Raak Mij niet aan, want Ik ben nog niet opgevaren tot Mijn Vader; maar ga heen tot Mijn broeders, en zeg hun: Ik vare op tot Mijn Vader en uw Vader, en tot Mijn God en uw God.",
                     "notes": [
                         {
@@ -27294,7 +27289,7 @@
                 {
                     "verse": 23,
                     "text": "Zo u iemands zonden vergeeft, die worden zij vergeven; zo u iemands zonden houdt, die zijn zij gehouden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup><span class=\"god-speaks\"><i>Zo u iemands zonden <sup class=\"note-marker\" data-note=\"39\">39</sup>vergeeft, die worden <sup class=\"note-marker\" data-note=\"40\">40</sup>zij vergeven; zo u iemands zonden houdt, die zijn zij gehouden.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup><span class=\"god-speaks\"><i>Zo u iemands zonden <sup class=\"note-marker\" data-note=\"39\">39</sup>vergeeft, die worden zij <sup class=\"note-marker\" data-note=\"40\">40</sup>vergeven; zo u iemands zonden houdt, die zijn zij gehouden.</i></span>",
                     "sv1888": "Zo gij iemands zonden vergeeft, dien worden zij vergeven; zo gij iemands zonden houdt, dien zijn zij gehouden.",
                     "notes": [
                         {
@@ -27351,7 +27346,7 @@
                 {
                     "verse": 25,
                     "text": "De andere discipelen dan zeiden tot hem: Wij hebben de Heere gezien. Maar hij zei tot hen: Als ik in Zijn handen niet zie het teken van de nagelen, en mijn vinger steek in het teken van de nagelen, en steek mijn hand in Zijn zijde, ik zal in geen geval geloven.",
-                    "html": "De andere discipelen dan zeiden tot hem: <span class=\"direct-speech\"><i>Wij hebben de Heere gezien.</i></span> Maar hij zei tot hen: <span class=\"direct-speech\"><i>Als ik <sup class=\"note-marker\" data-note=\"42\">42</sup>in Zijn handen niet zie <sup class=\"note-marker\" data-note=\"43\">43</sup>het teken van de nagelen, en mijn vinger steek in het teken van de nagelen, en steek mijn hand in Zijn zijde, ik zal <sup class=\"note-marker\" data-note=\"44\">44</sup>in geen geval geloven.</i></span>",
+                    "html": "De andere discipelen dan zeiden tot hem: <span class=\"direct-speech\"><i>Wij hebben de Heere gezien.</i></span> Maar hij zei tot hen: <span class=\"direct-speech\"><i>Als ik <sup class=\"note-marker\" data-note=\"42\">42</sup>in Zijn handen niet zie <sup class=\"note-marker\" data-note=\"43\">43</sup>het teken van de nagelen, en mijn vinger steek in het teken van de nagelen, en steek mijn hand in Zijn zijde, ik zal in geen geval <sup class=\"note-marker\" data-note=\"44\">44</sup>geloven.</i></span>",
                     "sv1888": "De andere discipelen dan zeiden tot hem: Wij hebben den Heere gezien. Doch hij zeide tot hen: Indien ik in Zijn handen niet zie het teken der nagelen, en mijn vinger steke in het teken der nagelen, en steke mijn hand in Zijn zijde, ik zal geenszins geloven.",
                     "notes": [
                         {
@@ -27639,7 +27634,7 @@
                 {
                     "verse": 4,
                     "text": "En toen het nu morgenstond geworden was, stond Jezus op de oever; maar de discipelen wisten niet, dat het Jezus was.",
-                    "html": "En toen het nu morgenstond geworden was, stond Jezus op de oever; maar de discipelen wisten <sup class=\"note-marker\" data-note=\"7\">7</sup>niet, dat het Jezus was.",
+                    "html": "En toen het nu morgenstond geworden was, stond Jezus op de oever; maar de discipelen <sup class=\"note-marker\" data-note=\"7\">7</sup>wisten niet, dat het Jezus was.",
                     "sv1888": "En als het nu morgenstond geworden was, stond Jezus op den oever; doch de discipelen wisten niet, dat het Jezus was.",
                     "notes": [
                         {
@@ -27711,8 +27706,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "De discipel dan, die Jezus liefhad, zei tot Petrus: Het is de Heere! Toen Simon Petrus dan hoorde, dat het de Heere was, omgordde hij het opperkleed (want hij was naakt), en wierp zichzelf in de zee.",
-                    "html": "De discipel dan, <sup class=\"note-marker\" data-note=\"d\">d</sup>die <sup class=\"note-marker\" data-note=\"10\">10</sup>Jezus liefhad, zei tot Petrus: <span class=\"direct-speech\"><i>Het is de Heere!</i></span> Toen Simon Petrus dan hoorde, dat het de Heere was, omgordde <sup class=\"note-marker\" data-note=\"11\">11</sup>hij het opperkleed (want hij was <sup class=\"note-marker\" data-note=\"12\">12</sup>naakt), en wierp zichzelf in de zee.",
+                    "text": "De discipel dan, die door Jezus werd liefgehad, zei tot Petrus: Het is de Heere! Toen Simon Petrus dan hoorde, dat het de Heere was, omgordde hij het opperkleed (want hij was naakt), en wierp zichzelf in de zee.",
+                    "html": "De discipel dan, <sup class=\"note-marker\" data-note=\"d\">d</sup>die <sup class=\"note-marker\" data-note=\"10\">10</sup>door Jezus werd liefgehad, zei tot Petrus: <span class=\"direct-speech\"><i>Het is de Heere!</i></span> Toen Simon Petrus dan hoorde, dat het de Heere was, omgordde hij <sup class=\"note-marker\" data-note=\"11\">11</sup>het opperkleed (want hij was <sup class=\"note-marker\" data-note=\"12\">12</sup>naakt), en wierp zichzelf in de zee.",
                     "sv1888": "De discipel dan, welken Jezus liefhad, zeide tot Petrus: Het is de Heere! Simon Petrus dan, horende, dat het de Heere was, omgordde het opperkleed (want hij was naakt), en wierp zichzelven in de zee.",
                     "notes": [
                         {
@@ -27760,11 +27755,11 @@
                 {
                     "verse": 8,
                     "text": "En de andere discipelen kwamen met het scheepje (want zij waren niet ver van het land, maar ongeveer tweehonderd ellen), en sleepten het net met de vissen.",
-                    "html": "En de andere discipelen kwamen met het scheepje (want zij waren niet ver van het land, maar ongeveer tweehonderd ellen), <sup class=\"note-marker\" data-note=\"14\">14</sup>en sleepten het net met de vissen.",
+                    "html": "En de andere discipelen kwamen met het scheepje (want zij waren niet ver van het land, maar ongeveer tweehonderd <sup class=\"note-marker\" data-note=\"13\">13</sup>ellen), <sup class=\"note-marker\" data-note=\"14\">14</sup>en sleepten het net met de vissen.",
                     "sv1888": "En de andere discipelen kwamen met het scheepje (want zij waren niet verre van het land, maar omtrent tweehonderd ellen), slepende het net met de vissen.",
                     "notes": [
                         {
-                            "marker": "33[13]",
+                            "marker": "13",
                             "kind": "explanatory",
                             "text": "Gr. cubiten, dat is, ongeveer zestig schreden, elke schrede van vijf voeten. Zie Matt. 6:27."
                         },
@@ -27871,7 +27866,7 @@
                 {
                     "verse": 15,
                     "text": "Toen zij dan het middagmaal gehouden hadden, zei Jezus tot Simon Petrus: Simon, zoon van Jonas, hebt u Mij liever dan deze? Hij zei tot Hem: Ja, Heere! U weet, dat ik U liefheb. Hij zei tot hem: Weid Mijn lammeren.",
-                    "html": "Toen zij dan het middagmaal gehouden hadden, zei Jezus tot Simon Petrus: <span class=\"god-speaks\"><i>Simon, <sup class=\"note-marker\" data-note=\"19\">19</sup>zoon van <sup class=\"note-marker\" data-note=\"20\">20</sup>Jonas, hebt u Mij liever <sup class=\"note-marker\" data-note=\"21\">21</sup>dan deze? <sup class=\"note-marker\" data-note=\"22\">22</sup></i></span>Hij zei tot Hem: <span class=\"direct-speech\"><i>Ja, Heere! U weet, dat ik U liefheb. <sup class=\"note-marker\" data-note=\"23\">23</sup></i></span>Hij zei tot hem: <span class=\"god-speaks\"><i>Weid Mijn lammeren.</i></span>",
+                    "html": "Toen zij dan het middagmaal gehouden hadden, zei Jezus tot Simon Petrus: <span class=\"god-speaks\"><i>Simon, <sup class=\"note-marker\" data-note=\"19\">19</sup>zoon van Jonas, <sup class=\"note-marker\" data-note=\"20\">20</sup>hebt u Mij liever <sup class=\"note-marker\" data-note=\"21\">21</sup>dan deze? </i></span>Hij zei tot Hem: <span class=\"direct-speech\"><i>Ja, Heere! <sup class=\"note-marker\" data-note=\"22\">22</sup>U weet, dat ik U liefheb. </i></span>Hij zei tot hem: <span class=\"god-speaks\"><i>Weid Mijn <sup class=\"note-marker\" data-note=\"23\">23</sup>lammeren.</i></span>",
                     "sv1888": "Toen zij dan het middagmaal gehouden hadden, zeide Jezus tot Simon Petrus: Simon, zoon van Jonas, hebt gij Mij liever dan dezen? Hij zeide tot Hem: Ja, Heere! Gij weet, dat ik U liefheb. Hij zeide tot hem: Weid Mijn lammeren.",
                     "notes": [
                         {
@@ -28054,8 +28049,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "En Petrus keerde zich om, en zag de discipel volgen, die Jezus liefhad, die ook in het avondmaal op Zijn borst gevallen was, en gezegd had: Heere! wie is het, die U verraden zal?",
-                    "html": "En Petrus keerde zich om, en zag <sup class=\"note-marker\" data-note=\"i\">i</sup>de discipel volgen, <sup class=\"note-marker\" data-note=\"33\">33</sup>die Jezus liefhad, die ook in het avondmaal op Zijn borst gevallen was, en gezegd had: Heere! wie is het, die U <sup class=\"note-marker\" data-note=\"34\">34</sup>verraden zal?",
+                    "text": "En Petrus keerde zich om, en zag de discipel volgen, die door Jezus werd liefgehad, die ook in het avondmaal op Zijn borst gevallen was, en gezegd had: Heere! wie is het, die U verraden zal?",
+                    "html": "En Petrus keerde zich om, en zag <sup class=\"note-marker\" data-note=\"i\">i</sup>de discipel volgen, <sup class=\"note-marker\" data-note=\"33\">33</sup>die door Jezus werd liefgehad, die ook in het avondmaal op Zijn borst gevallen was, en gezegd had: Heere! wie is het, die U <sup class=\"note-marker\" data-note=\"34\">34</sup>verraden zal?",
                     "sv1888": "En Petrus, zich omkerende, zag den discipel volgen, welken Jezus liefhad, die ook in het avondmaal op Zijn borst gevallen was, en gezegd had: Heere! wie is het, die U verraden zal?",
                     "notes": [
                         {

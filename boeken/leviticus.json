@@ -245,7 +245,7 @@
                 {
                     "verse": 11,
                     "text": "En hij zal dat slachten aan de zijde van het altaar naar het noorden, voor het aangezicht van JAHWEH; en de zonen van Aäron, de priesters, zullen zijn bloed rondom op het altaar sprenkelen.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"20\">20</sup>hij zal dat slachten aan de zijde van het altaar <sup class=\"note-marker\" data-note=\"21\">21</sup>naar het noorden, <sup class=\"note-marker\" data-note=\"22\">22</sup>voor het aangezicht van JAHWEH; en de zonen van Aäron, de priesters, zullen zijn bloed rondom op het altaar sprenkelen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"20\">20</sup>hij zal dat slachten aan de zijde van het altaar naar het <sup class=\"note-marker\" data-note=\"21\">21</sup>noorden, <sup class=\"note-marker\" data-note=\"22\">22</sup>voor het aangezicht van JAHWEH; en de zonen van Aäron, de priesters, zullen zijn bloed rondom op het altaar sprenkelen.</i></span>",
                     "sv1888": "En hij zal dat slachten aan de zijde van het altaar noordwaarts, voor het aangezicht des HEEREN; en de zonen van Aäron, de priesters, zullen zijn bloed rondom op het altaar sprengen.",
                     "notes": [
                         {
@@ -1639,14 +1639,14 @@
                 },
                 {
                     "verse": 15,
-                    "text": "En de oudsten van de vergadering zullen hun handen op het hoofd van de stier leggen, voor het aangezicht van JAHWEH; en hij zal de stier slachten voor het aangezicht van JAHWEH.",
-                    "html": "<span class=\"god-speaks\"><i>En de <sup class=\"note-marker\" data-note=\"27\">27</sup>oudsten van de vergadering zullen hun handen op het hoofd van de stier leggen, voor het aangezicht van JAHWEH; en <sup class=\"note-marker\" data-note=\"28\">28</sup>hij zal de stier slachten voor het aangezicht van JAHWEH.</i></span>",
+                    "text": "En de oudsten van de gemeenschap zullen hun handen op het hoofd van de stier leggen, voor het aangezicht van JAHWEH; en hij zal de stier slachten voor het aangezicht van JAHWEH.",
+                    "html": "<span class=\"god-speaks\"><i>En de <sup class=\"note-marker\" data-note=\"27\">27</sup>oudsten van de gemeenschap zullen hun handen op het hoofd van de stier leggen, voor het aangezicht van JAHWEH; en <sup class=\"note-marker\" data-note=\"28\">28</sup>hij zal de stier slachten voor het aangezicht van JAHWEH.</i></span>",
                     "sv1888": "En de oudsten der vergadering zullen hun handen op het hoofd van den var leggen, voor het aangezicht des HEEREN; en hij zal den var slachten voor het aangezicht des HEEREN.",
                     "notes": [
                         {
                             "marker": "27",
                             "kind": "explanatory",
-                            "text": "oudsten van de vergadering: Die in de regering en in het leerambt boven anderen gesteld waren. Zie Ex. 3:16 ; Matt. 26:57 .",
+                            "text": "oudsten van de gemeenschap: Die in de regering en in het leerambt boven anderen gesteld waren. Zie Ex. 3:16 ; Matt. 26:57 .",
                             "sv1888": "oudsten der vergadering: Die in de regering en in het leerambt boven anderen gesteld waren. Zie Exod. 3:16 ; Matth. 26:57 . Exodus 3:16 : Ga heen, en verzamel de oudsten van Israël, en zeg tot hen: De HEERE, de God uwer vaderen, is mij verschenen, de God van Abraham, Izak en Jakob, zeggende: Ik heb ulieden getrouwelijk bezocht, en hetgeen ulieden in Egypte is aangedaan; Mattheüs 26:57 : Die nu Jezus gevangen hadden, leidden Hem heen tot Kajafas, den hogepriester, alwaar de Schriftgeleerden en ouderlingen vergaderd waren."
                         },
                         {
@@ -4139,16 +4139,16 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Mozes nu deed, zoals JAHWEH hem geboden had; en de vergadering werd verzameld aan de deur van de tent van de samenkomst.",
-                    "html": "Mozes nu deed, zoals JAHWEH hem geboden had; en de vergadering werd verzameld aan de deur van de tent van de samenkomst.",
+                    "text": "Mozes nu deed, zoals JAHWEH hem geboden had; en de gemeenschap werd verzameld aan de deur van de tent van de samenkomst.",
+                    "html": "Mozes nu deed, zoals JAHWEH hem geboden had; en de gemeenschap werd verzameld aan de deur van de tent van de samenkomst.",
                     "sv1888": "Mozes nu deed, gelijk als de HEERE hem geboden had; en de vergadering werd verzameld aan de deur van de tent der samenkomst.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 5,
-                    "text": "Toen zei Mozes tot de vergadering: Dit is de zaak, die JAHWEH geboden heeft te doen.",
-                    "html": "Toen zei Mozes tot de vergadering: <span class=\"direct-speech\"><i>Dit is <sup class=\"note-marker\" data-note=\"5\">5</sup>de zaak, <sup class=\"note-marker\" data-note=\"c\">c</sup>die JAHWEH <sup class=\"note-marker\" data-note=\"6\">6</sup>geboden heeft te doen.</i></span>",
+                    "text": "Toen zei Mozes tot de gemeenschap: Dit is de zaak, die JAHWEH geboden heeft te doen.",
+                    "html": "Toen zei Mozes tot de gemeenschap: <span class=\"direct-speech\"><i>Dit is <sup class=\"note-marker\" data-note=\"5\">5</sup>de zaak, <sup class=\"note-marker\" data-note=\"c\">c</sup>die JAHWEH <sup class=\"note-marker\" data-note=\"6\">6</sup>geboden heeft te doen.</i></span>",
                     "sv1888": "Toen zeide Mozes tot de vergadering: Dit is de zaak, die de HEERE geboden heeft te doen.",
                     "notes": [
                         {
@@ -5618,7 +5618,7 @@
                 {
                     "verse": 6,
                     "text": "En Mozes zei tot Aäron, en tot Eleazar, en tot Ithamar, zijn zonen: U zult uw hoofden niet ontbloten, noch uw kleren verscheuren, opdat u niet sterft, en grote toorn over de hele gemeenschap komt; maar uw broers, het hele huis van Israël, zullen deze brand, die JAHWEH aangestoken heeft, bewenen.",
-                    "html": "En Mozes zei tot Aäron, en tot <sup class=\"note-marker\" data-note=\"16\">16</sup>Eleazar, en tot Ithamar, zijn <sup class=\"note-marker\" data-note=\"17\">17</sup>zonen: <span class=\"direct-speech\"><i>U zult uw hoofden niet ontbloten, noch uw kleren verscheuren, opdat u niet sterft, <sup class=\"note-marker\" data-note=\"18\">18</sup>en grote toorn over de hele gemeenschap komt; maar uw <sup class=\"note-marker\" data-note=\"19\">19</sup>broers, het hele huis van Israël, <sup class=\"note-marker\" data-note=\"20\">20</sup>zullen deze brand, die JAHWEH aangestoken heeft, bewenen.</i></span>",
+                    "html": "En Mozes zei tot Aäron, en tot <sup class=\"note-marker\" data-note=\"16\">16</sup>Eleazar, en tot Ithamar, zijn zonen: <sup class=\"note-marker\" data-note=\"17\">17</sup><span class=\"direct-speech\"><i>U zult uw hoofden niet ontbloten, noch uw kleren verscheuren, opdat u niet sterft, <sup class=\"note-marker\" data-note=\"18\">18</sup>en grote toorn over de hele gemeenschap komt; maar uw <sup class=\"note-marker\" data-note=\"19\">19</sup>broers, het hele huis van Israël, zullen <sup class=\"note-marker\" data-note=\"20\">20</sup>deze brand, die JAHWEH aangestoken heeft, bewenen.</i></span>",
                     "sv1888": "En Mozes zeide tot Aäron, en tot Eleazar, en tot Ithamar, zijn zonen: Gij zult uw hoofden niet ontbloten, noch uw klederen verscheuren, opdat gij niet sterft, en grote toorn over de ganse vergadering kome; maar uw broederen, het ganse huis van Israël, zullen dezen brand, dien de HEERE aan gestoken heeft, bewenen.",
                     "notes": [
                         {
@@ -5888,8 +5888,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Waarom hebt u dat zondoffer niet gegeten in de heilige plaats? Want het is een heiligheid van de heiligheden, en Hij heeft u dat gegeven, opdat u de ongerechtigheid van de vergadering zou dragen, om over die verzoening te doen voor het aangezicht van JAHWEH.",
-                    "html": "<span class=\"direct-speech\"><i>Waarom hebt u dat zondoffer niet gegeten in de <sup class=\"note-marker\" data-note=\"39\">39</sup>heilige plaats? Want het is een heiligheid van de heiligheden, en <sup class=\"note-marker\" data-note=\"40\">40</sup>Hij heeft u dat gegeven, opdat u de ongerechtigheid van de vergadering <sup class=\"note-marker\" data-note=\"41\">41</sup>zou dragen, om over die verzoening te doen voor het aangezicht van JAHWEH.</i></span>",
+                    "text": "Waarom hebt u dat zondoffer niet gegeten in de heilige plaats? Want het is een heiligheid van de heiligheden, en Hij heeft u dat gegeven, opdat u de ongerechtigheid van de gemeenschap zou dragen, om over die verzoening te doen voor het aangezicht van JAHWEH.",
+                    "html": "<span class=\"direct-speech\"><i>Waarom hebt u dat zondoffer niet gegeten in de <sup class=\"note-marker\" data-note=\"39\">39</sup>heilige plaats? Want het is een heiligheid van de heiligheden, en <sup class=\"note-marker\" data-note=\"40\">40</sup>Hij heeft u dat gegeven, opdat u de ongerechtigheid van de gemeenschap zou <sup class=\"note-marker\" data-note=\"41\">41</sup>dragen, om over die verzoening te doen voor het aangezicht van JAHWEH.</i></span>",
                     "sv1888": "Waarom hebt gij dat zondoffer niet gegeten in de heilige plaats? Want het is een heiligheid der heiligheden, en Hij heeft u dat gegeven, opdat gij de ongerechtigheid der vergadering zoudt dragen, om over die verzoening te doen voor het aangezicht des HEEREN.",
                     "notes": [
                         {
@@ -6109,7 +6109,7 @@
                 {
                     "verse": 4,
                     "text": "Deze toch zult u niet eten, van degenen, die alleen herkauwen, of alleen gespleten hoeven hebben: de kameel, want hij herkauwt wel, maar heeft geen gespleten hoeven; die zal u onrein zijn;",
-                    "html": "<span class=\"god-speaks\"><i>Deze toch zult u niet eten, van degenen, <sup class=\"note-marker\" data-note=\"6\">6</sup>die alleen herkauwen, of alleen gespleten hoeven hebben: de kameel, want hij herkauwt wel, maar heeft geen gespleten hoeven<sup class=\"note-marker\" data-note=\"7\">7</sup>; die zal u onrein zijn;</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Deze toch zult u niet eten, van degenen, <sup class=\"note-marker\" data-note=\"6\">6</sup>die alleen herkauwen, of alleen gespleten hoeven hebben: de kameel, want hij herkauwt wel, maar <sup class=\"note-marker\" data-note=\"7\">7</sup>heeft geen gespleten hoeven; die zal u onrein zijn;</i></span>",
                     "sv1888": "Deze nochtans zult gij niet eten, van degenen, die alleen herkauwen, of de klauwen alleen verdelen: den kemel, want hij herkauwt wel, maar verdeelt den klauw niet; die zal u onrein zijn;",
                     "notes": [
                         {
@@ -6565,14 +6565,14 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Maar een fontein, of put van verzameling van de wateren, zal rein zijn; maar wie hun kadaver zal aangeraakt hebben, zal onrein zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Maar <sup class=\"note-marker\" data-note=\"34\">34</sup>een fontein, of put van verzameling van de wateren, <sup class=\"note-marker\" data-note=\"35\">35</sup>zal rein zijn; maar <sup class=\"note-marker\" data-note=\"36\">36</sup>wie hun kadaver zal aangeraakt hebben, zal onrein zijn.</i></span>",
+                    "text": "Maar een bron, of put van verzameling van de wateren, zal rein zijn; maar wie hun kadaver zal aangeraakt hebben, zal onrein zijn.",
+                    "html": "<span class=\"god-speaks\"><i>Maar <sup class=\"note-marker\" data-note=\"34\">34</sup>een bron, of put van verzameling van de wateren, <sup class=\"note-marker\" data-note=\"35\">35</sup>zal rein zijn; maar <sup class=\"note-marker\" data-note=\"36\">36</sup>wie hun kadaver zal aangeraakt hebben, zal onrein zijn.</i></span>",
                     "sv1888": "Doch een fontein, of put van vergadering der wateren, zal rein zijn; maar wie hun dood aas zal aangeroerd hebben, zal onrein zijn.",
                     "notes": [
                         {
                             "marker": "34",
                             "kind": "explanatory",
-                            "text": "een fontein: Te weten, waarin één van deze onreine dieren zal gevallen, ingeworpen of gesmoord zijn.",
+                            "text": "een bron: Te weten, waarin één van deze onreine dieren zal gevallen, ingeworpen of gesmoord zijn.",
                             "sv1888": "een fontein: Te weten, waarin een van deze onreine dieren zal gevallen, ingeworpen of gesmoord zijn."
                         },
                         {
@@ -6584,7 +6584,7 @@
                         {
                             "marker": "36",
                             "kind": "explanatory",
-                            "text": "wie hun kadaver zal aangeraakt hebben: Dat is, welke persoon, of wat ding het dood aas aanroert, als dit uit de fontein of put, enz. getrokken wordt, waarin het gevallen was.",
+                            "text": "wie hun kadaver zal aangeraakt hebben: Dat is, welke persoon, of wat ding het dood aas aanroert, als dit uit de bron of put, enz. getrokken wordt, waarin het gevallen was.",
                             "sv1888": "wie hun dood aas zal aangeroerd hebben: Dat is, welke persoon, of wat ding het dood aas aanroert, als dit uit de fontein of put, enz. getrokken wordt, waarin het gevallen was."
                         }
                     ],
@@ -7635,8 +7635,8 @@
                 },
                 {
                     "verse": 45,
-                    "text": "Verder zullen de kleren van de melaatse, in wie die plaag is, gescheurd zijn, en zijn hoofd zal ontbloot zijn, en hij zal de bovenste lip bewimpelen; daarbij zal hij roepen: Onrein, onrein!",
-                    "html": "<span class=\"god-speaks\"><i>Verder zullen de kleren van <sup class=\"note-marker\" data-note=\"45\">45</sup>de melaatse, in wie die plaag is, <sup class=\"note-marker\" data-note=\"46\">46</sup>gescheurd zijn, en zijn hoofd zal ontbloot zijn, en hij zal de <sup class=\"note-marker\" data-note=\"47\">47</sup>bovenste lip bewimpelen; daarbij zal hij <sup class=\"note-marker\" data-note=\"a\">a</sup>roepen: Onrein, onrein!</i></span>",
+                    "text": "Verder zullen de kleren van de melaatse, in wie die plaag is, gescheurd zijn, en zijn hoofd zal ontbloot zijn, en hij zal de bovenste lip bedekken; daarbij zal hij roepen: Onrein, onrein!",
+                    "html": "<span class=\"god-speaks\"><i>Verder zullen de kleren van <sup class=\"note-marker\" data-note=\"45\">45</sup>de melaatse, in wie die plaag is, <sup class=\"note-marker\" data-note=\"46\">46</sup>gescheurd zijn, en zijn hoofd zal ontbloot zijn, en hij zal de <sup class=\"note-marker\" data-note=\"47\">47</sup>bovenste lip bedekken; daarbij zal hij <sup class=\"note-marker\" data-note=\"a\">a</sup>roepen: Onrein, onrein!</i></span>",
                     "sv1888": "Voorts zullen de klederen des melaatsen, in wien die plaag is, gescheurd zijn, en zijn hoofd zal ontbloot zijn, en hij zal de bovenste lip bewimpelen; daartoe zal hij roepen: Onrein, onrein!",
                     "notes": [
                         {
@@ -7654,7 +7654,7 @@
                         {
                             "marker": "47",
                             "kind": "explanatory",
-                            "text": "bovenste lip bewimpelen: Anders, knevelbaard; vergelijk Ez. 24:17 , en Micha 3:7 .",
+                            "text": "bovenste lip bedekken: Anders, knevelbaard; vergelijk Ez. 24:17 , en Micha 3:7 .",
                             "sv1888": "bovenste lip bewimpelen: Anders, knevelbaard; vergelijk Ezech. 24:17 , en Micha 3:7 . Ezechiël 24:17 : Houd stil van kermen, gij zult geen dodenrouw maken, bind uw hoed op u, en doe uw schoenen aan uw voeten; en de bovenste lip zult gij niet bewinden, en zult der lieden brood niet eten. Micha 3:7 : En de zieners zullen beschaamd, en de waarzeggers schaamrood worden; en zij zullen al te zamen de bovenste lip bewimpelen; want er zal geen antwoord Gods zijn."
                         },
                         {
@@ -7998,7 +7998,7 @@
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "levend water: Versta, dat uit een springende fontein, of lopende rivier moest genomen worden, en levend genoemd wordt, omdat het in het vloeien zich roert, alsof het leefde; Gen. 26:19 , en de aantekeningen daarop.",
+                            "text": "levend water: Versta, dat uit een springende bron, of lopende rivier moest genomen worden, en levend genoemd wordt, omdat het in het vloeien zich roert, alsof het leefde; Gen. 26:19 , en de aantekeningen daarop.",
                             "sv1888": "levend water: Versta, dat uit een springende fontein, of lopende rivier moest genomen worden, en levend genaamd wordt, omdat het in het vloeien zich roert, alsof het leefde; Gen. 26:19 , en de aantekeningen daarop. Genesis 26:19 : De knechten van Izak dan groeven in dat dal, en zij vonden aldaar een put van levend water."
                         }
                     ],
@@ -8418,7 +8418,7 @@
                 {
                     "verse": 36,
                     "text": "En de priester zal gebieden, dat zij dat huis ruimen, voordat de priester komt, om die plaag te bekijken, opdat niet al wat in dat huis is, onrein wordt; en daarna zal de priester komen, om dat huis te bekijken.",
-                    "html": "<span class=\"god-speaks\"><i>En de priester zal gebieden, <sup class=\"note-marker\" data-note=\"30\">30</sup>dat zij <sup class=\"note-marker\" data-note=\"31\">31</sup>dat huis ruimen, voordat de priester komt, om die plaag te bekijken, opdat niet al wat in dat huis is, onrein wordt; en daarna zal de priester komen, om dat huis te bekijken.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En de priester zal gebieden, <sup class=\"note-marker\" data-note=\"30\">30</sup>dat zij dat huis <sup class=\"note-marker\" data-note=\"31\">31</sup>ruimen, voordat de priester komt, om die plaag te bekijken, opdat niet al wat in dat huis is, onrein wordt; en daarna zal de priester komen, om dat huis te bekijken.</i></span>",
                     "sv1888": "En de priester zal gebieden, dat zij dat huis ruimen, aleer de priester komt, om die plaag te bezien, opdat niet al wat in dat huis is, onrein worde; en daarna zal de priester komen, om dat huis te bezien.",
                     "notes": [
                         {
@@ -8732,7 +8732,7 @@
                 {
                     "verse": 3,
                     "text": "Dit nu zal zijn onreinheid om zijn vloed zijn: zo zijn vlees zijn vloed uitzevert, of zijn vlees van zijn vloed zich verstopt, dat is zijn onreinheid.",
-                    "html": "<span class=\"god-speaks\"><i>Dit nu zal zijn onreinheid om zijn vloed zijn: zo zijn vlees <sup class=\"note-marker\" data-note=\"3\">3</sup>zijn vloed uitzevert, of zijn vlees van zijn vloed zich verstopt, dat is zijn onreinheid.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Dit nu zal zijn onreinheid om zijn vloed zijn: zo zijn vlees zijn vloed <sup class=\"note-marker\" data-note=\"3\">3</sup>uitzevert, of zijn vlees van zijn vloed zich verstopt, dat is zijn onreinheid.</i></span>",
                     "sv1888": "Dit nu zal zijn onreinigheid om zijn vloed zijn: zo zijn vlees zijn vloed uitzevert, of zijn vlees van zijn vloed zich verstopt, dat is zijn onreinigheid.",
                     "notes": [
                         {
@@ -8875,7 +8875,7 @@
                 {
                     "verse": 13,
                     "text": "Als hij nu, die de vloed heeft, van zijn vloed gereinigd zal zijn, zo zal hij tot zijn reiniging zeven dagen voor zich tellen, en zijn kleren wassen, en hij zal zijn vlees met levend water baden, zo zal hij rein zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Als hij nu, die de vloed heeft, van zijn <sup class=\"note-marker\" data-note=\"9\">9</sup>vloed gereinigd zal zijn, zo zal hij tot <sup class=\"note-marker\" data-note=\"10\">10</sup>zijn reiniging <sup class=\"note-marker\" data-note=\"11\">11</sup>zeven dagen voor zich tellen, en zijn kleren wassen, en hij zal zijn vlees met <sup class=\"note-marker\" data-note=\"12\">12</sup>levend water baden, zo zal hij rein zijn.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Als hij nu, die de vloed heeft, van zijn vloed <sup class=\"note-marker\" data-note=\"9\">9</sup>gereinigd zal zijn, zo zal hij tot <sup class=\"note-marker\" data-note=\"10\">10</sup>zijn reiniging <sup class=\"note-marker\" data-note=\"11\">11</sup>zeven dagen voor zich tellen, en zijn kleren wassen, en hij zal zijn vlees met <sup class=\"note-marker\" data-note=\"12\">12</sup>levend water baden, zo zal hij rein zijn.</i></span>",
                     "sv1888": "Als hij nu, die den vloed heeft, van zijn vloed gereinigd zal zijn, zo zal hij tot zijn reiniging zeven dagen voor zich tellen, en zijn klederen wassen, en hij zal zijn vlees met levend water baden, zo zal hij rein zijn.",
                     "notes": [
                         {
@@ -9676,7 +9676,7 @@
                 {
                     "verse": 21,
                     "text": "En Aäron zal beide zijn handen op het hoofd van de levende bok leggen, en zal daarop al de ongerechtigheden van de Israëlieten, en al hun overtredingen, naar al hun zonden, belijden; en hij zal die op het hoofd van de bok leggen, en zal hem door de hand van een man, die voorhanden is, naar de woestijn uitlaten.",
-                    "html": "<span class=\"god-speaks\"><i>En Aäron zal beide zijn handen op het hoofd van de levende <sup class=\"note-marker\" data-note=\"32\">32</sup>bok leggen, en zal daarop al de ongerechtigheden van de Israëlieten, en al hun overtredingen, naar al hun zonden, belijden; en hij zal die op het hoofd van de bok leggen, en zal hem door de hand van een man, <sup class=\"note-marker\" data-note=\"33\">33</sup>die voorhanden is, naar de woestijn uitlaten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En Aäron zal beide zijn handen op het hoofd van de levende bok <sup class=\"note-marker\" data-note=\"32\">32</sup>leggen, en zal daarop al de ongerechtigheden van de Israëlieten, en al hun overtredingen, naar al hun zonden, belijden; en hij zal die op het hoofd van de bok leggen, en zal hem door de hand van een man, <sup class=\"note-marker\" data-note=\"33\">33</sup>die voorhanden is, naar de woestijn uitlaten.</i></span>",
                     "sv1888": "En Aäron zal beide zijn handen op het hoofd van den levenden bok leggen, en zal daarop al de ongerechtigheden der kinderen Israëls, en al hun overtredingen, naar al hun zonden, belijden; en hij zal die op het hoofd des boks leggen, en zal hem door de hand eens mans, die voorhanden is, naar de woestijn uitlaten.",
                     "notes": [
                         {
@@ -9820,8 +9820,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "En dit zal voor u tot een eeuwige inzetting zijn: u zult in de zevende maand, op de tiende van de maand, uw zielen verootmoedigen, en geen werk doen, ingezetene noch vreemdeling, die in het midden van u als vreemdeling verkeert.",
-                    "html": "<span class=\"god-speaks\"><i>En dit zal voor u tot een <sup class=\"note-marker\" data-note=\"41\">41</sup>eeuwige inzetting zijn: <sup class=\"note-marker\" data-note=\"f\">f</sup>u zult in de <sup class=\"note-marker\" data-note=\"42\">42</sup>zevende maand, op de tiende van de maand, <sup class=\"note-marker\" data-note=\"43\">43</sup>uw zielen <sup class=\"note-marker\" data-note=\"44\">44</sup>verootmoedigen, en geen werk doen, ingezetene noch vreemdeling, die in het midden van u als vreemdeling verkeert.</i></span>",
+                    "text": "En dit zal voor u tot een eeuwige inzetting zijn: u zult in de zevende maand, op de tiende van de maand, uw zielen verootmoedigen, en geen werk doen, ingezetene noch vreemdeling, die in het midden van u als vreemdeling verblijft.",
+                    "html": "<span class=\"god-speaks\"><i>En dit zal voor u tot een <sup class=\"note-marker\" data-note=\"41\">41</sup>eeuwige inzetting zijn: <sup class=\"note-marker\" data-note=\"f\">f</sup>u zult in de <sup class=\"note-marker\" data-note=\"42\">42</sup>zevende maand, op de tiende van de maand, <sup class=\"note-marker\" data-note=\"43\">43</sup>uw zielen <sup class=\"note-marker\" data-note=\"44\">44</sup>verootmoedigen, en geen werk doen, ingezetene noch vreemdeling, die in het midden van u als vreemdeling verblijft.</i></span>",
                     "sv1888": "En dit zal voor u tot een eeuwige inzetting zijn: gij zult in de zevende maand, op den tienden der maand, uw zielen verootmoedigen, en geen werk doen, inboorling noch vreemdeling, die in het midden van u als vreemdeling verkeert.",
                     "notes": [
                         {
@@ -10246,8 +10246,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Daarom heb Ik tot de Israëlieten gezegd: Geen ziel van u zal bloed eten; noch de vreemdeling, die als vreemdeling in het midden van u verkeert, zal bloed eten.",
-                    "html": "<span class=\"god-speaks\"><i>Daarom heb Ik tot de Israëlieten gezegd: Geen ziel van u zal bloed eten; noch de vreemdeling, die als vreemdeling in het midden van u verkeert, zal bloed eten.</i></span>",
+                    "text": "Daarom heb Ik tot de Israëlieten gezegd: Geen ziel van u zal bloed eten; noch de vreemdeling, die als vreemdeling in het midden van u verblijft, zal bloed eten.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom heb Ik tot de Israëlieten gezegd: Geen ziel van u zal bloed eten; noch de vreemdeling, die als vreemdeling in het midden van u verblijft, zal bloed eten.</i></span>",
                     "sv1888": "Daarom heb Ik tot de kinderen Israëls gezegd: Geen ziel van u zal bloed eten; noch de vreemdeling, die als vreemdeling in het midden van u verkeert, zal bloed eten.",
                     "notes": [],
                     "references": []
@@ -11068,8 +11068,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Maar u zult Mijn voorschriften en Mijn rechten onderhouden, en van al die gruwelijke dingen niets doen, ingezetene noch vreemdeling, die in het midden van u als vreemdeling verkeert.",
-                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup><span class=\"god-speaks\"><i>Maar u zult Mijn voorschriften en Mijn rechten onderhouden, en van al die gruwelijke dingen niets doen, ingezetene noch vreemdeling, die in het midden van u als vreemdeling verkeert.</i></span>",
+                    "text": "Maar u zult Mijn voorschriften en Mijn rechten onderhouden, en van al die gruwelijke dingen niets doen, ingezetene noch vreemdeling, die in het midden van u als vreemdeling verblijft.",
+                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup><span class=\"god-speaks\"><i>Maar u zult Mijn voorschriften en Mijn rechten onderhouden, en van al die gruwelijke dingen niets doen, ingezetene noch vreemdeling, die in het midden van u als vreemdeling verblijft.</i></span>",
                     "sv1888": "Maar gij zult Mijn inzettingen en Mijn rechten onderhouden, en van al die gruwelen niets doen, inboorling noch vreemdeling, die in het midden van u als vreemdeling verkeert.",
                     "notes": [
                         {
@@ -11550,7 +11550,7 @@
                 {
                     "verse": 13,
                     "text": "U zult uw naaste niet bedriegelijk verdrukken, noch beroven; het arbeidsloon van de dagloner zal bij u niet overnachten tot aan de morgen.",
-                    "html": "<span class=\"god-speaks\"><i>U zult uw naaste niet bedriegelijk verdrukken, noch beroven; het arbeidsloon van <sup class=\"note-marker\" data-note=\"i\">i</sup>de <sup class=\"note-marker\" data-note=\"18\">18</sup>dagloner zal bij u niet overnachten tot aan de morgen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>U zult uw naaste niet bedriegelijk verdrukken, noch beroven; het <sup class=\"note-marker\" data-note=\"18\">18</sup>arbeidsloon van <sup class=\"note-marker\" data-note=\"i\">i</sup>de dagloner zal bij u niet overnachten tot aan de morgen.</i></span>",
                     "sv1888": "Gij zult uw naaste niet bedriegelijk verdrukken, noch beroven; des dagloners arbeidsloon zal bij u niet vernachten tot aan den morgen.",
                     "notes": [
                         {
@@ -12186,8 +12186,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "De vreemdeling, die als vreemdeling bij u verkeert, zal onder u zijn als een ingezetene van u; u zult hem liefhebben als uzelf; want u bent vreemdelingen geweest in Egypteland; Ik ben JAHWEH, uw God!",
-                    "html": "<span class=\"god-speaks\"><i>De vreemdeling, die als vreemdeling bij u verkeert, zal onder u zijn als een ingezetene van u; u zult hem liefhebben als uzelf; want u bent vreemdelingen geweest in Egypteland; Ik ben JAHWEH, uw God!</i></span>",
+                    "text": "De vreemdeling, die als vreemdeling bij u verblijft, zal onder u zijn als een ingezetene van u; u zult hem liefhebben als uzelf; want u bent vreemdelingen geweest in Egypteland; Ik ben JAHWEH, uw God!",
+                    "html": "<span class=\"god-speaks\"><i>De vreemdeling, die als vreemdeling bij u verblijft, zal onder u zijn als een ingezetene van u; u zult hem liefhebben als uzelf; want u bent vreemdelingen geweest in Egypteland; Ik ben JAHWEH, uw God!</i></span>",
                     "sv1888": "De vreemdeling, die als vreemdeling bij u verkeert, zal onder u zijn als een inboorling van ulieden; gij zult hem liefhebben als uzelven; want gij zijt vreemdeling geweest in Egypteland; Ik ben de HEERE, uw God!",
                     "notes": [],
                     "references": []
@@ -12514,7 +12514,7 @@
                 {
                     "verse": 9,
                     "text": "Als er iemand is, die zijn vader of zijn moeder zal gevloekt hebben, die zal zeker gedood worden; hij heeft zijn vader of zijn moeder gevloekt; zijn bloed is op hem!",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"god-speaks\"><i>Als <sup class=\"note-marker\" data-note=\"15\">15</sup>er iemand is, die zijn vader of zijn moeder zal gevloekt hebben, die zal zeker gedood worden; hij heeft zijn vader of zijn moeder gevloekt; <sup class=\"note-marker\" data-note=\"16\">16</sup>zijn bloed <sup class=\"note-marker\" data-note=\"17\">17</sup>is op hem!</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"god-speaks\"><i>Als er <sup class=\"note-marker\" data-note=\"15\">15</sup>iemand is, die zijn vader of zijn moeder zal gevloekt hebben, die zal zeker gedood worden; hij heeft zijn vader of zijn moeder gevloekt; <sup class=\"note-marker\" data-note=\"16\">16</sup>zijn bloed <sup class=\"note-marker\" data-note=\"17\">17</sup>is op hem!</i></span>",
                     "sv1888": "Als er iemand is, die zijn vader of zijn moeder zal gevloekt hebben, die zal zekerlijk gedood worden; hij heeft zijn vader of zijn moeder gevloekt; zijn bloed is op hem!",
                     "notes": [
                         {
@@ -12794,8 +12794,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En als een man bij een vrouw, die haar ziekte heeft, zal gelegen en haar naaktheid onthuld, haar fontein ontbloot, en zij zelf de fontein van haar bloed onthuld zal hebben, zo zullen zij beiden uit het midden van hun volk uitgeroeid worden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>En als een man bij een vrouw, die haar ziekte heeft, <sup class=\"note-marker\" data-note=\"25\">25</sup>zal gelegen en haar naaktheid onthuld, haar fontein ontbloot, en zij zelf de fontein van haar bloed onthuld zal hebben, zo zullen zij beiden uit het midden van hun volk uitgeroeid worden.</i></span>",
+                    "text": "En als een man bij een vrouw, die haar ziekte heeft, zal gelegen en haar naaktheid onthuld, haar bron ontbloot, en zij zelf de bron van haar bloed onthuld zal hebben, zo zullen zij beiden uit het midden van hun volk uitgeroeid worden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>En als een man bij een vrouw, die haar ziekte heeft, <sup class=\"note-marker\" data-note=\"25\">25</sup>zal gelegen en haar naaktheid onthuld, haar bron ontbloot, en zij zelf de bron van haar bloed onthuld zal hebben, zo zullen zij beiden uit het midden van hun volk uitgeroeid worden.</i></span>",
                     "sv1888": "En als een man bij een vrouw, die haar krankheid heeft, zal gelegen en haar schaamte ontdekt, haar fontein ontbloot, en zij zelve de fontein haars bloeds ontdekt zal hebben, zo zullen zij beiden uit het midden huns volks uitgeroeid worden.",
                     "notes": [
                         {
@@ -13347,7 +13347,7 @@
                 {
                     "verse": 12,
                     "text": "En uit het heiligdom zal hij niet uitgaan, dat hij het heiligdom van zijn God niet ontheiligt, want de kroon van de zalfolie van zijn God is op hem; Ik ben JAHWEH!",
-                    "html": "<span class=\"god-speaks\"><i>En uit het heiligdom zal hij <sup class=\"note-marker\" data-note=\"22\">22</sup>niet uitgaan, dat hij het heiligdom van zijn God niet ontheiligt, <sup class=\"note-marker\" data-note=\"23\">23</sup>want de <sup class=\"note-marker\" data-note=\"24\">24</sup>kroon van de zalfolie van zijn God is op hem; Ik ben JAHWEH!</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En uit het heiligdom zal hij <sup class=\"note-marker\" data-note=\"22\">22</sup>niet uitgaan, dat hij het heiligdom van zijn God niet <sup class=\"note-marker\" data-note=\"23\">23</sup>ontheiligt, want de <sup class=\"note-marker\" data-note=\"24\">24</sup>kroon van de zalfolie van zijn God is op hem; Ik ben JAHWEH!</i></span>",
                     "sv1888": "En uit het heiligdom zal hij niet uitgaan, dat hij het heiligdom zijns Gods niet ontheilige, want de kroon der zalfolie zijns Gods is op hem; Ik ben de HEERE!",
                     "notes": [
                         {
@@ -13775,7 +13775,7 @@
                 {
                     "verse": 9,
                     "text": "Zij zullen dan Mijn bevel onderhouden, opdat zij geen zonde daarover dragen en daarin sterven, als zij die ontheiligd zouden hebben; Ik ben JAHWEH, Die hen heilig!",
-                    "html": "<span class=\"god-speaks\"><i>Zij zullen dan <sup class=\"note-marker\" data-note=\"13\">13</sup>Mijn bevel onderhouden, opdat zij geen <sup class=\"note-marker\" data-note=\"14\">14</sup>zonde daarover <sup class=\"note-marker\" data-note=\"15\">15</sup>dragen en <sup class=\"note-marker\" data-note=\"16\">16</sup>daarin sterven, als zij <sup class=\"note-marker\" data-note=\"17\">17</sup>die ontheiligd zouden hebben; Ik ben JAHWEH, Die <sup class=\"note-marker\" data-note=\"18\">18</sup>hen heilig!</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zij zullen dan <sup class=\"note-marker\" data-note=\"13\">13</sup>Mijn bevel onderhouden, opdat zij geen zonde <sup class=\"note-marker\" data-note=\"14\">14</sup>daarover <sup class=\"note-marker\" data-note=\"15\">15</sup>dragen en <sup class=\"note-marker\" data-note=\"16\">16</sup>daarin sterven, als zij <sup class=\"note-marker\" data-note=\"17\">17</sup>die ontheiligd zouden hebben; Ik ben JAHWEH, Die <sup class=\"note-marker\" data-note=\"18\">18</sup>hen heilig!</i></span>",
                     "sv1888": "Zij zullen dan Mijn bevel onderhouden, opdat zij geen zonde daarover dragen en daarin sterven, als zij die ontheiligd zouden hebben; Ik ben de HEERE, die hen heilige!",
                     "notes": [
                         {
@@ -14244,8 +14244,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Spreek tot de Israëlieten, en zeg tot hen: De vastgestelde hoogtijden van JAHWEH, die u uitroepen zult, zullen heilige samenroepingen zijn; deze zijn Mijn vastgestelde hoogtijden.",
-                    "html": "<span class=\"god-speaks\"><i>Spreek tot de Israëlieten, en zeg tot hen: <span class=\"direct-speech\"><i>De vastgestelde hoogtijden van JAHWEH, die <sup class=\"note-marker\" data-note=\"1\">1</sup>u uitroepen zult, zullen <sup class=\"note-marker\" data-note=\"2\">2</sup>heilige samenroepingen zijn; deze zijn Mijn vastgestelde hoogtijden.</i></span></i></span>",
+                    "text": "Spreek tot de Israëlieten, en zeg tot hen: De vastgestelde feesttijden van JAHWEH, die u uitroepen zult, zullen heilige samenroepingen zijn; deze zijn Mijn vastgestelde feesttijden.",
+                    "html": "<span class=\"god-speaks\"><i>Spreek tot de Israëlieten, en zeg tot hen: <span class=\"direct-speech\"><i>De vastgestelde feesttijden van JAHWEH, die <sup class=\"note-marker\" data-note=\"1\">1</sup>u uitroepen zult, zullen <sup class=\"note-marker\" data-note=\"2\">2</sup>heilige samenroepingen zijn; deze zijn Mijn vastgestelde feesttijden.</i></span></i></span>",
                     "sv1888": "Spreek tot de kinderen Israëls, en zeg tot hen: De gezette hoogtijden des HEEREN, welke gijlieden uitroepen zult, zullen heilige samenroepingen zijn; deze zijn Mijn gezette hoogtijden.",
                     "notes": [
                         {
@@ -14315,8 +14315,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Deze zijn de vastgestelde hoogtijden van JAHWEH, de heilige samenroepingen, die u uitroepen zult op hun vastgestelde tijd.",
-                    "html": "<span class=\"god-speaks\"><i>Deze zijn de vastgestelde hoogtijden van JAHWEH, de heilige samenroepingen, die u uitroepen zult op hun vastgestelde tijd.</i></span>",
+                    "text": "Deze zijn de vastgestelde feesttijden van JAHWEH, de heilige samenroepingen, die u uitroepen zult op hun vastgestelde tijd.",
+                    "html": "<span class=\"god-speaks\"><i>Deze zijn de vastgestelde feesttijden van JAHWEH, de heilige samenroepingen, die u uitroepen zult op hun vastgestelde tijd.</i></span>",
                     "sv1888": "Deze zijn de gezette hoogtijden des HEEREN, de heilige samenroepingen, welke gij uitroepen zult op hun gezetten tijd.",
                     "notes": [],
                     "references": []
@@ -14874,7 +14874,7 @@
                 {
                     "verse": 32,
                     "text": "Het zal u een sabbat van de rust zijn; dan zult u uw zielen verootmoedigen; op de negende van de maand in de avond, van de avond tot de avond, zult u uw sabbat rusten.",
-                    "html": "<span class=\"god-speaks\"><i>Het zal u een sabbat van de rust zijn; dan zult u uw zielen verootmoedigen; op de negende van de <sup class=\"note-marker\" data-note=\"38\">38</sup>maand in de avond, <sup class=\"note-marker\" data-note=\"39\">39</sup>van de avond tot de avond, zult u uw sabbat rusten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Het zal u een sabbat van de rust zijn; dan zult u uw zielen verootmoedigen; op de negende van de maand <sup class=\"note-marker\" data-note=\"38\">38</sup>in de avond, <sup class=\"note-marker\" data-note=\"39\">39</sup>van de avond tot de avond, zult u uw sabbat rusten.</i></span>",
                     "sv1888": "Het zal u een sabbat der rust zijn; dan zult gij uw zielen verootmoedigen; op den negenden der maand in den avond, van den avond tot den avond, zult gij uw sabbat rusten.",
                     "notes": [
                         {
@@ -14953,8 +14953,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Zeven dagen zult u aan JAHWEH vuuroffer offeren; op de achtste dag zult u een heilige samenroeping hebben, en zult aan JAHWEH vuuroffer offeren; het is een verbodsdag; u zult geen dienstwerk doen.",
-                    "html": "<span class=\"god-speaks\"><i>Zeven dagen zult u aan JAHWEH vuuroffer offeren; <sup class=\"note-marker\" data-note=\"h\">h</sup>op de achtste dag zult u een heilige samenroeping hebben, en zult aan JAHWEH vuuroffer offeren; het is een <sup class=\"note-marker\" data-note=\"41\">41</sup>verbodsdag; u zult geen dienstwerk doen.</i></span>",
+                    "text": "Zeven dagen zult u aan JAHWEH vuuroffer offeren; op de achtste dag zult u een heilige samenroeping hebben, en zult aan JAHWEH vuuroffer offeren; het is een plechtige samenkomst; u zult geen dienstwerk doen.",
+                    "html": "<span class=\"god-speaks\"><i>Zeven dagen zult u aan JAHWEH vuuroffer offeren; <sup class=\"note-marker\" data-note=\"h\">h</sup>op de achtste dag zult u een heilige samenroeping hebben, en zult aan JAHWEH vuuroffer offeren; het is een <sup class=\"note-marker\" data-note=\"41\">41</sup>plechtige samenkomst; u zult geen dienstwerk doen.</i></span>",
                     "sv1888": "Zeven dagen zult gij den HEERE vuurofferen offeren; op den achtsten dag zult gij een heilige samenroeping hebben, en zult den HEERE vuuroffer offeren; het is een verbodsdag; gij zult geen dienstwerk doen.",
                     "notes": [
                         {
@@ -14982,8 +14982,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Dit zijn de vastgestelde hoogtijden van JAHWEH, die u zult uitroepen tot heilige samenroepingen, om aan JAHWEH vuuroffer, brandoffer en voedseloffer, slachtoffer en drankoffers, elk dagelijks op zijn dag, te offeren;",
-                    "html": "<span class=\"god-speaks\"><i>Dit zijn de vastgestelde hoogtijden van JAHWEH, die u zult uitroepen tot heilige samenroepingen, om aan JAHWEH vuuroffer, brandoffer en voedseloffer, slachtoffer en drankoffers, elk dagelijks op zijn dag, te offeren;</i></span>",
+                    "text": "Dit zijn de vastgestelde feesttijden van JAHWEH, die u zult uitroepen tot heilige samenroepingen, om aan JAHWEH vuuroffer, brandoffer en voedseloffer, slachtoffer en drankoffers, elk dagelijks op zijn dag, te offeren;",
+                    "html": "<span class=\"god-speaks\"><i>Dit zijn de vastgestelde feesttijden van JAHWEH, die u zult uitroepen tot heilige samenroepingen, om aan JAHWEH vuuroffer, brandoffer en voedseloffer, slachtoffer en drankoffers, elk dagelijks op zijn dag, te offeren;</i></span>",
                     "sv1888": "Dit zijn de gezette hoogtijden des HEEREN, welke gij zult uitroepen tot heilige samenroepingen, om den HEERE vuuroffer, brandoffer en spijsoffer, slachtoffer en drankofferen, elk dagelijks op zijn dag, te offeren;",
                     "notes": [],
                     "references": []
@@ -15070,8 +15070,8 @@
                 },
                 {
                     "verse": 44,
-                    "text": "Zo heeft Mozes de vastgestelde hoogtijden van JAHWEH tot de Israëlieten uitgesproken.",
-                    "html": "Zo heeft Mozes de vastgestelde hoogtijden van JAHWEH tot de Israëlieten uitgesproken.",
+                    "text": "Zo heeft Mozes de vastgestelde feesttijden van JAHWEH tot de Israëlieten uitgesproken.",
+                    "html": "Zo heeft Mozes de vastgestelde feesttijden van JAHWEH tot de Israëlieten uitgesproken.",
                     "sv1888": "Alzo heeft Mozes de gezette hoogtijden des HEEREN tot de kinderen Israëls uitgesproken.",
                     "notes": [],
                     "references": []
@@ -15241,7 +15241,7 @@
                 {
                     "verse": 9,
                     "text": "En het zal voor Aäron en zijn zonen zijn, die dat in de heilige plaats zullen eten; want het is voor hem een heiligheid van de heiligheden uit de vuuroffers van JAHWEH, een eeuwige inzetting.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"a\">a</sup>het <sup class=\"note-marker\" data-note=\"13\">13</sup>zal voor Aäron en zijn zonen zijn, die dat in de heilige plaats zullen eten; want het is voor hem een heiligheid van de <sup class=\"note-marker\" data-note=\"14\">14</sup>heiligheden uit de vuuroffers van JAHWEH, een eeuwige inzetting.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"a\">a</sup>het <sup class=\"note-marker\" data-note=\"13\">13</sup>zal voor Aäron en zijn zonen zijn, die dat in de heilige plaats zullen eten; want het is voor hem een heiligheid van de heiligheden uit de <sup class=\"note-marker\" data-note=\"14\">14</sup>vuuroffers van JAHWEH, een eeuwige inzetting.</i></span>",
                     "sv1888": "En het zal voor Aäron en zijn zonen zijn, die dat in de heilige plaats zullen eten; want het is voor hem een heiligheid der heiligheden uit de vuurofferen des HEEREN, een eeuwige inzetting.",
                     "notes": [
                         {
@@ -15318,7 +15318,7 @@
                 {
                     "verse": 11,
                     "text": "Toen lasterde de zoon van de Israëlietische vrouw uitdrukkelijk de NAAM, en vloekte; daarom brachten zij hem tot Mozes; de naam nu van zijn moeder was Selomith, de dochter van Dibri, van de stam Dan.",
-                    "html": "Toen <sup class=\"note-marker\" data-note=\"17\">17</sup>lasterde de <sup class=\"note-marker\" data-note=\"18\">18</sup>zoon van de Israëlietische vrouw uitdrukkelijk de NAAM, en vloekte; daarom <sup class=\"note-marker\" data-note=\"19\">19</sup>brachten zij hem tot Mozes; de naam nu van zijn moeder was Selomith, de dochter van Dibri, van de stam Dan.",
+                    "html": "Toen <sup class=\"note-marker\" data-note=\"17\">17</sup>lasterde de zoon van de Israëlietische vrouw uitdrukkelijk de <sup class=\"note-marker\" data-note=\"18\">18</sup>NAAM, en vloekte; daarom <sup class=\"note-marker\" data-note=\"19\">19</sup>brachten zij hem tot Mozes; de naam nu van zijn moeder was Selomith, de dochter van Dibri, van de stam Dan.",
                     "sv1888": "Toen lasterde de zoon der Israëlietische vrouw uitdrukkelijk den NAAM, en vloekte; daarom brachten zij hem tot Mozes; de naam nu zijner moeder was Selomith, de dochter van Dibri, van den stam Dan.",
                     "notes": [
                         {
@@ -15671,7 +15671,7 @@
                 {
                     "verse": 5,
                     "text": "Wat vanzelf van uw oogst zal gegroeid zijn, zult u niet inoogsten, en de druiven van uw afzondering zult u niet afsnijden; het zal een jaar van de rust voor het land zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Wat vanzelf van uw oogst zal gegroeid zijn, zult u niet inoogsten, en de druiven <sup class=\"note-marker\" data-note=\"6\">6</sup>van uw afzondering zult u niet afsnijden; het zal een jaar van de rust voor het land zijn.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Wat vanzelf van uw oogst zal gegroeid zijn, zult u niet inoogsten, en de druiven van uw <sup class=\"note-marker\" data-note=\"6\">6</sup>afzondering zult u niet afsnijden; het zal een jaar van de rust voor het land zijn.</i></span>",
                     "sv1888": "Wat van zelf van uw oogst zal gewassen zijn, zult gij niet inoogsten, en de druiven uwer afzondering zult gij niet afsnijden; het zal een jaar der ruste voor het land zijn.",
                     "notes": [
                         {
@@ -15784,7 +15784,7 @@
                 {
                     "verse": 11,
                     "text": "Dit jubeljaar zal u het vijftigste jaar zijn; u zult niet zaaien, noch inoogsten wat vanzelf daarin zal gegroeid zijn, noch ook de druiven van de afzonderingen daarin afsnijden.",
-                    "html": "<span class=\"god-speaks\"><i>Dit jubeljaar zal u het vijftigste jaar zijn; u zult niet zaaien, noch inoogsten wat vanzelf daarin zal gegroeid zijn, noch ook de druiven van de afzonderingen daarin <sup class=\"note-marker\" data-note=\"16\">16</sup>afsnijden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Dit jubeljaar zal u het vijftigste jaar zijn; u zult niet zaaien, noch inoogsten wat vanzelf daarin zal gegroeid zijn, noch ook de druiven van de afzonderingen <sup class=\"note-marker\" data-note=\"16\">16</sup>daarin afsnijden.</i></span>",
                     "sv1888": "Dit jubeljaar zal u het vijftigste jaar zijn; gij zult niet zaaien, noch inoogsten wat van zelf daarin zal gewassen zijn, noch ook de druiven der afzonderingen in hetzelve afsnijden.",
                     "notes": [
                         {
@@ -15892,16 +15892,16 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En doe Mijn voorschriften, en houd Mijn rechten, en doe die; zo zult u zeker wonen in het land.",
-                    "html": "<span class=\"god-speaks\"><i>En doe Mijn voorschriften, en houd Mijn rechten, en doe die; zo zult u zeker wonen in het land.</i></span>",
+                    "text": "En doe Mijn voorschriften, en houd Mijn rechten, en doe die; zo zult u veilig wonen in het land.",
+                    "html": "<span class=\"god-speaks\"><i>En doe Mijn voorschriften, en houd Mijn rechten, en doe die; zo zult u veilig wonen in het land.</i></span>",
                     "sv1888": "En doet Mijn inzettingen, en houdt Mijn rechten, en doet dezelve; zo zult gij zeker wonen in het land.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 19,
-                    "text": "En het land zal zijn vrucht geven, en u zult eten tot verzadiging toe; en u zult zeker daarin wonen.",
-                    "html": "<span class=\"god-speaks\"><i>En het land zal zijn vrucht geven, en u zult eten tot verzadiging toe; en u zult zeker daarin wonen.</i></span>",
+                    "text": "En het land zal zijn vrucht geven, en u zult eten tot verzadiging toe; en u zult veilig daarin wonen.",
+                    "html": "<span class=\"god-speaks\"><i>En het land zal zijn vrucht geven, en u zult eten tot verzadiging toe; en u zult veilig daarin wonen.</i></span>",
                     "sv1888": "En het land zal zijn vrucht geven, en gij zult eten tot verzadiging toe; en gij zult zeker daarin wonen.",
                     "notes": [],
                     "references": []
@@ -15990,14 +15990,14 @@
                 },
                 {
                     "verse": 26,
-                    "text": "En wanneer iemand geen losser zal hebben, maar zijn hand bekomen en hij gevonden zal hebben, zoveel genoeg is tot zijn losprijs;",
-                    "html": "<span class=\"god-speaks\"><i>En wanneer iemand geen losser zal hebben, <sup class=\"note-marker\" data-note=\"29\">29</sup>maar zijn hand bekomen en hij gevonden zal hebben, <sup class=\"note-marker\" data-note=\"30\">30</sup>zoveel genoeg is tot zijn losprijs;</i></span>",
+                    "text": "En wanneer iemand geen losser zal hebben, maar zijn hand verkregen en hij gevonden zal hebben, zoveel genoeg is tot zijn losprijs;",
+                    "html": "<span class=\"god-speaks\"><i>En wanneer iemand geen losser zal hebben, <sup class=\"note-marker\" data-note=\"29\">29</sup>maar zijn hand verkregen en hij gevonden zal hebben, <sup class=\"note-marker\" data-note=\"30\">30</sup>zoveel genoeg is tot zijn losprijs;</i></span>",
                     "sv1888": "En wanneer iemand geen losser zal hebben, maar zijn hand bekomen en hij gevonden zal hebben, zoveel genoeg is tot zijn lossing;",
                     "notes": [
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "maar zijn hand bekomen: Zie dergelijke manier van spreken, boven, Lev. 5:7 .",
+                            "text": "maar zijn hand verkregen: Zie dergelijke manier van spreken, boven, Lev. 5:7 .",
                             "sv1888": "maar zijn hand bekomen: Zie dergelijke manier van spreken, boven, Lev. 5:7 . Leviticus 5:7 : Maar indien zijn hand zoveel niet bereiken kan, als genoeg is tot een stuk klein vee, zo zal hij tot zijn offer voor de schuld, die hij gezondigd heeft, den HEERE brengen twee tortelduiven, of twee jonge duiven, een ten zondoffer, en een ten brandoffer."
                         },
                         {
@@ -16441,14 +16441,14 @@
                 },
                 {
                     "verse": 47,
-                    "text": "En wanneer de hand van een vreemdeling en bijwoner, die bij u is, wat bekomen zal hebben, en uw broer, die bij hem is, verarmd zal zijn, dat hij zich aan de vreemdeling, de bijwoner, die bij u is, of aan de stam van het geslacht van de vreemdeling zal verkocht hebben;",
-                    "html": "<span class=\"god-speaks\"><i>En wanneer de hand van een vreemdeling en bijwoner, die bij u is, wat <sup class=\"note-marker\" data-note=\"58\">58</sup>bekomen zal hebben, en uw broer, die bij hem is, verarmd zal zijn, dat hij zich aan de vreemdeling, de bijwoner, die bij u is, of <sup class=\"note-marker\" data-note=\"59\">59</sup>aan de stam van het geslacht van de vreemdeling zal verkocht hebben;</i></span>",
+                    "text": "En wanneer de hand van een vreemdeling en bijwoner, die bij u is, wat verkregen zal hebben, en uw broer, die bij hem is, verarmd zal zijn, dat hij zich aan de vreemdeling, de bijwoner, die bij u is, of aan de stam van het geslacht van de vreemdeling zal verkocht hebben;",
+                    "html": "<span class=\"god-speaks\"><i>En wanneer de hand van een vreemdeling en bijwoner, die bij u is, wat <sup class=\"note-marker\" data-note=\"58\">58</sup>verkregen zal hebben, en uw broer, die bij hem is, verarmd zal zijn, dat hij zich aan de vreemdeling, de bijwoner, die bij u is, of <sup class=\"note-marker\" data-note=\"59\">59</sup>aan de stam van het geslacht van de vreemdeling zal verkocht hebben;</i></span>",
                     "sv1888": "En wanneer de hand eens vreemdelings en bijwoners, die bij u is, wat bekomen zal hebben, en uw broeder, die bij hem is, verarmd zal zijn, dat hij zich aan den vreemdeling, den bijwoner, die bij u is, of aan den stam van het geslacht des vreemdelings zal verkocht hebben;",
                     "notes": [
                         {
                             "marker": "58",
                             "kind": "explanatory",
-                            "text": "bekomen zal hebben: Dat is, enige middelen of rijkdom verkregen zal hebben; zo onder, vers 49 .",
+                            "text": "verkregen zal hebben: Statenvertaling: bekomen. Dat is, enige middelen of rijkdom verkregen zal hebben; zo onder, vers 49 .",
                             "sv1888": "bekomen zal hebben: Dat is, enige middelen of rijkdom verkregen zal hebben; alzo onder, vers 49 . Leviticus 25:49 : Of zijn oom, of de zoon zijns ooms, zal hem lossen, of die uit de naasten zijns vleses van zijn geslacht is, zal hem lossen; of heeft zijn hand wat bekomen, dat hij zichzelven losse."
                         },
                         {
@@ -16470,8 +16470,8 @@
                 },
                 {
                     "verse": 49,
-                    "text": "Of zijn oom, of de zoon van zijn oom, zal hem lossen, of die uit de naasten van zijn lichaam van zijn geslacht is, zal hem lossen; of heeft zijn hand wat bekomen, dat hij zichzelf losse.",
-                    "html": "<span class=\"god-speaks\"><i>Of zijn oom, of de zoon van zijn oom, zal hem lossen, of die uit de naasten van zijn lichaam van zijn geslacht is, zal hem lossen; of heeft zijn hand wat bekomen, dat hij zichzelf losse.</i></span>",
+                    "text": "Of zijn oom, of de zoon van zijn oom, zal hem lossen, of die uit de naasten van zijn lichaam van zijn geslacht is, zal hem lossen; of heeft zijn hand wat verkregen, dat hij zichzelf losse.",
+                    "html": "<span class=\"god-speaks\"><i>Of zijn oom, of de zoon van zijn oom, zal hem lossen, of die uit de naasten van zijn lichaam van zijn geslacht is, zal hem lossen; of heeft zijn hand wat verkregen, dat hij zichzelf losse.</i></span>",
                     "sv1888": "Of zijn oom, of de zoon zijns ooms, zal hem lossen, of die uit de naasten zijns vleses van zijn geslacht is, zal hem lossen; of heeft zijn hand wat bekomen, dat hij zichzelven losse.",
                     "notes": [],
                     "references": []
@@ -16735,8 +16735,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En de dorstijd zal u reiken tot de wijnoogst, en de wijnoogst zal reiken tot de zaaitijd; en u zult uw brood eten tot verzadiging toe, en u zult zeker in uw land wonen.",
-                    "html": "<span class=\"god-speaks\"><i>En de <sup class=\"note-marker\" data-note=\"6\">6</sup>dorstijd zal u reiken tot de wijnoogst, en de wijnoogst zal reiken tot de zaaitijd; en u zult uw brood eten <sup class=\"note-marker\" data-note=\"d\">d</sup>tot <sup class=\"note-marker\" data-note=\"7\">7</sup>verzadiging toe, en u zult zeker in uw land wonen.</i></span>",
+                    "text": "En de dorstijd zal u reiken tot de wijnoogst, en de wijnoogst zal reiken tot de zaaitijd; en u zult uw brood eten tot verzadiging toe, en u zult veilig in uw land wonen.",
+                    "html": "<span class=\"god-speaks\"><i>En de <sup class=\"note-marker\" data-note=\"6\">6</sup>dorstijd zal u reiken tot de wijnoogst, en de wijnoogst zal reiken tot de zaaitijd; en u zult uw brood eten <sup class=\"note-marker\" data-note=\"d\">d</sup>tot <sup class=\"note-marker\" data-note=\"7\">7</sup>verzadiging toe, en u zult veilig in uw land wonen.</i></span>",
                     "sv1888": "En de dorstijd zal u reiken tot den wijnoogst, en de wijnoogst zal reiken tot den zaaitijd; en gij zult uw brood eten tot verzadiging toe, en gij zult zeker in uw land wonen.",
                     "notes": [
                         {
@@ -17025,14 +17025,14 @@
                 },
                 {
                     "verse": 15,
-                    "text": "En zo u Mijn voorschriften zult smadelijk verwerpen, en zo uw ziel van Mijn rechten zal walgen, dat u niet doet al Mijn geboden, om Mijn verbond te vernietigen;",
-                    "html": "<span class=\"god-speaks\"><i>En zo u Mijn voorschriften zult smadelijk verwerpen, en zo uw ziel van Mijn rechten zal walgen, dat u niet doet al Mijn geboden, om Mijn verbond <sup class=\"note-marker\" data-note=\"23\">23</sup>te vernietigen;</i></span>",
+                    "text": "En zo u Mijn voorschriften zult smadelijk verwerpen, en zo uw ziel van Mijn rechten zal walgen, dat u niet doet al Mijn geboden, om Mijn verbond te verbreken;",
+                    "html": "<span class=\"god-speaks\"><i>En zo u Mijn voorschriften zult smadelijk verwerpen, en zo uw ziel van Mijn rechten zal walgen, dat u niet doet al Mijn geboden, om Mijn verbond <sup class=\"note-marker\" data-note=\"23\">23</sup>te verbreken;</i></span>",
                     "sv1888": "En zo gij Mijn inzettingen zult smadelijk verwerpen, en zo uw ziel van Mijn rechten zal walgen, dat gij niet doet al Mijn geboden, om Mijn verbond te vernietigen;",
                     "notes": [
                         {
                             "marker": "23",
                             "kind": "explanatory",
-                            "text": "te vernietigen: Dat is, te maken dat het krachteloos is, en dat Ik mijn beloften niet volbreng om uw ongeloof en ongehoorzaamheid. Zo Jes. 24:5 .",
+                            "text": "te verbreken: Dat is, te maken dat het krachteloos is, en dat Ik mijn beloften niet volbreng om uw ongeloof en ongehoorzaamheid. Zo Jes. 24:5 .",
                             "sv1888": "te vernietigen: Dat is, te maken dat het krachteloos zij, en dat Ik mijne beloften niet volbreng om uw ongeloof en ongehoorzaamheid. Alzo Jes. 24:5 . Jesaja 24:5 : Want het land is bevlekt vanwege zijn inwoners; want zij overtreden de wetten, zij veranderen de inzettingen, zij vernietigen het eeuwig verbond."
                         }
                     ],
@@ -17611,8 +17611,8 @@
                 },
                 {
                     "verse": 44,
-                    "text": "En hierenboven is dit ook; als zij in het land van hun vijanden zullen zijn, zal Ik hen niet verwerpen, noch van hen walgen, om een einde van hen te maken, en Mijn verbond met hen te vernietigen; want Ik ben JAHWEH, hun God!",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"63\">63</sup>hierenboven is dit ook; als zij in het land van hun vijanden zullen zijn, <sup class=\"note-marker\" data-note=\"o\">o</sup>zal Ik hen niet verwerpen, noch van hen walgen, om een einde van hen te maken, en Mijn verbond met hen te vernietigen; want Ik ben JAHWEH, hun God!</i></span>",
+                    "text": "En hierenboven is dit ook; als zij in het land van hun vijanden zullen zijn, zal Ik hen niet verwerpen, noch van hen walgen, om een einde van hen te maken, en Mijn verbond met hen te verbreken; want Ik ben JAHWEH, hun God!",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"63\">63</sup>hierenboven is dit ook; als zij in het land van hun vijanden zullen zijn, <sup class=\"note-marker\" data-note=\"o\">o</sup>zal Ik hen niet verwerpen, noch van hen walgen, om een einde van hen te maken, en Mijn verbond met hen te verbreken; want Ik ben JAHWEH, hun God!</i></span>",
                     "sv1888": "En hierenboven is dit ook; als zij in het land hunner vijanden zullen zijn, zal Ik hen niet verwerpen, noch van hen walgen, om een einde van hen te maken, vernietigende Mijn verbond met hen; want Ik ben de HEERE, hun God!",
                     "notes": [
                         {
@@ -17805,8 +17805,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Maar zo hij armer is, dan uw schatting, zo zal hij zich voor het aangezicht van de priester zetten, opdat de priester hem schat; naar dat de hand van degene, die de gelofte gedaan heeft, zal kunnen bekomen, zal de priester hem schatten.",
-                    "html": "<span class=\"god-speaks\"><i>Maar zo hij armer is, <sup class=\"note-marker\" data-note=\"7\">7</sup>dan uw schatting, zo zal hij zich voor het aangezicht van de priester zetten, opdat de priester hem schat; naar dat <sup class=\"note-marker\" data-note=\"8\">8</sup>de hand van degene, die de gelofte gedaan heeft, zal kunnen bekomen, zal de priester hem schatten.</i></span>",
+                    "text": "Maar zo hij armer is, dan uw schatting, zo zal hij zich voor het aangezicht van de priester zetten, opdat de priester hem schat; naar dat de hand van degene, die de gelofte gedaan heeft, zal kunnen verkrijgen, zal de priester hem schatten.",
+                    "html": "<span class=\"god-speaks\"><i>Maar zo hij armer is, <sup class=\"note-marker\" data-note=\"7\">7</sup>dan uw schatting, zo zal hij zich voor het aangezicht van de priester zetten, opdat de priester hem schat; naar dat <sup class=\"note-marker\" data-note=\"8\">8</sup>de hand van degene, die de gelofte gedaan heeft, zal kunnen verkrijgen, zal de priester hem schatten.</i></span>",
                     "sv1888": "Maar zo hij armer is, dan uw schatting, zo zal hij zich voor het aangezicht des priesters zetten, opdat de priester hem schatte; naar dat de hand desgenen, die de gelofte gedaan heeft, zal kunnen bekomen, zal de priester hem schatten.",
                     "notes": [
                         {
