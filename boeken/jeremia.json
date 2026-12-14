@@ -207,14 +207,14 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Voordat Ik u in moeders buik vormde, heb Ik u gekend, en voordat u uit de baarmoeder voortkwam, heb Ik u geheiligd; Ik heb u voor de volken tot een profeet gesteld.",
-                    "html": "<span class=\"god-speaks\"><i>Voordat Ik u in <sup class=\"note-marker\" data-note=\"11\">11</sup>moeders buik vormde, heb Ik u <sup class=\"note-marker\" data-note=\"12\">12</sup>gekend, en <sup class=\"note-marker\" data-note=\"13\">13</sup>voordat u uit de baarmoeder voortkwam, <sup class=\"note-marker\" data-note=\"e\">e</sup>heb Ik u <sup class=\"note-marker\" data-note=\"14\">14</sup>geheiligd; Ik heb u voor de volken tot een profeet <sup class=\"note-marker\" data-note=\"15\">15</sup>gesteld.</i></span>",
+                    "text": "Voordat Ik u in de moederschoot vormde, heb Ik u gekend, en voordat u uit de baarmoeder voortkwam, heb Ik u geheiligd; Ik heb u voor de volken tot een profeet gesteld.",
+                    "html": "<span class=\"god-speaks\"><i>Voordat Ik u in <sup class=\"note-marker\" data-note=\"11\">11</sup>de moederschoot vormde, heb Ik u <sup class=\"note-marker\" data-note=\"12\">12</sup>gekend, en <sup class=\"note-marker\" data-note=\"13\">13</sup>voordat u uit de baarmoeder voortkwam, <sup class=\"note-marker\" data-note=\"e\">e</sup>heb Ik u <sup class=\"note-marker\" data-note=\"14\">14</sup>geheiligd; Ik heb u voor de volken tot een profeet <sup class=\"note-marker\" data-note=\"15\">15</sup>gesteld.</i></span>",
                     "sv1888": "Eer Ik u in moeders buik formeerde, heb Ik u gekend, en eer gij uit de baarmoeder voortkwaamt, heb Ik u geheiligd; Ik heb u den volken tot een profeet gesteld.",
                     "notes": [
                         {
                             "marker": "11",
                             "kind": "explanatory",
-                            "text": "moeders buik vormde: Van de invoeging van dit woord, zie Richt. 13:5, en Job 3:10.",
+                            "text": "de moederschoot vormde: Hebr. buik; Statenvertaling: moeders buik. Van de invoeging van het woord moeders, zie Richt. 13:5, en Job 3:10.",
                             "sv1888": "11 moeders buik formeerde: Van de invoeging van dit woord, zie Richt. 13:5, en Job 3:10. Richteren 13:5: Want zie, gij zult zwanger worden, en een zoon baren, op wiens hoofd geen scheermes zal komen; want dat knechtje zal een Nazireër Gods zijn, van moeders buik af; en hij zal beginnen Israël te verlossen uit der Filistijnen hand. Job 3:10: Omdat hij niet toegesloten heeft de deuren mijns buiks, noch verborgen de moeite van mijn ogen."
                         },
                         {
@@ -485,7 +485,7 @@
                 {
                     "verse": 11,
                     "text": "Verder kwam het woord van JAHWEH tot mij, en luidde: Wat ziet u, Jeremia? En ik zei: Ik zie een amandelroede.",
-                    "html": "Verder kwam het woord van JAHWEH tot mij, en luidde: Wat ziet u, Jeremia? En ik zei: <span class=\"direct-speech\"><i>Ik zie een amandelroede.<sup class=\"note-marker\" data-note=\"23\">23</sup></i></span>",
+                    "html": "Verder kwam het woord van JAHWEH tot mij, en luidde: <span class=\"god-speaks\"><i>Wat ziet u, Jeremia?</i></span> En ik zei: <span class=\"direct-speech\"><i>Ik zie een amandelroede.<sup class=\"note-marker\" data-note=\"23\">23</sup></i></span>",
                     "sv1888": "Wijders geschiedde des HEEREN woord tot mij, zeggende: Wat ziet gij, Jeremia? En ik zeide: Ik zie een amandelroede.",
                     "notes": [
                         {
@@ -521,7 +521,7 @@
                 {
                     "verse": 13,
                     "text": "En het woord van JAHWEH kwam voor de tweede keer tot mij, en luidde: Wat ziet u? En ik zei: Ik zie een kokende pot, waarvan het voorste deel tegen het noorden is.",
-                    "html": "En het woord van JAHWEH kwam voor de tweede keer tot mij, en luidde: Wat ziet u? En ik zei: <span class=\"direct-speech\"><i>Ik zie een <sup class=\"note-marker\" data-note=\"26\">26</sup>kokende pot, waarvan het <sup class=\"note-marker\" data-note=\"27\">27</sup>voorste deel tegen het noorden is.</i></span>",
+                    "html": "En het woord van JAHWEH kwam voor de tweede keer tot mij, en luidde: <span class=\"god-speaks\"><i>Wat ziet u?</i></span> En ik zei: <span class=\"direct-speech\"><i>Ik zie een <sup class=\"note-marker\" data-note=\"26\">26</sup>kokende pot, waarvan het <sup class=\"note-marker\" data-note=\"27\">27</sup>voorste deel tegen het noorden is.</i></span>",
                     "sv1888": "En des HEEREN woord geschiedde ten tweeden male tot mij, zeggende: Wat ziet gij? En ik zeide: Ik zie een ziedenden pot, welks voorste deel tegen het noorden is.",
                     "notes": [
                         {
@@ -542,7 +542,7 @@
                 {
                     "verse": 14,
                     "text": "En JAHWEH zei tot mij: Van het noorden zal zich dit kwaad opdoen over alle inwoners van het land.",
-                    "html": "En JAHWEH zei tot mij: <sup class=\"note-marker\" data-note=\"m\">m</sup>Van het noorden zal zich dit <sup class=\"note-marker\" data-note=\"28\">28</sup>kwaad opdoen over alle inwoners van het land.",
+                    "html": "En JAHWEH zei tot mij: <span class=\"god-speaks\"><i><sup class=\"note-marker\" data-note=\"m\">m</sup>Van het noorden zal zich dit <sup class=\"note-marker\" data-note=\"28\">28</sup>kwaad opdoen over alle inwoners van het land.</i></span>",
                     "sv1888": "En de HEERE zeide tot mij: Van het noorden zal zich dit kwaad opdoen over alle inwoners des lands.",
                     "notes": [
                         {
@@ -1582,14 +1582,14 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Gelijk een dief beschaamd wordt, wanneer hij gevonden wordt, zo zijn die van het huis van Israël beschaamd; zij, hun koningen, hun vorsten, en hun priesters, en hun profeten;",
-                    "html": "<sup class=\"note-marker\" data-note=\"69\">69</sup>Gelijk een dief beschaamd wordt, wanneer hij <sup class=\"note-marker\" data-note=\"70\">70</sup>gevonden wordt, zo <sup class=\"note-marker\" data-note=\"71\">71</sup>zijn die van het huis van Israël beschaamd; zij, hun koningen, hun vorsten, en hun priesters, en hun profeten;",
+                    "text": "Zoals een dief beschaamd wordt, wanneer hij gevonden wordt, zo zijn die van het huis van Israël beschaamd; zij, hun koningen, hun vorsten, en hun priesters, en hun profeten;",
+                    "html": "<sup class=\"note-marker\" data-note=\"69\">69</sup>Zoals een dief beschaamd wordt, wanneer hij <sup class=\"note-marker\" data-note=\"70\">70</sup>gevonden wordt, zo <sup class=\"note-marker\" data-note=\"71\">71</sup>zijn die van het huis van Israël beschaamd; zij, hun koningen, hun vorsten, en hun priesters, en hun profeten;",
                     "sv1888": "Gelijk een dief beschaamd wordt, wanneer hij gevonden wordt, alzo zijn die van het huis Israëls beschaamd; zij, hun koningen, hun vorsten, en hun priesters, en hun profeten;",
                     "notes": [
                         {
                             "marker": "69",
                             "kind": "explanatory",
-                            "text": "Gelijk een dief beschaamd wordt: Hebreeuws, naar de schaamte van een dief. Vergelijk onder Jer. 48:27.",
+                            "text": "Zoals een dief beschaamd wordt: Hebreeuws, naar de schaamte van een dief. Vergelijk onder Jer. 48:27.",
                             "sv1888": "69 Gelijk een dief beschaamd wordt: Hebreeuws, naar de schaamte van een dief. Vergelijk onder Jer. 48:27. Jeremia 48:27: Want is u niet Israël ter belaching geweest? Was hij onder de dieven gevonden, dat gij u zo bewoogt, van den tijd af, dat uw woorden van hem waren?"
                         },
                         {
@@ -4554,8 +4554,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Gelijk een kouw vol is van gevogelte, zo zijn hun huizen vol van bedrog; daarom zijn zij groot en rijk geworden.",
-                    "html": "Gelijk een kouw vol is van gevogelte, zo zijn hun huizen vol van bedrog; daarom zijn zij groot en <sup class=\"note-marker\" data-note=\"55\">55</sup>rijk geworden.",
+                    "text": "Zoals een kouw vol is van gevogelte, zo zijn hun huizen vol van bedrog; daarom zijn zij groot en rijk geworden.",
+                    "html": "Zoals een kouw vol is van gevogelte, zo zijn hun huizen vol van bedrog; daarom zijn zij groot en <sup class=\"note-marker\" data-note=\"55\">55</sup>rijk geworden.",
                     "sv1888": "Gelijk een kouw vol is van gevogelte, alzo zijn hun huizen vol van bedrog; daarom zijn zij groot en rijk geworden.",
                     "notes": [
                         {
@@ -4985,8 +4985,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Gelijk een bron zijn water opgeeft, zo geeft zij haar boosheid op; geweld en verwoesting wordt in haar gehoord, smart en plaging is steeds voor Mijn aangezicht.",
-                    "html": "<span class=\"god-speaks\"><i>Gelijk een bron zijn water <sup class=\"note-marker\" data-note=\"24\">24</sup>opgeeft, zo geeft zij haar boosheid op; geweld en verwoesting wordt in haar gehoord, <sup class=\"note-marker\" data-note=\"25\">25</sup>smart en plaging is steeds voor Mijn aangezicht.</i></span>",
+                    "text": "Zoals een bron zijn water opgeeft, zo geeft zij haar boosheid op; geweld en verwoesting wordt in haar gehoord, smart en plaging is steeds voor Mijn aangezicht.",
+                    "html": "<span class=\"god-speaks\"><i>Zoals een bron zijn water <sup class=\"note-marker\" data-note=\"24\">24</sup>opgeeft, zo geeft zij haar boosheid op; geweld en verwoesting wordt in haar gehoord, <sup class=\"note-marker\" data-note=\"25\">25</sup>smart en plaging is steeds voor Mijn aangezicht.</i></span>",
                     "sv1888": "Gelijk een bornput zijn water opgeeft, alzo geeft zij haar boosheid op; geweld en verstoring wordt in haar gehoord, weedom en plaging is steeds voor Mijn aangezicht.",
                     "notes": [
                         {
@@ -5027,8 +5027,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Zo zegt JAHWEH van de legermachten: Zij zullen Israëls overblijfsel vlijtig nalezen, zoals een wijnstok; breng uw hand weer, zoals een wijnlezer, aan de manden.",
-                    "html": "Zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"28\">28</sup>Zij zullen Israëls overblijfsel <sup class=\"note-marker\" data-note=\"29\">29</sup>vlijtig nalezen, zoals een wijnstok; <sup class=\"note-marker\" data-note=\"b\">b</sup>breng uw hand weer, zoals een <sup class=\"note-marker\" data-note=\"30\">30</sup>wijnlezer, aan de manden.",
+                    "text": "Zo zegt JAHWEH van de legermachten: Zij zullen Israëls overblijfsel vlijtig nalezen, zoals een wijnstok; breng uw hand weer, zoals een druivenplukker, aan de manden.",
+                    "html": "Zo zegt JAHWEH van de legermachten: <sup class=\"note-marker\" data-note=\"28\">28</sup>Zij zullen Israëls overblijfsel <sup class=\"note-marker\" data-note=\"29\">29</sup>vlijtig nalezen, zoals een wijnstok; <sup class=\"note-marker\" data-note=\"b\">b</sup>breng uw hand weer, zoals een <sup class=\"note-marker\" data-note=\"30\">30</sup>druivenplukker, aan de manden.",
                     "sv1888": "Zo zegt de HEERE der heirscharen: Zij zullen Israëls overblijfsel vlijtiglijk nalezen, gelijk een wijnstok; breng uw hand weder, gelijk een wijnlezer, aan de korven.",
                     "notes": [
                         {
@@ -8773,8 +8773,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Zij zijn gelijk een palmboom van dicht werk, maar kunnen niet spreken; zij moeten gedragen worden, want zij kunnen niet gaan; vrees niet voor hen, want zij kunnen geen kwaad doen, ook is er geen goeddoen bij hen.",
-                    "html": "<span class=\"direct-speech\"><i>Zij zijn gelijk een <sup class=\"note-marker\" data-note=\"11\">11</sup>palmboom van <sup class=\"note-marker\" data-note=\"12\">12</sup>dicht werk, maar <sup class=\"note-marker\" data-note=\"c\">c</sup>kunnen niet spreken; zij <sup class=\"note-marker\" data-note=\"13\">13</sup>moeten <sup class=\"note-marker\" data-note=\"d\">d</sup>gedragen worden, want zij kunnen niet gaan; vrees niet voor hen, want zij kunnen <sup class=\"note-marker\" data-note=\"e\">e</sup>geen <sup class=\"note-marker\" data-note=\"14\">14</sup>kwaad doen, ook <span class=\"ov-added\">is</span> er geen goeddoen bij hen.</i></span>",
+                    "text": "Zij zijn als een palmboom van dicht werk, maar kunnen niet spreken; zij moeten gedragen worden, want zij kunnen niet gaan; vrees niet voor hen, want zij kunnen geen kwaad doen, ook is er geen goeddoen bij hen.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zijn als een <sup class=\"note-marker\" data-note=\"11\">11</sup>palmboom van <sup class=\"note-marker\" data-note=\"12\">12</sup>dicht werk, maar <sup class=\"note-marker\" data-note=\"c\">c</sup>kunnen niet spreken; zij <sup class=\"note-marker\" data-note=\"13\">13</sup>moeten <sup class=\"note-marker\" data-note=\"d\">d</sup>gedragen worden, want zij kunnen niet gaan; vrees niet voor hen, want zij kunnen <sup class=\"note-marker\" data-note=\"e\">e</sup>geen <sup class=\"note-marker\" data-note=\"14\">14</sup>kwaad doen, ook <span class=\"ov-added\">is</span> er geen goeddoen bij hen.</i></span>",
                     "sv1888": "Zij zijn gelijk een palmboom van dicht werk, maar kunnen niet spreken; zij moeten gedragen worden, want zij kunnen niet gaan; vreest niet voor hen, want zij kunnen geen kwaad doen, ook is er geen goeddoen bij hen.",
                     "notes": [
                         {
@@ -14991,8 +14991,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Gelijk een veldhoen eieren verzamelt, maar broedt ze niet uit, zo is hij, die rijkdom verzamelt, maar niet met recht; in de helft van zijn dagen zal hij die moeten verlaten, en in zijn laatste een dwaas zijn.",
-                    "html": "Gelijk een veldhoen eieren verzamelt, maar <sup class=\"note-marker\" data-note=\"43\">43</sup>broedt ze niet uit, zo <span class=\"ov-added\">is</span> hij, die rijkdom <sup class=\"note-marker\" data-note=\"44\">44</sup>verzamelt, maar <sup class=\"note-marker\" data-note=\"45\">45</sup>niet met recht; in de <sup class=\"note-marker\" data-note=\"46\">46</sup>helft van zijn dagen zal hij <sup class=\"note-marker\" data-note=\"47\">47</sup>die moeten verlaten, en in zijn <sup class=\"note-marker\" data-note=\"48\">48</sup>laatste een dwaas <sup class=\"note-marker\" data-note=\"49\">49</sup>zijn.",
+                    "text": "Zoals een veldhoen eieren verzamelt, maar broedt ze niet uit, zo is hij, die rijkdom verzamelt, maar niet met recht; in de helft van zijn dagen zal hij die moeten verlaten, en in zijn laatste een dwaas zijn.",
+                    "html": "Zoals een veldhoen eieren verzamelt, maar <sup class=\"note-marker\" data-note=\"43\">43</sup>broedt ze niet uit, zo <span class=\"ov-added\">is</span> hij, die rijkdom <sup class=\"note-marker\" data-note=\"44\">44</sup>verzamelt, maar <sup class=\"note-marker\" data-note=\"45\">45</sup>niet met recht; in de <sup class=\"note-marker\" data-note=\"46\">46</sup>helft van zijn dagen zal hij <sup class=\"note-marker\" data-note=\"47\">47</sup>die moeten verlaten, en in zijn <sup class=\"note-marker\" data-note=\"48\">48</sup>laatste een dwaas <sup class=\"note-marker\" data-note=\"49\">49</sup>zijn.",
                     "sv1888": "Gelijk een veldhoen eieren vergadert, maar broedt ze niet uit, alzo is hij, die rijkdom vergadert, doch niet met recht; in de helft zijner dagen zal hij dien moeten verlaten, en in zijn laatste een dwaas zijn.",
                     "notes": [
                         {
@@ -36127,8 +36127,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Verlaat de steden, en woon in de steenrots, u inwoners van Moab! en word gelijk een duif, die in de doorgangen van de mond van een hol nestelt.",
-                    "html": "Verlaat de steden, en woon in de <sup class=\"note-marker\" data-note=\"66\">66</sup>steenrots, u inwoners van Moab! en word gelijk een duif, die in de <sup class=\"note-marker\" data-note=\"67\">67</sup>doorgangen van de mond van een hol nestelt.",
+                    "text": "Verlaat de steden, en woon in de steenrots, u inwoners van Moab! en word als een duif, die in de doorgangen van de mond van een hol nestelt.",
+                    "html": "Verlaat de steden, en woon in de <sup class=\"note-marker\" data-note=\"66\">66</sup>steenrots, u inwoners van Moab! en word als een duif, die in de <sup class=\"note-marker\" data-note=\"67\">67</sup>doorgangen van de mond van een hol nestelt.",
                     "sv1888": "Verlaat de steden, en woont in de steenrots, gij inwoners van Moab! en wordt gelijk een duif, die in de doorgangen van den mond eens hols nestelt.",
                     "notes": [
                         {
@@ -37188,8 +37188,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Zo er wijnlezers tot u gekomen waren, zouden zij niet enkele [druiven] hebben overgelaten? Zo er dieven bij nacht gekomen waren, zouden zij niet verdorven hebben zoveel hun genoeg was?",
-                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>Zo er <sup class=\"note-marker\" data-note=\"37\">37</sup>wijnlezers tot u gekomen waren, zouden zij niet enkele [druiven] hebben overgelaten? Zo er dieven bij nacht gekomen waren, zouden zij niet <sup class=\"note-marker\" data-note=\"38\">38</sup>verdorven hebben <sup class=\"note-marker\" data-note=\"39\">39</sup>zoveel hun genoeg was?",
+                    "text": "Zo er druivenplukkers tot u gekomen waren, zouden zij niet enkele [druiven] hebben overgelaten? Zo er dieven bij nacht gekomen waren, zouden zij niet verdorven hebben zoveel hun genoeg was?",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>Zo er <sup class=\"note-marker\" data-note=\"37\">37</sup>druivenplukkers tot u gekomen waren, zouden zij niet enkele [druiven] hebben overgelaten? Zo er dieven bij nacht gekomen waren, zouden zij niet <sup class=\"note-marker\" data-note=\"38\">38</sup>verdorven hebben <sup class=\"note-marker\" data-note=\"39\">39</sup>zoveel hun genoeg was?",
                     "sv1888": "Zo er wijnlezers tot u gekomen waren, zouden zij niet een nalezing hebben overgelaten? Zo er dieven bij nacht gekomen waren, zouden zij niet verdorven hebben zoveel hun genoeg ware?",
                     "notes": [
                         {
@@ -39511,8 +39511,8 @@
                 },
                 {
                     "verse": 44,
-                    "text": "Zie, gelijk een leeuw van de verheffing van de Jordaan, zal hij opkomen tegen de sterke woning; want Ik zal hen in een ogenblik daaruit doen lopen; en wie daartoe gekozen is, die zal Ik tegen haar aanstellen; want wie is Mij gelijk, en wie zou Mij dagvaarden? En wie is de herder, die voor Mijn aangezicht bestaan zou?",
-                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup><sup class=\"note-marker\" data-note=\"108\">108</sup><span class=\"god-speaks\"><i>Zie, gelijk een leeuw van de verheffing van de Jordaan, zal hij opkomen tegen de sterke woning; want Ik <sup class=\"note-marker\" data-note=\"109\">109</sup>zal hen in een ogenblik daaruit doen lopen; en wie daartoe gekozen <span class=\"ov-added\">is</span>, die zal Ik tegen haar aanstellen; want <sup class=\"note-marker\" data-note=\"l\">l</sup>wie <span class=\"ov-added\">is</span> Mij gelijk, en wie zou Mij dagvaarden? En wie <span class=\"ov-added\">is</span> de herder, die voor Mijn aangezicht bestaan zou?</i></span>",
+                    "text": "Zie, als een leeuw van de verheffing van de Jordaan, zal hij opkomen tegen de sterke woning; want Ik zal hen in een ogenblik daaruit doen lopen; en wie daartoe gekozen is, die zal Ik tegen haar aanstellen; want wie is Mij gelijk, en wie zou Mij dagvaarden? En wie is de herder, die voor Mijn aangezicht bestaan zou?",
+                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup><sup class=\"note-marker\" data-note=\"108\">108</sup><span class=\"god-speaks\"><i>Zie, als een leeuw van de verheffing van de Jordaan, zal hij opkomen tegen de sterke woning; want Ik <sup class=\"note-marker\" data-note=\"109\">109</sup>zal hen in een ogenblik daaruit doen lopen; en wie daartoe gekozen <span class=\"ov-added\">is</span>, die zal Ik tegen haar aanstellen; want <sup class=\"note-marker\" data-note=\"l\">l</sup>wie <span class=\"ov-added\">is</span> Mij gelijk, en wie zou Mij dagvaarden? En wie <span class=\"ov-added\">is</span> de herder, die voor Mijn aangezicht bestaan zou?</i></span>",
                     "sv1888": "Ziet, gelijk een leeuw van de verheffing der Jordaan, zal hij opkomen tegen de sterke woning; want Ik zal hen in een ogenblik daaruit doen lopen; en wie daartoe verkoren is, dien zal Ik tegen haar bestellen; want wie is Mij gelijk, en wie zou Mij dagvaarden? En wie is de herder, die voor Mijn aangezicht bestaan zou?",
                     "notes": [
                         {

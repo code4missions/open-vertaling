@@ -231,8 +231,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Om die reden maak ik u indachtig, dat u opwekt de gave van God, die in u is, door de oplegging van mijn handen.",
-                    "html": "Om die reden maak ik u indachtig, dat u <sup class=\"note-marker\" data-note=\"16\">16</sup>opwekt <sup class=\"note-marker\" data-note=\"17\">17</sup>de gave van God, <sup class=\"note-marker\" data-note=\"18\">18</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>die in u is, door de oplegging <sup class=\"note-marker\" data-note=\"19\">19</sup>van mijn handen.",
+                    "text": "Om die reden breng ik u in herinnering, dat u opwekt de gave van God, die in u is, door de oplegging van mijn handen.",
+                    "html": "Om die reden breng ik u in herinnering, dat u <sup class=\"note-marker\" data-note=\"16\">16</sup>opwekt <sup class=\"note-marker\" data-note=\"17\">17</sup>de gave van God, <sup class=\"note-marker\" data-note=\"18\">18</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>die in u is, door de oplegging <sup class=\"note-marker\" data-note=\"19\">19</sup>van mijn handen.",
                     "sv1888": "Om welke oorzaak ik u indachtig maak, dat gij opwekt de gave Gods, die in u is, door de oplegging mijner handen.",
                     "notes": [
                         {
@@ -1631,8 +1631,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Breng deze dingen in herinnering, en betuig voor de Heere, dat zij geen woordenstrijd voeren, dat tot geen ding nuttig is, dan tot verkering van de toehoorders.",
-                    "html": "<sup class=\"note-marker\" data-note=\"38\">38</sup>Breng deze dingen in herinnering, en betuig <sup class=\"note-marker\" data-note=\"39\">39</sup>voor de Heere, dat zij geen <sup class=\"note-marker\" data-note=\"40\">40</sup>woordenstrijd voeren, dat <sup class=\"note-marker\" data-note=\"41\">41</sup>tot geen ding nuttig is, dan tot <sup class=\"note-marker\" data-note=\"42\">42</sup>verkering van de toehoorders.",
+                    "text": "Breng deze dingen in herinnering, en betuig voor de Heere, dat zij geen woordenstrijd voeren, dat tot geen ding nuttig is, dan tot ondergang van de toehoorders.",
+                    "html": "<sup class=\"note-marker\" data-note=\"38\">38</sup>Breng deze dingen in herinnering, en betuig <sup class=\"note-marker\" data-note=\"39\">39</sup>voor de Heere, dat zij geen <sup class=\"note-marker\" data-note=\"40\">40</sup>woordenstrijd voeren, dat <sup class=\"note-marker\" data-note=\"41\">41</sup>tot geen ding nuttig is, dan tot <sup class=\"note-marker\" data-note=\"42\">42</sup>ondergang van de toehoorders.",
                     "sv1888": "Breng deze dingen in gedachtenis, en betuig voor den Heere, dat zij geen woordenstrijd voeren, hetwelk tot geen ding nut is, dan tot verkering der toehoorders.",
                     "notes": [
                         {
@@ -1662,7 +1662,7 @@
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "verkering van de toehoorders: Dat is, verwarring, ontstichting, verzwakking van het geloof, of ook afkering van de gezonde leer.",
+                            "text": "ondergang van de toehoorders: Of, verkering; dat is, verwarring, ontstichting, verzwakking van het geloof, of ook afkering van de gezonde leer.",
                             "sv1888": "42 verkering der toehoorders: Dat is, verwarring, ontstichting, verzwakking des geloofs, of ook afkering van de gezonde leer."
                         }
                     ],
@@ -2150,8 +2150,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "En met zachtmoedigheid onderwijzen degenen, die tegenstaan; of hun God te eniger tijd bekering gave tot erkentenis van de waarheid;",
-                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup>En met zachtmoedigheid onderwijzen degenen, <sup class=\"note-marker\" data-note=\"87\">87</sup>die tegenstaan; <sup class=\"note-marker\" data-note=\"88\">88</sup>of hun God te eniger tijd <sup class=\"note-marker\" data-note=\"89\">89</sup>bekering gave tot erkentenis van de waarheid;",
+                    "text": "En met zachtmoedigheid onderwijzen degenen, die tegenstaan; of hun God te eniger tijd bekering gave tot erkenning van de waarheid;",
+                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup>En met zachtmoedigheid onderwijzen degenen, <sup class=\"note-marker\" data-note=\"87\">87</sup>die tegenstaan; <sup class=\"note-marker\" data-note=\"88\">88</sup>of hun God te eniger tijd <sup class=\"note-marker\" data-note=\"89\">89</sup>bekering gave tot erkenning van de waarheid;",
                     "sv1888": "Met zachtmoedigheid onderwijzende degenen, die tegenstaan; of hun God te eniger tijd bekering gave tot erkentenis der waarheid;",
                     "notes": [
                         {
@@ -2603,8 +2603,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Maar zij zullen niet meer toenemen; want hun dwaasheid zal allen openbaar worden, zoals ook die van genen geworden is.",
-                    "html": "Maar zij zullen <sup class=\"note-marker\" data-note=\"32\">32</sup>niet meer toenemen; want <sup class=\"note-marker\" data-note=\"33\">33</sup>hun dwaasheid zal allen openbaar worden, zoals ook die <sup class=\"note-marker\" data-note=\"34\">34</sup>van genen geworden is.",
+                    "text": "Maar zij zullen niet meer toenemen; want hun dwaasheid zal allen openbaar worden, zoals ook die van die anderen geworden is.",
+                    "html": "Maar zij zullen <sup class=\"note-marker\" data-note=\"32\">32</sup>niet meer toenemen; want <sup class=\"note-marker\" data-note=\"33\">33</sup>hun dwaasheid zal allen openbaar worden, zoals ook die <sup class=\"note-marker\" data-note=\"34\">34</sup>van die anderen geworden is.",
                     "sv1888": "Maar zij zullen niet meerder toenemen; want hun uitzinnigheid zal allen openbaar worden, gelijk ook die van genen geworden is.",
                     "notes": [
                         {
@@ -2622,7 +2622,7 @@
                         {
                             "marker": "34",
                             "kind": "explanatory",
-                            "text": "van genen geworden is: Namelijk van de Egyptische tovenaars, tevoren genoemd.",
+                            "text": "van die anderen geworden is: Namelijk van de Egyptische tovenaars, tevoren genoemd.",
                             "sv1888": "34 van genen geworden is: Namelijk der Egyptische tovenaars, tevoren genoemd."
                         }
                     ],
@@ -3139,8 +3139,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Predik het woord; houd aan tijdig, ontijdig; weerleg, bestraf, vermaan in alle geduld en leer.",
-                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup>Predik <sup class=\"note-marker\" data-note=\"8\">8</sup>het woord; <sup class=\"note-marker\" data-note=\"9\">9</sup>houd aan <sup class=\"note-marker\" data-note=\"10\">10</sup>tijdig, <sup class=\"note-marker\" data-note=\"11\">11</sup>ontijdig; <sup class=\"note-marker\" data-note=\"12\">12</sup>weerleg, <sup class=\"note-marker\" data-note=\"13\">13</sup>bestraf, <sup class=\"note-marker\" data-note=\"14\">14</sup>vermaan <sup class=\"note-marker\" data-note=\"15\">15</sup>in alle geduld en <sup class=\"note-marker\" data-note=\"16\">16</sup>leer.",
+                    "text": "Predik het woord; houd aan gelegen, ongelegen; weerleg, bestraf, vermaan in alle geduld en leer.",
+                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup>Predik <sup class=\"note-marker\" data-note=\"8\">8</sup>het woord; <sup class=\"note-marker\" data-note=\"9\">9</sup>houd aan <sup class=\"note-marker\" data-note=\"10\">10</sup>gelegen, <sup class=\"note-marker\" data-note=\"11\">11</sup>ongelegen; <sup class=\"note-marker\" data-note=\"12\">12</sup>weerleg, <sup class=\"note-marker\" data-note=\"13\">13</sup>bestraf, <sup class=\"note-marker\" data-note=\"14\">14</sup>vermaan <sup class=\"note-marker\" data-note=\"15\">15</sup>in alle geduld en <sup class=\"note-marker\" data-note=\"16\">16</sup>leer.",
                     "sv1888": "Predik het woord; houd aan tijdelijk, ontijdelijk; wederleg, bestraf, vermaan in alle lankmoedigheid en leer.",
                     "notes": [
                         {
@@ -3208,8 +3208,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Want er zal een tijd zijn, wanneer zij de gezonde leer niet zullen verdragen; maar, kittelachtig van gehoor, zullen zij zichzelf leraars opgaderen, naar hun eigen begeerlijkheden;",
-                    "html": "Want er zal een tijd zijn, wanneer zij <sup class=\"note-marker\" data-note=\"17\">17</sup>de gezonde leer niet zullen <sup class=\"note-marker\" data-note=\"18\">18</sup>verdragen; maar, <sup class=\"note-marker\" data-note=\"19\">19</sup>kittelachtig van gehoor, zullen zij zichzelf leraars <sup class=\"note-marker\" data-note=\"20\">20</sup>opgaderen, <sup class=\"note-marker\" data-note=\"21\">21</sup>naar hun eigen begeerlijkheden;",
+                    "text": "Want er zal een tijd zijn, wanneer zij de gezonde leer niet zullen verdragen; maar, jeukend van gehoor, zullen zij zichzelf leraars opgaderen, naar hun eigen begeerlijkheden;",
+                    "html": "Want er zal een tijd zijn, wanneer zij <sup class=\"note-marker\" data-note=\"17\">17</sup>de gezonde leer niet zullen <sup class=\"note-marker\" data-note=\"18\">18</sup>verdragen; maar, <sup class=\"note-marker\" data-note=\"19\">19</sup>jeukend van gehoor, zullen zij zichzelf leraars <sup class=\"note-marker\" data-note=\"20\">20</sup>opgaderen, <sup class=\"note-marker\" data-note=\"21\">21</sup>naar hun eigen begeerlijkheden;",
                     "sv1888": "Want er zal een tijd zijn, wanneer zij de gezonde leer niet zullen verdragen; maar kittelachtig zijnde van gehoor, zullen zij zichzelven leraars opgaderen, naar hun eigen begeerlijkheden;",
                     "notes": [
                         {
@@ -3227,7 +3227,7 @@
                         {
                             "marker": "19",
                             "kind": "explanatory",
-                            "text": "kittelachtig: Dat is, zij hebben een hart en oren, die jeuken naar wat nieuws en vreemds.",
+                            "text": "jeukend: Of, kittelachtig; dat is, zij hebben een hart en oren, die jeuken naar wat nieuws en vreemds.",
                             "sv1888": "19 kittelachtig zijnde: Dat is, hebbende een hart en oren, die jeuken naar wat nieuws en vreemds."
                         },
                         {

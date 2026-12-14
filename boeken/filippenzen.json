@@ -231,8 +231,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Zoals het bij mij recht is, dat ik van u allen dit gevoel, omdat ik in mijn hart houd, dat u, zowel in mijn banden, als in mijn verantwoording en bevestiging van het Evangelie, u allen, zeg ik, van mijn genade mee deelachtig bent.",
-                    "html": "Zoals het <sup class=\"note-marker\" data-note=\"12\">12</sup>bij mij recht is, dat ik van u allen dit gevoel, omdat ik in mijn hart houd, dat u, zowel <sup class=\"note-marker\" data-note=\"d\">d</sup>in mijn banden, als in mijn <sup class=\"note-marker\" data-note=\"13\">13</sup>verantwoording en bevestiging van het Evangelie, u allen, zeg ik, <sup class=\"note-marker\" data-note=\"14\">14</sup>van mijn genade mee deelachtig bent.",
+                    "text": "Zoals het bij mij recht is, dat ik van u allen dit gevoel, omdat ik in mijn hart houd, dat u, zowel in mijn banden, als in mijn verantwoording en bevestiging van het Evangelie, u allen, zeg ik, mijn mededeelgenoten in de genade bent.",
+                    "html": "Zoals het <sup class=\"note-marker\" data-note=\"12\">12</sup>bij mij recht is, dat ik van u allen dit gevoel, omdat ik in mijn hart houd, dat u, zowel <sup class=\"note-marker\" data-note=\"d\">d</sup>in mijn banden, als in mijn <sup class=\"note-marker\" data-note=\"13\">13</sup>verantwoording en bevestiging van het Evangelie, u allen, zeg ik, <sup class=\"note-marker\" data-note=\"14\">14</sup>mijn mededeelgenoten in de genade bent.",
                     "sv1888": "Gelijk het bij mij recht is, dat ik van u allen dit gevoel, omdat ik in mijn hart houde, dat gij, beide in mijn banden, en in mijn verantwoording en bevestiging van het Evangelie, gij allen, zeg ik, mijner genade mede deelachtig zijt.",
                     "notes": [
                         {
@@ -256,7 +256,7 @@
                         {
                             "marker": "14",
                             "kind": "explanatory",
-                            "text": "van mijn genade: Dat is, die mij van God gegeven is, niet alleen om te geloven in Christus, maar ook om Zijnentwil te lijden.",
+                            "text": "mijn mededeelgenoten in de genade: Of, van mijn genade mee deelachtig; dat is, die mij van God gegeven is, niet alleen om te geloven in Christus, maar ook om Zijnentwil te lijden.",
                             "sv1888": "mijner genade: Dat is, die mij van God gegeven is, niet alleen om te geloven in Christus, maar ook om Zijnentwil te lijden."
                         }
                     ],
@@ -1876,8 +1876,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Zo dan, mijn geliefden, zoals u altijd gehoorzaam geweest bent, niet als in mijn aanwezigheid alleen, maar veelmeer nu in mijn afwezen, werk uw zaligheid met vrees en beven:",
-                    "html": "Zo dan, mijn geliefden, zoals u altijd <sup class=\"note-marker\" data-note=\"46\">46</sup>gehoorzaam geweest bent, niet als in mijn aanwezigheid alleen, maar veelmeer nu in mijn afwezen, <sup class=\"note-marker\" data-note=\"47\">47</sup>werk uw zaligheid <sup class=\"note-marker\" data-note=\"48\">48</sup>met vrees en beven:",
+                    "text": "Zo dan, mijn geliefden, zoals u altijd gehoorzaam geweest bent, niet als in mijn aanwezigheid alleen, maar veelmeer nu in mijn afwezigheid, werk uw zaligheid met vrees en beven:",
+                    "html": "Zo dan, mijn geliefden, zoals u altijd <sup class=\"note-marker\" data-note=\"46\">46</sup>gehoorzaam geweest bent, niet als in mijn aanwezigheid alleen, maar veelmeer nu in mijn afwezigheid, <sup class=\"note-marker\" data-note=\"47\">47</sup>werk uw zaligheid <sup class=\"note-marker\" data-note=\"48\">48</sup>met vrees en beven:",
                     "sv1888": "Alzo dan, mijn geliefden, gelijk gij te allen tijd gehoorzaam geweest zijt, niet als in mijn tegenwoordigheid alleen, maar veelmeer nu in mijn afwezen, werkt uws zelfs zaligheid met vreze en beven:",
                     "notes": [
                         {
@@ -2011,8 +2011,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Opdat u mag onberispelijk en oprecht zijn, kinderen van God, onstraffelijk in het midden van een krom en verdraaid geslacht, onder wie u schijnt als lichten in de wereld;",
-                    "html": "Opdat u mag <sup class=\"note-marker\" data-note=\"56\">56</sup>onberispelijk en <sup class=\"note-marker\" data-note=\"57\">57</sup>oprecht zijn, kinderen van God, onstraffelijk in het midden van <sup class=\"note-marker\" data-note=\"58\">58</sup>een krom en verdraaid geslacht, <sup class=\"note-marker\" data-note=\"r\">r</sup>onder <sup class=\"note-marker\" data-note=\"59\">59</sup>wie <sup class=\"note-marker\" data-note=\"60\">60</sup>u schijnt als <sup class=\"note-marker\" data-note=\"61\">61</sup>lichten in de wereld;",
+                    "text": "Opdat u mag onberispelijk en oprecht zijn, kinderen van God, onstraffelijk in het midden van een verkeerd en verdraaid geslacht, onder wie u schijnt als lichten in de wereld;",
+                    "html": "Opdat u mag <sup class=\"note-marker\" data-note=\"56\">56</sup>onberispelijk en <sup class=\"note-marker\" data-note=\"57\">57</sup>oprecht zijn, kinderen van God, onstraffelijk in het midden van <sup class=\"note-marker\" data-note=\"58\">58</sup>een verkeerd en verdraaid geslacht, <sup class=\"note-marker\" data-note=\"r\">r</sup>onder <sup class=\"note-marker\" data-note=\"59\">59</sup>wie <sup class=\"note-marker\" data-note=\"60\">60</sup>u schijnt als <sup class=\"note-marker\" data-note=\"61\">61</sup>lichten in de wereld;",
                     "sv1888": "Opdat gij moogt onberispelijk en oprecht zijn, kinderen Gods zijnde, onstraffelijk in het midden van een krom en verdraaid geslacht, onder welke gij schijnt als lichten in de wereld;",
                     "notes": [
                         {
@@ -2030,7 +2030,7 @@
                         {
                             "marker": "58",
                             "kind": "explanatory",
-                            "text": "een krom: Dat is, ongelovige en onwedergeboren mensen. Zie Hand. 2:40 .",
+                            "text": "een verkeerd: Grieks krom; dat is, ongelovige en onwedergeboren mensen. Zie Hand. 2:40 .",
                             "sv1888": "een krom: Dat is, ongelovige en onwedergeboren mensen. Zie Hand. 2:40 . Handelingen 2:40 : En met veel meer andere woorden betuigde hij, en vermaande hen, zeggende: Wordt behouden van dit verkeerd geslacht!"
                         },
                         {
@@ -2236,14 +2236,14 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Want ik heb niemand, die even zo gemoed is, die oprecht voor uw zaken zal zorgen.",
-                    "html": "Want ik heb niemand, die <sup class=\"note-marker\" data-note=\"72\">72</sup>even zo gemoed is, die <sup class=\"note-marker\" data-note=\"73\">73</sup>oprecht voor <sup class=\"note-marker\" data-note=\"74\">74</sup>uw zaken zal zorgen.",
+                    "text": "Want ik heb niemand, die even zo gezind is, die oprecht voor uw zaken zal zorgen.",
+                    "html": "Want ik heb niemand, die <sup class=\"note-marker\" data-note=\"72\">72</sup>even zo gezind is, die <sup class=\"note-marker\" data-note=\"73\">73</sup>oprecht voor <sup class=\"note-marker\" data-note=\"74\">74</sup>uw zaken zal zorgen.",
                     "sv1888": "Want ik heb niemand, die even alzo gemoed is, dewelke oprechtelijk uw zaken zal bezorgen.",
                     "notes": [
                         {
                             "marker": "72",
                             "kind": "explanatory",
-                            "text": "even zo gemoed: Grieks gelijkzielig; dat is, die u even zo goed hart toedraagt als ik en als hij.",
+                            "text": "even zo gezind: Of, gemoed; Grieks gelijkzielig; dat is, die u even zo goed hart toedraagt als ik en als hij.",
                             "sv1888": "even alzo gemoed: Grieks gelijkzielig; dat is, die u even zo goed hart toedraagt als ik en als hij."
                         },
                         {
@@ -4283,8 +4283,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En de vrede van God, die alle verstand te boven gaat, zal uw harten en uw zinnen bewaren in Christus Jezus.",
-                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup>En <sup class=\"note-marker\" data-note=\"28\">28</sup>de vrede van God, <sup class=\"note-marker\" data-note=\"29\">29</sup>die alle verstand te boven gaat, zal uw harten en uw <sup class=\"note-marker\" data-note=\"30\">30</sup>zinnen <sup class=\"note-marker\" data-note=\"31\">31</sup>bewaren in Christus Jezus.",
+                    "text": "En de vrede van God, die alle verstand te boven gaat, zal uw harten en uw gedachten bewaren in Christus Jezus.",
+                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup>En <sup class=\"note-marker\" data-note=\"28\">28</sup>de vrede van God, <sup class=\"note-marker\" data-note=\"29\">29</sup>die alle verstand te boven gaat, zal uw harten en uw <sup class=\"note-marker\" data-note=\"30\">30</sup>gedachten <sup class=\"note-marker\" data-note=\"31\">31</sup>bewaren in Christus Jezus.",
                     "sv1888": "En de vrede Gods, die alle verstand te boven gaat, zal uw harten en uw zinnen bewaren in Christus Jezus.",
                     "notes": [
                         {
@@ -4308,7 +4308,7 @@
                         {
                             "marker": "30",
                             "kind": "explanatory",
-                            "text": "Of: uw gedachten.",
+                            "text": "Of: uw zinnen.",
                             "sv1888": "Of, uwe gedachten."
                         },
                         {

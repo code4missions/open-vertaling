@@ -402,8 +402,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Laat ons hun banden verscheuren, en hun touwen van ons werpen.",
-                    "html": "Laat ons <sup class=\"note-marker\" data-note=\"6\">6</sup>hun banden <sup class=\"note-marker\" data-note=\"7\">7</sup>verscheuren, en hun touwen van ons werpen.",
+                    "text": "Laat ons Hun banden verscheuren, en Hun touwen van ons werpen.",
+                    "html": "Laat ons <sup class=\"note-marker\" data-note=\"6\">6</sup>Hun banden <sup class=\"note-marker\" data-note=\"7\">7</sup>verscheuren, en Hun touwen van ons werpen.",
                     "sv1888": "Laat ons hun banden verscheuren, en hun touwen van ons werpen.",
                     "notes": [
                         {
@@ -3492,14 +3492,14 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Hij zit in de hinderlaag van de hoeven, in verborgen plaatsen doodt hij de onschuldige; zijn ogen verbergen zich tegen de arme.",
-                    "html": "Hij zit in de hinderlaag van <sup class=\"note-marker\" data-note=\"21\">21</sup>de hoeven, in verborgen plaatsen doodt hij de onschuldige; zijn ogen <sup class=\"note-marker\" data-note=\"22\">22</sup>verbergen zich tegen de arme.",
+                    "text": "Hij zit in de hinderlaag van de dorpen, in verborgen plaatsen doodt hij de onschuldige; zijn ogen verbergen zich tegen de arme.",
+                    "html": "Hij zit in de hinderlaag van <sup class=\"note-marker\" data-note=\"21\">21</sup>de dorpen, in verborgen plaatsen doodt hij de onschuldige; zijn ogen <sup class=\"note-marker\" data-note=\"22\">22</sup>verbergen zich tegen de arme.",
                     "sv1888": "Hij zit in de achterlage der hoeven, in verborgene plaatsen doodt hij den onschuldige; zijn ogen verbergen zich tegen den arme.",
                     "notes": [
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "Of, dorpen, vlekken.",
+                            "text": "Of, hoeven, vlekken.",
                             "sv1888": "Of, dorpen, vlekken."
                         },
                         {
@@ -3513,16 +3513,16 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Hij legt hinderlagen in een verborgen plaats, gelijk een leeuw in zijn hol; hij legt hinderlagen, om de ellendige te roven; hij rooft de ellendige, als hij hem trekt in zijn net.",
-                    "html": "Hij legt hinderlagen in een verborgen plaats, gelijk een leeuw in zijn hol; hij legt hinderlagen, om de ellendige te roven; hij rooft de ellendige, als hij hem trekt in zijn net.",
+                    "text": "Hij legt hinderlagen in een verborgen plaats, zoals een leeuw in zijn hol; hij legt hinderlagen, om de ellendige te roven; hij rooft de ellendige, als hij hem trekt in zijn net.",
+                    "html": "Hij legt hinderlagen in een verborgen plaats, zoals een leeuw in zijn hol; hij legt hinderlagen, om de ellendige te roven; hij rooft de ellendige, als hij hem trekt in zijn net.",
                     "sv1888": "Hij legt lagen in een verborgen plaats, gelijk een leeuw in zijn hol; hij legt lagen, om den ellendige te roven; hij rooft den ellendige, als hij hem trekt in zijn net.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 10,
-                    "text": "Hij duikt neer, hij buigt zich; en de arme hoop valt in zijn sterke poten.",
-                    "html": "Hij <sup class=\"note-marker\" data-note=\"23\">23</sup>duikt neer, hij buigt zich; <sup class=\"note-marker\" data-note=\"24\">24</sup>en de arme hoop valt in zijn sterke poten.",
+                    "text": "Hij duikt neer, hij buigt zich; en de armen vallen in zijn sterke poten.",
+                    "html": "Hij <sup class=\"note-marker\" data-note=\"23\">23</sup>duikt neer, hij buigt zich; <sup class=\"note-marker\" data-note=\"24\">24</sup>en de armen vallen in zijn sterke poten.",
                     "sv1888": "Hij duikt neder, hij buigt zich; en de arme hoop valt in zijn sterke poten.",
                     "notes": [
                         {
@@ -3534,7 +3534,7 @@
                         {
                             "marker": "24",
                             "kind": "explanatory",
-                            "text": "arme hoop valt: Of, opdat de arme hoop mag vallen, enz. Anders, en hij overvalt de arme hoop met zijn sterke leden ; voor arme hoop is in het Hebr. armen, in het getal van velen, gevoegd bij het woord, valt, in het getal van een.",
+                            "text": "de armen vallen: Of, de arme hoop valt; of, opdat de arme hoop mag vallen, enz. Anders, en hij overvalt de arme hoop met zijn sterke leden ; voor arme hoop is in het Hebr. armen, in het getal van velen, gevoegd bij het woord, valt, in het getal van een.",
                             "sv1888": "arme hoop valt: Of, opdat de arme hoop moge vallen, enz. Anders, en hij overvalt den armen hoop met zijn sterke leden ; voor armen hoop is in het Hebr. armen, in het getal van velen, gevoegd bij het woord, valt, in het getal van een."
                         }
                     ],
@@ -4873,8 +4873,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "De smarten van degenen, die een andere God begiftigen, zullen vermenigvuldigd worden; ik zal hun drankoffers van bloed niet offeren, en hun namen op mijn lippen niet nemen.",
-                    "html": "De smarten van degenen, die een <sup class=\"note-marker\" data-note=\"6\">6</sup>andere God <sup class=\"note-marker\" data-note=\"7\">7</sup>begiftigen, zullen vermenigvuldigd worden; ik zal <sup class=\"note-marker\" data-note=\"8\">8</sup>hun drankoffers van bloed niet <sup class=\"note-marker\" data-note=\"9\">9</sup>offeren, en hun namen <sup class=\"note-marker\" data-note=\"10\">10</sup>op mijn lippen niet nemen.",
+                    "text": "De smarten van degenen, die een andere god begiftigen, zullen vermenigvuldigd worden; ik zal hun drankoffers van bloed niet offeren, en hun namen op mijn lippen niet nemen.",
+                    "html": "De smarten van degenen, die een <sup class=\"note-marker\" data-note=\"6\">6</sup>andere god <sup class=\"note-marker\" data-note=\"7\">7</sup>begiftigen, zullen vermenigvuldigd worden; ik zal <sup class=\"note-marker\" data-note=\"8\">8</sup>hun drankoffers van bloed niet <sup class=\"note-marker\" data-note=\"9\">9</sup>offeren, en hun namen <sup class=\"note-marker\" data-note=\"10\">10</sup>op mijn lippen niet nemen.",
                     "sv1888": "De smarten dergenen, die een anderen God begiftigen, zullen vermenigvuldigd worden; ik zal hun drankofferen van bloed niet offeren, en hun namen op mijn lippen niet nemen.",
                     "notes": [
                         {
@@ -4947,8 +4947,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "De snoeren zijn mij in liefelijke plaatsen gevallen; ja, een mooie erfenis is mij geworden.",
-                    "html": "De snoeren zijn mij in liefelijke plaatsen gevallen; ja, <sup class=\"note-marker\" data-note=\"13\">13</sup>een mooie erfenis is mij geworden.",
+                    "text": "De snoeren zijn mij in liefelijke plaatsen gevallen; ja, een mooie erfenis is mij ten deel gevallen.",
+                    "html": "De snoeren zijn mij in liefelijke plaatsen gevallen; ja, <sup class=\"note-marker\" data-note=\"13\">13</sup>een mooie erfenis is mij ten deel gevallen.",
                     "sv1888": "De snoeren zijn mij in liefelijke plaatsen gevallen; ja, een schone erfenis is mij geworden.",
                     "notes": [
                         {
@@ -5350,14 +5350,14 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Met hun vet besluiten zij zich, met hun mond spreken zij hoogmoedig.",
-                    "html": "Met hun vet <sup class=\"note-marker\" data-note=\"19\">19</sup>besluiten zij zich, met hun mond spreken zij <sup class=\"note-marker\" data-note=\"20\">20</sup>hoogmoedig.",
+                    "text": "Met hun vet omsluiten zij zich, met hun mond spreken zij hoogmoedig.",
+                    "html": "Met hun vet <sup class=\"note-marker\" data-note=\"19\">19</sup>omsluiten zij zich, met hun mond spreken zij <sup class=\"note-marker\" data-note=\"20\">20</sup>hoogmoedig.",
                     "sv1888": "Met hun vet besluiten zij zich, met hun mond spreken zij hovaardelijk.",
                     "notes": [
                         {
                             "marker": "19",
                             "kind": "explanatory",
-                            "text": "Dat is, bedekken. Verg. Job 15:27 , en Ps. 73:7 .",
+                            "text": "Of, besluiten; dat is, bedekken. Verg. Job 15:27 , en Ps. 73:7 .",
                             "sv1888": "Dat is, bedekken. Verg. Job 15:27 , en Ps. 73:7 . Job 15:27 : Omdat hij zijn aangezicht met zijn vet bedekt heeft, en rimpelen gemaakt om de weekdarmen; Psalmen 73:7 : Hun ogen puilen uit van vet; zij gaan de inbeeldingen des harten te boven."
                         },
                         {
@@ -5856,8 +5856,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "U hebt mijn voetstap ruim gemaakt onder mij, en mijn enkelen hebben niet gewankeld.",
-                    "html": "U hebt mijn voetstap ruim gemaakt onder mij, en mijn enkelen hebben niet gewankeld.",
+                    "text": "U hebt mijn voetstap ruim gemaakt onder mij, en mijn enkels hebben niet gewankeld.",
+                    "html": "U hebt mijn voetstap ruim gemaakt onder mij, en mijn enkels hebben niet gewankeld.",
                     "sv1888": "Gij hebt mijn voetstap ruim gemaakt onder mij, en mijn enkelen hebben niet gewankeld.",
                     "notes": [],
                     "references": []
@@ -9207,8 +9207,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Want Hij versteekt mij in Zijn hut, op de dag van het kwaad; Hij verbergt mij in het verborgene van Zijn tent; Hij verhoogt mij op een rotssteen.",
-                    "html": "Want Hij versteekt mij in Zijn <sup class=\"note-marker\" data-note=\"12\">12</sup>hut, op de dag van <sup class=\"note-marker\" data-note=\"13\">13</sup>het kwaad; Hij verbergt mij in het verborgene van Zijn <sup class=\"note-marker\" data-note=\"14\">14</sup>tent; Hij verhoogt mij op een <sup class=\"note-marker\" data-note=\"15\">15</sup>rotssteen.",
+                    "text": "Want Hij bergt mij in Zijn hut, op de dag van het kwaad; Hij verbergt mij in het verborgene van Zijn tent; Hij verhoogt mij op een rotssteen.",
+                    "html": "Want Hij bergt mij in Zijn <sup class=\"note-marker\" data-note=\"12\">12</sup>hut, op de dag van <sup class=\"note-marker\" data-note=\"13\">13</sup>het kwaad; Hij verbergt mij in het verborgene van Zijn <sup class=\"note-marker\" data-note=\"14\">14</sup>tent; Hij verhoogt mij op een <sup class=\"note-marker\" data-note=\"15\">15</sup>rotssteen.",
                     "sv1888": "Want Hij versteekt mij in Zijn hut, ten dage des kwaads; Hij verbergt mij in het verborgene Zijner tent; Hij verhoogt mij op een rotssteen.",
                     "notes": [
                         {
@@ -10378,8 +10378,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "In Uw hand beveel ik mijn geest; U hebt mij verlost, JAHWEH! U, God van de waarheid!",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>In Uw hand beveel ik mijn <sup class=\"note-marker\" data-note=\"7\">7</sup>geest; U hebt mij verlost, JAHWEH! U, God van <sup class=\"note-marker\" data-note=\"8\">8</sup>de waarheid!",
+                    "text": "In Uw hand vertrouw ik mijn geest toe; U hebt mij verlost, JAHWEH! U, God van de waarheid!",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>In Uw hand vertrouw ik mijn <sup class=\"note-marker\" data-note=\"7\">7</sup>geest toe; U hebt mij verlost, JAHWEH! U, God van <sup class=\"note-marker\" data-note=\"8\">8</sup>de waarheid!",
                     "sv1888": "In Uw hand beveel ik mijn geest; Gij hebt mij verlost, HEERE, Gij, God der waarheid!",
                     "notes": [
                         {
@@ -10700,8 +10700,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "U verbergt hen in het verborgene van Uw aangezicht voor de hoogmoedigheden van de man; U versteekt hen in een hut voor de twist van de tongen.",
-                    "html": "U verbergt hen in het verborgene <sup class=\"note-marker\" data-note=\"29\">29</sup>van Uw aangezicht voor de <sup class=\"note-marker\" data-note=\"30\">30</sup>hoogmoedigheden <sup class=\"note-marker\" data-note=\"31\">31</sup>van de man; U versteekt hen in een hut voor de <sup class=\"note-marker\" data-note=\"32\">32</sup>twist van de tongen.",
+                    "text": "U verbergt hen in het verborgene van Uw aangezicht voor de hoogmoedigheden van de man; U bergt hen in een hut voor de twist van de tongen.",
+                    "html": "U verbergt hen in het verborgene <sup class=\"note-marker\" data-note=\"29\">29</sup>van Uw aangezicht voor de <sup class=\"note-marker\" data-note=\"30\">30</sup>hoogmoedigheden <sup class=\"note-marker\" data-note=\"31\">31</sup>van de man; U bergt hen in een hut voor de <sup class=\"note-marker\" data-note=\"32\">32</sup>twist van de tongen.",
                     "sv1888": "Gij verbergt hen in het verborgene Uws aangezichts voor de hoogmoedigheden des mans; Gij versteekt hen in een hut voor den twist der tongen.",
                     "notes": [
                         {
@@ -11086,8 +11086,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Wees niet gelijk een paard, gelijk een muilezel, dat geen verstand heeft, waarvan men de muil breidelt met toom en bit, opdat het tot u niet zou naderen.",
-                    "html": "Wees niet gelijk een paard, gelijk een muilezel, dat geen verstand heeft, <sup class=\"note-marker\" data-note=\"d\">d</sup>waarvan men de muil breidelt met toom en bit, opdat <sup class=\"note-marker\" data-note=\"18\">18</sup>het tot u niet zou naderen.",
+                    "text": "Wees niet als een paard, als een muilezel, dat geen verstand heeft, waarvan men de muil breidelt met toom en bit, opdat het tot u niet zou naderen.",
+                    "html": "Wees niet als een paard, als een muilezel, dat geen verstand heeft, <sup class=\"note-marker\" data-note=\"d\">d</sup>waarvan men de muil breidelt met toom en bit, opdat <sup class=\"note-marker\" data-note=\"18\">18</sup>het tot u niet zou naderen.",
                     "sv1888": "Weest niet gelijk een paard, gelijk een muilezel, hetwelk geen verstand heeft, welks muil men breidelt met toom en gebit, opdat het tot u niet genake.",
                     "notes": [
                         {
@@ -23062,8 +23062,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Vertrouw niet op onderdrukking, noch op roverij; word niet ijdel, als het vermogen overvloedig aanwast, en zet er het hart niet op.",
-                    "html": "Vertrouw niet op <sup class=\"note-marker\" data-note=\"23\">23</sup>onderdrukking, noch op roverij; word niet <sup class=\"note-marker\" data-note=\"24\">24</sup>ijdel, als <sup class=\"note-marker\" data-note=\"25\">25</sup>het vermogen <sup class=\"note-marker\" data-note=\"26\">26</sup>overvloedig aanwast, en zet er het hart niet op.",
+                    "text": "Vertrouw niet op onderdrukking, noch op roverij; verval niet tot leegheid, als het vermogen overvloedig aanwast, en zet er het hart niet op.",
+                    "html": "Vertrouw niet op <sup class=\"note-marker\" data-note=\"23\">23</sup>onderdrukking, noch op roverij; verval niet <sup class=\"note-marker\" data-note=\"24\">24</sup>tot leegheid, als <sup class=\"note-marker\" data-note=\"25\">25</sup>het vermogen <sup class=\"note-marker\" data-note=\"26\">26</sup>overvloedig aanwast, en zet er het hart niet op.",
                     "sv1888": "Vertrouwt niet op onderdrukking, noch op roverij; wordt niet ijdel, als het vermogen overvloedig aanwast, en zet er het hart niet op.",
                     "notes": [
                         {
@@ -23075,7 +23075,7 @@
                         {
                             "marker": "24",
                             "kind": "explanatory",
-                            "text": "Uzelf bedriegend en bij anderen voor dwaas geacht, omdat u u op ijdele dingen verlaat. Verg. Ps. 31:7 .",
+                            "text": "Of, word niet ijdel; uzelf bedriegend en bij anderen voor dwaas geacht, omdat u u op ijdele dingen verlaat. Verg. Ps. 31:7 .",
                             "sv1888": "Uzelven bedriegende en bij anderen voor dwaas geacht, omdat gij u op ijdele dingen verlaat. Verg. Ps. 31:7 . Psalmen 31:7 : Ik haat degenen, die op valse ijdelheden acht nemen, en ik betrouw op den HEERE."
                         },
                         {
@@ -36497,8 +36497,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "U overstroomt hen; zij zijn gelijk een slaap; in de morgenstond zijn zij gelijk het gras, dat verandert;",
-                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup>U overstroomt hen; zij zijn gelijk een slaap; <sup class=\"note-marker\" data-note=\"11\">11</sup>in de morgenstond zijn zij gelijk het gras, dat verandert;",
+                    "text": "U overstroomt hen; zij zijn als een slaap; in de morgenstond zijn zij als het gras, dat verandert;",
+                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup>U overstroomt hen; zij zijn als een slaap; <sup class=\"note-marker\" data-note=\"11\">11</sup>in de morgenstond zijn zij als het gras, dat verandert;",
                     "sv1888": "Gij overstroomt hen; zij zijn gelijk een slaap; in den morgenstond zijn zij gelijk het gras, dat verandert;",
                     "notes": [
                         {
@@ -40782,8 +40782,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "De dagen van de mens zijn als het gras, gelijk een bloem van het veld, zo bloeit hij.",
-                    "html": "De <sup class=\"note-marker\" data-note=\"c\">c</sup>dagen van de mens zijn als <sup class=\"note-marker\" data-note=\"16\">16</sup>het gras, <sup class=\"note-marker\" data-note=\"d\">d</sup>gelijk een bloem van het veld, zo bloeit hij.",
+                    "text": "De dagen van de mens zijn als het gras, als een bloem van het veld, zo bloeit hij.",
+                    "html": "De <sup class=\"note-marker\" data-note=\"c\">c</sup>dagen van de mens zijn als <sup class=\"note-marker\" data-note=\"16\">16</sup>het gras, <sup class=\"note-marker\" data-note=\"d\">d</sup>als een bloem van het veld, zo bloeit hij.",
                     "sv1888": "De dagen des mensen zijn als het gras, gelijk een bloem des velds, alzo bloeit hij.",
                     "notes": [
                         {
@@ -46435,8 +46435,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Ik ga heen gelijk een schaduw, wanneer zij zich neigt; ik word omgedreven als een sprinkhaan.",
-                    "html": "Ik ga heen gelijk een schaduw, <sup class=\"note-marker\" data-note=\"39\">39</sup>wanneer zij zich neigt; ik word <sup class=\"note-marker\" data-note=\"40\">40</sup>omgedreven <sup class=\"note-marker\" data-note=\"41\">41</sup>als een sprinkhaan.",
+                    "text": "Ik ga heen als een schaduw, wanneer zij zich neigt; ik word omgedreven als een sprinkhaan.",
+                    "html": "Ik ga heen als een schaduw, <sup class=\"note-marker\" data-note=\"39\">39</sup>wanneer zij zich neigt; ik word <sup class=\"note-marker\" data-note=\"40\">40</sup>omgedreven <sup class=\"note-marker\" data-note=\"41\">41</sup>als een sprinkhaan.",
                     "sv1888": "Ik ga heen gelijk een schaduw, wanneer zij zich neigt; ik worde omgedreven als een sprinkhaan.",
                     "notes": [
                         {
@@ -46734,8 +46734,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "JAHWEH heeft gezworen, en het zal Hem niet berouwen: U bent Priester in eeuwigheid, naar de ordening van Melchizedek.",
-                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup>JAHWEH heeft gezworen, en het zal Hem niet berouwen: <sup class=\"note-marker\" data-note=\"18\">18</sup><span class=\"god-speaks\"><i>U <span class=\"ov-added\">bent</span> <sup class=\"note-marker\" data-note=\"19\">19</sup>Priester in <sup class=\"note-marker\" data-note=\"a\">a</sup>eeuwigheid, <sup class=\"note-marker\" data-note=\"20\">20</sup>naar de ordening van Melchizedek.</i></span>",
+                    "text": "JAHWEH heeft gezworen, en het zal Hem niet berouwen: U bent Priester in eeuwigheid, naar de orde van Melchizedek.",
+                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup>JAHWEH heeft gezworen, en het zal Hem niet berouwen: <sup class=\"note-marker\" data-note=\"18\">18</sup><span class=\"god-speaks\"><i>U <span class=\"ov-added\">bent</span> <sup class=\"note-marker\" data-note=\"19\">19</sup>Priester in <sup class=\"note-marker\" data-note=\"a\">a</sup>eeuwigheid, <sup class=\"note-marker\" data-note=\"20\">20</sup>naar de orde van Melchizedek.</i></span>",
                     "sv1888": "De HEERE heeft gezworen, en het zal Hem niet berouwen: Gij zijt Priester in eeuwigheid, naar de ordening van Melchizedek.",
                     "notes": [
                         {
@@ -46765,7 +46765,7 @@
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "naar de ordening: Of, naar de wijze van, of zoals Melchizedek; die begin van de dagen noch einde van het leven had; idem, zoals Melchizedek een koning en ook een priester geweest is, Gen. 14:18 , zo ook Jezus Christus, van wie Melchizedek het voorbeeld geweest is.",
+                            "text": "naar de orde: Of, naar de wijze van, of zoals Melchizedek; die begin van de dagen noch einde van het leven had; idem, zoals Melchizedek een koning en ook een priester geweest is, Gen. 14:18 , zo ook Jezus Christus, van wie Melchizedek het voorbeeld geweest is.",
                             "sv1888": "naar de ordening: Of, naar de wijze van, of gelijk Melchizedek; die begin der dagen noch einde des levens had; idem, gelijk Melchizedek een koning en ook een priester geweest is, Gen. 14:18 , alzo ook Jezus Christus, wiens voorbeeld Melchizedek geweest is. Genesis 14:18 : En Melchizedek, koning van Salem, bracht voort brood en wijn; en hij was een priester des allerhoogsten Gods."
                         }
                     ],
@@ -54199,8 +54199,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zo ik mijn ziel niet heb gezet en stil gehouden, gelijk een gespeend kind bij zijn moeder! Mijn ziel is als een gespeend kind in mij.",
-                    "html": "<sup class=\"note-marker\" data-note=\"4\">4</sup>Zo ik mijn ziel niet heb gezet en stil gehouden, gelijk een gespeend kind bij zijn moeder! Mijn ziel is <sup class=\"note-marker\" data-note=\"5\">5</sup>als een gespeend kind in mij.",
+                    "text": "Zo ik mijn ziel niet heb gezet en stil gehouden, als een gespeend kind bij zijn moeder! Mijn ziel is als een gespeend kind in mij.",
+                    "html": "<sup class=\"note-marker\" data-note=\"4\">4</sup>Zo ik mijn ziel niet heb gezet en stil gehouden, als een gespeend kind bij zijn moeder! Mijn ziel is <sup class=\"note-marker\" data-note=\"5\">5</sup>als een gespeend kind in mij.",
                     "sv1888": "Zo ik mijn ziel niet heb gezet en stil gehouden, gelijk een gespeend kind bij zijn moeder! Mijn ziel is als een gespeend kind in mij.",
                     "notes": [
                         {

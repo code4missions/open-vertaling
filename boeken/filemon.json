@@ -331,8 +331,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Ik bid u dan voor mijn zoon, die ik in mijn banden heb geteeld, namelijk Onesimus;",
-                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup>Ik bid u dan voor <sup class=\"note-marker\" data-note=\"23\">23</sup>mijn <sup class=\"note-marker\" data-note=\"f\">f</sup>zoon, die ik in mijn banden <sup class=\"note-marker\" data-note=\"24\">24</sup>heb geteeld, namelijk Onesimus;",
+                    "text": "Ik bid u dan voor mijn zoon, die ik in mijn banden heb verwekt, namelijk Onesimus;",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup>Ik bid u dan voor <sup class=\"note-marker\" data-note=\"23\">23</sup>mijn <sup class=\"note-marker\" data-note=\"f\">f</sup>zoon, die ik in mijn banden <sup class=\"note-marker\" data-note=\"24\">24</sup>heb verwekt, namelijk Onesimus;",
                     "sv1888": "Ik bid u dan voor mijn zoon, denwelken ik in mijn banden heb geteeld, namelijk Onesimus;",
                     "notes": [
                         {
@@ -344,7 +344,7 @@
                         {
                             "marker": "24",
                             "kind": "explanatory",
-                            "text": "heb geteeld: Of, gewonnen, gegenereerd; dat is, door het Evangelie heb bekeerd.",
+                            "text": "heb verwekt: Of, geteeld, gewonnen, gegenereerd; dat is, door het Evangelie heb bekeerd.",
                             "sv1888": "24 heb geteeld: Of, gewonnen, gegenereerd; dat is, door het Evangelie heeft bekeerd."
                         },
                         {
@@ -557,14 +557,14 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En als hij u iets verongelijkt heeft, of schuldig is, reken dat mij toe.",
-                    "html": "En als hij u <sup class=\"note-marker\" data-note=\"43\">43</sup>iets verongelijkt heeft, of schuldig is, <sup class=\"note-marker\" data-note=\"44\">44</sup>reken dat mij toe.",
+                    "text": "En als hij u in iets benadeeld heeft, of schuldig is, reken dat mij toe.",
+                    "html": "En als hij u <sup class=\"note-marker\" data-note=\"43\">43</sup>in iets benadeeld heeft, of schuldig is, <sup class=\"note-marker\" data-note=\"44\">44</sup>reken dat mij toe.",
                     "sv1888": "En indien hij u iets verongelijkt heeft, of schuldig is, reken dat mij toe.",
                     "notes": [
                         {
                             "marker": "43",
                             "kind": "explanatory",
-                            "text": "iets verongelijkt: Zo verzacht hij de misdaad van ontvreemding of dieverij, met een algemeen en zachter woord, zoals ook vers 11 en vers 15. Evenzo troostte ook Jozef zijn broeders; Gen. 45:5.",
+                            "text": "in iets benadeeld: Of, iets verongelijkt; zo verzacht hij de misdaad van ontvreemding of dieverij, met een algemeen en zachter woord, zoals ook vers 11 en vers 15. Evenzo troostte ook Jozef zijn broeders; Gen. 45:5.",
                             "sv1888": "43 iets verongelijkt: Zo verzacht hij de misdaad van ontvreemding of dieverij, met een algemeen en zachter woord, gelijk ook vers 11 en vers 15. Desgelijks vertroostte ook Jozef zijn broeders; Gen. 45:5. Filemon 1:11: Die eertijds u onnut was, maar nu u en mij zeer nuttig; denwelken ik wedergezonden heb. Filemon 1:15: Want wellicht is hij daarom voor een kleinen tijd van u gescheiden geweest, opdat gij hem eeuwig zoudt weder hebben. Genesis 45:5: Maar nu, weest niet bekommerd, en de toorn ontsteke niet in uw ogen, omdat gij mij hierheen verkocht hebt; want God heeft mij voor uw aangezicht gezonden, tot behoudenis des levens."
                         },
                         {

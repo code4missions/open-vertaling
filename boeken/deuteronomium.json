@@ -2589,8 +2589,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Uw ogen hebben gezien, wat God om Baäl-Peor gedaan heeft; want elke man, die Baäl-Peor navolgde, die heeft JAHWEH, uw God, uit het midden van u weggevaagd.",
-                    "html": "Uw ogen hebben gezien, wat God <sup class=\"note-marker\" data-note=\"1\">1</sup>om <sup class=\"note-marker\" data-note=\"c\">c</sup>Baäl-Peor gedaan heeft; want elke man, die Baäl-Peor navolgde, die heeft JAHWEH, uw God, uit het midden van u weggevaagd.",
+                    "text": "Uw ogen hebben gezien, wat God om Baäl-Peor gedaan heeft; want elke man, die Baäl-Peor navolgde, hem heeft JAHWEH, uw God, uit het midden van u weggevaagd.",
+                    "html": "Uw ogen hebben gezien, wat God <sup class=\"note-marker\" data-note=\"1\">1</sup>om <sup class=\"note-marker\" data-note=\"c\">c</sup>Baäl-Peor gedaan heeft; want elke man, die Baäl-Peor navolgde, hem heeft JAHWEH, uw God, uit het midden van u weggevaagd.",
                     "sv1888": "Uw ogen hebben gezien, wat God om Baäl-peor gedaan heeft; want alle man, die Baäl-peor navolgde, dien heeft de HEERE, uw God, uit het midden van u verdaan.",
                     "notes": [
                         {
@@ -22378,14 +22378,14 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En er stond geen profeet meer op in Israël, zoals Mozes, die JAHWEH gekend had, van aangezicht tot aangezicht,",
-                    "html": "En er stond geen profeet meer op in Israël, zoals Mozes, <sup class=\"note-marker\" data-note=\"23\">23</sup>die JAHWEH gekend had, <sup class=\"note-marker\" data-note=\"24\">24</sup>van aangezicht tot aangezicht,",
+                    "text": "En er stond geen profeet meer op in Israël, zoals Mozes, die door JAHWEH gekend was, van aangezicht tot aangezicht,",
+                    "html": "En er stond geen profeet meer op in Israël, zoals Mozes, <sup class=\"note-marker\" data-note=\"23\">23</sup>die door JAHWEH gekend was, <sup class=\"note-marker\" data-note=\"24\">24</sup>van aangezicht tot aangezicht,",
                     "sv1888": "En er stond geen profeet meer op in Israël, gelijk Mozes, dien de HEERE gekend had, van aangezicht tot aangezicht,",
                     "notes": [
                         {
                             "marker": "23",
                             "kind": "explanatory",
-                            "text": "die JAHWEH gekend had: Anders, die JAHWEH, enz.",
+                            "text": "die door JAHWEH gekend was: Anders, die JAHWEH gekend had.",
                             "sv1888": "dien de HEERE gekend had: Anders, die den HEERE, enz."
                         },
                         {
