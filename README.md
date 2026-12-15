@@ -32,7 +32,6 @@ Twee onderdelen hebben een eigen bron en eigen voorwaarden:
 
 ```
 versie.json                 het versienummer van deze export, met aantallen
-versies.json                alle versies, nieuwste eerst, met wat er wijzigde
 boeken.json                 de 82 boeken in volgorde, met aantal hoofdstukken en verzen
 boeken/<slug>.json          één bestand per boek: de tekst met alles wat erbij hoort
 grondtekst/<slug>.json      de grondtekst per vers, woord voor woord
@@ -46,8 +45,7 @@ De `slug` is de naam van het boek in kleine letters zonder spaties: `genesis`, `
 `johannes`, `openbaring`. `boeken.json` geeft ze allemaal. `testament` is `OT`, `NT` of `AP`
 (de apocriefe boeken).
 
-In `versie.json` staan `version` (het versienummer), `publishedAt` (wanneer die versie
-verscheen, UTC), `message` (wat er in die versie wijzigde) en de aantallen boeken,
+In `versie.json` staan `version` (het versienummer) en de aantallen boeken,
 hoofdstukken, verzen, kanttekeningen en verwijzingen. Wie de tekst overneemt, kan aan
 `version` zien of er iets nieuws is.
 
@@ -182,8 +180,7 @@ CC BY-SA 4.0 en niet onder CC0; neem je het over, vermeld dan de bron.
 ## Versies
 
 De OpenVertaling wordt doorlopend verbeterd. Elke gepubliceerde wijziging hoogt het
-versienummer op (1.0.58 → 1.0.59). `versie.json` zegt welke versie hier staat, `versies.json`
-wat er per versie wijzigde. Deze repository wordt regelmatig bijgewerkt vanaf
+versienummer op (1.0.58 → 1.0.59). `versie.json` zegt welke versie hier staat. Deze repository wordt regelmatig bijgewerkt vanaf
 openvertaling.nl; de geschiedenis van deze repository laat per vers zien wat er veranderd is.
 
 De tekst op openvertaling.nl is de bron. Deze bestanden worden daaruit gemaakt; een

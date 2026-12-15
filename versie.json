@@ -1,9 +1,7 @@
 {
     "edition": "ov",
     "name": "OpenVertaling",
-    "version": "1.0.175",
-    "publishedAt": "2026-12-14T13:51:26Z",
-    "message": "Kanttekeningen gelijkgetrokken met de tekst: 'toekomst' in de zin van komst is 'komst' geworden (27 kanttekeningen, o.a. bij Matt. 17:1 en 1 Kor. 1:7); kanttekening 30 bij Joh. 13:23 'bijzonder geliefd werd'.",
+    "version": "1.0.195",
     "license": "CC0 1.0 (publiek domein)",
     "source": "https://openvertaling.nl",
     "books": 82,

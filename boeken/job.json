@@ -506,8 +506,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "En hij zei: Naakt ben ik uit mijn moeders buik gekomen, en naakt zal ik daarheen terugkeren. JAHWEH heeft gegeven, en JAHWEH heeft genomen; de Naam van JAHWEH zij geloofd!",
-                    "html": "En hij zei: <sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"direct-speech\"><i>Naakt ben ik uit mijn moeders buik gekomen, en naakt zal ik <sup class=\"note-marker\" data-note=\"46\">46</sup>daarheen terugkeren. JAHWEH heeft gegeven, en <sup class=\"note-marker\" data-note=\"47\">47</sup>JAHWEH heeft genomen; de Naam van JAHWEH zij <sup class=\"note-marker\" data-note=\"48\">48</sup>geloofd!</i></span>",
+                    "text": "En hij zei: Naakt ben ik uit de schoot van mijn moeder gekomen, en naakt zal ik daarheen terugkeren. JAHWEH heeft gegeven, en JAHWEH heeft genomen; de Naam van JAHWEH zij geloofd!",
+                    "html": "En hij zei: <sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"direct-speech\"><i>Naakt ben ik uit de schoot van mijn moeder gekomen, en naakt zal ik <sup class=\"note-marker\" data-note=\"46\">46</sup>daarheen terugkeren. JAHWEH heeft gegeven, en <sup class=\"note-marker\" data-note=\"47\">47</sup>JAHWEH heeft genomen; de Naam van JAHWEH zij <sup class=\"note-marker\" data-note=\"48\">48</sup>geloofd!</i></span>",
                     "sv1888": "En hij zeide: Naakt ben ik uit mijner moeders buik gekomen, en naakt zal ik daarhenen wederkeren. De HEERE heeft gegeven, en de HEERE heeft genomen; de Naam des HEEREN zij geloofd!",
                     "notes": [
                         {
@@ -1284,8 +1284,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Daar zijn de gebondenen samen in rust; zij horen de stem van de drijver niet.",
-                    "html": "<span class=\"direct-speech\"><i>Daar zijn de <sup class=\"note-marker\" data-note=\"30\">30</sup>gebondenen samen in rust; zij horen de stem van <sup class=\"note-marker\" data-note=\"31\">31</sup>de drijver niet.</i></span>",
+                    "text": "Daar zijn de gebondenen samen in rust; zij horen de stem van de onderdrukker niet.",
+                    "html": "<span class=\"direct-speech\"><i>Daar zijn de <sup class=\"note-marker\" data-note=\"30\">30</sup>gebondenen samen in rust; zij horen de stem van <sup class=\"note-marker\" data-note=\"31\">31</sup>de onderdrukker niet.</i></span>",
                     "sv1888": "Daar zijn de gebondenen te zamen in rust; zij horen de stem des drijvers niet.",
                     "notes": [
                         {
@@ -4208,7 +4208,7 @@
                         {
                             "marker": "56",
                             "kind": "explanatory",
-                            "text": "En waarom: Hij wil zeggen: Als het voorgeven van mijn vrienden waarachtig is, dat ik omwille van mijn zonden zo geplaagd ben [hoewel mijn consciëntie anders getuigt], waarom vergeeft U mij die zonde niet, opdat ik niet langer zo geplaagd word? Want ik zal nu haast sterven, zodat U, als U mij hier zoekt om mij nog wel te doen, mij niet zult vinden.",
+                            "text": "En waarom: Hij wil zeggen: Als het voorgeven van mijn vrienden waarachtig is, dat ik omwille van mijn zonden zo geplaagd ben [hoewel mijn geweten anders getuigt], waarom vergeeft U mij die zonde niet, opdat ik niet langer zo geplaagd word? Want ik zal nu haast sterven, zodat U, als U mij hier zoekt om mij nog wel te doen, mij niet zult vinden.",
                             "sv1888": "En waarom: Hij wil zeggen: Indien het voorgeven mijner vrienden waarachtig is, dat ik om mijner zonden wil aldus geplaagd ben [hoewel mijn consciëntie anders getuigt], waarom vergeeft Gij mij die zonde niet, opdat ik niet langer aldus geplaagd worde? Want ik zal nu haast sterven, zodat Gij, mij alhier zoekende om mij nog wel te doen, mij niet zult vinden."
                         },
                         {
@@ -5808,7 +5808,7 @@
                         {
                             "marker": "67",
                             "kind": "explanatory",
-                            "text": "bij mij: Dat is, mijn eigen consciëntie, gevoel en bevinding. Anders, zo ben ik niet bij mijzelf.",
+                            "text": "bij mij: Dat is, mijn eigen geweten, gevoel en bevinding. Anders, zo ben ik niet bij mijzelf.",
                             "sv1888": "bij mij: Dat is, mijn eigen consciëntie, gevoel en bevinding. Anders, aldus ben ik niet bij mijzelven."
                         }
                     ],
@@ -5876,7 +5876,7 @@
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "Dat is, welke de reden is van de twist. Want ik heb U gevreesd en gediend met een goede consciëntie, en evenwel hebt U mij al deze ellende laten overkomen.",
+                            "text": "Dat is, welke de reden is van de twist. Want ik heb U gevreesd en gediend met een goed geweten, en evenwel hebt U mij al deze ellende laten overkomen.",
                             "sv1888": "Dat is, welke de reden is van den twist. Want ik heb U gevreesd en gediend met een goede consciëntie, en evenwel hebt Gij mij al deze ellende laten overkomen."
                         }
                     ],
@@ -6297,8 +6297,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Ik zou zijn, alsof ik niet geweest was; van moeders buik zou ik tot het graf gebracht zijn geweest.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zou zijn, alsof ik niet geweest was; van <sup class=\"note-marker\" data-note=\"38\">38</sup>moeders buik zou ik tot het graf gebracht zijn geweest.</i></span>",
+                    "text": "Ik zou zijn, alsof ik niet geweest was; van de moederschoot zou ik tot het graf gebracht zijn geweest.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zou zijn, alsof ik niet geweest was; van <sup class=\"note-marker\" data-note=\"38\">38</sup>de moederschoot zou ik tot het graf gebracht zijn geweest.</i></span>",
                     "sv1888": "Ik zou zijn, alsof ik niet geweest ware; van moeders buik zou ik tot het graf gebracht zijn geweest.",
                     "notes": [
                         {
@@ -7258,7 +7258,7 @@
                         {
                             "marker": "19",
                             "kind": "explanatory",
-                            "text": "Te weten, niet met rede en spraak, die zij niet hebben, maar met hun doen en wat hun wedervaart. Zo in het volgende.",
+                            "text": "Te weten, niet met rede en spraak, die zij niet hebben, maar met hun doen en wat hun overkomt. Zo in het volgende.",
                             "sv1888": "Te weten, niet met rede en spraak, die zij niet hebben, maar met hun doen en hetgeen hun wedervaart. Alzo in het volgende."
                         }
                     ],
@@ -7926,7 +7926,7 @@
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "en ben belust: Hiermee ziet hij op wat Zofar gezegd had, boven, Job 11:5 . Hij wil zeggen dat hij liever met God zou handelen dan met deze zijn vrienden. Want God, Die op Jobs consciëntie ziet, zou hem beter verstaan dan deze, die hem als een huichelaar achtten, en het recht van God met kwade redenen verdedigden.",
+                            "text": "en ben belust: Hiermee ziet hij op wat Zofar gezegd had, boven, Job 11:5 . Hij wil zeggen dat hij liever met God zou handelen dan met deze zijn vrienden. Want God, Die op Jobs geweten ziet, zou hem beter verstaan dan deze, die hem als een huichelaar achtten, en het recht van God met kwade redenen verdedigden.",
                             "sv1888": "en ben belust: Hiermede ziet hij op hetgeen dat Zofar gezegd had, boven, Job 11:5 . Hij wil zeggen dat hij liever met God zou handelen dan met deze zijne vrienden. Want God, op Jobs consciëntie ziende, zou hem beter verstaan dan dezen, die hem als een huichelaar achtende, het recht Gods met kwade redenen verdedigden. Job 11:5 : Maar gewisselijk, och, of God sprak, en Zijn lippen tegen u opende;"
                         }
                     ],
@@ -8300,7 +8300,7 @@
                         {
                             "marker": "34",
                             "kind": "explanatory",
-                            "text": "Te weten, waarvoor u mij houdt, hoewel ten onrechte, zoals God mijn hart kent en mij mijn consciëntie getuigt; vergelijk boven, Job 8:13 , en de aantekening.",
+                            "text": "Te weten, waarvoor u mij houdt, hoewel ten onrechte, zoals God mijn hart kent en mij mijn geweten getuigt; vergelijk boven, Job 8:13 , en de aantekening.",
                             "sv1888": "Te weten, waarvoor gij mij houdt, hoewel ten onrechte, gelijk God mijn hart kent en mij mijn consciëntie getuigt; vergelijk boven, Job 8:13 , en de aantekening. Job 8:13 : Alzo zijn de paden van allen, die God vergeten; en de verwachting des huichelaars zal vergaan."
                         }
                     ],
@@ -8384,7 +8384,7 @@
                         {
                             "marker": "41",
                             "kind": "explanatory",
-                            "text": "dan zal ik: Dat is, ik zal mij voor U niet versteken of zoek maken, maar zal mij vrijmoedig vertonen om mijn recht te verdedigen.",
+                            "text": "dan zal ik: Dat is, ik zal mij voor U niet verbergen of zoek maken, maar zal mij vrijmoedig vertonen om mijn recht te verdedigen.",
                             "sv1888": "dan zal ik: Dat is, ik zal mij voor U niet versteken of zoek maken, maar zal mij vrijmoediglijk vertonen om mijn recht te verdedigen."
                         }
                     ],
@@ -10009,7 +10009,7 @@
                         {
                             "marker": "38",
                             "kind": "explanatory",
-                            "text": "Te weten, die hem zijn consciëntie zal aanjagen, door hem zijn boosheden voor te stellen en te dreigen met Gods rechtvaardig oordeel. Vergelijk Lev. 26:36 , en Deut. 28:65 .",
+                            "text": "Te weten, die hem zijn geweten zal aanjagen, door hem zijn boosheden voor te stellen en te dreigen met Gods rechtvaardig oordeel. Vergelijk Lev. 26:36 , en Deut. 28:65 .",
                             "sv1888": "Te weten, die hem zijn consciëntie zal aanjagen, hem voorstellende zijn boosheden en dreigende met Gods rechtvaardig oordeel. Vergelijk Lev. 26:36 , en Deut. 28:65 . Leviticus 26:36 : En aangaande de overgeblevenen onder u, Ik zal in hun hart een wekigheid in de landen hunner vijanden laten komen; zodat het geruis van een gedreven blad hen jagen zal, en zij zullen vlieden, gelijk men vliedt voor een zwaard, en zullen vallen, waar niemand is, die jaagt. Deuteronomium 28:65 : Daartoe zult gij onder dezelve volken niet stil zijn, en uw voetzool zal geen rust hebben; want de HEERE zal u aldaar een bevend hart geven, en bezwijking der ogen, en mattigheid der ziel."
                         },
                         {
@@ -10980,7 +10980,7 @@
                         {
                             "marker": "45",
                             "kind": "explanatory",
-                            "text": "mijn Getuige: Hij verstaat hiermee God, die van zijn consciëntie en onschuld ten volle getuigenis geven kon. Deze noemt hij ook meteen zijn medegetuige; want hij zegt hetzelfde tweemaal.",
+                            "text": "mijn Getuige: Hij verstaat hiermee God, die van zijn geweten en onschuld ten volle getuigenis geven kon. Deze noemt hij ook meteen zijn medegetuige; want hij zegt hetzelfde tweemaal.",
                             "sv1888": "mijn Getuige: Hij verstaat hiermede God, die van zijn consciëntie en onschuld ten volle getuigenis geven kon. Dezen noemt hij ook terstond zijn medegetuige; want hij zegt hetzelfde tweemaal."
                         },
                         {
@@ -11200,7 +11200,7 @@
                         {
                             "marker": "11",
                             "kind": "explanatory",
-                            "text": "hun hart: Anders: het verstand hebt u voor hun hart verborgen. Hij spreekt van zijn vrienden, die hem onverstandig troostten. Het hart van het verstand te versteken, of te verbergen, is zoveel als te maken dat het hart van de mens de ware wijsheid niet begrijpt.",
+                            "text": "hun hart: Anders: het verstand hebt u voor hun hart verborgen. Hij spreekt van zijn vrienden, die hem onverstandig troostten. Het hart van het verstand te verstoppen, of te verbergen, is zoveel als te maken dat het hart van de mens de ware wijsheid niet begrijpt.",
                             "sv1888": "hun hart: Anders: het verstand hebt gij voor hun hart verborgen. Hij spreekt van zijn vrienden, die hem onverstandiglijk troostten. Het hart van het verstand te versteken, of te verbergen, is zoveel als te maken dat het hart des mensen de ware wijsheid niet begrijpt."
                         },
                         {
@@ -11221,7 +11221,7 @@
                         {
                             "marker": "13",
                             "kind": "explanatory",
-                            "text": "Job schijnt hiermee voor te komen dat zijn vrienden hem hadden mogen tegenwerpen, zo: Het schijnt dat u ons versmaadt, omdat wij u bestraffen; wilt u dan dat wij u pluimstrijken? Job antwoordt dat hij dat niet wil, omdat God een vijand is van de vleiers; of hij dreigt hier zijn vrienden, omdat zij het recht van God voorspraken, meer door aanzien van Gods persoon dan door een verstandig begrip van het recht van de zaak, boven, Job 13:7 , ja ook omdat zij hem schenen te vleien, als zij hem wilden troosten met tijdelijke zegen zo hij zich kwam te bekeren; zie boven, Job 5:20 , 5:21 , enz., en Job 8:5 , enz. en Job 11:15 , 11:16 , enz.",
+                            "text": "Job schijnt hiermee voor te komen dat zijn vrienden hem hadden mogen tegenwerpen, zo: Het schijnt dat u ons versmaadt, omdat wij u bestraffen; wilt u dan dat wij u vleien? Job antwoordt dat hij dat niet wil, omdat God een vijand is van de vleiers; of hij dreigt hier zijn vrienden, omdat zij het recht van God voorspraken, meer door aanzien van Gods persoon dan door een verstandig begrip van het recht van de zaak, boven, Job 13:7 , ja ook omdat zij hem schenen te vleien, als zij hem wilden troosten met tijdelijke zegen zo hij zich kwam te bekeren; zie boven, Job 5:20 , 5:21 , enz., en Job 8:5 , enz. en Job 11:15 , 11:16 , enz.",
                             "sv1888": "Job schijnt hiermede voor te komen dat zijn vrienden hem hadden mogen tegenwerpen, aldus: Het schijnt dat gij ons versmaadt, omdat wij u bestraffen; wilt gij dan dat wij u pluimstrijken? Job antwoordt dat hij dat niet wil, omdat God een vijand is der vleiers; of hij dreigt hier zijn vrienden, omdat zij het recht Gods voorspraken, meer door aanzien van Gods persoon dan door een verstandig begrip van het recht der zaak, boven, Job 13:7 , ja ook omdat zij hem schenen te vleien, als zij hem wilden vertroosten met tijdelijken zegen zo hij zich kwam te bekeren; zie boven, Job 5:20 , 5:21 , enz., en Job 8:5 , enz. en Job 11:15 , 11:16 , enz. Job 13:7 : Zult gij voor God onrecht spreken, en zult gij voor Hem bedriegerij spreken? Job 5:20 : In den honger zal Hij u verlossen van den dood, en in den oorlog van het geweld des zwaards. Job 5:21 : Tegen den gesel der tong zult gij verborgen wezen, en gij zult niet vrezen voor de verwoesting, als zij komt. Job 8:5 : Maar indien gij naar God vroeg zoekt, en tot den Almachtige om genade bidt; Job 11:15 : Want dan zult gij uw aangezicht opheffen uit de gebreken, en zult vast wezen, en niet vrezen. Job 11:16 : Want gij zult de moeite vergeten, en harer gedenken als der wateren, die voorbijgegaan zijn."
                         },
                         {
@@ -11337,7 +11337,7 @@
                         {
                             "marker": "24",
                             "kind": "explanatory",
-                            "text": "zal zijn weg vasthouden: Dat is, van zijn vroomheid niet afwijken om de tegenslag, die hem, of andere vromen, wedervaart. Zo toont Job dat hij met zijn redenen de vrees voor God niet verminderde, of wegnam, zoals Elifaz hem verweten had; boven, Job 15:4 .",
+                            "text": "zal zijn weg vasthouden: Dat is, van zijn vroomheid niet afwijken om de tegenslag, die hem, of andere vromen, overkomt. Zo toont Job dat hij met zijn redenen de vrees voor God niet verminderde, of wegnam, zoals Elifaz hem verweten had; boven, Job 15:4 .",
                             "sv1888": "zal zijn weg vasthouden: Dat is, van zijn vroomheid niet afwijken om den tegenspoed, die hem, of andere vromen, wedervaart. Aldus toont Job dat hij met zijn redenen de vreze Gods niet verminderde, of wegnam, gelijk Elifaz hem verweten had; boven, Job 15:4 . Job 15:4 : Ja, gij vernietigt de vreze, en neemt het gebed voor het aangezicht Gods weg."
                         },
                         {
@@ -11815,8 +11815,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Want met zijn voeten zal hij in het net geworpen worden, en zal in het wargaren wandelen.",
-                    "html": "<span class=\"direct-speech\"><i>Want <sup class=\"note-marker\" data-note=\"20\">20</sup>met zijn voeten zal hij in het net geworpen worden, en zal in <sup class=\"note-marker\" data-note=\"21\">21</sup>het wargaren wandelen.</i></span>",
+                    "text": "Want met zijn voeten zal hij in het net geworpen worden, en zal over het vlechtwerk wandelen.",
+                    "html": "<span class=\"direct-speech\"><i>Want <sup class=\"note-marker\" data-note=\"20\">20</sup>met zijn voeten zal hij in het net geworpen worden, en zal over <sup class=\"note-marker\" data-note=\"21\">21</sup>het vlechtwerk wandelen.</i></span>",
                     "sv1888": "Want met zijn voeten zal hij in het net geworpen worden, en zal in het wargaren wandelen.",
                     "notes": [
                         {
@@ -11828,7 +11828,7 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "het wargaren wandelen: Dat is, hij zal gedurig in duizend gevaren wezen.",
+                            "text": "het vlechtwerk wandelen: Dat is, hij zal gedurig in duizend gevaren wezen.",
                             "sv1888": "het wargaren wandelen: Dat is, hij zal geduriglijk in duizend gevaren wezen."
                         }
                     ],
@@ -11905,7 +11905,7 @@
                         {
                             "marker": "26",
                             "kind": "explanatory",
-                            "text": "De beroeringen: Te weten, van de consciëntie en andere uitwendige, die God pleegt te gebruiken om de goddelozen te pijnigen.",
+                            "text": "De beroeringen: Te weten, van het geweten en andere uitwendige, die God pleegt te gebruiken om de goddelozen te pijnigen.",
                             "sv1888": "De beroeringen: Te weten, der consciëntie en andere uitwendige, die God pleegt te gebruiken om de goddelozen te pijnigen."
                         },
                         {
@@ -13836,7 +13836,7 @@
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "tot de mens: Hij wil zeggen: Nee, maar veel meer tot God, die alleen zijn consciëntie zag en zijn onschuld verdedigen kon. De mensen, zoals zijn vrienden, deden hem anders niet dan kwellingen aan.",
+                            "text": "tot de mens: Hij wil zeggen: Nee, maar veel meer tot God, die alleen zijn geweten zag en zijn onschuld verdedigen kon. De mensen, zoals zijn vrienden, deden hem anders niet dan kwellingen aan.",
                             "sv1888": "tot den mens: Hij wil zeggen: Neen, maar veel meer tot God, die alleen zijn consciëntie zag en zijn onschuld verdedigen kon. De mensen, gelijk zijn vrienden, deden hem anders niet dan kwellingen aan."
                         },
                         {
@@ -14643,7 +14643,7 @@
                         {
                             "marker": "68",
                             "kind": "explanatory",
-                            "text": "trekt na zich alle mensen: De zin is, dat hij hen al heeft na hem volgende; want een ieder is gesteld eenmaal te sterven. Hierom, ten aanzien van de lichamelijke dood, wedervaart de boze anders niet dan dat in het algemeen allen moet overkomen.",
+                            "text": "trekt na zich alle mensen: De zin is, dat hij hen al heeft na hem volgende; want een ieder is gesteld eenmaal te sterven. Hierom, ten aanzien van de lichamelijke dood, overkomt de boze anders niet dan dat in het algemeen allen moet overkomen.",
                             "sv1888": "trekt na zich alle mensen: De zin is, dat hij hen al heeft na hem volgende; want een ieder is gesteld eenmaal te sterven. Hierom, ten aanzien van den lichamelijken dood, wedervaart den bozen anders niet dan dat in het algemeen allen moet overkomen."
                         },
                         {
@@ -15754,7 +15754,7 @@
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "Alsof hij zei: Hoewel ik een goede consciëntie heb, toch omdat het Hem belieft mij zo te bezoeken, wie kan er tegen? wie zal daarover rekenschap van Hem eisen? Zie boven, Job 9:12 , en Job 11:10 ; Rom. 9:19 .",
+                            "text": "Alsof hij zei: Hoewel ik een goed geweten heb, toch omdat het Hem belieft mij zo te bezoeken, wie kan er tegen? wie zal daarover rekenschap van Hem eisen? Zie boven, Job 9:12 , en Job 11:10 ; Rom. 9:19 .",
                             "sv1888": "Alsof hij zeide: Ofschoon ik een goede consciëntie heb, nochtans dewijl het Hem belieft mij aldus te bezoeken, wie kan er tegen? wie zal daarover rekenschap van Hem eisen? Zie boven, Job 9:12 , en Job 11:10 ; Rom. 9:19 . Job 9:12 : Zie, Hij zal roven, wie zal het Hem doen wedergeven? Wie zal tot Hem zeggen: Wat doet Gij? Job 11:10 : Indien Hij voorbijgaat, opdat Hij overlevere of vergadere, wie zal dan Hem afkeren? Romeinen 9:19 : Gij zult dan tot mij zeggen: Wat klaagt Hij dan nog? Want wie heeft Zijn wil wederstaan?"
                         },
                         {
@@ -17589,7 +17589,7 @@
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "Te weten, van mijn onstrafbaar leven voor de mensen en mijn goede consciëntie voor God, zoveel betreft de zonden, waarmee ik bezwaard word.",
+                            "text": "Te weten, van mijn onstrafbaar leven voor de mensen en mijn goede geweten voor God, zoveel betreft de zonden, waarmee ik bezwaard word.",
                             "sv1888": "Te weten, van mijn onstrafbaar leven voor de mensen en mijn goede consciëntie voor God, zoveel aangaat de zonden, waarmede ik bezwaard word."
                         },
                         {
@@ -17624,8 +17624,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Want wat is de verwachting van de huichelaar, als hij zal gierig geweest zijn, wanneer God zijn ziel zal uittrekken?",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"direct-speech\"><i>Want wat <span class=\"ov-added\">is</span> de verwachting van <sup class=\"note-marker\" data-note=\"16\">16</sup>de huichelaar, als hij zal gierig geweest zijn, wanneer God zijn ziel zal <sup class=\"note-marker\" data-note=\"17\">17</sup>uittrekken?</i></span>",
+                    "text": "Want wat is de verwachting van de huichelaar, als hij zal hebzuchtig geweest zijn, wanneer God zijn ziel zal uittrekken?",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"direct-speech\"><i>Want wat <span class=\"ov-added\">is</span> de verwachting van <sup class=\"note-marker\" data-note=\"16\">16</sup>de huichelaar, als hij zal hebzuchtig geweest zijn, wanneer God zijn ziel zal <sup class=\"note-marker\" data-note=\"17\">17</sup>uittrekken?</i></span>",
                     "sv1888": "Want wat is de verwachting des huichelaars, als hij zal gierig geweest zijn, wanneer God zijn ziel zal uittrekken?",
                     "notes": [
                         {
@@ -17788,8 +17788,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Zie, u zelf allen hebt het gezien; en waarom wordt u dus door zinloosheid verijdeld?",
-                    "html": "<span class=\"direct-speech\"><i>Zie, u zelf allen <sup class=\"note-marker\" data-note=\"20\">20</sup>hebt het gezien; en waarom wordt u dus door <sup class=\"note-marker\" data-note=\"21\">21</sup>zinloosheid <sup class=\"note-marker\" data-note=\"22\">22</sup>verijdeld?</i></span>",
+                    "text": "Zie, u zelf allen hebt het gezien; en waarom vervalt u dus geheel tot leegheid?",
+                    "html": "<span class=\"direct-speech\"><i>Zie, u zelf allen <sup class=\"note-marker\" data-note=\"20\">20</sup>hebt het gezien; en waarom vervalt u dus geheel <sup class=\"note-marker\" data-note=\"21\">21</sup>tot <sup class=\"note-marker\" data-note=\"22\">22</sup>leegheid?</i></span>",
                     "sv1888": "Ziet, gij zelve allen hebt het gezien; en waarom wordt gij dus door ijdelheid verijdeld?",
                     "notes": [
                         {
@@ -19845,8 +19845,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Ter rechterhand staat de jeugd op, stoten mijn voeten uit, en banen tegen mij hun verderfelijke wegen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"direct-speech\"><i>Ter rechterhand staat de <sup class=\"note-marker\" data-note=\"25\">25</sup>jeugd op, <sup class=\"note-marker\" data-note=\"26\">26</sup>stoten mijn voeten uit, en <sup class=\"note-marker\" data-note=\"27\">27</sup>banen tegen mij hun verderfelijke wegen.</i></span>",
+                    "text": "Ter rechterhand staat de jeugd op, stoten mijn voeten uit, en banen tegen mij hun wegen van verderf.",
+                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"direct-speech\"><i>Ter rechterhand staat de <sup class=\"note-marker\" data-note=\"25\">25</sup>jeugd op, <sup class=\"note-marker\" data-note=\"26\">26</sup>stoten mijn voeten uit, en <sup class=\"note-marker\" data-note=\"27\">27</sup>banen tegen mij hun wegen van verderf.</i></span>",
                     "sv1888": "Ter rechterhand staat de jeugd op, stoten mijn voeten uit, en banen tegen mij hun verderfelijke wegen.",
                     "notes": [
                         {
@@ -20832,8 +20832,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "(Want van mijn jeugd af is hij bij mij opgegroeid, als bij een vader, en van mijn moeders buik af heb ik haar geleid;)",
-                    "html": "<span class=\"direct-speech\"><i>(Want van mijn jeugd af is <sup class=\"note-marker\" data-note=\"26\">26</sup>hij bij mij <sup class=\"note-marker\" data-note=\"27\">27</sup>opgegroeid, als bij een vader, en <sup class=\"note-marker\" data-note=\"28\">28</sup>van mijn moeders buik af heb ik <sup class=\"note-marker\" data-note=\"29\">29</sup>haar <sup class=\"note-marker\" data-note=\"30\">30</sup>geleid;)</i></span>",
+                    "text": "(Want van mijn jeugd af is hij bij mij opgegroeid, als bij een vader, en van de schoot van mijn moeder af heb ik haar geleid;)",
+                    "html": "<span class=\"direct-speech\"><i>(Want van mijn jeugd af is <sup class=\"note-marker\" data-note=\"26\">26</sup>hij bij mij <sup class=\"note-marker\" data-note=\"27\">27</sup>opgegroeid, als bij een vader, en <sup class=\"note-marker\" data-note=\"28\">28</sup>van de schoot van mijn moeder af heb ik <sup class=\"note-marker\" data-note=\"29\">29</sup>haar <sup class=\"note-marker\" data-note=\"30\">30</sup>geleid;)</i></span>",
                     "sv1888": "(Want van mijn jonkheid af is hij bij mij opgetogen, als bij een vader, en van mijner moeders buik af heb ik haar geleid;)",
                     "notes": [
                         {
@@ -21388,7 +21388,7 @@
                         {
                             "marker": "73",
                             "kind": "explanatory",
-                            "text": "Zou ik het niet: Te weten, mij daarmee verblijdend en tentoonstellend, omdat ik, die een goede consciëntie heb, wel weet dat het geen bewijs zou kunnen inhouden, om mij te overtuigen dat ik een huichelaar ben geweest.",
+                            "text": "Zou ik het niet: Te weten, mij daarmee verblijdend en tentoonstellend, omdat ik, die een goed geweten heb, wel weet dat het geen bewijs zou kunnen inhouden, om mij te overtuigen dat ik een huichelaar ben geweest.",
                             "sv1888": "Zou ik het niet: Te weten, mij daarmede verblijdende en tentoonstellende, omdat ik, een goede consciëntie hebbende, wel weet dat het geen bewijs zou kunnen inhouden, om mij te overtuigen dat ik een huichelaar ben geweest."
                         },
                         {
@@ -21558,7 +21558,7 @@
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "Van deze naam is verscheiden gevoelen. Velen menen dat Ram een bekorting van de naam is voor Aram, de naam van een Syriër, van wie een huisgezin of geslacht van de Syriërs, waaruit Elihu was, toegenaamd is. Anderen verstaan hier Ram, de vader van Aminadab, 1 Kron. 2:9 , 2:10 , die ook Aram genoemd wordt, Matt. 1:4 . Sommigen ook Abram, Gen. 11:27 , die daarna Abraham genoemd werd; Gen. 17:5 .",
+                            "text": "Van deze naam is verscheiden gevoelen. Velen menen dat Ram een bekorting van de naam is voor Aram, de naam van een Syriër, van wie een huisgezin of geslacht van de Syriërs, waaruit Elihu was, genoemd is. Anderen verstaan hier Ram, de vader van Aminadab, 1 Kron. 2:9 , 2:10 , die ook Aram genoemd wordt, Matt. 1:4 . Sommigen ook Abram, Gen. 11:27 , die daarna Abraham genoemd werd; Gen. 17:5 .",
                             "sv1888": "Van dezen naam is verscheiden gevoelen. Vele menen dat Ram een bekorting des naams is voor Aram, den naam van een Syriër, van welken een huisgezin of geslacht der Syriërs, uit welke Elihu was, toegenaamd is. Anderen verstaan hier Ram, den vader van Aminadab, 1 Kron. 2:9 , 2:10 , die ook Aram genaamd wordt, Matth. 1:4 . Sommigen ook Abram, Gen. 11:27 , die daarna Abraham genoemd werd; Gen. 17:5 . 1 Kronieken 2:9 : En de kinderen van Hezron, die hem geboren zijn, waren Jerahmeël, en Ram, en Chelubai. 1 Kronieken 2:10 : Ram nu gewon Amminadab, en Amminadab gewon Nahesson, den vorst der kinderen van Juda; Mattheüs 1:4 : En Aram gewon Aminadab, en Aminadab gewon Nahasson, en Nahasson gewon Salmon; Genesis 11:27 : En deze zijn de geboorten van Terah: Terah gewon Abram, Nahor en Haran; en Haran gewon Lot. Genesis 17:5 : En uw naam zal niet meer genoemd worden Abram; maar uw naam zal wezen Abraham; want Ik heb u gesteld tot een vader van menigte der volken."
                         },
                         {
@@ -22028,7 +22028,7 @@
                         {
                             "marker": "40",
                             "kind": "explanatory",
-                            "text": "geen bijnamen: Te weten, noch ten goede om hem te vereren met pluimstrijken, noch ten kwade om hem te versmaden met bittere vermaningen.",
+                            "text": "geen bijnamen: Te weten, noch ten goede om hem te vereren met vleien, noch ten kwade om hem te versmaden met bittere vermaningen.",
                             "sv1888": "geen bijnamen: Te weten, noch ten goede om hem te vereren met pluimstrijken, noch ten kwade om hem te versmaden met bittere vermaningen."
                         }
                     ],
@@ -23042,7 +23042,7 @@
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "Ik ben rechtvaardig: Zie boven, Job 13:18 , en Job 23:10 , en Job 27:2 , 27:6 , en Job 31:1 , enz., waar Job niet wil zeggen dat hij geheel zonder zonde was; want het tegendeel bekent hij boven, Job 14:4 ; maar alleen dat hij geen goddeloos mens, of hypocriet was, zoals zijn vrienden meenden, en dat hij niet alleen had de burgerlijke gerechtigheid, maar ook de goede consciëntie.",
+                            "text": "Ik ben rechtvaardig: Zie boven, Job 13:18 , en Job 23:10 , en Job 27:2 , 27:6 , en Job 31:1 , enz., waar Job niet wil zeggen dat hij geheel zonder zonde was; want het tegendeel bekent hij boven, Job 14:4 ; maar alleen dat hij geen goddeloos mens, of hypocriet was, zoals zijn vrienden meenden, en dat hij niet alleen had de burgerlijke gerechtigheid, maar ook het goede geweten.",
                             "sv1888": "Ik ben rechtvaardig: Zie boven, Job 13:18 , en Job 23:10 , en Job 27:2 , 27:6 , en Job 31:1 , enz., waar Job niet wil zeggen dat hij gans zonder zonde was; want het tegendeel bekent hij boven, Job 14:4 ; maar alleen dat hij geen goddeloos mens, of hypocriet was, gelijk zijn vrienden meenden, en dat hij niet alleen had de burgerlijke gerechtigheid, maar ook de goede consciëntie. Job 13:18 : Ziet nu, ik heb het recht ordentelijk gesteld; ik weet, dat ik rechtvaardig zal verklaard worden. Job 23:10 : Doch Hij kent den weg, die bij mij is; Hij beproeve mij; als goud zal ik uitkomen. Job 27:2 : Zo waarachtig als God leeft, Die mijn recht weggenomen heeft, en de Almachtige, Die mijner ziel bitterheid heeft aangedaan! Job 27:6 : Aan mijn gerechtigheid zal ik vasthouden, en zal ze niet laten varen; mijn hart zal die niet versmaden van mijn dagen. Job 31:1 : Ik heb een verbond gemaakt met mijn ogen; hoe zou ik dan acht gegeven hebben op een maagd? Job 14:4 : Wie zal een reine geven uit den onreine? Niet een."
                         },
                         {
@@ -23275,7 +23275,7 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "hem vinden: Te weten, dat hem naar Gods oordeel wedervaren en overkomen moet vanwege zijn werken.",
+                            "text": "hem vinden: Te weten, dat hem naar Gods oordeel te beurt vallen en overkomen moet vanwege zijn werken.",
                             "sv1888": "hem vinden: Te weten, dat hem naar Gods oordeel wedervaren en overkomen moet vanwege zijne werken."
                         }
                     ],
@@ -27205,7 +27205,7 @@
                         {
                             "marker": "46",
                             "kind": "explanatory",
-                            "text": "Te weten, die veroorzaakt wordt door het afwezen en de ondergang van de zon.",
+                            "text": "Te weten, die veroorzaakt wordt door de afwezigheid en de ondergang van de zon.",
                             "sv1888": "Te weten, die veroorzaakt wordt door het afwezen en den ondergang der zon."
                         }
                     ],
