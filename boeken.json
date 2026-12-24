@@ -351,154 +351,10 @@
         "file": "boeken/maleachi.json"
     },
     {
-        "slug": "3ezra",
-        "name": "3 Ezra",
-        "testament": "AP",
-        "order": 40,
-        "chapters": 9,
-        "verses": 453,
-        "file": "boeken/3ezra.json"
-    },
-    {
-        "slug": "4ezra",
-        "name": "4 Ezra",
-        "testament": "AP",
-        "order": 41,
-        "chapters": 16,
-        "verses": 874,
-        "file": "boeken/4ezra.json"
-    },
-    {
-        "slug": "tobit",
-        "name": "Tobit",
-        "testament": "AP",
-        "order": 42,
-        "chapters": 14,
-        "verses": 276,
-        "file": "boeken/tobit.json"
-    },
-    {
-        "slug": "judith",
-        "name": "Judith",
-        "testament": "AP",
-        "order": 43,
-        "chapters": 16,
-        "verses": 327,
-        "file": "boeken/judith.json"
-    },
-    {
-        "slug": "boekderwijsheid",
-        "name": "Boek der Wijsheid",
-        "testament": "AP",
-        "order": 44,
-        "chapters": 19,
-        "verses": 438,
-        "file": "boeken/boekderwijsheid.json"
-    },
-    {
-        "slug": "jezussirach",
-        "name": "Jezus Sirach",
-        "testament": "AP",
-        "order": 45,
-        "chapters": 51,
-        "verses": 1526,
-        "file": "boeken/jezussirach.json"
-    },
-    {
-        "slug": "baruch",
-        "name": "Baruch",
-        "testament": "AP",
-        "order": 46,
-        "chapters": 6,
-        "verses": 212,
-        "file": "boeken/baruch.json"
-    },
-    {
-        "slug": "estherapocrief",
-        "name": "Esther (apocrief)",
-        "testament": "AP",
-        "order": 47,
-        "chapters": 7,
-        "verses": 102,
-        "file": "boeken/estherapocrief.json"
-    },
-    {
-        "slug": "gebedvanazaria",
-        "name": "Gebed van Azaria",
-        "testament": "AP",
-        "order": 48,
-        "chapters": 1,
-        "verses": 27,
-        "file": "boeken/gebedvanazaria.json"
-    },
-    {
-        "slug": "gezangindevuuroven",
-        "name": "Gezang in de vuuroven",
-        "testament": "AP",
-        "order": 49,
-        "chapters": 1,
-        "verses": 40,
-        "file": "boeken/gezangindevuuroven.json"
-    },
-    {
-        "slug": "susanna",
-        "name": "Susanna",
-        "testament": "AP",
-        "order": 50,
-        "chapters": 1,
-        "verses": 64,
-        "file": "boeken/susanna.json"
-    },
-    {
-        "slug": "belenddedraak",
-        "name": "Bel en de draak",
-        "testament": "AP",
-        "order": 51,
-        "chapters": 1,
-        "verses": 41,
-        "file": "boeken/belenddedraak.json"
-    },
-    {
-        "slug": "gebedvanmanasse",
-        "name": "Gebed van Manasse",
-        "testament": "AP",
-        "order": 52,
-        "chapters": 1,
-        "verses": 14,
-        "file": "boeken/gebedvanmanasse.json"
-    },
-    {
-        "slug": "1makkabeeen",
-        "name": "1 Makkabeeën",
-        "testament": "AP",
-        "order": 53,
-        "chapters": 16,
-        "verses": 929,
-        "file": "boeken/1makkabeeen.json"
-    },
-    {
-        "slug": "2makkabeeen",
-        "name": "2 Makkabeeën",
-        "testament": "AP",
-        "order": 54,
-        "chapters": 15,
-        "verses": 558,
-        "file": "boeken/2makkabeeen.json"
-    },
-    {
-        "slug": "3makkabeeen",
-        "name": "3 Makkabeeën",
-        "testament": "AP",
-        "order": 55,
-        "chapters": 7,
-        "verses": 179,
-        "file": "boeken/3makkabeeen.json"
-    },
-    {
         "slug": "mattheus",
         "name": "Mattheüs",
         "testament": "NT",
-        "order": 56,
+        "order": 40,
         "chapters": 28,
         "verses": 1071,
         "file": "boeken/mattheus.json"
@@ -507,7 +363,7 @@
         "slug": "markus",
         "name": "Markus",
         "testament": "NT",
-        "order": 57,
+        "order": 41,
         "chapters": 16,
         "verses": 678,
         "file": "boeken/markus.json"
@@ -516,7 +372,7 @@
         "slug": "lukas",
         "name": "Lukas",
         "testament": "NT",
-        "order": 58,
+        "order": 42,
         "chapters": 24,
         "verses": 1151,
         "file": "boeken/lukas.json"
@@ -525,7 +381,7 @@
         "slug": "johannes",
         "name": "Johannes",
         "testament": "NT",
-        "order": 59,
+        "order": 43,
         "chapters": 21,
         "verses": 880,
         "file": "boeken/johannes.json"
@@ -534,7 +390,7 @@
         "slug": "handelingen",
         "name": "Handelingen",
         "testament": "NT",
-        "order": 60,
+        "order": 44,
         "chapters": 28,
         "verses": 1006,
         "file": "boeken/handelingen.json"
@@ -543,7 +399,7 @@
         "slug": "romeinen",
         "name": "Romeinen",
         "testament": "NT",
-        "order": 61,
+        "order": 45,
         "chapters": 16,
         "verses": 434,
         "file": "boeken/romeinen.json"
@@ -552,7 +408,7 @@
         "slug": "1korinthiers",
         "name": "1 Korintiërs",
         "testament": "NT",
-        "order": 62,
+        "order": 46,
         "chapters": 16,
         "verses": 437,
         "file": "boeken/1korinthiers.json"
@@ -561,7 +417,7 @@
         "slug": "2korinthiers",
         "name": "2 Korintiërs",
         "testament": "NT",
-        "order": 63,
+        "order": 47,
         "chapters": 13,
         "verses": 256,
         "file": "boeken/2korinthiers.json"
@@ -570,7 +426,7 @@
         "slug": "galaten",
         "name": "Galaten",
         "testament": "NT",
-        "order": 64,
+        "order": 48,
         "chapters": 6,
         "verses": 149,
         "file": "boeken/galaten.json"
@@ -579,7 +435,7 @@
         "slug": "efeziers",
         "name": "Efeziërs",
         "testament": "NT",
-        "order": 65,
+        "order": 49,
         "chapters": 6,
         "verses": 155,
         "file": "boeken/efeziers.json"
@@ -588,7 +444,7 @@
         "slug": "filippenzen",
         "name": "Filippenzen",
         "testament": "NT",
-        "order": 66,
+        "order": 50,
         "chapters": 4,
         "verses": 104,
         "file": "boeken/filippenzen.json"
@@ -597,7 +453,7 @@
         "slug": "kolossenzen",
         "name": "Kolossenzen",
         "testament": "NT",
-        "order": 67,
+        "order": 51,
         "chapters": 4,
         "verses": 95,
         "file": "boeken/kolossenzen.json"
@@ -606,7 +462,7 @@
         "slug": "1tessalonicensen",
         "name": "1 Thessalonicenzen",
         "testament": "NT",
-        "order": 68,
+        "order": 52,
         "chapters": 5,
         "verses": 89,
         "file": "boeken/1tessalonicensen.json"
@@ -615,7 +471,7 @@
         "slug": "2tessalonicensen",
         "name": "2 Thessalonicenzen",
         "testament": "NT",
-        "order": 69,
+        "order": 53,
         "chapters": 3,
         "verses": 47,
         "file": "boeken/2tessalonicensen.json"
@@ -624,7 +480,7 @@
         "slug": "1timotheus",
         "name": "1 Timotheüs",
         "testament": "NT",
-        "order": 70,
+        "order": 54,
         "chapters": 6,
         "verses": 113,
         "file": "boeken/1timotheus.json"
@@ -633,7 +489,7 @@
         "slug": "2timotheus",
         "name": "2 Timotheüs",
         "testament": "NT",
-        "order": 71,
+        "order": 55,
         "chapters": 4,
         "verses": 83,
         "file": "boeken/2timotheus.json"
@@ -642,7 +498,7 @@
         "slug": "titus",
         "name": "Titus",
         "testament": "NT",
-        "order": 72,
+        "order": 56,
         "chapters": 3,
         "verses": 46,
         "file": "boeken/titus.json"
@@ -651,7 +507,7 @@
         "slug": "filemon",
         "name": "Filemon",
         "testament": "NT",
-        "order": 73,
+        "order": 57,
         "chapters": 1,
         "verses": 25,
         "file": "boeken/filemon.json"
@@ -660,7 +516,7 @@
         "slug": "hebreeen",
         "name": "Hebreeën",
         "testament": "NT",
-        "order": 74,
+        "order": 58,
         "chapters": 13,
         "verses": 303,
         "file": "boeken/hebreeen.json"
@@ -669,7 +525,7 @@
         "slug": "jakobus",
         "name": "Jakobus",
         "testament": "NT",
-        "order": 75,
+        "order": 59,
         "chapters": 5,
         "verses": 108,
         "file": "boeken/jakobus.json"
@@ -678,7 +534,7 @@
         "slug": "1petrus",
         "name": "1 Petrus",
         "testament": "NT",
-        "order": 76,
+        "order": 60,
         "chapters": 5,
         "verses": 105,
         "file": "boeken/1petrus.json"
@@ -687,7 +543,7 @@
         "slug": "2petrus",
         "name": "2 Petrus",
         "testament": "NT",
-        "order": 77,
+        "order": 61,
         "chapters": 3,
         "verses": 61,
         "file": "boeken/2petrus.json"
@@ -696,7 +552,7 @@
         "slug": "1johannes",
         "name": "1 Johannes",
         "testament": "NT",
-        "order": 78,
+        "order": 62,
         "chapters": 5,
         "verses": 105,
         "file": "boeken/1johannes.json"
@@ -705,7 +561,7 @@
         "slug": "2johannes",
         "name": "2 Johannes",
         "testament": "NT",
-        "order": 79,
+        "order": 63,
         "chapters": 1,
         "verses": 13,
         "file": "boeken/2johannes.json"
@@ -714,7 +570,7 @@
         "slug": "3johannes",
         "name": "3 Johannes",
         "testament": "NT",
-        "order": 80,
+        "order": 64,
         "chapters": 1,
         "verses": 15,
         "file": "boeken/3johannes.json"
@@ -723,7 +579,7 @@
         "slug": "judas",
         "name": "Judas",
         "testament": "NT",
-        "order": 81,
+        "order": 65,
         "chapters": 1,
         "verses": 25,
         "file": "boeken/judas.json"
@@ -732,9 +588,153 @@
         "slug": "openbaring",
         "name": "Openbaring",
         "testament": "NT",
-        "order": 82,
+        "order": 66,
         "chapters": 22,
         "verses": 405,
         "file": "boeken/openbaring.json"
+    },
+    {
+        "slug": "3ezra",
+        "name": "3 Ezra",
+        "testament": "AP",
+        "order": 67,
+        "chapters": 9,
+        "verses": 453,
+        "file": "boeken/3ezra.json"
+    },
+    {
+        "slug": "4ezra",
+        "name": "4 Ezra",
+        "testament": "AP",
+        "order": 68,
+        "chapters": 16,
+        "verses": 874,
+        "file": "boeken/4ezra.json"
+    },
+    {
+        "slug": "tobit",
+        "name": "Tobit",
+        "testament": "AP",
+        "order": 69,
+        "chapters": 14,
+        "verses": 276,
+        "file": "boeken/tobit.json"
+    },
+    {
+        "slug": "judith",
+        "name": "Judith",
+        "testament": "AP",
+        "order": 70,
+        "chapters": 16,
+        "verses": 327,
+        "file": "boeken/judith.json"
+    },
+    {
+        "slug": "boekderwijsheid",
+        "name": "Boek der Wijsheid",
+        "testament": "AP",
+        "order": 71,
+        "chapters": 19,
+        "verses": 438,
+        "file": "boeken/boekderwijsheid.json"
+    },
+    {
+        "slug": "jezussirach",
+        "name": "Jezus Sirach",
+        "testament": "AP",
+        "order": 72,
+        "chapters": 51,
+        "verses": 1526,
+        "file": "boeken/jezussirach.json"
+    },
+    {
+        "slug": "baruch",
+        "name": "Baruch",
+        "testament": "AP",
+        "order": 73,
+        "chapters": 6,
+        "verses": 212,
+        "file": "boeken/baruch.json"
+    },
+    {
+        "slug": "estherapocrief",
+        "name": "Esther (apocrief)",
+        "testament": "AP",
+        "order": 74,
+        "chapters": 7,
+        "verses": 102,
+        "file": "boeken/estherapocrief.json"
+    },
+    {
+        "slug": "gebedvanazaria",
+        "name": "Gebed van Azaria",
+        "testament": "AP",
+        "order": 75,
+        "chapters": 1,
+        "verses": 27,
+        "file": "boeken/gebedvanazaria.json"
+    },
+    {
+        "slug": "gezangindevuuroven",
+        "name": "Gezang in de vuuroven",
+        "testament": "AP",
+        "order": 76,
+        "chapters": 1,
+        "verses": 40,
+        "file": "boeken/gezangindevuuroven.json"
+    },
+    {
+        "slug": "susanna",
+        "name": "Susanna",
+        "testament": "AP",
+        "order": 77,
+        "chapters": 1,
+        "verses": 64,
+        "file": "boeken/susanna.json"
+    },
+    {
+        "slug": "belenddedraak",
+        "name": "Bel en de draak",
+        "testament": "AP",
+        "order": 78,
+        "chapters": 1,
+        "verses": 41,
+        "file": "boeken/belenddedraak.json"
+    },
+    {
+        "slug": "gebedvanmanasse",
+        "name": "Gebed van Manasse",
+        "testament": "AP",
+        "order": 79,
+        "chapters": 1,
+        "verses": 14,
+        "file": "boeken/gebedvanmanasse.json"
+    },
+    {
+        "slug": "1makkabeeen",
+        "name": "1 Makkabeeën",
+        "testament": "AP",
+        "order": 80,
+        "chapters": 16,
+        "verses": 929,
+        "file": "boeken/1makkabeeen.json"
+    },
+    {
+        "slug": "2makkabeeen",
+        "name": "2 Makkabeeën",
+        "testament": "AP",
+        "order": 81,
+        "chapters": 15,
+        "verses": 558,
+        "file": "boeken/2makkabeeen.json"
+    },
+    {
+        "slug": "3makkabeeen",
+        "name": "3 Makkabeeën",
+        "testament": "AP",
+        "order": 82,
+        "chapters": 7,
+        "verses": 179,
+        "file": "boeken/3makkabeeen.json"
     }
 ]

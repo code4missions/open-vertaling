@@ -3,7 +3,7 @@
         "slug": "filemon",
         "name": "Filemon",
         "testament": "NT",
-        "order": 73
+        "order": 57
     },
     "intro": "Onesimus, een slaaf of dienaar van Filemon (die een leraar in de gemeente van Kolosse geweest lijkt te zijn, verzen 1, 17, 23, en Kol. 1:7 en 4:9, 12, 17), was van zijn heer weggelopen en had hem ook iets ontvreemd. Toen hij door Paulus, die te Rome gevangenzat, tot het christelijke geloof bekeerd was, wilde hij volgens dat geloof terugkeren naar zijn heer. Met dat doel vroeg hij Paulus om een aanbevelingsbrief aan hem, om zich beter met hem te verzoenen en weer in genade aangenomen te mogen worden. Met dit doel heeft de apostel deze brief geschreven, waarin hij, na het opschrift en de groet in de eerste 3 verzen, met een passende inleiding de welwillendheid van Filemon wil opwekken. Hij vermeldt vers 4 zijn liefde tot hem, 5 en de deugden van Filemon, vooral zijn liefde tot de gelovigen en zijn geloof in Christus. 8 Hij verklaart dat hij hem dit niet wilde gebieden, hoewel hij dat wel mocht, maar het hem vriendelijk wilde vragen. 10 Daarna brengt hij dit verzoek naar voren, waarbij hij aantoont dat het eervol, 11 nuttig voor hem 12 en ook enigszins noodzakelijk was. 15 Hij verontschuldigt het vergrijp van Onesimus, het weglopen, omdat het juist een aanleiding is geweest tot zijn bekering, waardoor hij nu ook een broeder was geworden. 18 Hij stelt zichzelf borg dat de schade hem vergoed zou worden. 20 Ten slotte besluit hij met zeer aangrijpende woorden zijn verzoek, 22 daaraan toevoegend dat Filemon een onderkomen voor hem moest klaarmaken. 23 Hij groet hem namens enkele bijzondere medewerkers, 25 en voegt daar ook zijn gebruikelijke groet aan toe.",
     "chapters": [
@@ -215,7 +215,7 @@
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "de Heere Jezus: Dit moet gevoegd worden bij het woord geloof, zoals de volgende woorden bij het woord liefde.",
+                            "text": "de Heer Jezus: Dit moet gevoegd worden bij het woord geloof, zoals de volgende woorden bij het woord liefde.",
                             "sv1888": "9 den Heere Jezus: Dit moet gevoegd worden bij het woord geloof, gelijk de volgende woorden bij het woord liefde."
                         }
                     ],
@@ -254,7 +254,7 @@
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "door Christus Jezus: Grieks eis; dat is, in Christus Jezus. Eis voor dia; dat is, door, zoals 1 Kor. 10:2. Want wij hebben niets goeds dan door de weldaad van Christus en Zijn Geest, Joh. 15:5. Of, tegen Christus betoond. Want al het goed, dat wij aan de heiligen betonen, rekent Christus alsof het aan Hem gedaan ware; Matt. 25:35, enz.",
+                            "text": "door Christus Jezus: Grieks, eis; dat is, in Christus Jezus. Eis voor dia; dat is, door, zoals 1 Kor. 10:2. Want wij hebben niets goeds dan door de weldaad van Christus en Zijn Geest, Joh. 15:5. Of, tegen Christus betoond. Want al het goed, dat wij aan de heiligen betonen, rekent Christus alsof het aan Hem gedaan ware; Matt. 25:35, enz.",
                             "sv1888": "15 door Christus Jezus: Grieks eis; dat is, in Christus Jezus. Eis voor dia; dat is, door, gelijk 1 Kor. 10:2. Want wij hebben niets goeds dan door de weldaad van Christus en Zijns Geestes, Joh. 15:5. Of, tegen Christus betoond. Want al het goed, dat wij aan de heiligen betonen, rekent Christus alsof het aan Hem gedaan ware; Matth. 25:35, enz. 1 Korinthiërs 10:2: En allen in Mozes gedoopt zijn in de wolk en in de zee; Johannes 15:5: Ik ben de Wijnstok, en gij de ranken; die in Mij blijft, en Ik in hem, die draagt veel vrucht; want zonder Mij kunt gij niets doen. Mattheüs 25:35: Want Ik ben hongerig geweest, en gij hebt Mij te eten gegeven; Ik ben dorstig geweest, en gij hebt Mij te drinken gegeven; Ik was een vreemdeling, en gij hebt Mij geherbergd."
                         }
                     ],
@@ -399,7 +399,7 @@
                         {
                             "marker": "26",
                             "kind": "explanatory",
-                            "text": "zeer nuttig: Het schijnt dat de apostel ziet op zijn naam Onesimus, waarvan zie vers 20; die hij tevoren niet had betracht, maar dat nu doet.",
+                            "text": "zeer nuttig: Het schijnt dat de apostel ziet op zijn naam Onesimus, waarvan zie vers 20; die hij tevoren niet had waargemaakt, maar dat nu doet.",
                             "sv1888": "26 zeer nuttig: Het schijnt dat de apostel ziet op zijn naam Onesimus, waarvan zie vers 20; welken hij tevoren niet had betracht, maar dat nu doet. Filemon 1:20: Ja, broeder, laat mij uwer hierin genieten in den Heere; verkwik mijn ingewanden in den Heere."
                         }
                     ],
@@ -606,7 +606,7 @@
                         {
                             "marker": "47",
                             "kind": "explanatory",
-                            "text": "Grieks, Nai (Ναί); welk woord gebruikt wordt niet alleen om de waarheid te bevestigen, maar ook om te smeken; zoals het Hebr. woord ana, of, na, en het woord edoch, eilieve, in onze taal. Zie Matt. 15:27; Openb. 22:20.",
+                            "text": "Grieks, Nai (Ναί); welk woord gebruikt wordt niet alleen om de waarheid te bevestigen, maar ook om te smeken; zoals het Hebr. woord ana, of, na, en het woord ei toch, ei lieve, in onze taal. Zie Matt. 15:27; Openb. 22:20.",
                             "sv1888": "Grieks, Nai (Ναί); welk woord gebruikt wordt niet alleen om de waarheid te bevestigen, maar ook om te smeken; gelijk het Hebr. woord ana, of, na, en het woord edoch, eilieve, in onze taal. Zie Matth. 15:27; Openb. 22:20. Mattheüs 15:27: En zij zeide: Ja, Heere! doch de hondekens eten ook van de brokjes die er vallen van de tafel van hun heren. Openbaring 22:20: Die deze dingen getuigt, zegt: Ja, Ik kom haastiglijk. Amen. Ja, kom, Heere Jezus!"
                         },
                         {
@@ -624,7 +624,7 @@
                         {
                             "marker": "50",
                             "kind": "explanatory",
-                            "text": "in de Heere: Dat is, volgens het bevel en de wil van de Heer; of, in de Naam van de Heer, vanwege de Heer, tot wie hij nu bekeerd is.",
+                            "text": "in de Heer: Dat is, volgens het bevel en de wil van de Heer; of, in de Naam van de Heer, vanwege de Heer, tot wie hij nu bekeerd is.",
                             "sv1888": "50 in den Heere: Dat is, volgens het bevel en den wil des Heeren; of, in des Heeren naam, om des Heeren wil, tot wien hij nu bekeerd is."
                         },
                         {

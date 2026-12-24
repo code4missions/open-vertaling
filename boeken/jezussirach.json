@@ -3,7 +3,7 @@
         "slug": "jezussirach",
         "name": "Jezus Sirach",
         "testament": "AP",
-        "order": 45
+        "order": 72
     },
     "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\nVoorrede van een onbekende schrijver over dit boek. Voorrede van Jezus Sirach over dit zijn boek, dat hij genoemd heeft De wijsheid van Jezus, de zoon van Sirach.",
     "chapters": [
@@ -3403,8 +3403,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Als hij wel doet, hij doet het ongaarne, en op het laatst zal hij zijn boosheid doen blijken.",
-                    "html": "Als hij wel doet, hij doet het ongaarne, en op het laatst zal hij zijn boosheid doen blijken.",
+                    "text": "Als hij wel doet, hij doet het met tegenzin, en op het laatst zal hij zijn boosheid doen blijken.",
+                    "html": "Als hij wel doet, hij doet het met tegenzin, en op het laatst zal hij zijn boosheid doen blijken.",
                     "sv1888": "Indien hij wel doet, hij doet het ongaarne, en op het laatst zal hij zijn boosheid doen blijken.",
                     "notes": [],
                     "references": []
@@ -3515,8 +3515,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Zalig is de man die met wijsheid betracht wat eerlijk is, en die met zijn verstand van heilige dingen spreekt.",
-                    "html": "Zalig is de man die met wijsheid betracht wat eerlijk is, en die met zijn verstand van heilige dingen spreekt.",
+                    "text": "Zalig is de man die met wijsheid overdenkt wat eerlijk is, en die met zijn verstand van heilige dingen spreekt.",
+                    "html": "Zalig is de man die met wijsheid overdenkt wat eerlijk is, en die met zijn verstand van heilige dingen spreekt.",
                     "sv1888": "Zalig is de man die met wijsheid betracht hetgeen eerlijk is, en die met zijn verstand van heilige dingen spreekt.",
                     "notes": [],
                     "references": []
@@ -3555,8 +3555,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Hij zal van haar beschermd worden voor de hitte, en in haar heerlijkheid zal hij herberg hebben.",
-                    "html": "Hij zal van haar beschermd worden voor de hitte, en in haar heerlijkheid zal hij herberg hebben.",
+                    "text": "Hij zal door haar beschermd worden voor de hitte, en in haar heerlijkheid zal hij herberg hebben.",
+                    "html": "Hij zal door haar beschermd worden voor de hitte, en in haar heerlijkheid zal hij herberg hebben.",
                     "sv1888": "Hij zal van haar beschermd worden voor de hitte, en in haar heerlijkheid zal hij herberg hebben.",
                     "notes": [],
                     "references": []
@@ -4239,8 +4239,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Wat is klaarder dan de zon, en toch bezwijkt ze; zo ook de mens die vlees en bloed betracht.",
-                    "html": "Wat is klaarder dan de zon, en toch bezwijkt ze; zo ook de mens die vlees en bloed betracht.",
+                    "text": "Wat is klaarder dan de zon, en toch bezwijkt ze; zo ook de mens die vlees en bloed bedenkt.",
+                    "html": "Wat is klaarder dan de zon, en toch bezwijkt ze; zo ook de mens die vlees en bloed bedenkt.",
                     "sv1888": "Wat is klaarder dan de zon, en nochtans bezwijkt ze; zo ook de mens die vlees en bloed betracht.",
                     "notes": [],
                     "references": []
@@ -5399,8 +5399,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Een stoute dochter maakt vader en man beschaamd, en van beiden zal zij ongeëerd blijven.",
-                    "html": "Een stoute dochter maakt vader en man beschaamd, en van beiden zal zij ongeëerd blijven.",
+                    "text": "Een stoute dochter maakt vader en man beschaamd, en door beiden zal zij ongeëerd blijven.",
+                    "html": "Een stoute dochter maakt vader en man beschaamd, en door beiden zal zij ongeëerd blijven.",
                     "sv1888": "Een stoute dochter maakt vader en man beschaamd, en van beiden zal zij ongeëerd blijven.",
                     "notes": [],
                     "references": []
@@ -5439,16 +5439,16 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Ween over een dode, want het licht heeft hem begeven. Beween ook een dwaas, want het verstand heeft hem begeven.",
-                    "html": "Ween over een dode, want het licht heeft hem begeven. Beween ook een dwaas, want het verstand heeft hem begeven.",
+                    "text": "Huil over een dode, want het licht heeft hem begeven. Beween ook een dwaas, want het verstand heeft hem begeven.",
+                    "html": "Huil over een dode, want het licht heeft hem begeven. Beween ook een dwaas, want het verstand heeft hem begeven.",
                     "sv1888": "Ween over een dode, want het licht heeft hem begeven. Beween ook een dwaas, want het verstand heeft hem begeven.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 11,
-                    "text": "Ween over een dode zachter, omdat hij rust.",
-                    "html": "Ween over een dode zachter, omdat hij rust.",
+                    "text": "Huil over een dode zachter, omdat hij rust.",
+                    "html": "Huil over een dode zachter, omdat hij rust.",
                     "sv1888": "Ween over een dode zachter, dewijl hij rust.",
                     "notes": [],
                     "references": []
@@ -6439,8 +6439,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "In het midden van zijn naasten zal haar man aanzitten en zal ongaarne zuchten om harentwil.",
-                    "html": "In het midden van zijn naasten zal haar man aanzitten en zal ongaarne zuchten om harentwil.",
+                    "text": "In het midden van zijn naasten zal haar man aanzitten en zal onwillekeurig zuchten om harentwil.",
+                    "html": "In het midden van zijn naasten zal haar man aanzitten en zal onwillekeurig zuchten om harentwil.",
                     "sv1888": "In het midden van zijn naasten zal haar man aanzitten en zal ongaarne zuchten om harentwil.",
                     "notes": [],
                     "references": []
@@ -6783,8 +6783,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Als een soldaat ten laatste armoe gaat lijden; en als verstandige mannen als mest geacht worden;",
-                    "html": "Als een soldaat ten laatste armoe gaat lijden; en als verstandige mannen als mest geacht worden;",
+                    "text": "Als een soldaat ten laatste armoe gaat lijden; en als verstandige mannen als vuil geacht worden;",
+                    "html": "Als een soldaat ten laatste armoe gaat lijden; en als verstandige mannen als vuil geacht worden;",
                     "sv1888": "Als een krijgsman ten laatste armoe gaat lijden; en indien verstandige mannen als drek geacht worden;",
                     "notes": [],
                     "references": []
@@ -6895,8 +6895,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Het gevogelte nestelt bij zijn gelijken, en de waarheid komt weer tot degenen, die haar betrachten.",
-                    "html": "Het gevogelte nestelt bij zijn gelijken, en de waarheid komt weer tot degenen, die haar betrachten.",
+                    "text": "Het gevogelte nestelt bij zijn gelijken, en de waarheid komt weer tot degenen, die haar beoefenen.",
+                    "html": "Het gevogelte nestelt bij zijn gelijken, en de waarheid komt weer tot degenen, die haar beoefenen.",
                     "sv1888": "Het gevogelte nestelt bij zijns gelijken, en de waarheid komt weder tot degenen, die haar betrachten.",
                     "notes": [],
                     "references": []
@@ -7979,8 +7979,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Is er wat bozer geschapen dan zulk een oog? daarom weent het vanwege alles wat het ziet.",
-                    "html": "Is er wat bozer geschapen dan zulk een oog? daarom weent het vanwege alles wat het ziet.",
+                    "text": "Is er wat bozer geschapen dan zulk een oog? daarom huilt het vanwege alles wat het ziet.",
+                    "html": "Is er wat bozer geschapen dan zulk een oog? daarom huilt het vanwege alles wat het ziet.",
                     "sv1888": "Is er wat bozer geschapen dan zulk een oog? daarom weent het vanwege al hetgeen dat het ziet.",
                     "notes": [],
                     "references": []
@@ -9779,8 +9779,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Ween bitter, en wees vurig in het geklag;",
-                    "html": "Ween bitter, en wees vurig in het geklag;",
+                    "text": "Huil bitter, en wees vurig in het geklag;",
+                    "html": "Huil bitter, en wees vurig in het geklag;",
                     "sv1888": "Ween bitter, en wees vurig in het geklag;",
                     "notes": [],
                     "references": []
@@ -9971,8 +9971,8 @@
                 },
                 {
                     "verse": 41,
-                    "text": "In het algemeen, niemand wordt wijs behalve degene die zijn ziel daartoe begeeft, en die zijn betrachting heeft in de wet van de Allerhoogste.",
-                    "html": "In het algemeen, niemand wordt wijs behalve degene die zijn ziel daartoe begeeft, en die zijn betrachting heeft in de wet van de Allerhoogste.",
+                    "text": "In het algemeen, niemand wordt wijs behalve degene die zijn ziel daartoe begeeft, en die zijn overdenking heeft in de wet van de Allerhoogste.",
+                    "html": "In het algemeen, niemand wordt wijs behalve degene die zijn ziel daartoe begeeft, en die zijn overdenking heeft in de wet van de Allerhoogste.",
                     "sv1888": "In het algemeen, niemand wordt wijs behalve degene die zijn ziel daartoe begeeft, en die zijn betrachting heeft in de wet des Allerhoogsten.",
                     "notes": [],
                     "references": []
@@ -10243,8 +10243,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Alle deze zoals ze de godvrezende goede dingen zijn, zo worden ze de zondaars in kwaad verkeerd.",
-                    "html": "Alle deze zoals ze de godvrezende goede dingen zijn, zo worden ze de zondaars in kwaad verkeerd.",
+                    "text": "Alle deze zoals ze de godvrezende goede dingen zijn, zo worden ze de zondaars in kwaad veranderd.",
+                    "html": "Alle deze zoals ze de godvrezende goede dingen zijn, zo worden ze de zondaars in kwaad veranderd.",
                     "sv1888": "Alle deze gelijk ze de godvrezende goede dingen zijn, zo worden ze de zondaar in kwaad verkeerd.",
                     "notes": [],
                     "references": []
@@ -10355,8 +10355,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Voor wat betreft hun gedachten, en de vrees van het hart, zo is de betrachting van wat zij te verwachten hebben, de dag van de dood;",
-                    "html": "Voor wat betreft hun gedachten, en de vrees van het hart, zo is de betrachting van wat zij te verwachten hebben, de dag van de dood;",
+                    "text": "Voor wat betreft hun gedachten, en de vrees van het hart, zo is de overdenking van wat zij te verwachten hebben, de dag van de dood;",
+                    "html": "Voor wat betreft hun gedachten, en de vrees van het hart, zo is de overdenking van wat zij te verwachten hebben, de dag van de dood;",
                     "sv1888": "Aangaande hun gedachten, en de vrees des harten, zo is de betrachting van hetgeen zij te verwachten hebben, de dag des doods;",
                     "notes": [],
                     "references": []
@@ -11307,8 +11307,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Het oog is verwonderd over de schoonheid van haar witheid, en het hart wordt ontsteld over haar regen.",
-                    "html": "Het oog is verwonderd over de schoonheid van haar witheid, en het hart wordt ontsteld over haar regen.",
+                    "text": "Het oog is verwonderd over de schoonheid van haar witheid, en het hart wordt verbijsterd over haar regen.",
+                    "html": "Het oog is verwonderd over de schoonheid van haar witheid, en het hart wordt verbijsterd over haar regen.",
                     "sv1888": "Het oog is verwonderd over de schoonheid van haar witheid, en het hart wordt ontsteld over haar regen.",
                     "notes": [],
                     "references": []

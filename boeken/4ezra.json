@@ -3,7 +3,7 @@
         "slug": "4ezra",
         "name": "4 Ezra",
         "testament": "AP",
-        "order": 41
+        "order": 68
     },
     "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 Ezra wordt door God opgedragen het volk hun zonden voor te houden. 24 en hen te waarschuwen dat God hen daarom zal verstoten en straffen. 35 en een ander volk in hun plaats zal aannemen. 39 dat de aartsvaders en profeten tot leiders zal hebben.",
     "chapters": [
@@ -1631,8 +1631,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Deze tekenen u te zeggen is mij toegelaten, en zo u weer bidt en weent zoals nu, en zo u zeven dagen vast, zo zult u weer grotere horen dan deze.",
-                    "html": "<span class=\"angel-speaks\"><i>Deze tekenen u te zeggen is mij toegelaten, en zo u weer bidt en weent zoals nu, en zo u zeven dagen vast, zo zult u weer grotere horen dan deze.</i></span>",
+                    "text": "Deze tekenen u te zeggen is mij toegelaten, en zo u weer bidt en huilt zoals nu, en zo u zeven dagen vast, zo zult u weer grotere horen dan deze.",
+                    "html": "<span class=\"angel-speaks\"><i>Deze tekenen u te zeggen is mij toegelaten, en zo u weer bidt en huilt zoals nu, en zo u zeven dagen vast, zo zult u weer grotere horen dan deze.</i></span>",
                     "sv1888": "Deze tekenen u te zeggen is mij toegelaten, en zo gij weder bidt en weent gelijk als nu, en zo gij zeven dagen vast, zo zult gij weder grotere horen dan deze.",
                     "notes": [],
                     "references": []
@@ -1687,8 +1687,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "En ik vastte zeven dagen, huilend en wenend, zoals mij de engel Uriël bevolen had.",
-                    "html": "En ik vastte zeven dagen, huilend en wenend, zoals mij de engel Uriël bevolen had.",
+                    "text": "En ik vastte zeven dagen, jammerend en huilend, zoals mij de engel Uriël bevolen had.",
+                    "html": "En ik vastte zeven dagen, jammerend en huilend, zoals mij de engel Uriël bevolen had.",
                     "sv1888": "En ik vastte zeven dagen, huilende en wenende, gelijk mij de engel Uriël bevolen had.",
                     "notes": [],
                     "references": []
@@ -3915,8 +3915,8 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Waarom weent u? en waarom bent u bedroefd in uw geest? en zij zei tot mij:",
-                    "html": "<span class=\"direct-speech\"><i>Waarom weent u? en waarom bent u bedroefd in uw geest?</i></span> en zij zei tot mij:",
+                    "text": "Waarom huilt u? en waarom bent u bedroefd in uw geest? en zij zei tot mij:",
+                    "html": "<span class=\"direct-speech\"><i>Waarom huilt u? en waarom bent u bedroefd in uw geest?</i></span> en zij zei tot mij:",
                     "sv1888": "Waarom weent gij? en waarom zijt gij bedroefd in uw geest? en zij zeide tot mij:",
                     "notes": [],
                     "references": []
@@ -5219,8 +5219,8 @@
                 },
                 {
                     "verse": 43,
-                    "text": "Of zijn ons de zwarigheden niet genoegzaam, die ons overkomen?",
-                    "html": "<span class=\"direct-speech\"><i>Of zijn ons de zwarigheden niet genoegzaam, die ons overkomen?</i></span>",
+                    "text": "Of zijn ons de rampen niet genoegzaam, die ons overkomen?",
+                    "html": "<span class=\"direct-speech\"><i>Of zijn ons de rampen niet genoegzaam, die ons overkomen?</i></span>",
                     "sv1888": "Of zijn ons de zwarigheden niet genoegzaam, welke ons overkomen?",
                     "notes": [],
                     "references": []

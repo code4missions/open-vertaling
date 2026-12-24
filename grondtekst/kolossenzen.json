@@ -1,5 +1,5 @@
 {
-  "book": {"slug":"kolossenzen","name":"Kolossenzen","testament":"NT","order":67},
+  "book": {"slug":"kolossenzen","name":"Kolossenzen","testament":"NT","order":51},
   "chapters": [
     {"chapter": 1, "verses": [
       {"verse":1,"language":"grc","words":[{"woord":"παυλος","strong":"G3972","morf":"N-NSM","vertaling":"Paulus","vertalingBron":"ov"},{"woord":"αποστολος","strong":"G652","morf":"N-NSM","vertaling":"apostel","vertalingBron":"ov"},{"woord":"ιησου","strong":"G2424","morf":"N-GSM","vertaling":"Jezus","vertalingBron":"ov"},{"woord":"χριστου","strong":"G5547","morf":"N-GSM","vertaling":"Christus","vertalingBron":"ov"},{"woord":"δια","strong":"G1223","morf":"PREP","vertaling":"door","vertalingBron":"ov"},{"woord":"θεληματος","strong":"G2307","morf":"N-GSN","vertaling":"wil","vertalingBron":"ov"},{"woord":"θεου","strong":"G2316","morf":"N-GSM","vertaling":"God","vertalingBron":"ov"},{"woord":"και","strong":"G2532","morf":"CONJ","vertaling":"en","vertalingBron":"ov"},{"woord":"τιμοθεος","strong":"G5095","morf":"N-NSM","vertaling":"Timotheüs","vertalingBron":"ov"},{"woord":"ο","strong":"G3588","morf":"T-NSM","vertaling":"de","vertalingBron":"ov"},{"woord":"αδελφος","strong":"G80","morf":"N-NSM","vertaling":"broeder","vertalingBron":"ov"}]},

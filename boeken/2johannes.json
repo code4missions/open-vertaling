@@ -3,7 +3,7 @@
         "slug": "2johannes",
         "name": "2 Johannes",
         "testament": "NT",
-        "order": 79
+        "order": 63
     },
     "intro": "Deze zendbrief, en ook de volgende, zijn niet algemeen (hoewel ze onder de algemene gerekend worden), maar geschreven aan particuliere personen, zoals uit de opschriften blijkt. Vroeger is door sommigen aan deze brieven getwijfeld, of ze ook door de apostel Johannes geschreven zijn. Zie Eusebius, Hist. Eccl. boek 3, hoofdstuk 22. Maar dat is ten onrechte, omdat de stijl en de inhoud volkomen overeenkomen met de eerste zendbrief van Johannes. 1 Na het opschrift en de groet vermaant hij een eerbare gelovige vrouw en haar kinderen, 5 tot standvastigheid in de liefde en tot het onderhouden van Gods geboden, 7 en waarschuwt hen voor de verleiders, 8 hen vermanend dat zij zich voor hen in acht nemen, om niet verleid te worden, 10 en daarom dat zij met hen geen gemeenschap houden, om niet schuldig te worden aan hun zonden. 12 Hij besluit ten slotte met een verklaring waarom hij niet uitvoeriger aan hen schrijft, namelijk omdat hij hoopte zelf bij hen te komen, 13 en groet deze vrouw namens de kinderen van haar zuster.",
     "chapters": [
@@ -50,7 +50,7 @@
                         {
                             "marker": "3",
                             "kind": "explanatory",
-                            "text": "vrouw en aan: Grieks Kyria; dat is, Herin, zoals ook vers 5; waardoor aangeduid wordt niet één van het vrouwelijk geslacht alleen, maar een voortreffelijke, aanzienlijke, machtige vrouw.",
+                            "text": "vrouw en aan: Grieks, Kyria; dat is, Heerin, zoals ook vers 5; waardoor aangeduid wordt niet één van het vrouwelijk geslacht alleen, maar een voortreffelijke, aanzienlijke, machtige vrouw.",
                             "sv1888": "3 vrouwe en aan: Grieks Kyria; dat is, Herin, gelijk ook vers 5; waardoor aangeduid wordt niet een van het vrouwelijk geslacht alleen, maar een voortreffelijke, aanzienlijke, machtige vrouw. 2 Johannes 1:5: En nu bid ik u, uitverkoren vrouwe, niet als u schrijvende een nieuw gebod, maar hetgeen wij gehad hebben van den beginne, namelijk dat wij elkander liefhebben."
                         },
                         {
@@ -116,7 +116,7 @@
                         {
                             "marker": "11",
                             "kind": "explanatory",
-                            "text": "zij met u: Grieks zal zijn.",
+                            "text": "zij met u: Grieks, zal zijn.",
                             "sv1888": "11 zij met u: Grieks zal zijn."
                         },
                         {
@@ -295,7 +295,7 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "dat Jezus Christus: Grieks Jezus Christus in het vlees komende. Zie dergelijke wijze van spreken 1 Joh. 4:2.",
+                            "text": "dat Jezus Christus: Grieks, Jezus Christus in het vlees komende. Zie dergelijke wijze van spreken 1 Joh. 4:2.",
                             "sv1888": "21 dat Jezus Christus: Grieks Jezus Christus in het vlees komende. Zie dergelijke wijze van spreken 1 Joh. 4:2. 1 Johannes 4:2: Hieraan kent gij den Geest van God: alle geest, die belijdt, dat Jezus Christus in het vlees gekomen is, die is uit God;"
                         },
                         {
@@ -435,7 +435,7 @@
                         {
                             "marker": "34",
                             "kind": "explanatory",
-                            "text": "Wees gegroet: Grieks chairein; dat is, blij zijn. Zie de aantekeningen Jak. 1:1.",
+                            "text": "Wees gegroet: Grieks, chairein; dat is, blij zijn. Zie de aantekeningen Jak. 1:1.",
                             "sv1888": "34 Zijt gegroet: Grieks chairein; dat is, blijde zin. Zie de aantekeningen Jak. 1:1. Jakobus 1:1: Jakobus, een dienstknecht van God en van den Heere Jezus Christus; aan de twaalf stammen, die in de verstrooiing zijn: zaligheid."
                         },
                         {
@@ -511,7 +511,7 @@
                         {
                             "marker": "39",
                             "kind": "explanatory",
-                            "text": "mond tot mond: Dat is, bij u tegenwoordig.",
+                            "text": "mond tot mond: Dat is, bij u tegenwoordig. Zie dergelijke 1 Kor. 13:12.",
                             "sv1888": "39 mond tot mond: Dat is, bij u tegenwoordig zijnde."
                         },
                         {
@@ -523,7 +523,7 @@
                         {
                             "marker": "41",
                             "kind": "explanatory",
-                            "text": "volkomen mag zijn: Grieks vervuld; dat is, overvloedig.",
+                            "text": "volkomen mag zijn: Grieks, vervuld; dat is, overvloedig.",
                             "sv1888": "41 volkomen moge zijn: Grieks vervuld; dat is, overvloedig."
                         }
                     ],

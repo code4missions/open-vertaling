@@ -3,7 +3,7 @@
         "slug": "judith",
         "name": "Judith",
         "testament": "AP",
-        "order": 43
+        "order": 70
     },
     "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 Arfaxad, koning van de Meden, versterkt de stad Ecbatana. 5 Nebukadnezar, koning van Assyrië, begint oorlog tegen hem. 7 Stuurt naar al zijn landen om bijstand. 12 En wordt woedend op degenen die weigerden. 14 Verwoest Ecbatana. 15 Verslaat Arfaxad. 16 En komt weer in Nineve.",
     "chapters": [
@@ -1923,8 +1923,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Daarom, omdat ik, uw dienstmaagd, dit alles wist, ben ik van hun aangezicht gevlucht, en God heeft mij gezonden, om met u dingen te doen, waarover zich in de hele aarde zullen ontzetten, zo velen als er van horen zullen.",
-                    "html": "<span class=\"direct-speech\"><i>Daarom, omdat ik, uw dienstmaagd, dit alles wist, ben ik van hun aangezicht gevlucht, en God heeft mij gezonden, om met u dingen te doen, waarover zich in de hele aarde zullen ontzetten, zo velen als er van horen zullen.</i></span>",
+                    "text": "Daarom, omdat ik, uw dienstmaagd, dit alles wist, ben ik van hun aangezicht gevlucht, en God heeft mij gezonden, om met u dingen te doen, waarover in de hele aarde verbijsterd zullen zijn, zo velen als er van horen zullen.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom, omdat ik, uw dienstmaagd, dit alles wist, ben ik van hun aangezicht gevlucht, en God heeft mij gezonden, om met u dingen te doen, waarover in de hele aarde verbijsterd zullen zijn, zo velen als er van horen zullen.</i></span>",
                     "sv1888": "Daarom, ik, uw dienstmaagd, dit alles wetende, ben van hun aangezicht gevloden, en God heeft mij gezonden, om met u dingen te doen, waarover zich in het gehele aardrijk zullen ontzetten, zo velen als er van horen zullen.",
                     "notes": [],
                     "references": []
@@ -2135,8 +2135,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En het hart van Holofernes ontzette zich tegen haar, en zijn ziel werd bewogen, en was bovenmate begerig om met haar gemeenschap te hebben, en hij zocht de gelegen tijd, om haar te verleiden, van de dag af dat hij haar gezien had.",
-                    "html": "En het hart van Holofernes ontzette zich tegen haar, en zijn ziel werd bewogen, en was bovenmate begerig om met haar gemeenschap te hebben, en hij zocht de gelegen tijd, om haar te verleiden, van de dag af dat hij haar gezien had.",
+                    "text": "En het hart van Holofernes raakte in vervoering door haar, en zijn ziel werd bewogen, en was bovenmate begerig om met haar gemeenschap te hebben, en hij zocht de gelegen tijd, om haar te verleiden, van de dag af dat hij haar gezien had.",
+                    "html": "En het hart van Holofernes raakte in vervoering door haar, en zijn ziel werd bewogen, en was bovenmate begerig om met haar gemeenschap te hebben, en hij zocht de gelegen tijd, om haar te verleiden, van de dag af dat hij haar gezien had.",
                     "sv1888": "En het hart van Holofernes ontzette zich tegen haar, en zijn ziel werd bewogen, en was uitermate begerig om met haar gemeenschap te hebben, en hij zocht de gelegene tijd, om haar te verleiden, van de dag af dat hij haar gezien had.",
                     "notes": [],
                     "references": []
@@ -2359,8 +2359,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "En al het volk ontzette zich zeer, en zij bogen zich neer, en aanbaden God.",
-                    "html": "En al het volk ontzette zich zeer, en zij bogen zich neer, en aanbaden God.",
+                    "text": "En al het volk was zeer verbijsterd, en zij bogen zich neer, en aanbaden God.",
+                    "html": "En al het volk was zeer verbijsterd, en zij bogen zich neer, en aanbaden God.",
                     "sv1888": "En al het volk ontzette zich zeer, en zich nederbuigende, aanbaden zij God.",
                     "notes": [],
                     "references": []
@@ -2579,8 +2579,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "EN toen die in de tenten waren dat hoorden, ontzetten zij zich over wat gebeurd was, en vrees en beving viel op hen.",
-                    "html": "EN toen die in de tenten waren dat hoorden, ontzetten zij zich over wat gebeurd was, en vrees en beving viel op hen.",
+                    "text": "EN toen die in de tenten waren dat hoorden, waren zij verbijsterd over wat gebeurd was, en vrees en beving viel op hen.",
+                    "html": "EN toen die in de tenten waren dat hoorden, waren zij verbijsterd over wat gebeurd was, en vrees en beving viel op hen.",
                     "sv1888": "EN als die in de tenten waren dat hoorden, ontzetten zij zich over hetgeen geschied was, en vrees en beving viel op hen.",
                     "notes": [],
                     "references": []

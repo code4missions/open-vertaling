@@ -3,7 +3,7 @@
         "slug": "tobit",
         "name": "Tobit",
         "testament": "AP",
-        "order": 42
+        "order": 69
     },
     "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 Het geslachtsregister van de oude Tobias. 4 Zijn godsvrucht. 9 Zijn huwelijk. 11 Zijn wegvoering in gevangenschap. 13 Zijn gunst bij de koning. 16 Zijn vrijgevigheid aan de armen. 21 Hij begraaft degenen die door Sanherib gedood werden. 22 Wanneer hij daarom beschuldigd wordt, vlucht hij, 25 en na de dood van de koning komt hij terug naar Nineve.",
     "chapters": [
@@ -83,8 +83,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "En de derde gaf ik aan wie het betaamde, zoals Debora, de moeder van mijn vader, geboden had; omdat ik van mijn vader wees was gelaten.",
-                    "html": "En de derde gaf ik aan wie het betaamde, zoals Debora, de moeder van mijn vader, geboden had; omdat ik van mijn vader wees was gelaten.",
+                    "text": "En de derde gaf ik aan wie het betaamde, zoals Debora, de moeder van mijn vader, geboden had; omdat ik door mijn vader wees was gelaten.",
+                    "html": "En de derde gaf ik aan wie het betaamde, zoals Debora, de moeder van mijn vader, geboden had; omdat ik door mijn vader wees was gelaten.",
                     "sv1888": "En de derde gaf ik die het betaamde, gelijk Debora, de moeder mijns vaders, geboden had; dewijl ik van mijn vader wees was gelaten.",
                     "notes": [],
                     "references": []
@@ -979,8 +979,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "En zij gingen beiden uit om weg te gaan, en de hond van de jongeling ging met hen. En Anna, zijn moeder, schreide, en sprak tot Tobias: Waarom hebt u ons kind weggezonden, en is hij niet de stok van onze hand, als hij uit en ingaat voor ons?",
-                    "html": "En zij gingen beiden uit om weg te gaan, en de hond van de jongeling ging met hen. En Anna, zijn moeder, schreide, en sprak tot Tobias: <span class=\"direct-speech\"><i>Waarom hebt u ons kind weggezonden, en is hij niet de stok van onze hand, als hij uit en ingaat voor ons?</i></span>",
+                    "text": "En zij gingen beiden uit om weg te gaan, en de hond van de jongeling ging met hen. En Anna, zijn moeder, huilde, en sprak tot Tobias: Waarom hebt u ons kind weggezonden, en is hij niet de stok van onze hand, als hij uit en ingaat voor ons?",
+                    "html": "En zij gingen beiden uit om weg te gaan, en de hond van de jongeling ging met hen. En Anna, zijn moeder, huilde, en sprak tot Tobias: <span class=\"direct-speech\"><i>Waarom hebt u ons kind weggezonden, en is hij niet de stok van onze hand, als hij uit en ingaat voor ons?</i></span>",
                     "sv1888": "En zij gingen beiden uit om weg te gaan, en de hond des jongelings ging met hen. En Anna, zijn moeder, schreide, en sprak tot Tobias: Waarom hebt gij ons kind weggezonden, en is hij niet de stok van onze hand, als hij uit en ingaat voor ons?",
                     "notes": [],
                     "references": []

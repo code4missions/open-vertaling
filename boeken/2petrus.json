@@ -3,7 +3,7 @@
         "slug": "2petrus",
         "name": "2 Petrus",
         "testament": "NT",
-        "order": 77
+        "order": 61
     },
     "intro": "Hoewel sommigen vroeger getwijfeld hebben aan de schrijver en het gezag van deze brief, zoals te zien is bij Eusebius (Hist. boek 3, hoofdstuk 22), is er toch geen reden om aan beide te twijfelen. Het opschrift draagt immers de naam van Simon Petrus, de schrijver verklaart in Hoofdstuk 1:18 dat hij een van de drie discipelen van Christus was die zijn heerlijkheid op de berg hebben gezien, en vooral komt de leer die in deze brief wordt voorgesteld geheel overeen met de vorige brief van Petrus en met de geschriften van de andere apostelen. De christelijke kerk heeft deze brief dan ook als een goddelijk geschrift erkend. De apostel Petrus schrijft dus deze tweede brief aan dezelfde gelovige, verstrooide Joden aan wie hij de eerste had geschreven, zoals blijkt uit Hoofdstuk 3:1. Waarom hij hun deze tweede brief nog schrijft, geeft hij aan in Hoofdstuk 1:12, 13 en verder. Deze brief bestaat vooral uit drie delen, naar het aantal hoofdstukken. In het eerste, na het opschrift en de groet, vermeldt hij de genade en de geestelijke weldaden die God hun tot hun zaligheid had bewezen, en hij vermaant hen daarin meer en meer toe te nemen en de ene christelijke deugd bij de andere te voegen, om zo des te meer verzekerd te worden van hun verkiezing. Hij wijst aan waarom hij hun deze vermaning nogmaals geeft en dat zij die behoren aan te nemen, aangezien hij zelf de heerlijkheid van Christus op de berg heeft gezien en zijn leer ook overeenkomt met de leer van de heilige profeten, die door Gods Geest gedreven werden (Hoofdstuk 1). In het tweede vermaant hij hen tot standvastigheid in de christelijke leer die zij van de apostelen ontvangen hadden, om zich daarvan niet te laten afbrengen door de valse leraren die reeds opstonden en van wie er nog meer zouden opstaan; hij wijst aan in welk verderf zij zichzelf en wie zich door hen laten misleiden, zeker zullen brengen, en hij beschrijft hun doen en verkeerde wandel, opdat zij daaraan des te beter herkend en gemeden mochten worden (Hoofdstuk 2). In het derde waarschuwt hij hen tegen de spotters en epicuristen, die de komst van Christus ten oordeel en de ondergang van de wereld loochenen; daartegen bewijst hij de zekerheid van deze komst van Christus, en hij beschrijft hoe en hoe verschrikkelijk de ondergang van de wereld zal zijn. En hij besluit de brief met het getuigenis van Paulus, met een ernstige herhaling van de voornaamste vermaningen, en met een lofzegging tot Christus (Hoofdstuk 3).",
     "chapters": [
@@ -74,13 +74,13 @@
                         {
                             "marker": "7",
                             "kind": "explanatory",
-                            "text": "met ons verkregen hebben: Namelijk apostelen en andere Joden, die hier of te Jeruzalem en in het Joodse land, in Christus geloven. Grieks met ons door lot verkregen; Luk. 1:9.",
+                            "text": "met ons verkregen hebben: Namelijk apostelen en andere Joden, die hier of te Jeruzalem en in het Joodse land, in Christus geloven. Grieks, met ons door lot verkregen; Luk. 1:9.",
                             "sv1888": "7 met ons verkregen hebben: Namelijk apostelen en andere Joden, die hier of te Jeruzalem en in het Joodse land, in Christus geloven. Grieks met ons door lot verkregen; Luk. 1:9. Lukas 1:9: Naar de gewoonte der priesterlijke bediening, hem te lote was gevallen, dat hij zoude ingaan in den tempel des Heeren om te reukofferen."
                         },
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "door de rechtvaardigheid: Grieks in de rechtvaardigheid; dat is, door de waarachtigheid en standvastigheid van God in zijn beloften, dat hij in zijn komst in het vlees enigen uit de Israëlieten krachtig zou roepen. Het geloof dan wordt niet verkregen door onze krachten of naar onze verdiensten, maar door een genadig geschenk van God, volgens Zijn beloften en Zijn voornemen. Zie Ef. 2:8.",
+                            "text": "door de rechtvaardigheid: Grieks, in de rechtvaardigheid; dat is, door de waarachtigheid en standvastigheid van God in zijn beloften, dat hij in zijn komst in het vlees enigen uit de Israëlieten krachtig zou roepen. Het geloof dan wordt niet verkregen door onze krachten of naar onze verdiensten, maar door een genadig geschenk van God, volgens Zijn beloften en Zijn voornemen. Zie Ef. 2:8.",
                             "sv1888": "8 door de rechtvaardigheid: Grieks in de rechtvaardigheid; dat is, door de waarachtigheid en standvastigheid Gods in zijn beloften, dat hij in zijn komst in het vlees enigen uit de Israëlieten krachtig zou roepen. Het geloof dan wordt niet verkregen door onze krachten of naar onze verdiensten, maar door een genadig geschenk van God, volgens Zijn beloften en Zijn voornemen. Zie Ef. 2:8. Efeziërs 2:8: Want uit genade zijt gij zalig geworden door het geloof; en dat niet uit u, het is Gods gave;"
                         },
                         {
@@ -107,7 +107,7 @@
                         {
                             "marker": "11",
                             "kind": "explanatory",
-                            "text": "door de kennis: Grieks in de kennis. Want in of door deze kennis is het eeuwige leven; Joh. 17:3.",
+                            "text": "door de kennis: Grieks, in de kennis. Want in of door deze kennis is het eeuwige leven; Joh. 17:3.",
                             "sv1888": "11 door de kennis: Grieks in de kennis. Want in of door deze kennis in het eeuwige leven; Joh. 17:3. Johannes 17:3: En dit is het eeuwige leven, dat zij U kennen, den enigen waarachtigen God, en Jezus Christus, Dien Gij gezonden hebt."
                         },
                         {
@@ -324,7 +324,7 @@
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "bij uw geloof: Grieks in; zo ook in de volgende.",
+                            "text": "bij uw geloof: Grieks, in; zo ook in de volgende.",
                             "sv1888": "29 bij uw geloof: Grieks in; zo ook in de volgende."
                         },
                         {
@@ -336,7 +336,7 @@
                         {
                             "marker": "31",
                             "kind": "explanatory",
-                            "text": "Dat is, Christelijke voorzichtigheid en bescheidenheid.",
+                            "text": "Dat is, Christelijke verstandigheid en bescheidenheid.",
                             "sv1888": "Dat is, Christelijke voorzichtigheid en bescheidenheid."
                         }
                     ],
@@ -399,7 +399,7 @@
                         {
                             "marker": "37",
                             "kind": "explanatory",
-                            "text": "Grieks stellen.",
+                            "text": "Grieks, stellen.",
                             "sv1888": "Grieks stellen."
                         },
                         {
@@ -446,13 +446,13 @@
                         {
                             "marker": "41",
                             "kind": "explanatory",
-                            "text": "heeft vergeten: Grieks hebbende vergeting genomen; dat is, hij gedenkt niet waartoe de doop, waardoor de reiniging van de zonden betekend en verzegeld wordt, hem verplicht, of wat hij in zijn doop beloofd heeft.",
+                            "text": "heeft vergeten: Grieks, hebbende vergeting genomen; dat is, hij gedenkt niet waartoe de doop, waardoor de reiniging van de zonden betekend en verzegeld wordt, hem verplicht, of wat hij in zijn doop beloofd heeft.",
                             "sv1888": "41 hebbende vergeten: Grieks hebbende vergeting genomen; dat is, niet gedenkende waartoe de doop, waardoor de reiniging der zonden betekend en verzegeld wordt, hem verplicht, of wat hij in zijn doop beloofd heeft."
                         },
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "vorige zonden: Grieks die vroeger begaan zijn; namelijk voor de bekering tot het christendom of voor de doop in zijn onwetendheid en blindheid; die hij dus daarna des te ijveriger behoort te vermijden, nu hij een christen geworden is.",
+                            "text": "vorige zonden: Grieks, die vroeger begaan zijn; namelijk voor de bekering tot het christendom of voor de doop in zijn onwetendheid en blindheid; die hij dus daarna des te ijveriger behoort te vermijden, nu hij een christen geworden is.",
                             "sv1888": "42 vorige zonden: Grieks die eertijds begaan zijn; namelijk voor de bekering tot het christendom of voor den doop in zijn onwetendheid en blindheid; die hij dus daarna te naarstiger behoort te vermijden, nu een christen geworden zijnde."
                         },
                         {
@@ -515,7 +515,7 @@
                         {
                             "marker": "46",
                             "kind": "explanatory",
-                            "text": "de ingang in het: Dat is, de verzekering dat u een waar en recht onderdaan bent van dit koninkrijk, zal u ook in het koninkrijk van de heerlijkheid een rijke beloning uit genade gegeven worden in de hemel. Zie 2 Kor. 9:6.",
+                            "text": "de ingang in het: Dat is, de verzekering dat u een waar en recht onderdaan bent van dit koninkrijk, en zal u ook in het koninkrijk van de heerlijkheid een rijke beloning uit genade gegeven worden in de hemel. Zie 2 Kor. 9:6.",
                             "sv1888": "46 de ingang in het: Dat is, de verzekering dat gij een waar en recht onderdaan zijt van dit koninkrijk, zal u ook in het koninkrijk der heerlijkheid een rijke beloning uit genade gegeven worden in den hemel. Zie 2 Kor. 9:6. 2 Korinthiërs 9:6: En dit zeg ik: Die spaarzamelijk zaait, zal ook spaarzamelijk maaien; en die in zegeningen zaait, zal ook in zegeningen maaien."
                         }
                     ],
@@ -530,7 +530,7 @@
                         {
                             "marker": "47",
                             "kind": "explanatory",
-                            "text": "daarvan te vermanen: Grieks u van deze dingen indachtig te maken.",
+                            "text": "daarvan te vermanen: Grieks, u van deze dingen indachtig te maken.",
                             "sv1888": "47 daarvan te vermanen: Grieks u van deze dingen indachtig te maken."
                         },
                         {
@@ -569,7 +569,7 @@
                         {
                             "marker": "52",
                             "kind": "explanatory",
-                            "text": "opwek door terechtwijzing: Dit zegt de apostel, omdat de gelovigen dikwijls traag en slaperig zijn in het betrachten van hun schuldige plicht, en nodig hebben dikwijls door vermaningen daaruit als het ware opgewekt te worden. Grieks in indachtigmaking.",
+                            "text": "opwek door terechtwijzing: Dit zegt de apostel, omdat de gelovigen dikwijls traag en slaperig zijn in het doen van hun schuldige plicht, en nodig hebben dikwijls door vermaningen daaruit als het ware opgewekt te worden. Grieks, in indachtigmaking.",
                             "sv1888": "52 opwekke door vermaning: Dit zegt de apostel, omdat de gelovigen dikwijls traag en slaperig zijn in het betrachten van hun schuldigen plicht, en van node hebben dikwijls door vermaningen daaruit gelijk als opgewekt te worden. Grieks in indachtigmaking."
                         },
                         {
@@ -604,7 +604,7 @@
                         {
                             "marker": "54",
                             "kind": "explanatory",
-                            "text": "spoedig zijn zal: Grieks haastig is.",
+                            "text": "spoedig zijn zal: Grieks, haastig is.",
                             "sv1888": "54 haast zijn zal: Grieks haastig is."
                         },
                         {
@@ -686,7 +686,7 @@
                         {
                             "marker": "59",
                             "kind": "explanatory",
-                            "text": "fabelen nagevolgd: Namelijk zoals de valse leraars plegen te doen. Grieks want kunstelijke fabelen niet nagevolgd zijnde, hebben wij u bekend gemaakt, enz.",
+                            "text": "fabelen nagevolgd: Namelijk zoals de valse leraars plegen te doen. Grieks, want kunstelijke fabelen niet nagevolgd zijnde, hebben wij u bekend gemaakt, enz.",
                             "sv1888": "59 fabelen nagevolgd: Namelijk gelijk de valse leraars plegen te doen. Grieks want kunstelijke fabelen niet nagevolgd zijnde, hebben wij u bekend gemaakt, enz."
                         },
                         {
@@ -768,14 +768,14 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Want Hij heeft van God de Vader eer en heerlijkheid ontvangen, toen zulk een stem van de hoogwaardige heerlijkheid tot Hem gebracht werd: Deze is Mijn geliefde Zoon, in Wie Ik Mijn welbehagen heb.",
-                    "html": "Want Hij heeft van God de Vader eer en heerlijkheid ontvangen, toen zulk een stem <sup class=\"note-marker\" data-note=\"62\">62</sup>van de hoogwaardige heerlijkheid tot Hem gebracht werd: <sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>Deze is Mijn geliefde Zoon, in Wie Ik Mijn welbehagen heb.</i></span>",
+                    "text": "Want Hij heeft van God de Vader eer en heerlijkheid ontvangen, toen zulk een stem door de hoogwaardige heerlijkheid tot Hem gebracht werd: Deze is Mijn geliefde Zoon, in Wie Ik Mijn welbehagen heb.",
+                    "html": "Want Hij heeft van God de Vader eer en heerlijkheid ontvangen, toen zulk een stem <sup class=\"note-marker\" data-note=\"62\">62</sup>door de hoogwaardige heerlijkheid tot Hem gebracht werd: <sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>Deze is Mijn geliefde Zoon, in Wie Ik Mijn welbehagen heb.</i></span>",
                     "sv1888": "Want Hij heeft van God den Vader eer en heerlijkheid ontvangen, als zodanig een stem van de hoogwaardige heerlijkheid tot Hem gebracht werd: Deze is Mijn geliefde Zoon, in Denwelken Ik Mijn welbehagen heb.",
                     "notes": [
                         {
                             "marker": "62",
                             "kind": "explanatory",
-                            "text": "van de hoogwaardige: Dat is, van de majesteit van God de Vader, uit de hemel, die de troon is van Zijn majesteit en heerlijkheid.",
+                            "text": "door de hoogwaardige: Dat is, door de majesteit van God de Vader, uit de hemel, die de troon is van Zijn majesteit en heerlijkheid.",
                             "sv1888": "62 van de hoogwaardige: Dat is, van de majesteit Gods des Vaders, uit den hemel, die de troon is Zijner majesteit en heerlijkheid."
                         },
                         {
@@ -873,7 +873,7 @@
                         {
                             "marker": "66",
                             "kind": "explanatory",
-                            "text": "dat zeer vast is: Grieks dat vaster is; dat verstaan kan worden zo het luidt: in vergelijking van deze getuigenis van Petrus, ten aanzien van de Joden; zoals Hand. 17:11, of naar een Hebreeuwse wijze van spreken, allervast, of zeer vast; namelijk om daarop, als op een zeer vaste grond, ons geloof te bouwen, Ef. 2:20, en die verklaring is de eenvoudigste.",
+                            "text": "dat zeer vast is: Grieks, dat vaster is; dat verstaan kan worden zo het luidt: in vergelijking van deze getuigenis van Petrus, ten aanzien van de Joden; zoals Hand. 17:11, of naar een Hebreeuwse wijze van spreken, allervast, of zeer vast; namelijk om daarop, als op een zeer vaste grond, ons geloof te bouwen, Ef. 2:20, en die verklaring is de eenvoudigste.",
                             "sv1888": "66 dat zeer vast is: Grieks dat vaster is; hetwelk verstaan kan worden zo het luidt: in vergelijking van deze getuigenis van Petrus, ten aanzien van de Joden; gelijk Hand. 17:11, of naar een Hebreeuwse wijze van spreken, allervast, of zeer vast; namelijk om daarop, als op een zeer vasten grond, ons geloof te bouwen, Ef. 2:20, welke verklaring de eenvoudigste is. Handelingen 17:11: En dezen waren edeler, dan die te Thessalonica waren, als die het woord ontvingen met alle toegenegenheid, onderzoekende dagelijks de Schriften, of deze dingen alzo waren. Efeziërs 2:20: Gebouwd op het fondament der apostelen en profeten, waarvan Jezus Christus is de uiterste Hoeksteen;"
                         },
                         {
@@ -897,7 +897,7 @@
                         {
                             "marker": "70",
                             "kind": "explanatory",
-                            "text": "de dag aanlichte: Grieks de dag doorschijne; dat is doorbreke; en door die dag wordt verstaan de tijd van de volmaakte kennis in het toekomende leven.",
+                            "text": "de dag aanlichte: Grieks, de dag doorschijne; dat is doorbreke; en door die dag wordt verstaan de tijd van de volmaakte kennis in het toekomende leven.",
                             "sv1888": "70 de dag aanlichte: Grieks de dag doorschijne; dat is doorbreke; door welken dag verstaan wordt de tijd der volmaakte kennis in het toekomende leven."
                         },
                         {
@@ -957,13 +957,13 @@
                         {
                             "marker": "74",
                             "kind": "explanatory",
-                            "text": "geen profetie van de Schrift: Grieks alle profetie van de Schrift is niet, enz.; een Hebreeuwse wijze van spreken, zoals Rom. 3:20; dat is, geen profetisch schrift.",
+                            "text": "geen profetie van de Schrift: Grieks, alle profetie van de Schrift is niet, enz.; een Hebreeuwse wijze van spreken, zoals Rom. 3:20; dat is, geen profetisch schrift.",
                             "sv1888": "74 geen profetie der Schrift: Grieks alle profetie der Schrift is niet, enz.; een Hebreeuwse wijze van spreken, gelijk Rom. 3:20; dat is, geen profetisch schrift. Romeinen 3:20: Daarom zal uit de werken der wet geen vlees gerechtvaardigd worden, voor Hem; want door de wet is de kennis der zonde."
                         },
                         {
                             "marker": "75",
                             "kind": "explanatory",
-                            "text": "eigen uitlegging: Grieks epilysis; dat is, ontbinding, uitlegging, en dat woord, dat de apostel hier gebruikt, betekent, òf de uitlegging, die door de profeten zelf gedaan wordt met het voorstellen van hun voorzeggingen, waarmee zij de mensen uitleggen en verklaren niet hun eigen goeddunken, maar de raad van God; niet wat hun eigen gemoed, maar wat de Geest van God hun ingeeft; òf ook de uitlegging van de profetische schriften, die door anderen daarover gedaan wordt, die niet moet gebeuren naar menselijk vernuft, maar naar de eenparige zin van de heilige Schrift, die zelf allerbest haar mening verklaart.",
+                            "text": "eigen uitlegging: Grieks, epilysis; dat is, ontbinding, uitlegging, en dat woord, dat de apostel hier gebruikt, betekent, òf de uitlegging, die door de profeten zelf gedaan wordt met het voorstellen van hun voorzeggingen, waarmee zij de mensen uitleggen en verklaren niet hun eigen goeddunken, maar de raad van God; niet wat hun eigen gemoed, maar wat de Geest van God hun ingeeft; òf ook de uitlegging van de profetische schriften, die door anderen daarover gedaan wordt, die niet moet gebeuren naar menselijk vernuft, maar naar de eenparige zin van de heilige Schrift, die zelf allerbest haar mening verklaart.",
                             "sv1888": "75 eigene uitlegging: Grieks epilysis; dat is, ontbinding, uitlegging, welk woord hier de apostel gebruikende, betekent, òf de uitlegging, die door de profeten zelf gedaan wordt met het voorstellen van hun voorzeggingen, waarmede zij den mensen uitleggen en verklaren niet hun eigen goeddunken, maar den raad Gods; niet wat hun eigen gemoed, maar wat de Geest Gods hun ingeeft; òf ook de uitlegging der profetische schriften, die door anderen daarover gedaan wordt, welke niet moet geschieden naar menselijk vernuft, maar naar den eenparigen zin der heilige Schrift, die zelf allerbest hare mening verklaart."
                         }
                     ],
@@ -971,8 +971,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Want de profetie is voortijds niet voortgebracht door de wil van een mens, maar de heilige mensen van God, van de Heilige Geest gedreven, hebben ze gesproken.",
-                    "html": "Want <sup class=\"note-marker\" data-note=\"76\">76</sup>de profetie is voortijds niet voortgebracht <sup class=\"note-marker\" data-note=\"77\">77</sup>door de wil van een mens, maar de heilige <sup class=\"note-marker\" data-note=\"78\">78</sup>mensen van God, <sup class=\"note-marker\" data-note=\"79\">79</sup><sup class=\"note-marker\" data-note=\"p\">p</sup>van de Heilige Geest <sup class=\"note-marker\" data-note=\"80\">80</sup>gedreven, hebben <sup class=\"note-marker\" data-note=\"81\">81</sup>ze gesproken.",
+                    "text": "Want de profetie is voortijds niet voortgebracht door de wil van een mens, maar de heilige mensen van God, door de Heilige Geest gedreven, hebben ze gesproken.",
+                    "html": "Want <sup class=\"note-marker\" data-note=\"76\">76</sup>de profetie is voortijds niet voortgebracht <sup class=\"note-marker\" data-note=\"77\">77</sup>door de wil van een mens, maar de heilige <sup class=\"note-marker\" data-note=\"78\">78</sup>mensen van God, <sup class=\"note-marker\" data-note=\"79\">79</sup><sup class=\"note-marker\" data-note=\"p\">p</sup>door de Heilige Geest <sup class=\"note-marker\" data-note=\"80\">80</sup>gedreven, hebben <sup class=\"note-marker\" data-note=\"81\">81</sup>ze gesproken.",
                     "sv1888": "Want de profetie is voortijds niet voortgebracht door de wil eens mensen, maar de heilige mensen Gods, van den Heiligen Geest gedreven zijnde, hebben ze gesproken.",
                     "notes": [
                         {
@@ -996,7 +996,7 @@
                         {
                             "marker": "79",
                             "kind": "explanatory",
-                            "text": "van de Heilige Geest: Namelijk de Heilige Geest, de Geest van de waarheid, die hen in alle waarheid heeft geleid, zoals deze aan de apostelen ook beloofd wordt; Joh. 15:26, en Joh. 16:13.",
+                            "text": "door de Heilige Geest: Namelijk de Heilige Geest, de Geest van de waarheid, die hen in alle waarheid heeft geleid, zoals deze aan de apostelen ook beloofd wordt; Joh. 15:26, en Joh. 16:13.",
                             "sv1888": "79 van den Heilige Geest: Namelijk den Heiligen Geest, den Geest der waarheid, die hen in alle waarheid heft geleid, gelijk deze den apostelen ook beloofd wordt; Joh. 15:26, en Joh. 16:13. Johannes 15:26: Maar wanneer de Trooster zal gekomen zijn, Dien Ik u zenden zal van den Vader, namelijk de Geest der waarheid, Die van den Vader uitgaat, Die zal van Mij getuigen. Johannes 16:13: Maar wanneer Die zal gekomen zijn, namelijk de Geest der waarheid, Hij zal u in al de waarheid leiden; want Hij zal van Zichzelven niet spreken, maar zo wat Hij zal gehoord hebben, zal Hij spreken, en de toekomende dingen zal Hij u verkondigen."
                         },
                         {
@@ -1085,7 +1085,7 @@
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "Grieks ketterijen van het verderf, Hebr.",
+                            "text": "Grieks, ketterijen van het verderf, Hebr.",
                             "sv1888": "Grieks ketterijen des verderfs, Hebr."
                         },
                         {
@@ -1109,7 +1109,7 @@
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "de Heere: Grieks despoten; van welk woord zie Hand. 4:24; Jud. v.4.",
+                            "text": "de Heer: Grieks, despoten; van welk woord zie Hand. 4:24; Jud. v.4.",
                             "sv1888": "8 den Heere: Grieks despoten; van welk woord zie Hand. 4:24; Jud. v.4. Handelingen 4:24: En als dezen dat hoorden, hieven zij eendrachtelijk hun stem op tot God, en zeiden: Heere! Gij zijt de God, Die gemaakt hebt den hemel, en de aarde, en de zee, en alle dingen, die in dezelve zijn. Judas 1:4: Want er zijn sommige mensen ingeslopen, die eertijds tot ditzelfde oordeel te voren opgeschreven zijn, goddelozen, die de genade onzes Gods veranderen in ontuchtigheid, en den enigen Heerser, God, en onzen Heere Jezus Christus verloochenen."
                         },
                         {
@@ -1178,7 +1178,7 @@
                         {
                             "marker": "11",
                             "kind": "explanatory",
-                            "text": "hun verderfelijke leringen: Grieks apoleiais, verderfenissen; dat is, verderfelijke leringen en verleidingen. Anderen lezen aselgeiais, dat is, hun ontuchtigheden of dartelheden.",
+                            "text": "hun verderfelijke leringen: Grieks, apoleiais, verderfenissen; dat is, verderfelijke leringen en verleidingen. Anderen lezen aselgeiais, dat is, hun ontuchtigheden of dartelheden.",
                             "sv1888": "11 hunne verderfenissen: Grieks apoleiais; dat is, verderfelijke leerlingen en verleidingen. Anderen lezen aselgeiais, dat is, hun ontuchtigheden of dartelheden."
                         },
                         {
@@ -1223,7 +1223,7 @@
                         {
                             "marker": "17",
                             "kind": "explanatory",
-                            "text": "van u een koopmanschap: Grieks u verkoop-manschappen; dat is, daarmee u als het ware verkopen om uit u winst te trekken; en zoeken niet uw zaligheid, maar uw goederen; Openb. 18:13.",
+                            "text": "van u een koopmanschap: Grieks, u verkoop-manschappen; dat is, daarmee u als het ware verkopen om uit u winst te trekken; en zoeken niet uw zaligheid, maar uw goederen; Openb. 18:13.",
                             "sv1888": "17 van u een koopmanschap: Grieks u verkoop-manschappen; dat is, daarmede u als verkopen om uit u gewin te trekken; zoekende niet uw zaligheid, maar uw goederen; Openb. 18:13. Openbaring 18:13: En kaneel, en reukwerk, en welriekende zalf, en wierook, en wijn, en olie, en meelbloem, en tarwe, en lastbeesten, en schapen; en van paarden, en van koetswagens, en van lichamen, en de zielen der mensen."
                         },
                         {
@@ -1437,8 +1437,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En de rechtvaardige Lot, die vermoeid was van de ontuchtige wandel van de gruwelijke mensen, daaruit verlost heeft;",
-                    "html": "En <sup class=\"note-marker\" data-note=\"28\">28</sup>de rechtvaardige Lot, <sup class=\"note-marker\" data-note=\"g\">g</sup>die <sup class=\"note-marker\" data-note=\"29\">29</sup>vermoeid was van <sup class=\"note-marker\" data-note=\"30\">30</sup>de ontuchtige wandel <sup class=\"note-marker\" data-note=\"31\">31</sup>van de gruwelijke mensen, daaruit verlost heeft;",
+                    "text": "En de rechtvaardige Lot, die vermoeid was door de ontuchtige wandel van de gruwelijke mensen, daaruit verlost heeft;",
+                    "html": "En <sup class=\"note-marker\" data-note=\"28\">28</sup>de rechtvaardige Lot, <sup class=\"note-marker\" data-note=\"g\">g</sup>die <sup class=\"note-marker\" data-note=\"29\">29</sup>vermoeid was door <sup class=\"note-marker\" data-note=\"30\">30</sup>de ontuchtige wandel <sup class=\"note-marker\" data-note=\"31\">31</sup>van de gruwelijke mensen, daaruit verlost heeft;",
                     "sv1888": "En den rechtvaardigen Lot, die vermoeid was van den ontuchtigen wandel der gruwelijke mensen, daaruit verlost heeft;",
                     "notes": [
                         {
@@ -1456,7 +1456,7 @@
                         {
                             "marker": "30",
                             "kind": "explanatory",
-                            "text": "de ontuchtige wandel: Grieks de wandel in ontucht.",
+                            "text": "de ontuchtige wandel: Grieks, de wandel in ontucht.",
                             "sv1888": "30 den ontuchtigen wandel: Grieks den wandel in ontuchtigheid."
                         },
                         {
@@ -1498,7 +1498,7 @@
                         {
                             "marker": "32",
                             "kind": "explanatory",
-                            "text": "gekweld, door het: Grieks gepijnigd door het gezicht en gehoor in de onrechtvaardige werken.",
+                            "text": "gekweld, door het: Grieks, gepijnigd door het gezicht en gehoor in de onrechtvaardige werken.",
                             "sv1888": "32 gekweld, door het: Grieks gepijnigd door het gezicht en gehoor in de onrechtvaardige werken."
                         },
                         {
@@ -1586,13 +1586,13 @@
                         {
                             "marker": "39",
                             "kind": "explanatory",
-                            "text": "naar het vlees: Grieks achter het vlees; dat is, de vleselijke onkuisheid.",
+                            "text": "naar het vlees: Grieks, achter het vlees; dat is, de vleselijke onkuisheid.",
                             "sv1888": "39 naar het vlees: Grieks achter het vlees; dat is, de vleselijke onkuisheid."
                         },
                         {
                             "marker": "40",
                             "kind": "explanatory",
-                            "text": "in onreine begeerlijkheid: Grieks in begeerlijkheid van de besmetting, bevlekking; waarmee niet alleen de ziel, maar ook het lichaam besmet wordt. Zie 1 Kor. 6:18.",
+                            "text": "in onreine begeerlijkheid: Grieks, in begeerlijkheid van de besmetting, bevlekking; waarmee niet alleen de ziel, maar ook het lichaam besmet wordt. Zie 1 Kor. 6:18.",
                             "sv1888": "40 in onreine begeerlijkheid: Grieks in begeerlijkheid der besmetting, bevlekking; waarmede niet alleen de ziel, maar ook het lichaam besmet wordt. Zie 1 Kor. 6:18. 1 Korinthiërs 6:18: Vliedt de hoererij. Alle zonde, die de mens doet, is buiten het lichaam, maar die hoererij bedrijft, zondigt tegen zijn eigen lichaam."
                         },
                         {
@@ -1658,19 +1658,19 @@
                         {
                             "marker": "48",
                             "kind": "explanatory",
-                            "text": "de natuur volgen: Grieks natuurlijke; dat is, volgende het ingeven en de lusten van hun natuur, die de valse leraars gelijk zijn, omdat zij zo ook de lusten van hun verdorven natuur volgen.",
+                            "text": "de natuur volgen: Grieks, natuurlijke; dat is, volgende het ingeven en de lusten van hun natuur, die de valse leraars gelijk zijn, omdat zij zo ook de lusten van hun verdorven natuur volgen.",
                             "sv1888": "48 de natuur volgen: Grieks natuurlijke; dat is, volgende het ingeven en de lusten van hun natuur, die den valsen leraars gelijk zijn, omdat zij zo ook de lusten van hun verdorven natuur volgen."
                         },
                         {
                             "marker": "49",
                             "kind": "explanatory",
-                            "text": "voortgebracht zijn: Grieks geteeld of geboren; dat is, zoals de onredelijke dieren anders niet hebben te verwachten dan van de mensen gevangen en gedood te worden, zo hebben ook deze valse leraars anders niet te verwachten, dan van God met een eeuwig verderf gestraft te worden, zoals in het volgende verklaard wordt.",
+                            "text": "voortgebracht zijn: Grieks, geteeld of geboren; dat is, zoals de onredelijke dieren anders niet hebben te verwachten dan van de mensen gevangen en gedood te worden, zo hebben ook deze valse leraars anders niet te verwachten, dan van God met een eeuwig verderf gestraft te worden, zoals in het volgende verklaard wordt.",
                             "sv1888": "49 voortgebracht zijn: Grieks geteeld of geboren; dat is, gelijk de onredelijke dieren anders niet hebben te verwachten dan van de mensen gevangen en gedood te worden, zo hebben ook deze valse leraars anders niet te verwachten, dan van God met een eeuwig verderf gestraft te worden, gelijk in het volgende verklaard wordt."
                         },
                         {
                             "marker": "50",
                             "kind": "explanatory",
-                            "text": "om gevangen en gedood: Grieks tot vang en verderf.",
+                            "text": "om gevangen en gedood: Grieks, tot vang en verderf.",
                             "sv1888": "50 om gevangen en gedood: Grieks tot vang en verderf."
                         },
                         {
@@ -1730,7 +1730,7 @@
                         {
                             "marker": "54",
                             "kind": "explanatory",
-                            "text": "Grieks wellust.",
+                            "text": "Grieks, wellust.",
                             "sv1888": "Grieks wellust."
                         },
                         {
@@ -1742,7 +1742,7 @@
                         {
                             "marker": "56",
                             "kind": "explanatory",
-                            "text": "Grieks apatais; dat is, bedriegelijke verleidingen.",
+                            "text": "Grieks, apatais; dat is, bedriegelijke verleidingen.",
                             "sv1888": "Grieks apatais; dat is, bedriegelijke verleidingen."
                         },
                         {
@@ -1769,7 +1769,7 @@
                         {
                             "marker": "59",
                             "kind": "explanatory",
-                            "text": "houden niet op: Grieks onophoudelijk van zonde; dat is, die gedurig met onkuis aanschouwen en begeren van andere vrouwen het hart tot overspel bewegen, en deze ook met het hart begaan.",
+                            "text": "houden niet op: Grieks, onophoudelijk van zonde; dat is, die gedurig met onkuis aanschouwen en begeren van andere vrouwen het hart tot overspel bewegen, en deze ook met het hart begaan.",
                             "sv1888": "59 die niet ophouden: Grieks onophoudelijk van zonde; dat is, die gedurig met onkuis aanschouwen en begeren van andere vrouwen het hart tot overspel bewegen, en deze ook met het hart begaan."
                         },
                         {
@@ -1826,7 +1826,7 @@
                         {
                             "marker": "67",
                             "kind": "explanatory",
-                            "text": "liefgehad heeft: Dat is, uit gierigheid, om dit loon te verkrijgen tegen Gods wil en zijn eigen geweten.",
+                            "text": "liefgehad heeft: Dat is, uit hebzucht, om dit loon te verkrijgen tegen Gods wil en zijn eigen geweten.",
                             "sv1888": "67 liefgehad heeft: Dat is, uit gierigheid, om dit loon te verkrijgen tegen Gods wil en zijn eigen geweten."
                         },
                         {
@@ -1881,7 +1881,7 @@
                         {
                             "marker": "70",
                             "kind": "explanatory",
-                            "text": "dat met mensenstem sprak: Grieks geluid gevende.",
+                            "text": "dat met mensenstem sprak: Grieks, geluid gevende.",
                             "sv1888": "70 sprekende met mensenstem: Grieks geluid gevende."
                         },
                         {
@@ -1909,8 +1909,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Deze zijn waterloze bronnen, wolken van een draaiwind gedreven, voor wie de donkerheid van de duisternis in eeuwigheid bewaard wordt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup>Deze zijn <sup class=\"note-marker\" data-note=\"72\">72</sup>waterloze bronnen, wolken van een draaiwind gedreven, <sup class=\"note-marker\" data-note=\"73\">73</sup>voor wie <sup class=\"note-marker\" data-note=\"74\">74</sup>de donkerheid van de duisternis in eeuwigheid bewaard wordt.",
+                    "text": "Deze zijn waterloze bronnen, wolken door een draaiwind gedreven, voor wie de donkerheid van de duisternis in eeuwigheid bewaard wordt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup>Deze zijn <sup class=\"note-marker\" data-note=\"72\">72</sup>waterloze bronnen, wolken door een draaiwind gedreven, <sup class=\"note-marker\" data-note=\"73\">73</sup>voor wie <sup class=\"note-marker\" data-note=\"74\">74</sup>de donkerheid van de duisternis in eeuwigheid bewaard wordt.",
                     "sv1888": "Deze zijn waterloze fonteinen, wolken van een draaiwind gedreven, denwelken de donkerheid der duisternis in der eeuwigheid bewaard wordt.",
                     "notes": [
                         {
@@ -1957,13 +1957,13 @@
                         {
                             "marker": "75",
                             "kind": "explanatory",
-                            "text": "zeer hoogmoedige: Grieks zeer hoogmoedige dingen van de zinloosheid; dat is, zij stellen hun valse en ijdele leer met grote opgeblazenheid vermetel voor.",
+                            "text": "zeer hoogmoedige: Grieks, zeer hoogmoedige dingen van de zinloosheid; dat is, zij stellen hun valse en ijdele leer met grote opgeblazenheid vermetel voor.",
                             "sv1888": "75 zeer opgeblazene: Grieks zeer opgeblazene dingen der ijdelheid; dat is, hun valse en ijdele leer met grote opgeblazenheid stout voorstellende."
                         },
                         {
                             "marker": "76",
                             "kind": "explanatory",
-                            "text": "Grieks in; zoals ook in vers 19.",
+                            "text": "Grieks, in; zoals ook in vers 19.",
                             "sv1888": "Grieks in; gelijk ook in vers 19. 2 Petrus 2:19: Belovende hun vrijheid, daar zijzelven dienstknechten zijn der verdorvenheid; want van wien iemand overwonnen is, dien is hij ook tot een dienstknecht gemaakt."
                         },
                         {
@@ -2181,7 +2181,7 @@
                         {
                             "marker": "2",
                             "kind": "explanatory",
-                            "text": "door terechtwijzing: Grieks in terechtwijzing of indachtigmaking.",
+                            "text": "door terechtwijzing: Grieks, in terechtwijzing of indachtigmaking.",
                             "sv1888": "2 door vermaning: Grieks in vermaning of indachtigmaking."
                         },
                         {
@@ -2215,8 +2215,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Opdat u gedachtig bent aan de woorden, die van de heilige profeten tevoren gesproken zijn, en aan ons gebod, die apostelen van de Heere en Zaligmaker zijn;",
-                    "html": "Opdat u gedachtig bent aan de woorden, die van de heilige profeten <sup class=\"note-marker\" data-note=\"5\">5</sup>tevoren gesproken zijn, en aan ons <sup class=\"note-marker\" data-note=\"6\">6</sup>gebod, die apostelen van de Heere en Zaligmaker zijn;",
+                    "text": "Opdat u gedachtig bent aan de woorden, die door de heilige profeten tevoren gesproken zijn, en aan ons gebod, die apostelen van de Heere en Zaligmaker zijn;",
+                    "html": "Opdat u gedachtig bent aan de woorden, die door de heilige profeten <sup class=\"note-marker\" data-note=\"5\">5</sup>tevoren gesproken zijn, en aan ons <sup class=\"note-marker\" data-note=\"6\">6</sup>gebod, die apostelen van de Heere en Zaligmaker zijn;",
                     "sv1888": "Opdat gij gedachtig zijt aan de woorden, die van de heilige profeten te voren gesproken zijn, en aan ons gebod, die des Heeren en Zaligmakers apostelen zijn;",
                     "notes": [
                         {
@@ -2261,7 +2261,7 @@
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "Namelijk die spotten zullen zo met de voorzegging van God in Zijn Woord, vooral van het laatste oordeel en van het einde van de wereld, als met degenen, die deze geloven, en hen houden voor slecht en al te licht gelovende mensen. Zie van deze Ps. 1:1; Jes. 22:13.",
+                            "text": "Namelijk die spotten zullen zo met de voorzegging van God in Zijn Woord, vooral van het laatste oordeel en van het einde van de wereld, als met degenen, die deze geloven, en hen houden voor eenvoudige en al te licht gelovende mensen. Zie van deze Ps. 1:1; Jes. 22:13.",
                             "sv1888": "Namelijk die spotten zullen zo met de voorzegging van God in Zijn Woord, vooral van het laatste oordeel en van het einde der wereld, als met degenen, die deze geloven, houdende hen voor slecht en al te licht gelovende lieden. Zie van deze Ps. 1:1; Jes. 22:13. Psalmen 1:1: Welgelukzalig is de man, die niet wandelt in den raad der goddelozen, noch staat op den weg der zondaren, noch zit in het gestoelte der spotters; Jesaja 22:13: Maar ziet, er is vreugde en blijdschap met runderen te doden, en schapen te kelen, vlees te eten, en wijn te drinken, en te zeggen: Laat ons eten en drinken, want morgen zullen wij sterven."
                         },
                         {
@@ -2369,7 +2369,7 @@
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "door het woord: Dat is, door zijn kracht en bevel; zie Gen. 1:3; Ps. 33:6, 33:9; Hebr. 1:3. Daarmee beantwoordt en weerlegt Petrus het voorgeven van de spotters, en bewijst dat het bestaan en vergaan van hemel en aarde alleen staat aan de wil, het bevel en de kracht van God, waardoor, zoals hij ze geschapen heeft zo onderhoudt hij ze ook zo lang het hem belieft, en kan ze ook teniet maken door hetzelfde woord, als het Hem belieft.",
+                            "text": "door het woord: Dat is, door zijn kracht en bevel; zie Gen. 1:3; Ps. 33:9; Hebr. 1:3. Daarmee beantwoordt en weerlegt Petrus het voorgeven van de spotters, en bewijst dat het bestaan en vergaan van hemel en aarde alleen staat aan de wil, het bevel en de kracht van God, waardoor, zoals hij ze geschapen heeft zo onderhoudt hij ze ook zo lang het hem belieft, en kan ze ook teniet maken door hetzelfde woord, als het Hem belieft.",
                             "sv1888": "18 door het woord: Dat is, door zijn kracht en bevel; zie Gen. 1:3; Ps. 33:6, 33:9; Hebr. 1:3. Daarmede beantwoordt en wederlegt Petrus het voorgeven van de spotters, en bewijst dat het bestaan en vergaan van hemel en aarde alleen staat aan den wil, het bevel en de kracht van God, waardoor, gelijk hij ze geschapen heeft zo onderhoudt hij ze ook zo lang het hem belieft, en kan ze ook teniet maken door hetzelfde woord, als het Hem belieft. Genesis 1:3: En God zeide: Daar zij licht! en daar werd licht. Psalmen 33:6: Door het Woord des HEEREN zijn de hemelen gemaakt, en door den Geest Zijns monds al hun heir. Psalmen 33:9: Want Hij spreekt, en het is er; Hij gebiedt, en het staat er. Hebreeën 1:3: Dewelke, alzo Hij is het Afschijnsel Zijner heerlijkheid, en het uitgedrukte Beeld Zijner zelfstandigheid, en alle dingen draagt door het woord Zijner kracht, nadat Hij de reinigmaking onzer zonden door Zichzelven te weeg gebracht heeft, is gezeten aan de rechterhand der Majesteit in de hoogste hemelen;"
                         },
                         {
@@ -2381,7 +2381,7 @@
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "in het water bestaat: Grieks door. Dat ook soms in betekent, zoals 1 Tim. 2:15, zo ook vers 5, omdat de wateren zijn als de vastheid waarin de aarde is en vaststaat. Zie Ps. 24:2.",
+                            "text": "in het water bestaat: Grieks, door. Dat ook soms in betekent, zoals 1 Tim. 2:15, zo ook vers 5, omdat de wateren zijn als de vastheid waarin de aarde is en vaststaat. Zie Ps. 24:2.",
                             "sv1888": "20 in het water bestaande: Grieks door. Hetwelk ook soms in betekent, gelijk 1 Tim. 2:15, zo ook vers 5, dewijl de wateren zijn als de vastigheid waarin de aarde is en vaststaat. Zie Ps. 24:2. 1 Timotheüs 2:15: Doch zij zal zalig worden in kinderen te baren, zo zij blijft in het geloof, en liefde, en heiligmaking, met matigheid. 2 Petrus 3:5: Want willens is dit hun onbekend, dat door het woord Gods de hemelen van over lang geweest zijn, en de aarde uit het water en in het water bestaande; Psalmen 24:2: Want Hij heeft ze gegrond op de zeeën, en heeft ze gevestigd op de rivieren."
                         },
                         {
@@ -2695,7 +2695,7 @@
                         {
                             "marker": "34",
                             "kind": "explanatory",
-                            "text": "de dag van de Heere: Dat is, de jongste of laatste dag, als de Heer komen zal tot het oordeel.",
+                            "text": "de dag van de Heer: Dat is, de jongste of laatste dag, als de Heer komen zal tot het oordeel.",
                             "sv1888": "34 de dag des Heeren: Dat is, de jongste of laatste dag, als de Heere komen zal ten oordeel."
                         },
                         {
@@ -2719,7 +2719,7 @@
                         {
                             "marker": "38",
                             "kind": "explanatory",
-                            "text": "zullen voorbijgaan: Hoe dit voorbijgaan of vergaan van hemel en aarde gebeuren zal, zijn er verschillende meningen, zo van oude als van nieuwe leraars. Sommigen menen, dat de substantie of het wezen zelf van de wereld ten enenmale zal vergaan en vernietigd worden; anderen, dat alleen de hoedanigheden daarvan zullen vergaan en veranderd worden, en de substantie of wezen blijven. Die mening is wel de algemene en waarschijnlijkste. Zie Ps. 102:26, 102:27; Rom. 8:19.",
+                            "text": "zullen voorbijgaan: Hoe dit voorbijgaan of vergaan van hemel en aarde gebeuren zal, zijn er verschillende meningen, zo van oude als van nieuwe leraars. Sommigen menen, dat de substantie of het wezen zelf van de wereld geheel zal vergaan en vernietigd worden; anderen, dat alleen de hoedanigheden daarvan zullen vergaan en veranderd worden, en de substantie of wezen blijven. Die mening is wel de algemene en waarschijnlijkste. Zie Ps. 102:26, 102:27; Rom. 8:19.",
                             "sv1888": "38 zullen voorbijgaan: Hoe dit voorbijgaan of vergaan van hemel en aarde geschieden zal, zijn er verschillende meningen, zo van oude als van nieuwe leraars. Sommigen menen, dat de substantie of het wezen zelf der wereld ten enenmale zal vergaan en vernietigd worden; anderen, dat alleen de hoedanigheden derzelve zullen vergaan en veranderd worden, en de substantie of wezen blijven. Welke mening wel de algemene en waarschijnlijkste is. Zie Ps. 102:26, 102:27; Rom. 8:19. Psalmen 102:26: Gij hebt voormaals de aarde gegrond, en de hemelen zijn het werk Uwer handen; Psalmen 102:27: Die zullen vergaan, maar Gij zult staande blijven; en zij alle zullen als een kleed verouden; Gij zult ze veranderen als een gewaad, en zij zullen veranderd zijn. Romeinen 8:19: Want het schepsel, als met opgestoken hoofde, verwacht de openbaring der kinderen Gods."
                         },
                         {
@@ -2731,7 +2731,7 @@
                         {
                             "marker": "40",
                             "kind": "explanatory",
-                            "text": "Grieks los gemaakt of ontbonden worden.",
+                            "text": "Grieks, los gemaakt of ontbonden worden.",
                             "sv1888": "Grieks los gemaakt of ontbonden worden."
                         },
                         {
@@ -2743,7 +2743,7 @@
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "Namelijk door het vuur, waarvan gesproken is vers 17.",
+                            "text": "Namelijk door het vuur, waarvan gesproken is vers 7.",
                             "sv1888": "Namelijk door het vuur, waarvan gesproken is vers 17. 2 Petrus 3:17: Gij dan, geliefden, zulks te voren wetende, wacht u, dat gij niet door de verleiding der gruwelijke mensen mede afgerukt wordt, en uitvalt van uw vastigheid;"
                         },
                         {
@@ -2839,7 +2839,7 @@
                         {
                             "marker": "48",
                             "kind": "explanatory",
-                            "text": "waarin: Of waardoor, namelijk komst van de dag van God.",
+                            "text": "waarin: Of waardoor, namelijk de komst van de dag van God.",
                             "sv1888": "48 in welken: Of door welke, namelijk toekomst van den dag Gods."
                         },
                         {
@@ -3101,7 +3101,7 @@
                         {
                             "marker": "69",
                             "kind": "explanatory",
-                            "text": "pas op dat u: Grieks bewaart.",
+                            "text": "pas op dat u: Grieks, bewaart.",
                             "sv1888": "69 wacht u, dat gij: Grieks bewaart."
                         },
                         {

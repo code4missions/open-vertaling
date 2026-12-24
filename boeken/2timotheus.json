@@ -3,7 +3,7 @@
         "slug": "2timotheus",
         "name": "2 Timotheüs",
         "testament": "NT",
-        "order": 71
+        "order": 55
     },
     "intro": "Toen de apostel Paulus in Rome gevangen was (Hoofdstuk 1:8) en zag dat de dood hem nabij was (Hoofdstuk 4:6), heeft hij deze tweede brief geschreven aan Timotheüs, die in Efeze was. Daarin vraagt hij hem, na de gebruikelijke groet, of hij zo spoedig mogelijk bij hem wil komen, en hij verklaart hoezeer hij naar hem verlangt vanwege zijn uitnemende godsvrucht, waarin hij van kindsbeen af door zijn grootmoeder en moeder was opgevoed. Hij vermaant hem ernstig dat hij zijn gaven goed besteedt en niet bevreesd is om de troostvolle en voortreffelijke leer van het Heilig Evangelie vrijmoedig te verbreiden, naar zijn eigen voorbeeld, te meer omdat allen uit Azië hem verlaten hadden, behalve Onesiforus, die hem veel bijstand had verleend (Hoofdstuk 1). Ook moet hij, voor de verbreiding van diezelfde leer, andere trouwe en bekwame mannen hetzelfde ambt opdragen, en vooral het stuk van de opstanding van Christus bevestigen. Hij troost hem tegen de verdrukkingen, zowel met zijn eigen voorbeeld als met Gods genadige vergelding; hij vermaant hem alle twistige redetwisten te mijden, en waarschuwt hem voor de ketters, vooral voor Hymeneüs en Filetus, die de opstanding van de doden loochenden, met een vermaning tot allerlei christelijke deugden (Hoofdstuk 2). Om hem tot grotere waakzaamheid op te wekken, voorzegt hij hem hoedanig de mensen in de laatste tijden zullen zijn en hoe zij zich tegen de waarheid zullen verzetten; hij vermaant hem zijn voorbeeld te volgen en standvastig te blijven bij de leer die hij van hem geleerd heeft, daar die overeenkomt met de Heilige Schrift, waarvan hij de zekerheid en het nut verklaart (Hoofdstuk 3). Ten slotte, aangezien hij wist dat hij spoedig gedood zou worden, vermaant hij hem zeer ernstig zijn ambt ijverig en getrouw te bedienen, en nog voor de winter bij hem te komen, te meer omdat allen hem bij zijn verdediging hadden verlaten; en hij besluit met de gebruikelijke groeten (Hoofdstuk 4).",
     "chapters": [
@@ -61,7 +61,7 @@
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "Grieks kind; zie 1 Tim. 1:2. Zo noemt hem de apostel, die nu een oud man was, Filem.:9, omdat hij nog jong was, 1 Tim. 4:12, en omdat hij hem door het Evangelie had gebaard, en tegenover hem vaderlijk gezind was, zoals het woord geliefde ook te kennen geeft.",
+                            "text": "Grieks, kind; zie 1 Tim. 1:2. Zo noemt hem de apostel, die nu een oud man was, Filem.:9, omdat hij nog jong was, 1 Tim. 4:12, en omdat hij hem door het Evangelie had gebaard, en tegenover hem vaderlijk gezind was, zoals het woord geliefde ook te kennen geeft.",
                             "sv1888": "Grieks kind; zie 1 Tim. 1:2. Zo noemt hem de apostel, die nu een oud man was, Filem.:9, omdat hij nog jong was, 1 Tim. 4:12, en omdat hij hem door het Evangelie had gebaard, en jegens hem vaderlijk gezind was, gelijk het woord geliefde ook te kennen geeft. 1 Timotheüs 1:2: Aan Timotheüs, mijn oprechten zoon in het geloof; genade, barmhartigheid, vrede zij u van God, onzen Vader, en Christus Jezus, onzen Heere. Filemon 1:9: Zo bid ik nochtans liever door de liefde, daar ik zodanig een ben, te weten Paulus, een oud man, en nu ook een gevangene van Jezus Christus. 1 Timotheüs 4:12: Niemand verachte uw jonkheid, maar zijt een voorbeeld der gelovigen in woord, in wandel, in liefde, in den geest, in geloof, in reinheid."
                         },
                         {
@@ -193,7 +193,7 @@
                         {
                             "marker": "10",
                             "kind": "explanatory",
-                            "text": "Als ik mij in herinnering: Grieks herinnering nemende van uw geloof.",
+                            "text": "Als ik mij in herinnering: Grieks, herinnering nemende van uw geloof.",
                             "sv1888": "10 Als ik mij in gedachtenis: Grieks gedachtenis nemende van uw geloof."
                         },
                         {
@@ -205,7 +205,7 @@
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "gewoond heeft in uw: Dat is, altijd en gedurig in haar is geweest, en als het ware een vaste woonplaats in haar hart genomen had.",
+                            "text": "gewoond heeft in uw: Dat is, altijd en gedurig in hen is geweest, en als het ware een vaste woonplaats in hun hart genomen had.",
                             "sv1888": "12 gewoond heeft in uw: Dat is, altijd en gedurig in haar is geweest, en gelijk als een vaste woonstede in haar hart genomen had."
                         },
                         {
@@ -332,7 +332,7 @@
                         {
                             "marker": "22",
                             "kind": "explanatory",
-                            "text": "van de gematigdheid: Grieks sophronismou; waardoor eigenlijk verstaan wordt een gematigd of gezond verstand, dat bij de kloekmoedigheid moet gevoegd worden, opdat deze niet in roekeloosheid, tieren, razen en onbescheidenheid verandert.",
+                            "text": "van de gematigdheid: Grieks, sophronismou; waardoor eigenlijk verstaan wordt een gematigd of gezond verstand, dat bij de kloekmoedigheid moet gevoegd worden, opdat deze niet in roekeloosheid, tieren, razen en onbescheidenheid verandert.",
                             "sv1888": "22 der gematigdheid: Grieks sophronismou; waardoor eigenlijk verstaan wordt een gematigd of gezond verstand, hetwelk bij de kloekmoedigheid moet gevoegd worden, opdat deze niet in roekeloosheid, tieren, razen en onbescheidenheid verandere."
                         },
                         {
@@ -361,7 +361,7 @@
                         {
                             "marker": "23",
                             "kind": "explanatory",
-                            "text": "voor het getuigenis van onze Heere: Dat is, de leer van het Evangelie, waarin getuigd wordt wie onze Heer en Zaligmaker is, en hoe de Heer Zijn macht, wijsheid, rechtvaardigheid en barmhartigheid aan de mensen betoont. Zie Ps. 19:8, en Ps. 119:2; 1 Kor. 1:6, en 1 Kor. 2:1.",
+                            "text": "voor het getuigenis van onze Heer: Dat is, de leer van het Evangelie, waarin getuigd wordt wie onze Heer en Zaligmaker is, en hoe de Heer Zijn macht, wijsheid, rechtvaardigheid en barmhartigheid aan de mensen betoont. Zie Ps. 19:8, en Ps. 119:2; 1 Kor. 1:6, en 1 Kor. 2:1.",
                             "sv1888": "23 der getuigenis onzes Heeren: Dat is, de leer des Evangelies, waarin getuigd wordt wie onze Heere en Zaligmaker is, en hoe de Heere Zijne macht, wijsheid, rechtvaardigheid en barmhartigheid aan de mensen betoont. Zie Ps. 19:8, en Ps. 119:2; 1 Kor. 1:6, en 1 Kor. 2:1. Psalmen 19:8: De wet des HEEREN is volmaakt, bekerende de ziel; de getuigenis des HEEREN is gewis, den slechten wijsheid gevende. Psalmen 119:2: Welgelukzalig zijn zij, die Zijn getuigenissen onderhouden, die Hem van ganser harte zoeken; 1 Korinthiërs 1:6: Gelijk de getuigenis van Christus bevestigd is onder u; 1 Korinthiërs 2:1: En ik, broeders, als ik tot u ben gekomen, ben niet gekomen met uitnemendheid van woorden, of van wijsheid, u verkondigende de getuigenis van God."
                         },
                         {
@@ -968,7 +968,7 @@
                         {
                             "marker": "64",
                             "kind": "explanatory",
-                            "text": "bij de Heere: Dat is, bij Hem, die onze Heer en Rechter is.",
+                            "text": "bij de Heer: Dat is, bij Hem, die onze Heer en Rechter is.",
                             "sv1888": "64 bij den Heere: Dat is, bij Hem, die onze Heere en Rechter is."
                         },
                         {
@@ -986,7 +986,7 @@
                         {
                             "marker": "67",
                             "kind": "explanatory",
-                            "text": "zeer wel: Grieks beter.",
+                            "text": "zeer wel: Grieks, beter.",
                             "sv1888": "67 zeer wel: Grieks beter."
                         }
                     ],
@@ -1027,7 +1027,7 @@
                         {
                             "marker": "2",
                             "kind": "explanatory",
-                            "text": "Of, sterk; dat is, met sterkte en kracht aangedaan, namelijk, om de kracht van de dienst te verdragen, en allerlei verdrukkingen met standvastigheid te lijden.",
+                            "text": "Of, sterk; dat is, met sterkte en kracht aangedaan, namelijk, om de arbeid van de dienst te verdragen, en allerlei verdrukkingen met standvastigheid te lijden.",
                             "sv1888": "Of, sterk; dat is, met sterkte en kracht aangedaan, namelijk, om den kracht van den dienst te verdragen, en allerlei verdrukkingen met standvastigheid te lijden."
                         },
                         {
@@ -1054,7 +1054,7 @@
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "onder vele getuigen: Grieks door vele getuigen; zoals 2 Kor. 2:4, en 2 Kor. 3:11. Dat is, dat u openbaar hebt gehoord in aanwezigheid van zovelen van mijn toehoorders, die allen getuigen kunnen, dat wat u leert, u dit van mij gehoord en ontvangen hebt.",
+                            "text": "onder vele getuigen: Grieks, door vele getuigen; zoals 2 Kor. 2:4, en 2 Kor. 3:11. Dat is, dat u openbaar hebt gehoord in aanwezigheid van zovelen van mijn toehoorders, die allen getuigen kunnen, dat wat u leert, u dit van mij gehoord en ontvangen hebt.",
                             "sv1888": "5 onder vele getuigen: Grieks door vele getuigen; gelijk 2 Kor. 2:4, en 2 Kor. 3:11. Dat is, dat gij openbaar hebt gehoord in tegenwoordigheid van zovelen mijner toehoorders, die allen getuigen kunnen, dat hetgeen gij leert, gij dit van mij gehoord en ontvangen hebt. 2 Korinthiërs 2:4: Want ik heb ulieden uit vele verdrukking en benauwdheid des harten, met vele tranen geschreven, niet opdat gij zoudt bedroefd worden, maar opdat gij de liefde zoudt verstaan, die ik overvloediglijk tot u heb. 2 Korinthiërs 3:11: Want indien hetgeen te niet gedaan wordt, in heerlijkheid was, veel meer is, hetgeen blijft, in heerlijkheid."
                         },
                         {
@@ -1101,13 +1101,13 @@
                         {
                             "marker": "10",
                             "kind": "explanatory",
-                            "text": "een goed soldaat: Dat is, de Heer Christus en die onder Christus, in een geestelijke oorlog, tegen de vijanden van Hem en Zijn uitverkorenen. Zie 2 Kor. 10:3, 10:4, enz.; 1 Tim. 1:18. Want een recht soldaat moet zich geen arbeid, moeite, ongemak, noch gevaren ontzien.",
+                            "text": "een goed soldaat: Dat is, die de Heer Christus en onder Christus dient, in een geestelijke oorlog, tegen de vijanden van Hem en Zijn uitverkorenen. Zie 2 Kor. 10:3, 10:4, enz.; 1 Tim. 1:18. Want een recht soldaat moet zich geen arbeid, moeite, ongemak, noch gevaren ontzien.",
                             "sv1888": "10 een goed krijgsknecht: Dat is, den Heere Christus en dien onder Christus, in een geestelijken oorlog, tegen Zijn en Zijner uitverkorenen vijanden. Zie 2 Kor. 10:3, 10:4, enz.; 1 Tim. 1:18. Want een recht krijgsman moet zich geen arbeid, moeite, ongemak, noch gevaren ontzien. 2 Korinthiërs 10:3: Want wandelende in het vlees, voeren wij den krijg niet naar het vlees; 2 Korinthiërs 10:4: Want de wapenen van onzen krijg zijn niet vleselijk, maar krachtig door God, tot nederwerping der sterkten; 1 Timotheüs 1:18: Dit gebod beveel ik u, mijn zoon Timotheüs, dat gij naar de profetieën, die van u voorgegaan zijn, in dezelve den goeden strijd strijdt;"
                         },
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "lijd verdrukkingen, als: Grieks lijd kwaad; zoals ook vers 9, en 2 Tim. 4:5.",
+                            "text": "lijd verdrukkingen, als: Grieks, lijd kwaad; zoals ook vers 9, en 2 Tim. 4:5.",
                             "sv1888": "9 lijd verdrukkingen, als: Grieks lijd kwaad; gelijk ook vers 9, en 2 Tim. 4:5. 2 Timotheüs 2:9: Om hetwelk ik verdrukkingen lijde tot de banden toe, als een kwaaddoener; maar het Woord Gods is niet gebonden. 2 Timotheüs 4:5: Maar gij, wees wakker in alles, lijd verdrukkingen; doe het werk van een evangelist, maak, dat men van uw dienst ten volle verzekerd zij."
                         }
                     ],
@@ -1219,7 +1219,7 @@
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "maar de Heere geve: Maar zo wij van nature niet kunnen begrijpen de dingen, die van de Geest van God zijn, en geestelijk onderscheiden worden, 1 Kor. 2:14, zo bid ik God, dat Hij u, zo in deze als in andere dingen, wat de zaligheid en uw ambt betreft, uw verstand wil verlichten, om alles volkomen en recht te begrijpen.",
+                            "text": "maar de Heer geve: Maar zo wij van nature niet kunnen begrijpen de dingen, die van de Geest van God zijn, en geestelijk onderscheiden worden, 1 Kor. 2:14, zo bid ik God, dat Hij u, zo in deze als in andere dingen, wat de zaligheid en uw ambt betreft, uw verstand wil verlichten, om alles volkomen en recht te begrijpen.",
                             "sv1888": "18 doch de Heere geve: Doch zo wij van nature niet kunnen begrijpen de dingen, die van den Geest Gods zijn, en geestelijk onderscheiden worden, 1 Kor. 2:14, zo bid ik God, dat Hij u, zo in deze als in andere dingen, de zaligheid en uw ambt aangaande, uw verstand wil verlichten, om alles volkomen en recht te begrijpen. 1 Korinthiërs 2:14: Maar de natuurlijke mens begrijpt niet de dingen, die des Geestes Gods zijn; want zij zijn hem dwaasheid, en hij kan ze niet verstaan, omdat zij geestelijk onderscheiden worden."
                         }
                     ],
@@ -1317,7 +1317,7 @@
                         {
                             "marker": "22",
                             "kind": "explanatory",
-                            "text": "Waarom ik verdrukkingen: Grieks in welke; een Hebreeuwse wijze van spreken.",
+                            "text": "Waarom ik verdrukkingen: Grieks, in welke; een Hebreeuwse wijze van spreken.",
                             "sv1888": "22 Om hetwelk ik verdrukkingen: Grieks in welke; ene Hebreeuwse wijze van spreken."
                         },
                         {
@@ -1493,7 +1493,7 @@
                         {
                             "marker": "33",
                             "kind": "explanatory",
-                            "text": "Grieks als koningen heersen, of, regeren.",
+                            "text": "Grieks, als koningen heersen, of, regeren.",
                             "sv1888": "Grieks als koningen heersen, of, regeren."
                         },
                         {
@@ -1644,7 +1644,7 @@
                         {
                             "marker": "39",
                             "kind": "explanatory",
-                            "text": "voor de Heere: Dat is, in de naam van de Heer Jezus Christus, en als in Zijn aanwezigheid, zo lief als zij de Heer hebben.",
+                            "text": "voor de Heer: Dat is, in de naam van de Heer Jezus Christus, en als in Zijn aanwezigheid, zo lief als zij de Heer hebben.",
                             "sv1888": "39 voor den Heere: Dat is, in des Heeren Jezus Christus' naam, en als in Zijn tegenwoordigheid, zo lief als zij den Heere hebben."
                         },
                         {
@@ -1716,7 +1716,7 @@
                         {
                             "marker": "48",
                             "kind": "explanatory",
-                            "text": "Grieks sta om; dat is, wacht u niet alleen daarvan, maar bestraf en belet het ook in anderen.",
+                            "text": "Grieks, sta om; dat is, wacht u niet alleen daarvan, maar bestraf en belet het ook in anderen.",
                             "sv1888": "Grieks sta om; dat is, wacht u niet alleen daarvan, maar bestraf en belet het ook in anderen."
                         },
                         {
@@ -1734,7 +1734,7 @@
                         {
                             "marker": "51",
                             "kind": "explanatory",
-                            "text": "Namelijk als dat in hen eerst plaats greep, en men hen niet meteen tegengaat.",
+                            "text": "Namelijk als dat in hen eenmaal plaats grijpt, en men hen niet meteen tegengaat.",
                             "sv1888": "Namelijk indien dat in hen eerst plaats greep, en men hen niet terstond tegengaat."
                         },
                         {
@@ -1809,7 +1809,7 @@
                         {
                             "marker": "55",
                             "kind": "explanatory",
-                            "text": "Grieks gangraina, wond, eigenlijk niet wat men kanker noemt, hoewel het ook altijd als kanker voortkruipt, en het vlees verteert; maar wat men gewoonlijk noemt het vuur, of koud vuur; dat zeer haastig voortspruit en het leven en gevoel beneemt, tenzij dat men het meteen zoekt weg te nemen.",
+                            "text": "Grieks, gangraina, wond, eigenlijk niet wat men kanker noemt, hoewel het ook altijd als kanker voortkruipt, en het vlees verteert; maar wat men gewoonlijk noemt het vuur, of koud vuur; dat zeer haastig voortspruit en het leven en gevoel beneemt, tenzij dat men het meteen zoekt weg te nemen.",
                             "sv1888": "Grieks gangraina, wond, eigenlijk niet wat men kanker noemt, hoewel het ook altijd als kanker voortkruipt, en het vlees verteert; maar hetgeen men gewoonlijk noemt het vuur, of koud vuur; hetwelk zeer haastig voortspruit en het leven en gevoel beneemt, tenzij dat men het terstond zoekt weg te nemen."
                         },
                         {
@@ -1863,7 +1863,7 @@
                         {
                             "marker": "61",
                             "kind": "explanatory",
-                            "text": "het vaste fundament van God: Dat is, het voornemen van God van de eeuwige verkiezing, dat vast en onveranderlijk is, Jes. 14:27, en Jes. 46:10; Mal. 3:6; Jak. 1:17, en zoals een wel gelegd fundament, de zaligheid van de uitverkorenen steunt; en dit fundament wordt gesteld tegen wat tevoren gezegd is, dat het geloof van sommigen verkeerd of omgekeerd wordt, zoals een huis, dat geen vast fundament heeft. Zie Matt. 7:24, enz.; Luk. 10:20.",
+                            "text": "het vaste fundament van God: Dat is, het voornemen van God van de eeuwige verkiezing, dat vast en onveranderlijk is, Jes. 14:27, en Jes. 46:10; Mal. 3:6; Jak. 1:17, en zoals een wel gelegd fundament van een gebouw onbeweeglijk is; op dat voornemen, als op een vast fundament, steunt de zaligheid van de uitverkorenen; en dit fundament wordt gesteld tegen wat tevoren gezegd is, dat het geloof van sommigen verkeerd of omgekeerd wordt, zoals een huis, dat geen vast fundament heeft. Zie Matt. 7:24, enz.; Luk. 10:20.",
                             "sv1888": "61 het vaste fondament Gods: Dat is, het voornemen Gods der eeuwige verkiezing, hetwelk vast en onveranderlijk is, Jes. 14:27, en Jes. 46:10; Mal. 3:6; Jak. 1:17, en gelijk een wel gelegd fondament, de zaligheid der uitverkorenen steunt; en dit fondament wordt gesteld tegen hetgeen tevoren gezegd is, dat sommiger geloof verkeerd of omgekeerd wordt, gelijk een huis, dat geen vast fondament heeft. Zie Matth. 7:24, enz.; Luk. 10:20. Jesaja 14:27: Want de HEERE der heirscharen heeft het in Zijn raad besloten, wie zal het dan verbreken? en Zijn hand is uitgestrekt, wie zal ze dan keren? Jesaja 46:10: Die van den beginne aan verkondigt het einde, en van ouds af die dingen, die nog niet geschied zijn; Die zegt: Mijn raad zal bestaan, en Ik zal al Mijn welbehagen doen. Maleachi 3:6: Want Ik, de HEERE, word niet veranderd; daarom zijt gij, o kinderen Jakobs! niet verteerd. Jakobus 1:17: Alle goede gave, en alle volmaakte gifte is van boven, van den Vader der lichten afkomende, bij Welken geen verandering is, of schaduw van omkering. Mattheüs 7:24: Een iegelijk dan, die deze Mijn woorden hoort en dezelve doet, dien zal Ik vergelijken bij een voorzichtig man, die zijn huis op een steenrots gebouwd heeft; Lukas 10:20: Doch verblijdt u daarin niet, dat de geesten u onderworpen zijn; maar verblijdt u veel meer, dat uw namen geschreven zijn in de hemelen."
                         },
                         {
@@ -1893,7 +1893,7 @@
                         {
                             "marker": "66",
                             "kind": "explanatory",
-                            "text": "van ongerechtigheid: Dat is, van allerlei zonde, die ongerechtigheid is, 1 Joh. 3:4, en in het bijzonder van valse leer, zoals daar was de ketterij van Hymeneüs en Filetus. Dit is dan een kenteken van onze verkiezing, als wij van zonde en valse leer afwijken, de ware godzaligheid betrachten, en bij de zuivere leer standvastig blijven. En die dat niet doet, kan niet verzekerd zijn, dat hij gekozen is.",
+                            "text": "van ongerechtigheid: Dat is, van allerlei zonde, die ongerechtigheid is, 1 Joh. 3:4, en in het bijzonder van valse leer, zoals daar was de ketterij van Hymeneüs en Filetus. Dit is dan een kenteken van onze verkiezing, als wij van zonde en valse leer afwijken, de ware godzaligheid beoefenen, en bij de zuivere leer standvastig blijven. En die dat niet doet, kan niet verzekerd zijn, dat hij gekozen is.",
                             "sv1888": "66 van ongerechtigheid: Dat is, van allerlei zonde, welke is ongerechtigheid, 1 Joh. 3:4, en in het bijzonder van valse leer, gelijk daar was de ketterij van Hymeneus en Filetus. Dit is dan een kenteken van onze verkiezing, als wij van zonde en valse leer afwijken, de ware godzaligheid betrachten, en bij de zuivere leer volstandig blijven. En die zulks niet doet, kan niet verzekerd zijn, dat hij verkoren is. 1 Johannes 3:4: Een iegelijk, die de zonde doet, die doet ook de ongerechtigheid; want de zonde is de ongerechtigheid."
                         },
                         {
@@ -1928,13 +1928,13 @@
                         {
                             "marker": "68",
                             "kind": "explanatory",
-                            "text": "ter ere, maar sommige: Dat is, die gebruikt worden tot eerlijke, of voortreffelijke diensten. Daarbij worden de uitverkorenen vergeleken.",
+                            "text": "ter ere, maar sommige: Dat is, die gebruikt worden tot eervolle, of voortreffelijke diensten. Daarbij worden de uitverkorenen vergeleken.",
                             "sv1888": "68 ter ere, maar sommige: Dat is, die gebruikt worden tot eerlijke, of treffelijke diensten. Daarbij worden de uitverkorenen vergeleken."
                         },
                         {
                             "marker": "69",
                             "kind": "explanatory",
-                            "text": "ter onere: Dat is, die gebruikt worden tot slechte en vuile diensten. Bij deze worden vergeleken de huichelaars en verworpenen. Zie dergelijke Rom. 9:21.",
+                            "text": "ter onere: Dat is, die gebruikt worden tot geringe en vuile diensten. Bij deze worden vergeleken de huichelaars en verworpenen. Zie dergelijke Rom. 9:21.",
                             "sv1888": "69 ter onere: Dat is, die gebruikt worden tot slechte en vuile diensten. Bij deze worden vergeleken de huichelaars en verworpenen. Zie dergelijke Rom. 9:21. Romeinen 9:21: Of heeft de pottenbakker geen macht over het leem, om uit denzelfden klomp te maken, het ene vat ter ere, en het andere ter onere?"
                         },
                         {
@@ -1993,7 +1993,7 @@
                         {
                             "marker": "75",
                             "kind": "explanatory",
-                            "text": "bekwaam tot gebruik van de Heere: Dat is, wat tot eerlijke en voortreffelijke diensten van de heer van het huis kan gebruikt worden.",
+                            "text": "bekwaam tot gebruik van de Heer: Dat is, wat tot eervolle en voortreffelijke diensten van de heer van het huis kan gebruikt worden.",
                             "sv1888": "75 bekwaam tot gebruik des Heeren: Dat is, wat tot eerlijke en treffelijke diensten van den heer des huizes kan gebruikt worden."
                         },
                         {
@@ -2067,13 +2067,13 @@
                         {
                             "marker": "82",
                             "kind": "explanatory",
-                            "text": "zonder onderwijzing zijn: Grieks ongeleerd; dat is, die ons niet kunnen leren wat tot onze stichting dient of nodig is.",
+                            "text": "zonder onderwijzing zijn: Grieks, ongeleerd; dat is, die ons niet kunnen leren wat tot onze stichting dient of nodig is.",
                             "sv1888": "82 zonder lering zijn: Grieks ongeleerd; dat is, die ons niet kunnen leren wat tot onze stichting dient of nodig is."
                         },
                         {
                             "marker": "83",
                             "kind": "explanatory",
-                            "text": "twistingen voortbrengen: Grieks gevecht; namelijk met woorden.",
+                            "text": "twistingen voortbrengen: Grieks, gevecht; namelijk met woorden.",
                             "sv1888": "83 twistingen voortbrengen: Grieks gevecht; namelijk met woorden."
                         },
                         {
@@ -2116,13 +2116,13 @@
                         {
                             "marker": "84",
                             "kind": "explanatory",
-                            "text": "een dienaar van de Heere: Dat is, die de Heer dient in het leerambt.",
+                            "text": "een dienaar van de Heer: Dat is, die de Heer dient in het leerambt.",
                             "sv1888": "84 een dienstknecht des Heeren: Dat is, die den Heere dient in het leerambt."
                         },
                         {
                             "marker": "85",
                             "kind": "explanatory",
-                            "text": "Grieks vechten; zoals in vers 23, dat is, om ijdele dingen veel ongenoegen maken, of de waarheid met kibbelen verstaan.",
+                            "text": "Grieks, vechten; zoals in vers 23, dat is, om ijdele dingen veel ongenoegen maken, of de waarheid met kibbelen voorstaan.",
                             "sv1888": "Grieks vechten; gelijk in vers 23, dat is, om ijdele dingen veel ongenoegen maken, of de waarheid met kibbelen verstaan. 2 Timotheüs 2:23: En verwerp de vragen, die dwaas en zonder lering zijn, wetende, dat zij twistingen voortbrengen."
                         },
                         {
@@ -2271,7 +2271,7 @@
                         {
                             "marker": "a",
                             "kind": "crossref",
-                            "text": "1 Tim. 4:1; 2 Petr. 3:3; Judas v. 18.",
+                            "text": "1 Tim. 4:1; 2 Petr. 2:3; Judas v. 18.",
                             "sv1888": "1 Tim. 4:1; 2 Petr. 2:3; Judas v. 18. 1 Timotheüs 4:1: Doch de Geest zegt duidelijk, dat in de laatste tijden sommigen zullen afvallen van het geloof, zich begevende tot verleidende geesten, en leringen der duivelen, 2 Petrus 2:3: En zij zullen door gierigheid, met gemaakte woorden, van u een koopmanschap maken; over welke het oordeel van over lang niet ledig is, en hun verderf sluimert niet. Judas 1:18: Dat zij u gezegd hebben, dat er in den laatsten tijd spotters zullen zijn, die naar hun goddeloze begeerlijkheden wandelen zullen."
                         }
                     ],
@@ -2286,7 +2286,7 @@
                         {
                             "marker": "a",
                             "book": "2petrus",
-                            "chapter": 3,
+                            "chapter": 2,
                             "verse": 3,
                             "verseEnd": null
                         },
@@ -2389,13 +2389,13 @@
                         {
                             "marker": "14",
                             "kind": "explanatory",
-                            "text": "een vorm van godzaligheid: Grieks morphosin; welk woord ook wel betekent een afbeelding of voorschrift, Rom. 2:20; maar hier wordt gebruikt voor een uiterlijke gedaante of schijn.",
+                            "text": "een vorm van godzaligheid: Grieks, morphosin; welk woord ook wel betekent een afbeelding of voorschrift, Rom. 2:20; maar hier wordt gebruikt voor een uiterlijke gedaante of schijn.",
                             "sv1888": "14 een gedaante van godzaligheid: Grieks morphosin; welk woord ook wel betekent een afbeelding of voorschrift, Rom. 2:20; maar hier wordt gebruikt voor een uiterlijke gedaante of schijn. Romeinen 2:20: Een onderrichter der onwijzen, en een leermeester der onwetenden, hebbende de gedaante der kennis en der waarheid in de wet."
                         },
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "de kracht daarvan: Dat is, de dadelijke oefening ervan betrachten zij niet.",
+                            "text": "de kracht daarvan: Dat is, de dadelijke oefening ervan behartigen zij niet.",
                             "sv1888": "15 de kracht derzelve: Dat is, de dadelijke oefening ervan betrachten zij niet."
                         },
                         {
@@ -2464,7 +2464,7 @@
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "Dat is, loos en onbeschaamd zich voegen in deze.",
+                            "text": "Dat is, listig en onbeschaamd zich voegen in deze.",
                             "sv1888": "Dat is, loos en onbeschaamd zich voegen in deze."
                         },
                         {
@@ -2557,7 +2557,7 @@
                         {
                             "marker": "27",
                             "kind": "explanatory",
-                            "text": "Jannes en: Dit zijn de namen van de Egyptische tovenaars, die de wonderen van Mozes zochten krachteloos te maken, Ex. 7, van wie de namen in de Heilige Schrift, Ex. 7:11, niet staan uitgedrukt; maar worden van de apostel, òf uit enige Joodse schrijvers, òf door enige oude overleveringen van hand tot hand hier verhaald. Waaruit men niet mag besluiten, dat er enige onbeschreven overleveringen zouden zijn aangaande enige hoofdstukken van de leer, daar dit alleen de geschiedenis betreft. Zie van deze: Eusib, de praep. Euang. Lib. 9, cap. 3, die uit een Pythagorisch wijsgeer Numenius deze namen verhaalt; zoals ook Plinius, lib. 30, cap. 1, van deze Jannes verhaalt. Waaruit blijkt dat deze namen niet alleen onder de Joden, maar ook onder de heidenen toen bekend zijn geweest.",
+                            "text": "Jannes en: Dit zijn de namen van de Egyptische tovenaars, die de wonderen van Mozes zochten krachteloos te maken, Ex. 7, van wie de namen in de Heilige Schrift, Ex. 7:11, niet staan uitgedrukt; maar worden van de apostel, òf uit enige Joodse schrijvers, òf door enige oude overleveringen van hand tot hand hier verhaald. Waaruit men niet mag besluiten, dat er enige onbeschreven overleveringen zouden zijn aangaande enige hoofdpunten van de leer, daar dit alleen de geschiedenis betreft. Zie van deze: Euseb. de praep. Euang. Lib. 9, cap. 3, die uit een Pythagorisch wijsgeer Numenius deze namen verhaalt; zoals ook Plinius, lib. 30, cap. 1, van deze Jannes verhaalt. Waaruit blijkt dat deze namen niet alleen onder de Joden, maar ook onder de heidenen toen bekend zijn geweest.",
                             "sv1888": "27 Jannes en: Dit zijn de namen van de Egyptische tovenaars, die de wonderen van Mozes zochten krachteloos te maken, Exod. 7, wier namen in de Heilige Schrift, Exod. 7:11, niet staan uitgedrukt; maar worden van den apostel, òf uit enige Joodse schrijvers, òf door enige oude overleveringen van hand tot hand hier verhaald. Waaruit men niet mag besluiten, dat er enige onbeschrevene overleveringen zouden zijn aangaande enige hoofdstukken der leer, daar dit alleen de geschiedenis aangaat. Zie van deze: Eusib, de praep. Euang. Lib. 9, cap. 3, die uit een Pythagorisch wijsgeer Numenius deze namen verhaalt; gelijk ook Plinius, lib. 30, cap. 1, van dezen Jannes verhaalt. Waaruit blijkt dat deze namen niet alleen onder de Joden, maar ook onder de heidenen toen bekend zijn geweest. Exodus 7:11: Farao nu riep ook de wijzen en de guichelaars; en de Egyptische tovenaars deden ook alzo met hun bezweringen."
                         },
                         {
@@ -2844,7 +2844,7 @@
                         {
                             "marker": "48",
                             "kind": "explanatory",
-                            "text": "bedriegers zullen: Grieks goochelaars; die de mensen met valse leer als het ware betoveren; Gal. 3:1.",
+                            "text": "bedriegers zullen: Grieks, goochelaars; die de mensen met valse leer als het ware betoveren; Gal. 3:1.",
                             "sv1888": "48 bedriegers zullen: Grieks goochelaars; die de mensen met valse leer gelijk als betoveren; Gal. 3:1. Galaten 3:1: O gij uitzinnige Galaten, wie heeft u betoverd, dat gij der waarheid niet zoudt gehoorzaam zijn; denwelken Jezus Christus voor de ogen te voren geschilderd is geweest, onder u gekruist zijnde?"
                         },
                         {
@@ -2931,7 +2931,7 @@
                         {
                             "marker": "58",
                             "kind": "explanatory",
-                            "text": "van God ingegeven: Grieks van God ingeblazen; dat is, door ingeven van de Heilige Geest, die een Geest van de waarheid is, en de schrijvers van deze schriften in alle waarheid geleid heeft, dat zij niet hebben kunnen dwalen; zie Joh. 16:13; 2 Petr. 1:20, 1:21.",
+                            "text": "van God ingegeven: Grieks, van God ingeblazen; dat is, door ingeven van de Heilige Geest, die een Geest van de waarheid is, en de schrijvers van deze schriften in alle waarheid geleid heeft, dat zij niet hebben kunnen dwalen; zie Joh. 16:13; 2 Petr. 1:20, 1:21.",
                             "sv1888": "58 van God ingegeven: Grieks van God ingeblazen; dat is, door ingeven van den Heiligen Geest, die een Geest der waarheid is, en de schrijvers van deze schriften in alle waarheid geleid heeft, dat zij niet hebben kunnen dwalen; zie Joh. 16:13; 2 Petr. 1:20, 1:21. Johannes 16:13: Maar wanneer Die zal gekomen zijn, namelijk de Geest der waarheid, Hij zal u in al de waarheid leiden; want Hij zal van Zichzelven niet spreken, maar zo wat Hij zal gehoord hebben, zal Hij spreken, en de toekomende dingen zal Hij u verkondigen. 2 Petrus 1:20: Dit eerst wetende, dat geen profetie der Schrift is van eigen uitlegging; 2 Petrus 1:21: Want de profetie is voortijds niet voortgebracht door de wil eens mensen, maar de heilige mensen Gods, van den Heiligen Geest gedreven zijnde, hebben ze gesproken."
                         },
                         {
@@ -2955,7 +2955,7 @@
                         {
                             "marker": "62",
                             "kind": "explanatory",
-                            "text": "Dat is leer volkomen wat recht en onrecht is, eerlijk en oneerlijk, en hoe men matig, rechtvaardig en godzalig moet leven in deze wereld; Tit. 2:12.",
+                            "text": "Dat is leer volkomen wat recht en onrecht is, eerbaar en oneerbaar, en hoe men matig, rechtvaardig en godzalig moet leven in deze wereld; Tit. 2:12.",
                             "sv1888": "Dat is leer volkomen wat recht en onrecht is, eerlijk en oneerlijk, en hoe men matig, rechtvaardig en godzalig moet leven in deze wereld; Tit. 2:12. Titus 2:12: En onderwijst ons, dat wij, de goddeloosheid en de wereldse begeerlijkheden verzakende, matig en rechtvaardig, en godzalig leven zouden in deze tegenwoordige wereld;"
                         },
                         {
@@ -3200,7 +3200,7 @@
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "houd aan: Grieks sta aan; namelijk met gedurig leren en vermanen.",
+                            "text": "houd aan: Grieks, sta aan; namelijk met gedurig leren en vermanen.",
                             "sv1888": "9 houd aan: Grieks sta aan; namelijk met gedurig leren en vermanen."
                         }
                     ],
@@ -3287,7 +3287,7 @@
                         {
                             "marker": "26",
                             "kind": "explanatory",
-                            "text": "lijd verdrukkingen: Grieks lijd het kwaad; zoals 2 Tim. 2:3, 2:9.",
+                            "text": "lijd verdrukkingen: Grieks, lijd het kwaad; zoals 2 Tim. 2:3, 2:9.",
                             "sv1888": "26 lijd verdrukkingen: Grieks lijd het kwaad; gelijk 2 Tim. 2:3, 2:9. 2 Timotheüs 2:3: Gij dan, lijd verdrukkingen, als een goed krijgsknecht van Jezus Christus. 2 Timotheüs 2:9: Om hetwelk ik verdrukkingen lijde tot de banden toe, als een kwaaddoener; maar het Woord Gods is niet gebonden."
                         },
                         {
@@ -3394,7 +3394,7 @@
                         {
                             "marker": "37",
                             "kind": "explanatory",
-                            "text": "geven zal: Grieks wedergeven; namelijk tot een genadige vergelding.",
+                            "text": "geven zal: Grieks, wedergeven; namelijk tot een genadige vergelding.",
                             "sv1888": "37 geven zal: Grieks wedergeven; namelijk tot een genadige vergelding."
                         },
                         {
@@ -3463,7 +3463,7 @@
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "wereld liefgekregen: Grieks eeuw; dat is, hij zocht het gemak van dit leven, om arbeid en gevaar te ontgaan, of om zijn tijdelijke zaken te verzorgen; waaruit dan niet volgt, dat hij geheel van het geloof zou afgevallen zijn.",
+                            "text": "wereld liefgekregen: Grieks, eeuw; dat is, hij zocht het gemak van dit leven, om arbeid en gevaar te ontgaan, of om zijn tijdelijke zaken te verzorgen; waaruit dan niet volgt, dat hij geheel van het geloof zou afgevallen zijn.",
                             "sv1888": "42 wereld liefgekregen: Grieks eeuw; dat is, het gemak dezes levens zoekende, om arbeid en gevaar te ontgaan, of om zijn tijdelijke zaken te verzorgen; waaruit dan niet volgt, dat hij ganselijk van het geloof zou afgevallen zijn."
                         },
                         {
@@ -3615,7 +3615,7 @@
                         {
                             "marker": "49",
                             "kind": "explanatory",
-                            "text": "Breng de reismantel: Grieks phelonen. Lat. penulam; dat een mantel was, om in het reizen te gebruiken tegen regen en koude. Sommigen verstaan daardoor een koffertje, om boeken in te leggen.",
+                            "text": "Breng de reismantel: Grieks, phelonen. Lat. penulam; dat een mantel was, om in het reizen te gebruiken tegen regen en koude. Sommigen verstaan daardoor een koffertje, om boeken in te leggen.",
                             "sv1888": "49 Breng den reismantel: Grieks phelonen. Lat. penulam; welke een mantel was, om in het reizen te gebruiken tegen regen en koude. Sommigen verstaan daardoor een koffertje, om boeken in te leggen."
                         },
                         {
@@ -3627,7 +3627,7 @@
                         {
                             "marker": "51",
                             "kind": "explanatory",
-                            "text": "de perkamenten: Grieks membranas; een Latijns woord, dat betekent enige dunne vellen van beesten, toebereid om op te schrijven, bij ons genoemd perkamenten, omdat zij eerst in de stad Pergamos zijn gevonden en bereid.",
+                            "text": "de perkamenten: Grieks, membranas; een Latijns woord, dat betekent enige dunne vellen van beesten, toebereid om op te schrijven, bij ons genoemd perkamenten, omdat zij eerst in de stad Pergamos zijn gevonden en bereid.",
                             "sv1888": "51 de perkamenten: Grieks membranas; een Latijns woord, betekenende enige dunne vellen van beesten, toebereid om op te schrijven, bij ons genoemd perkamenten, omdat zij eerst in de stad Pergamos zijn gevonden en bereid."
                         }
                     ],
@@ -3660,7 +3660,7 @@
                         {
                             "marker": "55",
                             "kind": "explanatory",
-                            "text": "de Heere vergelde: Dit is geen vervloeking uit een wraakgierig hart voortgekomen, tegen de leer van Christus, Matt. 5:44, en ook van Paulus zelf, Rom. 12:14, maar een profetische dreiging uit een Goddelijke ijver tot Gods eer en ingeven van de Heilige Geest, van de straf die hem genaakte, daar hij zich betoonde geheel onbekeerlijk en verhard te zijn. Zie dergelijke Neh. 4:4, enz.; Ps. 5:11.",
+                            "text": "de Heer vergelde: Dit is geen vervloeking uit een wraakzuchtig hart voortgekomen, tegen de leer van Christus, Matt. 5:44, en ook van Paulus zelf, Rom. 12:14, maar een profetische dreiging uit een Goddelijke ijver tot Gods eer en ingeven van de Heilige Geest, van de straf die hem genaakte, daar hij zich betoonde geheel onbekeerlijk en verhard te zijn. Zie dergelijke Neh. 4:4, enz.; Ps. 5:11.",
                             "sv1888": "55 de Heere vergelde: Dit is geen vervloeking uit een wraakgierig hart voortgekomen, tegen de leer van Christus, Matth. 5:44, en ook van Paulus zelf, Rom. 12:14, maar ook profetische dreiging uit een Goddelijken ijver tot Gods eer en ingeven des Heiligen Geestes, van de straf die hem genakende was, daar hij zich betoonde gans onbekeerlijk en verhard te zijn. Zie dergelijke Neh. 4:4, enz.; Ps. 5:11. Mattheüs 5:44: Maar Ik zeg u: Hebt uw vijanden lief; zegent ze, die u vervloeken; doet wel dengenen, die u haten; en bidt voor degenen, die u geweld doen, en die u vervolgen; Romeinen 12:14: Zegent hen, die u vervolgen; zegent en vervloekt niet. Nehemia 4:4: Hoor, o onze God! dat wij zeer veracht zijn, en keer hun versmaadheid weder op hun hoofd, en geef hen over tot een roof in een land der gevangenis. Psalmen 5:11: Verklaar hen schuldig, o God; laat hen vervallen van hun raadslagen; drijf hen henen om de veelheid hunner overtredingen, want zij zijn wederspannig tegen U."
                         },
                         {
@@ -3767,7 +3767,7 @@
                         {
                             "marker": "66",
                             "kind": "explanatory",
-                            "text": "uit de muil van de leeuw verlost: Dat is, uit een groot en tegenwoordig gevaar van de dood, zoals daarin zijn degenen, die reeds in de muil en de kaken van een wrede leeuw zijn geraakt, Ps. 22:22, en Ps. 58:7. Anderen verstaan door de leeuw de keizer Nero, die om zijn wreedheid zo wordt genoemd, zoals doorgaans de tirannen en vijanden van de Kerk, Ps. 35:17, en Ps. 91:13; Spreuk. 28:15; Jer. 2:15, en Jer. 4:7. Zo noemt Christus de koning Herodes om zijn loosheid een vos; Luk. 13:32.",
+                            "text": "uit de muil van de leeuw verlost: Dat is, uit een groot en tegenwoordig gevaar van de dood, zoals daarin zijn degenen, die reeds in de muil en de kaken van een wrede leeuw zijn geraakt, Ps. 22:22, en Ps. 58:7. Anderen verstaan door de leeuw de keizer Nero, die om zijn wreedheid zo wordt genoemd, zoals doorgaans de tirannen en vijanden van de Kerk, Ps. 35:17, en Ps. 91:13; Spreuk. 28:15; Jer. 2:15, en Jer. 4:7. Zo noemt Christus de koning Herodes om zijn listigheid een vos; Luk. 13:32.",
                             "sv1888": "66 uit de muil des leeuws verlost: Dat is, uit een groot en tegenwoordig gevaar des doods, gelijk daarin zijn degenen, die reeds in den muil en de kaken van een wreden leeuw zijn geraakt, Ps. 22:22, en Ps. 58:7. Anderen verstaan door den leeuw den keizer Nero, die om zijn wreedheid zo wordt genoemd, gelijk doorgaans de tirannen en vijanden der Kerk, Ps. 35:17, en Ps. 91:13; Spreuk. 28:15; Jer. 2:15, en Jer. 4:7. Zo noemt Christus den koning Herodes om zijn loosheid een vos; Luk. 13:32. Psalmen 22:22: Verlos mij uit des leeuwen muil; en verhoor mij van de hoornen der eenhoornen. Psalmen 58:7: O God! verbreek hun tanden in hun mond; breek af de baktanden der jonge leeuwen, o HEERE! Psalmen 35:17: HEERE! hoe lang zult Gij toezien? Breng mijn ziel weder van hunlieder verwoestingen, mijn eenzame van de jonge leeuwen. Psalmen 91:13: Op den fellen leeuw en de adder zult gij treden, gij zult den jongen leeuw en den draak vertreden. Spreuken 28:15: De goddeloze, heersende over een arm volk, is een brullende leeuw, en een beer, die ginds en weder loopt. Jeremia 2:15: De jonge leeuwen hebben over hem gebruld, zij hebben hun stem verheven; en zij hebben zijn land gezet in verwoesting; zijn steden zijn verbrand, dat er niemand in woont. Jeremia 4:7: De leeuw is opgekomen uit zijn haag, en de verderver der heidenen is opgetrokken, hij is uitgegaan uit zijn plaats, om uw land te stellen in verwoesting; uw steden zullen verstoord worden, dat er niemand in wone. Lukas 13:32: En Hij zeide tot hen: Gaat heen, en zegt dien vos: Zie, Ik werp duivelen uit, en maak gezond, heden en morgen, en ten derden dage worde Ik voleindigd."
                         }
                     ],
@@ -3800,7 +3800,7 @@
                         {
                             "marker": "70",
                             "kind": "explanatory",
-                            "text": "in alle eeuwigheid: Grieks in eeuwigheden van de eeuwigheden.",
+                            "text": "in alle eeuwigheid: Grieks, in eeuwigheden van de eeuwigheden.",
                             "sv1888": "70 in alle eeuwigheid: Grieks in eeuwigheden der eeuwigheden."
                         }
                     ],

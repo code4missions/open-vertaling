@@ -3,7 +3,7 @@
         "slug": "3makkabeeen",
         "name": "3 Makkabeeën",
         "testament": "AP",
-        "order": 55
+        "order": 82
     },
     "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 Ptolemeüs Filopator, koning van Egypte, trekt op tegen het leger van Antiochus de Grote, koning van Azië. 3 Een zekere Theodotus wil hem doden, wat een Jood, Dositheüs, verhindert. 6 Hij verslaat het leger van Antiochus. 8 De Joden wensen hem geluk met deze overwinning. 9 Hij komt te Jeruzalem, brengt God offers en wil het heilige der heiligen binnengaan. 11 De priesters raden hem dat af. 13 Maar hij wil toch doorgaan. 15 Daarover ontstaat een oploop in de stad, 20 die ternauwernood door de Raad gestild wordt. 21 Het volk bidt God met zeer groot misbaar en geroep, dat hij dit wil verhinderen.",
     "chapters": [
@@ -411,10 +411,16 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Dat men ook, die opgeschreven werden, zou tekenen, en dat met vuur aan hun lichaam, namelijk met een klimopblad, het wapen van Bacchus, die men ook zou afzonderen tot de vrijheid, hun tevoren bestemd.",
-                    "html": "Dat men ook, die opgeschreven werden, zou tekenen, en dat met vuur aan hun lichaam, namelijk met een klimopblad, het wapen van Bacchus, die men ook zou afzonderen tot de vrijheid, hun tevoren bestemd.",
+                    "text": "Dat men ook, die opgeschreven werden, zou tekenen, en dat met vuur aan hun lichaam, namelijk met een klimopblad, het wapen van Dionysus, die men ook zou afzonderen tot de vrijheid, hun tevoren bestemd.",
+                    "html": "Dat men ook, die opgeschreven werden, zou tekenen, en dat met vuur aan hun lichaam, namelijk met een klimopblad, het wapen van <sup class=\"note-marker\" data-note=\"1\">1</sup>Dionysus, die men ook zou afzonderen tot de vrijheid, hun tevoren bestemd.",
                     "sv1888": "Dat men ook, die opgeschreven werden, zou tekenen, en dat met vuur aan hun lichaam, namelijk met een klimopblad, het wapen van Bacchus, die men ook zou afzonderen tot de vrijheid, hun tevoren bestemd.",
-                    "notes": [],
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "Dionysus: De Statenvertaling geeft de Latijnse naam, Bacchus."
+                        }
+                    ],
                     "references": []
                 },
                 {
@@ -571,8 +577,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Wij toch zijn hun waanzin ontweken, en zijn met overwinning gekomen, en hebben in Egypte alle volken met vriendelijkheid bejegend, en gedaan zoals het ons betaamde.",
-                    "html": "<span class=\"direct-speech\"><i>Wij toch zijn hun waanzin ontweken, en zijn met overwinning gekomen, en hebben in Egypte alle volken met vriendelijkheid bejegend, en gedaan zoals het ons betaamde.</i></span>",
+                    "text": "Wij toch zijn hun waanzin ontweken, en zijn met overwinning gekomen, en hebben in Egypte alle volken met vriendelijkheid behandeld, en gedaan zoals het ons betaamde.",
+                    "html": "<span class=\"direct-speech\"><i>Wij toch zijn hun waanzin ontweken, en zijn met overwinning gekomen, en hebben in Egypte alle volken met vriendelijkheid behandeld, en gedaan zoals het ons betaamde.</i></span>",
                     "sv1888": "Wij nochtans zijn hun uitzinnigheid ontweken, en zijn met overwinning gekomen, en hebben in Egypte alle volken met vriendelijkheid bejegend, en gedaan gelijk het ons betaamde.",
                     "notes": [],
                     "references": []

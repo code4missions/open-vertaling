@@ -3,7 +3,7 @@
         "slug": "2makkabeeen",
         "name": "2 Makkabeeën",
         "testament": "AP",
-        "order": 54
+        "order": 81
     },
     "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 Een brief van de Joden te Jeruzalem, geschreven aan de Joden in Egypte, 11 waarin zij te kennen geven dat Antiochus, hun vervolger, omgekomen was in de tempel van Nanea, 18 en dat zij daarover een feest zouden vieren op de 25e van de maand Kislev, hen vermanend hetzelfde te doen. 19 Zij vertellen dat Nehemia het vuur van het altaar zou hebben gevonden, dat Jeremia in de holte van een put verborgen zou hebben. 24 Ook wordt het gebed beschreven dat Nehemia zou hebben gedaan toen dit vuur tevoorschijn werd gebracht. 33 De koning van Perzië heeft, toen hij dit hoorde, de plaats omheind, 36 en Neftar genoemd.",
     "chapters": [
@@ -527,8 +527,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Want omdat wij de verwarring in de getallen zagen, en de zwarigheid, die er is voor degenen, die de historische verhalen te enen keer willen doorlezen, om de menigte van de stof,",
-                    "html": "Want omdat wij de verwarring in de getallen zagen, en de zwarigheid, die er is voor degenen, die de historische verhalen te enen keer willen doorlezen, om de menigte van de stof,",
+                    "text": "Want omdat wij de verwarring in de getallen zagen, en de moeilijkheid, die er is voor degenen, die de historische verhalen te enen keer willen doorlezen, om de menigte van de stof,",
+                    "html": "Want omdat wij de verwarring in de getallen zagen, en de moeilijkheid, die er is voor degenen, die de historische verhalen te enen keer willen doorlezen, om de menigte van de stof,",
                     "sv1888": "Want wij, ziende de verwarring in de getallen, en de zwarigheid, die er is voor degenen, die de historische verhalen te enen male willen doorlezen, om de menigte van de stof,",
                     "notes": [],
                     "references": []
@@ -1531,8 +1531,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Want was het niet gebeurd, dat zij tot vele zonden gebracht waren, evenals Heliodorus, die gezonden was van de koning Seleucus, om de schatkamer te bezichtigen, zo zou ook deze meteen, als hij ingekomen was, gegeseld, en van zijn onverschrokkenheid afgekeerd geweest zijn.",
-                    "html": "Want was het niet gebeurd, dat zij tot vele zonden gebracht waren, evenals Heliodorus, die gezonden was van de koning Seleucus, om de schatkamer te bezichtigen, zo zou ook deze meteen, als hij ingekomen was, gegeseld, en van zijn onverschrokkenheid afgekeerd geweest zijn.",
+                    "text": "Want was het niet gebeurd, dat zij tot vele zonden gebracht waren, evenals Heliodorus, die gezonden was door de koning Seleucus, om de schatkamer te bezichtigen, zo zou ook deze meteen, als hij ingekomen was, gegeseld, en van zijn onverschrokkenheid afgekeerd geweest zijn.",
+                    "html": "Want was het niet gebeurd, dat zij tot vele zonden gebracht waren, evenals Heliodorus, die gezonden was door de koning Seleucus, om de schatkamer te bezichtigen, zo zou ook deze meteen, als hij ingekomen was, gegeseld, en van zijn onverschrokkenheid afgekeerd geweest zijn.",
                     "sv1888": "Want ware het niet gebeurd, dat zij tot vele zonden gebracht waren, gelijk die Heliodorus, die gezonden was van de koning Seleucus, om de schatkamer te bezichtigen, zo zou ook deze terstond, als hij ingekomen was, gegeseld zijnde, van zijn stoutheid afgekeerd geweest zijn.",
                     "notes": [],
                     "references": []
@@ -1639,10 +1639,16 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En ook om de tempel te Jeruzalem te ontreinigen, en deze te noemen de tempel van Jupiter Olympius, en de tempel te Garizin te noemen, (zoals degenen, die in die plaats woonden, begeerden), de tempel van Jupiter Xenius.",
-                    "html": "En ook om de tempel te Jeruzalem te ontreinigen, en deze te noemen de tempel van Jupiter Olympius, en de tempel te Garizin te noemen, (zoals degenen, die in die plaats woonden, begeerden), de tempel van Jupiter Xenius.",
+                    "text": "En ook om de tempel te Jeruzalem te ontreinigen, en deze te noemen de tempel van Zeus Olympius, en de tempel te Garizin te noemen, (zoals degenen, die in die plaats woonden, begeerden), de tempel van Zeus Xenius.",
+                    "html": "En ook om de tempel te Jeruzalem te ontreinigen, en deze te noemen de tempel van <sup class=\"note-marker\" data-note=\"1\">1</sup>Zeus Olympius, en de tempel te Garizin te noemen, (zoals degenen, die in die plaats woonden, begeerden), de tempel van Zeus Xenius.",
                     "sv1888": "En ook om de tempel te Jeruzalem te ontreinigen, en deze te noemen de tempel van Jupiter Olympius, en de tempel te Garizin te noemen, (gelijk degenen, die in die plaats woonden, begeerden), de tempel van Jupiter Xenius.",
-                    "notes": [],
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "Zeus Olympius: De Statenvertaling geeft de Latijnse naam, Jupiter Olympius; zo ook hierna Jupiter Xenius, en Jupiter Corinthius in 2 Makk. 11:21."
+                        }
+                    ],
                     "references": []
                 },
                 {
@@ -1679,10 +1685,16 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En zij werden door een bittere noodwendigheid gedwongen, om de geboortedag van de koning alle maanden te houden, met het eten van de geofferde ingewanden; en als de feestdag van Bacchus gekomen was, werden zij gedwongen wijnloofkransen te dragen, en in het Bacchusfeest om te gaan.",
-                    "html": "En zij werden door een bittere noodwendigheid gedwongen, om de geboortedag van de koning alle maanden te houden, met het eten van de geofferde ingewanden; en als de feestdag van Bacchus gekomen was, werden zij gedwongen wijnloofkransen te dragen, en in het Bacchusfeest om te gaan.",
+                    "text": "En zij werden door een bittere noodwendigheid gedwongen, om de geboortedag van de koning alle maanden te houden, met het eten van de geofferde ingewanden; en als de feestdag van Dionysus gekomen was, werden zij gedwongen wijnloofkransen te dragen, en in het Dionysusfeest om te gaan.",
+                    "html": "En zij werden door een bittere noodwendigheid gedwongen, om de geboortedag van de koning alle maanden te houden, met het eten van de geofferde ingewanden; en als de feestdag van <sup class=\"note-marker\" data-note=\"2\">2</sup>Dionysus gekomen was, werden zij gedwongen wijnloofkransen te dragen, en in het Dionysusfeest om te gaan.",
                     "sv1888": "En zij werden door een bittere noodwendigheid gedwongen, om des konings geboortedag alle maanden te houden, met het eten van de geofferde ingewanden; en als de feestdag van Bacchus gekomen was, werden zij gedwongen wijnloofkransen dragende, in het Bacchusfeest om te gaan.",
-                    "notes": [],
+                    "notes": [
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "Dionysus: De Statenvertaling geeft de Latijnse naam, Bacchus; zo ook in het Dionysusfeest hierna, en in 2 Makk. 14:33."
+                        }
+                    ],
                     "references": []
                 },
                 {
@@ -1999,8 +2011,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En toen hij sterven zou, sprak hij zo: Het is beter de hoop, die van mensen is, te verwisselen, en de hoop die van God is te verwachten, om van Hem weer opgewekt te worden, maar voor u zal geen opstanding ten leven zijn.",
-                    "html": "En toen hij sterven zou, sprak hij zo: <span class=\"direct-speech\"><i>Het is beter de hoop, die van mensen is, te verwisselen, en de hoop die van God is te verwachten, om van Hem weer opgewekt te worden, maar voor u zal geen opstanding ten leven zijn.</i></span>",
+                    "text": "En toen hij sterven zou, sprak hij zo: Het is beter de hoop, die van mensen is, te verwisselen, en de hoop die van God is te verwachten, om door Hem weer opgewekt te worden, maar voor u zal geen opstanding ten leven zijn.",
+                    "html": "En toen hij sterven zou, sprak hij zo: <span class=\"direct-speech\"><i>Het is beter de hoop, die van mensen is, te verwisselen, en de hoop die van God is te verwachten, om door Hem weer opgewekt te worden, maar voor u zal geen opstanding ten leven zijn.</i></span>",
                     "sv1888": "En als hij sterven zou, sprak hij aldus: Het is beter de hoop, die van mensen is, te verwisselen, en de hoop die van God is te verwachten, om van hem weder opgewekt te worden, doch voor u zal geen opstanding ten leven zijn.",
                     "notes": [],
                     "references": []
@@ -2015,8 +2027,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "U hebt macht onder de mensen, en hoewel u vergankelijk bent, zo doet u toch wat u wilt, maar denk niet dat ons geslacht van God verlaten is.",
-                    "html": "<span class=\"direct-speech\"><i>U hebt macht onder de mensen, en hoewel u vergankelijk bent, zo doet u toch wat u wilt, maar denk niet dat ons geslacht van God verlaten is.</i></span>",
+                    "text": "U hebt macht onder de mensen, en hoewel u vergankelijk bent, zo doet u toch wat u wilt, maar denk niet dat ons geslacht door God verlaten is.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt macht onder de mensen, en hoewel u vergankelijk bent, zo doet u toch wat u wilt, maar denk niet dat ons geslacht door God verlaten is.</i></span>",
                     "sv1888": "Gij hebt macht onder de mensen, en hoewel gij vergankelijk zijt, zo doet gij nochtans wat gij wilt, maar denkt niet dat ons geslacht van God verlaten is.",
                     "notes": [],
                     "references": []
@@ -2199,8 +2211,8 @@
                 },
                 {
                     "verse": 39,
-                    "text": "En de koning werd zeer gram, en nam het zeer kwalijk dat hij zo bespot werd, en heeft deze veel kwalijker bejegend dan de anderen.",
-                    "html": "En de koning werd zeer gram, en nam het zeer kwalijk dat hij zo bespot werd, en heeft deze veel kwalijker bejegend dan de anderen.",
+                    "text": "En de koning werd zeer gram, en nam het zeer kwalijk dat hij zo bespot werd, en heeft deze veel kwalijker behandeld dan de anderen.",
+                    "html": "En de koning werd zeer gram, en nam het zeer kwalijk dat hij zo bespot werd, en heeft deze veel kwalijker behandeld dan de anderen.",
                     "sv1888": "En de koning zeer gram geworden zijnde, en zeer kwalijk nemende dat hij zo bespot werd, heeft deze veel kwalijker bejegend dan de anderen.",
                     "notes": [],
                     "references": []
@@ -2631,8 +2643,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Zodat ook uit het lichaam van deze goddeloze levende wormen voortkwamen, en dat zijn vlees, terwijl hij nog in smarten en pijnen leefde, van hem afviel; en dat van zijn reuk het hele leger bezwaard werd, vanwege de verrotting.",
-                    "html": "Zodat ook uit het lichaam van deze goddeloze levende wormen voortkwamen, en dat zijn vlees, terwijl hij nog in smarten en pijnen leefde, van hem afviel; en dat van zijn reuk het hele leger bezwaard werd, vanwege de verrotting.",
+                    "text": "Zodat ook uit het lichaam van deze goddeloze levende wormen voortkwamen, en dat zijn vlees, terwijl hij nog in smarten en pijnen leefde, van hem afviel; en dat door zijn reuk het hele leger bezwaard werd, vanwege de verrotting.",
+                    "html": "Zodat ook uit het lichaam van deze goddeloze levende wormen voortkwamen, en dat zijn vlees, terwijl hij nog in smarten en pijnen leefde, van hem afviel; en dat door zijn reuk het hele leger bezwaard werd, vanwege de verrotting.",
                     "sv1888": "Zodat ook uit het lichaam van deze goddeloze levende wormen voortkwamen, en dat zijn vlees, terwijl bij nog in smarten en pijnen leefde, van hem afviel; en dat van zijn reuk het ganse leger bezwaard werd, vanwege de verrotting.",
                     "notes": [],
                     "references": []
@@ -2735,8 +2747,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Toen ik terugkwam uit de plaatsen van Perzië, en gevallen was in een ziekte, die haar zwarigheid heeft, heb ik nodig geacht zorg te dragen voor de algemene verzekerdheid van allen; niet dat ik wanhoop aan mijzelf, maar ik heb grote hoop dat ik deze ziekte zal ontvluchten.",
-                    "html": "<span class=\"direct-speech\"><i>Toen ik terugkwam uit de plaatsen van Perzië, en gevallen was in een ziekte, die haar zwarigheid heeft, heb ik nodig geacht zorg te dragen voor de algemene verzekerdheid van allen; niet dat ik wanhoop aan mijzelf, maar ik heb grote hoop dat ik deze ziekte zal ontvluchten.</i></span>",
+                    "text": "Toen ik terugkwam uit de plaatsen van Perzië, en gevallen was in een zware ziekte, heb ik nodig geacht zorg te dragen voor de algemene verzekerdheid van allen; niet dat ik wanhoop aan mijzelf, maar ik heb grote hoop dat ik deze ziekte zal ontvluchten.",
+                    "html": "<span class=\"direct-speech\"><i>Toen ik terugkwam uit de plaatsen van Perzië, en gevallen was in een zware ziekte, heb ik nodig geacht zorg te dragen voor de algemene verzekerdheid van allen; niet dat ik wanhoop aan mijzelf, maar ik heb grote hoop dat ik deze ziekte zal ontvluchten.</i></span>",
                     "sv1888": "Wederkomende uit de plaatsen van Perzië, en gevallen zijnde in een krankheid, die haar zwarigheid heeft, heb ik nodig geacht zorg te dragen voor de algemene verzekerdheid van allen; niet wanhopende aan mijzelf, maar grote hoop hebbende dat ik deze krankheid zal ontvlieden.",
                     "notes": [],
                     "references": []
@@ -2751,8 +2763,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Opdat zo daar iets, buiten verwachting zou mogen gebeuren, of ook enige zwarigheid mocht geboodschapt worden, de inwoners van het land mochten weten, wie de zaken van het rijk gelaten zijn, en zij niet verontrust worden.",
-                    "html": "<span class=\"direct-speech\"><i>Opdat zo daar iets, buiten verwachting zou mogen gebeuren, of ook enige zwarigheid mocht geboodschapt worden, de inwoners van het land mochten weten, wie de zaken van het rijk gelaten zijn, en zij niet verontrust worden.</i></span>",
+                    "text": "Opdat zo daar iets, buiten verwachting zou mogen gebeuren, of ook enig onheil mocht geboodschapt worden, de inwoners van het land mochten weten, wie de zaken van het rijk gelaten zijn, en zij niet verontrust worden.",
+                    "html": "<span class=\"direct-speech\"><i>Opdat zo daar iets, buiten verwachting zou mogen gebeuren, of ook enig onheil mocht geboodschapt worden, de inwoners van het land mochten weten, wie de zaken van het rijk gelaten zijn, en zij niet verontrust worden.</i></span>",
                     "sv1888": "Opdat zo daar iets, buiten verwachting zou mogen gebeuren, of ook enige zwarigheid mocht geboodschapt worden, de inwoners van het land mochten weten, wie de zaken van het rijk gelaten zijn, en zij niet ontroerd worden.",
                     "notes": [],
                     "references": []
@@ -2847,8 +2859,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Toen zij dit gedaan hadden, vielen zij op hun buik neer, en baden de Heere, dat zij niet weer mochten vallen in zulke zwarigheden, maar als zij ook te eniger tijd kwamen te zondigen, dat zij door Hem met goedertierenheid mochten worden gestraft, en niet aan de godslasterlijke en barbaarse heidenen overgegeven worden.",
-                    "html": "Toen zij dit gedaan hadden, vielen zij op hun buik neer, en baden de Heere, dat zij niet weer mochten vallen in zulke zwarigheden, maar als zij ook te eniger tijd kwamen te zondigen, dat zij door Hem met goedertierenheid mochten worden gestraft, en niet aan de godslasterlijke en barbaarse heidenen overgegeven worden.",
+                    "text": "Toen zij dit gedaan hadden, vielen zij op hun buik neer, en baden de Heere, dat zij niet weer mochten vallen in zulke rampen, maar als zij ook te eniger tijd kwamen te zondigen, dat zij door Hem met goedertierenheid mochten worden gestraft, en niet aan de godslasterlijke en barbaarse heidenen overgegeven worden.",
+                    "html": "Toen zij dit gedaan hadden, vielen zij op hun buik neer, en baden de Heere, dat zij niet weer mochten vallen in zulke rampen, maar als zij ook te eniger tijd kwamen te zondigen, dat zij door Hem met goedertierenheid mochten worden gestraft, en niet aan de godslasterlijke en barbaarse heidenen overgegeven worden.",
                     "sv1888": "Dit gedaan hebbende, baden zij de Here, op hun buik nedervallende, dat zij niet weder mochten vallen in zodanige zwarigheden, maar indien zij ook te eniger tijd kwamen te zondigen, dat zij door hem met goedertierenheid mochten worden gekastijd, en niet de godslasterlijke en barbaarse heidenen overgegeven worden.",
                     "notes": [],
                     "references": []
@@ -3307,8 +3319,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Vaar wel in het honderdachtenveertigste jaar, de vierentwintigste dag van de maand van Jupiter Corinthius.",
-                    "html": "<span class=\"direct-speech\"><i>Vaar wel in het honderdachtenveertigste jaar, de vierentwintigste dag van de maand van Jupiter Corinthius.</i></span>",
+                    "text": "Vaar wel in het honderdachtenveertigste jaar, de vierentwintigste dag van de maand van Zeus Corinthius.",
+                    "html": "<span class=\"direct-speech\"><i>Vaar wel in het honderdachtenveertigste jaar, de vierentwintigste dag van de maand van Zeus Corinthius.</i></span>",
                     "sv1888": "Vaart wel in het honderdachtenveertigste jaar, de vierentwintigste dag der maand van Jupiter Corinthius.",
                     "notes": [],
                     "references": []
@@ -3619,8 +3631,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Dositheüs en Sosipater, die van de oversten waren van degenen die met Makkabeüs waren, trokken uit, en vernielden van degenen, die van Timotheüs daar gelaten waren in de vesting, meer dan tienduizend man.",
-                    "html": "Dositheüs en Sosipater, die van de oversten waren van degenen die met Makkabeüs waren, trokken uit, en vernielden van degenen, die van Timotheüs daar gelaten waren in de vesting, meer dan tienduizend man.",
+                    "text": "Dositheüs en Sosipater, die van de oversten waren van degenen die met Makkabeüs waren, trokken uit, en vernielden van degenen, die door Timotheüs daar gelaten waren in de vesting, meer dan tienduizend man.",
+                    "html": "Dositheüs en Sosipater, die van de oversten waren van degenen die met Makkabeüs waren, trokken uit, en vernielden van degenen, die door Timotheüs daar gelaten waren in de vesting, meer dan tienduizend man.",
                     "sv1888": "Dositheüs en Sosipater, zijnde van de oversten dergenen die met Makkabeüs waren, uittrekkende, vernielden van degenen, die van Timotheüs daar gelaten waren in de sterkte, meer dan tienduizend man.",
                     "notes": [],
                     "references": []
@@ -3707,8 +3719,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Maar toen de Joden, die daar woonden, getuigden van de goedgunstigheid, die de burgers van Scythopolis hun toegedragen hadden, en hoe beleefd zij hen hadden bejegend in tijden van tegenslag.",
-                    "html": "Maar toen de Joden, die daar woonden, getuigden van de goedgunstigheid, die de burgers van Scythopolis hun toegedragen hadden, en hoe beleefd zij hen hadden bejegend in tijden van tegenslag.",
+                    "text": "Maar toen de Joden, die daar woonden, getuigden van de goedgunstigheid, die de burgers van Scythopolis hun toegedragen hadden, en hoe beleefd zij hen hadden behandeld in tijden van tegenslag.",
+                    "html": "Maar toen de Joden, die daar woonden, getuigden van de goedgunstigheid, die de burgers van Scythopolis hun toegedragen hadden, en hoe beleefd zij hen hadden behandeld in tijden van tegenslag.",
                     "sv1888": "Maar als de Joden, die daar woonden, getuigden van de goedgunstigheid, die de burgers van Scythopolis hun toegedragen hadden, en boe beleefd zij hen hadden bejegend in tijden van tegenspoed.",
                     "notes": [],
                     "references": []
@@ -4155,8 +4167,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Als eerste omdat ik het oprecht meen met de zaken, die de koning aangaan, en ten tweede opdat ik mijn eigen burgers een dienst zou doen, want door de onredelijkheid van degenen, waarvan tevoren gesproken is, lijdt ons hele geslacht geen kleine zwarigheid.",
-                    "html": "<span class=\"direct-speech\"><i>Als eerste omdat ik het oprecht meen met de zaken, die de koning aangaan, en ten tweede opdat ik mijn eigen burgers een dienst zou doen, want door de onredelijkheid van degenen, waarvan tevoren gesproken is, lijdt ons hele geslacht geen kleine zwarigheid.</i></span>",
+                    "text": "Als eerste omdat ik het oprecht meen met de zaken, die de koning aangaan, en ten tweede opdat ik mijn eigen burgers een dienst zou doen, want door de onredelijkheid van degenen, waarvan tevoren gesproken is, lijdt ons hele geslacht geen kleine schade.",
+                    "html": "<span class=\"direct-speech\"><i>Als eerste omdat ik het oprecht meen met de zaken, die de koning aangaan, en ten tweede opdat ik mijn eigen burgers een dienst zou doen, want door de onredelijkheid van degenen, waarvan tevoren gesproken is, lijdt ons hele geslacht geen kleine schade.</i></span>",
                     "sv1888": "Eerstelijk omdat ik het oprecht meen met de zaken, die de koning aangaan, en ten tweede opdat ik mijn eigen burgers een dienst zou doen, want door de onredelijkheid dergenen, waarvan tevoren gesproken is, lijdt ons ganse geslacht geen kleine zwarigheid.",
                     "notes": [],
                     "references": []
@@ -4355,8 +4367,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Als u mij Judas niet gevangen overlevert, zo zal ik deze tempel van God tot een vlak veld maken en ik zal het altaar ondergraven, en zal daar weer bouwen een glorierijke tempel ter ere van Bacchus.",
-                    "html": "<span class=\"direct-speech\"><i>Als u mij Judas niet gevangen overlevert, zo zal ik deze tempel van God tot een vlak veld maken en ik zal het altaar ondergraven, en zal daar weer bouwen een glorierijke tempel ter ere van Bacchus.</i></span>",
+                    "text": "Als u mij Judas niet gevangen overlevert, zo zal ik deze tempel van God tot een vlak veld maken en ik zal het altaar ondergraven, en zal daar weer bouwen een glorierijke tempel ter ere van Dionysus.",
+                    "html": "<span class=\"direct-speech\"><i>Als u mij Judas niet gevangen overlevert, zo zal ik deze tempel van God tot een vlak veld maken en ik zal het altaar ondergraven, en zal daar weer bouwen een glorierijke tempel ter ere van Dionysus.</i></span>",
                     "sv1888": "Indien gij mij Judas niet gevangen overlevert, zo zal ik deze tempel Gods tot een vlak veld maken en ik zal het altaar ondergraven, en zal daar weder bouwen een doorluchtige tempel ter ere van Bacchus.",
                     "notes": [],
                     "references": []

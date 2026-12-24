@@ -3,7 +3,7 @@
         "slug": "3johannes",
         "name": "3 Johannes",
         "testament": "NT",
-        "order": 80
+        "order": 64
     },
     "intro": "1 De apostel prijst, na het opschrift en de groet, zeer de godsvrucht van Gajus, aan wie hij deze brief schrijft, 3, 4 waarover hij zich ook verblijdt. 5 Vooral prijst hij zijn gastvrijheid voor de broeders die ter wille van het Evangelie naar vreemde landen moeten reizen, 6 en vermaant hem daarin te volharden. 9 Hij klaagt over een zekere Diotrefes, die de baas wilde spelen in de gemeente, de apostel belasterde en verhinderde dat zulke broeders ontvangen werden. 11 Hij vermaant Gajus dat slechte voorbeeld niet te volgen. 12 Hij beveelt hem een zekere Demetrius aan, van wie hij een goed getuigenis geeft. 13 Hij besluit met de verklaring waarom hij geen langere brief aan hem schreef, 15 en met onderlinge groeten.",
     "chapters": [
@@ -171,7 +171,7 @@
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "zoals het God: Grieks God waardig. Zie Kol. 1:10; 1 Thess. 2:12.",
+                            "text": "zoals het God: Grieks, God waardig. Zie Kol. 1:10; 1 Thess. 2:12.",
                             "sv1888": "15 gelijk het Gode: Grieks Gode waardig. Zie Kol. 1:10; 1 Thess. 2:12. Kolossensen 1:10: Opdat gij moogt wandelen waardiglijk den Heere, tot alle behagelijkheid, in alle goede werken vrucht dragende, en wassende in de kennis van God; 1 Thessalonicensen 2:12: En betuigden, dat gij zoudt wandelen, waardiglijk Gode, Die u roept tot Zijn Koninkrijk en heerlijkheid."
                         }
                     ],
@@ -403,8 +403,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Aan Demetrius wordt getuigenis gegeven van allen, en van de waarheid zelf; en wij getuigen ook, en u weet, dat onze getuigenis waarachtig is.",
-                    "html": "Aan Demetrius <sup class=\"note-marker\" data-note=\"39\">39</sup>wordt getuigenis gegeven <sup class=\"note-marker\" data-note=\"40\">40</sup>van allen, en <sup class=\"note-marker\" data-note=\"41\">41</sup>van de waarheid zelf; en <sup class=\"note-marker\" data-note=\"42\">42</sup>wij getuigen ook, en u weet, <sup class=\"note-marker\" data-note=\"43\">43</sup>dat onze getuigenis waarachtig is.",
+                    "text": "Aan Demetrius wordt getuigenis gegeven door allen, en door de waarheid zelf; en wij getuigen ook, en u weet, dat onze getuigenis waarachtig is.",
+                    "html": "Aan Demetrius <sup class=\"note-marker\" data-note=\"39\">39</sup>wordt getuigenis gegeven <sup class=\"note-marker\" data-note=\"40\">40</sup>door allen, en <sup class=\"note-marker\" data-note=\"41\">41</sup>door de waarheid zelf; en <sup class=\"note-marker\" data-note=\"42\">42</sup>wij getuigen ook, en u weet, <sup class=\"note-marker\" data-note=\"43\">43</sup>dat onze getuigenis waarachtig is.",
                     "sv1888": "Aan Demetrius wordt getuigenis gegeven van allen, en van de waarheid zelve; en wij getuigen ook, en gij weet, dat onze getuigenis waarachtig is.",
                     "notes": [
                         {
@@ -416,7 +416,7 @@
                         {
                             "marker": "40",
                             "kind": "explanatory",
-                            "text": "van allen, en: Namelijk gelovigen die hem kennen.",
+                            "text": "door allen, en: Namelijk gelovigen die hem kennen.",
                             "sv1888": "40 van allen, en: Namelijk gelovigen die hem kennen."
                         },
                         {

@@ -3,7 +3,7 @@
         "slug": "1timotheus",
         "name": "1 Timotheüs",
         "testament": "NT",
-        "order": 70
+        "order": 54
     },
     "intro": "Toen Paulus van Efeze naar Macedonië reisde (Hand. 20:1), had hij Timotheüs in Efeze achtergelaten om voor een tijd toezicht te houden op deze gemeente, die de voornaamste van Azië was, zoals hij in vers 3 van Hoofdstuk 1 getuigt. Daarom heeft hij deze brief onderweg, of volgens sommigen vanuit Filippi, aan hem geschreven. Daarin onderricht hij hem, en in zijn persoon alle trouwe leraren, en geeft hij een blijvende instructie hoe zij zich in deze dienst moeten gedragen en waarnaar zij alles in het bestuur van de gemeente moeten richten, zoals hij in Hoofdstuk 3:15 getuigt. In Hoofdstuk 1 dan waarschuwt hij hem, na de gebruikelijke apostolische groet, dat hij niet moet toelaten dat door iemand vreemde of waardeloze leringen worden ingevoerd. En hij wijst aan hoe de wet op de juiste wijze geleerd en gebruikt moet worden, tot vers 11. Vanaf dat punt tot het einde van het hoofdstuk stelt hij een korte samenvatting van het Evangelie voor, dat hem was toevertrouwd, naar zijn eigen voorbeeld, en hij beveelt Timotheüs daarbij te blijven en alle tegensprekers te weerstaan, zoals hij dat zelf bij Hymeneüs en Alexander had gedaan. In Hoofdstuk 2 vermaant hij hem dat er in de gemeente openlijk gebeden moet worden voor koningen en allen die hoog geplaatst zijn, en hij stelt een algemene regel waarnaar zowel de mannen als de vrouwen zich in de openbare samenkomsten moeten gedragen. In Hoofdstuk 3 stelt hij de regels op waarnaar de roeping van de dienaren van de kerk en de diakenen gericht moet worden. In Hoofdstuk 4 voorzegt hij dat in de laatste tijden sommigen van het geloof zullen afvallen, en zullen verbieden te trouwen en spijzen te gebruiken die God geschapen heeft; en hij vermaant hem tot standvastigheid in de ware leer, met beoefening van de ware godsvrucht, die voor alle dingen nuttig is, en tot volharding in het lezen en in het opwekken van de gaven die in hem zijn. In Hoofdstuk 5 schrijft hij hem voor hoe hij de vermaningen moet richten tot ouderen en jongeren, tot mannen en vrouwen, en in het bijzonder hoe de weduwen geregeld moeten zijn die voor de dienst aan de armen in de gemeente worden aangenomen, en in welke achting de ouderlingen die goed leiding geven, gehouden moeten worden, met een betuiging voor God dat hij niemand de handen mag opleggen dan wie goed beproefd is. In het laatste hoofdstuk vermaant hij de dienaren die gelovig zijn tot hun plicht; hij verwerpt opnieuw alle vreemde leringen en nutteloze twistgesprekken, en hij beveelt iedereen tevreden te zijn met wat hij heeft. Hij vermaant de rijken tot nederigheid en weldadigheid, en besluit zo de brief met een ernstige aansporing om alle nieuwigheid en ijdelheid in de leer te vermijden.",
     "chapters": [
@@ -213,8 +213,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Noch zich te begeven tot fabelen en oneindelijke geslachtsrekeningen, die meer twistvragen voortbrengen dan stichting van God, die in het geloof is.",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Noch zich <sup class=\"note-marker\" data-note=\"11\">11</sup>te begeven tot fabelen en oneindelijke geslachtsrekeningen, die meer <sup class=\"note-marker\" data-note=\"h\">h</sup>twistvragen voortbrengen dan <sup class=\"note-marker\" data-note=\"12\">12</sup>stichting van God, die in het geloof is.",
+                    "text": "Noch zich te begeven tot fabelen en eindeloze geslachtsrekeningen, die meer twistvragen voortbrengen dan stichting van God, die in het geloof is.",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Noch zich <sup class=\"note-marker\" data-note=\"11\">11</sup>te begeven tot fabelen en eindeloze geslachtsrekeningen, die meer <sup class=\"note-marker\" data-note=\"h\">h</sup>twistvragen voortbrengen dan <sup class=\"note-marker\" data-note=\"12\">12</sup>stichting van God, die in het geloof is.",
                     "sv1888": "Noch zich te begeven tot fabelen en oneindelijke geslachtsrekeningen, welke meer twist vragen voortbrengen dan stichting Gods, die in het geloof is.",
                     "notes": [
                         {
@@ -489,7 +489,7 @@
                         {
                             "marker": "28",
                             "kind": "explanatory",
-                            "text": "Naar het Evangelie: Dat is, volgens de leer van het Evangelie, waarin de heerlijkheid van God van onze Zaligmaker wordt voorgesteld.",
+                            "text": "Naar het Evangelie: Dat is, volgens de leer van het Evangelie, waarin de heerlijkheid van God, onze Zaligmaker wordt voorgesteld.",
                             "sv1888": "28 Naar het Evangelie: Dat is, volgens de leer des Evangelies, waarin de heerlijkheid Gods van onzen Zaligmaker wordt voorgesteld."
                         },
                         {
@@ -1006,7 +1006,7 @@
                         {
                             "marker": "2",
                             "kind": "explanatory",
-                            "text": "smekingen, gebeden: Hoewel deze soorten van gebeden soms wat breder worden genomen, zo kunnen toch deze hier bekwaam worden onderscheiden, namelijk dat smekingen zijn verbiddingen van allerlei straffen en zwarigheden; gebeden, begeerten van Gods hulp en van allerlei zegen; voorbiddingen, gebeden of ook klachten, die wij bij God doen voor anderen; dankzeggingen, die gebeuren voor de weldaden van God door ons of anderen ontvangen.",
+                            "text": "smekingen, gebeden: Hoewel deze soorten van gebeden soms wat breder worden genomen, zo kunnen toch deze hier bekwaam worden onderscheiden, namelijk dat smekingen zijn verbiddingen van allerlei straffen en moeilijkheden; gebeden, begeerten van Gods hulp en van allerlei zegen; voorbiddingen, gebeden of ook klachten, die wij bij God doen voor anderen; dankzeggingen, die gebeuren voor de weldaden van God door ons of anderen ontvangen.",
                             "sv1888": "2 smekingen, gebeden: Hoewel deze soorten van gebeden somwijlen wat breder worden genomen, zo kunnen nochtans deze hier bekwamelijk worden onderscheiden, namelijk dat smekingen zijn verbiddingen van allerlei straffen en zwarigheden; gebeden, begeerten van Gods hulp en van allerlei zegen; voorbiddingen, gebeden of ook klachten, die wij bij God doen voor anderen; dankzeggingen, die geschieden voor de weldaden Gods door ons of anderen ontvangen."
                         },
                         {
@@ -1199,7 +1199,7 @@
                         {
                             "marker": "14",
                             "kind": "explanatory",
-                            "text": "te zijner tijd: Grieks tot eigene tijden; namelijk van God daartoe bestemd, dat de apostel de volheid van de tijd noemt, Gal. 4:4.",
+                            "text": "te zijner tijd: Grieks, tot eigene tijden; namelijk van God daartoe bestemd, dat de apostel de volheid van de tijd noemt, Gal. 4:4.",
                             "sv1888": "14 te zijner tijd: Grieks tot eigene tijden; namelijk van God daartoe bestemd, hetwelk de apostel de volheid des tijds noemt, Gal. 4:4. Galaten 4:4: Maar wanneer de volheid des tijds gekomen is, heeft God Zijn Zoon uitgezonden, geworden uit een vrouw, geworden onder de wet;"
                         },
                         {
@@ -1590,7 +1590,7 @@
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "zo zij blijft in het: Grieks zo zij blijven; namelijk de vrouwen. De apostel spreekt hier zo veelvoudig, om te tonen, dat deze troost alle gelovige vrouwen toekomt; dat sommigen wel op de kinderen passen; maar daar de ouders niet zullen dragen de schuld van hun kinderen, wanneer zij door hun eigen schuld verloren gaan, Ez. 18:3, 18:4, zo wordt het noodzakelijk van de vrouwen verstaan, en is hierin het getal van een uitgedrukt, om deze twijfelachtigheid weg te nemen.",
+                            "text": "zo zij blijft in het: Grieks, zo zij blijven; namelijk de vrouwen. De apostel spreekt hier zo in het meervoud, om te tonen dat deze troost alle gelovige vrouwen toekomt. Sommigen passen dit wel toe op de kinderen; maar omdat de ouders de schuld van hun kinderen niet zullen dragen, wanneer die door hun eigen schuld verloren gaan, Ez. 18:3, 18:4, moet het noodzakelijk van de vrouwen verstaan worden; en hier is het in het enkelvoud uitgedrukt, om deze dubbelzinnigheid weg te nemen.",
                             "sv1888": "29 zo zij blijft in het: Grieks zo zij blijven; namelijk de vrouwen. De apostel spreekt hier zo veelvoudig, om te tonen, dat deze troost allen gelovigen vrouwen toekomt; hetwelk sommigen wel op de kinderen passen; maar daar de ouders niet zullen dragen de schuld hunner kinderen, wanneer zij door hun eigen schuld verloren gaan, Ezech. 18:3, 18:4, zo wordt het noodzakelijk van de vrouwen verstaan, en is hierin het getal van een uitgedrukt, om deze twijfelachtigheid weg te nemen. Ezechiël 18:3: Zo waarachtig als Ik leef, spreekt de Heere HEERE, zo het ulieden meer gebeuren zal, dit spreekwoord in Israël te gebruiken! Ezechiël 18:4: Ziet, alle zielen zijn Mijne; gelijk de ziel des vaders, alzo ook de ziel des zoons, zijn Mijne; de ziel, die zondigt, die zal sterven."
                         }
                     ],
@@ -1631,7 +1631,7 @@
                         {
                             "marker": "2",
                             "kind": "explanatory",
-                            "text": "Grieks Episcopes; waarvan het woord episcopus, of bisschop komt; waardoor alle opzieners en leraars van de gemeente zonder onderscheid worden verstaan, zoals hierna uit de volgende beschrijving blijkt en ook uit de vergelijking met andere plaatsen. Zie Hand. 20:17, 20:28; Filipp. 1:1; Tit. 1:5, 1:7, enz.",
+                            "text": "Grieks, Episcopes; waarvan het woord episcopus, of bisschop komt; waardoor alle opzieners en leraars van de gemeente zonder onderscheid worden verstaan, zoals hierna uit de volgende beschrijving blijkt en ook uit de vergelijking met andere plaatsen. Zie Hand. 20:17, 20:28; Filipp. 1:1; Tit. 1:5, 1:7, enz.",
                             "sv1888": "Grieks Episcopes; waarvan het woord episcopus, of bisschop komt; waardoor alle opzieners en leraars der gemeente zonder onderscheid worden verstaan, gelijk hierna uit de volgende beschrijving blijkt en ook uit de vergelijking met andere plaatsen. Zie Hand. 20:17, 20:28; Filipp. 1:1; Tit. 1:5, 1:7, enz. Handelingen 20:17: Maar hij zond van Milete naar Efeze, en hij ontbood de ouderlingen der Gemeente. Handelingen 20:28: Zo hebt dan acht op uzelven, en op de gehele kudde, over dewelke u de Heilige Geest tot opzieners gesteld heeft, om de Gemeente Gods te weiden, welke Hij verkregen heeft door Zijn eigen bloed. Filippensen 1:1: Paulus en Timotheüs, dienstknechten van Jezus Christus, al den heiligen in Christus Jezus, die te Filippi zijn, met de opzieners en diakenen: Titus 1:5: Om die oorzaak heb ik u te Kreta gelaten, opdat gij, hetgeen nog ontbrak, voorts zoudt te recht brengen, en dat gij van stad tot stad zoudt ouderlingen stellen, gelijk ik u bevolen heb: Titus 1:7: Want een opziener moet onberispelijk zijn, als een huisverzorger Gods, niet eigenzinnig, niet genegen tot toornigheid, niet genegen tot den wijn, geen smijter, geen vuil-gewinzoeker;"
                         },
                         {
@@ -1643,7 +1643,7 @@
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "een voortreffelijk: Grieks goed, mooi, eerlijk.",
+                            "text": "een voortreffelijk: Grieks, goed, mooi, eerlijk.",
                             "sv1888": "4 een treffelijk: Grieks goed, schoon, eerlijk."
                         },
                         {
@@ -1774,7 +1774,7 @@
                         {
                             "marker": "14",
                             "kind": "explanatory",
-                            "text": "nieuweling, opdat: Grieks neophytos; dat betekent nieuw geplant; dat is, die kort tevoren tot het geloof of tot de gemeente zich heeft begeven.",
+                            "text": "nieuweling, opdat: Grieks, neophytos; dat betekent nieuw geplant; dat is, die kort tevoren tot het geloof of tot de gemeente zich heeft begeven.",
                             "sv1888": "14 nieuweling, opdat: Grieks neophytos; hetwelk betekent nieuw geplant; dat is, die kort tevoren tot het geloof of tot de gemeente zich heeft begeven."
                         },
                         {
@@ -1840,7 +1840,7 @@
                         {
                             "marker": "22",
                             "kind": "explanatory",
-                            "text": "Grieks tweewoordig; dat is, ijdel en onstandvastig van woorden.",
+                            "text": "Grieks, tweewoordig; dat is, ijdel en onstandvastig van woorden.",
                             "sv1888": "Grieks tweewoordig; dat is, ijdel en ongestadig van woorden."
                         },
                         {
@@ -1869,7 +1869,7 @@
                         {
                             "marker": "23",
                             "kind": "explanatory",
-                            "text": "Grieks hebbende; dat is, behouden of bewaren.",
+                            "text": "Grieks, hebbende; dat is, behouden of bewaren.",
                             "sv1888": "Grieks hebbende; dat is, behoudende of bewarende."
                         },
                         {
@@ -1916,7 +1916,7 @@
                         {
                             "marker": "27",
                             "kind": "explanatory",
-                            "text": "onbestraffelijk zijn: Grieks onschuldig; namelijk in hun handel en wandel geoordeeld en bevonden worden.",
+                            "text": "onbestraffelijk zijn: Grieks, onschuldig; namelijk in hun handel en wandel geoordeeld en bevonden worden.",
                             "sv1888": "27 onbestraffelijk zijn: Grieks onbeschuldiglijk; namelijk in hunnen handel en wandel geoordeeld en bevonden worden."
                         }
                     ],
@@ -2282,7 +2282,7 @@
                         {
                             "marker": "6",
                             "kind": "explanatory",
-                            "text": "Grieks in huichelarij; dat is, onder de schijn van heiligheid en van een harder leven te willen leiden; het is een gelijkenis, genomen van de toneelspelers, die dikwijls een persoon voorstellen die zij niet zijn.",
+                            "text": "Grieks, in huichelarij; dat is, onder de schijn van heiligheid en van een harder leven te willen leiden; het is een gelijkenis, genomen van de toneelspelers, die dikwijls een persoon voorstellen die zij niet zijn.",
                             "sv1888": "Grieks in geveinsdheid; dat is, onder den schijn van heiligheid en van een harder leven te willen leiden; het is ene gelijkenis, genomen van de toneelspelers, die dikwijls een persoon voorstellen dien zij niet zijn."
                         },
                         {
@@ -2541,7 +2541,7 @@
                         {
                             "marker": "17",
                             "kind": "explanatory",
-                            "text": "de lichamelijke oefening: Hierdoor verstaan sommigen de oefening van degenen, die om de prijs streden met worstelen, lopen en anders, zoals het Griekse woord gymnasia (γυμνασία) soms betekent, waardoor maar enige lichamelijke weldaad werd verkregen; maar daar Paulus hier handelt van zaken, die de godsdienst aangaan, zo verstaan anderen dit geschikter van enige oefening van het lichaam, waardoor het getemd of getuchtigd wordt, zoals daar is vasten, waken, onthouding van enige spijzen of kleding, anders geoorloofd. Van deze zegt de apostel, dat zij wel enig nut kunnen hebben, maar toch weinig ten aanzien van de godzaligheid zelf, daar die ook kunnen misbruikt worden, en in bijgelovigheden verkeren, zoals Paulus getuigt Kol. 2:23; maar de godzaligheid is voor God altijd aangenaam en tot alles dienstig.",
+                            "text": "de lichamelijke oefening: Hierdoor verstaan sommigen de oefening van degenen, die om de prijs streden met worstelen, lopen en anders, zoals het Griekse woord gymnasia (γυμνασία) soms betekent, waardoor maar enige lichamelijke weldaad werd verkregen; maar daar Paulus hier handelt van zaken, die de godsdienst aangaan, zo verstaan anderen dit geschikter van enige oefening van het lichaam, waardoor het getemd of getuchtigd wordt, zoals daar is vasten, waken, onthouding van enige spijzen of kleding, anders geoorloofd. Van deze zegt de apostel, dat zij wel enig nut kunnen hebben, maar toch weinig ten aanzien van de godzaligheid zelf, daar die ook kunnen misbruikt worden, en in bijgelovigheden ontaarden, zoals Paulus getuigt Kol. 2:23; maar de godzaligheid is voor God altijd aangenaam en tot alles dienstig.",
                             "sv1888": "17 de lichamelijke oefening: Hierdoor verstaan sommigen de oefening dergenen, die om den prijs streden met worstelen, lopen en anderszins, gelijk het Griekse woord gymnasia (γυμνασία) soms betekent, waardoor maar enige lichamelijk weldaad werd verkregen; maar daar Paulus hier handelt van zaken, die den godsdienst aangaan, zo verstaan anderen dit bekwamelijker van enige oefening des lichaams, waardoor het getemd of getuchtigd wordt, gelijk daar is vasten, waken, onthouding van enige spijzen of kleding, anderszins geoorloofd. Van deze zegt de apostel, dat zij wel enige nuttigheid kunnen hebben, maar nochtans weinig ten aanzien van de godzaligheid zelf, daar die ook kunnen misbruikt worden, en in bijgelovigheden verkeren, gelijk Paulus getuigt Kol. 2:23; maar de godzaligheid is Gode altijd aangenaam en tot alles dienstig. Kolossensen 2:23: Dewelke wel hebben een schijnrede van wijsheid in eigenwilligen godsdienst en nederigheid, en in het lichaam niet te sparen, doch zijn niet in enige waarde, maar tot verzadiging van het vlees."
                         },
                         {
@@ -2591,13 +2591,13 @@
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "gehoopt hebben: Namelijk in al onze zwarigheden en verdrukkingen.",
+                            "text": "gehoopt hebben: Namelijk in al onze moeilijkheden en verdrukkingen.",
                             "sv1888": "20 gehoopt hebben: Namelijk in al zonze zwarigheden en verdrukkingen."
                         },
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "een Behouder is: Grieks soter; welk woord sommigen hier overzetten Zaligmaker. Maar daar God geen Zaligmaker is dan van de gelovigen, Joh. 3:36 en elders, zo kan het hier in die zin niet genomen worden, maar alleen voor een beschermer en behoeder, zoals het Griekse woord sozein in het algemeen voor allerlei behoeden en bewaren dikwijls wordt gebruikt, ja ook Ps. 36:6, 36:7, om de goedheid van God tegenover de Zijnen te prijzen, gezegd wordt, dat Hij mensen en vee behoedt.",
+                            "text": "een Behouder is: Grieks, soter; welk woord sommigen hier overzetten Zaligmaker. Maar daar God geen Zaligmaker is dan van de gelovigen, Joh. 3:36 en elders, zo kan het hier in die zin niet genomen worden, maar alleen voor een beschermer en behoeder, zoals het Griekse woord sozein in het algemeen voor allerlei behoeden en bewaren dikwijls wordt gebruikt, ja ook Ps. 36:6, 36:7, om de goedheid van God tegenover de Zijnen te prijzen, gezegd wordt, dat Hij mensen en vee behoedt.",
                             "sv1888": "21 een Behouder is: Grieks soter; welk woord sommigen hier overzetten Zaligmaker. Doch daar God geen Zaligmaker is dan van de gelovigen, Joh. 3:36 en elders, zo kan het hier in dien zin niet genomen worden, maar alleen voor een beschermer en behoeder, gelijk het Griekse woord sozein in het algemeen voor allerlei behoeden en bewaren menigmaal wordt gebruikt, ja ook Ps. 36:6, 36:7, om de goedheid Gods jegens de Zijnen te prijzen, gezegd wordt, dat Hij mensen en vee behoedt. Johannes 3:36: Die in den Zoon gelooft, die heeft het eeuwige leven; maar die den Zoon ongehoorzaam is, die zal het leven niet zien, maar de toorn Gods blijft op hem. Psalmen 36:6: O HEERE! Uw goedertierenheid is tot in de hemelen; Uw waarheid tot de bovenste wolken toe. Psalmen 36:7: Uw gerechtigheid is als de bergen Gods, Uw oordelen zijn een grote afgrond; HEERE! Gij behoudt mensen en beesten."
                         }
                     ],
@@ -2871,7 +2871,7 @@
                         {
                             "marker": "3",
                             "kind": "explanatory",
-                            "text": "Eer de weduwen: Dat is, bevorder haar, doe haar alle hulp en bijstand, zoals het navolgende vers vers 4 vereist. Zie ook vers 17.",
+                            "text": "Eer de weduwen: Dat is, bevorder haar, doe haar alle hulp en bijstand, zoals het navolgende vers 4 vereist. Zie ook vers 17.",
                             "sv1888": "3 Eer de weduwen: Dat is, bevorder haar, doet haar alle hulp en bijstand, gelijk het navolgende vers vers 4 vereist. Zie ook vers 17. 1 Timotheüs 5:4: Maar zo enige weduwe kinderen heeft, of kindskinderen, dat die leren eerst aan hun eigen huis godzaligheid oefenen, en den voorouderen wedervergelding doen; want dat is goed en aangenaam voor God. 1 Timotheüs 5:17: Dat de ouderlingen, die wel regeren, dubbele eer waardig geacht worden, voornamelijk die arbeiden in het Woord en de leer."
                         },
                         {
@@ -2898,7 +2898,7 @@
                         {
                             "marker": "6",
                             "kind": "explanatory",
-                            "text": "die leren eerst aan: Namelijk kinderen of kleinkinderen. Anderen verstaan het van de weduwen, maar het getal van velen en het woord leren [dat in het Grieks niet onderwijzen, maar zich laten onderwijzen betekent] en de Griekse woorden wedervergelding doen, strijden daartegen.",
+                            "text": "die leren eerst aan: Namelijk kinderen of kleinkinderen. Anderen verstaan het van de weduwe, maar het getal van velen en het woord leren [dat in het Grieks niet onderwijzen, maar zich laten onderwijzen betekent] en de Griekse woorden wedervergelding doen, strijden daartegen.",
                             "sv1888": "6 die leren eerst aan: Namelijk kinderen of kindskinderen. Anderen verstaan het van de weduwen, doch het getal van velen en het woord leren [hetwelk in het Grieks niet onderwijzen, maar zich laten onderwijzen betekent] en de Griekse woorden wedervergelding doen, strijden daartegen."
                         },
                         {
@@ -3119,7 +3119,7 @@
                         {
                             "marker": "19",
                             "kind": "explanatory",
-                            "text": "nagetracht heeft: Grieks nagevolgd.",
+                            "text": "nagetracht heeft: Grieks, nagevolgd.",
                             "sv1888": "19 nagetracht heeft: Grieks nagevolgd."
                         },
                         {
@@ -3300,7 +3300,7 @@
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "afgewend achter de satan: Dat is, zijn van het geloof afgeweken, en weer tot de satan gekeerd, die zij tevoren dienden, namelijk uit spijt en schaamte, die zij vanwege haar verkeerde handeling in de gemeente leden. Anderen nemen het voor: aan de verzoeking van de satan te hebben gehoor gegeven, en tot onkuisheid te zijn vervallen.",
+                            "text": "afgewend achter de satan: Dat is, zijn van het geloof afgeweken, en tot de satan teruggekeerd, die zij tevoren dienden, namelijk uit smaad en schaamte, die zij vanwege hun verkeerde handeling in de gemeente leden. Anderen nemen het voor: aan de verzoeking van de satan te hebben gehoor gegeven, en tot onkuisheid te zijn vervallen.",
                             "sv1888": "29 afgewend achter den satan: Dat is, zijn van het geloof afgeweken, en weder tot den satan gekeerd, dien zij tevoren dienden, namelijk uit spijt en schaamte, die zij vanwege hare verkeerde handeling in de gemeente leden. Anderen nemen het voor: de verzoeking des satans te hebben gehoor gegeven, en tot onkuisheid te zijn vervallen."
                         }
                     ],
@@ -3725,7 +3725,7 @@
                         {
                             "marker": "45",
                             "kind": "explanatory",
-                            "text": "Het woord alleen, is wel in de Griekse tekst niet, maar moet noodwendig daarbij verstaan worden, zoals het vervolg uitwijst. Want Paulus verbiedt hem niet water te drinken, maar niet alleen water.",
+                            "text": "Het woord alleen, is wel in de Griekse tekst niet, maar moet noodzakelijk daarbij verstaan worden, zoals het vervolg uitwijst. Want Paulus verbiedt hem niet water te drinken, maar wel om niets dan water te drinken.",
                             "sv1888": "Het woord alleen, is wel in den Grieksen tekst niet, maar moet noodwendig daarbij verstaan worden, gelijk het vervolg uitwijst. Want Paulus verbiedt hem niet water te drinken, maar niet alleen water."
                         },
                         {
@@ -3766,13 +3766,13 @@
                         {
                             "marker": "48",
                             "kind": "explanatory",
-                            "text": "tot hun veroordeling: Of, om hen te veroordelen; namelijk als onbekwaam tot de kerkedienst, dat is, om hen te verwerpen, of tot de dienst van de gemeente niet te verkiezen.",
+                            "text": "tot hun veroordeling: Of, om hen te veroordelen; namelijk als onbekwaam tot de kerkdienst, dat is, om hen te verwerpen, of tot de dienst van de gemeente niet te verkiezen.",
                             "sv1888": "48 tot hun veroordeling: Of, om hen te veroordelen; namelijk als onbekwaam tot den kerkedienst, dat is, om hen te verwerpen, of tot den dienst der gemeente niet te verkiezen."
                         },
                         {
                             "marker": "49",
                             "kind": "explanatory",
-                            "text": "volgen zij na: Dit verstaan enigen zo, dat het ergerlijk leven of de kwade leer van sommigen tevoren genoeg bekend is, zelfs voordat men daarover onderzoek doet, en zij daarom zonder zwarigheid kunnen voorbij gegaan worden; maar sommigen zouden navolgen, dat is, eerst bekend worden, nadat behoorlijk onderzoek daarover gedaan is, en daarom dat men ijverig onderzoek moet doen voordat men verkiest. Anderen nemen voor bekend worden nadat zij al gekozen zijn, omdat zij van tevoren zich, zoals de huichelaars plegen te doen, voor een tijd wel hebben geschikt, en dat daarom degenen die hen gekozen hebben aan zulke geheime zonden, als maar behoorlijk onderzoek gedaan is, geen schuld hebben.",
+                            "text": "volgen zij na: Dit verstaan enigen zo, dat het ergerlijk leven of de kwade leer van sommigen tevoren genoeg bekend is, zelfs voordat men daarover onderzoek doet, en zij daarom zonder bezwaar kunnen voorbij gegaan worden; maar sommigen zouden navolgen, dat is, eerst bekend worden, nadat behoorlijk onderzoek daarover gedaan is, en daarom dat men ijverig onderzoek moet doen voordat men verkiest. Anderen nemen voor bekend worden nadat zij al gekozen zijn, omdat zij van tevoren zich, zoals de huichelaars plegen te doen, voor een tijd wel hebben geschikt, en dat daarom degenen die hen gekozen hebben aan zulke geheime zonden, als maar behoorlijk onderzoek gedaan is, geen schuld hebben.",
                             "sv1888": "49 volgen zij na: Dit verstaan enigen aldus, dat sommiger ergerlijk leven of kwade leer tevoren genoeg bekend is, zelfs eer men daarover onderzoek doet, en zij derhalve zonder zwarigheid kunnen voorbij gegaan worden; maar sommigen zouden navolgen, dat is, eerst bekend worden, nadat behoorlijk onderzoek daarover gedaan is, en derhalve dat men naarstig onderzoek moet doen eer men verkiest. Anderen nemen voor bekend worden nadat zij al verkoren zijn, dewijl zij van tevoren zich, gelijk de geveinsden plegen te doen, voor enen tijd wel hebben geschikt, en dat daarom degenen die hen verkoren hebben aan zulke geheime zonden, als maar behoorlijk onderzoek gedaan is, gene schuld hebben."
                         },
                         {
@@ -3801,7 +3801,7 @@
                         {
                             "marker": "50",
                             "kind": "explanatory",
-                            "text": "daar het anders mee gelegen is: Grieks die anders hebben; dat is, van wie de goede werken en bekwaamheid tot de dienst nog niet bekend zijn, maar bij gebrek aan gelegenheid, of vanwege kwade mensen verduisterd, die zal God op Zijn tijd wel aan het licht brengen. Zo wil dan de apostel dat men hierin ook ijverig onderzoek doet.",
+                            "text": "daar het anders mee gelegen is: Grieks, die anders hebben; dat is, van wie de goede werken en bekwaamheid tot de dienst nog niet bekend zijn, maar bij gebrek aan gelegenheid, of vanwege kwade mensen verduisterd, die zal God op Zijn tijd wel aan het licht brengen. Zo wil dan de apostel dat men hierin ook ijverig onderzoek doet.",
                             "sv1888": "50 daar het anders mede gelegen is: Grieks die anders hebben; dat is, wier goede werken en bekwaamheid tot den dienst nog niet bekend zijn, maar bij gebrek aan gelegenheid, of vanwege kwade mensen verduisterd, die zal God te Zijner tijd wel aan het licht brengen. Zo wil dan de apostel dat men hierin ook naarstig onderzoek doe."
                         }
                     ],
@@ -3846,7 +3846,7 @@
                         {
                             "marker": "2",
                             "kind": "explanatory",
-                            "text": "niet gelasterd wordt: Namelijk alsof de Christelijke godsdienst de dienaren of slaven, onder de dekmantel van de christelijke vrijheid, aan hun heren onttrok of van hun gehoorzaamheid, ondanks dat zij hun heren zijn, losmaakte.",
+                            "text": "niet gelasterd wordt: Namelijk alsof de Christelijke godsdienst de dienaren of slaven, onder de dekmantel van de christelijke vrijheid, aan hun heren onttrok of van hun gehoorzaamheid tegen de wil van hun heren losmaakte.",
                             "sv1888": "2 niet gelasterd worde: Namelijk alsof de Christelijke godsdienst de dienstknechten of slaven, onder den dekmantel van de christelijke vrijheid, aan hunne heren onttrok of van hunne gehoorzaamheid, ondanks dat zij hunne heren zijn, losmaakte."
                         },
                         {
@@ -3917,7 +3917,7 @@
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "niet overeenkomt met: Grieks niet komt tot de gezonde woorden; dat is, daaraan niet vasthoudt.",
+                            "text": "niet overeenkomt met: Grieks, niet komt tot de gezonde woorden; dat is, daaraan niet vasthoudt.",
                             "sv1888": "5 niet overeenkomt met: Grieks niet komt tot de gezonde woorden; dat is, daaraan niet vasthoudt."
                         }
                     ],
@@ -3938,7 +3938,7 @@
                         {
                             "marker": "7",
                             "kind": "explanatory",
-                            "text": "hij is ziekelijk bezig: Of, hij raast; Grieks is ziek, of krank; namelijk van zinnen of verstand, zoals dwaalgeesten en bedriegelijke leraars plegen, die de eenvoudige leer van de godzaligheid te gering achten, en daarom met hogere spitsvondigheden of nieuwe leringen voor de gemeente zoeken te pronken, die de apostel verklaart ongezond van verstand te zijn, omdat zij de gezonde leer verwerpen of voorbijgaan.",
+                            "text": "hij is ziekelijk bezig: Of, hij raast; Grieks, is ziek, of krank; namelijk van zinnen of verstand, zoals dwaalgeesten en bedriegelijke leraars plegen, die de eenvoudige leer van de godzaligheid te gering achten, en daarom met hogere spitsvondigheden of nieuwe leringen voor de gemeente zoeken te pronken, die de apostel verklaart ongezond van verstand te zijn, omdat zij de gezonde leer verwerpen of voorbijgaan.",
                             "sv1888": "7 hij raast: Grieks is ziek, of krank; namelijk van zinnen of verstand, gelijk dwaalgeesten en bedriegelijke leraars plegen, die de eenvoudige leer der godzaligheid te gering achten, en daarom met hogere spitsvondigheden of nieuwe leringen voor de gemeente zoeken te pronken, welke de apostel verklaard ongezond van verstand te zijn, omdat zij de gezonde leer verwerpen of voorbijgaan."
                         },
                         {
@@ -4095,7 +4095,7 @@
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "tevreden zijn: Namelijk zonder naar andere rijkdommen gierig te staan.",
+                            "text": "tevreden zijn: Namelijk zonder naar andere rijkdommen begerig te zijn.",
                             "sv1888": "12 vergenoegd zijn: Namelijk zonder naar andere rijkdommen gierig te staan."
                         },
                         {
@@ -4200,7 +4200,7 @@
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "Grieks liefde van het geld.",
+                            "text": "Grieks, liefde van het geld.",
                             "sv1888": "Grieks liefde des gelds."
                         },
                         {
@@ -4421,7 +4421,7 @@
                         {
                             "marker": "26",
                             "kind": "explanatory",
-                            "text": "alleen machtige Heere: Zo wordt God de Vader alleen wijs, 1 Tim. 1:17, en alleen goed genoemd, Matt. 19:17, en in het volgende vers 16 gezegd de onsterfelijkheid alleen te bezitten, omdat hij die alleen van zichzelf en volmaakt heeft. En de apostel spreekt hier zo, niet om Christus hier uit te sluiten, aan wie deze titels ook worden gegeven, Openb. 1:8, en Openb. 19:16, en elders, maar om God zo van alle schepselen te onderscheiden, en om aan te wijzen, dat wij geen macht, die tegen ons is, in de wereld hebben te vrezen, wanneer wij ons beroep getrouw uitvoeren, en daarom God voor ons hebben, die door Christus eenmaal alles zal richten. Zie ook Joh. 17:3.",
+                            "text": "alleen machtige Heer: Zo wordt God de Vader alleen wijs, 1 Tim. 1:17, en alleen goed genoemd, Matt. 19:17, en in het volgende vers 16 gezegd de onsterfelijkheid alleen te bezitten, omdat hij die alleen van zichzelf en volmaakt heeft. En de apostel spreekt hier zo, niet om Christus hier uit te sluiten, aan wie deze titels ook worden gegeven, Openb. 1:8, en Openb. 19:16, en elders, maar om God zo van alle schepselen te onderscheiden, en om aan te wijzen, dat wij geen macht, die tegen ons is, in de wereld hebben te vrezen, wanneer wij ons beroep getrouw uitvoeren, en daarom God voor ons hebben, die door Christus eenmaal alles zal richten. Zie ook Joh. 17:3.",
                             "sv1888": "26 alleen machtige Heere: Zo wordt God de Vader alleen wijs, 1 Tim. 1:17, en alleen goed genoemd, Matth. 19:17, en in het volgende vers vers 16 gezegd de onsterfelijkheid alleen te bezitten, omdat hij die alleen van zichzelf en volmaakt heeft. En de apostel spreekt hier zo, niet om Christus hier uit te sluiten, die deze titels ook worden gegeven, Openb. 1:8, en Openb. 19:16, en elders, maar om God zo van alle schepselen te onderscheiden, en om aan te wijzen, dat wij geen macht, die tegen ons is, in de wereld hebben te vrezen, wanneer wij ons beroep getrouw uitvoeren, en derhalve God voor ons hebben, die door Christus eenmaal alles zal richten. Zie ook Joh. 17:3. 1 Timotheüs 1:17: Den Koning nu der eeuwen, den onverderfelijken, den onzienlijken, den alleen wijzen God, zij eer en heerlijkheid in alle eeuwigheid. Amen. Mattheüs 19:17: En Hij zeide tot hem: Wat noemt gij Mij goed? Niemand is goed dan Een, namelijk God. Doch wilt gij in het leven ingaan, onderhoud de geboden. 1 Timotheüs 6:16: Die alleen onsterfelijkheid heeft, en een ontoegankelijk licht bewoont; Denwelken geen mens gezien heeft, noch zien kan; Welken zij eer en eeuwige kracht. Amen. Openbaring 1:8: Ik ben de Alfa en de Omega, het Begin en het Einde, zegt de Heere, Die is, en Die was, en Die komen zal, de Almachtige. Openbaring 19:16: En Hij heeft op Zijn kleed en op Zijn dij dezen Naam geschreven: Koning der koningen, en Heere der heren. Johannes 17:3: En dit is het eeuwige leven, dat zij U kennen, den enigen waarachtigen God, en Jezus Christus, Dien Gij gezonden hebt."
                         },
                         {
@@ -4519,7 +4519,7 @@
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "Grieks eeuw.",
+                            "text": "Grieks, eeuw.",
                             "sv1888": "Grieks eeuw."
                         },
                         {
@@ -4531,7 +4531,7 @@
                         {
                             "marker": "31",
                             "kind": "explanatory",
-                            "text": "om te genieten: Grieks tot genieting; namelijk met dankbaarheid en matigheid. Zie Deut. 8:10, enz.",
+                            "text": "om te genieten: Grieks, tot genieting; namelijk met dankbaarheid en matigheid. Zie Deut. 8:10, enz.",
                             "sv1888": "31 om te genieten: Grieks tot genieting; namelijk met dankbaarheid en matigheid. Zie Deut. 8:10, enz. Deuteronomium 8:10: Als gij dan zult gegeten hebben, en verzadigd zijn, zo zult gij den HEERE, uw God, loven over dat goede land, dat Hij u zal hebben gegeven."
                         },
                         {
@@ -4631,7 +4631,7 @@
                         {
                             "marker": "35",
                             "kind": "explanatory",
-                            "text": "het ongoddelijk ijdel-roepen: Grieks onheilige ijdele roepingen; waardoor de apostel weer de spitsvondige ruzies van de bedriegelijke leraars verstaat, die door hen met grote heftigheid en roepen zonder stichting worden gevoerd.",
+                            "text": "het ongoddelijk ijdel-roepen: Grieks, onheilige ijdele roepingen; waardoor de apostel weer de spitsvondige ruzies van de bedriegelijke leraars verstaat, die door hen met grote heftigheid en roepen zonder stichting worden gevoerd.",
                             "sv1888": "35 het ongoddelijk ijdel-roepen: Grieks heilige ijdele roepingen; waardoor de apostel weder de spitsvondige krakelingen der bedriegelijke leraars verstaat, die door hen met grote heftigheid en roepen zonder stichting worden gevoerd."
                         },
                         {
@@ -4706,7 +4706,7 @@
                         {
                             "marker": "39",
                             "kind": "explanatory",
-                            "text": "Of gemist; zoals iemand die het doel mist; wanneer hij scheen te schieten. Want zulke mensen overkomt dit dikwijls, dat zij door hun spitsvondigheid en ijdele wijsheid van de ware wijsheid vervallen. Zie 2 Tim. 2:18.",
+                            "text": "Of gemist; zoals iemand die het doel mist waarnaar hij scheen te schieten. Want zulke mensen overkomt dit dikwijls, dat zij door hun spitsvondigheid en ijdele wijsheid van de ware wijsheid vervallen. Zie 2 Tim. 2:18.",
                             "sv1888": "Of gemist; gelijk iemand die het doel mist; wanneer hij scheen te schieten. Want zulken mensen overkomt dit dikwijls, dat zij door hunne spitsvondigheid en ijdele wijsheid van de ware wijsheid vervallen. Zie 2 Tim. 2:18. 2 Timotheüs 2:18: Die van de waarheid zijn afgeweken, zeggende, dat de opstanding alrede geschied is, en verkeren sommiger geloof."
                         },
                         {

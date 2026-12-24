@@ -3,7 +3,7 @@
         "slug": "1makkabeeen",
         "name": "1 Makkabeeën",
         "testament": "AP",
-        "order": 53
+        "order": 80
     },
     "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 Na de dood van Alexander de Grote wordt zijn rijk onder zijn legeraanvoerders verdeeld, 9 die zich allen de koninklijke kroon opzetten. 11 Uit hen is Antiochus Epifanes voortgekomen, 14 die in Jeruzalem de heidense wetten invoert, 21 de stad en de tempel berooft 25 en veel mensen vermoordt, 26 waarover er grote rouw en vrees is in Israël. 35 Hij bouwt een burcht te Jeruzalem. 44 Hij dwingt de Joden hun wetten te verlaten, 46 wat velen onder hen doen, terwijl velen weigeren, die ofwel ontvluchten ofwel gedood worden. 58 Hij bouwt een gruwel van verwoesting op het altaar, 60 verbrandt de boeken van de wet, 64 en doodt allen die hun kinderen lieten besnijden.",
     "chapters": [
@@ -379,8 +379,8 @@
                 },
                 {
                     "verse": 43,
-                    "text": "Haar ontering is geweest naar dat haar heerlijkheid was, en haar hoogheid is verkeerd in rouw.",
-                    "html": "Haar ontering is geweest naar dat haar heerlijkheid was, en haar hoogheid is verkeerd in rouw.",
+                    "text": "Haar ontering is geweest naar dat haar heerlijkheid was, en haar hoogheid is veranderd in rouw.",
+                    "html": "Haar ontering is geweest naar dat haar heerlijkheid was, en haar hoogheid is veranderd in rouw.",
                     "sv1888": "Haar ontering is geweest naar dat haar heerlijkheid was, en haar hoogheid is verkeerd in rouw.",
                     "notes": [],
                     "references": []
@@ -1335,8 +1335,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En Judas zei: Het is licht dat velen besloten worden in de handen van weinigen, en daar is geen onderscheid voor de hemel, te behouden door velen of door weinigen.",
-                    "html": "En Judas zei: <span class=\"direct-speech\"><i>Het is licht dat velen besloten worden in de handen van weinigen, en daar is geen onderscheid voor de hemel, te behouden door velen of door weinigen.</i></span>",
+                    "text": "En Judas zei: Het is licht dat velen ingesloten worden in de handen van weinigen, en daar is geen onderscheid voor de hemel, te behouden door velen of door weinigen.",
+                    "html": "En Judas zei: <span class=\"direct-speech\"><i>Het is licht dat velen ingesloten worden in de handen van weinigen, en daar is geen onderscheid voor de hemel, te behouden door velen of door weinigen.</i></span>",
                     "sv1888": "En Judas zeide: Het is licht dat velen besloten worden in de handen van weinigen, en daar is geen onderscheid voor de hemel, te behouden door velen of door weinigen.",
                     "notes": [],
                     "references": []
@@ -2331,8 +2331,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Toen nu Judas en het volk deze woorden hoorden, zo werd daar verzameld een grote vergadering om te beraadslagen, wat zij zouden doen voor hun broers, die in de verdrukking waren, en die van hen werden bestreden.",
-                    "html": "Toen nu Judas en het volk deze woorden hoorden, zo werd daar verzameld een grote vergadering om te beraadslagen, wat zij zouden doen voor hun broers, die in de verdrukking waren, en die van hen werden bestreden.",
+                    "text": "Toen nu Judas en het volk deze woorden hoorden, zo werd daar verzameld een grote vergadering om te beraadslagen, wat zij zouden doen voor hun broers, die in de verdrukking waren, en die door hen werden bestreden.",
+                    "html": "Toen nu Judas en het volk deze woorden hoorden, zo werd daar verzameld een grote vergadering om te beraadslagen, wat zij zouden doen voor hun broers, die in de verdrukking waren, en die door hen werden bestreden.",
                     "sv1888": "Als nu Judas en het volk deze woorden hoorden, zo werd daar vergaderd een grote vergadering om te beraadslagen, wat zij zouden doen voor hun broeders, die in de verdrukking waren, en die van hen werden bestreden.",
                     "notes": [],
                     "references": []
@@ -2403,8 +2403,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "En ontmoetten de Nabatheeën, die hen vreedzaam bejegenden, en hun vertelden al wat met hun broers in Galaäditis gebeurd was;",
-                    "html": "En ontmoetten de Nabatheeën, die hen vreedzaam bejegenden, en hun vertelden al wat met hun broers in Galaäditis gebeurd was;",
+                    "text": "En ontmoetten de Nabatheeën, die hen vreedzaam behandelden, en hun vertelden al wat met hun broers in Galaäditis gebeurd was;",
+                    "html": "En ontmoetten de Nabatheeën, die hen vreedzaam behandelden, en hun vertelden al wat met hun broers in Galaäditis gebeurd was;",
                     "sv1888": "En ontmoetten de Nabatheeën, die hen vreedzaam bejegenden, en hun vertelden al wat met hun broederen in Galaäditis geschied was;",
                     "notes": [],
                     "references": []
@@ -3955,8 +3955,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "En als na deze woorden de één of de ander iets zullen willen daarbij doen of afdoen, zo zullen zij dat doen mogen naar hun eigen goedvinden; en al wat zij daarbij zullen doen of daar afdoen, dat zal bondig wezen.",
-                    "html": "<span class=\"direct-speech\"><i>En als na deze woorden de één of de ander iets zullen willen daarbij doen of afdoen, zo zullen zij dat doen mogen naar hun eigen goedvinden; en al wat zij daarbij zullen doen of daar afdoen, dat zal bondig wezen.</i></span>",
+                    "text": "En als na deze woorden de één of de ander iets zullen willen daarbij doen of afdoen, zo zullen zij dat doen mogen naar hun eigen goedvinden; en al wat zij daarbij zullen doen of daar afdoen, dat zal geldig zijn.",
+                    "html": "<span class=\"direct-speech\"><i>En als na deze woorden de één of de ander iets zullen willen daarbij doen of afdoen, zo zullen zij dat doen mogen naar hun eigen goedvinden; en al wat zij daarbij zullen doen of daar afdoen, dat zal geldig zijn.</i></span>",
                     "sv1888": "En indien na deze woorden deze of gene iets zullen willen daarbij doen of afdoen, zo zullen zij dat doen mogen naar hun eigen goedvinden; en al wat zij daarbij zullen doen of daar afdoen, dat zal bondig wezen.",
                     "notes": [],
                     "references": []
@@ -7215,8 +7215,8 @@
                 },
                 {
                     "verse": 44,
-                    "text": "En niemand van het volk en uit de priesters zal geoorloofd zijn iets van deze teniet te doen, of tegen te spreken wat van hem zal worden gezegd, of enige vergadering in het land te verzamelen zonder hem, of versierd te worden met een purperen kleed en met een gouden gesp.",
-                    "html": "<span class=\"direct-speech\"><i>En niemand van het volk en uit de priesters zal geoorloofd zijn iets van deze teniet te doen, of tegen te spreken wat van hem zal worden gezegd, of enige vergadering in het land te verzamelen zonder hem, of versierd te worden met een purperen kleed en met een gouden gesp.</i></span>",
+                    "text": "En niemand van het volk en uit de priesters zal geoorloofd zijn iets van deze teniet te doen, of tegen te spreken wat door hem zal worden gezegd, of enige vergadering in het land te verzamelen zonder hem, of versierd te worden met een purperen kleed en met een gouden gesp.",
+                    "html": "<span class=\"direct-speech\"><i>En niemand van het volk en uit de priesters zal geoorloofd zijn iets van deze teniet te doen, of tegen te spreken wat door hem zal worden gezegd, of enige vergadering in het land te verzamelen zonder hem, of versierd te worden met een purperen kleed en met een gouden gesp.</i></span>",
                     "sv1888": "En niemand van het volk en uit de priesters zal geoorloofd zijn iets van deze teniet te doen, of tegen te spreken hetgeen van hem zal worden gezegd, of enige vergadering in het land te vergaderen zonder hem, of versierd te worden met een purperen kleed en met een gouden gesp.",
                     "notes": [],
                     "references": []
@@ -7531,8 +7531,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "En Athenobius, de vriend van de koning, kwam te Jeruzalem, en zag de heerlijkheid van Simon, zijn verzameling drinkbekers, met zijn goudwerk, en zijn zilverwerk, en vele toerusting, en hij ontzette zich, en verkondigde hem de woorden van de koning.",
-                    "html": "En Athenobius, de vriend van de koning, kwam te Jeruzalem, en zag de heerlijkheid van Simon, zijn verzameling drinkbekers, met zijn goudwerk, en zijn zilverwerk, en vele toerusting, en hij ontzette zich, en verkondigde hem de woorden van de koning.",
+                    "text": "En Athenobius, de vriend van de koning, kwam te Jeruzalem, en zag de heerlijkheid van Simon, zijn verzameling drinkbekers, met zijn goudwerk, en zijn zilverwerk, en vele toerusting, en hij was verbijsterd, en verkondigde hem de woorden van de koning.",
+                    "html": "En Athenobius, de vriend van de koning, kwam te Jeruzalem, en zag de heerlijkheid van Simon, zijn verzameling drinkbekers, met zijn goudwerk, en zijn zilverwerk, en vele toerusting, en hij was verbijsterd, en verkondigde hem de woorden van de koning.",
                     "sv1888": "En Athenobius, de vriend des konings, kwam te Jeruzalem, en zag de heerlijkheid van Simon, zijn bekerkas, met zijn goudwerk, en zijn zilverwerk, en vele toerusting, en hij ontzette zich, en verkondigde hem de woorden des konings.",
                     "notes": [],
                     "references": []

@@ -64,7 +64,7 @@
                 {
                     "verse": 3,
                     "text": "Waarom laat U mij ongerechtigheid zien, en aanschouwt de kwelling? Want verwoesting en geweld is tegen mij over, en er is twist, en er ontstaat ruzie.",
-                    "html": "<span class=\"direct-speech\"><i>Waarom laat U mij ongerechtigheid zien, en aanschouwt de <sup class=\"note-marker\" data-note=\"4\">4</sup>kwelling? Want verwoesting en geweld is <sup class=\"note-marker\" data-note=\"5\">5</sup>tegen mij over, en <sup class=\"note-marker\" data-note=\"6\">6</sup>er is twist, en <sup class=\"note-marker\" data-note=\"7\">7</sup>er ontstaat ruzie.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Waarom laat U mij ongerechtigheid zien, en aanschouwt de <sup class=\"note-marker\" data-note=\"4\">4</sup>kwelling? <sup class=\"note-marker\" data-note=\"5\">5</sup>Want verwoesting en geweld is tegen mij over, en <sup class=\"note-marker\" data-note=\"6\">6</sup>er is twist, en <sup class=\"note-marker\" data-note=\"7\">7</sup>er ontstaat ruzie.</i></span>",
                     "sv1888": "Waarom laat Gij mij ongerechtigheid zien, en aanschouwt de kwelling? Want verwoesting en geweld is tegen mij over, en er is twist, en men neemt gekijf op.",
                     "notes": [
                         {
@@ -101,6 +101,18 @@
                     "sv1888": "Daarom wordt de wet onderlaten, en het recht komt nimmermeer voort; want de goddeloze omringt den rechtvaardige; daarom komt het recht verdraaid voor.",
                     "notes": [
                         {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "Of, de wet wordt onderlaten, is gezwakt; de wet van God, en de predikatie daarvan wordt niet meer geacht bij de goddeloze Joden. Zie Ez. 33:32. Zie ook Jer. 11 en Jer. 12.",
+                            "sv1888": "Of, de wet is gezwakt, de wet Gods, en de predikatie derzelve wordt niet meer geacht bij de goddeloze Joden. Zie Ezech. 33:32. Zie Jer. 11:12. Ezechiël 33:32: En ziet, gij zijt hun als een lied der minnen, als een, die schoon van stem is, of die wel speelt; daarom horen zij uw woorden, maar zij doen ze niet. Jeremia 11:12: Dan zullen de steden van Juda en de inwoners van Jeruzalem henengaan, en roepen tot de goden, dien zij gerookt hebben; maar zij zullen hen gans niet kunnen verlossen ten tijde huns kwaads."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "komt nimmermeer: Dat is, het wordt nimmermeer uitgesproken, de rechtsgedingen blijven aan de spijker hangen, zoals men nu spreekt, zij duren vele jaren lang.",
+                            "sv1888": "9 komt nimmer: Dat is, het wordt nimmermeer uitgesproken, de rechtsgedingen blijven aan den spijker hangen, gelijk men nu spreekt, zij duren vele jaren lang."
+                        },
+                        {
                             "marker": "10",
                             "kind": "explanatory",
                             "text": "de goddeloze: Verg. Ps. 12:9, en Ps. 22:13.",
@@ -111,18 +123,6 @@
                             "kind": "explanatory",
                             "text": "komt het recht: De onvrome rechtgeleerden verdraaien het recht; of de rechters worden met giften en gaven omgekocht; of zij verdraaien en verkeren recht door gunst of afgunst. Maar zie wat zulken overkomen zal Ps. 125:5.",
                             "sv1888": "11 komt het recht: De onvrome rechtgeleerden verdraaien het recht; of de rechters worden met giften en gaven omgekocht; of zij verdraaien en verkeren recht door gunst of afgunst. Maar ziet wat zulken wedervaren zal Ps. 125:5. Psalmen 125:5: Maar die zich neigen tot hun kromme wegen, die zal de HEERE weg doen gaan met de werkers der ongerechtigheid. Vrede zal over Israël zijn!"
-                        },
-                        {
-                            "marker": "8",
-                            "kind": "explanatory",
-                            "text": "Of, de wet wordt onderlaten, is gezwakt; de wet van God, en de predikatie daarvan wordt niet meer geacht bij de goddeloze Joden. Zie Ez. 33:32. Zie Jer. 11:12.",
-                            "sv1888": "Of, de wet is gezwakt, de wet Gods, en de predikatie derzelve wordt niet meer geacht bij de goddeloze Joden. Zie Ezech. 33:32. Zie Jer. 11:12. Ezechiël 33:32: En ziet, gij zijt hun als een lied der minnen, als een, die schoon van stem is, of die wel speelt; daarom horen zij uw woorden, maar zij doen ze niet. Jeremia 11:12: Dan zullen de steden van Juda en de inwoners van Jeruzalem henengaan, en roepen tot de goden, dien zij gerookt hebben; maar zij zullen hen gans niet kunnen verlossen ten tijde huns kwaads."
-                        },
-                        {
-                            "marker": "9",
-                            "kind": "explanatory",
-                            "text": "komt nimmermeer: Dat is, het wordt nimmermeer uitgesproken, de rechtsgedingen blijven aan de spijker hangen, zoals men nu spreekt, zij duren vele jaren lang.",
-                            "sv1888": "9 komt nimmer: Dat is, het wordt nimmermeer uitgesproken, de rechtsgedingen blijven aan den spijker hangen, gelijk men nu spreekt, zij duren vele jaren lang."
                         }
                     ],
                     "references": []
@@ -136,7 +136,7 @@
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "Zie onder: Hier antwoordt de Heer de profeet op zijn klacht, en het is zoveel alsof Hij zei: Let hier wel op, of ooit dergelijk groot en verschrikkelijk oordeel gegaan is als die zware ellende en het verderf, dat Ik door de Chaldeeën over u, of u boze Joden, zal laten komen. Maar de apostel heeft deze woorden verder uitgestrekt tot de straf van de ongelovige Joden; zie Hand. 13:41.",
+                            "text": "Zie onder: Hier antwoordt de Heer de profeet op zijn klacht, en het is alsof Hij zei: Let hier wel op, of ooit dergelijk groot en verschrikkelijk oordeel gegaan is als die zware ellende en het verderf, dat Ik door de Chaldeeën over u, o boze Joden, zal laten komen. Maar de apostel heeft deze woorden verder uitgestrekt tot de straf van de ongelovige Joden; zie Hand. 13:41.",
                             "sv1888": "12 Ziet onder: Hier antwoordt de Heere den profeet op zijne klacht, en het is zoveel alsof Hij weide: Let hier wel op, of ooit dergelijk groot en verschrikkelijk oordeel gegaan is als die zware ellende en het verderf, dat Ik door de Chaldeën over ulieden, of gij boze Joden, zal laten komen. Doch de apostel heeft deze woorden wijders uitgestrekt tot de straf der ongelovige Joden; zie Hand. 13:41. Handelingen 13:41: Ziet, gij verachters, en verwondert u, en verdwijnt; want Ik werk een werk in uw dagen, een werk, hetwelk gij niet zult geloven, zo het u iemand verhaalt."
                         },
                         {
@@ -384,7 +384,7 @@
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "schuldig maken: Te weten aan God, door afgoderij, stoutheid en overmoed.",
+                            "text": "schuldig maken: Te weten aan God, door afgoderij, driestheid en overmoed.",
                             "sv1888": "42 schuldig maken: Te weten aan God, door afgoderij, stutheid en vermetelheid."
                         },
                         {
@@ -435,7 +435,7 @@
                         {
                             "marker": "49",
                             "kind": "explanatory",
-                            "text": "te straffen: Te weten ons en anderen, of zichzelf, te weten nadat hij , als een roede en staf van uw toorn, ons zal gekastijd hebben. Verg. Ex. 9:16.",
+                            "text": "te straffen: Te weten ons en anderen, of zichzelf, te weten nadat hij, als een roede en staf van uw toorn, ons zal gekastijd hebben. Verg. Ex. 9:16.",
                             "sv1888": "49 te straffen: Te weten ons en anderen, of zichzelven, te weten nadat hij , als een roede en staf van uw toorn, ons zal gekastijd hebben. Verg. Exod. 9:16. Exodus 9:16: Maar waarlijk, daarom heb Ik u verwekt, opdat Ik Mijn kracht aan u betoonde, en opdat men Mijn Naam vertelle op de ganse aarde."
                         }
                     ],
@@ -513,7 +513,7 @@
                         {
                             "marker": "59",
                             "kind": "explanatory",
-                            "text": "dat geen: Dat is, geen grote vis, of kruipend dier, dat over hen heerst en hen beschermt tegen het geweld van degenen, die hen verslinden.",
+                            "text": "die geen: Dat is, geen grote vis, of kruipend dier, dat over hen heerst en hen beschermt tegen het geweld van degenen, die hen verslinden.",
                             "sv1888": "59 dat geen: Dat is, geen groten vis, of kruipend dier, hetwelk over hen heerst en hen beschermt tegen het geweld dergenen, die hen verslinden."
                         }
                     ],
@@ -540,7 +540,7 @@
                         {
                             "marker": "62",
                             "kind": "explanatory",
-                            "text": "Of, uit, dat is, hij brengt hen allen onder zijn geweld. Verg. Dan. 4:30.",
+                            "text": "Of, uit, dat is, hij brengt hen allen onder zijn geweld. Verg. Dan. 4:20, 4:21.",
                             "sv1888": "Of, uit, dat is, hij brengt hen allen onder zijn geweld. Verg. Dan. 4:30. Daniël 4:30: Sprak de koning, en zeide: Is dit niet het grote Babel, dat ik gebouwd heb tot een huis des koninkrijks, door de sterkte mijner macht, en ter ere mijner heerlijkheid!"
                         },
                         {
@@ -588,7 +588,7 @@
                         {
                             "marker": "67",
                             "kind": "explanatory",
-                            "text": "Zal hij dan: De zin is: Omdat hij dus wreed en vermeten is, zult U daarom altijd deze zijn goddeloosheid verdragen en ongestraft laten voorbijgaan? Zult U hem steeds het ene land voor en het andere land na laten overheren en ten onder brengen?",
+                            "text": "Zal hij dan: De zin is: Omdat hij dus wreed en vermeten is, zult U daarom altijd deze zijn goddeloosheid verdragen en ongestraft laten voorbijgaan? Zult U hem steeds het ene land voor en het andere land na laten verwoesten en ten onder brengen?",
                             "sv1888": "67 Zal hij dan: De zin is: Omdat hij dus wreed en vermeten is, zult Gij daarom altijd deze zijne goddeloosheid verdragen en ongestraft laten voorbijgaan? Zult Gij hem steeds het ene land voor en het andere land na laten overheren en tenonderbrengen?"
                         },
                         {
@@ -686,9 +686,15 @@
                 {
                     "verse": 2,
                     "text": "Toen antwoordde mij JAHWEH, en zei: Schrijf het visioen, en stel het duidelijk op tafels, opdat daarin leest die voorbijloopt.",
-                    "html": "Toen antwoordde mij JAHWEH, en zei: <span class=\"god-speaks\"><i>Schrijf <sup class=\"note-marker\" data-note=\"6\">6</sup>het visioen, en stel het duidelijk op tafels, <sup class=\"note-marker\" data-note=\"7\">7</sup>opdat daarin leest die voorbijloopt.</i></span>",
+                    "html": "Toen antwoordde mij JAHWEH, en zei: <sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>Schrijf <sup class=\"note-marker\" data-note=\"6\">6</sup>het visioen, en stel het duidelijk op tafels, <sup class=\"note-marker\" data-note=\"7\">7</sup>opdat daarin leest die voorbijloopt.</i></span>",
                     "sv1888": "Toen antwoordde mij de HEERE, en zeide: Schrijf het gezicht, en stel het duidelijk op tafelen, opdat daarin leze die voorbijloopt.",
                     "notes": [
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "Jes. 30:8.",
+                            "sv1888": "Jes. 30:8. Jesaja 30:8: Nu dan, ga henen, schrijf voor hen op een tafel, en teken het in een boek, opdat het blijve tot den laatsten dag, voor altoos, tot in eeuwigheid."
+                        },
                         {
                             "marker": "6",
                             "kind": "explanatory",
@@ -700,12 +706,6 @@
                             "kind": "explanatory",
                             "text": "opdat daarin: Hebr. opdat hij loopt die daarin leest; dat is, schrijf het met zo grote letters, dat hij die maar voorbijloopt, het kan lezen. Verg. Deut. 27:8.",
                             "sv1888": "7 opdat daarin: Hebr. opdat hij lope die daarin leest; di, schrijf het met zo grote letters, dat hij die maar voorbijloopt, het kan lezen. Verg. Deut. 27:8. Deuteronomium 27:8: En gij zult op deze stenen schrijven alle woorden dezer wet, die wel uitdrukkende."
-                        },
-                        {
-                            "marker": "b",
-                            "kind": "crossref",
-                            "text": "Jes. 30:8.",
-                            "sv1888": "Jes. 30:8. Jesaja 30:8: Nu dan, ga henen, schrijf voor hen op een tafel, en teken het in een boek, opdat het blijve tot den laatsten dag, voor altoos, tot in eeuwigheid."
                         }
                     ],
                     "references": [
@@ -967,7 +967,7 @@
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "Zullen niet: Deze vraag bevestigt sterk, en is zoveel alsof hij zei: Zeker er zullen er opstaan, die; enz.",
+                            "text": "Zullen niet: Deze vraag bevestigt sterk, en is alsof hij zei: Zeker er zullen er opstaan, die; enz.",
                             "sv1888": "42 Zullen niet: Deze vraag bevestigt sterkelijk, en is zoveel alsof hij zeide: Zekerlijk er zullen er opstaan, die; enz."
                         },
                         {
@@ -1045,7 +1045,7 @@
                         {
                             "marker": "52",
                             "kind": "explanatory",
-                            "text": "die kwade: Dat is, die schandelijke winst drijft of zoekt, opdat hij zijn vrouw en kinderen rijk maakt, en ook zijn nakomelingen; verg. Spr. 1 en zie de aantekening Spr. 1:19 daar, en Jer. 22:13.",
+                            "text": "die kwaad gewin behaalt: Dat is, die schandelijke winst drijft of zoekt, opdat hij zijn vrouw en kinderen rijk maakt, en ook zijn nakomelingen; verg. Spr. 1 en zie de aantekening Spr. 1:19 daar, en Jer. 22:13.",
                             "sv1888": "52 die met kwade: Dat is, die schandelijk gewin drijft of zoekt, opdat hij zijne vrouw en kinderen rijk make, en ook zijne nakomelingen; verg. Spreuk. 1 en zie de aantekening Spreuk. 1:19 aldaar, en Jer. 22:13. Spreuken 1:19: Zo zijn de paden van een iegelijk, die gierigheid pleegt; zij zal de ziel van haar meester vangen. Jeremia 22:13: Wee dien, die zijn huis bouwt met ongerechtigheid, en zijn opperzalen met onrecht; die zijns naasten dienst om niet gebruikt, en geeft hen zijn arbeidsloon niet!"
                         },
                         {
@@ -1078,7 +1078,7 @@
                         {
                             "marker": "56",
                             "kind": "explanatory",
-                            "text": "U hebt: Dat is, u hebt alle eer terzijde gezet, rijkdom bijeengeschraapt, en hebt daar grote paleizen mee gebouwd, en die met kostelijk huisraad versierd. Maar alles gereikt tot uw eigen schande; zie vers 11.",
+                            "text": "U hebt: Dat is, u hebt alle eer terzijde gezet, rijkdom bijeengeschraapt, en hebt daar grote paleizen mee gebouwd, en die met kostelijk huisraad versierd. Maar alles strekt tot uw eigen schande; zie vers 11.",
                             "sv1888": "56 Gij hebt: Di, gij hebt, alle eer bezijden zettende, rijkdom bijeengeschraapt, en hebt daar grote paleizen mede gebouwd, en die met kostelijk huisraad versierd. Doch alles gereikende tot uw eigen schande; zie vers 11. Habakuk 2:11: Want de steen uit den muur roept, en de balk uit het hout antwoordt dien."
                         },
                         {
@@ -1138,7 +1138,7 @@
                         {
                             "marker": "63",
                             "kind": "explanatory",
-                            "text": "met bloed: Hebr. met bloeden; dat is, met doodslag, of met het bezit van de gedoden of vermoorden; of, met het zweet en bloed van de onderzaten, Ez. 24:9; Nah. 3:1.",
+                            "text": "met bloed: Hebr. met bloeden; dat is, met doodslag, of met het bezit van de gedoden of vermoorden; of, met het zweet en bloed van de onderdanen, Ez. 24:9; Nah. 3:1.",
                             "sv1888": "63 met bloed: Hebr. met bloeden; dat is, met doodslag, of met het goed der gedoden of vermoorden; of, met het zweet en bloed der onderzaten, Ezech. 24:9; Nah. 3:1. Ezechiël 24:9: Daarom, alzo zegt de Heere HEERE: Wee der bloedstad! Ik zal ook den brandstapel groot maken! Nahum 3:1: Wee der bloedstad, die gans vol leugen, en verscheuring is! de roof houdt niet op."
                         },
                         {
@@ -1662,7 +1662,7 @@
                         {
                             "marker": "27",
                             "kind": "explanatory",
-                            "text": "hebben zich: Als die Hem eerbieding doen.",
+                            "text": "hebben zich: Als die Hem eerbied bewijzen.",
                             "sv1888": "27 hebben zich: Als Hem eerbieding doende."
                         },
                         {
@@ -1917,7 +1917,7 @@
                         {
                             "marker": "59",
                             "kind": "explanatory",
-                            "text": "de grond tot: Versta hier door de grond het land zelf, dat de Heer van onder tot boven gezuiverd heeft van de vijanden van zijn volk, aangezien zij het zo bedekt hadden en zo daarin geworteld waren, dat het scheen onmogelijk te zijn hen daaruit te roeien; zie boven vers 6. Of de zin is: U hebt de vijanden van uw volk te schande gemaakt van het hoofd tot de voeten toe, dat is, van de grootste tot de kleinste.",
+                            "text": "de grond tot: Versta hier door de grond het land zelf, dat de Heer van onder tot boven gezuiverd heeft van de vijanden van zijn volk, hoewel zij het zo bedekt hadden en zo daarin geworteld waren, dat het scheen onmogelijk te zijn hen daaruit te roeien; zie boven vers 6. Of de zin is: U hebt de vijanden van uw volk te schande gemaakt van het hoofd tot de voeten toe, dat is, van de grootste tot de kleinste.",
                             "sv1888": "59 den grond tot: Versta hier door den grond het land zelf, hetwelk de Heere van onder tot boven gezuiverd heeft van de vijanden van zijn volk, aangezien zij het alzo bedekt hadden en alzo daarin geworteld waren, dat het scheen onmogelijk te zijn hen daaruit te roeien; zie boven vers 6. Of de zin is: Gij hebt uws volk vijanden te schande gemaakt van het hoofd tot de voeten toe, dat is, van den grootste tot den kleinste. Habakuk 3:6: Hij stond, en mat het land, Hij zag toe, en maakte de heidenen los, en de gedurige bergen zijn verstrooid geworden; de heuvelen der eeuwigheid hebben zich gebogen; de gangen der eeuw zijn Zijne."
                         },
                         {
@@ -2022,7 +2022,7 @@
                         {
                             "marker": "72",
                             "kind": "explanatory",
-                            "text": "Zeker, ik zal: Of, immers. Zie van zulk een betekenis van het Hebr. woord, Hos. 14:4. Of, ik die rusten zal, of opdat ik rust. Hier richt zich de profeet weer op door betrachting van Gods genadige regering.",
+                            "text": "Zeker, ik zal: Of, immers. Zie van zulk een betekenis van het Hebr. woord, Hos. 14:4. Of, ik die rusten zal, of opdat ik rust. Hier richt zich de profeet weer op door overdenking van Gods genadige regering.",
                             "sv1888": "72 Zekerlijk, ik zal: Of, immers. Zie van zulke ene betekenis van het Hebr. woord, Hos. 14:4. Of, ik die rusten zal, of opdat ik ruste. Hier richt zich de profeet weder op door betrachting van Gods genadige regering. Hosea 14:4: Assur zal ons niet behouden, wij zullen niet rijden op paarden, en tot het werk onzer handen niet meer zeggen: Gij zijt onze God. Immers zal een wees bij U ontfermd worden."
                         },
                         {
@@ -2061,7 +2061,7 @@
                         {
                             "marker": "77",
                             "kind": "explanatory",
-                            "text": "teleurstellen zal: Dat is, niet tevoorschijn komen zal, maar de landman in zijn hoop bedriegen zal. Zie dergelijke manier van spreken. Job 40:28, en Jes. 58:11.",
+                            "text": "teleurstellen zal: Dat is, niet tevoorschijn komen zal, maar de landman in zijn hoop bedriegen zal. Zie dergelijke manier van spreken, Job 40:28, en Jes. 58:11.",
                             "sv1888": "77 liegen zal: Dat is, niet te voorschijn komen zal, maar den landman in zijne hoop bedriegen zal. Zie dergelijke manier van spreken. Job 40:28, en Jes. 58:11. Job 40:28: Zie, zijn hoop zal feilen; zal hij ook voor zijn gezicht nedergeslagen worden? Jesaja 58:11: En de HEERE zal u geduriglijk leiden, en Hij zal uw ziel verzadigen in grote droogten, en uw beenderen vaardig maken; en gij zult zijn als een gewaterde hof, en als een springader der wateren, welker wateren niet ontbreken."
                         },
                         {
@@ -2133,7 +2133,7 @@
                         {
                             "marker": "86",
                             "kind": "explanatory",
-                            "text": "Hij zal mijn voeten maken: Dat is, Hij zal maken dat ik alle nood en gevaar zal kunnen ontlopen, en ook alle zwarigheid gelukkig zal kunnen overwinnen. Dit staat ook 2 Sam. 22:34; zie daar de aantekening en verg. het met 2 Sam. 1:23.",
+                            "text": "Hij zal mijn voeten maken: Dat is, Hij zal maken dat ik alle nood en gevaar zal kunnen ontlopen, en ook alle moeilijkheid gelukkig zal kunnen overwinnen. Dit staat ook 2 Sam. 22:34; zie daar de aantekening en verg. het met 2 Sam. 1:23.",
                             "sv1888": "86 Hij zal mijn voeten maken: Dat is, Hij zal maken dat ik allen nood en gevaar zal kunnen ontlopen, mitsgaders alle zwarigheid gelukkiglijk zal kunnen overwinnen. Dit staat ook 2 Sam. 22:34; zie aldaar de aantekening en verg. het met 2 Sam. 1:23. 2 Samuël 22:34: Hij maakt mijn voeten gelijk als der hinden, en stelt mij op mijn hoogten. 2 Samuël 1:23: Saul en Jonathan, die beminden, en die liefelijken in hun leven, zijn ook in hun dood niet gescheiden; zij waren lichter dan arenden, zij waren sterker dan leeuwen."
                         },
                         {
@@ -2151,7 +2151,7 @@
                         {
                             "marker": "89",
                             "kind": "explanatory",
-                            "text": "Voor de opperzangmeester op mijn Neginoth: De zin is, dit gebed van Habakuk is aan de opperzangmeester overgegeven, om te zingen in de verzameling van de gemeente op neginoth, of op neginothai. Anderen zetten het over op mijn snarenspel, of op mijn instrument met snaren. Zie hiervan breder Ps. 4:1. Dit laatste lid zou men ook alleen mogen schrijven, en na de woorden op mijn hoogte een nieuwe regel beginnen, als eigenlijk tot de psalm niet behoorden, maar zo: op mijn hoogten. Voor de opperzangmeester op mijn neginoth.",
+                            "text": "Voor de opperzangmeester op mijn Neginoth: De zin is, dit gebed van Habakuk is aan de opperzangmeester overgegeven, om te zingen in de verzameling van de gemeente op neginoth, of op neginothai. Anderen zetten het over op mijn snarenspel, of op mijn instrument met snaren. Zie hiervan breder Ps. 4:1. Dit laatste lid zou men ook alleen mogen schrijven, en na de woorden op mijn hoogten een nieuwe regel beginnen, als eigenlijk tot de psalm niet behorend, maar zo: op mijn hoogten. Voor de opperzangmeester op mijn neginoth.",
                             "sv1888": "89 Voor den opperzangmeester op mijn Neginoth: De zin is, dit gebed van Habakuk den opperzangmeester overgegeven, om te zingen in de verzameling der gemeente op neginoth, of op neginothai. Anderen zetten het over op mijne snarenspel, of op mijn instrument met snaren. Zie hiervan breder Ps. 4:1. Dit laatste lid zou men ook alleen mogen schrijven, na de woorden op mijne hoogte een nieuwen regel beginnende, als eigenlijk tot den psalm niet behoorden, maar aldus: op mijne hoogten. Voor den opperzangmeester op mijn neginoth. Psalmen 4:1: Een psalm van David, voor den opperzangmeester, op de Neginoth."
                         }
                     ],

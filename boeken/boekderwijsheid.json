@@ -3,7 +3,7 @@
         "slug": "boekderwijsheid",
         "name": "Boek der Wijsheid",
         "testament": "AP",
-        "order": 44
+        "order": 71
     },
     "intro": "Dit boek hoort bij de apocriefe boeken. De Statenvertalers lieten die voorafgaan door een waarschuwing aan de lezers; zij staat bij de inleiding op 3 Ezra.\n\n1 De rechters moeten de HEERE zoeken. 2 God geeft zijn wijsheid niet aan de huichelaars, en ook niet aan de lasteraars, 6 van wie hij het hart kent en de woorden hoort. 12 God heeft de dood niet gemaakt; maar wij brengen zelf de dood en het verderf over ons, door onze zonden en ongerechtigheid.",
     "chapters": [
@@ -195,8 +195,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En onze naam wordt na verloop van tijd vergeten, en niemand zal aan onze werken denken, en ons leven gaat voorbij, zoals de voetstappen van een wolk, en wordt verstrooid zoals een nevel, die van de stralen van de zon nagejaagd en van haar hitte bezwaard wordt.",
-                    "html": "<span class=\"direct-speech\"><i>En onze naam wordt na verloop van tijd vergeten, en niemand zal aan onze werken denken, en ons leven gaat voorbij, zoals de voetstappen van een wolk, en wordt verstrooid zoals een nevel, die van de stralen van de zon nagejaagd en van haar hitte bezwaard wordt.</i></span>",
+                    "text": "En onze naam wordt na verloop van tijd vergeten, en niemand zal aan onze werken denken, en ons leven gaat voorbij, zoals de voetstappen van een wolk, en wordt verstrooid zoals een nevel, die door de stralen van de zon nagejaagd en door haar hitte bezwaard wordt.",
+                    "html": "<span class=\"direct-speech\"><i>En onze naam wordt na verloop van tijd vergeten, en niemand zal aan onze werken denken, en ons leven gaat voorbij, zoals de voetstappen van een wolk, en wordt verstrooid zoals een nevel, die door de stralen van de zon nagejaagd en door haar hitte bezwaard wordt.</i></span>",
                     "sv1888": "En onze naam wordt mettertijd vergeten, en niemand zal aan onze werken denken, en ons leven gaat voorbij, gelijk de voetstappen van een wolk, en wordt verstrooid gelijk een nevel, die van de stralen der zon nagejaagd en van haar hitte bezwaard wordt.",
                     "notes": [],
                     "references": []
@@ -583,8 +583,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Want hoewel zij in de takken voor een tijd weer uitspruiten, toch omdat zij zeer prijzenswaardig voortkomen, zullen zij van de wind bewogen, en van de kracht van de winden uitgeworteld worden.",
-                    "html": "Want hoewel zij in de takken voor een tijd weer uitspruiten, toch omdat zij zeer prijzenswaardig voortkomen, zullen zij van de wind bewogen, en van de kracht van de winden uitgeworteld worden.",
+                    "text": "Want hoewel zij in de takken voor een tijd weer uitspruiten, toch omdat zij zeer prijzenswaardig voortkomen, zullen zij door de wind bewogen, en door de kracht van de winden uitgeworteld worden.",
+                    "html": "Want hoewel zij in de takken voor een tijd weer uitspruiten, toch omdat zij zeer prijzenswaardig voortkomen, zullen zij door de wind bewogen, en door de kracht van de winden uitgeworteld worden.",
                     "sv1888": "Want hoewel zij in de takken voor een tijd weder uitspruiten, nochtans dewijl zij zeer loffelijk voortkomen, zullen zij van de wind bewogen, en van de kracht der winden uitgeworteld worden.",
                     "notes": [],
                     "references": []
@@ -747,8 +747,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En als zij dat zien, zullen zij met zware vrees beroerd worden, en zullen zich ontzetten over deze onvermeende zaligheid.",
-                    "html": "En als zij dat zien, zullen zij met zware vrees beroerd worden, en zullen zich ontzetten over deze onvermeende zaligheid.",
+                    "text": "En als zij dat zien, zullen zij met zware vrees beroerd worden, en zullen verbijsterd zijn over deze onvermeende zaligheid.",
+                    "html": "En als zij dat zien, zullen zij met zware vrees beroerd worden, en zullen verbijsterd zijn over deze onvermeende zaligheid.",
                     "sv1888": "En zij dat ziende, zullen met zware vrees beroerd worden, en zullen zich ontzetten over deze onvermeende zaligheid.",
                     "notes": [],
                     "references": []
@@ -1635,8 +1635,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En de mens door Uw wijsheid hebt bereid, opdat hij zou heersen over de schepselen die van U gemaakt zijn,",
-                    "html": "<span class=\"direct-speech\"><i>En de mens door Uw wijsheid hebt bereid, opdat hij zou heersen over de schepselen die van U gemaakt zijn,</i></span>",
+                    "text": "En de mens door Uw wijsheid hebt bereid, opdat hij zou heersen over de schepselen die door U gemaakt zijn,",
+                    "html": "<span class=\"direct-speech\"><i>En de mens door Uw wijsheid hebt bereid, opdat hij zou heersen over de schepselen die door U gemaakt zijn,</i></span>",
                     "sv1888": "En de mens door uw wijsheid hebt bereid, opdat hij zou heersen over de schepselen die van u gemaakt zijn,",
                     "notes": [],
                     "references": []
@@ -2023,8 +2023,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Want waardoor hun vijanden waren geplaagd geweest,",
-                    "html": "Want waardoor hun vijanden waren geplaagd geweest,",
+                    "text": "Want waardoor hun vijanden waren gestraft geweest,",
+                    "html": "Want waardoor hun vijanden waren gestraft geweest,",
                     "sv1888": "Want waardoor hun vijanden waren geplaagd geweest,",
                     "notes": [],
                     "references": []
@@ -2055,8 +2055,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "En hebt aangewezen door de dorst, die zij toen leden, hoe U de tegenstanders geplaagd had.",
-                    "html": "En hebt aangewezen door de dorst, die zij toen leden, hoe U de tegenstanders geplaagd had.",
+                    "text": "En hebt aangewezen door de dorst, die zij toen leden, hoe U de tegenstanders gestraft had.",
+                    "html": "En hebt aangewezen door de dorst, die zij toen leden, hoe U de tegenstanders gestraft had.",
                     "sv1888": "Aanwijzende door de dorst, die zij toen leden, hoe gij de tegenpartijders geplaagd hadt.",
                     "notes": [],
                     "references": []
@@ -2119,8 +2119,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Opdat zij zouden erkennen, dat waardoor iemand zondigt, hij daardoor wordt geplaagd.",
-                    "html": "Opdat zij zouden erkennen, dat waardoor iemand zondigt, hij daardoor wordt geplaagd.",
+                    "text": "Opdat zij zouden erkennen, dat waardoor iemand zondigt, hij daardoor wordt gestraft.",
+                    "html": "Opdat zij zouden erkennen, dat waardoor iemand zondigt, hij daardoor wordt gestraft.",
                     "sv1888": "Opdat zij zouden erkennen, dat waardoor iemand zondigt, hij daardoor wordt geplaagd.",
                     "notes": [],
                     "references": []
@@ -2395,8 +2395,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Terwijl U ons dan tuchtigt, geselt U onze vijanden tienduizend keer meer, opdat wij, als wij oordelen, Uw goedheid zorgvuldig zouden betrachten, maar als wij geoordeeld worden, barmhartigheid zouden verwachten.",
-                    "html": "Terwijl U ons dan tuchtigt, geselt U onze vijanden tienduizend keer meer, opdat wij, als wij oordelen, Uw goedheid zorgvuldig zouden betrachten, maar als wij geoordeeld worden, barmhartigheid zouden verwachten.",
+                    "text": "Terwijl U ons dan tuchtigt, geselt U onze vijanden tienduizend keer meer, opdat wij, als wij oordelen, Uw goedheid zorgvuldig zouden overdenken, maar als wij geoordeeld worden, barmhartigheid zouden verwachten.",
+                    "html": "Terwijl U ons dan tuchtigt, geselt U onze vijanden tienduizend keer meer, opdat wij, als wij oordelen, Uw goedheid zorgvuldig zouden overdenken, maar als wij geoordeeld worden, barmhartigheid zouden verwachten.",
                     "sv1888": "Ons dan tuchtigende, geselt gij onze vijanden tienduizend maal meer, opdat wij oordelende, uw goedheid zorgvuldig zouden betrachten, maar geoordeeld zijnde, barmhartigheid zouden verwachten.",
                     "notes": [],
                     "references": []
@@ -3071,8 +3071,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "DAAROM zijn zij door dergelijke terecht geplaagd, en door een menigte van de beesten gepijnigd geweest.",
-                    "html": "DAAROM zijn zij door dergelijke terecht geplaagd, en door een menigte van de beesten gepijnigd geweest.",
+                    "text": "DAAROM zijn zij door dergelijke terecht gestraft, en door een menigte van de beesten gepijnigd geweest.",
+                    "html": "DAAROM zijn zij door dergelijke terecht gestraft, en door een menigte van de beesten gepijnigd geweest.",
                     "sv1888": "DAAROM zijn zij door dergelijke billijk geplaagd, en door een menigte der beesten gepijnigd geweest.",
                     "notes": [],
                     "references": []
@@ -3135,8 +3135,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Want die werden wel van de beten van de sprinkhanen en vliegen gedood, en geen genezing werd voor hun ziel gevonden, omdat zij waard waren van zulke geplaagd te worden.",
-                    "html": "Want die werden wel van de beten van de sprinkhanen en vliegen gedood, en geen genezing werd voor hun ziel gevonden, omdat zij waard waren van zulke geplaagd te worden.",
+                    "text": "Want die werden wel van de beten van de sprinkhanen en vliegen gedood, en geen genezing werd voor hun ziel gevonden, omdat zij waard waren van zulke gestraft te worden.",
+                    "html": "Want die werden wel van de beten van de sprinkhanen en vliegen gedood, en geen genezing werd voor hun ziel gevonden, omdat zij waard waren van zulke gestraft te worden.",
                     "sv1888": "Want die werden wel van de beten der sprinkhanen en vliegen gedood, en geen genezing werd voor hun ziel gevonden, omdat zij waardig waren van zulke geplaagd te worden.",
                     "notes": [],
                     "references": []
@@ -3279,8 +3279,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Want wat van het vuur niet verdorven was, dat versmolt geheel, verwarmd door een kleine straal van de zon.",
-                    "html": "Want wat van het vuur niet verdorven was, dat versmolt geheel, verwarmd door een kleine straal van de zon.",
+                    "text": "Want wat door het vuur niet verdorven was, dat versmolt geheel, verwarmd door een kleine straal van de zon.",
+                    "html": "Want wat door het vuur niet verdorven was, dat versmolt geheel, verwarmd door een kleine straal van de zon.",
                     "sv1888": "Want hetgeen van het vuur niet verdorven was, dat versmolt ganselijk, zijnde verwarmd door een kleine straal der zon.",
                     "notes": [],
                     "references": []
@@ -3559,8 +3559,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En van Uw volk is verkregen de verlossing van de rechtvaardigen, en het verderf van de vijanden.",
-                    "html": "En van Uw volk is verkregen de verlossing van de rechtvaardigen, en het verderf van de vijanden.",
+                    "text": "En door Uw volk is verkregen de verlossing van de rechtvaardigen, en het verderf van de vijanden.",
+                    "html": "En door Uw volk is verkregen de verlossing van de rechtvaardigen, en het verderf van de vijanden.",
                     "sv1888": "En van uw volk is verkregen de verlossing der rechtvaardigen, en het verderf der vijanden.",
                     "notes": [],
                     "references": []
@@ -3591,8 +3591,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En de knecht met de heer werden met gelijke straf geplaagd, en de gewone man moest met de koning hetzelfde lijden.",
-                    "html": "En de knecht met de heer werden met gelijke straf geplaagd, en de gewone man moest met de koning hetzelfde lijden.",
+                    "text": "En de knecht met de heer werden met gelijke straf getroffen, en de gewone man moest met de koning hetzelfde lijden.",
+                    "html": "En de knecht met de heer werden met gelijke straf getroffen, en de gewone man moest met de koning hetzelfde lijden.",
                     "sv1888": "En de knecht met de heer werden met gelijke straf geplaagd, en de gemene man moest met de koning hetzelfde lijden.",
                     "notes": [],
                     "references": []
@@ -3843,8 +3843,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "En zij plaagden met zware arbeid degenen, die zij met feestviering ontvangen hadden, en die nu reeds metgezellen waren van hun rechten.",
-                    "html": "En zij plaagden met zware arbeid degenen, die zij met feestviering ontvangen hadden, en die nu reeds metgezellen waren van hun rechten.",
+                    "text": "En zij kwelden met zware arbeid degenen, die zij met feestviering ontvangen hadden, en die nu reeds metgezellen waren van hun rechten.",
+                    "html": "En zij kwelden met zware arbeid degenen, die zij met feestviering ontvangen hadden, en die nu reeds metgezellen waren van hun rechten.",
                     "sv1888": "En zij plaagden met zware arbeid degenen, welke zij met feestviering ontvangen hadden, en die nu reeds medegenoten waren van hun rechten.",
                     "notes": [],
                     "references": []
