@@ -1898,7 +1898,7 @@
                     "verse": 47,
                     "text": "En Nathanaël zei tot hem: Kan uit Nazareth iets goeds zijn? Filippus zei tot hem: Kom en zie.",
                     "html": "En Nathanaël zei tot hem: <span class=\"direct-speech\"><i>Kan <sup class=\"note-marker\" data-note=\"89\">89</sup>uit Nazareth iets goeds <sup class=\"note-marker\" data-note=\"90\">90</sup>zijn?</i></span> Filippus zei tot hem: <span class=\"direct-speech\"><i>Kom en zie.</i></span>",
-                    "sv1888": "En Nathanaël zeide tot hem: Kan uit Nazareth iets goeds zijn? Filippus zeide van hem: Kom en zie.",
+                    "sv1888": "En Nathanaël zeide tot hem: Kan uit Nazareth iets goeds zijn? Filippus zeide tot hem: Kom en zie.",
                     "notes": [
                         {
                             "marker": "89",
@@ -6501,7 +6501,8 @@
                         {
                             "marker": "c",
                             "kind": "crossref",
-                            "text": "Jes. 34:16. Luk. 16:29. Hand. 17:11."
+                            "text": "Jes. 34:16. Luk. 16:29. Hand. 17:11.",
+                            "sv1888": "Jes. 34:16; Lukas 16:29; Hand. 17:11."
                         },
                         {
                             "marker": "54",
@@ -17523,7 +17524,8 @@
                         {
                             "marker": "49",
                             "kind": "explanatory",
-                            "text": "Namelijk zo, dat hij het heeft verstaan en aangenomen. Mat. 16:17."
+                            "text": "Namelijk zo, dat hij het heeft verstaan en aangenomen. Mat. 16:17.",
+                            "sv1888": "Namelijk alzo, dat hij het verstaan en aangenomen heeft, Matth. 16:17."
                         }
                     ],
                     "references": [
@@ -17552,7 +17554,8 @@
                         {
                             "marker": "50",
                             "kind": "explanatory",
-                            "text": "Namelijk omdat tevoren gezegd was dat God hen door een rechtvaardig oordeel, vanwege hun weerspannigheid, in hun blindheid zou laten, en hen daarin overgeven. 2 Thess. 2:11."
+                            "text": "Namelijk omdat tevoren gezegd was dat God hen door een rechtvaardig oordeel, vanwege hun weerspannigheid, in hun blindheid zou laten, en hen daarin overgeven. 2 Thess. 2:11.",
+                            "sv1888": "Namelijk, overmits tevoren gezegd was dat God hen door een rechtvaardig oordeel, om hunne wederspannigheid, in hunne blindheid zou laten en daarin overgeven, 2 Thess. 2:11."
                         }
                     ],
                     "references": []
@@ -17566,7 +17569,8 @@
                         {
                             "marker": "51",
                             "kind": "explanatory",
-                            "text": "Zie over deze plaats Mat. 13:14-15."
+                            "text": "Zie over deze plaats Mat. 13:14-15.",
+                            "sv1888": "Zie van deze plaats Matth. 13:14, 15."
                         },
                         {
                             "marker": "c",
@@ -17648,7 +17652,8 @@
                         {
                             "marker": "53",
                             "kind": "explanatory",
-                            "text": "Namelijk in het gezicht van de goddelijke heerlijkheid, dat beschreven staat in Jes. 6:1 etc."
+                            "text": "Namelijk in het gezicht van de goddelijke heerlijkheid, dat beschreven staat in Jes. 6:1 etc.",
+                            "sv1888": "Namelijk in het gezicht der Goddelijke heerlijkheid, dat verhaald staat Jes. 6:1, enz."
                         }
                     ],
                     "references": [
@@ -17688,7 +17693,8 @@
                         {
                             "marker": "55",
                             "kind": "explanatory",
-                            "text": "Namelijk overeenkomstig het besluit van de leiders van de Joden. Joh. 9:22."
+                            "text": "Namelijk overeenkomstig het besluit van de leiders van de Joden. Joh. 9:22.",
+                            "sv1888": "Namelijk, volgens het besluit der oversten der Joden, Joh. 9:22."
                         }
                     ],
                     "references": [
@@ -17747,7 +17753,8 @@
                         {
                             "marker": "56",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: gelooft niet alleen in Mij, zoals Mark. 9:37. Joh. 7:16."
+                            "text": "Dat wil zeggen: gelooft niet alleen in Mij, zoals Mark. 9:37. Joh. 7:16.",
+                            "sv1888": "Dat is, gelooft niet alleen in Mij, gelijk Mark. 9:37; Joh. 7:16."
                         }
                     ],
                     "references": []
@@ -17767,7 +17774,8 @@
                         {
                             "marker": "57",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: kent en in Mij gelooft."
+                            "text": "Dat wil zeggen: kent en in Mij gelooft.",
+                            "sv1888": "Dat is, kent, en in Mij gelooft."
                         }
                     ],
                     "references": [
@@ -17802,7 +17810,8 @@
                         {
                             "marker": "58",
                             "kind": "explanatory",
-                            "text": "Zie Joh. 9:5 en eerder vers 35."
+                            "text": "Zie Joh. 9:5 en eerder vers 35.",
+                            "sv1888": "Zie Joh. 9:5, en tevoren vers 35."
                         }
                     ],
                     "references": [
@@ -17884,7 +17893,8 @@
                         {
                             "marker": "61",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: veroordeel, of verdoem."
+                            "text": "Dat wil zeggen: veroordeel, of verdoem.",
+                            "sv1888": "Dat is, veroordele, of verdoeme."
                         }
                     ],
                     "references": [
@@ -17925,7 +17935,8 @@
                         {
                             "marker": "62",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: dat zal de regel zijn waarnaar hij geoordeeld zal worden; of: dat zal een overtuiging tegen hem zijn, dat hij rechtvaardig veroordeeld wordt."
+                            "text": "Dat wil zeggen: dat zal de regel zijn waarnaar hij geoordeeld zal worden; of: dat zal een overtuiging tegen hem zijn, dat hij rechtvaardig veroordeeld wordt.",
+                            "sv1888": "Dat is, dat zal de regel zijn, naar welken hij zal geoordeeld worden; of, dat zal ene overtuiging tegen hem wezen, dat hij rechtvaardiglijk veroordeeld wordt."
                         }
                     ],
                     "references": [
@@ -17973,7 +17984,8 @@
                         {
                             "marker": "64",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: een leer die hij Mij bevolen heeft te prediken."
+                            "text": "Dat wil zeggen: een leer die hij Mij bevolen heeft te prediken.",
+                            "sv1888": "Dat is, ene leer, die Hij Mij bevolen heeft te prediken."
                         }
                     ],
                     "references": [
@@ -18044,7 +18056,8 @@
                         {
                             "marker": "65",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: de mensen tot het eeuwige leven brengt."
+                            "text": "Dat wil zeggen: de mensen tot het eeuwige leven brengt.",
+                            "sv1888": "Dat is, de mensen tot het eeuwige leven brengt."
                         }
                     ],
                     "references": []
@@ -27761,7 +27774,8 @@
                         {
                             "marker": "13",
                             "kind": "explanatory",
-                            "text": "Gr. cubiten, dat is, ongeveer zestig schreden, elke schrede van vijf voeten. Zie Matt. 6:27."
+                            "text": "Gr. cubiten, dat is, ongeveer zestig schreden, elke schrede van vijf voeten. Zie Matt. 6:27.",
+                            "sv1888": "Grieks, cubiten; dat is, omtrent zestig schreden, elke schrede van vijf voeten; zie Matth. 6:27."
                         },
                         {
                             "marker": "14",

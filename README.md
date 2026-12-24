@@ -26,7 +26,7 @@ Twee onderdelen hebben een eigen bron en eigen voorwaarden:
 | `grondtekst/` (Grieks, Nieuwe Testament) | Textus Receptus, editie Scrivener | publiek domein |
 | `grondtekst/` (Latijn, 4 Ezra) | Clementijnse Vulgaat | publiek domein |
 
-`sv1888` is de gangbare tekst van de Statenvertaling (de veldnaam is gebleven; vaak ‘de editie van 1888’ genoemd, maar de volledige uitgave verscheen in 1886); de kanttekeningen in `sv1888` zijn die van de Statenvertalers, in nieuwe spelling naar de druk van 1657. Die tekst is vers voor vers getoetst aan de eerste druk van 1637 en aan de grondtekst; hoe dat is gedaan, staat op [De Statenvertaling en haar uitgaven](https://openvertaling.nl/views/statenvertaling/statenvertaling.view.html). `sv1888` geeft hem zoals hij luidt; waar zij afwijkt van de druk van 1637 en de grondtekst, volgt de OpenVertaling de druk van 1637.
+`sv1888` is de gangbare tekst van de Statenvertaling (de veldnaam is gebleven; vaak ‘de editie van 1888’ genoemd, maar de volledige uitgave verscheen in 1886); de kanttekeningen in `sv1888` zijn die van de Statenvertalers, in nieuwe spelling naar de druk van 1657. Die tekst is vers voor vers getoetst aan de eerste druk van 1637 en aan de grondtekst; hoe dat is gedaan, staat op [De Statenvertaling en haar uitgaven](https://openvertaling.nl/views/statenvertaling/statenvertaling.view.html). Waar de gangbare tekst afweek van de druk van 1637 en de grondtekst, volgt de OpenVertaling de druk van 1637; sinds 24 december 2026 zijn die plaatsen (443 verzen) ook in de verzen van `sv1888` hersteld. Ook de kanttekeningen in `sv1888` zijn toen hersteld op de plaatsen waar zij afweken van de drukken (1.809 kanttekeningen).
 
 ## Wat staat waar
 

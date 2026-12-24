@@ -3923,7 +3923,7 @@
                     "verse": 40,
                     "text": "En Hij zei tot hen: Wat bent u zo vreesachtig? Hoe hebt u geen geloof?",
                     "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Wat bent u zo vreesachtig? Hoe hebt u <sup class=\"note-marker\" data-note=\"38\">38</sup>geen geloof?</i></span>",
-                    "sv1888": "En Hij zeide tot hen: Wat zijt gij zo vreesachtig? Hebt gij geen geloof?",
+                    "sv1888": "En Hij zeide tot hen: Wat zijt gij zo vreesachtig? Hoe hebt gij geen geloof?",
                     "notes": [
                         {
                             "marker": "38",
@@ -4041,7 +4041,8 @@
                         {
                             "marker": "*",
                             "kind": "other",
-                            "text": "Grieks, en tois oresin (ἐν τοῖς ὄρεσιν), in de bergen, dat wil zeggen: in de grotten die in de bergen waren."
+                            "text": "Grieks, en tois oresin (ἐν τοῖς ὄρεσιν), in de bergen, dat wil zeggen: in de grotten die in de bergen waren.",
+                            "sv1888": "Grieks, in de bergen; dat is, in de spelonken, die in de bergen waren."
                         }
                     ],
                     "references": []
@@ -5065,7 +5066,7 @@
                     "verse": 11,
                     "text": "En zo wie u niet zullen ontvangen, noch u horen, vertrek van daar, en schud het stof af, dat onder aan uw voeten is, hun tot een getuigenis. Voorwaar zeg Ik u: Het zal Sodom of Gomorra verdragelijker zijn in de dag van het oordeel dan deze stad.",
                     "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"god-speaks\"><i>En zo wie u niet zullen ontvangen, noch u horen, vertrek van daar, <sup class=\"note-marker\" data-note=\"i\">i</sup>en schud <sup class=\"note-marker\" data-note=\"15\">15</sup>het stof af, dat onder aan uw voeten is, hun tot een getuigenis. <sup class=\"note-marker\" data-note=\"k\">k</sup>Voorwaar zeg Ik u: Het zal Sodom of Gomorra verdragelijker zijn in de dag van het oordeel dan deze stad.</i></span>",
-                    "sv1888": "En zo wie u niet zullen ontvangen, noch u horen, vertrekkende van daar, schudt het stof af, dat onder aan uw voeten is, hun tot een getuigenis. Voorwaar zeg Ik u: Het zal Sodom en Gomorra verdragelijker zijn in den dag des oordeels dan dezelve stad.",
+                    "sv1888": "En zo wie u niet zullen ontvangen, noch u horen, vertrekkende van daar, schudt het stof af, dat onder aan uw voeten is, hun tot een getuigenis. Voorwaar zeg Ik u: Het zal Sodom of Gomorra verdragelijker zijn in den dag des oordeels dan dezelve stad.",
                     "notes": [
                         {
                             "marker": "h",
@@ -5516,7 +5517,7 @@
                     "verse": 30,
                     "text": "En de apostelen kwamen weer samen tot Jezus, en boodschapten Hem alles, zowel wat zij gedaan hadden, als wat zij geleerd hadden.",
                     "html": "<sup class=\"note-marker\" data-note=\"t\">t</sup>En de apostelen <sup class=\"note-marker\" data-note=\"27\">27</sup>kwamen weer samen tot Jezus, en boodschapten Hem alles, zowel wat zij gedaan hadden, als wat zij geleerd hadden.",
-                    "sv1888": "En de apostelen kwamen weder tot Jezus, en boodschapten Hem alles, beide wat zij gedaan hadden, en wat zij geleerd hadden.",
+                    "sv1888": "En de apostelen kwamen weder te zamen tot Jezus, en boodschapten Hem alles, beide wat zij gedaan hadden, en wat zij geleerd hadden.",
                     "notes": [
                         {
                             "marker": "t",
@@ -9214,7 +9215,8 @@
                         {
                             "marker": "38",
                             "kind": "explanatory",
-                            "text": "Namelijk dan dat hij aanstoot zou geven."
+                            "text": "Namelijk dan dat hij aanstoot zou geven.",
+                            "sv1888": "Namelijk, dan dat hij ergernis zou geven."
                         }
                     ],
                     "references": [
@@ -9255,7 +9257,8 @@
                         {
                             "marker": "40",
                             "kind": "explanatory",
-                            "text": "Zie hierover de verklaring op Mattheüs 5:22."
+                            "text": "Zie hierover de verklaring op Mattheüs 5:22.",
+                            "sv1888": "Zie hiervan de verklaring op Matth. 5:22."
                         }
                     ],
                     "references": [
@@ -9303,7 +9306,8 @@
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: de straf van Gods toorn, die hier een onuitblusbaar vuur wordt genoemd, omdat de pijn van het vuur ondraaglijk is en deze straf nooit ophoudt. Jeremia 7:20. Openbaring 20:10."
+                            "text": "Dat wil zeggen: de straf van Gods toorn, die hier een onuitblusbaar vuur wordt genoemd, omdat de pijn van het vuur ondraaglijk is en deze straf nooit ophoudt. Jeremia 7:20. Openbaring 20:10.",
+                            "sv1888": "Dat is, de straf van Gods toorn, die hier een onuitblusselijk vuur genaamd wordt, omdat de pijn des vuurs onverdragelijk is, en deze straf nimmermeer ophoudt; Jer. 7:20; Openb. 20:10."
                         }
                     ],
                     "references": [
@@ -9325,7 +9329,8 @@
                         {
                             "marker": "43",
                             "kind": "explanatory",
-                            "text": "Of: gehenna van het vuur. Zie Mattheüs 5:22."
+                            "text": "Of: gehenna van het vuur. Zie Mattheüs 5:22.",
+                            "sv1888": "Of, gehenna des vuurs; zie Matth. 5:22."
                         }
                     ],
                     "references": []
@@ -9381,7 +9386,8 @@
                         {
                             "marker": "46",
                             "kind": "explanatory",
-                            "text": "Grieks, pas (πᾶς), 'alle'."
+                            "text": "Grieks, pas (πᾶς), 'alle'.",
+                            "sv1888": "Grieks, alle."
                         }
                     ],
                     "references": [
@@ -9421,7 +9427,8 @@
                         {
                             "marker": "48",
                             "kind": "explanatory",
-                            "text": "Dat wil zeggen: wijsheid en voorzichtigheid naar het woord van God. Kolossenzen 4:6."
+                            "text": "Dat wil zeggen: wijsheid en voorzichtigheid naar het woord van God. Kolossenzen 4:6.",
+                            "sv1888": "Dat is, wijsheid en voorzichtigheid uit en naar Gods woord, Kol. 4:6."
                         }
                     ],
                     "references": [
@@ -12908,7 +12915,8 @@
                         {
                             "marker": "t",
                             "kind": "crossref",
-                            "text": "Lukas 21:1."
+                            "text": "Lukas 21:1.",
+                            "sv1888": "Lukas 21:1."
                         },
                         {
                             "marker": "v",
@@ -15304,7 +15312,7 @@
                     "verse": 45,
                     "text": "En toen hij gekomen was, ging hij meteen tot Hem, en zei: Rabbi, Rabbi, en kuste Hem.",
                     "html": "En toen hij gekomen was, ging hij meteen tot Hem, en zei: Rabbi, Rabbi, en kuste<span class=\"direct-speech\"><i></i></span> <sup class=\"note-marker\" data-note=\"y\">y</sup>Hem.",
-                    "sv1888": "En als hij gekomen was, ging hij terstond tot Hem, en zeide: Rabbi, en kuste Hem.",
+                    "sv1888": "En als hij gekomen was, ging hij terstond tot Hem, en zeide: Rabbi, Rabbi, en kuste Hem.",
                     "notes": [
                         {
                             "marker": "y",
@@ -15648,7 +15656,7 @@
                     "verse": 60,
                     "text": "En de hogepriester stond in het midden op, vroeg Jezus, en zei: Antwoordt U niets? Wat getuigen deze tegen U?",
                     "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup>En de hogepriester stond in het midden op, vroeg Jezus, en zei: <span class=\"direct-speech\"><i>Antwoordt U niets? Wat getuigen deze tegen U?</i></span>",
-                    "sv1888": "En de hogepriester, in het midden opstaande, vraagde Jezus, zeggende: Antwoordt Gij niets? Wat getuigen dezen tegen U;",
+                    "sv1888": "En de hogepriester, in het midden opstaande, vraagde Jezus, zeggende: Antwoordt Gij niets? Wat getuigen dezen tegen U?",
                     "notes": [
                         {
                             "marker": "e",
@@ -16605,7 +16613,8 @@
                         {
                             "marker": "l",
                             "kind": "crossref",
-                            "text": "Mattheüs 27:33. Lukas 23:33. Johannes 19:17."
+                            "text": "Mattheüs 27:33. Lukas 23:33. Johannes 19:17.",
+                            "sv1888": "Matth. 27:33; Lukas 23:33; Joh. 19:17."
                         },
                         {
                             "marker": "12",
@@ -16712,7 +16721,8 @@
                         {
                             "marker": "o",
                             "kind": "crossref",
-                            "text": "Mattheüs 27:37. Lukas 23:38. Johannes 19:19."
+                            "text": "Mattheüs 27:37. Lukas 23:38. Johannes 19:19.",
+                            "sv1888": "Matth. 27:37; Lukas 23:38; Joh. 19:19."
                         },
                         {
                             "marker": "14",
@@ -17112,7 +17122,8 @@
                         {
                             "marker": "b",
                             "kind": "crossref",
-                            "text": "Psalm 38:12."
+                            "text": "Psalm 38:12.",
+                            "sv1888": "Ps. 38:12."
                         },
                         {
                             "marker": "22",
@@ -17166,7 +17177,8 @@
                         {
                             "marker": "c",
                             "kind": "crossref",
-                            "text": "Lukas 8:2-3."
+                            "text": "Lukas 8:2-3.",
+                            "sv1888": "Lukas 8:2, 3."
                         }
                     ],
                     "references": [
@@ -17188,7 +17200,8 @@
                         {
                             "marker": "d",
                             "kind": "crossref",
-                            "text": "Mattheüs 27:57. Lukas 23:50. Johannes 19:38."
+                            "text": "Mattheüs 27:57. Lukas 23:50. Johannes 19:38.",
+                            "sv1888": "Matth. 27:57; Lukas 23:50; Joh. 19:38."
                         },
                         {
                             "marker": "25",
@@ -17274,7 +17287,8 @@
                         {
                             "marker": "e",
                             "kind": "crossref",
-                            "text": "Mattheüs 12:40; 26:12; 27:60. Lukas 23:53."
+                            "text": "Mattheüs 12:40; 26:12; 27:60. Lukas 23:53.",
+                            "sv1888": "Matth. 12:40, en 26:12, en 27:60; Lukas 23:53."
                         },
                         {
                             "marker": "29",
