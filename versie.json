@@ -1,13 +1,13 @@
 {
     "edition": "ov",
     "name": "OpenVertaling",
-    "version": "1.1.13",
+    "version": "1.1.69",
     "license": "CC0 1.0 (publiek domein)",
     "source": "https://openvertaling.nl",
     "books": 82,
     "chapters": 1370,
     "verses": 37233,
-    "notes": 69220,
+    "notes": 69224,
     "references": 20375,
     "parallel": 5805,
     "sourceVerses": 32010

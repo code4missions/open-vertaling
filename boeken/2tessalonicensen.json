@@ -95,8 +95,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Wij moeten God altijd danken over u, broeders, zoals behoorlijk is, omdat uw geloof zeer groeit, en dat de liefde van ieder van u allen tegenover elkaar overvloedig wordt;",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Wij moeten God altijd danken over u, broeders, zoals <sup class=\"note-marker\" data-note=\"4\">4</sup>behoorlijk is, omdat uw geloof <sup class=\"note-marker\" data-note=\"5\">5</sup>zeer groeit, en dat de liefde van ieder van u allen tegenover elkaar overvloedig wordt;",
+                    "text": "Wij moeten God altijd danken over u, broeders, zoals behoorlijk is, omdat uw geloof zeer groeit, en dat de liefde van ieder van u allen jegens elkaar overvloedig wordt;",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Wij moeten God altijd danken over u, broeders, zoals <sup class=\"note-marker\" data-note=\"4\">4</sup>behoorlijk is, omdat uw geloof <sup class=\"note-marker\" data-note=\"5\">5</sup>zeer groeit, en dat de liefde van ieder van u allen jegens elkaar overvloedig wordt;",
                     "sv1888": "Wij moeten God te allen tijd danken over u, broeders, gelijk billijk is, omdat uw geloof zeer wast, en dat de liefde eens iegelijken van u allen jegens elkander overvloedig wordt;",
                     "notes": [
                         {
@@ -108,8 +108,8 @@
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "zeer groeit: Gr. overwast; namelijk boven wat zij tevoren geweest waren.",
-                            "sv1888": "5 zeer wast: Gr. overwast; namelijk boven hetgeen zij tevoren geweest waren."
+                            "text": "zeer groeit: Gr. overwast; namelijk boven wat het tevoren geweest is.",
+                            "sv1888": "5 zeer wast: Gr. overwast; namelijk boven hetgeen zij tevoren geweest is."
                         },
                         {
                             "marker": "b",
@@ -180,8 +180,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Een bewijs van Gods rechtvaardig oordeel, opdat u waard geacht wordt het Koninkrijk van God, waarvoor u ook lijdt;",
-                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>Een bewijs van Gods rechtvaardig oordeel, opdat u <sup class=\"note-marker\" data-note=\"8\">8</sup>waard geacht wordt het Koninkrijk van God, waarvoor u ook <sup class=\"note-marker\" data-note=\"e\">e</sup>lijdt;",
+                    "text": "Een bewijs van Gods rechtvaardig oordeel, opdat u waardig geacht wordt het Koninkrijk van God, waarvoor u ook lijdt;",
+                    "html": "<sup class=\"note-marker\" data-note=\"7\">7</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>Een bewijs van Gods rechtvaardig oordeel, opdat u <sup class=\"note-marker\" data-note=\"8\">8</sup>waardig geacht wordt het Koninkrijk van God, waarvoor u ook <sup class=\"note-marker\" data-note=\"e\">e</sup>lijdt;",
                     "sv1888": "Een bewijs van Gods rechtvaardig oordeel, opdat gij waardig geacht wordt het Koninkrijk Gods, voor hetwelk gij ook lijdt;",
                     "notes": [
                         {
@@ -193,8 +193,8 @@
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "waard geacht: Of, waard gemaakt; namelijk van God uit genade, zoals vers 11 wordt verklaard, en hiervoor Kol. 1:12. Niet omdat de verdraagzaamheid van de vervolgingen dat in zichzelf waard is, of verdient want dit ontkent de apostel uitdrukkelijk, Rom. 8:18; maar omdat God Zijn kinderen in Christus dit koninkrijk genadig waard acht of maakt, als die in het lijden van Christus gelijk gemaakt worden, opdat zij ook daarna in Zijn heerlijkheid Hem gelijk mogen worden; Rom. 8:17; 2 Tim. 2:12; Openb. 3:21.",
-                            "sv1888": "8 waardig geacht: Of, waardig gemaakt; namelijk van God uit genade, gelijk vers 11 wordt verklaard, en hiervoor Kol. 1:12. Niet omdat de verdraagzaamheid der vervolgingen zulks in zichzelf waardig is, of verdient want dit ontkent de apostel uitdrukkelijk, Rom. 8:18; maar omdat God Zijn kinderen in Christus dit koninkrijk genadig waardig acht of maakt, als die in het lijden van Christus gelijk gemaakt worden, opdat zij ook daarna in Zijne heerlijkheid Hem gelijk mogen worden; Rom. 8:17; 2 Tim. 2:12; Openb. 3:21. 2 Thessalonicensen 1:11: Waarom wij ook altijd bidden voor u, dat onze God u waardig achte der roeping, en vervulle al het welbehagen Zijner goedigheid, en het werk des geloofs met kracht. Kolossensen 1:12: Dankende den Vader, Die ons bekwaam gemaakt heeft, om deel te hebben in de erve der heiligen in het licht; Romeinen 8:18: Want ik houde het daarvoor, dat het lijden dezes tegenwoordigen tijds niet is te waarderen tegen de heerlijkheid, die aan ons zal geopenbaard worden. Romeinen 8:17: En indien wij kinderen zijn, zo zijn wij ook erfgenamen, erfgenamen van God, en mede-erfgenamen van Christus; zo wij anders met Hem lijden, opdat wij ook met Hem verheerlijkt worden. 2 Timotheüs 2:12: Indien wij verdragen, wij zullen ook met Hem heersen; indien wij Hem verloochenen, Hij zal ons ook verloochenen; Openbaring 3:21: Die overwint, Ik zal hem geven met Mij te zitten in Mijn troon, gelijk als Ik overwonnen heb, en ben gezeten met Mijn Vader in Zijn troon."
+                            "text": "waardig geacht: Of, waardig gemaakt; namelijk van God uit genade, zoals vers 11 wordt verklaard, en hiervoor Kol. 1:12. Niet omdat de verdraagzaamheid van de vervolgingen dat in zichzelf waardig is, of verdient want dit ontkent de apostel uitdrukkelijk, Rom. 8:18; maar omdat God Zijn kinderen in Christus dit koninkrijk genadig waardig acht of maakt, als die in het lijden aan Christus gelijk gemaakt worden, opdat zij ook daarna in Zijn heerlijkheid Hem gelijk mogen worden; Rom. 8:17; 2 Tim. 2:12; Openb. 3:21.",
+                            "sv1888": "8 waardig geacht: Of, waardig gemaakt; namelijk van God uit genade, gelijk vers 11 wordt verklaard, en hiervoor Kol. 1:12. Niet omdat de verdraagzaamheid der vervolgingen zulks in zichzelf waardig is, of verdient want dit ontkent de apostel uitdrukkelijk, Rom. 8:18; maar omdat God Zijn kinderen in Christus dit koninkrijk genadig waardig acht of maakt, als die in het lijden Christus gelijk gemaakt worden, opdat zij ook daarna in Zijne heerlijkheid Hem gelijk mogen worden; Rom. 8:17; 2 Tim. 2:12; Openb. 3:21. 2 Thessalonicensen 1:11: Waarom wij ook altijd bidden voor u, dat onze God u waardig achte der roeping, en vervulle al het welbehagen Zijner goedigheid, en het werk des geloofs met kracht. Kolossensen 1:12: Dankende den Vader, Die ons bekwaam gemaakt heeft, om deel te hebben in de erve der heiligen in het licht; Romeinen 8:18: Want ik houde het daarvoor, dat het lijden dezes tegenwoordigen tijds niet is te waarderen tegen de heerlijkheid, die aan ons zal geopenbaard worden. Romeinen 8:17: En indien wij kinderen zijn, zo zijn wij ook erfgenamen, erfgenamen van God, en mede-erfgenamen van Christus; zo wij anders met Hem lijden, opdat wij ook met Hem verheerlijkt worden. 2 Timotheüs 2:12: Indien wij verdragen, wij zullen ook met Hem heersen; indien wij Hem verloochenen, Hij zal ons ook verloochenen; Openbaring 3:21: Die overwint, Ik zal hem geven met Mij te zitten in Mijn troon, gelijk als Ik overwonnen heb, en ben gezeten met Mijn Vader in Zijn troon."
                         },
                         {
                             "marker": "d",
@@ -306,7 +306,7 @@
                             "marker": "13",
                             "kind": "explanatory",
                             "text": "met vlammend vuur wraak doet: Gr. in het vuur van de vlammen wraak gevende (πῦρ); een Hebr. wijze van spreken. zoals tevoren engelen van Zijn kracht. Zie een nadere beschrijving daarvan Ps. 50:2, enz.",
-                            "sv1888": "13 Met vlammend vuur wraak doende: Gr. in het vuur der vlammen wraak gevende (πῦρ); een Hebr. wijze van spreken. gelijk tevoren engelen Zijner kracht. Zie een nadere beschrijving daarvan Ps. 50:2, enz. Psalmen 50:2: Uit Sion, de volkomenheid der schoonheid, verschijnt God blinkende."
+                            "sv1888": "13 Met vlammend vuur wraak doende: Gr. in het vuur der vlamme wraak gevende (πῦρ); een Hebr. wijze van spreken. gelijk tevoren engelen Zijner kracht. Zie een nadere beschrijving daarvan Ps. 50:2, enz. Psalmen 50:2: Uit Sion, de volkomenheid der schoonheid, verschijnt God blinkende."
                         },
                         {
                             "marker": "14",
@@ -359,8 +359,8 @@
                         {
                             "marker": "16",
                             "kind": "explanatory",
-                            "text": "van het aangezicht: Dat is, òf, dat het toornig aangezicht van Christus de rechter hun dit verderf zal aandoen; òf, dat zij zullen lijden, van het aangezicht van Christus verstoten. Zie Matt. 25:41.",
-                            "sv1888": "16 van het aangezicht: Dat is, òf, dat het toornig aangezicht van Christus den rechter hun dit verderf zal aandoen; òf, dat zij zullen lijden, van het aangezicht van Christus verstoten zijnde. Zie Matth. 25:41. Mattheüs 25:41: Dan zal Hij zeggen ook tot degenen, die ter linkerhand zijn: Gaat weg van Mij, gij vervloekten, in het eeuwige vuur, hetwelk den duivel en zijn engelen bereid is."
+                            "text": "van het aangezicht: Dat is, òf, dat het toornig aangezicht van Christus de rechter hun dit verderf zal aandoen; òf, dat zij het zullen lijden, van het aangezicht van Christus verstoten. Zie Matt. 25:41.",
+                            "sv1888": "16 van het aangezicht: Dat is, òf, dat het toornig aangezicht van Christus den rechter hun dit verderf zal aandoen; òf, dat zij hetzelve zullen lijden, van het aangezicht van Christus verstoten zijnde. Zie Matth. 25:41. Mattheüs 25:41: Dan zal Hij zeggen ook tot degenen, die ter linkerhand zijn: Gaat weg van Mij, gij vervloekten, in het eeuwige vuur, hetwelk den duivel en zijn engelen bereid is."
                         },
                         {
                             "marker": "17",
@@ -436,14 +436,14 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Waarom wij ook altijd bidden voor u, dat onze God u de roeping waard acht, en vervult al het welbehagen van Zijn goedheid, en het werk van het geloof met kracht.",
-                    "html": "Waarom wij ook altijd bidden voor u, dat onze God u <sup class=\"note-marker\" data-note=\"20\">20</sup><sup class=\"note-marker\" data-note=\"21\">21</sup>de roeping waard acht, en vervult al <sup class=\"note-marker\" data-note=\"22\">22</sup>het welbehagen van Zijn goedheid, en <sup class=\"note-marker\" data-note=\"23\">23</sup>het werk van het geloof <sup class=\"note-marker\" data-note=\"24\">24</sup>met kracht.",
+                    "text": "Waarom wij ook altijd bidden voor u, dat onze God u de roeping waardig acht, en vervult al het welbehagen van Zijn goedheid, en het werk van het geloof met kracht.",
+                    "html": "Waarom wij ook altijd bidden voor u, dat onze God u <sup class=\"note-marker\" data-note=\"20\">20</sup><sup class=\"note-marker\" data-note=\"21\">21</sup>de roeping waardig acht, en vervult al <sup class=\"note-marker\" data-note=\"22\">22</sup>het welbehagen van Zijn goedheid, en <sup class=\"note-marker\" data-note=\"23\">23</sup>het werk van het geloof <sup class=\"note-marker\" data-note=\"24\">24</sup>met kracht.",
                     "sv1888": "Waarom wij ook altijd bidden voor u, dat onze God u waardig achte der roeping, en vervulle al het welbehagen Zijner goedigheid, en het werk des geloofs met kracht.",
                     "notes": [
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "waard acht: Of, waard make. Zie vers 5.",
+                            "text": "waardig acht: Of, waardig make. Zie vers 5.",
                             "sv1888": "20 waardig achte: Of, waardig make. Zie vers 5. 2 Thessalonicensen 1:5: Een bewijs van Gods rechtvaardig oordeel, opdat gij waardig geacht wordt het Koninkrijk Gods, voor hetwelk gij ook lijdt;"
                         },
                         {
@@ -494,8 +494,8 @@
                         {
                             "marker": "27",
                             "kind": "explanatory",
-                            "text": "de genade: Dat is, naar de mate van de genade of gaven van Christus, zoals Hij spreekt Ef. 4:7.",
-                            "sv1888": "27 de genade: Dat is, naar de mate der genade of gaven van Christus, gelijk Hij spreekt Ef. 4:7. Efeziërs 4:7: Maar aan elkeen van ons is de genade gegeven, naar de maat der gave van Christus."
+                            "text": "de genade: Dat is, naar de mate van de genade of gave van Christus, zoals Hij spreekt Ef. 4:7.",
+                            "sv1888": "27 de genade: Dat is, naar de mate der genade of gave van Christus, gelijk Hij spreekt Ef. 4:7. Efeziërs 4:7: Maar aan elkeen van ons is de genade gegeven, naar de maat der gave van Christus."
                         }
                     ],
                     "references": []
@@ -564,8 +564,8 @@
                         {
                             "marker": "6",
                             "kind": "explanatory",
-                            "text": "door geest: Dat is, door voorwending van geestelijke openbaringen, die zulke mensen plegen voort te brengen. Zie ook 1 Joh. 4:1.",
-                            "sv1888": "6 door geest: Dat is, door voorwending van geestelijke openbaringen, welke zulke lieden plegen voort te brengen. Zie ook 1 Joh. 4:1. 1 Johannes 4:1: Geliefden, gelooft niet een iegelijken geest, maar beproeft de geesten, of zij uit God zijn; want vele valse profeten zijn uitgegaan in de wereld."
+                            "text": "door geest: Dat is, door voorwending van geestelijke openbaringen, die zulke mensen plegen aan te voeren. Zie ook 1 Joh. 4:1.",
+                            "sv1888": "6 door geest: Dat is, door voorwending van geestelijke openbaringen, welke zulke lieden plegen voor te brengen. Zie ook 1 Joh. 4:1. 1 Johannes 4:1: Geliefden, gelooft niet een iegelijken geest, maar beproeft de geesten, of zij uit God zijn; want vele valse profeten zijn uitgegaan in de wereld."
                         },
                         {
                             "marker": "7",
@@ -663,8 +663,8 @@
                         {
                             "marker": "14",
                             "kind": "explanatory",
-                            "text": "de mens van de zonde: Dat is, de antichrist, de mens tot alle zonden overgegeven. Hieruit, zoals ook uit het volgende woord de zoon, de ongerechtige, enz., willen sommigen besluiten, dat de antichrist, maar één persoon zou zijn, die zij zeggen, dat drie en een half jaar zal heersen; dat hij al de Joden de hele wereld door tot zich zal trekken, de tempel te Jeruzalem opnieuw opbouwen, en zich daarin als God zal laten eren, en zo alle koninkrijken van de aarde onder zijn gebied brengen, enz. Maar dit zijn verdichtselen, die strijden tegen alle menselijk beleid en macht, om de rechte antichrist te verduisteren, daar de werkingen en eigenschappen, die hem hierna, en doorgaans in de Openbaring van Johannes, worden toegeschreven, aan zulke verklaringen geheel vreemd zijn. Daarom, hoewel de antichrist hier onder de naam van een mens wordt beschreven, zo wordt noodzakelijk daaronder, niet één mens alleen, maar een langdurige opvolging van mensen verstaan, die de één na de ander hetzelfde ambt en dezelfde macht en heerschappij hebben, zoals zulk een manier van spreken in zulke voorzeggingen gebruikelijk is. Zie Jes. 10:5 en Jes. 14:12; Jer. 48:40; Dan. 7:17; Hebr. 9:25; 1 Joh. 4:3; Openb. 17:10; des te meer, omdat de apostel in vers 7, betuigt dat dit geheim van de ongerechtigheid nu reeds in zijn tijd begon te werken.",
-                            "sv1888": "14 de mens der zonde: Dat is, de antichrist, de mens tot alle zonden overgegeven. Hieruit, gelijk ook uit het volgende woord de zoon, de ongerechtige, enz., willen sommigen besluiten, dat de antichrist, maar een persoon zou zijn, dien zij zeggen, dat drie en een half jaar zal heersen; dat hij al de Joden de gehele wereld door tot zich zal trekken, den tempel te Jeruzalem wederom opbouwen, en zich daarin als God zal laten eren, en alzo alle koninkrijken der aarde onder zijn gebied brengen, enz. Doch dit zijn verdichtselen, strijdende tegen alle menselijk beleid en macht, om den rechten antichrist te verduisteren, daar de werkingen en eigenschappen, die hem hierna, en doorgaans in de Openbaring van Johannes, worden toegeschreven, aan zulke verklaringen geheel vreemd zijn. Daarom, hoewel de antichrist hier onder den naam van een mens wordt beschreven, zo wordt noodzakelijk daaronder, niet één mens alleen, maar ene langdurige opvolging van mensen verstaan, die de een na den ander enerlei, ambt, macht en heerschappij hebben, gelijk zulk een manier van spreken in zodanige voorzeggingen gebruikelijk is. Zie Jes. 10:5 en Jes. 14:12; Jer. 48:40; Dan. 7:17; Hebr. 9:25; 1 Joh. 4:3; Openb. 17:10; te meer, dewijl de apostel in vers 7, betuigt dat deze verborgenheid der ongerechtigheid nu reeds in zijn tijd begon te werken. Jesaja 10:5: Wee den Assyriër, die de roede Mijns toorns is, en Mijn grimmigheid is een stok in hun hand! Jesaja 14:12: Hoe zijt gij uit den hemel gevallen, o morgenster, gij zoon des dageraads! hoe zijt gij ter aarde nedergehouwen, gij, die de heidenen krenktet! Jeremia 48:40: Want zo zegt de HEERE: Ziet, hij zal snel vliegen als een arend, en hij zal zijn vleugelen over Moab uitbreiden. Daniël 7:17: Deze grote dieren, die vier zijn, zijn vier koningen, die uit de aarde opstaan zullen. Hebreeën 9:25: Noch ook, opdat Hij Zichzelven dikwijls zou opofferen, gelijk de hogepriester alle jaar in het heiligdom ingaat met vreemd bloed; 1 Johannes 4:3: En alle geest, die niet belijdt, dat Jezus Christus in het vlees gekomen is, die is uit God niet; maar dit is de geest van den antichrist, welken geest gij gehoord hebt, dat komen zal, en is nu alrede in de wereld. Openbaring 17:10: En het zijn ook zeven koningen; de vijf zijn gevallen, en de een is, en de ander is nog niet gekomen, en wanneer hij zal gekomen zijn, moet hij een weinig tijds blijven. 2 Thessalonicensen 2:7: Want de verborgenheid der ongerechtigheid wordt alrede gewrocht; alleenlijk, Die hem nu wederhoudt, Die zal hem wederhouden, totdat hij uit het midden zal weggedaan worden."
+                            "text": "de mens van de zonde: Dat is, de antichrist, de mens tot alle zonden overgegeven. Hieruit, zoals ook uit het volgende woord de zoon, de ongerechtige, enz., willen sommigen besluiten, dat de antichrist, maar één persoon zou zijn, die zij zeggen, dat drie en een half jaar zal heersen; dat hij al de Joden de hele wereld door tot zich zal trekken, de tempel te Jeruzalem opnieuw opbouwen, en zich daarin als God zal laten eren, en zo alle koninkrijken van de aarde onder zijn gebied brengen, enz. Maar dit zijn verdichtselen, die strijden tegen alle menselijk beleid en macht, om de rechte antichrist te verduisteren, daar de werkingen en eigenschappen, die hem hierna, en doorgaans in de Openbaring van Johannes, worden toegeschreven, aan zulke verklaringen geheel vreemd zijn. Daarom, hoewel de antichrist hier onder de naam van een mens wordt beschreven, zo wordt noodzakelijk daaronder, niet één mens alleen, maar een langdurige opvolging van mensen verstaan, die de één na de ander hetzelfde ambt en dezelfde macht en heerschappij hebben, zoals zulk een manier van spreken in zulke voorzeggingen gebruikelijk is. Zie Jes. 10:5 en Jes. 14:12; Jer. 48:40; Dan. 7:17; Hebr. 9:7, 9:25; 1 Joh. 4:3; Openb. 17:10; des te meer, omdat de apostel in vers 7, betuigt dat dit geheim van de ongerechtigheid nu reeds in zijn tijd begon te werken.",
+                            "sv1888": "14 de mens der zonde: Dat is, de antichrist, de mens tot alle zonden overgegeven. Hieruit, gelijk ook uit het volgende woord de zoon, de ongerechtige, enz., willen sommigen besluiten, dat de antichrist, maar een persoon zou zijn, dien zij zeggen, dat drie en een half jaar zal heersen; dat hij al de Joden de gehele wereld door tot zich zal trekken, den tempel te Jeruzalem wederom opbouwen, en zich daarin als God zal laten eren, en alzo alle koninkrijken der aarde onder zijn gebied brengen, enz. Doch dit zijn verdichtselen, strijdende tegen alle menselijk beleid en macht, om den rechten antichrist te verduisteren, daar de werkingen en eigenschappen, die hem hierna, en doorgaans in de Openbaring van Johannes, worden toegeschreven, aan zulke verklaringen geheel vreemd zijn. Daarom, hoewel de antichrist hier onder den naam van een mens wordt beschreven, zo wordt noodzakelijk daaronder, niet één mens alleen, maar ene langdurige opvolging van mensen verstaan, die de een na den ander enerlei, ambt, macht en heerschappij hebben, gelijk zulk een manier van spreken in zodanige voorzeggingen gebruikelijk is. Zie Jes. 10:5 en Jes. 14:12; Jer. 48:40; Dan. 7:17; Hebr. 9:7, 9:25; 1 Joh. 4:3; Openb. 17:10; te meer, dewijl de apostel in vers 7, betuigt dat deze verborgenheid der ongerechtigheid nu reeds in zijn tijd begon te werken. Jesaja 10:5: Wee den Assyriër, die de roede Mijns toorns is, en Mijn grimmigheid is een stok in hun hand! Jesaja 14:12: Hoe zijt gij uit den hemel gevallen, o morgenster, gij zoon des dageraads! hoe zijt gij ter aarde nedergehouwen, gij, die de heidenen krenktet! Jeremia 48:40: Want zo zegt de HEERE: Ziet, hij zal snel vliegen als een arend, en hij zal zijn vleugelen over Moab uitbreiden. Daniël 7:17: Deze grote dieren, die vier zijn, zijn vier koningen, die uit de aarde opstaan zullen. Hebreeën 9:7: Maar in den tweeden tabernakel ging alleen de hogepriester, eenmaal des jaars, niet zonder bloed, hetwelk hij offerde voor zichzelven en voor des volks misdaden. Hebreeën 9:25: Noch ook, opdat Hij Zichzelven dikwijls zou opofferen, gelijk de hogepriester alle jaar in het heiligdom ingaat met vreemd bloed; 1 Johannes 4:3: En alle geest, die niet belijdt, dat Jezus Christus in het vlees gekomen is, die is uit God niet; maar dit is de geest van den antichrist, welken geest gij gehoord hebt, dat komen zal, en is nu alrede in de wereld. Openbaring 17:10: En het zijn ook zeven koningen; de vijf zijn gevallen, en de een is, en de ander is nog niet gekomen, en wanneer hij zal gekomen zijn, moet hij een weinig tijds blijven. 2 Thessalonicensen 2:7: Want de verborgenheid der ongerechtigheid wordt alrede gewrocht; alleenlijk, Die hem nu wederhoudt, Die zal hem wederhouden, totdat hij uit het midden zal weggedaan worden."
                         },
                         {
                             "marker": "15",
@@ -786,7 +786,7 @@
                             "marker": "23",
                             "kind": "explanatory",
                             "text": "weet u: Namelijk door de waarschuwing van mij aan u gedaan, dat de apostel daarom hier niet uitdrukt, om, zoals vele ouden menen, de keizers van Rome niet te zeer te vertoornen tegen de Christenen, zo de Romeinen voorgaven dat hun heerschappij geen einde zou hebben in de wereld.",
-                            "sv1888": "23 weet gij: Namelijk door de waarschuwing van mij aan u gedaan, hetwelk de apostel daarom hier niet uitdrukt, om, zoals vele ouden menen, de keizers van Rome niet te zeer te vertoornen tegen de Christenen, alzo de Romeinen voorgaven dat hunne heerschapppij geen einde zou hebben in de wereld."
+                            "sv1888": "23 weet gij: Namelijk door de waarschuwing van mij aan u gedaan, hetwelk de apostel daarom hier niet uitdrukt, om, zoals vele ouden menen, de keizers van Rome niet te zeer te vertoornen tegen de Christenen, alzo de Romeinen voorgaven dat hunne heerschappij geen einde zou hebben in de wereld."
                         },
                         {
                             "marker": "24",
@@ -799,14 +799,14 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Want het geheim van de ongerechtigheid wordt al gewerkt; alleen, Die hem nu wederhoudt, Die zal hem wederhouden, totdat hij uit het midden zal weggedaan worden.",
-                    "html": "Want <sup class=\"note-marker\" data-note=\"25\">25</sup>het geheim van de ongerechtigheid wordt al gewerkt; alleen, <sup class=\"note-marker\" data-note=\"26\">26</sup>Die hem nu wederhoudt, Die zal hem wederhouden, totdat <sup class=\"note-marker\" data-note=\"27\">27</sup>hij <sup class=\"note-marker\" data-note=\"28\">28</sup>uit het midden zal weggedaan worden.",
+                    "text": "Want de verborgenheid van de ongerechtigheid is al werkzaam; alleen, Die hem nu wederhoudt, Die zal hem wederhouden, totdat hij uit het midden zal weggedaan worden.",
+                    "html": "Want <sup class=\"note-marker\" data-note=\"25\">25</sup>de verborgenheid van de ongerechtigheid is al werkzaam; alleen, <sup class=\"note-marker\" data-note=\"26\">26</sup>Die hem nu wederhoudt, Die zal hem wederhouden, totdat <sup class=\"note-marker\" data-note=\"27\">27</sup>hij <sup class=\"note-marker\" data-note=\"28\">28</sup>uit het midden zal weggedaan worden.",
                     "sv1888": "Want de verborgenheid der ongerechtigheid wordt alrede gewrocht; alleenlijk, Die hem nu wederhoudt, Die zal hem wederhouden, totdat hij uit het midden zal weggedaan worden.",
                     "notes": [
                         {
                             "marker": "25",
                             "kind": "explanatory",
-                            "text": "het geheim van de ongerechtigheid: Dat is, de geheime opkomst van deze ongerechtige antichristische heerschappij wordt langzamerhand in de Kerk van Christus bevorderd, namelijk door de Satan en enige van zijn werktuigen, die door begeerte van heersen [zoals een Diotrephes daarover bestraft wordt, 3 Joh. 9, 3 Joh. 10]; en door invoering van valse en bijgelovige leringen en menselijke voorschriften, hierin de Satan, al van de tijden van de apostelen af, de hand hebben geboden. Zie 1 Joh. 2:18. Of, het geheim van de ongerechtigheid werkt al.",
+                            "text": "de verborgenheid van de ongerechtigheid: Dat is, de geheime opkomst van deze ongerechtige antichristische heerschappij wordt langzamerhand in de Kerk van Christus bevorderd, namelijk door de Satan en enige van zijn werktuigen, die door begeerte van heersen [zoals een Diotrephes daarover bestraft wordt, 3 Joh. 9, 3 Joh. 10]; en door invoering van valse en bijgelovige leringen en menselijke voorschriften, hierin de Satan, al van de tijden van de apostelen af, de hand hebben geboden. Zie 1 Joh. 2:18. Of, de verborgenheid van de ongerechtigheid werkt al.",
                             "sv1888": "25 de verborgenheid der ongerechtigheid: Dat is, de heimelijk opkomst dezer ongerechtige antichristische heerschappij wordt allengskens in de Kerk van Christus bevorderd, namelijk door den Satan en enige zijner werktuigen, die door begeerte van heersen [gelijk een Diotrephes daarover bestraft wordt, 3 Joh. 9, 3 Joh. 10]; en door invoering van valse en bijgelovige leringen en menselijke inzettingen, hier in den Satan, al van de tijden der apostelen af, de hand hebben geboden. Zie 1 Joh. 2:18. Of, de verborgenheid der ongerechtigheid werkt alrede. 1 Johannes 2:18: Kinderkens, het is de laatste ure; en gelijk gij gehoord hebt, dat de antichrist komt, zo zijn ook nu vele antichristen geworden; waaruit wij kennen, dat het de laatste ure is."
                         },
                         {
@@ -1219,8 +1219,8 @@
                         {
                             "marker": "57",
                             "kind": "explanatory",
-                            "text": "goed woord en werk: Dat is, geven dat u uzelf en anderen met godzalige woorden en werken altijd mag stichten en versterken.",
-                            "sv1888": "57 goed woord en werk: Dat is, geven dat gij u zelven en anderen met godzalige woorden en werken altijd moogt stichten en versterken."
+                            "text": "goed woord en werk: Dat is, Hij geve dat u uzelf en anderen met godzalige woorden en werken altijd mag stichten en versterken.",
+                            "sv1888": "57 goed woord en werk: Dat is, geve dat gij u zelven en anderen met godzalige woorden en werken altijd moogt stichten en versterken."
                         },
                         {
                             "marker": "l",
@@ -1480,7 +1480,7 @@
                             "marker": "15",
                             "kind": "explanatory",
                             "text": "die ongeregeld wandelt: Dit kan hier in het algemeen voor alle ongeregeldheid worden genomen, waardoor ergernis wordt gegeven in de gemeente van God; of van die bijzondere ongeregeldheid, waarvan hij vers 11 nadere verklaring doet; namelijk van degenen die leeg omgingen en ijdele dingen pleegden, zonder hun beroep behoorlijk waar te nemen, zoals het vervolg schijnt te vereisen.",
-                            "sv1888": "15 die ongeregeld wandelt: Dit kan hier in het algemeen voor alle ongeregeldheid worden genomen, waardoor ergernis wordt gegeven in de gemeente God; of van die bijzondere ongeregeldheid, waarvan hij vers 11 nadere verklaring doet; namelijk dergenen die ledig omgingen en ijdele dingen pleegden, zonder hun beroep behoorlijk waar te nemen, gelijk het vervolg schijnt te vereisen. 2 Thessalonicensen 3:11: Want wij horen, dat sommigen onder u ongeregeld wandelen, niet werkende, maar ijdele dingen doende."
+                            "sv1888": "15 die ongeregeld wandelt: Dit kan hier in het algemeen voor alle ongeregeldheid worden genomen, waardoor ergernis wordt gegeven in de gemeente Gods; of van die bijzondere ongeregeldheid, waarvan hij vers 11 nadere verklaring doet; namelijk dergenen die ledig omgingen en ijdele dingen pleegden, zonder hun beroep behoorlijk waar te nemen, gelijk het vervolg schijnt te vereisen. 2 Thessalonicensen 3:11: Want wij horen, dat sommigen onder u ongeregeld wandelen, niet werkende, maar ijdele dingen doende."
                         },
                         {
                             "marker": "16",
@@ -1777,8 +1777,8 @@
                         {
                             "marker": "25",
                             "kind": "explanatory",
-                            "text": "ijdele dingen doen: Dat is, dingen doen zonder beroep en tegen hun beroep; zoals dit woord van sommige lediggaande weduwen ook gebruikt wordt; 1 Tim. 5:13.",
-                            "sv1888": "25 ijdele dingen doende: Dat is, doende dingen zonder beroep en tegen hun beroep; gelijk dit woord van sommige lediggaande weduwen ook gebruikt wordt; 1 Tim. 5:13. 1 Timotheüs 5:13: En meteen ook leren zij ledig omgaan bij de huizen; en zijn niet alleen ledig, maar ook klapachtig, en ijdele dingen doende, sprekende, hetgeen niet betaamt."
+                            "text": "ijdele dingen doen: Dat is, dingen doen zonder beroep, buiten hun beroep en tegen hun beroep; zoals dit woord van sommige lediggaande weduwen ook gebruikt wordt; 1 Tim. 5:13.",
+                            "sv1888": "25 ijdele dingen doende: Dat is, doende dingen zonder beroep, buiten hun beroep, en tegen hun beroep; gelijk dit woord van sommige lediggaande weduwen ook gebruikt wordt; 1 Tim. 5:13. 1 Timotheüs 5:13: En meteen ook leren zij ledig omgaan bij de huizen; en zijn niet alleen ledig, maar ook klapachtig, en ijdele dingen doende, sprekende, hetgeen niet betaamt."
                         }
                     ],
                     "references": []

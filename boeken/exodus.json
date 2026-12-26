@@ -190,8 +190,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Zo werden de Israëlieten vruchtbaar en groeiden overvloedig, en zij vermeerderden, en werden geheel zeer machtig, zodat het land met hen vervuld werd.",
-                    "html": "Zo werden de Israëlieten vruchtbaar <sup class=\"note-marker\" data-note=\"d\">d</sup>en groeiden overvloedig, en zij vermeerderden, en werden <sup class=\"note-marker\" data-note=\"9\">9</sup>geheel zeer machtig, zodat het land met hen vervuld werd.",
+                    "text": "Zo werden de Israëlieten vruchtbaar en groeiden overvloedig, en zij vermeerderden, en werden uitermate machtig, zodat het land met hen vervuld werd.",
+                    "html": "Zo werden de Israëlieten vruchtbaar <sup class=\"note-marker\" data-note=\"d\">d</sup>en groeiden overvloedig, en zij vermeerderden, en werden <sup class=\"note-marker\" data-note=\"9\">9</sup>uitermate machtig, zodat het land met hen vervuld werd.",
                     "sv1888": "Zo werden de kinderen Israëls vruchtbaar en wiesen overvloedig, en zij vermeerderden, en werden gans zeer machtig, zodat het land met hen vervuld werd.",
                     "notes": [
                         {
@@ -203,7 +203,7 @@
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "geheel zeer machtig: Hebreeuws, in zeer zeer machtig.",
+                            "text": "uitermate machtig: Hebreeuws, in zeer zeer machtig.",
                             "sv1888": "gans zeer machtig: Hebreeuws, in zeer zeer machtig."
                         }
                     ],
@@ -292,14 +292,14 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En zij zetten oversten van de belastingen over hen, om hen te verdrukken met hun dwangarbeid; want men bouwde voor Farao voorraadsteden, Pitom en Raamses.",
-                    "html": "En zij zetten <sup class=\"note-marker\" data-note=\"12\">12</sup>oversten van de belastingen over hen, om hen te verdrukken <sup class=\"note-marker\" data-note=\"13\">13</sup>met hun dwangarbeid; want <sup class=\"note-marker\" data-note=\"14\">14</sup>men bouwde voor Farao <sup class=\"note-marker\" data-note=\"15\">15</sup>voorraadsteden, Pitom en <sup class=\"note-marker\" data-note=\"16\">16</sup>Raamses.",
+                    "text": "En zij zetten oversten van de herendienst over hen, om hen te verdrukken met hun dwangarbeid; want men bouwde voor Farao voorraadsteden, Pitom en Raamses.",
+                    "html": "En zij zetten <sup class=\"note-marker\" data-note=\"12\">12</sup>oversten van de herendienst over hen, om hen te verdrukken <sup class=\"note-marker\" data-note=\"13\">13</sup>met hun dwangarbeid; want <sup class=\"note-marker\" data-note=\"14\">14</sup>men bouwde voor Farao <sup class=\"note-marker\" data-note=\"15\">15</sup>voorraadsteden, Pitom en <sup class=\"note-marker\" data-note=\"16\">16</sup>Raamses.",
                     "sv1888": "En zij zetten oversten der schattingen over hetzelve, om het te verdrukken met hun lasten; want men bouwde voor Farao schatsteden, Pitom en Raamses.",
                     "notes": [
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "oversten van de belastingen over hen: Dat is, die van ieder het gestelde werk afeisten.",
+                            "text": "oversten van de herendienst over hen: Dat is, die van ieder het gestelde werk afeisten.",
                             "sv1888": "oversten der schattingen over hetzelve: Dat is, die van ieder het gestelde werk afeisten."
                         },
                         {
@@ -403,8 +403,8 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "naam van de ene Sifra was, en de naam van de andere Pua was: Deze twee zijn de voornaamsten geweest, maar zonder twijfel zullen er onder een groot getal Hebreeuwse vrouwen veel meer geweest zijn.",
-                            "sv1888": "naam Sifra, en de naam der andere Pua was: Deze twee zijn de voornaamsten geweest, maar zonder twijfel zullen er onder een groot getal Hebreeuwse vrouwen veel meer geweest zijn."
+                            "text": "naam van de ene Sifra was, en de naam van de andere Pua was: Deze twee zijn de voornaamsten geweest, maar zonder twijfel zullen er onder zo'n groot getal Hebreeuwse vrouwen veel meer geweest zijn.",
+                            "sv1888": "naam Sifra, en de naam der andere Pua was: Deze twee zijn de voornaamsten geweest, maar zonder twijfel zullen er onder zulk een groot getal Hebreeuwse vrouwen veel meer geweest zijn."
                         }
                     ],
                     "references": []
@@ -1523,8 +1523,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Toen zei God verder tot Mozes: Zo zult u tot de Israëlieten zeggen: JAHWEH, de God van uw vaders, de God van Abraham, de God van Izak, en de God van Jakob, heeft mij tot u gezonden; dat is Mijn Naam eeuwig, en dat is Mijn herinnering van geslacht tot geslacht.",
-                    "html": "Toen zei God verder tot Mozes: <span class=\"god-speaks\"><i>Zo zult u tot de Israëlieten zeggen: <sup class=\"note-marker\" data-note=\"19\">19</sup><span class=\"direct-speech\"><i>JAHWEH, de God van uw vaders, de God van Abraham, de God van Izak, en de God van Jakob, heeft mij tot u gezonden;</i></span> dat is Mijn Naam eeuwig, en <sup class=\"note-marker\" data-note=\"20\">20</sup>dat is Mijn herinnering <sup class=\"note-marker\" data-note=\"21\">21</sup>van geslacht tot geslacht.</i></span>",
+                    "text": "Toen zei God verder tot Mozes: Zo zult u tot de Israëlieten zeggen: JAHWEH, de God van uw vaders, de God van Abraham, de God van Izak, en de God van Jakob, heeft mij tot u gezonden; dat is Mijn Naam eeuwig, en dat is Mijn gedachtenis van geslacht tot geslacht.",
+                    "html": "Toen zei God verder tot Mozes: <span class=\"god-speaks\"><i>Zo zult u tot de Israëlieten zeggen: <sup class=\"note-marker\" data-note=\"19\">19</sup><span class=\"direct-speech\"><i>JAHWEH, de God van uw vaders, de God van Abraham, de God van Izak, en de God van Jakob, heeft mij tot u gezonden;</i></span> dat is Mijn Naam eeuwig, en <sup class=\"note-marker\" data-note=\"20\">20</sup>dat is Mijn gedachtenis <sup class=\"note-marker\" data-note=\"21\">21</sup>van geslacht tot geslacht.</i></span>",
                     "sv1888": "Toen zeide God verder tot Mozes: Aldus zult gij tot de kinderen Israëls zeggen: De HEERE, de God uwer vaderen, de God van Abraham, de God van Izak, en de God van Jakob, heeft mij tot ulieden gezonden; dat is Mijn Naam eeuwiglijk, en dat is Mijn gedachtenis van geslacht tot geslacht.",
                     "notes": [
                         {
@@ -1536,7 +1536,7 @@
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "dat is Mijn herinnering: Alsof God zei: Bij deze naam zal men aan Mij altijd gedachtig zijn. Zie Ps. 102:13, en Ps. 135:13; Hos. 12:6. Anders, dit is Mijn gedenkteken te allen tijde.",
+                            "text": "dat is Mijn gedachtenis: Alsof God zei: Bij deze naam zal men aan Mij altijd gedachtig zijn. Zie Ps. 102:13, en Ps. 135:13; Hos. 12:6. Anders, dit is Mijn gedenkteken te allen tijde.",
                             "sv1888": "dat is Mijn gedachtenis: Alsof God zeide: Bij dezen naam zal men mijner altijd gedachtig zijn. Zie Ps. 102:13 , en Ps. 135:13 ; Hos. 12:6 . Anders, dit is mijn gedenkteken ten allen tijde. Psalmen 102:13 : Maar Gij, HEERE! blijft in eeuwigheid, en Uw gedachtenis van geslacht tot geslacht. Psalmen 135:13 : O HEERE! Uw Naam is in eeuwigheid; HEERE! Uw gedachtenis is van geslacht tot geslacht. Hosea 12:6 : Namelijk, de HEERE, de God der heirscharen; HEERE is Zijn gedenknaam."
                         },
                         {
@@ -1599,8 +1599,8 @@
                         {
                             "marker": "26",
                             "kind": "explanatory",
-                            "text": "de weg van drie dagen in de woestijn: Te weten, tot de berg Horeb, vers 12, die, wanneer men de weg onverhinderd gaan mag, zo is het maar drie dagreizen naar Egypte.",
-                            "sv1888": "den weg van drie dagen in de woestijn: Te weten, totd en berg Horeb, vers 12 , die, wanneer men den weg onverhinderd gaan mag, zo is het maar drie dagreizen naar Egypte. Exodus 3:12 : Hij dan zeide: Ik zal voorzeker met u zijn, en dit zal u een teken zijn, dat Ik u gezonden heb: wanneer gij dit volk uit Egypte geleid hebt, zult gijlieden God dienen op dezen berg."
+                            "text": "de weg van drie dagen in de woestijn: Te weten, tot de berg Horeb, vers 12, die, wanneer men de weg onverhinderd gaan mag, zo is het maar drie dagreizen van Egypte.",
+                            "sv1888": "den weg van drie dagen in de woestijn: Te weten, tot den berg Horeb, vers 12 , die, wanneer men den weg onverhinderd gaan mag, zo is het maar drie dagreizen van Egypte. Exodus 3:12 : Hij dan zeide: Ik zal voorzeker met u zijn, en dit zal u een teken zijn, dat Ik u gezonden heb: wanneer gij dit volk uit Egypte geleid hebt, zult gijlieden God dienen op dezen berg."
                         }
                     ],
                     "references": []
@@ -2912,7 +2912,7 @@
                             "marker": "15",
                             "kind": "explanatory",
                             "text": "ben ik onbesneden van lippen: Dat is, ik ben niet welsprekend. Hieruit wil Mozes besluiten dat God hem niet tot Farao behoorde te zenden, maar een die beter ter taal was; zie boven, Ex. 4:10. Ditzelfde klaagde ook Jesaja, Jes. 6:5, en Jeremia, Jer. 1:6.",
-                            "sv1888": "ben ik onbesneden van lippen: Dat is, ik ben niet welsprekend. Hieruit wil Mozes besluiten dat God hem niet tot Farao behoorte te zenden, maar een die beter ter taal was; zie boven, Exod. 4:10 . Ditzelfde klaagde ook Jesaja, Jes. 6:5 , en Jeremia, Jer. 1:6 . Exodus 4:10 : Toen zeide Mozes tot den HEERE: Och Heere! ik ben geen man wel ter tale, noch van gisteren, noch van eergisteren, noch van toen af, toen Gij tot Uw knecht gesproken hebt; want ik ben zwaar van mond, en zwaar van tong. Jesaja 6:5 : Toen zeide ik: Wee mij, want ik verga! dewijl ik een man van onreine lippen ben, en ik woon in het midden eens volks, dat onrein van lippen is; want mijn ogen hebben den Koning, den HEERE der heirscharen gezien. Jeremia 1:6 : Toen zeide ik: Ach, Heere HEERE! zie, ik kan niet spreken, want ik ben jong."
+                            "sv1888": "ben ik onbesneden van lippen: Dat is, ik ben niet welsprekend. Hieruit wil Mozes besluiten dat God hem niet tot Farao behoorde te zenden, maar een die beter ter taal was; zie boven, Exod. 4:10 . Ditzelfde klaagde ook Jesaja, Jes. 6:5 , en Jeremia, Jer. 1:6 . Exodus 4:10 : Toen zeide Mozes tot den HEERE: Och Heere! ik ben geen man wel ter tale, noch van gisteren, noch van eergisteren, noch van toen af, toen Gij tot Uw knecht gesproken hebt; want ik ben zwaar van mond, en zwaar van tong. Jesaja 6:5 : Toen zeide ik: Wee mij, want ik verga! dewijl ik een man van onreine lippen ben, en ik woon in het midden eens volks, dat onrein van lippen is; want mijn ogen hebben den Koning, den HEERE der heirscharen gezien. Jeremia 1:6 : Toen zeide ik: Ach, Heere HEERE! zie, ik kan niet spreken, want ik ben jong."
                         }
                     ],
                     "references": [
@@ -4760,8 +4760,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Zie, Ik zal morgen ongeveer deze tijd een zeer zware hagel doen regenen, zoals er in Egypte niet geweest is van die dag af, dat het gegrond is, tot nu toe.",
-                    "html": "<span class=\"god-speaks\"><i>Zie, Ik zal morgen ongeveer deze tijd <sup class=\"note-marker\" data-note=\"12\">12</sup>een zeer zware hagel doen regenen, zoals er in Egypte niet geweest is van die dag af, dat het gegrond is, tot nu toe.</i></span>",
+                    "text": "Zie, Ik zal morgen rond deze tijd een zeer zware hagel doen regenen, zoals er in Egypte niet geweest is van die dag af, dat het gegrond is, tot nu toe.",
+                    "html": "<span class=\"god-speaks\"><i>Zie, Ik zal morgen rond deze tijd <sup class=\"note-marker\" data-note=\"12\">12</sup>een zeer zware hagel doen regenen, zoals er in Egypte niet geweest is van die dag af, dat het gegrond is, tot nu toe.</i></span>",
                     "sv1888": "Zie, Ik zal morgen omtrent dezen tijd een zeer zwaren hagel doen regenen, desgelijks in Egypte niet geweest is van dien dag af, dat het gegrond is, tot nu toe.",
                     "notes": [
                         {
@@ -5210,8 +5210,8 @@
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "wie en wie: Hier bepaalt Farao zijn woord, en wil al de Israëlieten niet laten vertrekken, enigen alleen die hij wil dat men hem eerst zal noemen en bekendmaken.",
-                            "sv1888": "wie en wie: Hier bepaalt Farao zijn woord, al de Israëlieten niet willende laten vertrekken, enigen alleen die hij wil dat men hem eerst zal noemen en bekendmaken."
+                            "text": "wie en wie: Hier bepaalt Farao zijn woord, en wil al de Israëlieten niet laten vertrekken, maar enigen alleen die hij wil dat men hem eerst zal noemen en bekendmaken.",
+                            "sv1888": "wie en wie: Hier bepaalt Farao zijn woord, al de Israëlieten niet willende laten vertrekken, maar enigen alleen die hij wil dat men hem eerst zal noemen en bekendmaken."
                         }
                     ],
                     "references": []
@@ -5587,7 +5587,7 @@
                             "marker": "34",
                             "kind": "explanatory",
                             "text": "zult u sterven: Dat is, ik zal u doden, of laten doden.",
-                            "sv1888": "zult gij sterven: Dat is, ik u doden, of laten doden."
+                            "sv1888": "zult gij sterven: Dat is, ik zal u doden, of laten doden."
                         }
                     ],
                     "references": []
@@ -5763,8 +5763,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Verder zei Mozes: Zo heeft JAHWEH gezegd: Ongeveer middernacht zal Ik uitgaan door het midden van Egypte;",
-                    "html": "Verder <sup class=\"note-marker\" data-note=\"12\">12</sup>zei Mozes: <span class=\"direct-speech\"><i>Zo <sup class=\"note-marker\" data-note=\"13\">13</sup>heeft JAHWEH gezegd: Ongeveer middernacht <sup class=\"note-marker\" data-note=\"c\">c</sup>zal Ik uitgaan door het midden van Egypte;</i></span>",
+                    "text": "Verder zei Mozes: Zo heeft JAHWEH gezegd: Omstreeks middernacht zal Ik uitgaan door het midden van Egypte;",
+                    "html": "Verder <sup class=\"note-marker\" data-note=\"12\">12</sup>zei Mozes: <span class=\"direct-speech\"><i>Zo <sup class=\"note-marker\" data-note=\"13\">13</sup>heeft JAHWEH gezegd: Omstreeks middernacht <sup class=\"note-marker\" data-note=\"c\">c</sup>zal Ik uitgaan door het midden van Egypte;</i></span>",
                     "sv1888": "Verder zeide Mozes: Zo heeft de HEERE gezegd: Omtrent middernacht zal Ik uitgaan door het midden van Egypte;",
                     "notes": [
                         {
@@ -5847,7 +5847,7 @@
                             "marker": "17",
                             "kind": "explanatory",
                             "text": "een groot geschrei zijn in het hele Egypteland: Zo van de ouders, van wie de kinderen zullen gedood worden, alsook van de kinderen, die dat zullen horen en zien, en vrezen dat het hen ook gelden mocht, zoals dit in zulke schrikkelijke plagen gewoonlijk gebeurt.",
-                            "sv1888": "een groot geschrei zijn in het ganse Egypteland: Zo van de ouders, wier kinderen zullen gedood worden, alsook van de kinderen, die zulks zullen horen en zien, vrezende dat het hen ook gelden mocht, gelijk dit in zulke schrikkelijke plagen placht te geschieden."
+                            "sv1888": "een groot geschrei zijn in het ganse Egypteland: Zo van de ouders, wier kinderen zullen gedood worden, alsook van de kinderen, die zulks zullen horen en zien, vrezende dat het hen ook gelden mocht, gelijk dit in zulke schrikkelijke plagen pleegt te geschieden."
                         }
                     ],
                     "references": []
@@ -5894,14 +5894,14 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "voetstappen volgt: Hebreeuws, dat van uw voeten is; dat is, die u volgen, of, die door u geleid worden, en onder uw gebied staan. Zie dergelijke manier van spreken Richt. 8:5; 1 Kon. 20:10; 2 Kon. 3:9.",
-                            "sv1888": "voetstappen volgt: Hebreeuws, dat van uw voeten is; dat is, die u volgen, of, die door u geleid worden, en onder uw gebied staan. Zie dergelijke manier van spreken Richt. 8:5 ; 1 Kon. 20:10 ; 2 Kon. 3:9 . Richteren 8:5 : En hij zeide tot de lieden van Sukkoth: Geeft toch enige bollen broods aan het volk, dat mijn voetstappen volgt, want zij zijn moede; en ik jaag Zebah en Tsalmuna, de koningen der Midianieten, achterna. 1 Koningen 20:10 : En Benhadad zond tot hem en zeide: De goden doen mij zo, en doen zo daartoe, indien het stof van Samaria genoeg zal zijn tot handvollen voor al het volk, dat mijn voetstappen volgt! 2 Koningen 3:9 : Alzo toog de koning van Israël heen, en de koning van Juda, en de koning van Edom; en als zij zeven dagreizen omgetogen waren, zo had het leger en het vee, dat hen navolgde, geen water."
+                            "text": "voetstappen volgt: Hebreeuws, dat aan uw voeten is; dat is, die u volgen, of, die door u geleid worden, en onder uw gebied staan. Zie dergelijke manier van spreken Richt. 8:5; 1 Kon. 20:10; 2 Kon. 3:9.",
+                            "sv1888": "voetstappen volgt: Hebreeuws, dat aan uw voeten is; dat is, die u volgen, of, die door u geleid worden, en onder uw gebied staan. Zie dergelijke manier van spreken Richt. 8:5 ; 1 Kon. 20:10 ; 2 Kon. 3:9 . Richteren 8:5 : En hij zeide tot de lieden van Sukkoth: Geeft toch enige bollen broods aan het volk, dat mijn voetstappen volgt, want zij zijn moede; en ik jaag Zebah en Tsalmuna, de koningen der Midianieten, achterna. 1 Koningen 20:10 : En Benhadad zond tot hem en zeide: De goden doen mij zo, en doen zo daartoe, indien het stof van Samaria genoeg zal zijn tot handvollen voor al het volk, dat mijn voetstappen volgt! 2 Koningen 3:9 : Alzo toog de koning van Israël heen, en de koning van Juda, en de koning van Edom; en als zij zeven dagreizen omgetogen waren, zo had het leger en het vee, dat hen navolgde, geen water."
                         },
                         {
                             "marker": "22",
                             "kind": "explanatory",
                             "text": "ik uitgaan: Versta hierbij, en al het volk van Israël, ook alles wat wij hebben, en alles wat wij willen meenemen.",
-                            "sv1888": "ik uitgaan: Versta hierbij, en al het van Israël, ook alles wat wij hebben, en alles wat wij willen medenemen."
+                            "sv1888": "ik uitgaan: Versta hierbij, en al het volk van Israël, ook alles wat wij hebben, en alles wat wij willen medenemen."
                         },
                         {
                             "marker": "23",
@@ -6245,8 +6245,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "U zult daarvan niet rauw eten, ook in geen geval in water gekookt; maar aan het vuur gebraden, zijn hoofd met zijn poten en met zijn binnenste.",
-                    "html": "<span class=\"god-speaks\"><i>U zult daarvan <sup class=\"note-marker\" data-note=\"20\">20</sup>niet rauw eten, ook <sup class=\"note-marker\" data-note=\"21\">21</sup>in geen geval in water gekookt; maar aan het vuur gebraden, zijn hoofd met zijn poten en met zijn binnenste.</i></span>",
+                    "text": "U zult daarvan niet rauw eten, ook in geen geval in water gekookt; maar aan het vuur gebraden, zijn hoofd met zijn poten en met zijn ingewand.",
+                    "html": "<span class=\"god-speaks\"><i>U zult daarvan <sup class=\"note-marker\" data-note=\"20\">20</sup>niet rauw eten, ook <sup class=\"note-marker\" data-note=\"21\">21</sup>in geen geval in water gekookt; maar aan het vuur gebraden, zijn hoofd met zijn poten en met zijn ingewand.</i></span>",
                     "sv1888": "Gij zult daarvan niet rauw eten, ook geenszins in water gezoden; maar aan het vuur gebraden, zijn hoofd met zijn schenkelen en met zijn ingewand.",
                     "notes": [
                         {
@@ -6362,8 +6362,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En deze dag zal u wezen ter herinnering, en u zult hem voor JAHWEH tot een feest vieren; u zult hem vieren onder uw geslachten tot een eeuwige inzetting.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>En deze dag zal u wezen <sup class=\"note-marker\" data-note=\"32\">32</sup>ter herinnering, en u zult hem voor JAHWEH tot een feest vieren; u zult hem vieren onder uw geslachten <sup class=\"note-marker\" data-note=\"33\">33</sup>tot een eeuwige inzetting.</i></span>",
+                    "text": "En deze dag zal u wezen ter gedachtenis, en u zult hem voor JAHWEH tot een feest vieren; u zult hem vieren onder uw geslachten tot een eeuwige inzetting.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>En deze dag zal u wezen <sup class=\"note-marker\" data-note=\"32\">32</sup>ter gedachtenis, en u zult hem voor JAHWEH tot een feest vieren; u zult hem vieren onder uw geslachten <sup class=\"note-marker\" data-note=\"33\">33</sup>tot een eeuwige inzetting.</i></span>",
                     "sv1888": "En deze dag zal ulieden wezen ter gedachtenis, en gij zult hem den HEERE tot een feest vieren; gij zult hem vieren onder uw geslachten tot een eeuwige inzetting.",
                     "notes": [
                         {
@@ -6375,7 +6375,7 @@
                         {
                             "marker": "32",
                             "kind": "explanatory",
-                            "text": "ter herinnering: Te weten, van de ontvangen weldaad, dat Ik u uit Egypte verlost heb.",
+                            "text": "ter gedachtenis: Te weten, van de ontvangen weldaad, dat Ik u uit Egypte verlost heb.",
                             "sv1888": "ter gedachtenis: Te weten, van de ontvangen weldaad, dat Ik u uit Egypte verlost heb."
                         },
                         {
@@ -6966,8 +6966,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Zo reisden de Israëlieten uit van Rameses naar Sukkoth, ongeveer zeshonderdduizend te voet, mannen alleen, afgezien van de kinderen.",
-                    "html": "Zo reisden de Israëlieten uit van <sup class=\"note-marker\" data-note=\"68\">68</sup>Rameses naar <sup class=\"note-marker\" data-note=\"69\">69</sup>Sukkoth, ongeveer <sup class=\"note-marker\" data-note=\"70\">70</sup>zeshonderdduizend te voet, mannen alleen, afgezien van de <sup class=\"note-marker\" data-note=\"71\">71</sup>kinderen.",
+                    "text": "Zo reisden de Israëlieten uit van Rameses naar Sukkoth, ongeveer zeshonderdduizend te voet, mannen alleen, behalve de kinderen.",
+                    "html": "Zo reisden de Israëlieten uit van <sup class=\"note-marker\" data-note=\"68\">68</sup>Rameses naar <sup class=\"note-marker\" data-note=\"69\">69</sup>Sukkoth, ongeveer <sup class=\"note-marker\" data-note=\"70\">70</sup>zeshonderdduizend te voet, mannen alleen, behalve de <sup class=\"note-marker\" data-note=\"71\">71</sup>kinderen.",
                     "sv1888": "Alzo reisden de kinderen Israëls uit van Rameses naar Sukkoth, omtrent zeshonderd duizend te voet, mannen alleen, behalve de kinderkens.",
                     "notes": [
                         {
@@ -7468,8 +7468,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "En het zal u zijn tot een teken op uw hand, en tot een herinnering tussen uw ogen, opdat de wet van JAHWEH in uw mond is, omdat JAHWEH u door een sterke hand uit Egypte uitgevoerd heeft.",
-                    "html": "<span class=\"direct-speech\"><i>En het zal u zijn tot een teken op uw hand, en tot een herinnering tussen uw ogen, opdat de wet van JAHWEH in uw mond is, omdat JAHWEH u door een sterke hand uit Egypte uitgevoerd heeft.</i></span>",
+                    "text": "En het zal u zijn tot een teken op uw hand, en tot een gedachtenis tussen uw ogen, opdat de wet van JAHWEH in uw mond is, omdat JAHWEH u door een sterke hand uit Egypte uitgevoerd heeft.",
+                    "html": "<span class=\"direct-speech\"><i>En het zal u zijn tot een teken op uw hand, en tot een gedachtenis tussen uw ogen, opdat de wet van JAHWEH in uw mond is, omdat JAHWEH u door een sterke hand uit Egypte uitgevoerd heeft.</i></span>",
                     "sv1888": "En het zal u zijn tot een teken op uw hand, en tot een gedachtenis tussen uw ogen, opdat de wet des HEEREN in uw mond zij, omdat u de HEERE door een sterke hand uit Egypte uitgevoerd heeft.",
                     "notes": [],
                     "references": []
@@ -7952,8 +7952,8 @@
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "de woestijn heeft hen ingesloten: Hebreeuws, de woestijn heeft over hen besloten.",
-                            "sv1888": "die woestijn heeft hen besloten: Hebreeuws, de woestijn heeft over hen besloten."
+                            "text": "de woestijn heeft hen ingesloten: Hebreeuws, de woestijn heeft over hen gesloten.",
+                            "sv1888": "die woestijn heeft hen besloten: Hebreeuws, de woestijn heeft over hen gesloten."
                         }
                     ],
                     "references": []
@@ -8008,8 +8008,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Toen nu de koning van Egypte werd geboodschapt, dat het volk vluchtte, zo is het hart van Farao en van zijn knechten veranderd tegen het volk, en zij zeiden: Waarom hebben wij dat gedaan, dat wij Israël hebben laten trekken, dat zij ons niet dienden?",
-                    "html": "Toen nu de koning van Egypte werd geboodschapt, dat het volk vluchtte, zo is het hart van Farao en van zijn knechten veranderd tegen het volk, en zij zeiden: <span class=\"direct-speech\"><i>Waarom hebben wij dat gedaan, dat wij Israël hebben laten trekken, <sup class=\"note-marker\" data-note=\"8\">8</sup>dat zij ons niet dienden?</i></span>",
+                    "text": "Toen nu de koning van Egypte werd bericht, dat het volk vluchtte, zo is het hart van Farao en van zijn knechten veranderd tegen het volk, en zij zeiden: Waarom hebben wij dat gedaan, dat wij Israël hebben laten trekken, dat zij ons niet dienden?",
+                    "html": "Toen nu de koning van Egypte werd bericht, dat het volk vluchtte, zo is het hart van Farao en van zijn knechten veranderd tegen het volk, en zij zeiden: <span class=\"direct-speech\"><i>Waarom hebben wij dat gedaan, dat wij Israël hebben laten trekken, <sup class=\"note-marker\" data-note=\"8\">8</sup>dat zij ons niet dienden?</i></span>",
                     "sv1888": "Toen nu den koning van Egypte werd geboodschapt, dat het volk vluchtte, zo is het hart van Farao en van zijn knechten veranderd tegen het volk, en zij zeiden: Waarom hebben wij dat gedaan, dat wij Israël hebben laten trekken, dat zij ons niet dienden?",
                     "notes": [
                         {
@@ -8052,8 +8052,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Want JAHWEH maakte het hart van Farao, de koning van Egypte, onbuigzaam, dat hij de Israëlieten nastreefde; maar de Israëlieten waren door een hoge hand uitgegaan.",
-                    "html": "Want JAHWEH maakte het hart van Farao, de koning van Egypte, onbuigzaam, dat hij de Israëlieten nastreefde; maar de Israëlieten waren <sup class=\"note-marker\" data-note=\"11\">11</sup>door een hoge hand uitgegaan.",
+                    "text": "Want JAHWEH maakte het hart van Farao, de koning van Egypte, onbuigzaam, dat hij de Israëlieten achtervolgde; maar de Israëlieten waren door een hoge hand uitgegaan.",
+                    "html": "Want JAHWEH maakte het hart van Farao, de koning van Egypte, onbuigzaam, dat hij de Israëlieten achtervolgde; maar de Israëlieten waren <sup class=\"note-marker\" data-note=\"11\">11</sup>door een hoge hand uitgegaan.",
                     "sv1888": "Want de HEERE verstokte het hart van Farao, den koning van Egypte, dat hij de kinderen Israëls najaagde; doch de kinderen Israëls waren door een hoge hand uitgegaan.",
                     "notes": [
                         {
@@ -8400,8 +8400,8 @@
                         {
                             "marker": "27",
                             "kind": "explanatory",
-                            "text": "hun wagens weg: Hebreeuws, zijn [idem] deed hem, dat is, elk een; of, het ziet op het voorafgaande woord, leger.",
-                            "sv1888": "hunner wagenen weg: Hebreeuws, zijner [idem] deed hem, dat is, elk een; of, het ziet op het voorafgaande woord, leger."
+                            "text": "hun wagens weg: Hebreeuws, zijn [ook] deed hem, dat is, elk een; of, het ziet op het voorafgaande woord, leger.",
+                            "sv1888": "hunner wagenen weg: Hebreeuws, zijner [item] deed hem, dat is, elk een; of, het ziet op het voorafgaande woord, leger."
                         },
                         {
                             "marker": "28",
@@ -8691,8 +8691,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "JAHWEH is een soldaat; JAHWEH is Zijn Naam!",
-                    "html": "<span class=\"direct-speech\"><i>JAHWEH is een soldaat; <sup class=\"note-marker\" data-note=\"5\">5</sup>JAHWEH is Zijn Naam!</i></span>",
+                    "text": "JAHWEH is een strijder; JAHWEH is Zijn Naam!",
+                    "html": "<span class=\"direct-speech\"><i>JAHWEH is een strijder; <sup class=\"note-marker\" data-note=\"5\">5</sup>JAHWEH is Zijn Naam!</i></span>",
                     "sv1888": "De HEERE is een krijgsman; HEERE is Zijn Naam!",
                     "notes": [
                         {
@@ -8793,8 +8793,8 @@
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "die tegen U opstonden: Dat is, die tegen uw volk opstonden; want al wat tegen Gods volk gedaan wordt, rekent God alsof het hemzelf gedaan ware. Zie Zach. 2:8; Matt. 25:45; Hand. 9:4.",
-                            "sv1888": "die tegen U opstonden: Dat is, die tegen uw volk opstonden; want al wat tegen Gods volk gedaan wordt, rekent God alsof het hemzelven gedaan ware. Zie Zach. 2:8 ; Matth. 25:45 ; Hand. 9:4 . Zacharia 2:8 : Want zo zegt de HEERE der heirscharen: Naar de heerlijkheid over u, heeft Hij mij gezonden tot die heidenen, die ulieden beroofd hebben; want die ulieden aanraakt, die raakt Zijn oogappel aan. Mattheüs 25:45 : Dan zal Hij hun antwoorden en zeggen: Voorwaar zeg Ik u: Voor zoveel gij dit een van deze minsten niet gedaan hebt, zo hebt gij het Mij ook niet gedaan. Handelingen 9:4 : En ter aarde gevallen zijnde, hoorde hij een stem, die tot hem zeide: Saul, Saul! wat vervolgt gij Mij?"
+                            "text": "die tegen U opstonden: Dat is, die tegen uw volk opstonden; want al wat tegen Gods volk gedaan wordt, rekent God alsof het tegen hemzelf gedaan ware. Zie Zach. 2:8; Matt. 25:45; Hand. 9:4.",
+                            "sv1888": "die tegen U opstonden: Dat is, die tegen uw volk opstonden; want al wat tegen Gods volk gedaan wordt, rekent God alsof het tegen hemzelven gedaan ware. Zie Zach. 2:8 ; Matth. 25:45 ; Hand. 9:4 . Zacharia 2:8 : Want zo zegt de HEERE der heirscharen: Naar de heerlijkheid over u, heeft Hij mij gezonden tot die heidenen, die ulieden beroofd hebben; want die ulieden aanraakt, die raakt Zijn oogappel aan. Mattheüs 25:45 : Dan zal Hij hun antwoorden en zeggen: Voorwaar zeg Ik u: Voor zoveel gij dit een van deze minsten niet gedaan hebt, zo hebt gij het Mij ook niet gedaan. Handelingen 9:4 : En ter aarde gevallen zijnde, hoorde hij een stem, die tot hem zeide: Saul, Saul! wat vervolgt gij Mij?"
                         },
                         {
                             "marker": "10",
@@ -9890,7 +9890,7 @@
                             "marker": "36",
                             "kind": "explanatory",
                             "text": "en verkondigden het aan Mozes: Want zij twijfelden of het volk wel of kwalijk deed, omdat Mozes bevolen had, dat voor ieder hoofd slechts één gomer zou verzameld worden.",
-                            "sv1888": "en verkondigden het aan Mozes: Want zij twijfelden of het volk wèl kwalijk deed, dewijl Mozes bevolen had, dat voor ieder hoofd slechts één gomer zou vergaderd worden."
+                            "sv1888": "en verkondigden het aan Mozes: Want zij twijfelden of het volk wèl of kwalijk deed, dewijl Mozes bevolen had, dat voor ieder hoofd slechts één gomer zou vergaderd worden."
                         }
                     ],
                     "references": []
@@ -9991,7 +9991,7 @@
                             "marker": "44",
                             "kind": "explanatory",
                             "text": "u te houden Mijn geboden en Mijn wetten: De zonde van enigen wordt hier gesteld, alsof het de zonde van allen was.",
-                            "sv1888": "gijlieden te houden Mijn geboden en Mijn wetten: De zonde van enigen wordt hier gesteld, alsof het de zonde van allen waren."
+                            "sv1888": "gijlieden te houden Mijn geboden en Mijn wetten: De zonde van enigen wordt hier gesteld, alsof het de zonde van allen ware."
                         }
                     ],
                     "references": []
@@ -10284,14 +10284,14 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Zo riep Mozes tot JAHWEH, en zei: Wat zal ik dit volk doen? Er faalt niet veel aan, of zij zullen mij stenigen.",
-                    "html": "Zo riep Mozes tot JAHWEH, en zei: <span class=\"direct-speech\"><i>Wat zal ik dit volk doen? Er <sup class=\"note-marker\" data-note=\"7\">7</sup>faalt niet veel aan, of zij zullen mij stenigen.</i></span>",
+                    "text": "Zo riep Mozes tot JAHWEH, en zei: Wat zal ik dit volk doen? Het scheelt weinig, of zij zullen mij stenigen.",
+                    "html": "Zo riep Mozes tot JAHWEH, en zei: <span class=\"direct-speech\"><i>Wat zal ik dit volk doen? Het <sup class=\"note-marker\" data-note=\"7\">7</sup>scheelt weinig, of zij zullen mij stenigen.</i></span>",
                     "sv1888": "Zo riep Mozes tot den HEERE, zeggende: Wat zal ik dit volk doen? Er feilt niet veel aan, of zij zullen mij stenigen.",
                     "notes": [
                         {
                             "marker": "7",
                             "kind": "explanatory",
-                            "text": "faalt niet veel aan: Hebreeuws, nog een weinigje, en zij zullen mij stenigen. Met dergelijke woorden bedreigden zij Mozes ook, Num. 14:10.",
+                            "text": "Het scheelt weinig: Hebreeuws, nog een weinigje, en zij zullen mij stenigen. Met dergelijke woorden bedreigden zij Mozes ook, Num. 14:10.",
                             "sv1888": "feilt niet veel aan: Hebreeuws, nog een weinigje, en zij zullen mij stenigen. Met dergelijke woorden bedreigden zij Mozes ook, Num. 14:10 . Numeri 14:10 : Toen zeide de ganse vergadering, dat men hen met stenen stenigen zoude. Maar de heerlijkheid des HEEREN verscheen in de tent der samenkomst, voor al de kinderen Israëls."
                         }
                     ],
@@ -10533,8 +10533,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Toen zei JAHWEH tot Mozes: Schrijf dit ter herinnering in een boek, en leg het in de oren van Jozua, dat Ik de herinnering van Amalek geheel uitdelgen zal van onder de hemel.",
-                    "html": "Toen zei JAHWEH tot Mozes: <span class=\"god-speaks\"><i>Schrijf dit ter herinnering <sup class=\"note-marker\" data-note=\"22\">22</sup>in een boek, <sup class=\"note-marker\" data-note=\"23\">23</sup>en leg het in de oren van Jozua, <sup class=\"note-marker\" data-note=\"e\">e</sup>dat Ik de herinnering van Amalek <sup class=\"note-marker\" data-note=\"24\">24</sup>geheel uitdelgen zal <sup class=\"note-marker\" data-note=\"25\">25</sup>van onder de hemel.</i></span>",
+                    "text": "Toen zei JAHWEH tot Mozes: Schrijf dit ter gedachtenis in een boek, en leg het in de oren van Jozua, dat Ik de gedachtenis van Amalek geheel uitdelgen zal van onder de hemel.",
+                    "html": "Toen zei JAHWEH tot Mozes: <span class=\"god-speaks\"><i>Schrijf dit ter gedachtenis <sup class=\"note-marker\" data-note=\"22\">22</sup>in een boek, <sup class=\"note-marker\" data-note=\"23\">23</sup>en leg het in de oren van Jozua, <sup class=\"note-marker\" data-note=\"e\">e</sup>dat Ik de gedachtenis van Amalek <sup class=\"note-marker\" data-note=\"24\">24</sup>geheel uitdelgen zal <sup class=\"note-marker\" data-note=\"25\">25</sup>van onder de hemel.</i></span>",
                     "sv1888": "Toen zeide de HEERE tot Mozes: Schrijf dit ter gedachtenis in een boek, en leg het in de oren van Jozua, dat Ik de gedachtenis van Amalek geheel uitdelgen zal van onder den hemel.",
                     "notes": [
                         {
@@ -11472,8 +11472,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Toen antwoordde al het volk gelijkelijk, en zei: Al wat JAHWEH gesproken heeft, zullen wij doen! En Mozes bracht de woorden van het volk weer tot JAHWEH.",
-                    "html": "Toen antwoordde al het volk gelijkelijk, en zei: <sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"direct-speech\"><i>Al wat JAHWEH gesproken heeft, zullen wij doen!</i></span> En Mozes bracht de woorden van het volk weer tot JAHWEH.",
+                    "text": "Toen antwoordde al het volk gelijkelijk, en zei: Al wat JAHWEH gesproken heeft, zullen wij doen! En Mozes bracht de woorden van het volk terug tot JAHWEH.",
+                    "html": "Toen antwoordde al het volk gelijkelijk, en zei: <sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"direct-speech\"><i>Al wat JAHWEH gesproken heeft, zullen wij doen!</i></span> En Mozes bracht de woorden van het volk terug tot JAHWEH.",
                     "sv1888": "Toen antwoordde al het volk gelijkelijk, en zeide: Al wat de HEERE gesproken heeft, zullen wij doen! En Mozes bracht de woorden des volks weder tot den HEERE.",
                     "notes": [
                         {
@@ -12067,8 +12067,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "U zult u voor die niet buigen, noch hen dienen; want Ik, JAHWEH uw God, ben een jaloers God, Die de misdaad van de vaders bezoek aan de kinderen, aan het derde, en aan het vierde geslacht van degenen, die Mij haten;",
-                    "html": "<span class=\"god-speaks\"><i>U zult u voor die niet buigen, noch <sup class=\"note-marker\" data-note=\"9\">9</sup>hen dienen; want Ik, JAHWEH uw God, ben <sup class=\"note-marker\" data-note=\"10\">10</sup>een jaloers God, Die de misdaad van de vaders bezoek aan <sup class=\"note-marker\" data-note=\"11\">11</sup>de kinderen, <sup class=\"note-marker\" data-note=\"12\">12</sup>aan het derde, en aan het vierde <sup class=\"note-marker\" data-note=\"13\">13</sup>geslacht van degenen, die Mij haten;</i></span>",
+                    "text": "U zult u voor die niet buigen, noch hen dienen; want Ik, JAHWEH uw God, ben een naijverig God, Die de misdaad van de vaders bezoek aan de kinderen, aan het derde, en aan het vierde geslacht van degenen, die Mij haten;",
+                    "html": "<span class=\"god-speaks\"><i>U zult u voor die niet buigen, noch <sup class=\"note-marker\" data-note=\"9\">9</sup>hen dienen; want Ik, JAHWEH uw God, ben <sup class=\"note-marker\" data-note=\"10\">10</sup>een naijverig God, Die de misdaad van de vaders bezoek aan <sup class=\"note-marker\" data-note=\"11\">11</sup>de kinderen, <sup class=\"note-marker\" data-note=\"12\">12</sup>aan het derde, en aan het vierde <sup class=\"note-marker\" data-note=\"13\">13</sup>geslacht van degenen, die Mij haten;</i></span>",
                     "sv1888": "Gij zult u voor die niet buigen, noch hen dienen; want Ik, de HEERE uw God, ben een ijverig God, Die de misdaad der vaderen bezoek aan de kinderen, aan het derde, en aan het vierde lid dergenen, die Mij haten;",
                     "notes": [
                         {
@@ -12080,7 +12080,7 @@
                         {
                             "marker": "10",
                             "kind": "explanatory",
-                            "text": "een jaloers God: God wordt een man van Zijn volk genoemd (Jeremia 2:2. Hosea 2:19). Afgoderij wordt ontucht genoemd (Deuteronomium 31:16. Richteren 2:17. Jeremia 3:9, 20). Daarom wordt Gods toorn over deze zonde jaloezie genoemd.",
+                            "text": "een naijverig God: God wordt een man van Zijn volk genoemd (Jeremia 2:2. Hosea 2:19). Afgoderij wordt ontucht genoemd (Deuteronomium 31:16. Richteren 2:17. Jeremia 3:9, 20). Daarom wordt Gods toorn over deze zonde jaloezie genoemd.",
                             "sv1888": "10 een ijverig God: God wordt genoemd een man zijns volks, Jer. 2:2; Hos. 2:19; afgoderij wordt hoerdom genoemd, Deut. 31:16; Richt. 2:17; Jer. 3:9, 3:20; hierom wordt Gods toorn over deze zonde genoemd jaloezie. Jeremia 2:2: Ga en roep voor de oren van Jeruzalem, zeggende: Zo zegt de HEERE: Ik gedenk der weldadigheid uwer jeugd, der liefde uwer ondertrouw, toen gij Mij nawandeldet in de woestijn, in onbezaaid land. Hosea 2:19: (En Ik zal u Mij ondertrouwen in geloof; en gij zult den HEERE kennen. Deuteronomium 31:16: En de HEERE zeide tot Mozes: Zie, gij zult slapen met uw vaderen; en dit volk zal opstaan, en nahoereren de goden der vreemden van dat land, waar het naar toe gaat, in het midden van hetzelve; en het zal Mij verlaten en vernietigen Mijn verbond, dat Ik met hetzelve gemaakt heb. Richteren 2:17: Doch zij hoorden ook niet naar hun richteren, maar hoereerden andere goden na, en bogen zich voor die; haast weken zij af van den weg, dien hun vaders gewandeld hadden, horende de geboden des HEEREN; alzo deden zij niet. Jeremia 3:9: Ja, het geschiedde, vanwege het gerucht harer hoererij, dat zij het land ontheiligde; want zij bedreef overspel met steen en met hout. Jeremia 3:20: Waarlijk, gelijk een vrouw trouwelooslijk scheidt van haar vriend, alzo hebt gijlieden trouwelooslijk tegen Mij gehandeld, gij huis Israëls! spreekt de HEERE."
                         },
                         {
@@ -12114,8 +12114,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "U zult de naam van JAHWEH, uw God niet zinloos gebruiken; want JAHWEH zal niet onschuldig houden, die Zijn naam zinloos gebruikt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>U zult de naam van JAHWEH, uw God niet <sup class=\"note-marker\" data-note=\"14\">14</sup>zinloos gebruiken; want JAHWEH zal niet <sup class=\"note-marker\" data-note=\"15\">15</sup>onschuldig houden, die Zijn naam zinloos gebruikt.</i></span>",
+                    "text": "U zult de naam van JAHWEH, uw God niet ijdel gebruiken; want JAHWEH zal niet onschuldig houden, die Zijn naam ijdel gebruikt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>U zult de naam van JAHWEH, uw God niet <sup class=\"note-marker\" data-note=\"14\">14</sup>ijdel gebruiken; want JAHWEH zal niet <sup class=\"note-marker\" data-note=\"15\">15</sup>onschuldig houden, die Zijn naam ijdel gebruikt.</i></span>",
                     "sv1888": "Gij zult den naam des HEEREN uws Gods niet ijdellijk gebruiken; want de HEERE zal niet onschuldig houden, die Zijn naam ijdellijk gebruikt.",
                     "notes": [
                         {
@@ -12127,7 +12127,7 @@
                         {
                             "marker": "14",
                             "kind": "explanatory",
-                            "text": "zinloos gebruiken: Hebreeuws: tot zinloosheid opnemen. Zie Psalm 15:3 en 16:4 en 50:16.",
+                            "text": "ijdel gebruiken: Hebreeuws: tot ijdelheid opnemen. Zie Psalm 15:3 en 16:4 en 50:16.",
                             "sv1888": "14 ijdellijk gebruiken: Hebreeuws, tot ijdelheid opnemen. Zie Ps. 15:3, en Ps. 16:4, en Ps. 50:16. Psalmen 15:3: Die met zijn tong niet achterklapt, zijn metgezellen geen kwaad doet, en geen smaadrede opneemt tegen zijn naaste; Psalmen 16:4: De smarten dergenen, die een anderen God begiftigen, zullen vermenigvuldigd worden; ik zal hun drankofferen van bloed niet offeren, en hun namen op mijn lippen niet nemen. Psalmen 50:16: Maar tot den goddeloze zegt God: Wat hebt gij Mijn inzettingen te vertellen, en neemt Mijn verbond in uw mond?"
                         },
                         {
@@ -14226,7 +14226,7 @@
                             "marker": "45",
                             "kind": "explanatory",
                             "text": "De rechters zult u niet vloeken: Zie Ex. 21:6, en versta hier, door de oversten, zowel de voorstanders van de kerk als van de politieke regering van die tijd, zoals blijkt uit de woorden van Paulus, Hand. 23:3.",
-                            "sv1888": "De goden zult gji niet vloeken: Zie Exod. 21:6 , en versta hier, door de oversten, zowel de voorstanders der kerk als der politieke regering van dien tijd, gelijk blijkt uit de woorden van Paulus, Hand. 23:3 . Exodus 21:6 : Zo zal hem zijn heer tot de goden brengen, daarna zal hij hem aan de deur, of aan den post brengen; en zijn heer zal hem met een priem zijn oor doorboren, en hij zal hem eeuwiglijk dienen. Handelingen 23:3 : Toen zeide Paulus tot hem: God zal u slaan, gij gewitte wand! Zit gij ook om mij te oordelen naar de wet, en beveelt gij, tegen de wet, dat men mij zal slaan?"
+                            "sv1888": "De goden zult gij niet vloeken: Zie Exod. 21:6 , en versta hier, door de oversten, zowel de voorstanders der kerk als der politieke regering van dien tijd, gelijk blijkt uit de woorden van Paulus, Hand. 23:3 . Exodus 21:6 : Zo zal hem zijn heer tot de goden brengen, daarna zal hij hem aan de deur, of aan den post brengen; en zijn heer zal hem met een priem zijn oor doorboren, en hij zal hem eeuwiglijk dienen. Handelingen 23:3 : Toen zeide Paulus tot hem: God zal u slaan, gij gewitte wand! Zit gij ook om mij te oordelen naar de wet, en beveelt gij, tegen de wet, dat men mij zal slaan?"
                         },
                         {
                             "marker": "i",
@@ -14491,8 +14491,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Wanneer u de os van uw vijand, of zijn dwalende ezel, ontmoet, u zult hem die geheel teruggeven.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>Wanneer u de os van uw vijand, of zijn dwalende ezel, ontmoet, u zult hem die <sup class=\"note-marker\" data-note=\"7\">7</sup>geheel teruggeven.</i></span>",
+                    "text": "Wanneer u de os van uw vijand, of zijn dwalende ezel, ontmoet, u zult hem die geheel terugbrengen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>Wanneer u de os van uw vijand, of zijn dwalende ezel, ontmoet, u zult hem die <sup class=\"note-marker\" data-note=\"7\">7</sup>geheel terugbrengen.</i></span>",
                     "sv1888": "Wanneer gij uws vijands os, of zijn dwalenden ezel, ontmoet, gij zult hem denzelven ganselijk wederbrengen.",
                     "notes": [
                         {
@@ -15152,8 +15152,8 @@
                         {
                             "marker": "41",
                             "kind": "explanatory",
-                            "text": "Mijn Naam is in het binnenste van Hem: Dat is, Hij is een waarachtig God met Mij, en wordt ook Jahweh genoemd. Zie Jer. 23:6; Joh. 10:30, 10:38; 2 Kor. 5:19, en Hebr. 1:8; idem vergelijk Joh. 14:10.",
-                            "sv1888": "Mijn Naam is in het binnenste van Hem: Dat is, Hij is een waarachtig God met Mij, zijnde ook Jehovah genoemd. Zie Jer. 23:6 ; Joh. 10:30 , 10:38 ; 2 Kor. 5:19 , en Hebr. 1:8 ; idem vergelijk Joh. 14:10 . Jeremia 23:6 : In Zijn dagen zal Juda verlost worden, en Israël zeker wonen; en dit zal Zijn naam zijn, waarmede men Hem zal noemen: De HEERE: ONZE GERECHTIGHEID. Johannes 10:30 : Ik en de Vader zijn een. Johannes 10:38 : Maar indien Ik ze doe, en zo gij Mij niet gelooft, zo gelooft de werken; opdat gij moogt bekennen en geloven, dat de Vader in Mij is, en Ik in Hem. 2 Korinthiërs 5:19 : Want God was in Christus de wereld met Zichzelven verzoenende, hun zonden hun niet toerekenende; en heeft het woord der verzoening in ons gelegd. Hebreeën 1:8 : Maar tot den Zoon zegt Hij: Uw troon, o God, is in alle eeuwigheid; de schepter Uws koninkrijks is een rechte schepter. Johannes 14:10 : Gelooft gij niet, dat Ik in den Vader ben, en de Vader in Mij is? De woorden, die Ik tot ulieden spreek, spreek Ik van Mijzelven niet, maar de Vader, Die in Mij blijft, Dezelve doet de werken."
+                            "text": "Mijn Naam is in het binnenste van Hem: Dat is, Hij is een waarachtig God met Mij, en wordt ook Jahweh genoemd. Zie Jer. 23:6; Joh. 10:30, 10:38; 2 Kor. 5:19, en Hebr. 1:8; ook vergelijk Joh. 14:10.",
+                            "sv1888": "Mijn Naam is in het binnenste van Hem: Dat is, Hij is een waarachtig God met Mij, zijnde ook Jehovah genoemd. Zie Jer. 23:6 ; Joh. 10:30 , 10:38 ; 2 Kor. 5:19 , en Hebr. 1:8 ; item vergelijk Joh. 14:10 . Jeremia 23:6 : In Zijn dagen zal Juda verlost worden, en Israël zeker wonen; en dit zal Zijn naam zijn, waarmede men Hem zal noemen: De HEERE: ONZE GERECHTIGHEID. Johannes 10:30 : Ik en de Vader zijn een. Johannes 10:38 : Maar indien Ik ze doe, en zo gij Mij niet gelooft, zo gelooft de werken; opdat gij moogt bekennen en geloven, dat de Vader in Mij is, en Ik in Hem. 2 Korinthiërs 5:19 : Want God was in Christus de wereld met Zichzelven verzoenende, hun zonden hun niet toerekenende; en heeft het woord der verzoening in ons gelegd. Hebreeën 1:8 : Maar tot den Zoon zegt Hij: Uw troon, o God, is in alle eeuwigheid; de schepter Uws koninkrijks is een rechte schepter. Johannes 14:10 : Gelooft gij niet, dat Ik in den Vader ben, en de Vader in Mij is? De woorden, die Ik tot ulieden spreek, spreek Ik van Mijzelven niet, maar de Vader, Die in Mij blijft, Dezelve doet de werken."
                         }
                     ],
                     "references": []
@@ -16134,8 +16134,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Olie voor het licht, specerijen ter zalfolie, en tot roking geurende specerijen;",
-                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup><span class=\"god-speaks\"><i>Olie voor het licht, <sup class=\"note-marker\" data-note=\"11\">11</sup>specerijen ter zalfolie, en <sup class=\"note-marker\" data-note=\"12\">12</sup>tot roking geurende specerijen;</i></span>",
+                    "text": "Olie voor het licht, specerijen ter zalfolie, en tot roking geurige specerijen;",
+                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup><span class=\"god-speaks\"><i>Olie voor het licht, <sup class=\"note-marker\" data-note=\"11\">11</sup>specerijen ter zalfolie, en <sup class=\"note-marker\" data-note=\"12\">12</sup>tot roking geurige specerijen;</i></span>",
                     "sv1888": "Olie tot den luchter, specerijen ter zalfolie, en tot roking welriekende specerijen;",
                     "notes": [
                         {
@@ -16153,7 +16153,7 @@
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "tot roking geurende specerijen: Anders, kostelijke kruiden tot reukwerk.",
+                            "text": "tot roking geurige specerijen: Anders, kostelijke kruiden tot reukwerk.",
                             "sv1888": "tot roking welriekende specerijen: Anders, kostelijke kruiden tot reukwerk."
                         }
                     ],
@@ -16814,8 +16814,8 @@
                         {
                             "marker": "50",
                             "kind": "explanatory",
-                            "text": "aan zijn zijden: Of tegen hem over. Hebreeuws, op de zijden van zijn aangezichten.",
-                            "sv1888": "aan zijn zijden: Of tegen hem over. Hebreeuws, op de zijden zijner aangezichten."
+                            "text": "aan zijn zijden: Of tegen hem over. Hebreeuws, op de zijde van zijn aangezichten.",
+                            "sv1888": "aan zijn zijden: Of tegen hem over. Hebreeuws, op de zijde zijner aangezichten."
                         }
                     ],
                     "references": []
@@ -17600,8 +17600,8 @@
                         {
                             "marker": "46",
                             "kind": "explanatory",
-                            "text": "die met goud overtrekken: Hij wil niet zeggen dat men de hele pilaar met goud zou overtrekken, maar alleen de knopen en randen; Ex. 36:38.",
-                            "sv1888": "die met goud overtrekken: Hij wil niet zeggen dat men den gehelen pilaar met goud zou overtrekken, maar alleen de knopen en randen; Exod. 36:38 . Exodus 36:38 : En de vijf pilaren daarvan, en hun haken; en hij overtrok hun hoofden en derzelver banden met goud; en hun vijf voeten waren van koper."
+                            "text": "die met goud overtrekken: Hij wil niet zeggen dat men de hele pilaren met goud zou overtrekken, maar alleen de knopen en randen; Ex. 36:38.",
+                            "sv1888": "die met goud overtrekken: Hij wil niet zeggen dat men de gehele pilaren met goud zou overtrekken, maar alleen de knopen en randen; Exod. 36:38 . Exodus 36:38 : En de vijf pilaren daarvan, en hun haken; en hij overtrok hun hoofden en derzelver banden met goud; en hun vijf voeten waren van koper."
                         }
                     ],
                     "references": []
@@ -17665,7 +17665,7 @@
                             "marker": "2",
                             "kind": "explanatory",
                             "text": "hoorns maken: Deze hoorns dienen niet alleen tot sieraad van het altaar, maar ook, zo het schijnt, om te beletten dat wat er op het altaar lag er afviel.",
-                            "sv1888": "hoornen maken: Deze hoornen dienen niet alleen tot sieraad van het altaar, maar ook, zo het schijnt, om te beletten dat hetgeen er op het altaar lag er afviel."
+                            "sv1888": "hoornen maken: Deze hoornen dienden niet alleen tot sieraad van het altaar, maar ook, zo het schijnt, om te beletten dat hetgeen er op het altaar lag er afviel."
                         },
                         {
                             "marker": "3",
@@ -18231,20 +18231,20 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En u zult de twee stenen aan de schouderbanden van de efod zetten, als stenen ter herinnering voor de Israëlieten; en Aäron zal hun namen op zijn beide schouders dragen, ter herinnering, voor het aangezicht van JAHWEH.",
-                    "html": "<span class=\"god-speaks\"><i>En u zult de twee stenen aan de schouderbanden van de efod zetten, als stenen <sup class=\"note-marker\" data-note=\"16\">16</sup>ter herinnering voor de Israëlieten; en Aäron zal hun namen op zijn beide schouders dragen, <sup class=\"note-marker\" data-note=\"17\">17</sup>ter herinnering, voor het aangezicht van JAHWEH.</i></span>",
+                    "text": "En u zult de twee stenen aan de schouderbanden van de efod zetten, als stenen ter gedachtenis voor de Israëlieten; en Aäron zal hun namen op zijn beide schouders dragen, ter gedachtenis, voor het aangezicht van JAHWEH.",
+                    "html": "<span class=\"god-speaks\"><i>En u zult de twee stenen aan de schouderbanden van de efod zetten, als stenen <sup class=\"note-marker\" data-note=\"16\">16</sup>ter gedachtenis voor de Israëlieten; en Aäron zal hun namen op zijn beide schouders dragen, <sup class=\"note-marker\" data-note=\"17\">17</sup>ter gedachtenis, voor het aangezicht van JAHWEH.</i></span>",
                     "sv1888": "En gij zult de twee stenen aan de schouderbanden des efods zetten, zijnde stenen ter gedachtenis voor de kinderen Israëls; en Aäron zal hun namen op zijn beide schouders dragen, ter gedachtenis, voor het aangezicht des HEEREN.",
                     "notes": [
                         {
                             "marker": "16",
                             "kind": "explanatory",
-                            "text": "ter herinnering voor de Israëlieten: De zin van deze woorden is, dat Aäron God de kinderen van Israël indachtig maakte, als hij voor hem stond.",
+                            "text": "ter gedachtenis voor de Israëlieten: De zin van deze woorden is, dat Aäron God de kinderen van Israël indachtig maakte, als hij voor hem stond.",
                             "sv1888": "ter gedachtenis voor de kinderen Israëls: De zin dezer woorden is, dat Aäron God den kinderen Israëls indachtig maakte, staande voor hem."
                         },
                         {
                             "marker": "17",
                             "kind": "explanatory",
-                            "text": "ter herinnering, voor het aangezicht van JAHWEH: De zin van deze woorden is, dat Aäron God de kinderen van Israël indachtig maakte, als hij voor hem stond.",
+                            "text": "ter gedachtenis, voor het aangezicht van JAHWEH: De zin van deze woorden is, dat Aäron God de kinderen van Israël indachtig maakte, als hij voor hem stond.",
                             "sv1888": "ter gedachtenis, voor het aangezicht des HEEREN: De zin dezer woorden is, dat Aäron God den kinderen Israëls indachtig maakte, staande voor hem."
                         }
                     ],
@@ -18461,8 +18461,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Zo zal Aäron de namen van de zonen van Israël dragen aan de borstlap van het gericht, op zijn hart, als hij in het heilige zal gaan, ter herinnering voor het aangezicht van JAHWEH steeds.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zal Aäron de namen van de zonen van Israël dragen aan de borstlap van het gericht, op zijn hart, als hij in het heilige zal gaan, ter herinnering voor het aangezicht van JAHWEH steeds.</i></span>",
+                    "text": "Zo zal Aäron de namen van de zonen van Israël dragen aan de borstlap van het gericht, op zijn hart, als hij in het heilige zal gaan, ter gedachtenis voor het aangezicht van JAHWEH steeds.",
+                    "html": "<span class=\"god-speaks\"><i>Zo zal Aäron de namen van de zonen van Israël dragen aan de borstlap van het gericht, op zijn hart, als hij in het heilige zal gaan, ter gedachtenis voor het aangezicht van JAHWEH steeds.</i></span>",
                     "sv1888": "Alzo zal Aäron de namen der zonen van Israël dragen aan den borstlap des gerichts, op zijn hart, als hij in het heilige zal gaan, ter gedachtenis voor het aangezicht des HEEREN geduriglijk.",
                     "notes": [],
                     "references": []
@@ -18684,20 +18684,20 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Voor de zonen van Aäron zult u ook onderkleding maken, en u zult voor hen gordels maken; ook zult u voor hen hoofddoeken maken, tot heerlijkheid en sieraad.",
-                    "html": "<span class=\"god-speaks\"><i>Voor de zonen van Aäron zult u ook <sup class=\"note-marker\" data-note=\"42\">42</sup>onderkleding maken, en u zult voor hen gordels maken; ook zult u voor hen <sup class=\"note-marker\" data-note=\"43\">43</sup>hoofddoeken maken, tot heerlijkheid en sieraad.</i></span>",
+                    "text": "Voor de zonen van Aäron zult u ook lijfrokken maken, en u zult voor hen gordels maken; ook zult u voor hen hoofddeksels maken, tot heerlijkheid en sieraad.",
+                    "html": "<span class=\"god-speaks\"><i>Voor de zonen van Aäron zult u ook <sup class=\"note-marker\" data-note=\"42\">42</sup>lijfrokken maken, en u zult voor hen gordels maken; ook zult u voor hen <sup class=\"note-marker\" data-note=\"43\">43</sup>hoofddeksels maken, tot heerlijkheid en sieraad.</i></span>",
                     "sv1888": "Voor de zonen van Aäron zult gij ook rokken maken, en gij zult voor hen gordels maken; ook zult gij voor hen mutsen maken, tot heerlijkheid en sieraad.",
                     "notes": [
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "onderkleding maken: Te weten, van fijn linnen, zoals die van de hogepriester, Ex. 39:27. Versta dit ook van de gordel en van de hoeden, of hoofddoeken, die van die van de hogepriester niet veel ongelijk waren.",
+                            "text": "lijfrokken maken: Te weten, van fijn linnen, zoals die van de hogepriester, Ex. 39:27. Versta dit ook van de gordel en van de hoeden, of hoofddeksels, die van die van de hogepriester niet veel ongelijk waren.",
                             "sv1888": "rokken maken: Te weten, van fijn linnen, gelijk die des hogepriesters, Exod. 39:27 . Versta dit ook van den gordel en van de hoeden, of mutsen, welke van die des hogepriesters niet veel ongelijk waren. Exodus 39:27 : Zij maakten ook de rokken van fijn linnen, van geweven werk, voor Aäron en voor zijn zonen;"
                         },
                         {
                             "marker": "43",
                             "kind": "explanatory",
-                            "text": "hoofddoeken maken: Of, verheven mutsjes; die aan het hoofd gebonden werden; Lev. 8:13.",
+                            "text": "hoofddeksels maken: Of, verheven mutsjes; die aan het hoofd gebonden werden; Lev. 8:13.",
                             "sv1888": "mutsen maken: Of, verheven mutsjes; die aan het hoofd gebonden werden; Lev. 8:13 . Leviticus 8:13 : Ook deed Mozes de zonen van Aäron naderen, en trok hun rokken aan, en gordde hen met een gordel, en bond hun mutsen op, gelijk als de HEERE Mozes geboden had."
                         }
                     ],
@@ -18923,16 +18923,16 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Daarna zult u zijn zonen doen naderen, en zult hen de onderkleding doen aantrekken.",
-                    "html": "<span class=\"god-speaks\"><i>Daarna zult u zijn zonen doen naderen, en zult hen de onderkleding doen aantrekken.</i></span>",
+                    "text": "Daarna zult u zijn zonen doen naderen, en zult hen de lijfrokken doen aantrekken.",
+                    "html": "<span class=\"god-speaks\"><i>Daarna zult u zijn zonen doen naderen, en zult hen de lijfrokken doen aantrekken.</i></span>",
                     "sv1888": "Daarna zult gij zijn zonen doen naderen, en zult hen de rokken doen aantrekken.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 9,
-                    "text": "En u zult hen met de gordel omgorden, namelijk Aäron en zijn zonen; en u zult hun de hoofddoeken opbinden, opdat zij het priesterambt hebben tot een eeuwige inzetting. Verder zult u de hand van Aäron vullen, en de hand van zijn zonen.",
-                    "html": "<span class=\"god-speaks\"><i>En u zult hen met de gordel omgorden, namelijk Aäron en zijn zonen; en u zult hun de hoofddoeken opbinden, opdat zij het priesterambt hebben <sup class=\"note-marker\" data-note=\"9\">9</sup>tot een eeuwige inzetting. Verder zult u de <sup class=\"note-marker\" data-note=\"10\">10</sup>hand van Aäron vullen, en de hand van zijn zonen.</i></span>",
+                    "text": "En u zult hen met de gordel omgorden, namelijk Aäron en zijn zonen; en u zult hun de hoofddeksels opbinden, opdat zij het priesterambt hebben tot een eeuwige inzetting. Verder zult u de hand van Aäron vullen, en de hand van zijn zonen.",
+                    "html": "<span class=\"god-speaks\"><i>En u zult hen met de gordel omgorden, namelijk Aäron en zijn zonen; en u zult hun de hoofddeksels opbinden, opdat zij het priesterambt hebben <sup class=\"note-marker\" data-note=\"9\">9</sup>tot een eeuwige inzetting. Verder zult u de <sup class=\"note-marker\" data-note=\"10\">10</sup>hand van Aäron vullen, en de hand van zijn zonen.</i></span>",
                     "sv1888": "En gij zult hen met den gordel omgorden, namelijk Aäron en zijn zonen; en gij zult hun de mutsen opbinden, opdat zij het priesterambt hebben tot een eeuwige inzetting. Voorts zult gij de hand van Aäron vullen, en de hand zijner zonen.",
                     "notes": [
                         {
@@ -19023,8 +19023,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "U zult ook al het vet nemen, dat het binnenste bedekt, en het net over de lever, en de beide nieren en het vet, dat daaraan is, en u zult ze aansteken op het altaar.",
-                    "html": "<span class=\"god-speaks\"><i>U zult ook al het vet nemen, dat het binnenste bedekt, en het net over de lever, en de beide nieren en het vet, dat daaraan is, en u zult ze aansteken op het altaar.</i></span>",
+                    "text": "U zult ook al het vet nemen, dat het ingewand bedekt, en het net over de lever, en de beide nieren en het vet, dat daaraan is, en u zult ze aansteken op het altaar.",
+                    "html": "<span class=\"god-speaks\"><i>U zult ook al het vet nemen, dat het ingewand bedekt, en het net over de lever, en de beide nieren en het vet, dat daaraan is, en u zult ze aansteken op het altaar.</i></span>",
                     "sv1888": "Gij zult ook al het vet nemen, hetwelk het ingewand bedekt, en het net over de lever, en beide nieren en het vet, dat aan dezelve is, en gij zult ze aansteken op het altaar.",
                     "notes": [],
                     "references": []
@@ -19099,8 +19099,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "En de ram zult u in zijn delen delen; en u zult zijn binnenste en zijn poten wassen, en op zijn delen, en op zijn hoofd leggen.",
-                    "html": "<span class=\"god-speaks\"><i>En de ram <sup class=\"note-marker\" data-note=\"16\">16</sup>zult u in zijn delen delen; en u zult zijn binnenste en zijn poten wassen, en op zijn delen, en op zijn hoofd leggen.</i></span>",
+                    "text": "En de ram zult u in zijn delen delen; en u zult zijn ingewand en zijn poten wassen, en op zijn delen, en op zijn hoofd leggen.",
+                    "html": "<span class=\"god-speaks\"><i>En de ram <sup class=\"note-marker\" data-note=\"16\">16</sup>zult u in zijn delen delen; en u zult zijn ingewand en zijn poten wassen, en op zijn delen, en op zijn hoofd leggen.</i></span>",
                     "sv1888": "En den ram zult gij in zijn delen delen; en gij zult zijn ingewand en zijn schenkelen wassen, en op zijn delen, en op zijn hoofd leggen.",
                     "notes": [
                         {
@@ -19167,8 +19167,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Daarna zult u van de ram nemen het vet en ook de staart, ook het vet, dat het binnenste bedekt, en het net van de lever en de beide nieren, met het vet, dat daaraan is, en de rechterschouder; want het is een ram van de vuloffers;",
-                    "html": "<span class=\"god-speaks\"><i>Daarna zult u van de ram nemen het vet en ook de staart, ook het vet, dat het binnenste bedekt, en <sup class=\"note-marker\" data-note=\"20\">20</sup>het net van de lever en de beide nieren, met het vet, dat daaraan is, en de rechterschouder; <sup class=\"note-marker\" data-note=\"21\">21</sup>want het is een ram <sup class=\"note-marker\" data-note=\"22\">22</sup>van de vuloffers;</i></span>",
+                    "text": "Daarna zult u van de ram nemen het vet en ook de staart, ook het vet, dat het ingewand bedekt, en het net van de lever en de beide nieren, met het vet, dat daaraan is, en de rechterschouder; want het is een ram van de vuloffers;",
+                    "html": "<span class=\"god-speaks\"><i>Daarna zult u van de ram nemen het vet en ook de staart, ook het vet, dat het ingewand bedekt, en <sup class=\"note-marker\" data-note=\"20\">20</sup>het net van de lever en de beide nieren, met het vet, dat daaraan is, en de rechterschouder; <sup class=\"note-marker\" data-note=\"21\">21</sup>want het is een ram <sup class=\"note-marker\" data-note=\"22\">22</sup>van de vuloffers;</i></span>",
                     "sv1888": "Daarna zult gij van den ram nemen het vet mitsgaders den staart, ook het vet, dat het ingewand bedekt, en het net der lever en de beide nieren, met het vet, dat aan dezelve is, en den rechterschouder; want het is een ram der vulofferen;",
                     "notes": [
                         {
@@ -19201,8 +19201,8 @@
                         {
                             "marker": "23",
                             "kind": "explanatory",
-                            "text": "geolied brood: Dat is, met olie doorweekt.",
-                            "sv1888": "geolied brood: Dat is, met olie doorweekt."
+                            "text": "geolied brood: Dat is, met olie gemengd.",
+                            "sv1888": "geolied brood: Dat is, met olie gemengd."
                         }
                     ],
                     "references": []
@@ -19858,14 +19858,14 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En Aäron zal daarop aansteken geurende specerijen; elke morgen, als hij de lampen wel zal gereedgemaakt hebben, zal hij die aansteken.",
-                    "html": "<span class=\"god-speaks\"><i>En Aäron zal daarop <sup class=\"note-marker\" data-note=\"7\">7</sup>aansteken geurende specerijen; <sup class=\"note-marker\" data-note=\"8\">8</sup>elke morgen, <sup class=\"note-marker\" data-note=\"b\">b</sup>als hij de lampen wel zal gereedgemaakt hebben, zal hij die aansteken.</i></span>",
+                    "text": "En Aäron zal daarop aansteken geurige specerijen; elke morgen, als hij de lampen wel zal gereedgemaakt hebben, zal hij die aansteken.",
+                    "html": "<span class=\"god-speaks\"><i>En Aäron zal daarop <sup class=\"note-marker\" data-note=\"7\">7</sup>aansteken geurige specerijen; <sup class=\"note-marker\" data-note=\"8\">8</sup>elke morgen, <sup class=\"note-marker\" data-note=\"b\">b</sup>als hij de lampen wel zal gereedgemaakt hebben, zal hij die aansteken.</i></span>",
                     "sv1888": "En Aäron zal daarop aansteken welriekende specerijen; allen morgen, als hij de lampen wel zal toegericht hebben, zal hij dezelve aansteken.",
                     "notes": [
                         {
                             "marker": "7",
                             "kind": "explanatory",
-                            "text": "aansteken geurende specerijen: Hebreeuws, doen roken.",
+                            "text": "aansteken geurige specerijen: Hebreeuws, doen roken.",
                             "sv1888": "aansteken welriekende specerijen: Hebreeuws, doen roken."
                         },
                         {
@@ -19927,8 +19927,8 @@
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "brandoffer, noch voedseloffer: Tot het brandoffer en voedseloffer was dit altaar verordend, waarvan Ex. 27:1, gesproken wordt.",
-                            "sv1888": "brandoffer, noch spijsoffer: Tot het brandoffer en spijsoffer was dit altaar verordineerd, waarvan Exod. 27:1 , gesproken wordt. Exodus 27:1 : Gij zult ook een altaar maken van sittimhout; vijf ellen zal de lengte zijn, en vijf ellen de breedte (vierkant zal dit altaar zijn), en drie ellen zijn hoogte."
+                            "text": "brandoffer, noch voedseloffer: Tot het brandoffer en voedseloffer was dat altaar verordend, waarvan Ex. 27:1, gesproken wordt.",
+                            "sv1888": "brandoffer, noch spijsoffer: Tot het brandoffer en spijsoffer was dat altaar verordineerd, waarvan Exod. 27:1 , gesproken wordt. Exodus 27:1 : Gij zult ook een altaar maken van sittimhout; vijf ellen zal de lengte zijn, en vijf ellen de breedte (vierkant zal dit altaar zijn), en drie ellen zijn hoogte."
                         }
                     ],
                     "references": []
@@ -20101,8 +20101,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "U dan zult het geld van de verzoeningen van de Israëlieten nemen, en zult het leggen tot de dienst van de tent van de samenkomst; en het zal de Israëlieten ter herinnering zijn, voor het aangezicht van JAHWEH, om voor uw zielen verzoening te doen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"god-speaks\"><i>U dan zult het geld van de verzoeningen van de Israëlieten nemen, en zult het leggen <sup class=\"note-marker\" data-note=\"25\">25</sup>tot de dienst van de tent van de samenkomst; en het zal de Israëlieten ter herinnering zijn, voor het aangezicht van JAHWEH, om voor uw zielen verzoening te doen.</i></span>",
+                    "text": "U dan zult het geld van de verzoeningen van de Israëlieten nemen, en zult het leggen tot de dienst van de tent van de samenkomst; en het zal de Israëlieten ter gedachtenis zijn, voor het aangezicht van JAHWEH, om voor uw zielen verzoening te doen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"god-speaks\"><i>U dan zult het geld van de verzoeningen van de Israëlieten nemen, en zult het leggen <sup class=\"note-marker\" data-note=\"25\">25</sup>tot de dienst van de tent van de samenkomst; en het zal de Israëlieten ter gedachtenis zijn, voor het aangezicht van JAHWEH, om voor uw zielen verzoening te doen.</i></span>",
                     "sv1888": "Gij dan zult het geld der verzoeningen van de kinderen Israëls nemen, en zult het leggen tot den dienst van de tent der samenkomst; en het zal den kinderen Israëls ter gedachtenis zijn, voor het aangezicht des HEEREN, om voor uw zielen verzoening te doen.",
                     "notes": [
                         {
@@ -20366,8 +20366,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Verder zei JAHWEH tot Mozes: Neem tot u geurende specerijen, mirresap, en oniche, en galban, deze geurende specerijen, en zuivere wierook; dat elk afzonderlijk zij.",
-                    "html": "Verder zei JAHWEH tot Mozes: <span class=\"god-speaks\"><i>Neem tot u geurende specerijen, <sup class=\"note-marker\" data-note=\"41\">41</sup>mirresap, en <sup class=\"note-marker\" data-note=\"42\">42</sup>oniche, en galban, deze geurende specerijen, en zuivere wierook; dat <sup class=\"note-marker\" data-note=\"43\">43</sup>elk afzonderlijk zij.</i></span>",
+                    "text": "Verder zei JAHWEH tot Mozes: Neem tot u geurige specerijen, mirresap, en oniche, en galban, deze geurige specerijen, en zuivere wierook; dat elk afzonderlijk zij.",
+                    "html": "Verder zei JAHWEH tot Mozes: <span class=\"god-speaks\"><i>Neem tot u geurige specerijen, <sup class=\"note-marker\" data-note=\"41\">41</sup>mirresap, en <sup class=\"note-marker\" data-note=\"42\">42</sup>oniche, en galban, deze geurige specerijen, en zuivere wierook; dat <sup class=\"note-marker\" data-note=\"43\">43</sup>elk afzonderlijk zij.</i></span>",
                     "sv1888": "Verder zeide de HEERE tot Mozes: Neem tot u welriekende specerijen, mirresap, en oniche, en galban, deze welriekende specerijen, en zuiveren wierook; dat elk bijzonder zij.",
                     "notes": [
                         {
@@ -20645,8 +20645,8 @@
                         {
                             "marker": "10",
                             "kind": "explanatory",
-                            "text": "Versta hier, onder de naam van ambtskleren, ook de tapijten en behangsels van de tabernakel, waarvan Ex. 26:36, gesproken wordt. Idem de deksels, waarmee men de tafel, de ark, het altaar en ander heilig gereedschap bedekte en bewond, wanneer men opbrak, en van de ene plaats naar de andere trok. Zie Num. 4:5, 4:9, 4:11, 4:12.",
-                            "sv1888": "Versta hier, onder den naam van ambtsklederen, ook de tapijten en behangsels des tabernakels, waarvan Exod. 26:36 , gesproken wordt. Idem de deksels, waarmede men de tafel, de ark, het altaar en ander heilig gereedschap bedekte en bewond, wanneer men opbrak, en van de ene plaats naar de andere trok. Zie Num. 4:5 , 4:9 , 4:11 , 4:12 . Exodus 26:36 : Gij zult ook aan de deur der tent een deksel maken, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk. Numeri 4:5 : In het optrekken des legers, zo zullen Aäron en zijn zonen komen, en den voorhang des deksels afnemen, en zullen daarmede de ark der getuigenis bedekken. Numeri 4:9 : Dan zullen zij een kleed van hemelsblauw nemen, en bedekken den kandelaar des luchters, en zijn lampen, en zijn snuiters, en zijn blusvaten, en al zijn olievaten, met welke zij aan denzelven dienen. Numeri 4:11 : En over het gouden altaar zullen zij een kleed van hemelsblauw uitspreiden, en zullen dat met een deksel van dassenvellen bedekken; en zij zullen deszelfs handbomen aanleggen. Numeri 4:12 : Zij zullen ook nemen alle gereedschap van den dienst, met hetwelk zij in het heiligdom dienen, en zullen het leggen in een kleed van hemelsblauw, en zullen hetzelve met een deksel van dassenvellen bedekken; en zij zullen het op den draagboom leggen."
+                            "text": "Versta hier, onder de naam van ambtskleren, ook de tapijten en behangsels van de tabernakel, waarvan Ex. 26:36, gesproken wordt. Ook de deksels, waarmee men de tafel, de ark, het altaar en ander heilig gereedschap bedekte en bewond, wanneer men opbrak, en van de ene plaats naar de andere trok. Zie Num. 4:5, 4:9, 4:11, 4:12.",
+                            "sv1888": "Versta hier, onder den naam van ambtsklederen, ook de tapijten en behangsels des tabernakels, waarvan Exod. 26:36 , gesproken wordt. Item de deksels, waarmede men de tafel, de ark, het altaar en ander heilig gereedschap bedekte en bewond, wanneer men opbrak, en van de ene plaats naar de andere trok. Zie Num. 4:5 , 4:9 , 4:11 , 4:12 . Exodus 26:36 : Gij zult ook aan de deur der tent een deksel maken, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk. Numeri 4:5 : In het optrekken des legers, zo zullen Aäron en zijn zonen komen, en den voorhang des deksels afnemen, en zullen daarmede de ark der getuigenis bedekken. Numeri 4:9 : Dan zullen zij een kleed van hemelsblauw nemen, en bedekken den kandelaar des luchters, en zijn lampen, en zijn snuiters, en zijn blusvaten, en al zijn olievaten, met welke zij aan denzelven dienen. Numeri 4:11 : En over het gouden altaar zullen zij een kleed van hemelsblauw uitspreiden, en zullen dat met een deksel van dassenvellen bedekken; en zij zullen deszelfs handbomen aanleggen. Numeri 4:12 : Zij zullen ook nemen alle gereedschap van den dienst, met hetwelk zij in het heiligdom dienen, en zullen het leggen in een kleed van hemelsblauw, en zullen hetzelve met een deksel van dassenvellen bedekken; en zij zullen het op den draagboom leggen."
                         },
                         {
                             "marker": "11",
@@ -20665,8 +20665,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Ook de zalfolie, en het reukwerk van geurende specerijen voor het heiligdom; naar alles, wat Ik u geboden heb, zullen zij het maken.",
-                    "html": "<span class=\"god-speaks\"><i>Ook de zalfolie, en het reukwerk van geurende specerijen voor het heiligdom; naar alles, wat Ik u geboden heb, zullen zij het maken.</i></span>",
+                    "text": "Ook de zalfolie, en het reukwerk van geurige specerijen voor het heiligdom; naar alles, wat Ik u geboden heb, zullen zij het maken.",
+                    "html": "<span class=\"god-speaks\"><i>Ook de zalfolie, en het reukwerk van geurige specerijen voor het heiligdom; naar alles, wat Ik u geboden heb, zullen zij het maken.</i></span>",
                     "sv1888": "Ook de zalfolie, en het reukwerk van welriekende specerijen voor het heiligdom; naar alles, wat Ik u geboden heb, zullen zij het maken.",
                     "notes": [],
                     "references": []
@@ -20780,8 +20780,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Hij zal tussen Mij en tussen de Israëlieten een teken in eeuwigheid zijn; omdat JAHWEH, in zes dagen, de hemel en de aarde gemaakt, en op de zevende dag gerust en Zich verfrist heeft.",
-                    "html": "<span class=\"god-speaks\"><i>Hij zal tussen Mij en tussen de Israëlieten <sup class=\"note-marker\" data-note=\"19\">19</sup>een teken in eeuwigheid zijn; <sup class=\"note-marker\" data-note=\"c\">c</sup>omdat JAHWEH, in zes dagen, de hemel en de aarde gemaakt, en op de zevende dag <sup class=\"note-marker\" data-note=\"20\">20</sup>gerust en <sup class=\"note-marker\" data-note=\"21\">21</sup>Zich verfrist heeft.</i></span>",
+                    "text": "Hij zal tussen Mij en tussen de Israëlieten een teken in eeuwigheid zijn; omdat JAHWEH, in zes dagen, de hemel en de aarde gemaakt, en op de zevende dag gerust en Zich verkwikt heeft.",
+                    "html": "<span class=\"god-speaks\"><i>Hij zal tussen Mij en tussen de Israëlieten <sup class=\"note-marker\" data-note=\"19\">19</sup>een teken in eeuwigheid zijn; <sup class=\"note-marker\" data-note=\"c\">c</sup>omdat JAHWEH, in zes dagen, de hemel en de aarde gemaakt, en op de zevende dag <sup class=\"note-marker\" data-note=\"20\">20</sup>gerust en <sup class=\"note-marker\" data-note=\"21\">21</sup>Zich verkwikt heeft.</i></span>",
                     "sv1888": "Hij zal tussen Mij en tussen de kinderen Israëls een teken in eeuwigheid zijn; dewijl de HEERE, in zes dagen, den hemel en de aarde gemaakt, en op den zevenden dag gerust en Zich verkwikt heeft.",
                     "notes": [
                         {
@@ -20805,8 +20805,8 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "verfrist heeft: God, die een geest is, wordt nimmer moe; het is een manier van spreken van de mensen genomen, die na lange en zware arbeid zich door de rust opfrissen en ademhalen.",
-                            "sv1888": "verkwikt heeft: God, die een geest is, wordt nimmer moede; het is een manier van spreken van de mensen genomen, die na langen en zwaren arbeid zich door de rust verkwikken en ademhalen."
+                            "text": "verkwikt heeft: God, die een geest is, wordt nimmer moe; het is een manier van spreken van de mensen genomen, die na lange en zware arbeid zich door de rust verkwikken en ademhalen.",
+                            "sv1888": "verkwikt heeft: God, die een geest is, wordt nimmer moede; het is dan een manier van spreken van de mensen genomen, die na langen en zwaren arbeid zich door de rust verkwikken en ademhalen."
                         }
                     ],
                     "references": [
@@ -21021,8 +21021,8 @@
                         {
                             "marker": "10",
                             "kind": "explanatory",
-                            "text": "JAHWEH een feest zijn: Aäron gebruikt hier de naam van de ware God, omdat hij die voor dit kalf wilde eren; maar evenwel was het afgoderij.",
-                            "sv1888": "HEERE een feest zijn: Aäron gebruikt hier den naam van den waren God, als willende dien voor dit kalf eren; maar evenwel was het afgoderij."
+                            "text": "JAHWEH een feest zijn: Aäron gebruikt hier de naam van de ware God, omdat hij die door dit kalf wilde eren; maar evenwel was het afgoderij.",
+                            "sv1888": "HEERE een feest zijn: Aäron gebruikt hier den naam van den waren God, als willende dien door dit kalf eren; maar evenwel was het afgoderij."
                         }
                     ],
                     "references": []
@@ -21966,8 +21966,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Toen het volk dit kwade woord hoorde, zo bedreven zij rouw; en niemand van hen deed zijn versiersel aan zich.",
-                    "html": "Toen het volk dit kwade woord hoorde, zo bedreven zij rouw; en niemand van hen deed zijn versiersel aan zich.",
+                    "text": "Toen het volk dit kwade woord hoorde, zo rouwden zij; en niemand van hen deed zijn versiersel aan zich.",
+                    "html": "Toen het volk dit kwade woord hoorde, zo rouwden zij; en niemand van hen deed zijn versiersel aan zich.",
                     "sv1888": "Toen het volk dit kwade woord hoorde, zo droegen zij leed; en niemand van hen deed zijn versiersel aan zich.",
                     "notes": [],
                     "references": []
@@ -22095,7 +22095,7 @@
                             "marker": "16",
                             "kind": "explanatory",
                             "text": "aangezicht aan aangezicht: Dat is, gemeenzaam, duidelijk, met uitgedrukte stem. Dit is een bijzonder privilege geweest, dat geen andere profeten gehad hebben; Deut. 5:4, en Deut. 34:10; Num. 12:6, 12:7, 12:8.",
-                            "sv1888": "aangezicht tot aangezicht: Dat is, gemeenzaam, duidelijk, met uitgedrukte stem. Dit is een bijzonder privilegie geweest, hetwelk geen andere profeten gehad hebben; Deut. 5:4 , en Deut. 34:10 ; Num. 12:6 , 12:7 , 12:8 . Deuteronomium 5:4 : Van aangezicht tot aangezicht heeft de HEERE met u op den berg gesproken uit het midden des vuurs, Deuteronomium 34:10 : En er stond geen profeet meer op in Israël, gelijk Mozes, dien de HEERE gekend had, van aangezicht tot aangezicht, Numeri 12:6 : En Hij zeide: Hoort nu Mijn woorden! Zo er een profeet onder u is, Ik, de HEERE, zal door een gezicht Mij aan hem bekend maken, door een droom zal Ik met hem spreken. Numeri 12:7 : Alzo is Mijn knecht Mozes niet, die in Mijn ganse huis getrouw is. Numeri 12:8 : Van mond tot mond spreek Ik met hem, en door aanzien, en niet door duistere woorden; en de gelijkenis des HEEREN aanschouwt hij; waarom dan hebt gijlieden niet gevreesd tegen Mijn knecht, tegen Mozes, te spreken?"
+                            "sv1888": "aangezicht tot aangezicht: Dat is, gemeenzaam, duidelijk, met uitgedrukte stem. Dit is een privilegie geweest, hetwelk geen andere profeten gehad hebben; Deut. 5:4 , en Deut. 34:10 ; Num. 12:6 , 12:7 , 12:8 . Deuteronomium 5:4 : Van aangezicht tot aangezicht heeft de HEERE met u op den berg gesproken uit het midden des vuurs, Deuteronomium 34:10 : En er stond geen profeet meer op in Israël, gelijk Mozes, dien de HEERE gekend had, van aangezicht tot aangezicht, Numeri 12:6 : En Hij zeide: Hoort nu Mijn woorden! Zo er een profeet onder u is, Ik, de HEERE, zal door een gezicht Mij aan hem bekend maken, door een droom zal Ik met hem spreken. Numeri 12:7 : Alzo is Mijn knecht Mozes niet, die in Mijn ganse huis getrouw is. Numeri 12:8 : Van mond tot mond spreek Ik met hem, en door aanzien, en niet door duistere woorden; en de gelijkenis des HEEREN aanschouwt hij; waarom dan hebt gijlieden niet gevreesd tegen Mijn knecht, tegen Mozes, te spreken?"
                         },
                         {
                             "marker": "17",
@@ -22812,8 +22812,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "(Want u zult u niet buigen voor een andere god; want de Naam van JAHWEH is IJveraar! een jaloers God is Hij!)",
-                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>(Want u zult u niet buigen voor een andere god; want de Naam van JAHWEH is IJveraar! een jaloers God is Hij!)</i></span>",
+                    "text": "(Want u zult u niet buigen voor een andere god; want de Naam van JAHWEH is IJveraar! een naijverig God is Hij!)",
+                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>(Want u zult u niet buigen voor een andere god; want de Naam van JAHWEH is IJveraar! een naijverig God is Hij!)</i></span>",
                     "sv1888": "(Want gij zult u niet buigen voor een anderen god; want des HEEREN Naam is IJveraar! een ijverig God is Hij!)",
                     "notes": [
                         {
@@ -23711,8 +23711,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "En olie voor het licht, en specerijen ter zalfolie, en tot roking geurende specerijen;",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"direct-speech\"><i>En olie voor het licht, en specerijen ter zalfolie, en tot roking geurende specerijen;</i></span>",
+                    "text": "En olie voor het licht, en specerijen ter zalfolie, en tot roking geurige specerijen;",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"direct-speech\"><i>En olie voor het licht, en specerijen ter zalfolie, en tot roking geurige specerijen;</i></span>",
                     "sv1888": "En olie tot den luchter, en specerijen ter zalfolie, en tot roking welriekende specerijen;",
                     "notes": [
                         {
@@ -23880,8 +23880,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "En het reukaltaar, en zijn handbomen, en de zalfolie, en het reukwerk van geurende specerijen; en de bedekking van de deur aan de deur van de tabernakel;",
-                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"direct-speech\"><i>En het <sup class=\"note-marker\" data-note=\"11\">11</sup>reukaltaar, en zijn handbomen, en de zalfolie, <sup class=\"note-marker\" data-note=\"n\">n</sup>en het reukwerk van geurende specerijen; en <sup class=\"note-marker\" data-note=\"o\">o</sup>de bedekking van de deur aan de deur van de tabernakel;</i></span>",
+                    "text": "En het reukaltaar, en zijn handbomen, en de zalfolie, en het reukwerk van geurige specerijen; en de bedekking van de deur aan de deur van de tabernakel;",
+                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"direct-speech\"><i>En het <sup class=\"note-marker\" data-note=\"11\">11</sup>reukaltaar, en zijn handbomen, en de zalfolie, <sup class=\"note-marker\" data-note=\"n\">n</sup>en het reukwerk van geurige specerijen; en <sup class=\"note-marker\" data-note=\"o\">o</sup>de bedekking van de deur aan de deur van de tabernakel;</i></span>",
                     "sv1888": "En het reukaltaar, en zijn handbomen, en de zalfolie, en het reukwerk van welriekende specerijen; en het deksel der deur aan de deur des tabernakels;",
                     "notes": [
                         {
@@ -24203,8 +24203,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "En specerijen en olie, voor het licht en tot de zalfolie, en tot roking geurende specerijen.",
-                    "html": "En specerijen en olie, <sup class=\"note-marker\" data-note=\"y\">y</sup>voor het licht en tot de zalfolie, en <sup class=\"note-marker\" data-note=\"z\">z</sup>tot roking geurende specerijen.",
+                    "text": "En specerijen en olie, voor het licht en tot de zalfolie, en tot roking geurige specerijen.",
+                    "html": "En specerijen en olie, <sup class=\"note-marker\" data-note=\"y\">y</sup>voor het licht en tot de zalfolie, en <sup class=\"note-marker\" data-note=\"z\">z</sup>tot roking geurige specerijen.",
                     "sv1888": "En specerijen en olie, tot den luchter en tot de zalfolie, en tot roking welriekende specerijen.",
                     "notes": [
                         {
@@ -25740,8 +25740,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Hij maakte ook de heilige zalfolie, en het reukwerk van de zuiverste geurende specerijen, naar apothekerswerk.",
-                    "html": "<sup class=\"note-marker\" data-note=\"x\">x</sup>Hij maakte ook de heilige zalfolie, en het reukwerk van de zuiverste geurende specerijen, naar apothekerswerk.",
+                    "text": "Hij maakte ook de heilige zalfolie, en het reukwerk van de zuiverste geurige specerijen, naar apothekerswerk.",
+                    "html": "<sup class=\"note-marker\" data-note=\"x\">x</sup>Hij maakte ook de heilige zalfolie, en het reukwerk van de zuiverste geurige specerijen, naar apothekerswerk.",
                     "sv1888": "Hij maakte ook de heilige zalfolie, en het reukwerk der zuiverste welriekende specerijen, naar apothekerswerk.",
                     "notes": [
                         {
@@ -26410,8 +26410,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En hij zette ze op de schouderbanden van de efod, tot stenen van de herinnering voor de Israëlieten, zoals JAHWEH aan Mozes geboden had.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"2\">2</sup>hij <sup class=\"note-marker\" data-note=\"f\">f</sup>zette ze op de schouderbanden van de efod, tot stenen van de herinnering voor de Israëlieten, zoals JAHWEH aan Mozes geboden had.",
+                    "text": "En hij zette ze op de schouderbanden van de efod, tot stenen van de gedachtenis voor de Israëlieten, zoals JAHWEH aan Mozes geboden had.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"2\">2</sup>hij <sup class=\"note-marker\" data-note=\"f\">f</sup>zette ze op de schouderbanden van de efod, tot stenen van de gedachtenis voor de Israëlieten, zoals JAHWEH aan Mozes geboden had.",
                     "sv1888": "En hij zette ze op de schouderbanden des efods, tot stenen der gedachtenis voor de kinderen Israëls, gelijk de HEERE aan Mozes geboden had.",
                     "notes": [
                         {
@@ -26664,8 +26664,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Zij maakten ook de onderkleding van fijn linnen, van geweven werk, voor Aäron en voor zijn zonen;",
-                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup>Zij maakten ook de onderkleding van fijn linnen, van geweven werk, voor Aäron en voor zijn zonen;",
+                    "text": "Zij maakten ook de lijfrokken van fijn linnen, van geweven werk, voor Aäron en voor zijn zonen;",
+                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup>Zij maakten ook de lijfrokken van fijn linnen, van geweven werk, voor Aäron en voor zijn zonen;",
                     "sv1888": "Zij maakten ook de rokken van fijn linnen, van geweven werk, voor Aäron en voor zijn zonen;",
                     "notes": [
                         {
@@ -26687,8 +26687,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "En de tulband van fijn linnen, en de sierlijke hoofddoeken van fijn linnen, en de linnen onderbroeken van fijn getweernd linnen;",
-                    "html": "En de tulband van fijn linnen, en de sierlijke hoofddoeken van fijn linnen, <sup class=\"note-marker\" data-note=\"m\">m</sup>en de linnen onderbroeken van fijn getweernd linnen;",
+                    "text": "En de tulband van fijn linnen, en de sierlijke hoofddeksels van fijn linnen, en de linnen onderbroeken van fijn getweernd linnen;",
+                    "html": "En de tulband van fijn linnen, en de sierlijke hoofddeksels van fijn linnen, <sup class=\"note-marker\" data-note=\"m\">m</sup>en de linnen onderbroeken van fijn getweernd linnen;",
                     "sv1888": "En den hoed van fijn linnen, en de sierlijke mutsen van fijn linnen, en de linnen onderbroeken van fijn getweernd linnen;",
                     "notes": [
                         {
@@ -26856,8 +26856,8 @@
                 },
                 {
                     "verse": 38,
-                    "text": "Verder het gouden altaar, en de zalfolie, en het reukwerk van geurende specerijen, en de bedekking van de deur van de tent.",
-                    "html": "Verder het gouden altaar, en de zalfolie, en het reukwerk van geurende specerijen, en de bedekking van de deur van de tent.",
+                    "text": "Verder het gouden altaar, en de zalfolie, en het reukwerk van geurige specerijen, en de bedekking van de deur van de tent.",
+                    "html": "Verder het gouden altaar, en de zalfolie, en het reukwerk van geurige specerijen, en de bedekking van de deur van de tent.",
                     "sv1888": "Verder het gouden altaar, en de zalfolie, en het reukwerk van welriekende specerijen, en het deksel van de deur der tent.",
                     "notes": [],
                     "references": []
@@ -27143,8 +27143,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "U zult ook zijn zonen doen naderen, en zult hun de onderkleding aantrekken.",
-                    "html": "<span class=\"god-speaks\"><i>U zult ook zijn zonen doen naderen, en zult hun de onderkleding aantrekken.</i></span>",
+                    "text": "U zult ook zijn zonen doen naderen, en zult hun de lijfrokken aantrekken.",
+                    "html": "<span class=\"god-speaks\"><i>U zult ook zijn zonen doen naderen, en zult hun de lijfrokken aantrekken.</i></span>",
                     "sv1888": "Gij zult ook zijn zonen doen naderen, en zult hun de rokken aantrekken.",
                     "notes": [],
                     "references": []
@@ -27332,8 +27332,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "En hij stak daarop aan reukwerk van geurende specerijen, zoals JAHWEH aan Mozes geboden had.",
-                    "html": "En hij stak daarop aan reukwerk van geurende specerijen, zoals JAHWEH aan Mozes geboden had.",
+                    "text": "En hij stak daarop aan reukwerk van geurige specerijen, zoals JAHWEH aan Mozes geboden had.",
+                    "html": "En hij stak daarop aan reukwerk van geurige specerijen, zoals JAHWEH aan Mozes geboden had.",
                     "sv1888": "En hij stak daarop aan reukwerk van welriekende specerijen, gelijk als de HEERE aan Mozes geboden had.",
                     "notes": [],
                     "references": []

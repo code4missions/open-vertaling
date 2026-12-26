@@ -37,6 +37,7 @@ boeken/<slug>.json          één bestand per boek: de tekst met alles wat erbij
 grondtekst/<slug>.json      de grondtekst per vers, woord voor woord
 parallelle-plaatsen.json    parallelle plaatsen per vers (UBS)
 usfm/<nr>-<CODE>.usfm       de tekst met kanttekeningen als USFM, één bestand per boek
+usx/<CODE>.usx              dezelfde tekst als USX, één bestand per boek
 osis/<nr>-<Code>.xml        dezelfde tekst als OSIS, één bestand per boek
 osis/nldov.conf             voorstel voor het .conf-bestand van een SWORD-module
 ```
@@ -134,13 +135,19 @@ vertaling vandaan komt: `ov` (uit de koppeling met de verstekst), `bron` of `red
 
 De grondtekst van de Griekse apocriefe boeken ontbreekt in deze export.
 
-### USFM en OSIS: `usfm/` en `osis/`
+### USFM, USX en OSIS: `usfm/`, `usx/` en `osis/`
 
-Voor bijbelprogramma's staat de tekst ook in de twee formaten waarin die een vertaling
-inlezen: [USFM](https://ubsicap.github.io/usfm/) 3.0 (Paratext, eBible.org) en
-[OSIS](https://wiki.crosswire.org/OSIS_Bibles) 2.1.1 (CrossWire, SWORD). Eén bestand per
-boek, met de gangbare boekcodes (`01-GEN.usfm`, `44-John.xml`). Elk OSIS-bestand is een
-volledig document en geldig volgens het schema.
+Voor bijbelprogramma's staat de tekst ook in de formaten waarin die een vertaling
+inlezen: [USFM](https://ubsicap.github.io/usfm/) 3.0 (Paratext, eBible.org),
+[USX](https://ubsicap.github.io/usx/) 3.0 (de XML-vorm van USFM: Paratext, Digital Bible
+Library) en [OSIS](https://wiki.crosswire.org/OSIS_Bibles) 2.1.1 (CrossWire, SWORD). Eén
+bestand per boek, met de gangbare boekcodes (`01-GEN.usfm`, `GEN.usx`, `44-John.xml`). Elk
+USX- en OSIS-bestand is een volledig document en geldig volgens het schema.
+
+De USX-bestanden hebben dezelfde opbouw en dezelfde markeringen als de USFM-bestanden: de
+`style` van een element is de USFM-markering uit de tabel hieronder (`<para style="s1">`,
+`<note style="f">`, `<char style="nd">`). Alleen de regels `\usfm`, `\ide` en `\rem` met
+de naam en de licentie ontbreken er.
 
 Anders dan in `boeken/` staat de tekst hier in de **standaardweergave** van de site: de
 Godsnaam als HEERE, met Jezus en Christus. Een programma neemt immers één vaste tekst op.
@@ -158,7 +165,7 @@ Godsnaam als HEERE, met Jezus en Christus. Een programma neemt immers één vast
 
 De kanttekeningen staan op de plek van hun teken in het vers; in OSIS draagt `n` het teken
 van de Statenvertaling. Niet in deze bestanden: de gangbare Statenvertaling (`sv1888`), de grondtekst, de
-parallelle plaatsen en wie er spreekt. Alles in `usfm/` en `osis/` valt dus onder CC0.
+parallelle plaatsen en wie er spreekt. Alles in `usfm/`, `usx/` en `osis/` valt dus onder CC0.
 
 De boeken volgen de indeling en de versnummers van de Statenvertaling. Bij de apocriefe
 boeken: 3 Ezra is `1ES`/`1Esd`, 4 Ezra is `2ES`/`2Esd`, Esther (apocrief) is `ESG`/`EsthGr`
