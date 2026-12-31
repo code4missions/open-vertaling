@@ -71,16 +71,16 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En daar werden in hetzelfde jaar twee oudsten uit het volk tot rechters gesteld; van wie de Heere gesproken heeft, dat ongerechtigheid uit Babylon was uitgegaan van de oudsten en rechters, die het volk schenen te regeren.",
-                    "html": "En daar werden in hetzelfde jaar twee oudsten uit het volk tot rechters gesteld; van wie de Heere gesproken heeft, dat ongerechtigheid uit Babylon was uitgegaan van de oudsten en rechters, die het volk schenen te regeren.",
-                    "sv1888": "En daar werden in hetzelfde jaar twee oudsten uit het volk tot rechters gesteld; van welke de Here gesproken heeft, dat ongerechtigheid uit Babylon was uitgegaan van de oudsten en rechters, die het volk schenen te regeren.",
+                    "text": "En daar werden in hetzelfde jaar twee oudsten uit het volk tot rechters gesteld; van wie de Heere gesproken heeft, dat ongerechtigheid uit Babylon was uitgegaan van de oudsten, de rechters, die het volk schenen te regeren.",
+                    "html": "En daar werden in hetzelfde jaar twee oudsten uit het volk tot rechters gesteld; van wie de Heere gesproken heeft, dat ongerechtigheid uit Babylon was uitgegaan van de oudsten, de rechters, die het volk schenen te regeren.",
+                    "sv1888": "En daar werden in hetzelfde jaar twee oudsten uit het volk tot rechters gesteld; van welke de Here gesproken heeft, dat ongerechtigheid uit Babylon was uitgegaan van de oudsten rechters, die het volk schenen te regeren.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 6,
-                    "text": "Deze waren steeds in het huis van Jojakim, en tot hen kwamen allen, die enige zaak voor het gericht hadden.",
-                    "html": "Deze waren steeds in het huis van Jojakim, en tot hen kwamen allen, die enige zaak voor het gericht hadden.",
+                    "text": "Deze waren steeds in het huis van Jojakim, en tot hen kwamen allen die enige zaak voor het gericht hadden.",
+                    "html": "Deze waren steeds in het huis van Jojakim, en tot hen kwamen allen die enige zaak voor het gericht hadden.",
                     "sv1888": "Deze waren gedurig in het huis van Jojakim, en tot hen kwamen allen, die enige zaak voor het gericht hadden.",
                     "notes": [],
                     "references": []
@@ -177,7 +177,7 @@
                     "verse": 18,
                     "text": "En zij deden als zij zei, en zij sloten de deuren van de hof toe, en gingen door een zijdeur om te halen wat haar was bevolen; en zij zagen de oudsten niet, omdat zij zich verstopt hadden.",
                     "html": "En zij deden als zij zei, en zij sloten de deuren van de hof toe, en gingen door een zijdeur om te halen wat haar was bevolen; en zij zagen de oudsten niet, omdat zij zich verstopt hadden.",
-                    "sv1888": "En zij deden als zij zeide, en zij sloten de deuren van de hof toe, en gingen door een zijdeur om te halen hetgeen haar was bevolen; en zij zagen de oudsten niet, omdat zij zich verstoken hadden.",
+                    "sv1888": "En zij deden als zij zeide, en zij sloten de deuren van de hof toe, en gingen door een zijdeur om te halen hetgeen haar was bevolen; en zij zagen de oudsten niet, omdat zij zich versteken hadden.",
                     "notes": [],
                     "references": []
                 },
@@ -263,9 +263,9 @@
                 },
                 {
                     "verse": 29,
-                    "text": "En zeiden tot het volk: Zend om Susanna, de dochter van Chelkias, de huisvrouw van Jojakim, en zij zonden om haar.",
-                    "html": "En zeiden tot het volk: <span class=\"direct-speech\"><i>Zend om Susanna, de dochter van Chelkias, de huisvrouw van Jojakim,</i></span> en zij zonden om haar.",
-                    "sv1888": "En zeiden tot het volk: Zend om Susanna, de dochter van Chelkias, de huisvrouw van Jojakim, en zij zonden om haar.",
+                    "text": "En zeiden voor het volk: Zend om Susanna, de dochter van Chelkias, de huisvrouw van Jojakim, en zij zonden om haar.",
+                    "html": "En zeiden voor het volk: <span class=\"direct-speech\"><i>Zend om Susanna, de dochter van Chelkias, de huisvrouw van Jojakim,</i></span> en zij zonden om haar.",
+                    "sv1888": "En zeiden voor het volk: Zend om Susanna, de dochter van Chelkias, de huisvrouw van Jojakim, en zij zonden om haar.",
                     "notes": [],
                     "references": []
                 },
@@ -375,8 +375,8 @@
                 },
                 {
                     "verse": 43,
-                    "text": "U weet dat zij leugens tegen mij getuigen, en zie ik moet sterven daar ik niets gedaan heb van wat deze tegen mij boos getuigen.",
-                    "html": "<span class=\"direct-speech\"><i>U weet dat zij leugens tegen mij getuigen, en zie ik moet sterven daar ik niets gedaan heb van wat deze tegen mij boos getuigen.</i></span>",
+                    "text": "U weet dat zij leugens tegen mij getuigen, en zie ik moet sterven terwijl ik niets gedaan heb van wat deze tegen mij boos getuigen.",
+                    "html": "<span class=\"direct-speech\"><i>U weet dat zij leugens tegen mij getuigen, en zie ik moet sterven terwijl ik niets gedaan heb van wat deze tegen mij boos getuigen.</i></span>",
                     "sv1888": "Gij weet dat zij leugens tegen mij getuigen, en zie ik moet sterven daar ik niets gedaan heb van hetgeen deze tegen mij boos getuigen.",
                     "notes": [],
                     "references": []
@@ -399,9 +399,9 @@
                 },
                 {
                     "verse": 46,
-                    "text": "En hij riep met luide stem: Ik ben rein van dit bloed;",
-                    "html": "En hij riep met luide stem: <span class=\"direct-speech\"><i>Ik ben rein van dit bloed;</i></span>",
-                    "sv1888": "En hij riep met luider stem: Ik ben rein van dit bloed;",
+                    "text": "En hij riep met luide stem: Ik ben rein van het bloed van deze;",
+                    "html": "En hij riep met luide stem: <span class=\"direct-speech\"><i>Ik ben rein van het bloed van deze;</i></span>",
+                    "sv1888": "En hij riep met luider stem: Ik ben rein van het bloed van deze;",
                     "notes": [],
                     "references": []
                 },
@@ -409,7 +409,7 @@
                     "verse": 47,
                     "text": "En het hele volk wendde zich om naar hem, en zei: Wat rede is dit die u gesproken hebt?",
                     "html": "En het hele volk wendde zich om naar hem, en zei: <span class=\"direct-speech\"><i>Wat rede is dit die u gesproken hebt?</i></span>",
-                    "sv1888": "En het ganse volk wendde zich om naar hem, en zeide: Wat rede is dit die gij gesproken hebt?",
+                    "sv1888": "En het ganse volk wendde zich om naar hem, en zeiden: Wat rede is dit die gij gesproken hebt?",
                     "notes": [],
                     "references": []
                 },
@@ -455,8 +455,8 @@
                 },
                 {
                     "verse": 53,
-                    "text": "Als u onrechtvaardige oordelen oordeelde, en de onschuldige veroordeelde, maar de schuldige losliet; daar de Heere zegt: U zult de onschuldige en rechtvaardige niet doden.",
-                    "html": "<span class=\"direct-speech\"><i>Als u onrechtvaardige oordelen oordeelde, en de onschuldige veroordeelde, maar de schuldige losliet; daar de Heere zegt: <span class=\"god-speaks\"><i>U zult de onschuldige en rechtvaardige niet doden.</i></span></i></span>",
+                    "text": "Als u onrechtvaardige oordelen oordeelde, en de onschuldige veroordeelde, maar de schuldige losliet; terwijl de Heere zegt: U zult de onschuldige en rechtvaardige niet doden.",
+                    "html": "<span class=\"direct-speech\"><i>Als u onrechtvaardige oordelen oordeelde, en de onschuldige veroordeelde, maar de schuldige losliet; terwijl de Heere zegt: <span class=\"god-speaks\"><i>U zult de onschuldige en rechtvaardige niet doden.</i></span></i></span>",
                     "sv1888": "Als gij onrechtvaardige oordelen oordeeldet, en de onschuldige veroordeeldet, maar de schuldige losliet; daar de Here zegt: Gij zult de onschuldige en rechtvaardige niet doden.",
                     "notes": [],
                     "references": []
@@ -495,9 +495,9 @@
                 },
                 {
                     "verse": 58,
-                    "text": "Nu dan zeg mij, onder wat boom hebt u haar gegrepen, daar zij met elkaar verkeerden, en hij zei: Onder een eik.",
-                    "html": "<span class=\"direct-speech\"><i>Nu dan zeg mij, onder wat boom hebt u haar gegrepen, daar zij met elkaar verkeerden,</i></span> en hij zei: <span class=\"direct-speech\"><i>Onder een eik.</i></span>",
-                    "sv1888": "Nu dan zeg mij, onder wat boom hebt gij haar gegrepen, daar zij met elkander verkeerden, en hij zeide: Onder een eik.",
+                    "text": "Nu dan zeg mij, onder wat boom hebt u hen gegrepen, terwijl zij met elkaar verkeerden, en hij zei: Onder een eik.",
+                    "html": "<span class=\"direct-speech\"><i>Nu dan zeg mij, onder wat boom hebt u hen gegrepen, terwijl zij met elkaar verkeerden,</i></span> en hij zei: <span class=\"direct-speech\"><i>Onder een eik.</i></span>",
+                    "sv1888": "Nu dan zeg mij, onder wat boom hebt gij hen gegrepen, daar zij met elkander verkeerden, en hij zeide: Onder een eik.",
                     "notes": [],
                     "references": []
                 },

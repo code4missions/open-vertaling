@@ -31,8 +31,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "De ouderling aan de uitverkoren vrouw en aan haar kinderen, die ik in waarheid liefheb, en niet alleen ik, maar ook allen, die de waarheid gekend hebben;",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>De ouderling aan de <sup class=\"note-marker\" data-note=\"2\">2</sup>uitverkoren <sup class=\"note-marker\" data-note=\"3\">3</sup>vrouw en aan haar kinderen, <sup class=\"note-marker\" data-note=\"4\">4</sup>die ik <sup class=\"note-marker\" data-note=\"5\">5</sup>in waarheid liefheb, en niet alleen ik, maar ook <sup class=\"note-marker\" data-note=\"6\">6</sup>allen, die <sup class=\"note-marker\" data-note=\"7\">7</sup>de waarheid gekend hebben;",
+                    "text": "De ouderling aan de uitverkoren vrouw en aan haar kinderen, die ik in waarheid liefheb, en niet alleen ik, maar ook allen die de waarheid gekend hebben;",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>De ouderling aan de <sup class=\"note-marker\" data-note=\"2\">2</sup>uitverkoren <sup class=\"note-marker\" data-note=\"3\">3</sup>vrouw en aan haar kinderen, <sup class=\"note-marker\" data-note=\"4\">4</sup>die ik <sup class=\"note-marker\" data-note=\"5\">5</sup>in waarheid liefheb, en niet alleen ik, maar ook <sup class=\"note-marker\" data-note=\"6\">6</sup>allen die <sup class=\"note-marker\" data-note=\"7\">7</sup>de waarheid gekend hebben;",
                     "sv1888": "De ouderling aan de uitverkoren vrouwe en aan haar kinderen, die ik in waarheid liefheb, en niet alleen ik, maar ook allen, die de waarheid gekend hebben;",
                     "notes": [
                         {
@@ -68,7 +68,7 @@
                         {
                             "marker": "6",
                             "kind": "explanatory",
-                            "text": "allen, die: Namelijk die in die plaats wonen en u kennen.",
+                            "text": "allen die: Namelijk die in die plaats wonen en u kennen.",
                             "sv1888": "6 allen, die: Namelijk die in die plaats wonen en u kennen."
                         },
                         {
@@ -301,8 +301,8 @@
                         {
                             "marker": "22",
                             "kind": "explanatory",
-                            "text": "de antichrist: Zie 1 Joh. 4:3.",
-                            "sv1888": "22 de antichrist: Zie 1 Joh. 4:3. 1 Johannes 4:3: En alle geest, die niet belijdt, dat Jezus Christus in het vlees gekomen is, die is uit God niet; maar dit is de geest van den antichrist, welken geest gij gehoord hebt, dat komen zal, en is nu alrede in de wereld."
+                            "text": "de antichrist: Zie ook 1 Joh. 4:3.",
+                            "sv1888": "22 de antichrist: Zie ook 1 Joh. 4:3. 1 Johannes 4:3: En alle geest, die niet belijdt, dat Jezus Christus in het vlees gekomen is, die is uit God niet; maar dit is de geest van den antichrist, welken geest gij gehoord hebt, dat komen zal, en is nu alrede in de wereld."
                         },
                         {
                             "marker": "d",
@@ -436,7 +436,7 @@
                             "marker": "34",
                             "kind": "explanatory",
                             "text": "Wees gegroet: Grieks, chairein; dat is, blij zijn. Zie de aantekeningen Jak. 1:1.",
-                            "sv1888": "34 Zijt gegroet: Grieks chairein; dat is, blijde zin. Zie de aantekeningen Jak. 1:1. Jakobus 1:1: Jakobus, een dienstknecht van God en van den Heere Jezus Christus; aan de twaalf stammen, die in de verstrooiing zijn: zaligheid."
+                            "sv1888": "34 Zijt gegroet: Grieks chairein; dat is, blijde zijn. Zie de aantekeningen Jak. 1:1. Jakobus 1:1: Jakobus, een dienstknecht van God en van den Heere Jezus Christus; aan de twaalf stammen, die in de verstrooiing zijn: zaligheid."
                         },
                         {
                             "marker": "e",
@@ -472,7 +472,7 @@
                 {
                     "verse": 11,
                     "text": "Want die tot hem zegt: Wees gegroet, die heeft gemeenschap aan zijn boze werken.",
-                    "html": "Want die tot hem zegt: <span class=\"direct-speech\"><i>Wees gegroet, <sup class=\"note-marker\" data-note=\"35\">35</sup></i></span>die heeft gemeenschap aan zijn <sup class=\"note-marker\" data-note=\"36\">36</sup>boze werken.",
+                    "html": "Want die tot hem zegt: <span class=\"direct-speech\"><i>Wees gegroet,</i></span> <sup class=\"note-marker\" data-note=\"35\">35</sup>die heeft gemeenschap aan zijn <sup class=\"note-marker\" data-note=\"36\">36</sup>boze werken.",
                     "sv1888": "Want die tot hem zegt: Zijt gegroet, die heeft gemeenschap aan zijn boze werken.",
                     "notes": [
                         {

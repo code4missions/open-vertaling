@@ -41,7 +41,7 @@
                     "verse": 2,
                     "text": "Wie zal het zand van de zee en de druppels van de regen en de dagen van de eeuwen tellen?",
                     "html": "Wie zal het zand van de zee en de druppels van de regen en de dagen van de eeuwen tellen?",
-                    "sv1888": "Wie zal het zand der zee en de droppelen van de regen en de dagen der eeuwen tellen?",
+                    "sv1888": "Wie zal het zand der zee en de droppelen van de regen en de dagen der eeuw tellen?",
                     "notes": [],
                     "references": []
                 },
@@ -57,7 +57,7 @@
                     "verse": 4,
                     "text": "De wijsheid is eer dan alle dingen geschapen, en het verstand van de kloekheid is van de eeuwen af.",
                     "html": "De wijsheid is eer dan alle dingen geschapen, en het verstand van de kloekheid is van de eeuwen af.",
-                    "sv1888": "De wijsheid is eer dan alle dingen geschapen, en het verstand der kloekheid is van de eeuwen af.",
+                    "sv1888": "De wijsheid is eer dan alle dingen geschapen, en het verstand der kloekheid is van de eeuw af.",
                     "notes": [],
                     "references": []
                 },
@@ -73,7 +73,7 @@
                     "verse": 6,
                     "text": "Aan wie is de wortel van de wijsheid geopenbaard geweest? en wie heeft haar kloeke werken gekend?",
                     "html": "Aan wie is de wortel van de wijsheid geopenbaard geweest? en wie heeft haar kloeke werken gekend?",
-                    "sv1888": "Wie is de wortel der wijsheid ontdekt geweest? en wie heeft haar kloeke werken gekend?",
+                    "sv1888": "Wien is de wortel der wijsheid ontdekt geweest? en wie heeft haar kloeke werken gekend?",
                     "notes": [],
                     "references": []
                 },
@@ -167,16 +167,16 @@
                 },
                 {
                     "verse": 18,
-                    "text": "De kroon van de wijsheid is de Heere vrezen, en doet voortspruiten vrede en volkomen gezondheid, en de roem verbreidt Hem voor degenen, die Hem liefhebben.",
-                    "html": "De kroon van de wijsheid is de Heere vrezen, en doet voortspruiten vrede en volkomen gezondheid, en de roem verbreidt Hem voor degenen, die Hem liefhebben.",
+                    "text": "De kroon van de wijsheid is de Heere vrezen, en doet voortspruiten vrede en volkomen gezondheid, en de roem verbreidt Hem voor degenen die Hem liefhebben.",
+                    "html": "De kroon van de wijsheid is de Heere vrezen, en doet voortspruiten vrede en volkomen gezondheid, en de roem verbreidt Hem voor degenen die Hem liefhebben.",
                     "sv1888": "De kroon der wijsheid is de Here vrezen, doende voort spruiten vrede en volkomen gezondheid, en de roem verbreidt hem voor degenen, die hem liefhebben.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 19,
-                    "text": "De wijsheid giet de wetenschap en de kennis van het verstand uit als een plasregen en verhoogt de heerlijkheid van degenen, die haar vasthouden.",
-                    "html": "De wijsheid giet de wetenschap en de kennis van het verstand uit als een plasregen en verhoogt de heerlijkheid van degenen, die haar vasthouden.",
+                    "text": "De wijsheid giet de wetenschap en de kennis van het verstand uit als een plasregen en verhoogt de heerlijkheid van degenen die haar vasthouden.",
+                    "html": "De wijsheid giet de wetenschap en de kennis van het verstand uit als een plasregen en verhoogt de heerlijkheid van degenen die haar vasthouden.",
                     "sv1888": "De wijsheid giet de wetenschap en de kennis van het verstand uit als een plasregen en verhoogt de heerlijkheid der genen, die haar vasthouden.",
                     "notes": [],
                     "references": []
@@ -361,7 +361,7 @@
                     "verse": 7,
                     "text": "U die de Heere vreest, geloof Hem, en uw loon zal u in geen geval ontvallen.",
                     "html": "U die de Heere vreest, geloof Hem, en uw loon zal u in geen geval ontvallen.",
-                    "sv1888": "Gij die de Here vreest, gelooft hem, en uw loon zal u geenszins ontvallen.",
+                    "sv1888": "Gij die de Here vreest, gelooft hem, en uw loon zal geenszins ontvallen.",
                     "notes": [],
                     "references": []
                 },
@@ -377,7 +377,7 @@
                     "verse": 9,
                     "text": "U die de Heere vreest, verwacht Zijn barmhartigheid en wijk niet af, opdat u niet valt.",
                     "html": "U die de Heere vreest, verwacht Zijn barmhartigheid en wijk niet af, opdat u niet valt.",
-                    "sv1888": "Gij die de Here vreest, verbiedt zijn barmhartigheid en wijkt niet af, opdat gij niet valt.",
+                    "sv1888": "Gij die de Here vreest, verbeidt zijn barmhartigheid en wijkt niet af, opdat gij niet valt.",
                     "notes": [],
                     "references": []
                 },
@@ -441,7 +441,7 @@
                     "verse": 17,
                     "text": "Wat zult u doen, als de Heere u bezoeken zal?",
                     "html": "Wat zult u doen, als de Heere u bezoeken zal?",
-                    "sv1888": "Wat zult gij doen, als u de Here bezoeken zal?",
+                    "sv1888": "Wat zult gij toch doen, als u de Here bezoeken zal?",
                     "notes": [],
                     "references": []
                 },
@@ -567,8 +567,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Wie de Heere vreest zal zijn vader eren, zal als heren dienen degenen, die hem verwekt hebben.",
-                    "html": "Wie de Heere vreest zal zijn vader eren, zal als heren dienen degenen, die hem verwekt hebben.",
+                    "text": "Wie de Heere vreest zal zijn vader eren, zal als heren dienen degenen die hem verwekt hebben.",
+                    "html": "Wie de Heere vreest zal zijn vader eren, zal als heren dienen degenen die hem verwekt hebben.",
                     "sv1888": "Wie de Here vreest zal zijn vader eren, zal als heren dienen degenen, die hem gegenereerd hebben.",
                     "notes": [],
                     "references": []
@@ -649,7 +649,7 @@
                     "verse": 17,
                     "text": "In de dag van de verdrukking zal aan u gedacht worden, zoals mooi weer het ijs, zo zullen uw zonden versmelten.",
                     "html": "In de dag van de verdrukking zal aan u gedacht worden, zoals mooi weer het ijs, zo zullen uw zonden versmelten.",
-                    "sv1888": "In de dag der verdrukking zal aan u gedacht worden, gelijk schoon weder het ijs, zo zullen uw zonden versmelten.",
+                    "sv1888": "In de dag der verdrukking zal aan u gedacht worden, gelijk schoon weder op het ijs, zo zullen uw zonden versmelten.",
                     "notes": [],
                     "references": []
                 },
@@ -737,7 +737,7 @@
                     "verse": 28,
                     "text": "Een hard hart zal bezwaard worden met moeite, en de zondaar zal zonden, op zonden ophopen.",
                     "html": "Een hard hart zal bezwaard worden met moeite, en de zondaar zal zonden, op zonden ophopen.",
-                    "sv1888": "Een hard hart zal bezwaard worden met moeite, en de zon daar zal zonden, op zonden ophopen.",
+                    "sv1888": "Een hard hart zal bezwaard worden met moeite, en de zondaar zal zonden op zonden ophopen.",
                     "notes": [],
                     "references": []
                 },
@@ -745,7 +745,7 @@
                     "verse": 29,
                     "text": "Als ongeluk over de hoogmoedige gebracht wordt, zo is daar geen genezing; zijn aanslagen zullen ontworteld worden, want een plant van de boosheid is in hem ingeworteld.",
                     "html": "Als ongeluk over de hoogmoedige gebracht wordt, zo is daar geen genezing; zijn aanslagen zullen ontworteld worden, want een plant van de boosheid is in hem ingeworteld.",
-                    "sv1888": "Als ongeluk over de hovaardigen gebracht wordt, zo is daar geen genezing; zijn aanslagen zullen ontworteld worden, want een plant der boosheid is in hem ingeworteld.",
+                    "sv1888": "Als ongeluk over de hovaardige gebracht wordt, zo is daar geen genezing; zijn aanslagen zullen ontworteld worden, want een plant der boosheid is in hem ingeworteld.",
                     "notes": [],
                     "references": []
                 },
@@ -767,8 +767,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "En de Heere, Die de weldaden vergeldt, gedenkt aan deze in het toekomende, en hij zal in de tijd van zijn val een steunsel vinden.",
-                    "html": "En de Heere, Die de weldaden vergeldt, gedenkt aan deze in het toekomende, en hij zal in de tijd van zijn val een steunsel vinden.",
+                    "text": "En de Heere, Die de weldaden vergeldt, gedenkt aan deze in de toekomst, en hij zal in de tijd van zijn val een steunsel vinden.",
+                    "html": "En de Heere, Die de weldaden vergeldt, gedenkt aan deze in de toekomst, en hij zal in de tijd van zijn val een steunsel vinden.",
                     "sv1888": "En de Here, die de weldaden vergeldt, gedenkt aan deze in het toekomende, en hij zal in de tijd van zijn val een steunsel vinden.",
                     "notes": [],
                     "references": []
@@ -833,7 +833,7 @@
                     "verse": 5,
                     "text": "Van de behoeftige keer uw ogen niet af, en geef niemand oorzaak u te vervloeken.",
                     "html": "Van de behoeftige keer uw ogen niet af, en geef niemand oorzaak u te vervloeken.",
-                    "sv1888": "Van de behoeftige keer uw ogen niet af, en geef niemand oorzaak u te vervloeken.",
+                    "sv1888": "Van de behoeftige keer uw oog niet af, en geef niemand oorzaak u te vervloeken.",
                     "notes": [],
                     "references": []
                 },
@@ -1063,8 +1063,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Wees niet stout met uw tong, en lui en slap in uw werken.",
-                    "html": "Wees niet stout met uw tong, en lui en slap in uw werken.",
+                    "text": "Wees niet roekeloos met uw tong, en lui en slap in uw werken.",
+                    "html": "Wees niet roekeloos met uw tong, en lui en slap in uw werken.",
                     "sv1888": "Zijt niet stout met uw tong, en lui en slap in uw werken.",
                     "notes": [],
                     "references": []
@@ -1573,7 +1573,7 @@
         },
         {
             "chapter": 7,
-            "summary": "1 Vermaningen tegen ongerechtigheid, 4 tegen eergierigheid, 7 eigendunk, 10 onbarmhartigheid, 12 leugen, 14 veel gepraat, 15 en tegen verachting van de landbouw, 17 vermaningen tot nederigheid. 18 Tot het onderhouden van oude vriendschap. 19 Over een goede huisvrouw. 20 Over een trouwe dienstknecht. 22 Tot toezicht over zijn vee. 23 Over zijn kinderen. 27 Tot het eren van vader en moeder. 29 Van God en zijn priesters. 34 Tot hulp aan armen, treurenden en zieken, 38 en tot gedachtenis aan zijn levenseinde.",
+            "summary": "1 Vermaningen tegen ongerechtigheid, 4 tegen eerzucht, 7 eigendunk, 10 onbarmhartigheid, 12 leugen, 14 veel gepraat, 15 en tegen verachting van de landbouw, 17 vermaningen tot nederigheid. 18 Tot het onderhouden van oude vriendschap. 19 Over een goede huisvrouw. 20 Over een trouwe dienstknecht. 22 Tot toezicht over zijn vee. 23 Over zijn kinderen. 27 Tot het eren van vader en moeder. 29 Van God en zijn priesters. 34 Tot hulp aan armen, treurenden en zieken, 38 en tot gedachtenis aan zijn levenseinde.",
             "headings": [
                 {
                     "verse": 1,
@@ -1669,7 +1669,7 @@
                     "verse": 10,
                     "text": "Wees niet kleinmoedig in uw gebed, en verzuim niet liefdegaven te geven.",
                     "html": "Wees niet kleinmoedig in uw gebed, en verzuim niet liefdegaven te geven.",
-                    "sv1888": "Wees niet kleinmoedig in uw gebed, en verzuim niet aalmoezen te geven.",
+                    "sv1888": "Wees niet kleinmoedig in uw gebed, en verzuim niet aalmoes te geven.",
                     "notes": [],
                     "references": []
                 },
@@ -1733,7 +1733,7 @@
                     "verse": 18,
                     "text": "Verwissel uw vriend niet om een middelmatig ding, het zij wat het wil, noch een oprechte broer om goud uit Ofir.",
                     "html": "Verwissel uw vriend niet om een middelmatig ding, het zij wat het wil, noch een oprechte broer om goud uit Ofir.",
-                    "sv1888": "Verwissel uw vriend niet om enig middelmatig ding, het zij wat het wil, noch een oprechte broeder om goud uit Ofir.",
+                    "sv1888": "Verwissel uw vriend niet om enig middelmatig ding, het zij ook wat het wil, noch een oprechte broeder om goud uit Ofir.",
                     "notes": [],
                     "references": []
                 },
@@ -1853,7 +1853,7 @@
                     "verse": 33,
                     "text": "En de gaven van de schouders, en de offergave van de heiliging, en de eerstelingen van de heilige dingen.",
                     "html": "En de gaven van de schouders, en de offergave van de heiliging, en de eerstelingen van de heilige dingen.",
-                    "sv1888": "En de gaven der schouderen, en de offerande der heiliging, en de eerstelingen der heilige dingen.",
+                    "sv1888": "En de gave der schouderen, en de offerande der heiliging, en de eerstelingen der heilige dingen.",
                     "notes": [],
                     "references": []
                 },
@@ -2059,8 +2059,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Wandel niet met een stoute, opdat hij u niet bezwaart, want hij zal naar zijn wil doen, en u zou door zijn dwaasheid mee vergaan.",
-                    "html": "Wandel niet met een stoute, opdat hij u niet bezwaart, want hij zal naar zijn wil doen, en u zou door zijn dwaasheid mee vergaan.",
+                    "text": "Wandel niet met een roekeloze, opdat hij u niet bezwaart, want hij zal naar zijn wil doen, en u zou door zijn dwaasheid mee vergaan.",
+                    "html": "Wandel niet met een roekeloze, opdat hij u niet bezwaart, want hij zal naar zijn wil doen, en u zou door zijn dwaasheid mee vergaan.",
                     "sv1888": "Wandel niet met een stoute, opdat hij u niet bezware, want hij zal naar zijn wil doen, en gij zoudt door zijn dwaasheid mee vergaan.",
                     "notes": [],
                     "references": []
@@ -2253,7 +2253,7 @@
                     "verse": 17,
                     "text": "En als u tot hem komt zo vergrijp u niet, opdat hij u niet meteen uw leven beneemt.",
                     "html": "En als u tot hem komt zo vergrijp u niet, opdat hij u niet meteen uw leven beneemt.",
-                    "sv1888": "En indien gij tot hem komt zo vergrijp u niet, opdat bij u niet terstond uw leven beneme.",
+                    "sv1888": "En indien gij tot hem komt zo vergrijp u niet, opdat hij u niet terstond uw leven beneme.",
                     "notes": [],
                     "references": []
                 },
@@ -2413,7 +2413,7 @@
                     "verse": 12,
                     "text": "Want wanneer een mens sterft, zo beërft hij kruipende en wilde dieren en wormen.",
                     "html": "Want wanneer een mens sterft, zo beërft hij kruipende en wilde dieren en wormen.",
-                    "sv1888": "Want wanneer een mens sterft, zo beërft hij kruipende en wild gedierte en wormen.",
+                    "sv1888": "Want wanneer een mens sterft, zo beërft hij kruipende en wilde gedierten en wormen.",
                     "notes": [],
                     "references": []
                 },
@@ -2483,8 +2483,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "De trots is niet geschapen in de mensen, noch de grimmige toorn in degenen, die van vrouwen geboren zijn.",
-                    "html": "De trots is niet geschapen in de mensen, noch de grimmige toorn in degenen, die van vrouwen geboren zijn.",
+                    "text": "De trots is niet geschapen in de mensen, noch de grimmige toorn in degenen die van vrouwen geboren zijn.",
+                    "html": "De trots is niet geschapen in de mensen, noch de grimmige toorn in degenen die van vrouwen geboren zijn.",
                     "sv1888": "De hovaardigheid is niet geschapen in de mensen, noch de grimmige toorn in degenen, die van vrouwen geboren zijn.",
                     "notes": [],
                     "references": []
@@ -2509,7 +2509,7 @@
                     "verse": 24,
                     "text": "De vrees voor de Heere is een heerschappij ook voor het lot, maar hardheid en trots is een wegwerping van de heerschappij.",
                     "html": "De vrees voor de Heere is een heerschappij ook voor het lot, maar hardheid en trots is een wegwerping van de heerschappij.",
-                    "sv1888": "De vreze des Heren is een heerschappij ook voor het lot, maar hardigheid en hovaardigheid is een wegwerping der heer schappij.",
+                    "sv1888": "De vreze des Heren is een heerschappij ook voor het lot, maar hardigheid en hovaardigheid is een wegwerping der heerschappij.",
                     "notes": [],
                     "references": []
                 },
@@ -2589,7 +2589,7 @@
                     "verse": 34,
                     "text": "Die geëerd wordt in armoede, hoeveel te meer ook in rijkdom. En die in rijkdom ongeëerd is, hoeveel te meer in armoede.",
                     "html": "Die geëerd wordt in armoede, hoeveel te meer ook in rijkdom. En die in rijkdom ongeëerd is, hoeveel te meer in armoede.",
-                    "sv1888": "Die geëerd wordt in armoede, hoeveel te meer ook in rijk dom. En die in rijkdom ongeëerd is, hoeveel te meer in ar moede.",
+                    "sv1888": "Die geëerd wordt in armoede, hoeveel te meer ook in rijkdom. En die in rijkdom ongeëerd is, hoeveel te meer in armoede.",
                     "notes": [],
                     "references": []
                 }
@@ -2693,7 +2693,7 @@
                     "verse": 10,
                     "text": "Mijn kind, bemoei u niet met vele dingen, want als u veel aanneemt, u zult niet onschuldig zijn; en als u ze nastreeft, zo zult u ze niet bereiken; en u zult in geen geval ontvluchten als u vlucht.",
                     "html": "Mijn kind, bemoei u niet met vele dingen, want als u veel aanneemt, u zult niet onschuldig zijn; en als u ze nastreeft, zo zult u ze niet bereiken; en u zult in geen geval ontvluchten als u vlucht.",
-                    "sv1888": "Mijn kind, bemoei u niet met vele dingen, want indien gij veel aanneemt, gij zult niet onschuldig zijn; en indien gij ze najaagt, zo zult gij ze niet bereiken; en gij zult geenszins ont vlieden als gij vliedt.",
+                    "sv1888": "Mijn kind, bemoei u niet met vele dingen, want indien gij veel aanneemt, gij zult niet onschuldig zijn; en indien gij ze najaagt, zo zult gij ze niet bereiken; en gij zult geenszins ontvlieden als gij vliedt.",
                     "notes": [],
                     "references": []
                 },
@@ -2717,7 +2717,7 @@
                     "verse": 13,
                     "text": "En verheft zijn hoofd van het verderven; en velen die dat aanschouwen, verwonderen zich over hem.",
                     "html": "En verheft zijn hoofd van het verderven; en velen die dat aanschouwen, verwonderen zich over hem.",
-                    "sv1888": "En verheft zijn hoofd van het verderven; en velen dat aan schouwende, verwonderen zich over hem.",
+                    "sv1888": "En verheft zijn hoofd van het verderven; en velen dat aanschouwende, verwonderen zich over hem.",
                     "notes": [],
                     "references": []
                 },
@@ -2757,7 +2757,7 @@
                     "verse": 18,
                     "text": "Menigeen is er die rijk wordt door zijn opmerken en spaarzaamheid, en dit is nu zijn deel van zijn loon.",
                     "html": "Menigeen is er die rijk wordt door zijn opmerken en spaarzaamheid, en dit is nu zijn deel van zijn loon.",
-                    "sv1888": "Menigeen is er die rijk wordt door zijn opmerken en spaarzaamheid, en dit is nu zijn deel van zijn loon.",
+                    "sv1888": "Menigeen is er die rijk wordt door zijn opmerken en spaarzaamheid, en dit is zijn deel van zijn loon.",
                     "notes": [],
                     "references": []
                 },
@@ -2787,8 +2787,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Want het is in de ogen van de Heere licht, snel en onvoorziens een arme rijk te maken.",
-                    "html": "Want het is in de ogen van de Heere licht, snel en onvoorziens een arme rijk te maken.",
+                    "text": "Want het is in de ogen van de Heere licht, snel en onverwacht een arme rijk te maken.",
+                    "html": "Want het is in de ogen van de Heere licht, snel en onverwacht een arme rijk te maken.",
                     "sv1888": "Want het is in de ogen des Heren licht, snel en onvoorziens een arme rijk te maken.",
                     "notes": [],
                     "references": []
@@ -2861,7 +2861,7 @@
                     "verse": 31,
                     "text": "Zoals een gevangen veldhoen in een kooi, zo is het hart van de hoogmoedige, en zoals een bespieder die daarover komt om te doen vallen.",
                     "html": "Zoals een gevangen veldhoen in een kooi, zo is het hart van de hoogmoedige, en zoals een bespieder die daarover komt om te doen vallen.",
-                    "sv1888": "Gelijk een gevangen veldhoen in een kooi, alzo is het hart des hovaardigen, en gelijk een bespieden die daarover komt om te doen vallen.",
+                    "sv1888": "Gelijk een gevangen veldhoen in een kooi, alzo is het hart des hovaardigen, en gelijk een bespieder die daarover komt om te doen vallen.",
                     "notes": [],
                     "references": []
                 },
@@ -2935,9 +2935,9 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Die in het kwade voortgaat, hem zal het niet wèl gaan, noch degene, die geen liefdegaven terzijde legt.",
-                    "html": "Die in het kwade voortgaat, hem zal het niet wèl gaan, noch degene, die geen liefdegaven terzijde legt.",
-                    "sv1888": "Die in het kwade voortgaat, die zal het niet wèl gaan, noch degene, die geen aalmoezen ter zijde legt.",
+                    "text": "Die in het kwade voortgaat, hem zal het niet wèl gaan, noch degene die geen liefdegaven terzijde legt.",
+                    "html": "Die in het kwade voortgaat, hem zal het niet wèl gaan, noch degene die geen liefdegaven terzijde legt.",
+                    "sv1888": "Die in het kwade voortgaat, die zal het niet wèl gaan, noch degene, die geen aalmoes ter zijde legt.",
                     "notes": [],
                     "references": []
                 },
@@ -2953,7 +2953,7 @@
                     "verse": 5,
                     "text": "Doe de nederige goed, en geef de goddeloze niet. Onthoud hem uw brood, en geef hem niet, opdat hij u daardoor niet overweldigt, want dubbel kwaad zal u overkomen voor al het goede, dat u hem gedaan zult hebben.",
                     "html": "Doe de nederige goed, en geef de goddeloze niet. Onthoud hem uw brood, en geef hem niet, opdat hij u daardoor niet overweldigt, want dubbel kwaad zal u overkomen voor al het goede, dat u hem gedaan zult hebben.",
-                    "sv1888": "Doe de nederige goed, en geef de goddeloze niet. Onthoud hem uw brood, en geef hem niet, opdat hij u daardoor niet overweldige, want dubbel kwaad zal u overkomen voor al het goede, dat gij hem gedaan zult hebben.",
+                    "sv1888": "Doe de nederige goed, en geef de goddeloze niet. Onthoud hem uw brood, en geef het hem niet, opdat hij u daardoor niet overweldige, want dubbel kwaad zal u overkomen voor al het goede, dat gij hem gedaan zult hebben.",
                     "notes": [],
                     "references": []
                 },
@@ -2961,14 +2961,14 @@
                     "verse": 6,
                     "text": "Want ook de Allerhoogste haat de zondaars, en de godvrezende zal Hij wreken, maar hen bewaart Hij tot de krachtige dag van de wraak. Geef degene die vroom is, en neem u de zondaar niet aan.",
                     "html": "Want ook de Allerhoogste haat de zondaars, en de godvrezende zal Hij wreken, maar hen bewaart Hij tot de krachtige dag van de wraak. Geef degene die vroom is, en neem u de zondaar niet aan.",
-                    "sv1888": "Want ook de Allerhoogste haat de zondaars, en de godvrezende zal hij wreken, maar genen bewaart hij tot de krachtige dag der wraak. Geef degene die vroom is, en neem u de zondaar niet aan.",
+                    "sv1888": "Want ook de Allerhoogste haat de zondaars, en de godvrezende zal hij wreken, maar genen bewaart hij tot de krachtige dag hunner wraak. Geef degene die vroom is, en neem u de zondaar niet aan.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 7,
-                    "text": "In voorspoed wordt de vriend niet uitgeworpen, en de vijand wordt niet verborgen in tegenslag.",
-                    "html": "In voorspoed wordt de vriend niet uitgeworpen, en de vijand wordt niet verborgen in tegenslag.",
+                    "text": "In voorspoed wordt de vriend niet uitgeworpen, en de vijand wordt niet verborgen in tegenspoed.",
+                    "html": "In voorspoed wordt de vriend niet uitgeworpen, en de vijand wordt niet verborgen in tegenspoed.",
                     "sv1888": "In voorspoed wordt de vriend niet uitgeworpen, en de vijand wordt niet verborgen in tegenspoed.",
                     "notes": [],
                     "references": []
@@ -2999,16 +2999,16 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Als hij zou vernederd worden, en gekromd gaan, bedwing uzelf, en wees op uw hoede voor hem, en u zult hem zijn als die een spiegel heeft afgeveegd, en zult bemerken, dat hij die niet tot het einde toe verroest maken kan.",
-                    "html": "Als hij zou vernederd worden, en gekromd gaan, bedwing uzelf, en wees op uw hoede voor hem, en u zult hem zijn als die een spiegel heeft afgeveegd, en zult bemerken, dat hij die niet tot het einde toe verroest maken kan.",
+                    "text": "Als hij zou vernederd worden, en gekromd gaan, bedwing uzelf, en wees op uw hoede voor hem, en u zult hem zijn als die een spiegel heeft afgeveegd, en zult merken, dat hij die niet tot het einde toe verroest maken kan.",
+                    "html": "Als hij zou vernederd worden, en gekromd gaan, bedwing uzelf, en wees op uw hoede voor hem, en u zult hem zijn als die een spiegel heeft afgeveegd, en zult merken, dat hij die niet tot het einde toe verroest maken kan.",
                     "sv1888": "Indien hij zou vernederd worden, en gekromd gaan, bedwing uzelf, en wacht u van hem, en gij zult hem zijn als die een spiegel heeft afgeveegd, en zult gewaar worden, dat hij die niet tot het einde toe verroest maken kan.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 12,
-                    "text": "Stel hem niet naast u, opdat hij niet te eniger tijd u omkeert, en zichzelf stelt op uw plaats, en zet hem niet aan uw rechterzijde, dat hij niet te eniger tijd uw zitplaats zoekt in te nemen, en u ten laatste mijn woorden bemerkt, en vanwege mijn rede doorstoken wordt.",
-                    "html": "Stel hem niet naast u, opdat hij niet te eniger tijd u omkeert, en zichzelf stelt op uw plaats, en zet hem niet aan uw rechterzijde, dat hij niet te eniger tijd uw zitplaats zoekt in te nemen, en u ten laatste mijn woorden bemerkt, en vanwege mijn rede doorstoken wordt.",
+                    "text": "Stel hem niet naast u, opdat hij niet te eniger tijd u omkeert, en zichzelf stelt op uw plaats, en zet hem niet aan uw rechterzijde, dat hij niet te eniger tijd uw zitplaats zoekt in te nemen, en u ten laatste mijn woorden inziet, en vanwege mijn rede doorstoken wordt.",
+                    "html": "Stel hem niet naast u, opdat hij niet te eniger tijd u omkeert, en zichzelf stelt op uw plaats, en zet hem niet aan uw rechterzijde, dat hij niet te eniger tijd uw zitplaats zoekt in te nemen, en u ten laatste mijn woorden inziet, en vanwege mijn rede doorstoken wordt.",
                     "sv1888": "Stel hem niet nevens u, opdat hij niet te eniger tijd u omgekeerd hebbende, zichzelf stelle op uw plaats, en zet hem niet aan uw rechterzijde, dat hij niet te eniger tijd zoeke uw zitplaats in te nemen, en gij ten laatste mijn woorden gewaar wordt, en vanwege mijn rede doorstoken wordt.",
                     "notes": [],
                     "references": []
@@ -3095,8 +3095,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Neem in uw leven geen last op, die u te zwaar is, en heb geen gemeenschap met degene, die sterker en rijker is dan u.",
-                    "html": "Neem in uw leven geen last op, die u te zwaar is, en heb geen gemeenschap met degene, die sterker en rijker is dan u.",
+                    "text": "Neem in uw leven geen last op, die u te zwaar is, en heb geen gemeenschap met degene die sterker en rijker is dan u.",
+                    "html": "Neem in uw leven geen last op, die u te zwaar is, en heb geen gemeenschap met degene die sterker en rijker is dan u.",
                     "sv1888": "Neem in uw leven geen last op, die u te zwaar is, en heb geen gemeenschap met degene, die sterker en rijker is dan gij.",
                     "notes": [],
                     "references": []
@@ -3121,7 +3121,7 @@
                     "verse": 5,
                     "text": "Als u hem kunt bevorderlijk zijn, zal hij u te werk stellen, maar als u verachtert, zal hij u onderdrukken.",
                     "html": "Als u hem kunt bevorderlijk zijn, zal hij u te werk stellen, maar als u verachtert, zal hij u onderdrukken.",
-                    "sv1888": "Indien gij hem kunt bevorderlijk zijn, zal hij u te werk stel len, maar indien gij verachtert, zal hij u onderdrukken.",
+                    "sv1888": "Indien gij hem kunt bevorderlijk zijn, zal hij u te werk stellen, maar indien gij verachtert, zal hij u onderdrukken.",
                     "notes": [],
                     "references": []
                 },
@@ -3185,7 +3185,7 @@
                     "verse": 13,
                     "text": "Tracht niet met hem te spreken, en betrouw op zijn vele woorden niet, want met veel te spreken zal hij u verzoeken, en al toelachend zal hij uw geheime zaken onderzoeken.",
                     "html": "Tracht niet met hem te spreken, en betrouw op zijn vele woorden niet, want met veel te spreken zal hij u verzoeken, en al toelachend zal hij uw geheime zaken onderzoeken.",
-                    "sv1888": "Tracht niet met hem te spreken, en betrouw op zijn vele woorden niet, want met veel te spreken zal hij u verzoeken, en al toelachende zal hij uw heimelijke zaken onderzoeken.",
+                    "sv1888": "Tracht niet met hem te spreken, en betrouw op zijn vele woorden niet, want met veel te spreken zal hij u verzoeken, en als toelachende zal hij uw heimelijke zaken onderzoeken.",
                     "notes": [],
                     "references": []
                 },
@@ -3239,8 +3239,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Wat gemeenschap zal een wolf hebben met een lam? zo is een zondaar tegen degene, die de Heere vreest.",
-                    "html": "Wat gemeenschap zal een wolf hebben met een lam? zo is een zondaar tegen degene, die de Heere vreest.",
+                    "text": "Wat gemeenschap zal een wolf hebben met een lam? zo is een zondaar tegen degene die de Heere vreest.",
+                    "html": "Wat gemeenschap zal een wolf hebben met een lam? zo is een zondaar tegen degene die de Heere vreest.",
                     "sv1888": "Wat gemeenschap zal een wolf hebben met een lam? zo is een zondaar tegen degene, die de Here vreest.",
                     "notes": [],
                     "references": []
@@ -3279,8 +3279,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Wanneer een rijke struikelt, zo heeft hij velen, die hem ophelpen; heeft hij onbetamelijke dingen gesproken, men rechtvaardigt hem evenwel.",
-                    "html": "Wanneer een rijke struikelt, zo heeft hij velen, die hem ophelpen; heeft hij onbetamelijke dingen gesproken, men rechtvaardigt hem evenwel.",
+                    "text": "Wanneer een rijke struikelt, zo heeft hij velen die hem ophelpen; heeft hij onbetamelijke dingen gesproken, men rechtvaardigt hem evenwel.",
+                    "html": "Wanneer een rijke struikelt, zo heeft hij velen die hem ophelpen; heeft hij onbetamelijke dingen gesproken, men rechtvaardigt hem evenwel.",
                     "sv1888": "Wanneer een rijke struikelt, zo heeft hij velen, die hem ophelpen; heeft hij onbetamelijke dingen gesproken, men recht vaardigt hem evenwel.",
                     "notes": [],
                     "references": []
@@ -3363,9 +3363,9 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zalig is hij, die zijn ziel niet verdoemt, en die niet vervalt van zijn hoop, die hij op de Heere heeft.",
-                    "html": "Zalig is hij, die zijn ziel niet verdoemt, en die niet vervalt van zijn hoop, die hij op de Heere heeft.",
-                    "sv1888": "Zalig is hij, die zijn ziel niet verdoemt, en die niet vervalt van zijn hoop, die hij op de Here heeft.",
+                    "text": "Zalig is hij die door zijn ziel niet verdoemd wordt, en die niet vervalt van zijn hoop, die hij op de Heere heeft.",
+                    "html": "Zalig is hij die door zijn ziel niet verdoemd wordt, en die niet vervalt van zijn hoop, die hij op de Heere heeft.",
+                    "sv1888": "Zalig is hij, dien zijn ziel niet verdoemt, en die niet vervalt van zijn hoop, die hij op de Here heeft.",
                     "notes": [],
                     "references": []
                 },
@@ -3533,7 +3533,7 @@
                     "verse": 23,
                     "text": "Wie door haar vensters heenziet, en bij haar deuren toehoort,",
                     "html": "Wie door haar vensters heenziet, en bij haar deuren toehoort,",
-                    "sv1888": "Wie door haar vensters heenziet, en bij haar deuren toehoort,",
+                    "sv1888": "Wie door haar vensters heen inziet, en bij haar deuren toehoort,",
                     "notes": [],
                     "references": []
                 },
@@ -3599,8 +3599,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Zij zal hem spijzen met brood van het verstand, en met water van de wijsheid zal zij hem drenken.",
-                    "html": "Zij zal hem spijzen met brood van het verstand, en met water van de wijsheid zal zij hem drenken.",
+                    "text": "Zij zal hem voeden met brood van het verstand, en met water van de wijsheid zal zij hem te drinken geven.",
+                    "html": "Zij zal hem voeden met brood van het verstand, en met water van de wijsheid zal zij hem te drinken geven.",
                     "sv1888": "Zij zal hem spijzen met brood des verstands, en met water der wijsheid zal zij hem drenken.",
                     "notes": [],
                     "references": []
@@ -3697,7 +3697,7 @@
                     "verse": 15,
                     "text": "En heeft gezegd: Als u wilt, u zult de geboden houden en het geloof om te doen wat Mij behaagt.",
                     "html": "En heeft gezegd: <span class=\"god-speaks\"><i>Als u wilt, u zult de geboden houden en het geloof om te doen wat Mij behaagt.</i></span>",
-                    "sv1888": "En heeft gezegd: Indien gij wilt, gij zult de geboden houden en het geloof om te doen hetgeen mij behaagt.",
+                    "sv1888": "En heeft gezegd: Indien gij wilt, gij zult de geboden houden en het geloof om te doen hetgeen mij wel behaagt.",
                     "notes": [],
                     "references": []
                 },
@@ -3729,7 +3729,7 @@
                     "verse": 19,
                     "text": "En Zijn ogen zijn op degenen die Hem vrezen, en Hij zal kennis nemen van alle werken van de mens.",
                     "html": "En Zijn ogen zijn op degenen die Hem vrezen, en Hij zal kennis nemen van alle werken van de mens.",
-                    "sv1888": "En zijn ogen zijn op degenen die hem vrezen, en hij zal kennis nemen van alle werken des mensen.",
+                    "sv1888": "En zijn ogen zijn op degenen die hem vrezen, en hij zal kennis nemen van alle werken der mensen.",
                     "notes": [],
                     "references": []
                 },
@@ -3905,7 +3905,7 @@
                     "verse": 18,
                     "text": "Zie, de hemel, en de hemel van de hemel, de afgrond en de aarde, en wat daarin is, zullen in Zijn bezoeking bewogen worden; de hele wereld die geweest is, en is, die is door Zijn wil.",
                     "html": "Zie, de hemel, en de hemel van de hemel, de afgrond en de aarde, en wat daarin is, zullen in Zijn bezoeking bewogen worden; de hele wereld die geweest is, en is, die is door Zijn wil.",
-                    "sv1888": "Ziet, de hemel, en de de hemel des hemels, de afgrond en de aarde, en hetgeen daarin is, zullen in zijn bezoeking bewogen worden; de ganse wereld die geweest is, en is, die is door zijn wil.",
+                    "sv1888": "Ziet, de hemel, en de hemel des hemels, de afgrond en de aarde, en hetgeen daarin is, zullen in zijn bezoeking bewogen worden; de ganse wereld die geweest is, en is, die is door zijn wil.",
                     "notes": [],
                     "references": []
                 },
@@ -3969,7 +3969,7 @@
                     "verse": 26,
                     "text": "Want door het oordeel van de Heere zijn Zijn werken van het begin en van dat zij gemaakt zijn, heeft Hij hun delen onderscheiden.",
                     "html": "Want door het oordeel van de Heere zijn Zijn werken van het begin en van dat zij gemaakt zijn, heeft Hij hun delen onderscheiden.",
-                    "sv1888": "Want door des Heren oordeel zijn zijn werken van het begin en van dat zij gemaakt zijn, heeft hij hun delen onder scheiden.",
+                    "sv1888": "Want door des Heren oordeel zijn zijn werken van het begin en van dat zij gemaakt zijn, heeft hij hun delen onderscheiden.",
                     "notes": [],
                     "references": []
                 },
@@ -3977,7 +3977,7 @@
                     "verse": 27,
                     "text": "Hij heeft Zijn werken versierd in eeuwigheid, hun beginselen door Zijn hand in alle geslachten; zij hebben geen honger gehad, en zijn niet vermoeid geweest in zijn maakselen, en zijn niet bezweken van zijn werken, niet één heeft zijn naaste verdrukt;",
                     "html": "Hij heeft Zijn werken versierd in eeuwigheid, hun beginselen door Zijn hand in alle geslachten; zij hebben geen honger gehad, en zijn niet vermoeid geweest in zijn maakselen, en zijn niet bezweken van zijn werken, niet één heeft zijn naaste verdrukt;",
-                    "sv1888": "Hij heeft zijn werken versierd in eeuwigheid, hun beginselen door zijn hand in alle geslachten; zij hebben geen honger gehad, en zijn niet vermoeid geweest in zijn maakselen, en zijn niet be zweken van zijn werken, niet een heeft zijn naaste verdrukt;",
+                    "sv1888": "Hij heeft zijn werken versierd in eeuwigheid, hun beginselen door zijn hand in alle geslachten; zij hebben geen honger gehad, en zijn niet vermoeid geweest in zijn maakselen, en zijn niet bezweken van zijn werken, niet een heeft zijn naaste verdrukt;",
                     "notes": [],
                     "references": []
                 },
@@ -4001,7 +4001,7 @@
                     "verse": 30,
                     "text": "Hij bedekt het leven van alle dieren, en in haar keren zij terug.",
                     "html": "Hij bedekt het leven van alle dieren, en in haar keren zij terug.",
-                    "sv1888": "Hij bedekt het leven van alle gedierte, en in baar keren zij weder.",
+                    "sv1888": "Zij bedekt het leven van alle gedierte, en in haar keren zij weder.",
                     "notes": [],
                     "references": []
                 }
@@ -4065,7 +4065,7 @@
                     "verse": 5,
                     "text": "En voor het zesde heeft Hij hun het vernuft geschonken, en deelde Zijn gaven uit, en voor het zevende, de spraak, die is een uitlegging van Zijn werken.",
                     "html": "En voor het zesde heeft Hij hun het vernuft geschonken, en deelde Zijn gaven uit, en voor het zevende, de spraak, die is een uitlegging van Zijn werken.",
-                    "sv1888": "En voor het zesde heeft hij hun het vernuft geschonken, uit delende zijn gaven, en voor het zevende, de spraak, welke is een uitlegging zijner werken.",
+                    "sv1888": "En voor het zesde heeft hij hun het vernuft geschonken, uitdelende zijn gaven, en voor het zevende, de spraak, welke is een uitlegging zijner werken.",
                     "notes": [],
                     "references": []
                 },
@@ -4095,9 +4095,9 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Hij heeft hun nog toegelegd wetenschap, en hun de wet van het leven tot een erfdeel gegeven, opdat zij zouden verstaan, dat zij nu sterfelijk zijn.",
-                    "html": "Hij heeft hun nog toegelegd wetenschap, en hun de wet van het leven tot een erfdeel gegeven, opdat zij zouden verstaan, dat zij nu sterfelijk zijn.",
-                    "sv1888": "Hij heeft hun nog toegelegd wetenschap, en hun de wet des levens tot een erfdeel gegeven, opdat zij zouden verstaan, dat zij nu sterfelijk zijn.",
+                    "text": "Hij heeft hun toegelegd wetenschap, en hun de wet van het leven tot een erfdeel gegeven, opdat zij zouden verstaan, dat zij nu sterfelijk zijn.",
+                    "html": "Hij heeft hun toegelegd wetenschap, en hun de wet van het leven tot een erfdeel gegeven, opdat zij zouden verstaan, dat zij nu sterfelijk zijn.",
+                    "sv1888": "Hij heeft hun toegelegd wetenschap, en hun de wet des levens tot een erfdeel gegeven, opdat zij zouden verstaan, dat zij nu sterfelijk zijn.",
                     "notes": [],
                     "references": []
                 },
@@ -4137,7 +4137,7 @@
                     "verse": 14,
                     "text": "Want in de verdeling van de volken van de hele aarde heeft Hij over elk volk een overste gesteld, maar Israël nam Hij tot Zijn deel aan, die, als Zijn eerstgeborene, de tucht opvoedt, en Hij deelt hem mee het licht van de liefde, en begeeft hem niet.",
                     "html": "Want in de verdeling van de volken van de hele aarde heeft Hij over elk volk een overste gesteld, maar Israël nam Hij tot Zijn deel aan, die, als Zijn eerstgeborene, de tucht opvoedt, en Hij deelt hem mee het licht van de liefde, en begeeft hem niet.",
-                    "sv1888": "Want in de verdeling der volken van het ganse aardrijk heeft bij over elk volk een overste gesteld, maar Israël nam hij tot zijn deel aan, welke, zijnde zijn eerstgeborene, de tucht op voedt, en hij deelt hem mede het licht der liefde, en begeeft hem niet.",
+                    "sv1888": "Want in de verdeling der volken van het ganse aardrijk heeft hij over elk volk een overste gesteld, maar Israël nam hij tot zijn deel aan, welke, zijnde zijn eerstgeborene, de tucht opvoedt, en hij deelt hem mede het licht der liefde, en begeeft hem niet.",
                     "notes": [],
                     "references": []
                 },
@@ -4169,7 +4169,7 @@
                     "verse": 18,
                     "text": "Maar de boetvaardige heeft Hij gegeven terug te keren, en heeft tot Zich geroepen die de volharding verlieten.",
                     "html": "Maar de boetvaardige heeft Hij gegeven terug te keren, en heeft tot Zich geroepen die de volharding verlieten.",
-                    "sv1888": "Doch de boetvaardige heeft bij gegeven weder te keren, en heeft tot zich geroepen die de lijdzaamheid verlieten.",
+                    "sv1888": "Doch de boetvaardige heeft hij gegeven weder te keren, en heeft tot zich geroepen die de lijdzaamheid verlieten.",
                     "notes": [],
                     "references": []
                 },
@@ -4207,9 +4207,9 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Van een dode, als die van een die niet meer is, gaat de dankzegging verloren.",
-                    "html": "Van een dode, als die van een die niet meer is, gaat de dankzegging verloren.",
-                    "sv1888": "Van een dode, als die van een die niet meer is, gaat de dankzegging verloren.",
+                    "text": "Van een dode, als van een die niet meer is, gaat de dankzegging verloren.",
+                    "html": "Van een dode, als van een die niet meer is, gaat de dankzegging verloren.",
+                    "sv1888": "Van een dode, als van een die niet meer is, gaat de dankzegging verloren.",
                     "notes": [],
                     "references": []
                 },
@@ -4289,7 +4289,7 @@
                     "verse": 2,
                     "text": "De Heere is alleen rechtvaardig, en daar is geen ander dan Hij; Hij heeft de wereld gebouwd met de span van Zijn hand, en alle dingen zijn Zijn wil gehoorzaam. Want Hij is een koning van alle dingen door Zijn kracht, onderscheiden daarin wat heilig is van het onheilige.",
                     "html": "De Heere is alleen rechtvaardig, en daar is geen ander dan Hij; Hij heeft de wereld gebouwd met de span van Zijn hand, en alle dingen zijn Zijn wil gehoorzaam. Want Hij is een koning van alle dingen door Zijn kracht, onderscheiden daarin wat heilig is van het onheilige.",
-                    "sv1888": "De Here is alleen rechtvaardig, en daar is geen ander dan hij; hij heeft de wereld gebouwd met de span zijner hand, en alle dingen zijn zijn wil gehoorzaam. Want hij is een koning aller dingen door zijn kracht, onderscheiden daarin hetgeen heilig is van het onheilige.",
+                    "sv1888": "De Here is alleen rechtvaardig, en daar is geen ander dan hij; hij heeft de wereld gebouwd met de span zijner hand, en alle dingen zijn zijn wil gehoorzaam. Want hij is een koning aller dingen door zijn kracht, onderscheidende daarin hetgeen heilig is van het onheilige.",
                     "notes": [],
                     "references": []
                 },
@@ -4319,8 +4319,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Wanneer de mens zal hebben voltooid, dan begint hij, en wanneer hij zal opgehouden hebben, dan zal hem nog ontbreken.",
-                    "html": "Wanneer de mens zal hebben voltooid, dan begint hij, en wanneer hij zal opgehouden hebben, dan zal hem nog ontbreken.",
+                    "text": "Wanneer de mens klaar zal zijn, dan begint hij, en wanneer hij zal opgehouden hebben, dan zal hem nog ontbreken.",
+                    "html": "Wanneer de mens klaar zal zijn, dan begint hij, en wanneer hij zal opgehouden hebben, dan zal hem nog ontbreken.",
                     "sv1888": "Wanneer de mens zal hebben voleindigd, dan begint hij, en wanneer hij zal opgehouden hebben, dan zal hem nog ontbreken.",
                     "notes": [],
                     "references": []
@@ -4383,8 +4383,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Hij ontfermt Zich over degenen, die onderwijzing aannemen, en die zich zeer haasten tot Zijn oordelen.",
-                    "html": "Hij ontfermt Zich over degenen, die onderwijzing aannemen, en die zich zeer haasten tot Zijn oordelen.",
+                    "text": "Hij ontfermt Zich over degenen die onderwijzing aannemen, en die zich zeer haasten tot Zijn oordelen.",
+                    "html": "Hij ontfermt Zich over degenen die onderwijzing aannemen, en die zich zeer haasten tot Zijn oordelen.",
                     "sv1888": "Hij ontfermt zich over degenen, die onderwijzing aannemen, en die zich zeer haasten tot zijn oordelen.",
                     "notes": [],
                     "references": []
@@ -4447,9 +4447,9 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Laat u niet hinderen uw belofte te betalen op de juiste tijd, en verwijl niet tot aan de dood rechtvaardig te worden.",
-                    "html": "Laat u niet hinderen uw belofte te betalen op de juiste tijd, en verwijl niet tot aan de dood rechtvaardig te worden.",
-                    "sv1888": "Laat u niet hinderen uw belofte te betalen ter bekwamer tijd, en verwijl niet tot aan de dood rechtvaardig te worden.",
+                    "text": "Laat u niet hinderen uw gelofte te betalen op de juiste tijd, en verwijl niet tot aan de dood rechtvaardig te worden.",
+                    "html": "Laat u niet hinderen uw gelofte te betalen op de juiste tijd, en verwijl niet tot aan de dood rechtvaardig te worden.",
+                    "sv1888": "Laat u niet hinderen uw gelofte te betalen ter bekwamer tijd, en verwijl niet tot aan de dood rechtvaardig te worden.",
                     "notes": [],
                     "references": []
                 },
@@ -4535,8 +4535,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Word niet arm door gelagen te maken van ontleend geld, daar u niets hebt in de beurs, want anders zult u een spion zijn van uw eigen leven, waar men van spreken zal.",
-                    "html": "Word niet arm door gelagen te maken van ontleend geld, daar u niets hebt in de beurs, want anders zult u een spion zijn van uw eigen leven, waar men van spreken zal.",
+                    "text": "Word niet arm door gelagen te maken van ontleend geld, terwijl u niets hebt in de beurs, want anders zult u een spion zijn van uw eigen leven, waar men van spreken zal.",
+                    "html": "Word niet arm door gelagen te maken van ontleend geld, terwijl u niets hebt in de beurs, want anders zult u een spion zijn van uw eigen leven, waar men van spreken zal.",
                     "sv1888": "Word niet arm, makende gelagen van ontleend geld, daar gij niets hebt in de beurs, want anders zult gij een verspieder zijn van uw eigen leven, waar men van spreken zal.",
                     "notes": [],
                     "references": []
@@ -4575,8 +4575,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Wijn en vrouwen doen de verstandigen afvallen, en wie de hoeren aanhangt, die wordt stout.",
-                    "html": "Wijn en vrouwen doen de verstandigen afvallen, en wie de hoeren aanhangt, die wordt stout.",
+                    "text": "Wijn en vrouwen doen de verstandigen afvallen, en wie de hoeren aanhangt, die wordt roekeloos.",
+                    "html": "Wijn en vrouwen doen de verstandigen afvallen, en wie de hoeren aanhangt, die wordt roekeloos.",
                     "sv1888": "Wijn en vrouwen doen de verstandigen afvallen, en wie de hoeren aanhangt, die wordt stout.",
                     "notes": [],
                     "references": []
@@ -4599,8 +4599,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Wie zich verheugt in het kwaaddoen, zal verdoemd worden, maar wie de hartstochten wederstaat, die kroont zijn leven.",
-                    "html": "Wie zich verheugt in het kwaaddoen, zal verdoemd worden, maar wie de hartstochten wederstaat, die kroont zijn leven.",
+                    "text": "Wie zich verheugt in het kwaaddoen, zal verdoemd worden, maar wie de hartstochten weerstaat, die kroont zijn leven.",
+                    "html": "Wie zich verheugt in het kwaaddoen, zal verdoemd worden, maar wie de hartstochten weerstaat, die kroont zijn leven.",
                     "sv1888": "Wie zich verheugt in het kwaaddoen, zal verdoemd worden, maar wie de wellusten wederstaat, die kroont zijn leven.",
                     "notes": [],
                     "references": []
@@ -4711,9 +4711,9 @@
                 },
                 {
                     "verse": 19,
-                    "text": "De vrees voor de Heere is de hele wijsheid, en in alle wijsheid is de onderhouding van de wet, en kennis van Zijn almogendheid. Een huisknecht die zegt tot zijn heer: Zoals het u behaagt zal ik niet doen, als hij het daarna doet, vertoornt degene, die hem voedt.",
-                    "html": "De vrees voor de Heere is de hele wijsheid, en in alle wijsheid is de onderhouding van de wet, en kennis van Zijn almogendheid. Een huisknecht die zegt tot zijn heer: <span class=\"direct-speech\"><i>Zoals het u behaagt zal ik niet doen,</i></span> als hij het daarna doet, vertoornt degene, die hem voedt.",
-                    "sv1888": "De vreze van de Here komende, is de gehele wijsheid, en in alle wijsheid is de onderhouding der wet, en kennis zijner almogendheid. Een huisknecht zeggende tot zijn heer: Gelijk het u behaagt zal ik niet doen, indien hij het daarna doet, ver toornt degene, die hem voedt.",
+                    "text": "De vrees voor de Heere is de hele wijsheid, en in alle wijsheid is de onderhouding van de wet, en kennis van Zijn almogendheid. Een huisknecht die zegt tot zijn heer: Zoals het u behaagt zal ik niet doen, als hij het daarna doet, vertoornt toch degene die hem voedt.",
+                    "html": "De vrees voor de Heere is de hele wijsheid, en in alle wijsheid is de onderhouding van de wet, en kennis van Zijn almogendheid. Een huisknecht die zegt tot zijn heer: <span class=\"direct-speech\"><i>Zoals het u behaagt zal ik niet doen,</i></span> als hij het daarna doet, vertoornt toch degene die hem voedt.",
+                    "sv1888": "De vreze van de Here komende, is de gehele wijsheid, en in alle wijsheid is de onderhouding der wet, en kennis zijner almogendheid. Een huisknecht zeggende tot zijn heer: Gelijk het u behaagt zal ik niet doen, indien hij het daarna doet, vertoornt toch degene, die hem voedt.",
                     "notes": [],
                     "references": []
                 },
@@ -4735,8 +4735,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Wie het aan verstand ontbreekt, en bevreesd is, die is beter dan degene, die overvloedig is in kloekheid, en de wet van de Allerhoogste overtreedt.",
-                    "html": "Wie het aan verstand ontbreekt, en bevreesd is, die is beter dan degene, die overvloedig is in kloekheid, en de wet van de Allerhoogste overtreedt.",
+                    "text": "Wie het aan verstand ontbreekt, en bevreesd is, die is beter dan degene die overvloedig is in kloekheid, en de wet van de Allerhoogste overtreedt.",
+                    "html": "Wie het aan verstand ontbreekt, en bevreesd is, die is beter dan degene die overvloedig is in kloekheid, en de wet van de Allerhoogste overtreedt.",
                     "sv1888": "Die het aan verstand ontbreekt, en bevreesd is, die is beter dan degene, die overvloedig is in kloekheid, en de wet des Allerhoogsten overtreedt.",
                     "notes": [],
                     "references": []
@@ -4759,8 +4759,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Hij bukt het aangezicht, en maakt de dove; als u hem niet bemerkt, zal hij u voorkomen om kwaad te doen.",
-                    "html": "Hij bukt het aangezicht, en maakt de dove; als u hem niet bemerkt, zal hij u voorkomen om kwaad te doen.",
+                    "text": "Hij bukt het aangezicht, en maakt de dove; als u hem niet opmerkt, zal hij u voorkomen om kwaad te doen.",
+                    "html": "Hij bukt het aangezicht, en maakt de dove; als u hem niet opmerkt, zal hij u voorkomen om kwaad te doen.",
                     "sv1888": "Hij bukt het aangezicht, en maakt de dove; indien gij hem niet gewaar wordt, zal hij u voorkomen om kwaad te doen.",
                     "notes": [],
                     "references": []
@@ -4783,9 +4783,9 @@
                 },
                 {
                     "verse": 28,
-                    "text": "De kleding van de man, en het lachen van de tanden, en de gang van de mensen, verkondigen wat hij voor een is.",
-                    "html": "De kleding van de man, en het lachen van de tanden, en de gang van de mensen, verkondigen wat hij voor een is.",
-                    "sv1888": "De kleding des mans, en het lachen der tanden, en de gang der mensen, verkondigen wat hij voor een is.",
+                    "text": "De kleding van de man, en het lachen van de tanden, en de gang van de mens, verkondigen wat hij voor een is.",
+                    "html": "De kleding van de man, en het lachen van de tanden, en de gang van de mens, verkondigen wat hij voor een is.",
+                    "sv1888": "De kleding des mans, en het lachen der tanden, en de gang des mensen, verkondigen wat hij voor een is.",
                     "notes": [],
                     "references": []
                 },
@@ -4873,7 +4873,7 @@
                     "verse": 7,
                     "text": "Hoe fraai is het, dat degene die bestraft is geworden, boetvaardigheid bewijst? want zo zal hij de vrijwillige zonden vluchten.",
                     "html": "Hoe fraai is het, dat degene die bestraft is geworden, boetvaardigheid bewijst? want zo zal hij de vrijwillige zonden vluchten.",
-                    "sv1888": "Hoe fraai is het, dat degene die bestraft is geworden, boet vaardigheid bewijst? want zo zal hij de vrijwillige zonden vlieden.",
+                    "sv1888": "Hoe fraai is het, dat degene die bestraft is geworden, boetvaardigheid bewijst? want zo zal hij de vrijwillige zonden vlieden.",
                     "notes": [],
                     "references": []
                 },
@@ -4977,7 +4977,7 @@
                     "verse": 20,
                     "text": "Een spreuk die komt uit de mond van een dwaas zal verworpen worden, want hij spreekt die niet op de juiste tijd.",
                     "html": "Een spreuk die komt uit de mond van een dwaas zal verworpen worden, want hij spreekt die niet op de juiste tijd.",
-                    "sv1888": "Een spreuk komende uit de mond eens dwazen zal verworpen worden, want hij spreekt die niet op de bekwame tijd.",
+                    "sv1888": "Een spreuk komende uit de mond eens dwazen zal verworpen worden, want hij spreekt die niet op haar bekwame tijd.",
                     "notes": [],
                     "references": []
                 },
@@ -5063,8 +5063,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Een mens die zijn dwaasheid verbergt, is beter dan een mens die zijn wijsheid verbergt; beter is een onvermijdelijke verdraagzaamheid in degene, die de Heere zoekt, dan zonder heer een bestuurder te zijn van zijn eigen leven.",
-                    "html": "Een mens die zijn dwaasheid verbergt, is beter dan een mens die zijn wijsheid verbergt; beter is een onvermijdelijke verdraagzaamheid in degene, die de Heere zoekt, dan zonder heer een bestuurder te zijn van zijn eigen leven.",
+                    "text": "Een mens die zijn dwaasheid verbergt, is beter dan een mens die zijn wijsheid verbergt; beter is een onvermijdelijke verdraagzaamheid in degene die de Heere zoekt, dan zonder heer een bestuurder te zijn van zijn eigen leven.",
+                    "html": "Een mens die zijn dwaasheid verbergt, is beter dan een mens die zijn wijsheid verbergt; beter is een onvermijdelijke verdraagzaamheid in degene die de Heere zoekt, dan zonder heer een bestuurder te zijn van zijn eigen leven.",
                     "sv1888": "Een mens die zijn dwaasheid verbergt, is beter dan een mens die zijn wijsheid verbergt; beter is een onvermijdelijke verdraagzaamheid in degene, die de Here zoekt, dan zonder heer een bestuurder te zijn van zijn eigen leven.",
                     "notes": [],
                     "references": []
@@ -5151,8 +5151,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Wie machtig is met de tong, die is van ver bekend, maar een verstandige merkt wel wanneer hij struikelt.",
-                    "html": "Wie machtig is met de tong, die is van ver bekend, maar een verstandige merkt wel wanneer hij struikelt.",
+                    "text": "Wie machtig is met de tong, die is van verre bekend, maar een verstandige merkt wel wanneer hij struikelt.",
+                    "html": "Wie machtig is met de tong, die is van verre bekend, maar een verstandige merkt wel wanneer hij struikelt.",
                     "sv1888": "Wie machtig is met de tong, die is van verre bekend, maar een verstandige merkt wel wanneer hij struikelt.",
                     "notes": [],
                     "references": []
@@ -5233,7 +5233,7 @@
                     "verse": 18,
                     "text": "Heeft het een onverstandige gehoord, zo mishaagt het hem, en hij werpt het achter zijn rug.",
                     "html": "Heeft het een onverstandige gehoord, zo mishaagt het hem, en hij werpt het achter zijn rug.",
-                    "sv1888": "Heeft het een onverstandige gehoord, zo mishaagt het hem, enhij werpt het achter zijn rug.",
+                    "sv1888": "Heeft het een onverstandige gehoord, zo mishaagt het hem, en hij werpt het achter zijn rug.",
                     "notes": [],
                     "references": []
                 },
@@ -5305,7 +5305,7 @@
                     "verse": 27,
                     "text": "Het is een ongeschiktheid van de mens te luisteren aan de deur, maar een voorzichtige bezwaart zich over deze oneer.",
                     "html": "Het is een ongeschiktheid van de mens te luisteren aan de deur, maar een voorzichtige bezwaart zich over deze oneer.",
-                    "sv1888": "Het is een ongeschiktheid des mensen te luisteren aan de deur, maar een voorzichtige bezwaart zich over deze on eer.",
+                    "sv1888": "Het is een ongeschiktheid des mensen te luisteren aan de deur, maar een voorzichtige bezwaart zich over deze oneer.",
                     "notes": [],
                     "references": []
                 },
@@ -5377,7 +5377,7 @@
                     "verse": 2,
                     "text": "Een luie is zoals koeienmest op de mesthoop; wie hem opneemt, schudt de hand af.",
                     "html": "Een luie is zoals koeienmest op de mesthoop; wie hem opneemt, schudt de hand af.",
-                    "sv1888": "Een luie is gelijk koedrek op de mesthoop; wie hem op neemt, schudt de hand af.",
+                    "sv1888": "Een luie is gelijk koedrek op de mesthoop; wie hem opneemt, schudt de hand af.",
                     "notes": [],
                     "references": []
                 },
@@ -5399,8 +5399,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Een stoute dochter maakt vader en man beschaamd, en door beiden zal zij ongeëerd blijven.",
-                    "html": "Een stoute dochter maakt vader en man beschaamd, en door beiden zal zij ongeëerd blijven.",
+                    "text": "Een onbeschaamde dochter maakt vader en man beschaamd, en door beiden zal zij ongeëerd blijven.",
+                    "html": "Een onbeschaamde dochter maakt vader en man beschaamd, en door beiden zal zij ongeëerd blijven.",
                     "sv1888": "Een stoute dochter maakt vader en man beschaamd, en van beiden zal zij ongeëerd blijven.",
                     "notes": [],
                     "references": []
@@ -5513,7 +5513,7 @@
                     "verse": 19,
                     "text": "Zoals een houten band, vast ingebonden in een gebouw, niet los gaat door een schudding, zo wordt een hart dat steunt op welbedachte raad, nimmer door vrees bevangen.",
                     "html": "Zoals een houten band, vast ingebonden in een gebouw, niet los gaat door een schudding, zo wordt een hart dat steunt op welbedachte raad, nimmer door vrees bevangen.",
-                    "sv1888": "Gelijk een houten band, vast ingebonden in een ge bouw, niet los gaat door een schudding, zo wordt een hart steunende op welbedachte raad, nimmer door vrees bevangen.",
+                    "sv1888": "Gelijk een houten band, vast ingebonden in een gebouw, niet los gaat door een schudding, zo wordt een hart steunende op welbedachte raad, nimmer door vrees bevangen.",
                     "notes": [],
                     "references": []
                 },
@@ -5609,7 +5609,7 @@
                     "verse": 31,
                     "text": "Wie zal mij een wacht aan mijn mond stellen, en een scherpzinnig zegel op mijn lippen, opdat ik niet plotseling val vanwege mijn tong, en zij mij niet verderft?",
                     "html": "Wie zal mij een wacht aan mijn mond stellen, en een scherpzinnig zegel op mijn lippen, opdat ik niet plotseling val vanwege mijn tong, en zij mij niet verderft?",
-                    "sv1888": "Wie zal mij een wacht aan mijn mond stellen, en een scherpzinnig zegel op mijn lippen, opdat ik niet schielijk valse vanwege mijn tong, en zij mij niet verderve?",
+                    "sv1888": "Wie zal mij een wacht aan mijn mond stellen, en een scherpzinnig zegel op mijn lippen, opdat ik niet schielijk valle vanwege mijn tong, en zij mij niet verderve?",
                     "notes": [],
                     "references": []
                 }
@@ -5663,8 +5663,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "O Heere, Vader en God van mijn leven, geef mij geen verheffing van de ogen, en wend een stout gemoed altijd van Uw knechten af.",
-                    "html": "O Heere, Vader en God van mijn leven, geef mij geen verheffing van de ogen, en wend een stout gemoed altijd van Uw knechten af.",
+                    "text": "O Heere, Vader en God van mijn leven, geef mij geen verheffing van de ogen, en wend een roekeloos gemoed altijd van Uw knechten af.",
+                    "html": "O Heere, Vader en God van mijn leven, geef mij geen verheffing van de ogen, en wend een roekeloos gemoed altijd van Uw knechten af.",
                     "sv1888": "O Here, Vader en God mijns levens, geef mij geen verheffing der ogen, en wend een stout gemoed altijd van uw knechten af.",
                     "notes": [],
                     "references": []
@@ -5673,7 +5673,7 @@
                     "verse": 5,
                     "text": "Weer van mij af ijdele hoop en begeerte, en behoud hem die U altijd wil dienen; laat mij de begeerte van de buik, en de bijslaap niet innemen, en geef mij, Uw knecht, niet over aan een onbeschaamd gemoed.",
                     "html": "Weer van mij af ijdele hoop en begeerte, en behoud hem die U altijd wil dienen; laat mij de begeerte van de buik, en de bijslaap niet innemen, en geef mij, Uw knecht, niet over aan een onbeschaamd gemoed.",
-                    "sv1888": "Weer van mij af ijdele hoop en begeerte, en behoud hem die u altijd wil dienen; laat mij de begeerte des buiks, en de bij slaap niet innemen, en geef mij, uw knecht, niet over aan een onbeschaamd gemoed.",
+                    "sv1888": "Weer van mij af ijdele hoop en begeerte, en behoud hem die u altijd wil dienen; laat mij de begeerte des buiks, en de bijslaap niet innemen, en geef mij, uw knecht, niet over aan een onbeschaamd gemoed.",
                     "notes": [],
                     "references": []
                 },
@@ -5833,7 +5833,7 @@
                     "verse": 25,
                     "text": "En hij verstaat niet, dat de ogen van de Allerhoogste Heere tienduizend keer klaarder zijn dan de zon.",
                     "html": "En hij verstaat niet, dat de ogen van de Allerhoogste Heere tienduizend keer klaarder zijn dan de zon.",
-                    "sv1888": "En hij verstaat niet, dat de ogen van de Allerhoogste Here tienduizend maal klaarder zijn den de zon.",
+                    "sv1888": "En hij verstaat niet, dat de ogen van de Allerhoogste Here tienduizend maal klaarder zijn dan de zon.",
                     "notes": [],
                     "references": []
                 },
@@ -5879,9 +5879,9 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Deze zal in de gemeente uitgestoten worden, en over haar kinderen zal onderzoeking gebeuren.",
-                    "html": "Deze zal in de gemeente uitgestoten worden, en over haar kinderen zal onderzoeking gebeuren.",
-                    "sv1888": "Deze zal in de gemeente uitgestoten worden, en over haar kinderen zal onderzoeking geschieden.",
+                    "text": "Deze zal voor de gemeente gebracht worden, en over haar kinderen zal onderzoeking gebeuren.",
+                    "html": "Deze zal voor de gemeente gebracht worden, en over haar kinderen zal onderzoeking gebeuren.",
+                    "sv1888": "Deze zal in de gemeente uitgebracht worden, en over haar kinderen zal onderzoeking geschieden.",
                     "notes": [],
                     "references": []
                 },
@@ -5985,7 +5985,7 @@
                     "verse": 6,
                     "text": "In de golven van de zee, en op de hele aarde, en bij alle volken en natiën heb ik bezittingen.",
                     "html": "<span class=\"direct-speech\"><i>In de golven van de zee, en op de hele aarde, en bij alle volken en natiën heb ik bezittingen.</i></span>",
-                    "sv1888": "In de baren der zee, en op de ganse aarde, en bij alle volken en natiën heb ik bezittingen.",
+                    "sv1888": "In de baren der zee, en op de ganse aarde, en bij alle volk en natie heb ik bezitting.",
                     "notes": [],
                     "references": []
                 },
@@ -6049,7 +6049,7 @@
                     "verse": 14,
                     "text": "Ik ben verhoogd geworden zoals een dadelboom te En-Gedi, en zoals een rozenboom te Jericho.",
                     "html": "<span class=\"direct-speech\"><i>Ik ben verhoogd geworden zoals een dadelboom te En-Gedi, en zoals een rozenboom te Jericho.</i></span>",
-                    "sv1888": "Ik ben verhoogd geworden gelijk een dadelboom te Engedi, en gelijk een, rozeboom te Jericho.",
+                    "sv1888": "Ik ben verhoogd geworden gelijk een dadelboom te Engedi, en gelijk een rozeboom te Jericho.",
                     "notes": [],
                     "references": []
                 },
@@ -6135,9 +6135,9 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Die naar mij luistert zal nimmermeer beschaamd worden, en die naar mij arbeiden zullen niet zondigen.",
-                    "html": "<span class=\"direct-speech\"><i>Die naar mij luistert zal nimmermeer beschaamd worden, en die naar mij arbeiden zullen niet zondigen.</i></span>",
-                    "sv1888": "Die naar mij luistert zal nimmermeer beschaamd worden, en die naar mij arbeiden zullen niet zondigen.",
+                    "text": "Die naar mij luistert zal nimmermeer beschaamd worden, en die aan mij arbeiden zullen niet zondigen.",
+                    "html": "<span class=\"direct-speech\"><i>Die naar mij luistert zal nimmermeer beschaamd worden, en die aan mij arbeiden zullen niet zondigen.</i></span>",
+                    "sv1888": "Die naar mij luistert zal nimmermeer beschaamd worden, en die aan mij arbeiden zullen niet zondigen.",
                     "notes": [],
                     "references": []
                 },
@@ -6225,7 +6225,7 @@
                     "verse": 36,
                     "text": "Want ik doe de onderwijzing lichten als de dageraad, en doe ze schijnen tot in verre landen.",
                     "html": "Want ik doe de onderwijzing lichten als de dageraad, en doe ze schijnen tot in verre landen.",
-                    "sv1888": "Want ik doe de onderwijzing jichten als de dageraad, en doe ze schijnen tot in verre landen.",
+                    "sv1888": "Want ik doe de onderwijzing lichten als de dageraad, en doe ze schijnen tot in verre landen.",
                     "notes": [],
                     "references": []
                 },
@@ -6233,14 +6233,14 @@
                     "verse": 37,
                     "text": "Want ik giet onderwijzing uit zoals een profetie, en laat ze na tot eeuwige geslachten.",
                     "html": "Want ik giet onderwijzing uit zoals een profetie, en laat ze na tot eeuwige geslachten.",
-                    "sv1888": "Want ik giet lering uit gelijk een profetie, en laat ze, na tot eeuwige geslachten.",
+                    "sv1888": "Want ik giet lering uit gelijk een profetie, en laat ze na tot eeuwige geslachten.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 38,
-                    "text": "Ziet u dan, dat ik niet voor mij alleen heb gewerkt, maar voor al degenen die ze zoeken.",
-                    "html": "Ziet u dan, dat ik niet voor mij alleen heb gewerkt, maar voor al degenen die ze zoeken.",
+                    "text": "Ziet u dan, dat ik niet voor mij alleen heb gezwoegd, maar voor al degenen die ze zoeken.",
+                    "html": "Ziet u dan, dat ik niet voor mij alleen heb gezwoegd, maar voor al degenen die ze zoeken.",
                     "sv1888": "Ziet gij dan, dat ik niet voor mij alleen heb gearbeid, maar voor al degenen die ze zoeken.",
                     "notes": [],
                     "references": []
@@ -6351,8 +6351,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Hij is zalig die bij een verstandige vrouw woont, en die met de tong niet struikelt, en die niet dient degene, die hem niet waardig is.",
-                    "html": "Hij is zalig die bij een verstandige vrouw woont, en die met de tong niet struikelt, en die niet dient degene, die hem niet waardig is.",
+                    "text": "Hij is zalig die bij een verstandige vrouw woont, en die met de tong niet struikelt, en die niet dient degene die hem niet waardig is.",
+                    "html": "Hij is zalig die bij een verstandige vrouw woont, en die met de tong niet struikelt, en die niet dient degene die hem niet waardig is.",
                     "sv1888": "Hij is zalig die bij een verstandige vrouw woont, en die met de tong niet struikelt, en die niet dient degene, die zijns niet waardig is.",
                     "notes": [],
                     "references": []
@@ -6367,9 +6367,9 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Hoe groot is hij die wijsheid vindt! maar hij is niet boven degene, die de Heere vreest.",
-                    "html": "Hoe groot is hij die wijsheid vindt! maar hij is niet boven degene, die de Heere vreest.",
-                    "sv1888": "Hoe groot is bij die wijsheid vindt! doch hij is niet boven degene, die de Here vreest.",
+                    "text": "Hoe groot is hij die wijsheid vindt! maar hij is niet boven degene die de Heere vreest.",
+                    "html": "Hoe groot is hij die wijsheid vindt! maar hij is niet boven degene die de Heere vreest.",
+                    "sv1888": "Hoe groot is hij die wijsheid vindt! doch hij is niet boven degene, die de Here vreest.",
                     "notes": [],
                     "references": []
                 },
@@ -6559,8 +6559,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Een goede vrouw is een goed erfdeel, en wordt tot een deel gegeven aan degenen, die de Heere vrezen.",
-                    "html": "Een goede vrouw is een goed erfdeel, en wordt tot een deel gegeven aan degenen, die de Heere vrezen.",
+                    "text": "Een goede vrouw is een goed erfdeel, en wordt tot een deel gegeven aan degenen die de Heere vrezen.",
+                    "html": "Een goede vrouw is een goed erfdeel, en wordt tot een deel gegeven aan degenen die de Heere vrezen.",
                     "sv1888": "Een goede vrouw is een goed erf deel, en wordt tot een deel gegeven degenen, die de Here vrezen.",
                     "notes": [],
                     "references": []
@@ -6599,8 +6599,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Een slechte vrouw is zoals een juk ossen dat ginds en weer bewogen wordt; wie ze neemt, is zoals degene, die een schorpioen aangrijpt.",
-                    "html": "Een slechte vrouw is zoals een juk ossen dat ginds en weer bewogen wordt; wie ze neemt, is zoals degene, die een schorpioen aangrijpt.",
+                    "text": "Een slechte vrouw is zoals een juk ossen dat ginds en weer bewogen wordt; wie ze neemt, is zoals degene die een schorpioen aangrijpt.",
+                    "html": "Een slechte vrouw is zoals een juk ossen dat ginds en weer bewogen wordt; wie ze neemt, is zoals degene die een schorpioen aangrijpt.",
                     "sv1888": "Een boze vrouw is gelijk een juk ossen dat ginds en weer bewogen wordt; wie ze neemt, is gelijk degene, die een schorpioen aangrijpt.",
                     "notes": [],
                     "references": []
@@ -6647,8 +6647,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "De aantrekkingskracht van de vrouw vermaakt haar man, en haar wetenschap maakt zijn benen vet.",
-                    "html": "De aantrekkingskracht van de vrouw vermaakt haar man, en haar wetenschap maakt zijn benen vet.",
+                    "text": "De bekoorlijkheid van de vrouw vermaakt haar man, en haar wetenschap maakt zijn benen vet.",
+                    "html": "De bekoorlijkheid van de vrouw vermaakt haar man, en haar wetenschap maakt zijn benen vet.",
                     "sv1888": "De bevalligheid der vrouw vermaakt haar man, en haar wetenschap maakt zijn benen vet.",
                     "notes": [],
                     "references": []
@@ -6727,8 +6727,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Een goddeloze vrouw zal de onrechtvaardige tot een deel gegeven worden, maar een godvrezende vrouw wordt gegeven aan hem, die de Heere vreest.",
-                    "html": "Een goddeloze vrouw zal de onrechtvaardige tot een deel gegeven worden, maar een godvrezende vrouw wordt gegeven aan hem, die de Heere vreest.",
+                    "text": "Een goddeloze vrouw zal de onrechtvaardige tot een deel gegeven worden, maar een godvrezende vrouw wordt gegeven aan hem die de Heere vreest.",
+                    "html": "Een goddeloze vrouw zal de onrechtvaardige tot een deel gegeven worden, maar een godvrezende vrouw wordt gegeven aan hem die de Heere vreest.",
                     "sv1888": "Een goddeloze vrouw zal de onrechtvaardige tot een deel gegeven worden, maar een godvrezende vrouw wordt gegeven hem, die de Here vreest.",
                     "notes": [],
                     "references": []
@@ -6863,8 +6863,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "De oven proeft de voorwerpen van de pottenbakker, maar de mens wordt beproefd in zijn samenspreking.",
-                    "html": "De oven proeft de voorwerpen van de pottenbakker, maar de mens wordt beproefd in zijn samenspreking.",
+                    "text": "De oven beproeft de voorwerpen van de pottenbakker, maar de mens wordt beproefd in zijn samenspreking.",
+                    "html": "De oven beproeft de voorwerpen van de pottenbakker, maar de mens wordt beproefd in zijn samenspreking.",
                     "sv1888": "De oven proeft de vaten van de pottenbakker, maar de mens wordt beproefd in zijn samenspreking.",
                     "notes": [],
                     "references": []
@@ -6895,16 +6895,16 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Het gevogelte nestelt bij zijn gelijken, en de waarheid komt weer tot degenen, die haar beoefenen.",
-                    "html": "Het gevogelte nestelt bij zijn gelijken, en de waarheid komt weer tot degenen, die haar beoefenen.",
+                    "text": "Het gevogelte nestelt bij zijn gelijken, en de waarheid komt weer tot degenen die haar beoefenen.",
+                    "html": "Het gevogelte nestelt bij zijn gelijken, en de waarheid komt weer tot degenen die haar beoefenen.",
                     "sv1888": "Het gevogelte nestelt bij zijns gelijken, en de waarheid komt weder tot degenen, die haar betrachten.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 10,
-                    "text": "Een leeuw loert op de jacht, zo loert de zonde op degenen, die boosheid werken.",
-                    "html": "Een leeuw loert op de jacht, zo loert de zonde op degenen, die boosheid werken.",
+                    "text": "Een leeuw loert op de jacht, zo loert de zonde op degenen die boosheid werken.",
+                    "html": "Een leeuw loert op de jacht, zo loert de zonde op degenen die boosheid werken.",
                     "sv1888": "Een leeuw loert op de jacht, zo loert de zonde op degenen, die boosheid werken.",
                     "notes": [],
                     "references": []
@@ -7017,7 +7017,7 @@
                     "verse": 24,
                     "text": "Voor uw ogen zal zijn mond zoet spreken, en hij zal zich over uw woorden verwonderen, maar daarna zal hij anders spreken, en maken dat in uw woorden aanstoot is.",
                     "html": "Voor uw ogen zal zijn mond zoet spreken, en hij zal zich over uw woorden verwonderen, maar daarna zal hij anders spreken, en maken dat in uw woorden aanstoot is.",
-                    "sv1888": "Voor uw ogen zal zijn mond zoet spreken, en hij zal zich over uw woorden verwonderen, maar daarna zal hij anders spreken, en maken dat in uw woorden aanstoot is.",
+                    "sv1888": "Voor uw ogen zal zijn mond zoet spreken, en hij zal zich over uw woorden verwonderen, maar daarna zal hij anders spreken, en maken dat in uw woorden aanstotingen zijn.",
                     "notes": [],
                     "references": []
                 },
@@ -7065,7 +7065,7 @@
                     "verse": 30,
                     "text": "Die zich verheugen in de val van de godvrezenden zullen in een strik gevangen worden, en smart zal hen verteren voor hun dood; haat en toorn en dergelijke zijn gruweldaden, en een zondaar zal daarmee bevangen worden.",
                     "html": "Die zich verheugen in de val van de godvrezenden zullen in een strik gevangen worden, en smart zal hen verteren voor hun dood; haat en toorn en dergelijke zijn gruweldaden, en een zondaar zal daarmee bevangen worden.",
-                    "sv1888": "Die zich verheugen in de val der godvrezenden zullen in een strik gevangen worden, en smart zal hen verteren voor hun dood; haat en toorn en dergelijke zijn gruwelen, en een zon daar zal daarmee bevangen worden.",
+                    "sv1888": "Die zich verheugen in de val der godvrezenden zullen in een strik gevangen worden, en smart zal hen verteren voor hun dood; haat en toorn en dergelijke zijn gruwelen, en een zondaar zal daarmee bevangen worden.",
                     "notes": [],
                     "references": []
                 }
@@ -7327,8 +7327,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Neem acht dat u niet misschien daarin struikelt, opdat u niet valt in aanwezigheid van degene, die op u loert.",
-                    "html": "Neem acht dat u niet misschien daarin struikelt, opdat u niet valt in aanwezigheid van degene, die op u loert.",
+                    "text": "Neem acht dat u niet misschien daarin struikelt, opdat u niet valt in aanwezigheid van degene die op u loert.",
+                    "html": "Neem acht dat u niet misschien daarin struikelt, opdat u niet valt in aanwezigheid van degene die op u loert.",
                     "sv1888": "Neemt acht dat gij niet enigszins daarin struikelt, opdat gij niet valt in tegenwoordigheid desgenen, die op u loert.",
                     "notes": [],
                     "references": []
@@ -7375,9 +7375,9 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Bevestig uw woord en wees hem getrouw en u zult hem altijd uw behoefte vinden.",
-                    "html": "Bevestig uw woord en wees hem getrouw en u zult hem altijd uw behoefte vinden.",
-                    "sv1888": "Bevestig uw woord en zijt hem getrouw en gij zult hem te allen tijde uw behoefte vinden.",
+                    "text": "Bevestig uw woord en wees hem getrouw en u zult altijd uw behoefte vinden.",
+                    "html": "Bevestig uw woord en wees hem getrouw en u zult altijd uw behoefte vinden.",
+                    "sv1888": "Bevestig uw woord en zijt hem getrouw en gij zult te allen tijde uw behoefte vinden.",
                     "notes": [],
                     "references": []
                 },
@@ -7447,9 +7447,9 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Neem u de arme aan vanwege het gebod, en keer u niet af van zijn behoeftigheid.",
-                    "html": "Neem u de arme aan vanwege het gebod, en keer u niet af van zijn behoeftigheid.",
-                    "sv1888": "Neem u de arme aan vanwege het gebod, en keer u niet af van zijn behoeftigheid.",
+                    "text": "Neem u de arme aan vanwege het gebod, en keer u van hem niet af in zijn behoeftigheid.",
+                    "html": "Neem u de arme aan vanwege het gebod, en keer u van hem niet af in zijn behoeftigheid.",
+                    "sv1888": "Neem u de arme aan vanwege het gebod, en keer u van hem niet af in zijn behoeftigheid.",
                     "notes": [],
                     "references": []
                 },
@@ -7497,7 +7497,7 @@
                     "verse": 18,
                     "text": "Vergeet de weldaden niet van degene die voor u borg geworden is, want hij heeft zijn ziel voor u gesteld.",
                     "html": "Vergeet de weldaden niet van degene die voor u borg geworden is, want hij heeft zijn ziel voor u gesteld.",
-                    "sv1888": "Vergeet de weldaden niet van hen, die voor u borg geworden is, want hij heeft zijn ziel voor u gesteld.",
+                    "sv1888": "Vergeet de weldaden niet van hem, die voor u borg geworden is, want hij heeft zijn ziel voor u gesteld.",
                     "notes": [],
                     "references": []
                 },
@@ -7511,8 +7511,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "De zondaar, wanneer men voor hem borg geworden is, zal vluchten, en een onnut mens zal in zijn gedachten verlaten degene, die hem verlost heeft.",
-                    "html": "De zondaar, wanneer men voor hem borg geworden is, zal vluchten, en een onnut mens zal in zijn gedachten verlaten degene, die hem verlost heeft.",
+                    "text": "De zondaar, wanneer men voor hem borg geworden is, zal vluchten, en een onnut mens zal in zijn gedachten verlaten degene die hem verlost heeft.",
+                    "html": "De zondaar, wanneer men voor hem borg geworden is, zal vluchten, en een onnut mens zal in zijn gedachten verlaten degene die hem verlost heeft.",
                     "sv1888": "De zondaar, wanneer men voor hem borg geworden is, zal vlieden, en een onnut mens zal in zijn gedachten verlaten degene, die hem verlost heeft.",
                     "notes": [],
                     "references": []
@@ -7717,7 +7717,7 @@
                     "verse": 11,
                     "text": "Geef hem geen macht in de jeugd, en overzie zijn onwetendheden niet.",
                     "html": "Geef hem geen macht in de jeugd, en overzie zijn onwetendheden niet.",
-                    "sv1888": "Geef hem geen macht in de jeugd, en overzie zijn onwetend heden niet.",
+                    "sv1888": "Geef hem geen macht in de jeugd, en overzie zijn onwetendheden niet.",
                     "notes": [],
                     "references": []
                 },
@@ -7765,7 +7765,7 @@
                     "verse": 17,
                     "text": "De dood is beter dan een bitter leven, of bijblijvende zwakheid.",
                     "html": "De dood is beter dan een bitter leven, of bijblijvende zwakheid.",
-                    "sv1888": "De dood is beter dan een bittere leven, of bijblijvende zwakheid.",
+                    "sv1888": "De dood is beter dan een bitter leven, of bijblijvende zwakheid.",
                     "notes": [],
                     "references": []
                 },
@@ -7987,8 +7987,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Steek uw hand niet uit daar hij heenziet, en wrijf ze met hem niet in de schotel.",
-                    "html": "Steek uw hand niet uit daar hij heenziet, en wrijf ze met hem niet in de schotel.",
+                    "text": "Steek uw hand niet uit waar hij heenziet, en wrijf ze met hem niet in de schotel.",
+                    "html": "Steek uw hand niet uit waar hij heenziet, en wrijf ze met hem niet in de schotel.",
                     "sv1888": "Steek uw hand niet uit daar hij heenziet, en wrijf ze met hem niet in de schotel.",
                     "notes": [],
                     "references": []
@@ -8197,7 +8197,7 @@
                     "verse": 3,
                     "text": "En doe al wat nodig is te doen, en als u zult geprezen zijn, zo rust, opdat u van hunnentwege verheugd bent, en om wel versierd te wezen een kroon mag ontvangen.",
                     "html": "En doe al wat nodig is te doen, en als u zult geprezen zijn, zo rust, opdat u van hunnentwege verheugd bent, en om wel versierd te wezen een kroon mag ontvangen.",
-                    "sv1888": "En doe al wat nodig is te doen, en als gij zult geprezen zijn, zo rust, opdat gij van hunnentwege verheugd zijt, en om wel versierd te wezen een kroon moogt ontvangen.",
+                    "sv1888": "En doe al wat u nodig is te doen, en als gij zult geprezen zijn, zo rust, opdat gij van hunnentwege verheugd zijt, en om wel versierd te wezen een kroon moogt ontvangen.",
                     "notes": [],
                     "references": []
                 },
@@ -8237,7 +8237,7 @@
                     "verse": 8,
                     "text": "Spreek, jongeling, als het u nodig is, en dat nauwelijks, als u tweemaal gevraagd wordt.",
                     "html": "Spreek, jongeling, als het u nodig is, en dat nauwelijks, als u tweemaal gevraagd wordt.",
-                    "sv1888": "Spreek gij jongeling, als het u van node is, en zulks nauwe lijks, indien gij tweemaal gevraagd wordt.",
+                    "sv1888": "Spreek gij jongeling, als het u van node is, en zulks nauwelijks, indien gij tweemaal gevraagd wordt.",
                     "notes": [],
                     "references": []
                 },
@@ -8435,8 +8435,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Een vriend, die een bespotter is, is zoals een springhengst, hij briest onder een ieder, die op hem zit.",
-                    "html": "Een vriend, die een bespotter is, is zoals een springhengst, hij briest onder een ieder, die op hem zit.",
+                    "text": "Een vriend, die een bespotter is, is zoals een springhengst, hij briest onder een ieder die op hem zit.",
+                    "html": "Een vriend, die een bespotter is, is zoals een springhengst, hij briest onder een ieder die op hem zit.",
                     "sv1888": "Een vriend, die een bespotter is, is gelijk een springhengst, hij briest onder een ieder, die op hem zit.",
                     "notes": [],
                     "references": []
@@ -8499,8 +8499,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Zo is ook de mens in de hand van degene, die hem gemaakt heeft, dat hij hen vergeldt naar zijn oordeel.",
-                    "html": "Zo is ook de mens in de hand van degene, die hem gemaakt heeft, dat hij hen vergeldt naar zijn oordeel.",
+                    "text": "Zo is ook de mens in de hand van degene die hem gemaakt heeft, dat hij hen vergeldt naar zijn oordeel.",
+                    "html": "Zo is ook de mens in de hand van degene die hem gemaakt heeft, dat hij hen vergeldt naar zijn oordeel.",
                     "sv1888": "Zo is ook de mens in de hand desgenen, die hem gemaakt heeft, dat hij hen vergelde naar zijn oordeel.",
                     "notes": [],
                     "references": []
@@ -8523,8 +8523,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Merk dat ik niet voor mij alleen heb gewerkt, maar voor al degenen, die onderwijzing zoeken.",
-                    "html": "Merk dat ik niet voor mij alleen heb gewerkt, maar voor al degenen, die onderwijzing zoeken.",
+                    "text": "Merk dat ik niet voor mij alleen heb gezwoegd, maar voor al degenen die onderwijzing zoeken.",
+                    "html": "Merk dat ik niet voor mij alleen heb gezwoegd, maar voor al degenen die onderwijzing zoeken.",
                     "sv1888": "Merkt dat ik niet voor mij alleen heb gearbeid, maar voor al degenen, die onderwijzing zoeken.",
                     "notes": [],
                     "references": []
@@ -8549,7 +8549,7 @@
                     "verse": 20,
                     "text": "Zolang als u nog leeft en adem in u is, geef uzelf in niemands macht over.",
                     "html": "Zolang als u nog leeft en adem in u is, geef uzelf in niemands macht over.",
-                    "sv1888": "Zolang als gij nog leeft en adem in u is, geef uzelf in niemands macht, over.",
+                    "sv1888": "Zolang als gij nog leeft en adem in u is, geef uzelf in niemands anders macht over.",
                     "notes": [],
                     "references": []
                 },
@@ -8573,7 +8573,7 @@
                     "verse": 23,
                     "text": "Verdeel uw erfgoed in de dag van de voleinding van de dagen van uw leven, en in de tijd van uw dood.",
                     "html": "Verdeel uw erfgoed in de dag van de voleinding van de dagen van uw leven, en in de tijd van uw dood.",
-                    "sv1888": "Verdeel uw erfgoed in de dag van de voleinding der dagen van uw leven, en in de tijd uws doods.",
+                    "sv1888": "Verdeel uw erfgoed in de dag van de voleinding der dagen van uw leven, en in de tijd des doods.",
                     "notes": [],
                     "references": []
                 },
@@ -8717,7 +8717,7 @@
                     "verse": 7,
                     "text": "Want de dromen hebben velen verleid, en die daarop hoopten, zijn gevallen.",
                     "html": "Want de dromen hebben velen verleid, en die daarop hoopten, zijn gevallen.",
-                    "sv1888": "Want de dromen hebben velen verleid, en die daarop hoop ten, zijn gevallen.",
+                    "sv1888": "Want de dromen hebben velen verleid, en die daarop hoopten, zijn gevallen.",
                     "notes": [],
                     "references": []
                 },
@@ -8763,16 +8763,16 @@
                 },
                 {
                     "verse": 13,
-                    "text": "De geest van degenen, die de Heere vrezen, zal leven.",
-                    "html": "De geest van degenen, die de Heere vrezen, zal leven.",
+                    "text": "De geest van degenen die de Heere vrezen, zal leven.",
+                    "html": "De geest van degenen die de Heere vrezen, zal leven.",
                     "sv1888": "De geest dergenen, die de Here vrezen, zal leven.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 14,
-                    "text": "Want hun hoop is op hem, die hen behouden heeft.",
-                    "html": "Want hun hoop is op hem, die hen behouden heeft.",
+                    "text": "Want hun hoop is op hem die hen behouden heeft.",
+                    "html": "Want hun hoop is op hem die hen behouden heeft.",
                     "sv1888": "Want hun hoop is op hem, die hen behouden heeft.",
                     "notes": [],
                     "references": []
@@ -8787,8 +8787,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Zalig is de ziel van degene, die de Heere vreest, aan wie houdt hij, en wie is zijn steunsel?",
-                    "html": "Zalig is de ziel van degene, die de Heere vreest, aan wie houdt hij, en wie is zijn steunsel?",
+                    "text": "Zalig is de ziel van degene die de Heere vreest, aan wie houdt hij, en wie is zijn steunsel?",
+                    "html": "Zalig is de ziel van degene die de Heere vreest, aan wie houdt hij, en wie is zijn steunsel?",
                     "sv1888": "Zalig is de ziel desgenen, die de Here vreest, aan wie houdt hij, en wie is zijn steunsel?",
                     "notes": [],
                     "references": []
@@ -8997,7 +8997,7 @@
                     "verse": 11,
                     "text": "Want de Heere is een vergelder, en Hij zal het zevenvoudig vergelden.",
                     "html": "Want de Heere is een vergelder, en Hij zal het zevenvoudig vergelden.",
-                    "sv1888": "Want de Here is een vergelden, en hij zal het zevenvoudig vergelden.",
+                    "sv1888": "Want de Here is een vergelder, en hij zal het zevenvoudig vergelden.",
                     "notes": [],
                     "references": []
                 },
@@ -9029,14 +9029,14 @@
                     "verse": 15,
                     "text": "Hij zal het smeken van de wezen niet verachten, noch de weduwe als zij haar klaagrede tot hem uitstort.",
                     "html": "Hij zal het smeken van de wezen niet verachten, noch de weduwe als zij haar klaagrede tot hem uitstort.",
-                    "sv1888": "Hij zal het smeken der wezen niet verachten, noch de weduwe indien zij haar klaag rede tot hem uitstort.",
+                    "sv1888": "Hij zal het smeken des wezen niet verachten, noch de weduwe indien zij haar klaagrede tot hem uitstort.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 16,
-                    "text": "Stromen niet de tranen van de weduwe af op de wang? en haar geschrei tegen hem, die ze heeft doen neerkomen?",
-                    "html": "Stromen niet de tranen van de weduwe af op de wang? en haar geschrei tegen hem, die ze heeft doen neerkomen?",
+                    "text": "Stromen niet de tranen van de weduwe af op de wang? en haar geschrei tegen hem die ze heeft doen neerkomen?",
+                    "html": "Stromen niet de tranen van de weduwe af op de wang? en haar geschrei tegen hem die ze heeft doen neerkomen?",
                     "sv1888": "Vlieten niet de tranen der weduwe af op de wang? en haar geschrei tegen hem, die ze heeft doen nederkomen?",
                     "notes": [],
                     "references": []
@@ -9069,7 +9069,7 @@
                     "verse": 20,
                     "text": "Ja, hij zal de volken wraak vergelden, totdat hij de menigte van de smaders zal weggenomen, en de scepters van de onrechtvaardigen verbroken zal hebben.",
                     "html": "Ja, hij zal de volken wraak vergelden, totdat hij de menigte van de smaders zal weggenomen, en de scepters van de onrechtvaardigen verbroken zal hebben.",
-                    "sv1888": "Ja, hij zal de volken wraak vergelden, totdat hij de menigte der smaders zal weggenomen, en de scepters der onrecht vaardigen verbroken zal hebben.",
+                    "sv1888": "Ja, hij zal de volken wraak vergelden, totdat hij de menigte der smaders zal weggenomen, en de scepters der onrechtvaardigen verbroken zal hebben.",
                     "notes": [],
                     "references": []
                 },
@@ -9149,7 +9149,7 @@
                     "verse": 4,
                     "text": "Zoals U voor hun ogen geheiligd bent geweest in ons, dat U ook voor ons groot gemaakt mag worden in hen.",
                     "html": "Zoals U voor hun ogen geheiligd bent geweest in ons, dat U ook voor ons groot gemaakt mag worden in hen.",
-                    "sv1888": "Gelijk gij voor hun ogen geheiligd zijt geweest in ons, dat gij ook voor ons groot gemaakt moogt worden in hen.",
+                    "sv1888": "Gelijk gij voor hun ogen geheiligd zijt geweest in ons, dat gij ook alzo voor ons groot gemaakt moogt worden in hen.",
                     "notes": [],
                     "references": []
                 },
@@ -9269,7 +9269,7 @@
                     "verse": 19,
                     "text": "Verhoor, Heere, de smekingen van Uw knechten, naar de zegen van Aäron over Uw volk, en allen die op aarde wonen zullen erkennen dat U een Heere van de eeuwen bent.",
                     "html": "Verhoor, Heere, de smekingen van Uw knechten, naar de zegen van Aäron over Uw volk, en allen die op aarde wonen zullen erkennen dat U een Heere van de eeuwen bent.",
-                    "sv1888": "Verhoor, Here, de smekingen uwer knechten, naar de zegen van Aäron over uw volk, en allen die op aarde wonen zullen bekennen dat gij een Here der eeuwen zijt.",
+                    "sv1888": "Verhoor, Here, de smeking uwer knechten, naar de zegen van Aäron over uw volk, en allen die op aarde wonen zullen bekennen dat gij een Here der eeuwen zijt.",
                     "notes": [],
                     "references": []
                 },
@@ -9283,8 +9283,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "De keel smaakt het voedsel van het stuk wild, zo onderkent een verstandig hart leugenachtige redenen.",
-                    "html": "De keel smaakt het voedsel van het stuk wild, zo onderkent een verstandig hart leugenachtige redenen.",
+                    "text": "De keel smaakt het voedsel van het wild, zo onderkent een verstandig hart leugenachtige redenen.",
+                    "html": "De keel smaakt het voedsel van het wild, zo onderkent een verstandig hart leugenachtige redenen.",
                     "sv1888": "De keel smaakt de spijs van het wildbraad, zo onderkent een verstandig hart leugenachtige redenen.",
                     "notes": [],
                     "references": []
@@ -9445,22 +9445,22 @@
                     "verse": 10,
                     "text": "En zegge tot u: Uw weg is goed, en stelle zich tegenover u om te zien wat u overkomen zal.",
                     "html": "En zegge tot u: <span class=\"direct-speech\"><i>Uw weg is goed,</i></span> en stelle zich tegenover u om te zien wat u overkomen zal.",
-                    "sv1888": "En zegge tot u: Uw weg is goed, en stelle zich tegenover u om te zien hetgeen u overkomen zal.",
+                    "sv1888": "En zegge tot u: Uw weg is goed, en stelle zich tegenover om te zien hetgeen u overkomen zal.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 11,
-                    "text": "Beraad u niet met hem, die u overdwars aanziet, en verberg uw raad voor degenen, die u benijden;",
-                    "html": "Beraad u niet met hem, die u overdwars aanziet, en verberg uw raad voor degenen, die u benijden;",
+                    "text": "Beraad u niet met hem die u overdwars aanziet, en verberg uw raad voor degenen die u benijden;",
+                    "html": "Beraad u niet met hem die u overdwars aanziet, en verberg uw raad voor degenen die u benijden;",
                     "sv1888": "Beraad u niet met hem, die u overdwars aanziet, en verberg uw raadslag voor degenen, die u benijden;",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 12,
-                    "text": "Noch met een vrouw, aangaande degene waartegen zij jaloers is; noch met een vreesachtige over de oorlog; noch met een koopman over de wissel; noch met degene, die koopt over de verkoop; noch met een nijdig mens over de dankbaarheid, noch met een onbarmhartige over de weldadigheid; noch met een luie over enig werk; noch met een huurling, die u een jaar gehuurd hebt over de voleinding van het werk, noch met een trage huisknecht over veel arbeid.",
-                    "html": "Noch met een vrouw, aangaande degene waartegen zij jaloers is; noch met een vreesachtige over de oorlog; noch met een koopman over de wissel; noch met degene, die koopt over de verkoop; noch met een nijdig mens over de dankbaarheid, noch met een onbarmhartige over de weldadigheid; noch met een luie over enig werk; noch met een huurling, die u een jaar gehuurd hebt over de voleinding van het werk, noch met een trage huisknecht over veel arbeid.",
+                    "text": "Noch met een vrouw, aangaande degene waartegen zij jaloers is; noch met een vreesachtige over de oorlog; noch met een koopman over de wissel; noch met degene die koopt over de verkoop; noch met een nijdig mens over de dankbaarheid, noch met een onbarmhartige over de weldadigheid; noch met een luie over enig werk; noch met een huurling, die u een jaar gehuurd hebt over de voleinding van het werk, noch met een trage huisknecht over veel arbeid.",
+                    "html": "Noch met een vrouw, aangaande degene waartegen zij jaloers is; noch met een vreesachtige over de oorlog; noch met een koopman over de wissel; noch met degene die koopt over de verkoop; noch met een nijdig mens over de dankbaarheid, noch met een onbarmhartige over de weldadigheid; noch met een luie over enig werk; noch met een huurling, die u een jaar gehuurd hebt over de voleinding van het werk, noch met een trage huisknecht over veel arbeid.",
                     "sv1888": "Noch met een vrouw, aangaande degene waartegen zij jaloërs is; noch met een vreesachtige over de oorlog; noch met een koopman over de wissel; noch met degene, die koopt over de verkoop; noch met een nijdig mens over de dankbaarheid, noch met een onbarmhartige over de weldadigheid; noch met een luie over enig werk; noch met een huurling, die gij een jaar gehuurd hebt over de voleinding van het werk, noch met een trage huisknecht over veel arbeid.",
                     "notes": [],
                     "references": []
@@ -9605,7 +9605,7 @@
                     "verse": 30,
                     "text": "Wees niet onverzadigbaar in alle lekkernijen, en stort u niet heen op de spijzen.",
                     "html": "Wees niet onverzadigbaar in alle lekkernijen, en stort u niet heen op de spijzen.",
-                    "sv1888": "Zijt niet onverzadelijk in alle lekkernijen, en stort u niet heen op de spijzen.",
+                    "sv1888": "Zijt niet onverzadelijk in alle lekkernij, en stort u niet heen op de spijzen.",
                     "notes": [],
                     "references": []
                 },
@@ -9749,7 +9749,7 @@
                     "verse": 13,
                     "text": "Daar is misschien een tijd, dat er in hun handen een goede reuk is.",
                     "html": "Daar is misschien een tijd, dat er in hun handen een goede reuk is.",
-                    "sv1888": "Daar is mischien een tijd, dat er in hun handen een goede reuk is.",
+                    "sv1888": "Daar is misschien een tijd, dat er in hun handen een goede reuk is.",
                     "notes": [],
                     "references": []
                 },
@@ -9773,7 +9773,7 @@
                     "verse": 16,
                     "text": "Mijn kind over een dode laat tranen vallen, en begin te huilen als die zware dingen geleden hebt; maar omwind zijn lichaam naar behoren, en veracht zijn begrafenis niet.",
                     "html": "Mijn kind over een dode laat tranen vallen, en begin te huilen als die zware dingen geleden hebt; maar omwind zijn lichaam naar behoren, en veracht zijn begrafenis niet.",
-                    "sv1888": "Mijn kind over een dode laat tranen vallen, en begin te wenen als die zware dingen geleden hebt; doch omwind zijn lichaam naar behoren, en veracht zijn begrafenis niet.",
+                    "sv1888": "Mijn kind over een dode laat tranen vallen, en begin te wenen als die zware dingen geleden hebt; doch omwind zijn lichaam naar zijn behoren, en veracht zijn begrafenis niet.",
                     "notes": [],
                     "references": []
                 },
@@ -9931,9 +9931,9 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Hij begeeft zijn hart daartoe wat hij wel verglaze, en waakt om de oven te reinigen.",
-                    "html": "Hij begeeft zijn hart daartoe wat hij wel verglaze, en waakt om de oven te reinigen.",
-                    "sv1888": "Hij begeeft zijn hart daartoe wat hij wel verglaze, en waakt om de oven te reinigen.",
+                    "text": "Hij begeeft zijn hart daartoe dat hij wel verglaze, en waakt om de oven te reinigen.",
+                    "html": "Hij begeeft zijn hart daartoe dat hij wel verglaze, en waakt om de oven te reinigen.",
+                    "sv1888": "Hij begeeft zijn hart daartoe dat hij wel verglaze, en waakt om de oven te reinigen.",
                     "notes": [],
                     "references": []
                 },
@@ -10013,7 +10013,7 @@
                     "verse": 2,
                     "text": "De vertelling van de beroemde mannen onthoudt hij, en in kloeke spreuken gaat hij met hen om.",
                     "html": "De vertelling van de beroemde mannen onthoudt hij, en in kloeke spreuken gaat hij met hen om.",
-                    "sv1888": "De vertelling der vermaarde manen onthoudt hij, en in kloeke spreuken gaat hij met hen om.",
+                    "sv1888": "De vertelling der vermaarde mannen onthoudt hij, en in kloeke spreuken gaat hij met hen om.",
                     "notes": [],
                     "references": []
                 },
@@ -10165,7 +10165,7 @@
                     "verse": 21,
                     "text": "Door zijn woord stond het water zoals één hoop, en door het woord van zijn mond de boezem van de wateren.",
                     "html": "Door zijn woord stond het water zoals één hoop, en door het woord van zijn mond de boezem van de wateren.",
-                    "sv1888": "Door zijn woord stond het water gelijk een hoop, en door het woord van zijn mond de boezem der wateren.",
+                    "sv1888": "Door zijn woord stond het water gelijk een hoop, en door het woord van zijn mond de boezems der wateren.",
                     "notes": [],
                     "references": []
                 },
@@ -10285,7 +10285,7 @@
                     "verse": 36,
                     "text": "En op de aarde zijn zij gereed tot zijn diensten, en wanneer hun tijd gekomen is, zo overtreden zij het woord niet.",
                     "html": "En op de aarde zijn zij gereed tot zijn diensten, en wanneer hun tijd gekomen is, zo overtreden zij het woord niet.",
-                    "sv1888": "En op de aarde zijn zij gereed tot zijn diensten, en wan neer hun tijd gekomen is, zo overtreden zij het woord niet.",
+                    "sv1888": "En op de aarde zijn zij gereed tot zijn diensten, en wanneer hun tijd gekomen is, zo overtreden zij het woord niet.",
                     "notes": [],
                     "references": []
                 },
@@ -10355,24 +10355,24 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Voor wat betreft hun gedachten, en de vrees van het hart, zo is de overdenking van wat zij te verwachten hebben, de dag van de dood;",
-                    "html": "Voor wat betreft hun gedachten, en de vrees van het hart, zo is de overdenking van wat zij te verwachten hebben, de dag van de dood;",
+                    "text": "Wat betreft hun gedachten, en de vrees van het hart, zo is de overdenking van wat zij te verwachten hebben, de dag van de dood;",
+                    "html": "Wat betreft hun gedachten, en de vrees van het hart, zo is de overdenking van wat zij te verwachten hebben, de dag van de dood;",
                     "sv1888": "Aangaande hun gedachten, en de vrees des harten, zo is de betrachting van hetgeen zij te verwachten hebben, de dag des doods;",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 3,
-                    "text": "Zowel bij hem, die op de troon van de heerlijkheid zit, als bij degene, die vernederd is, en zit in aarde en as.",
-                    "html": "Zowel bij hem, die op de troon van de heerlijkheid zit, als bij degene, die vernederd is, en zit in aarde en as.",
+                    "text": "Zowel bij hem die op de troon van de heerlijkheid zit, als bij degene die vernederd is, en zit in aarde en as.",
+                    "html": "Zowel bij hem die op de troon van de heerlijkheid zit, als bij degene die vernederd is, en zit in aarde en as.",
                     "sv1888": "Zo wel bij hem, die op de troon der heerlijkheid zit, als bij degene, die vernederd is, zittende in aarde en as.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 4,
-                    "text": "Zowel bij hem, die een purperen kleed en een kroon draagt, als bij degene, die met grof linnen gekleed is.",
-                    "html": "Zowel bij hem, die een purperen kleed en een kroon draagt, als bij degene, die met grof linnen gekleed is.",
+                    "text": "Zowel bij hem die een purperen kleed en een kroon draagt, als bij degene die met grof linnen gekleed is.",
+                    "html": "Zowel bij hem die een purperen kleed en een kroon draagt, als bij degene die met grof linnen gekleed is.",
                     "sv1888": "Zo wel bij hem, die een purperen kleed en een kroon draagt, als bij degene, die met grof lijnwaad gekleed is.",
                     "notes": [],
                     "references": []
@@ -10413,7 +10413,7 @@
                     "verse": 9,
                     "text": "Dood en twist, en zwaard, en bloed; invoering van de honger, en van de verplettering, en van de gesel; deze dingen alle zijn tegen de goddelozen geschapen, en om hunnentwil is de zondvloed gekomen.",
                     "html": "Dood en twist, en zwaard, en bloed; invoering van de honger, en van de verplettering, en van de gesel; deze dingen alle zijn tegen de goddelozen geschapen, en om hunnentwil is de zondvloed gekomen.",
-                    "sv1888": "Dood en twist, en zwaard, en bloed; invoering van de honger, en der verplettering, en van de gesel; deze dingen alle zijn tegen de goddelozen geschapen, en om hunnentwil is de zondvloed gekomen.",
+                    "sv1888": "Dood en twist, en zwaard, en bloed; invoeringen van de honger, en der verplettering, en van de gesel; deze dingen alle zijn tegen de goddelozen geschapen, en om hunnentwil is de zondvloed gekomen.",
                     "notes": [],
                     "references": []
                 },
@@ -10475,8 +10475,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Het leven van degene, die zich genoegen laat, en van de arbeider, is zoet, maar die een schat vindt gaat beide te boven.",
-                    "html": "Het leven van degene, die zich genoegen laat, en van de arbeider, is zoet, maar die een schat vindt gaat beide te boven.",
+                    "text": "Het leven van degene die zich genoegen laat, en van de arbeider, is zoet, maar die een schat vindt gaat beide te boven.",
+                    "html": "Het leven van degene die zich genoegen laat, en van de arbeider, is zoet, maar die een schat vindt gaat beide te boven.",
                     "sv1888": "Het leven desgenen, die zich genoegen laat, en des arbeiders, is zoet, maar die een schat vindt gaat beide te boven.",
                     "notes": [],
                     "references": []
@@ -10811,8 +10811,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Schaam u ook voor degene, die u groet vanwege uw stilzwijgen; vanwege het aanschouwen van een lichte vrouw; en dat u uw aangezicht afwendt van een mens die edel is.",
-                    "html": "Schaam u ook voor degene, die u groet vanwege uw stilzwijgen; vanwege het aanschouwen van een lichte vrouw; en dat u uw aangezicht afwendt van een mens die edel is.",
+                    "text": "Schaam u ook voor degene die u groet vanwege uw stilzwijgen; vanwege het aanschouwen van een lichte vrouw; en dat u uw aangezicht afwendt van een mens die edel is.",
+                    "html": "Schaam u ook voor degene die u groet vanwege uw stilzwijgen; vanwege het aanschouwen van een lichte vrouw; en dat u uw aangezicht afwendt van een mens die edel is.",
                     "sv1888": "Schaamt u ook voor degene, die u groet vanwege uw stilzwijgen; vanwege het aanschouwen van een lichte vrouw; en dat gij uw aangezicht afwendt van een mens die edel is.",
                     "notes": [],
                     "references": []
@@ -10955,8 +10955,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En u zult recht onderwezen, en bij een ieder, die leeft, geacht worden.",
-                    "html": "En u zult recht onderwezen, en bij een ieder, die leeft, geacht worden.",
+                    "text": "En u zult recht onderwezen, en bij een ieder die leeft, geacht worden.",
+                    "html": "En u zult recht onderwezen, en bij een ieder die leeft, geacht worden.",
                     "sv1888": "En gij zult recht onderwezen, en bij een ieder, die leeft, geacht worden.",
                     "notes": [],
                     "references": []
@@ -10987,9 +10987,9 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Houd scherpe wacht over een eigenzinnige dochter, dat zij niet misschien maakt dat uw vijanden over u vrolijk zijn, dat men in de stad van u spreekt en het volk u naroept, en zij u beschaamt in de menigte van mensen.",
-                    "html": "Houd scherpe wacht over een eigenzinnige dochter, dat zij niet misschien maakt dat uw vijanden over u vrolijk zijn, dat men in de stad van u spreekt en het volk u naroept, en zij u beschaamt in de menigte van mensen.",
-                    "sv1888": "Houd scherpe wacht over een wrevelige dochter, dat zij niet misschien make dat uw vijanden over u vrolijk zijn, dat men in de stad van u spreke en het volk u naroepe, en zij u beschame in de menigte van lieden.",
+                    "text": "Houd scherpe wacht over een eigenzinnige dochter, dat zij niet misschien maakt dat uw vijanden over u vrolijk zijn, dat men in de stad van u spreekt en het volk u naroept, en zij u beschaamt in de menigte van vele mensen.",
+                    "html": "Houd scherpe wacht over een eigenzinnige dochter, dat zij niet misschien maakt dat uw vijanden over u vrolijk zijn, dat men in de stad van u spreekt en het volk u naroept, en zij u beschaamt in de menigte van vele mensen.",
+                    "sv1888": "Houd scherpe wacht over een wrevelige dochter, dat zij niet misschien make dat uw vijanden over u vrolijk zijn, dat men in de stad van u spreke en het volk u naroepe, en zij u beschame in de menigte van vele lieden.",
                     "notes": [],
                     "references": []
                 },
@@ -11261,7 +11261,7 @@
                     "verse": 14,
                     "text": "Door zijn bevel doet hij de sneeuw ophouden, en verhaast de bliksem van zijn oordeel.",
                     "html": "Door zijn bevel doet hij de sneeuw ophouden, en verhaast de bliksem van zijn oordeel.",
-                    "sv1888": "Door zijn bevel doet hij de sneeuw ophouden, en verhaast de bliksem zijns oordeels.",
+                    "sv1888": "Door zijn bevel doet hij de sneeuw ophouden, en verhaast de bliksems zijns oordeels.",
                     "notes": [],
                     "references": []
                 },
@@ -11405,7 +11405,7 @@
                     "verse": 32,
                     "text": "Verheerlijk de Heere en verhoog Hem zoveel u kunt; evenwel zal Hij het nog overtreffen.",
                     "html": "Verheerlijk de Heere en verhoog Hem zoveel u kunt; evenwel zal Hij het nog overtreffen.",
-                    "sv1888": "Verheerlijkt de Here en verhoogt hem zoveel gij kunt; evenwel zal hij het nog overtreffen.",
+                    "sv1888": "Verheerlijkt de Here en verhoogt hem zoveel gij kunt; want evenwel zal hij nog overtreffen.",
                     "notes": [],
                     "references": []
                 },
@@ -11435,9 +11435,9 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Want de Heere heeft alle dingen gemaakt, en heeft de godvrezende wijsheid gegeven.",
-                    "html": "Want de Heere heeft alle dingen gemaakt, en heeft de godvrezende wijsheid gegeven.",
-                    "sv1888": "Want de Here heeft alle dingen gemaakt, en heeft de god vrezende wijsheid gegeven.",
+                    "text": "Want de Heere heeft alle dingen gemaakt, en heeft de godvrezenden wijsheid gegeven.",
+                    "html": "Want de Heere heeft alle dingen gemaakt, en heeft de godvrezenden wijsheid gegeven.",
+                    "sv1888": "Want de Here heeft alle dingen gemaakt, en heeft de godvrezenden wijsheid gegeven.",
                     "notes": [],
                     "references": []
                 }
@@ -11471,9 +11471,9 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "LAAT ons nu de heerlijke mannen prijzen, en onze vaders van geslachten.",
-                    "html": "LAAT ons nu de heerlijke mannen prijzen, en onze vaders van geslachten.",
-                    "sv1888": "LAAT ons nu de heerlijke mannen prijzen, en onze vaderen van geslachten.",
+                    "text": "LAAT ons nu de heerlijke mannen prijzen, en onze vaders van geslacht.",
+                    "html": "LAAT ons nu de heerlijke mannen prijzen, en onze vaders van geslacht.",
+                    "sv1888": "LAAT ons nu de heerlijke mannen prijzen, en onze vaderen van geslacht.",
                     "notes": [],
                     "references": []
                 },
@@ -11497,7 +11497,7 @@
                     "verse": 4,
                     "text": "Die raad gaven met verstand, en verkondigd hebben van profetieën.",
                     "html": "Die raad gaven met verstand, en verkondigd hebben van profetieën.",
-                    "sv1888": "Die raad gaven met verstand, en verkondigd hebben van profetieën.",
+                    "sv1888": "Die raad gaven met hun verstand, en verkondigd hebben van profetieën.",
                     "notes": [],
                     "references": []
                 },
@@ -11535,8 +11535,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Enigen zijn er onder hen, die een naam nagelaten hebben, waardoor hun grote lof verteld wordt.",
-                    "html": "Enigen zijn er onder hen, die een naam nagelaten hebben, waardoor hun grote lof verteld wordt.",
+                    "text": "Enigen zijn er onder hen die een naam nagelaten hebben, waardoor hun grote lof verteld wordt.",
+                    "html": "Enigen zijn er onder hen die een naam nagelaten hebben, waardoor hun grote lof verteld wordt.",
                     "sv1888": "Enigen zijn er onder hen, die een naam nagelaten hebben, waardoor hun grote lof verteld wordt.",
                     "notes": [],
                     "references": []
@@ -11617,7 +11617,7 @@
                     "verse": 19,
                     "text": "Daarom gebeurde de zondvloed, en eeuwige verbonden werden met hem opgericht, opdat niet alle vlees door de zondvloed zou vernietigd worden.",
                     "html": "Daarom gebeurde de zondvloed, en eeuwige verbonden werden met hem opgericht, opdat niet alle vlees door de zondvloed zou vernietigd worden.",
-                    "sv1888": "Daarom geschiedde de zondvloed, en eeuwige verbonden werden met hem opgericht, opdat niet alle vlees door de zond vloed zou verdelgd worden.",
+                    "sv1888": "Daarom geschiedde de zondvloed, en eeuwige verbonden werden met hem opgericht, opdat niet alle vlees door de zondvloed zou verdelgd worden.",
                     "notes": [],
                     "references": []
                 },
@@ -11705,7 +11705,7 @@
                     "verse": 1,
                     "text": "NAMELIJK Mozes, door God en de mensen geliefd, van wie de herinnering is in zegening.",
                     "html": "NAMELIJK Mozes, door God en de mensen geliefd, van wie de herinnering is in zegening.",
-                    "sv1888": "NAMELIJK Mozes, door God en de mensen bemind, wiens gedachtenis is in zegening.",
+                    "sv1888": "NAMELIJK Mozes, door God en de mensen bemind, wiens gedachtenis is in zegeningen.",
                     "notes": [],
                     "references": []
                 },
@@ -11769,7 +11769,7 @@
                     "verse": 9,
                     "text": "En heeft hem omgord met een kleed van de heerlijkheid, en hem aangetrokken een volkomen roem, en hem gesterkt met uitrusting van de sterkte;",
                     "html": "En heeft hem omgord met een kleed van de heerlijkheid, en hem aangetrokken een volkomen roem, en hem gesterkt met uitrusting van de sterkte;",
-                    "sv1888": "En heeft hem omgord met een kleed der heerlijkheid, en hem aangetrokken een volkomen roem, en hem gesterkt met uitrusting der sterkte;",
+                    "sv1888": "En heeft hem omgord met een kleed der heerlijkheid, en hem aangetrokken een volkomen roem, en hem gesterkt met uitrustingen der sterkte;",
                     "notes": [],
                     "references": []
                 },
@@ -12089,7 +12089,7 @@
                     "verse": 14,
                     "text": "Dat hun gebeente opnieuw uitspruit in hun plaats, en hun naam door verwisseling vernieuwd worde in de zonen van hun beroemde ouders.",
                     "html": "Dat hun gebeente opnieuw uitspruit in hun plaats, en hun naam door verwisseling vernieuwd worde in de zonen van hun beroemde ouders.",
-                    "sv1888": "Dat hun gebeente wederom spruit in hun plaats, en hun naam door verwisseling vernieuwd worde in de zonen van hun beroemde ouders.",
+                    "sv1888": "Dat hun gebeenten wederom spruiten in hun plaats, en hun naam door verwisseling vernieuwd worde in de zonen van hun beroemde ouders.",
                     "notes": [],
                     "references": []
                 },
@@ -12233,7 +12233,7 @@
                     "verse": 7,
                     "text": "Zodat het hem verheerlijkte onder tienduizenden, en prees hem met zegeningen van de Heere, toen hem de kroon van de heerlijkheid gebracht werd.",
                     "html": "Zodat het hem verheerlijkte onder tienduizenden, en prees hem met zegeningen van de Heere, toen hem de kroon van de heerlijkheid gebracht werd.",
-                    "sv1888": "Zodat het hem verheerlijkte onder tienduizenden, en prees hem met zegeningen des Heren, als hem de kroon der heerlijkheid gebracht werd.",
+                    "sv1888": "Zodat het hem verheerlijkte onder tienduizenden, en prezen hem met zegeningen des Heren, als hem de kroon der heerlijkheid gebracht werd.",
                     "notes": [],
                     "references": []
                 },
@@ -12337,7 +12337,7 @@
                     "verse": 20,
                     "text": "In de naam van de Heere, de God van de hele aarde, die bijgenaamd wordt de God van Israël, bracht u goud samen zoals tin, en zoals lood vermenigvuldigde u het zilver; maar u hebt uw hart geneigd tot de vrouwen;",
                     "html": "In de naam van de Heere, de God van de hele aarde, die bijgenaamd wordt de God van Israël, bracht u goud samen zoals tin, en zoals lood vermenigvuldigde u het zilver; maar u hebt uw hart geneigd tot de vrouwen;",
-                    "sv1888": "In de naam des Heren, de God der ganse aarde, die bij genaamd wordt de God van Israël, bracht gij goud tezamen gelijk tin, en gelijk lood vermenigvuldigdet gij, het zilver; maar gij hebt uw hart geneigd tot de vrouwen;",
+                    "sv1888": "In de naam des Heren, de God der ganse aarde, die bijgenaamd wordt de God van Israël, bracht gij goud tezamen gelijk tin, en gelijk lood vermenigvuldigdet gij, het zilver; maar gij hebt uw hart geneigd tot de vrouwen;",
                     "notes": [],
                     "references": []
                 },
@@ -12353,7 +12353,7 @@
                     "verse": 22,
                     "text": "Zo hebt u uw heerlijkheid een schandvlek aangehangen, en uw zaad ontheiligd, en over uw kinderen toorn gebracht, en dat zij zijn gekweld geworden vanwege uw dwaasheid, toen de heerschappij in twee gescheurd werd, en uit Efraïm een ongehoorzaam koninkrijk ontstond.",
                     "html": "Zo hebt u uw heerlijkheid een schandvlek aangehangen, en uw zaad ontheiligd, en over uw kinderen toorn gebracht, en dat zij zijn gekweld geworden vanwege uw dwaasheid, toen de heerschappij in twee gescheurd werd, en uit Efraïm een ongehoorzaam koninkrijk ontstond.",
-                    "sv1888": "Zo hebt gij uw heerlijkheid een schandvlek aangehangen, en uw zaad ontheiligd, en over uw kinderen toorn gebracht, en dat zij zijn gekweld geworden vanwege uw dwaasheid, als de heerschappij in twee gescheurd werd, en uit Efraïm een on gehoorzaam koninkrijk ontstond.",
+                    "sv1888": "Zo hebt gij uw heerlijkheid een schandvlek aangehangen, en uw zaad ontheiligd, en over uw kinderen toorn gebracht, en dat zij zijn gekweld geworden vanwege uw dwaasheid, als de heerschappij in twee gescheurd werd, en uit Efraïm een ongehoorzaam koninkrijk ontstond.",
                     "notes": [],
                     "references": []
                 },
@@ -12367,8 +12367,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Hij wiste de nakomelingen van zijn uitverkorene ook niet uit, en nam het zaad van degene, die hem had liefgehad, niet weg.",
-                    "html": "Hij wiste de nakomelingen van zijn uitverkorene ook niet uit, en nam het zaad van degene, die hem had liefgehad, niet weg.",
+                    "text": "Hij wiste de nakomelingen van zijn uitverkorene ook niet uit, en nam het zaad van degene die hem had liefgehad, niet weg.",
+                    "html": "Hij wiste de nakomelingen van zijn uitverkorene ook niet uit, en nam het zaad van degene die hem had liefgehad, niet weg.",
                     "sv1888": "Hij delgde de nakomelingen van zijn uitverkorene ook niet uit, en nam het zaad desgenen, die hem had liefgehad, niet weg.",
                     "notes": [],
                     "references": []
@@ -12383,9 +12383,9 @@
                 },
                 {
                     "verse": 26,
-                    "text": "En Salomo rustte met de vaders, en liet na van zijn zaad een zeer dwaze onder het volk, en gering van verstand, namelijk Rehabeam, die het volk deed afvallen door zijn raad.",
-                    "html": "En Salomo rustte met de vaders, en liet na van zijn zaad een zeer dwaze onder het volk, en gering van verstand, namelijk Rehabeam, die het volk deed afvallen door zijn raad.",
-                    "sv1888": "En Salomo rustte met de vaderen, en liet na van zijn zaad een zeer dwaze onder het volk, en gering van verstand, namelijk Rehabeäm, die het volk deed afvallen door zijn raad.",
+                    "text": "En Salomo rustte met de vaders, en liet na hem van zijn zaad een zeer dwaze onder het volk, en gering van verstand, namelijk Rehabeam, die het volk deed afvallen door zijn raad.",
+                    "html": "En Salomo rustte met de vaders, en liet na hem van zijn zaad een zeer dwaze onder het volk, en gering van verstand, namelijk Rehabeam, die het volk deed afvallen door zijn raad.",
+                    "sv1888": "En Salomo rustte met de vaderen, en liet na hem van zijn zaad een zeer dwaze onder het volk, en gering van verstand, namelijk Rehabeäm, die het volk deed afvallen door zijn raad.",
                     "notes": [],
                     "references": []
                 },
@@ -12527,9 +12527,9 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Elia is het, die bedekt werd met een draaiwind; en Elisa werd vervuld met de Heilige Geest; en in zijn dagen werd hij niet bewogen door de oversten, en niemand heeft hem met geweld onderdrukt.",
-                    "html": "Elia is het, die bedekt werd met een draaiwind; en Elisa werd vervuld met de Heilige Geest; en in zijn dagen werd hij niet bewogen door de oversten, en niemand heeft hem met geweld onderdrukt.",
-                    "sv1888": "Elia is het, die bedekt werd met een draaiwind; en Elisa werd vervuld met de Heilige Geest; en in zijn dagen werd hij niet bewogen door de oversten, en niemand heeft hem met geweld onderdrukt.",
+                    "text": "Elia is het, die bedekt werd met een draaiwind; en Elisa werd vervuld met de Heilige Geest; en in zijn dagen werd hij niet bewogen door de overste, en niemand heeft hem met geweld onderdrukt.",
+                    "html": "Elia is het, die bedekt werd met een draaiwind; en Elisa werd vervuld met de Heilige Geest; en in zijn dagen werd hij niet bewogen door de overste, en niemand heeft hem met geweld onderdrukt.",
+                    "sv1888": "Elia is het, die bedekt werd met een draaiwind; en Elisa werd vervuld met de Heilige Geest; en in zijn dagen werd hij niet bewogen door de overste, en niemand heeft hem met geweld onderdrukt.",
                     "notes": [],
                     "references": []
                 },
@@ -12593,7 +12593,7 @@
                     "verse": 21,
                     "text": "Toen werden hun harten en handen bewogen, en kregen smart zoals de barende vrouwen.",
                     "html": "Toen werden hun harten en handen bewogen, en kregen smart zoals de barende vrouwen.",
-                    "sv1888": "Toen werden hun harten en handen bewogen, en kregen weedom gelijk de barende vrouwen.",
+                    "sv1888": "Toen werden hun harten en handen bewogen, en kregen weedommen gelijk de barende vrouwen.",
                     "notes": [],
                     "references": []
                 },
@@ -12709,7 +12709,7 @@
                     "verse": 4,
                     "text": "Hij richtte zijn hart tot de Heere; in de dagen van de onrechtvaardigen versterkte hij de godvrezendheid.",
                     "html": "Hij richtte zijn hart tot de Heere; in de dagen van de onrechtvaardigen versterkte hij de godvrezendheid.",
-                    "sv1888": "Hij richtte zijn hart tot de Here; in de dagen der onrecht vaardigen versterkte bij de godvrezendheid.",
+                    "sv1888": "Hij richtte zijn hart tot de Here; in de dagen der onrechtvaardigen versterkte hij de godvrezendheid.",
                     "notes": [],
                     "references": []
                 },
@@ -12773,7 +12773,7 @@
                     "verse": 12,
                     "text": "Ook de herinnering van de twaalf profeten zij in zegening.",
                     "html": "Ook de herinnering van de twaalf profeten zij in zegening.",
-                    "sv1888": "Ook de gedachtenis der twaalf profeten zij in zegening.",
+                    "sv1888": "Ook de gedachtenis der twaalf profeten zij in zegeningen.",
                     "notes": [],
                     "references": []
                 },
@@ -12795,9 +12795,9 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Onder de uitverkorenen was ook Nehemia, van wie de herinnering vele keren wordt verhaald, die ons de vervallen muren heeft opgericht, en de poorten en richels heeft gesteld, en de vloeren van onze huizen wederopricht.",
-                    "html": "Onder de uitverkorenen was ook Nehemia, van wie de herinnering vele keren wordt verhaald, die ons de vervallen muren heeft opgericht, en de poorten en richels heeft gesteld, en de vloeren van onze huizen wederopricht.",
-                    "sv1888": "Onder de uitverkorenen was ook Nehemia, wiens gedachtenis vele malen wordt verhaald, die ons de vervallen muren heeft opgericht, en de poorten en richelen heeft gesteld, en de vloe ren van onze huizen wederopricht.",
+                    "text": "Onder de uitverkorenen was ook Nehemia, van wie de herinnering vele keren wordt verhaald, die ons de vervallen muren heeft opgericht, en de poorten en richels heeft gesteld, en de vloeren van onze huizen weer opgericht.",
+                    "html": "Onder de uitverkorenen was ook Nehemia, van wie de herinnering vele keren wordt verhaald, die ons de vervallen muren heeft opgericht, en de poorten en richels heeft gesteld, en de vloeren van onze huizen weer opgericht.",
+                    "sv1888": "Onder de uitverkorenen was ook Nehemia, wiens gedachtenis vele malen wordt verhaald, die ons de vervallen muren heeft opgericht, en de poorten en richelen heeft gesteld, en de vloeren van onze huizen wederopgericht.",
                     "notes": [],
                     "references": []
                 },
@@ -12891,9 +12891,9 @@
                 },
                 {
                     "verse": 5,
-                    "text": "U hebt de stad sterk gemaakt en omgekeerd, u bent verheerlijkt door uw verkeer met het volk, en door de uitgang uit het huis waar het voorhangsel voorhangt.",
-                    "html": "U hebt de stad sterk gemaakt en omgekeerd, u bent verheerlijkt door uw verkeer met het volk, en door de uitgang uit het huis waar het voorhangsel voorhangt.",
-                    "sv1888": "Gij hebt de stad sterk gemaakt en omgekeerd, gij zijt verheerlijkt door uw verkeer met het volk, en door de uitgang uit het huis waar het voorhangsel voorhangt.",
+                    "text": "U hebt de stad sterk gemaakt en omlegerd, u bent verheerlijkt door uw verkeer met het volk, en door de uitgang uit het huis waar het voorhangsel voorhangt.",
+                    "html": "U hebt de stad sterk gemaakt en omlegerd, u bent verheerlijkt door uw verkeer met het volk, en door de uitgang uit het huis waar het voorhangsel voorhangt.",
+                    "sv1888": "Gij hebt de stad sterk gemaakt en omlegerd, gij zijt verheerlijkt door uw verkeer met het volk, en door de uitgang uit het huis waar het voorhangsel voorhangt.",
                     "notes": [],
                     "references": []
                 },
@@ -12901,7 +12901,7 @@
                     "verse": 6,
                     "text": "U was zoals de morgenster in het midden van de wolken, zoals de maan als zij vol is op haar tijd, en zoals de regenboog de heerlijke wolken verlicht.",
                     "html": "U was zoals de morgenster in het midden van de wolken, zoals de maan als zij vol is op haar tijd, en zoals de regenboog de heerlijke wolken verlicht.",
-                    "sv1888": "Gij waart gelijk de morgenster in het midden der wolken, gelijk de maan als zij vol is op haar tijd, en gelijk de regen boog de heerlijke wolken verlicht.",
+                    "sv1888": "Gij waart gelijk de morgenster in het midden der wolken, gelijk de maan als zij vol is op haar tijd, en gelijk de regenboog de heerlijke wolken verlicht.",
                     "notes": [],
                     "references": []
                 },
@@ -12957,7 +12957,7 @@
                     "verse": 13,
                     "text": "Rondom hem was een omstaande menigte van zijn broers, zoals spruiten van cederbomen op de Libanon, en omsingelden hem zoals scheuten van palmbomen; namelijk al de zonen van Aäron in hun heerlijkheid, en de offergave van de Heere was in hun handen, in aanwezigheid van de hele gemeente van Israël;",
                     "html": "Rondom hem was een omstaande menigte van zijn broers, zoals spruiten van cederbomen op de Libanon, en omsingelden hem zoals scheuten van palmbomen; namelijk al de zonen van Aäron in hun heerlijkheid, en de offergave van de Heere was in hun handen, in aanwezigheid van de hele gemeente van Israël;",
-                    "sv1888": "Rondom hem was een omstaande menigte zijner broeders, gelijk spruiten van cederbomen op de Libanon, en omsingelden hem gelijk scheuten van palmbomen; namelijk al de zonen van Aäron in hun heerlijkheid, en de offerande des Heren was in hun handen, in tegenwoordigheid der ganse gemeente van Israël;",
+                    "sv1888": "Rondom hem was een omstaande menigte zijner broeders, gelijk een spruiting van cederbomen op de Libanon, en omsingelden hem gelijk scheuten van palmbomen; namelijk al de zonen van Aäron in hun heerlijkheid, en de offerande des Heren was in hun handen, in tegenwoordigheid der ganse gemeente van Israël;",
                     "notes": [],
                     "references": []
                 },
@@ -12989,7 +12989,7 @@
                     "verse": 17,
                     "text": "Toen riepen de zonen van Aäron, en gaven met dun gesmede trompetten een weerklank; en maakten dat er gehoord werd een groot geschal, tot een gedachtenis voor de Allerhoogste.",
                     "html": "Toen riepen de zonen van Aäron, en gaven met dun gesmede trompetten een weerklank; en maakten dat er gehoord werd een groot geschal, tot een gedachtenis voor de Allerhoogste.",
-                    "sv1888": "Toen riepen de zonen van Aäron, met dun gesmede trompetten een weerklank gevende; en maakten dat er gehoord werd een groot geschal, tot een gedachtenis voor de Aller hoogste.",
+                    "sv1888": "Toen riepen de zonen van Aäron, met dun gesmede trompetten een weerklank gevende; en maakten dat er gehoord werd een groot geschal, tot een gedachtenis voor de Allerhoogste.",
                     "notes": [],
                     "references": []
                 },
@@ -13013,7 +13013,7 @@
                     "verse": 20,
                     "text": "En het volk van de Heere, van de Allerhoogste, smeekte in hun gebed, voor het aangezicht van de ontfermer, totdat voleindigd was het versiersel van de Heere, en zij zijn dienst geëindigd hadden.",
                     "html": "En het volk van de Heere, van de Allerhoogste, smeekte in hun gebed, voor het aangezicht van de ontfermer, totdat voleindigd was het versiersel van de Heere, en zij zijn dienst geëindigd hadden.",
-                    "sv1888": "En het volk van de Here, des Allerhoogsten, smeekte in hun gebed, voor het aangezicht van de ontfermer, totdat vol eindigd was het versiersel des Heren, en zij zijn dienst geëindigd hadden.",
+                    "sv1888": "En het volk van de Here, des Allerhoogsten, smeekte in hun gebed, voor het aangezicht van de ontfermer, totdat voleindigd was het versiersel des Heren, en zij zijn dienst geëindigd hadden.",
                     "notes": [],
                     "references": []
                 },
@@ -13021,7 +13021,7 @@
                     "verse": 21,
                     "text": "Dan hief Simon, de hogepriester, toen hij afklom, zijn handen op over de hele gemeente van de Israëlieten, om hun te geven de zegen van de Heere met zijn lippen, en om in Zijn naam te roemen.",
                     "html": "Dan hief Simon, de hogepriester, toen hij afklom, zijn handen op over de hele gemeente van de Israëlieten, om hun te geven de zegen van de Heere met zijn lippen, en om in Zijn naam te roemen.",
-                    "sv1888": "Dan hief Simon, de Hogepriester, afklimmende, zijn han den op over de ganse gemeente der kinderen Israëls, om hun te geven de zegen des Heren met zijn lippen, en om in zijn naam te roemen.",
+                    "sv1888": "Dan hief Simon, de Hogepriester, afklimmende, zijn handen op over de ganse gemeente der kinderen Israëls, om hun te geven de zegen des Heren met zijn lippen, en om in zijn naam te roemen.",
                     "notes": [],
                     "references": []
                 },
@@ -13037,7 +13037,7 @@
                     "verse": 23,
                     "text": "En nu dank de God van alle dingen, die alleen grote dingen doet overal, die onze dagen verhoogt van moeders schoot af, en die met ons handelt naar Zijn barmhartigheid.",
                     "html": "En nu dank de God van alle dingen, die alleen grote dingen doet overal, die onze dagen verhoogt van moeders schoot af, en die met ons handelt naar Zijn barmhartigheid.",
-                    "sv1888": "En nu dankt de God aller dingen, die alleen grote dingen doet overal, die onze dagen verhoogt van moeders schoot af, en die riet ons handelt naar zijn barmhartigheid.",
+                    "sv1888": "En nu dankt de God aller dingen, die alleen grote dingen doet overal, die onze dagen verhoogt van moeders schoot af, en die met ons handelt naar zijn barmhartigheid.",
                     "notes": [],
                     "references": []
                 },
@@ -13075,8 +13075,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Zalig is hij, die zich in deze dingen oefenen zal, en die ze ter harte neemt, zal wijs worden.",
-                    "html": "Zalig is hij, die zich in deze dingen oefenen zal, en die ze ter harte neemt, zal wijs worden.",
+                    "text": "Zalig is hij die zich in deze dingen oefenen zal, en die ze ter harte neemt, zal wijs worden.",
+                    "html": "Zalig is hij die zich in deze dingen oefenen zal, en die ze ter harte neemt, zal wijs worden.",
                     "sv1888": "Zalig is hij, die zich in deze dingen oefenen zal, en die ze ter harte neemt, zal wijs worden.",
                     "notes": [],
                     "references": []
@@ -13141,7 +13141,7 @@
                     "verse": 3,
                     "text": "En van de strik van de lasterende tong; van de lippen van degenen die leugens oefenen; en tegen degenen die zich tegen mij stelden, bent U mij een helper geweest.",
                     "html": "<span class=\"direct-speech\"><i>En van de strik van de lasterende tong; van de lippen van degenen die leugens oefenen; en tegen degenen die zich tegen mij stelden, bent U mij een helper geweest.</i></span>",
-                    "sv1888": "En van de strik der lasterende tong; van de lippen dergenen die leugens oefenen; en tegen degenen die zich tegen mij stelden, zijt gij mij een helper geweest.",
+                    "sv1888": "En van de strik der lasterende tong; van de lippen dergenen die de leugen oefenen; en tegen degenen die zich tegen mij stelden, zijt gij mij een helper geweest.",
                     "notes": [],
                     "references": []
                 },
@@ -13197,7 +13197,7 @@
                     "verse": 10,
                     "text": "Toen gedacht ik aan Uw barmhartigheid, Heere, en aan Uw werken van alle tijden.",
                     "html": "<span class=\"direct-speech\"><i>Toen gedacht ik aan Uw barmhartigheid, Heere, en aan Uw werken van alle tijden.</i></span>",
-                    "sv1888": "Toen gedacht ik aan uw barmhartigheid, Here, en aan uw werken van alle tijden.",
+                    "sv1888": "Toen gedacht ik aan uw barmhartigheid, Here, en aan deze uw werken van alle tijden.",
                     "notes": [],
                     "references": []
                 },
@@ -13285,7 +13285,7 @@
                     "verse": 21,
                     "text": "Ik heb mijn oor een weinig geneigd, en heb haar aangenomen;",
                     "html": "Ik heb mijn oor een weinig geneigd, en heb haar aangenomen;",
-                    "sv1888": "Ik hem mijn oor een weinig geneigd, en heb haar aangenomen;",
+                    "sv1888": "Ik heb mijn oor een weinig geneigd, en heb haar aangenomen;",
                     "notes": [],
                     "references": []
                 },
@@ -13365,7 +13365,7 @@
                     "verse": 31,
                     "text": "Nader tot mij, u die niet onderwezen bent, en overnacht in het huis van de onderwijzing.",
                     "html": "Nader tot mij, u die niet onderwezen bent, en overnacht in het huis van de onderwijzing.",
-                    "sv1888": "Gemaakt tot mij, gij die niet onderwezen zijt, en overnacht in het huis der onderwijzing.",
+                    "sv1888": "Genaakt tot mij, gij die niet onderwezen zijt, en overnacht in het huis der onderwijzing.",
                     "notes": [],
                     "references": []
                 },
@@ -13421,7 +13421,7 @@
                     "verse": 38,
                     "text": "Werk uw werk voor de tijd, en hij zal u te zijner tijd loon geven.",
                     "html": "Werk uw werk voor de tijd, en hij zal u te zijner tijd loon geven.",
-                    "sv1888": "Werkt uw werk voor de tijd, en hij zal u te zijner tijd loon geven.",
+                    "sv1888": "Werkt uw werk voor de tijd, en hij zal u te zijner tijd uw loon geven.",
                     "notes": [],
                     "references": []
                 }

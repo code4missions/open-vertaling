@@ -35,9 +35,9 @@
             "verses": [
                 {
                     "verse": 24,
-                    "text": "EN zij wandelden in het midden van de vlam, en zongen God, en loofden de Heere.",
-                    "html": "EN zij wandelden in het midden van de vlam, en zongen God, en loofden de Heere.",
-                    "sv1888": "EN zij wandelden in het midden der vlam, zingende God, en lovende de Here.",
+                    "text": "EN zij wandelden in het midden van de vlam, en zongen tot God, en loofden de Heere.",
+                    "html": "EN zij wandelden in het midden van de vlam, en zongen tot God, en loofden de Heere.",
+                    "sv1888": "EN zij wandelden in het midden der vlam, zingende tot God, en lovende de Here.",
                     "notes": [],
                     "references": []
                 },
@@ -45,7 +45,7 @@
                     "verse": 25,
                     "text": "En Azaria stond en bad, en hij opende zijn mond in het midden van het vuur, en zei:",
                     "html": "En Azaria stond en bad, en hij opende zijn mond in het midden van het vuur, en zei:",
-                    "sv1888": "En Azaria stond en bad, en zijn mond geopend hebbende in het midden des vuurs, zeide hij:",
+                    "sv1888": "En Azaria stond en bad alzo, en zijn mond geopend hebbende in het midden des vuurs, zeide hij:",
                     "notes": [],
                     "references": []
                 },
@@ -59,8 +59,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Want U bent rechtvaardig in alles, wat U ons gedaan hebt; en al Uw werken zijn waarachtig, en Uw wegen zijn recht, en al Uw oordelen zijn waarheid.",
-                    "html": "<span class=\"direct-speech\"><i>Want U bent rechtvaardig in alles, wat U ons gedaan hebt; en al Uw werken zijn waarachtig, en Uw wegen zijn recht, en al Uw oordelen zijn waarheid.</i></span>",
+                    "text": "Want U bent rechtvaardig in alles wat U ons gedaan hebt; en al Uw werken zijn waarachtig, en Uw wegen zijn recht, en al Uw oordelen zijn waarheid.",
+                    "html": "<span class=\"direct-speech\"><i>Want U bent rechtvaardig in alles wat U ons gedaan hebt; en al Uw werken zijn waarachtig, en Uw wegen zijn recht, en al Uw oordelen zijn waarheid.</i></span>",
                     "sv1888": "Want gij zijt rechtvaardig in alles, wat gij ons gedaan hebt; en al uw werken zijn waarachtig, en uw wegen zijn recht, en al uw oordelen zijn waarheid.",
                     "notes": [],
                     "references": []
@@ -99,8 +99,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "En hebt ons overgegeven in de handen van de goddeloze vijanden, en van de allervijandigste afvalligen, en aan een onrechtvaardige koning, die de booste is op de hele wereld.",
-                    "html": "<span class=\"direct-speech\"><i>En hebt ons overgegeven in de handen van de goddeloze vijanden, en van de allervijandigste afvalligen, en aan een onrechtvaardige koning, die de booste is op de hele wereld.</i></span>",
+                    "text": "En hebt ons overgegeven in de handen van de goddeloze vijanden, en van de allervijandigste afvalligen, en aan een onrechtvaardige koning, die de slechtste is op de hele wereld.",
+                    "html": "<span class=\"direct-speech\"><i>En hebt ons overgegeven in de handen van de goddeloze vijanden, en van de allervijandigste afvalligen, en aan een onrechtvaardige koning, die de slechtste is op de hele wereld.</i></span>",
                     "sv1888": "En hebt ons overgegeven in de handen der goddeloze vijanden, en der allervijandigste afvalligen, en aan een onrechtvaardige koning, die de booste is op de gehele wereld.",
                     "notes": [],
                     "references": []
@@ -133,7 +133,7 @@
                     "verse": 36,
                     "text": "Tot wie U gesproken hebt, dat U hun zaad zult vermenigvuldigen zoals de sterren van de hemel, en zoals het zand dat aan de oever van de zee is.",
                     "html": "<span class=\"direct-speech\"><i>Tot wie U gesproken hebt, dat U hun zaad zult vermenigvuldigen zoals de sterren van de hemel, en zoals het zand dat aan de oever van de zee is.</i></span>",
-                    "sv1888": "Tot welke gij gesproken hebt, dat gij hun zaad zult ver menigvuldigen gelijk de sterren des hemels, en gelijk het zand dat aan de oever der zee is.",
+                    "sv1888": "Tot welke gij gesproken hebt, dat gij hun zaad zult vermenigvuldigen gelijk de sterren des hemels, en gelijk het zand dat aan de oever der zee is.",
                     "notes": [],
                     "references": []
                 },
@@ -147,8 +147,8 @@
                 },
                 {
                     "verse": 38,
-                    "text": "En wij hebben in deze tijd, noch vorst noch profeet, noch voorganger, noch brandoffer, noch slachtoffer, noch voedseloffer, noch reukoffer;",
-                    "html": "<span class=\"direct-speech\"><i>En wij hebben in deze tijd, noch vorst noch profeet, noch voorganger, noch brandoffer, noch slachtoffer, noch voedseloffer, noch reukoffer;</i></span>",
+                    "text": "En wij hebben in deze tijd, noch vorst noch profeet, noch voorganger, noch brandoffer, noch slachtoffer, noch graanoffer, noch reukoffer;",
+                    "html": "<span class=\"direct-speech\"><i>En wij hebben in deze tijd, noch vorst noch profeet, noch voorganger, noch brandoffer, noch slachtoffer, noch graanoffer, noch reukoffer;</i></span>",
                     "sv1888": "En wij hebben te dezer tijd, noch vorst noch profeet, noch voorganger, noch brandoffer, noch slachtoffer, noch spijsoffer, noch reukoffer;",
                     "notes": [],
                     "references": []
