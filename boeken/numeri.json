@@ -1697,7 +1697,7 @@
                 {
                     "verse": 31,
                     "text": "Hun wacht nu zal zijn de ark, en de tafel, en de kandelaar, en de altaren en het gereedschap van het heiligdom, waarmee zij dienst doen, en de bedekking, en al wat tot zijn dienst behoort.",
-                    "html": "Hun wacht nu zal zijn de ark, en de tafel, en de kandelaar, en de <sup class=\"note-marker\" data-note=\"21\">21</sup>altaren en het gereedschap van het heiligdom, waarmee <sup class=\"note-marker\" data-note=\"22\">22</sup>zij dienst doen, en <sup class=\"note-marker\" data-note=\"23\">23</sup>de bedekking, en al wat tot <sup class=\"note-marker\" data-note=\"24\">24</sup>zijn dienst behoort.",
+                    "html": "Hun wacht nu zal zijn de ark, en de tafel, en de kandelaar, en de <sup class=\"note-marker\" data-note=\"21\">21</sup>altaren en het gereedschap van het heiligdom, waarmee <sup class=\"note-marker\" data-note=\"22\">22</sup>zij dienst doen, en <sup class=\"note-marker\" data-note=\"23\">23</sup>de bedekking, en al <span class=\"ov-added\">wat tot</span> <sup class=\"note-marker\" data-note=\"24\">24</sup>zijn dienst <span class=\"ov-added\">behoort</span>.",
                     "sv1888": "Hun wacht nu zal zijn de ark, en de tafel, en de kandelaar, en de altaren en het gereedschap des heiligdoms, met hetwelk zij dienst doen, en het deksel, en al wat tot zijn dienst behoort.",
                     "notes": [
                         {
@@ -1787,7 +1787,7 @@
                 {
                     "verse": 36,
                     "text": "En het opzicht van de wachten van de zonen van Merari zal zijn over de planken van de tabernakel, en zijn dwarsbalken, en zijn pilaren, en zijn voetstukken, en al zijn gereedschap, en al wat tot zijn dienst behoort;",
-                    "html": "En het opzicht van de wachten van de zonen van Merari zal zijn over <sup class=\"note-marker\" data-note=\"29\">29</sup>de planken van de tabernakel, en zijn dwarsbalken, en zijn pilaren, en zijn voetstukken, en al zijn gereedschap, en al wat tot zijn dienst behoort;",
+                    "html": "En het opzicht van de wachten van de zonen van Merari zal zijn over <sup class=\"note-marker\" data-note=\"29\">29</sup>de planken van de tabernakel, en zijn dwarsbalken, en zijn pilaren, en zijn voetstukken, en al zijn gereedschap, en al <span class=\"ov-added\">wat tot</span> zijn dienst <span class=\"ov-added\">behoort</span>;",
                     "sv1888": "En het opzicht der wachten van de zonen van Merari zal zijn over de berderen des tabernakels, en zijn richelen, en zijn pilaren, en zijn voeten, en al zijn gereedschap, en al wat tot zijn dienst behoort;",
                     "notes": [
                         {
@@ -2128,7 +2128,7 @@
                 {
                     "verse": 4,
                     "text": "Dit zal de dienst zijn van de zonen van Kahath, in de tent van de samenkomst, te weten de heiligheid van de heiligheden.",
-                    "html": "<span class=\"god-speaks\"><i>Dit zal de dienst zijn van de zonen van Kahath, in de tent van de samenkomst, te weten de <sup class=\"note-marker\" data-note=\"5\">5</sup>heiligheid van de heiligheden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Dit zal de dienst zijn van de zonen van Kahath, in de tent van de samenkomst, <span class=\"ov-added\">te weten</span> de <sup class=\"note-marker\" data-note=\"5\">5</sup>heiligheid van de heiligheden.</i></span>",
                     "sv1888": "Dit zal de dienst zijn der zonen van Kohath, in de tent der samenkomst, te weten de heiligheid der heiligheden.",
                     "notes": [
                         {
@@ -2575,7 +2575,7 @@
                 {
                     "verse": 25,
                     "text": "Zij zullen dan dragen de tentkleden van de tabernakel, en de tent van de samenkomst; te weten haar bedekking, en de dassenbedekking, die er bovenop is, en de bedekking van de deur van de tent van de samenkomst,",
-                    "html": "<span class=\"god-speaks\"><i>Zij zullen dan dragen de tentkleden van de tabernakel, en de <sup class=\"note-marker\" data-note=\"35\">35</sup>tent van de samenkomst; te weten haar bedekking, en <sup class=\"note-marker\" data-note=\"36\">36</sup>de dassenbedekking, die er bovenop is, en de <sup class=\"note-marker\" data-note=\"37\">37</sup>bedekking van de deur van de tent van de samenkomst,</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zij zullen dan dragen de tentkleden van de tabernakel, en de <sup class=\"note-marker\" data-note=\"35\">35</sup>tent van de samenkomst; <span class=\"ov-added\">te weten</span> haar bedekking, en <sup class=\"note-marker\" data-note=\"36\">36</sup>de dassenbedekking, die er bovenop is, en de <sup class=\"note-marker\" data-note=\"37\">37</sup>bedekking van de deur van de tent van de samenkomst,</i></span>",
                     "sv1888": "Zij zullen dan dragen de gordijnen des tabernakels, en de tent der samenkomst; te weten haar deksel, en het dassendeksel, dat er bovenop is, en het deksel der deur van de tent der samenkomst,",
                     "notes": [
                         {
@@ -3189,8 +3189,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Spreek tot de Israëlieten, en zeg tot hen: Wanneer van iemand zijn huisvrouw zal afgeweken zijn, en door overtreding tegen hem overtreden zal hebben;",
-                    "html": "<span class=\"god-speaks\"><i>Spreek tot de Israëlieten, en zeg tot hen: <span class=\"direct-speech\"><i>Wanneer van <sup class=\"note-marker\" data-note=\"17\">17</sup>iemand zijn huisvrouw <sup class=\"note-marker\" data-note=\"18\">18</sup>zal afgeweken zijn, en door overtreding tegen hem overtreden zal hebben;</i></span></i></span>",
+                    "text": "Spreek tot de Israëlieten, en zeg tot hen: Wanneer van iemand zijn vrouw zal afgeweken zijn, en door overtreding tegen hem overtreden zal hebben;",
+                    "html": "<span class=\"god-speaks\"><i>Spreek tot de Israëlieten, en zeg tot hen: <span class=\"direct-speech\"><i>Wanneer van <sup class=\"note-marker\" data-note=\"17\">17</sup>iemand zijn vrouw <sup class=\"note-marker\" data-note=\"18\">18</sup>zal afgeweken zijn, en door overtreding tegen hem overtreden zal hebben;</i></span></i></span>",
                     "sv1888": "Spreek tot de kinderen Israëls, en zeg tot hen: Wanneer van iemand zijn huisvrouw zal afgeweken zijn, en door overtreding tegen hem overtreden zal hebben;",
                     "notes": [
                         {
@@ -3231,8 +3231,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En de geest van jaloezie over hem gekomen is, dat hij jaloers is over zijn huisvrouw, omdat zij onrein geworden is; of dat over hem de geest van jaloezie gekomen is, dat hij over zijn huisvrouw jaloers is, hoewel zij niet onrein geworden is;",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"21\">21</sup>de geest van jaloezie over hem gekomen is, dat hij jaloers is over zijn huisvrouw, omdat zij onrein geworden is; of dat over hem de geest van jaloezie gekomen is, dat hij over zijn huisvrouw jaloers is, hoewel zij niet onrein geworden is;</i></span>",
+                    "text": "En de geest van jaloezie over hem gekomen is, dat hij jaloers is over zijn vrouw, omdat zij onrein geworden is; of dat over hem de geest van jaloezie gekomen is, dat hij over zijn vrouw jaloers is, hoewel zij niet onrein geworden is;",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"21\">21</sup>de geest van jaloezie over hem gekomen is, dat hij jaloers is over zijn vrouw, omdat zij onrein geworden is; of dat over hem de geest van jaloezie gekomen is, dat hij over zijn vrouw jaloers is, hoewel zij niet onrein geworden is;</i></span>",
                     "sv1888": "En de ijvergeest over hem gekomen is, dat hij ijvert over zijn huisvrouw, dewijl zij onrein geworden is; of dat over hem de ijvergeest gekomen is, dat hij over zijn huisvrouw ijvert, hoewel zij niet onrein geworden is;",
                     "notes": [
                         {
@@ -3246,8 +3246,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Dan zal die man zijn huisvrouw tot de priester brengen, en zal haar offergave voor haar medebrengen, een tiende deel van een efa gerstemeel; hij zal geen olie daarop gieten, noch wierook daarop leggen, omdat het een graanoffer van de jaloezie is, een graanoffer van de gedachtenis, dat de ongerechtigheid in gedachtenis brengt.",
-                    "html": "<span class=\"god-speaks\"><i>Dan zal die man zijn huisvrouw tot de priester brengen, en zal haar offergave voor haar medebrengen, een tiende deel van <sup class=\"note-marker\" data-note=\"22\">22</sup>een efa gerstemeel; hij zal <sup class=\"note-marker\" data-note=\"23\">23</sup>geen olie daarop gieten, noch wierook daarop leggen, omdat het een graanoffer van de jaloezie is, een graanoffer van de gedachtenis, dat de ongerechtigheid in gedachtenis brengt.</i></span>",
+                    "text": "Dan zal die man zijn vrouw tot de priester brengen, en zal haar offergave voor haar medebrengen, een tiende deel van een efa gerstemeel; hij zal geen olie daarop gieten, noch wierook daarop leggen, omdat het een graanoffer van de jaloezie is, een graanoffer van de gedachtenis, dat de ongerechtigheid in gedachtenis brengt.",
+                    "html": "<span class=\"god-speaks\"><i>Dan zal die man zijn vrouw tot de priester brengen, en zal haar offergave voor haar medebrengen, een tiende deel van <sup class=\"note-marker\" data-note=\"22\">22</sup>een efa gerstemeel; hij zal <sup class=\"note-marker\" data-note=\"23\">23</sup>geen olie daarop gieten, noch wierook daarop leggen, omdat het een graanoffer van de jaloezie is, een graanoffer van de gedachtenis, dat de ongerechtigheid in gedachtenis brengt.</i></span>",
                     "sv1888": "Dan zal die man zijn huisvrouw tot den priester brengen, en zal haar offerande voor haar medebrengen, een tiende deel van een efa gerstemeel; hij zal geen olie daarop gieten, noch wierook daarop leggen, dewijl het een spijsoffer der ijveringen is, een spijsoffer der gedachtenis, dat de ongerechtigheid in gedachtenis brengt.",
                     "notes": [
                         {
@@ -3517,8 +3517,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Of als over een man die geest van jaloezie zal gekomen zijn, en hij over zijn huisvrouw jaloers zal geweest zijn, dat hij de vrouw voor het aangezicht van JAHWEH stelle, en de priester aan haar deze hele wet volbrenge.",
-                    "html": "<span class=\"god-speaks\"><i>Of als over een man die geest van jaloezie zal gekomen zijn, en hij over zijn huisvrouw jaloers zal geweest zijn, dat hij de vrouw <sup class=\"note-marker\" data-note=\"45\">45</sup>voor het aangezicht van JAHWEH stelle, en de priester aan haar deze hele wet volbrenge.</i></span>",
+                    "text": "Of als over een man die geest van jaloezie zal gekomen zijn, en hij over zijn vrouw jaloers zal geweest zijn, dat hij de vrouw voor het aangezicht van JAHWEH stelle, en de priester aan haar deze hele wet volbrenge.",
+                    "html": "<span class=\"god-speaks\"><i>Of als over een man die geest van jaloezie zal gekomen zijn, en hij over zijn vrouw jaloers zal geweest zijn, dat hij de vrouw <sup class=\"note-marker\" data-note=\"45\">45</sup>voor het aangezicht van JAHWEH stelle, en de priester aan haar deze hele wet volbrenge.</i></span>",
                     "sv1888": "Of als over een man de ijvergeest zal gekomen zijn, en hij over zijn huisvrouw zal geijverd hebben, dat hij de vrouw voor het aangezicht des HEEREN stelle, en de priester aan haar deze ganse wet volbrenge.",
                     "notes": [
                         {
@@ -3853,7 +3853,7 @@
                 {
                     "verse": 15,
                     "text": "En een mand ongezuurde koeken, koeken van meelbloem, met olie gemengd, en ongezuurde platte koeken, met olie bestreken, en ook hun graanoffer, en hun drankoffers;",
-                    "html": "<span class=\"god-speaks\"><i>En een mand ongezuurde koeken, koeken van meelbloem, met olie gemengd, en ongezuurde platte koeken, met olie bestreken, en ook <sup class=\"note-marker\" data-note=\"24\">24</sup>hun graanoffer, en hun drankoffers;</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En een mand ongezuurde <span class=\"ov-added\">koeken</span>, koeken van meelbloem, met olie gemengd, en ongezuurde platte koeken, met olie bestreken, en ook <sup class=\"note-marker\" data-note=\"24\">24</sup>hun graanoffer, en hun drankoffers;</i></span>",
                     "sv1888": "En een korf ongezuurde koeken, koeken van meelbloem, met olie gemengd, en ongezuurde vladen, met olie bestreken, mitsgaders hun spijsoffer, en hun drankofferen;",
                     "notes": [
                         {
@@ -3883,7 +3883,7 @@
                 {
                     "verse": 17,
                     "text": "Hij zal ook de ram als dankoffer voor JAHWEH bereiden, met de mand van de ongezuurde koeken; en de priester zal zijn graanoffer en zijn drankoffer bereiden.",
-                    "html": "<span class=\"god-speaks\"><i>Hij zal ook de ram als dankoffer voor JAHWEH bereiden, met de mand van de ongezuurde koeken; en de priester zal zijn graanoffer en <sup class=\"note-marker\" data-note=\"26\">26</sup>zijn drankoffer bereiden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Hij zal ook de ram als dankoffer voor JAHWEH bereiden, met de mand van de ongezuurde <span class=\"ov-added\">koeken</span>; en de priester zal zijn graanoffer en <sup class=\"note-marker\" data-note=\"26\">26</sup>zijn drankoffer bereiden.</i></span>",
                     "sv1888": "Hij zal ook den ram ten dankoffer den HEERE bereiden, met den korf der ongezuurde koeken; en de priester zal zijn spijsoffer en zijn drankoffer bereiden.",
                     "notes": [
                         {
@@ -4335,7 +4335,7 @@
                 {
                     "verse": 14,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén <sup class=\"note-marker\" data-note=\"16\">16</sup>reukschaal van tien <sup class=\"note-marker\" data-note=\"17\">17</sup>gouden sikkels, vol reukwerk;",
+                    "html": "Eén <sup class=\"note-marker\" data-note=\"16\">16</sup>reukschaal van tien <sup class=\"note-marker\" data-note=\"17\">17</sup>gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [
                         {
@@ -4442,7 +4442,7 @@
                 {
                     "verse": 20,
                     "text": "En één reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "En één <sup class=\"note-marker\" data-note=\"25\">25</sup>reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "En één <sup class=\"note-marker\" data-note=\"25\">25</sup>reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "En een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [
                         {
@@ -4504,7 +4504,7 @@
                 {
                     "verse": 26,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -4559,7 +4559,7 @@
                 {
                     "verse": 32,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -4614,7 +4614,7 @@
                 {
                     "verse": 38,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -4662,7 +4662,7 @@
                 {
                     "verse": 44,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -4710,7 +4710,7 @@
                 {
                     "verse": 50,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -4771,7 +4771,7 @@
                 {
                     "verse": 56,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -4819,7 +4819,7 @@
                 {
                     "verse": 62,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -4867,7 +4867,7 @@
                 {
                     "verse": 68,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -4922,7 +4922,7 @@
                 {
                     "verse": 74,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -4977,7 +4977,7 @@
                 {
                     "verse": 80,
                     "text": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
-                    "html": "Eén reukschaal van tien gouden sikkels, vol reukwerk;",
+                    "html": "Eén reukschaal van tien gouden <span class=\"ov-added\">sikkels</span>, vol reukwerk;",
                     "sv1888": "Een reukschaal van tien gouden sikkelen, vol reukwerks;",
                     "notes": [],
                     "references": []
@@ -5789,7 +5789,7 @@
                 {
                     "verse": 11,
                     "text": "In de tweede maand, op de veertiende dag, tussen de twee avonden, zullen zij dat houden; met ongezuurde broden en bittere saus zullen zij dat eten.",
-                    "html": "<span class=\"god-speaks\"><i>In de tweede maand, op de veertiende dag, tussen de twee avonden, zullen zij dat houden; met ongezuurde broden en <sup class=\"note-marker\" data-note=\"14\">14</sup>bittere saus zullen zij <sup class=\"note-marker\" data-note=\"15\">15</sup>dat eten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>In de tweede maand, op de veertiende dag, tussen de twee avonden, zullen zij dat houden; met ongezuurde <span class=\"ov-added\">broden</span> en <sup class=\"note-marker\" data-note=\"14\">14</sup>bittere saus zullen zij <sup class=\"note-marker\" data-note=\"15\">15</sup>dat eten.</i></span>",
                     "sv1888": "In de tweede maand, op den veertienden dag, tussen de twee avonden, zullen zij dat houden; met ongezuurde broden en bittere saus zullen zij dat eten.",
                     "notes": [
                         {
@@ -5958,16 +5958,16 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Maar nadat de wolk opgeheven werd van boven de tent, zo verreisden ook daarna de Israëlieten; en in de plaats waar de wolk bleef, daar sloegen de Israëlieten hun kamp op.",
-                    "html": "Maar nadat de wolk opgeheven werd van boven de tent, zo verreisden ook daarna de Israëlieten; en in de plaats waar de wolk bleef, daar sloegen de Israëlieten hun kamp op.",
+                    "text": "Maar nadat de wolk opgeheven werd van boven de tent, zo vertrokken ook daarna de Israëlieten; en in de plaats waar de wolk bleef, daar sloegen de Israëlieten hun kamp op.",
+                    "html": "Maar nadat de wolk opgeheven werd van boven de tent, zo vertrokken ook daarna de Israëlieten; en in de plaats waar de wolk bleef, daar sloegen de Israëlieten hun kamp op.",
                     "sv1888": "Maar nadat de wolk opgeheven werd van boven de tent, zo verreisden ook daarna de kinderen Israëls; en in de plaats, waar de wolk bleef, daar legerden zich de kinderen Israëls.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 18,
-                    "text": "Naar de mond van JAHWEH, verreisden de Israëlieten, en naar de mond van JAHWEH legerden zij zich; al de dagen waarin de wolk over de tabernakel bleef, legerden zij zich.",
-                    "html": "Naar <sup class=\"note-marker\" data-note=\"24\">24</sup>de mond van JAHWEH, verreisden de Israëlieten, en naar de mond van JAHWEH legerden zij zich; <sup class=\"note-marker\" data-note=\"e\">e</sup>al de dagen waarin de wolk over de tabernakel bleef, legerden zij zich.",
+                    "text": "Naar de mond van JAHWEH, vertrokken de Israëlieten, en naar de mond van JAHWEH legerden zij zich; al de dagen waarin de wolk over de tabernakel bleef, legerden zij zich.",
+                    "html": "Naar <sup class=\"note-marker\" data-note=\"24\">24</sup>de mond van JAHWEH, vertrokken de Israëlieten, en naar de mond van JAHWEH legerden zij zich; <sup class=\"note-marker\" data-note=\"e\">e</sup>al de dagen waarin de wolk over de tabernakel bleef, legerden zij zich.",
                     "sv1888": "Naar den mond des HEEREN, verreisden de kinderen Israëls, en naar des HEEREN mond legerden zij zich; al de dagen, in dewelke de wolk over den tabernakel bleef, legerden zij zich.",
                     "notes": [
                         {
@@ -5995,8 +5995,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En als de wolk vele dagen over de tabernakel verbleef, zo namen de Israëlieten de wacht van JAHWEH waar, en verreisden niet.",
-                    "html": "En als de wolk vele dagen over de tabernakel <sup class=\"note-marker\" data-note=\"25\">25</sup>verbleef, zo <sup class=\"note-marker\" data-note=\"26\">26</sup>namen de Israëlieten de wacht van JAHWEH waar, en verreisden niet.",
+                    "text": "En als de wolk vele dagen over de tabernakel verbleef, zo namen de Israëlieten de wacht van JAHWEH waar, en vertrokken niet.",
+                    "html": "En als de wolk vele dagen over de tabernakel <sup class=\"note-marker\" data-note=\"25\">25</sup>verbleef, zo <sup class=\"note-marker\" data-note=\"26\">26</sup>namen de Israëlieten de wacht van JAHWEH waar, en vertrokken niet.",
                     "sv1888": "En als de wolk vele dagen over den tabernakel verbleef, zo namen de kinderen Israëls de wacht des HEEREN waar, en verreisden niet.",
                     "notes": [
                         {
@@ -6016,8 +6016,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Als het nu was, dat de wolk weinig dagen op de tabernakel was, naar de mond van JAHWEH legerden zij zich, en naar de mond van JAHWEH verreisden zij.",
-                    "html": "Als het nu was, dat de wolk <sup class=\"note-marker\" data-note=\"27\">27</sup>weinig dagen op de tabernakel was, naar de mond van JAHWEH legerden zij zich, en naar de mond van JAHWEH verreisden zij.",
+                    "text": "Als het nu was, dat de wolk weinig dagen op de tabernakel was, naar de mond van JAHWEH legerden zij zich, en naar de mond van JAHWEH vertrokken zij.",
+                    "html": "Als het nu was, dat de wolk <sup class=\"note-marker\" data-note=\"27\">27</sup>weinig dagen op de tabernakel was, naar de mond van JAHWEH legerden zij zich, en naar de mond van JAHWEH vertrokken zij.",
                     "sv1888": "Als het nu was, dat de wolk weinige dagen op den tabernakel was, naar den mond des HEEREN legerden zij zich, en naar den mond des HEEREN verreisden zij.",
                     "notes": [
                         {
@@ -6031,16 +6031,16 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Maar was het, dat de wolk van de avond tot de morgen daar was, en de wolk in de morgen opgeheven werd, zo verreisden zij; of overdag, of in de nacht, als de wolk opgeheven werd, zo verreisden zij.",
-                    "html": "Maar was het, dat de wolk van de avond tot de morgen daar was, en de wolk in de morgen opgeheven werd, zo verreisden zij; of overdag, of in de nacht, als de wolk opgeheven werd, zo verreisden zij.",
+                    "text": "Maar was het, dat de wolk van de avond tot de morgen daar was, en de wolk in de morgen opgeheven werd, zo vertrokken zij; of overdag, of in de nacht, als de wolk opgeheven werd, zo vertrokken zij.",
+                    "html": "Maar was het, dat de wolk van de avond tot de morgen daar was, en de wolk in de morgen opgeheven werd, zo vertrokken zij; of overdag, of in de nacht, als de wolk opgeheven werd, zo vertrokken zij.",
                     "sv1888": "Maar was het, dat de wolk van den avond tot den morgen daar was, en de wolk in den morgen opgeheven werd, zo verreisden zij; of des daags, of des nachts, als de wolk opgeheven werd, zo verreisden zij.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 22,
-                    "text": "Of als de wolk twee dagen, of een maand, of vele dagen vertoefde op de tabernakel, en daarop bleef, zo sloegen de Israëlieten hun kamp op, en verreisden niet; en als zij verheven werd, verreisden zij.",
-                    "html": "Of als de wolk twee dagen, of een maand, of <sup class=\"note-marker\" data-note=\"28\">28</sup>vele dagen vertoefde op de tabernakel, en daarop bleef, <sup class=\"note-marker\" data-note=\"f\">f</sup>zo sloegen de Israëlieten hun kamp op, en verreisden niet; en als zij verheven werd, verreisden zij.",
+                    "text": "Of als de wolk twee dagen, of een maand, of vele dagen vertoefde op de tabernakel, en daarop bleef, zo sloegen de Israëlieten hun kamp op, en vertrokken niet; en als zij verheven werd, vertrokken zij.",
+                    "html": "Of als de wolk twee dagen, of een maand, of <sup class=\"note-marker\" data-note=\"28\">28</sup><span class=\"ov-added\">vele</span> dagen vertoefde op de tabernakel, en daarop bleef, <sup class=\"note-marker\" data-note=\"f\">f</sup>zo sloegen de Israëlieten hun kamp op, en vertrokken niet; en als zij verheven werd, vertrokken zij.",
                     "sv1888": "Of als de wolk twee dagen, of een maand, of vele dagen vertoog op den tabernakel, blijvende daarop, zo legerden zich de kinderen Israëls, en verreisden niet; en als zij verheven werd, verreisden zij.",
                     "notes": [
                         {
@@ -6075,8 +6075,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Naar de mond van JAHWEH legerden zij zich, en naar de mond van JAHWEH verreisden zij; zij namen de wacht van JAHWEH waar, naar de mond van JAHWEH, door de hand van Mozes.",
-                    "html": "Naar de mond van JAHWEH legerden zij zich, en naar de mond van JAHWEH verreisden zij; zij namen de wacht van JAHWEH waar, naar de mond van JAHWEH, door <sup class=\"note-marker\" data-note=\"29\">29</sup>de hand van Mozes.",
+                    "text": "Naar de mond van JAHWEH legerden zij zich, en naar de mond van JAHWEH vertrokken zij; zij namen de wacht van JAHWEH waar, naar de mond van JAHWEH, door de hand van Mozes.",
+                    "html": "Naar de mond van JAHWEH legerden zij zich, en naar de mond van JAHWEH vertrokken zij; zij namen de wacht van JAHWEH waar, naar de mond van JAHWEH, door <sup class=\"note-marker\" data-note=\"29\">29</sup>de hand van Mozes.",
                     "sv1888": "Naar den mond des HEEREN legerden zij zich, en naar den mond des HEEREN verreisden zij; zij namen de wacht des HEEREN waar, naar den mond des HEEREN, door de hand van Mozes.",
                     "notes": [
                         {
@@ -6453,7 +6453,7 @@
                 {
                     "verse": 21,
                     "text": "Toen trokken op de Kahathieten, en droegen het heiligdom; en de anderen richtten de tabernakel op, tegen dat deze kwamen.",
-                    "html": "Toen trokken op de Kahathieten, en droegen <sup class=\"note-marker\" data-note=\"c\">c</sup>het heiligdom; en <sup class=\"note-marker\" data-note=\"25\">25</sup>de anderen richtten de tabernakel op, tegen dat <sup class=\"note-marker\" data-note=\"26\">26</sup>deze kwamen.",
+                    "html": "Toen trokken op de Kahathieten, en droegen <sup class=\"note-marker\" data-note=\"c\">c</sup>het heiligdom; en <sup class=\"note-marker\" data-note=\"25\">25</sup><span class=\"ov-added\">de anderen</span> richtten de tabernakel op, tegen dat <sup class=\"note-marker\" data-note=\"26\">26</sup>deze kwamen.",
                     "sv1888": "Toen togen op de Kohathieten, dragende het heiligdom; en de anderen richtten den tabernakel op, tegen dat dezen kwamen.",
                     "notes": [
                         {
@@ -6655,8 +6655,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "En de wolk van JAHWEH was overdag over hen, als zij uit het leger verreisden.",
-                    "html": "En de wolk van JAHWEH was overdag over hen, als zij uit het leger verreisden.",
+                    "text": "En de wolk van JAHWEH was overdag over hen, als zij uit het leger vertrokken.",
+                    "html": "En de wolk van JAHWEH was overdag over hen, als zij uit het leger vertrokken.",
                     "sv1888": "En de wolk des HEEREN was des daags over hen, als zij uit het leger verreisden.",
                     "notes": [],
                     "references": []
@@ -7521,8 +7521,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Van Kibroth-Thaava verreisde het volk naar Hazeroth; en zij bleven in Hazeroth.",
-                    "html": "Van Kibroth-Thaava verreisde het volk naar <sup class=\"note-marker\" data-note=\"49\">49</sup>Hazeroth; en zij <sup class=\"note-marker\" data-note=\"50\">50</sup>bleven in Hazeroth.",
+                    "text": "Van Kibroth-Thaava vertrok het volk naar Hazeroth; en zij bleven in Hazeroth.",
+                    "html": "Van Kibroth-Thaava vertrok het volk naar <sup class=\"note-marker\" data-note=\"49\">49</sup>Hazeroth; en zij <sup class=\"note-marker\" data-note=\"50\">50</sup>bleven in Hazeroth.",
                     "sv1888": "Van Kibroth Thaava verreisde het volk naar Hazeroth; en zij bleven in Hazeroth.",
                     "notes": [
                         {
@@ -7736,7 +7736,7 @@
                 {
                     "verse": 10,
                     "text": "En de wolk week van boven de tent; en zie, Mirjam was melaats, wit als de sneeuw. En Aäron zag Mirjam aan, en zie, zij was melaats.",
-                    "html": "En de wolk week van boven de tent; en zie, Mirjam was <sup class=\"note-marker\" data-note=\"12\">12</sup>melaats, wit als de sneeuw. En Aäron zag Mirjam aan, en zie, zij was melaats.",
+                    "html": "En de wolk week van boven de tent; en zie, Mirjam was <sup class=\"note-marker\" data-note=\"12\">12</sup>melaats, <span class=\"ov-added\">wit</span> als de sneeuw. En Aäron zag Mirjam aan, en zie, zij was melaats.",
                     "sv1888": "En de wolk week van boven de tent; en ziet, Mirjam was melaats, wit als de sneeuw. En Aäron zag Mirjam aan, en ziet, zij was melaats.",
                     "notes": [
                         {
@@ -7816,14 +7816,14 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Zo werd Mirjam buiten het leger zeven dagen gesloten; en het volk verreisde niet, voordat Mirjam aangenomen werd.",
-                    "html": "Zo werd Mirjam buiten het leger zeven dagen gesloten; en het volk <sup class=\"note-marker\" data-note=\"16\">16</sup>verreisde niet, voordat Mirjam aangenomen werd.",
+                    "text": "Zo werd Mirjam buiten het leger zeven dagen gesloten; en het volk vertrok niet, voordat Mirjam aangenomen werd.",
+                    "html": "Zo werd Mirjam buiten het leger zeven dagen gesloten; en het volk <sup class=\"note-marker\" data-note=\"16\">16</sup>vertrok niet, voordat Mirjam aangenomen werd.",
                     "sv1888": "Zo werd Mirjam buiten het leger zeven dagen gesloten; en het volk verreisde niet, totdat Mirjam aangenomen werd.",
                     "notes": [
                         {
                             "marker": "16",
                             "kind": "explanatory",
-                            "text": "verreisde niet: Hieruit kan verstaan worden de oorzaak, waarom de Israëlieten te Hazeroth gebleven zijn, zoals Num. 11:35 gemeld wordt.",
+                            "text": "vertrok niet: Hieruit kan verstaan worden de oorzaak, waarom de Israëlieten te Hazeroth gebleven zijn, zoals Num. 11:35 gemeld wordt.",
                             "sv1888": "verreisde niet: Hieruit kan verstaan worden de oorzaak, waarom de Israëlieten te Hazeroth gebleven zijn, gelijk Num. 11:35 gemeld wordt. Numeri 11:35: Van Kibroth Thaava verreisde het volk naar Hazeroth; en zij bleven in Hazeroth."
                         }
                     ],
@@ -7831,8 +7831,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Maar daarna verreisde het volk van Hazeroth, en zij sloegen hun kamp op in de woestijn van Paran.",
-                    "html": "Maar daarna verreisde het volk van Hazeroth, en zij sloegen hun kamp op in de woestijn van <sup class=\"note-marker\" data-note=\"17\">17</sup>Paran.",
+                    "text": "Maar daarna vertrok het volk van Hazeroth, en zij sloegen hun kamp op in de woestijn van Paran.",
+                    "html": "Maar daarna vertrok het volk van Hazeroth, en zij sloegen hun kamp op in de woestijn van <sup class=\"note-marker\" data-note=\"17\">17</sup>Paran.",
                     "sv1888": "Maar daarna verreisde het volk van Hazeroth, en zij legerden zich in de woestijn van Paran.",
                     "notes": [
                         {
@@ -8319,8 +8319,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Toen stilde Kaleb het volk voor Mozes, en zei: Laat ons vrijmoedig optrekken, en dat erfelijk bezitten; want wij zullen dat voorzeker overweldigen!",
-                    "html": "Toen <sup class=\"note-marker\" data-note=\"32\">32</sup>stilde Kaleb het volk <sup class=\"note-marker\" data-note=\"33\">33</sup>voor Mozes, en zei: <span class=\"direct-speech\"><i>Laat ons <sup class=\"note-marker\" data-note=\"34\">34</sup>vrijmoedig optrekken, en <sup class=\"note-marker\" data-note=\"35\">35</sup>dat erfelijk bezitten; want wij zullen dat <sup class=\"note-marker\" data-note=\"36\">36</sup>voorzeker overweldigen!</i></span>",
+                    "text": "Toen stilde Kaleb het volk voor Mozes, en zei: Laat ons vrijmoedig optrekken, en dat erfelijk bezitten; want wij zullen dat vast en zeker overweldigen!",
+                    "html": "Toen <sup class=\"note-marker\" data-note=\"32\">32</sup>stilde Kaleb het volk <sup class=\"note-marker\" data-note=\"33\">33</sup>voor Mozes, en zei: <span class=\"direct-speech\"><i>Laat ons <sup class=\"note-marker\" data-note=\"34\">34</sup>vrijmoedig optrekken, en <sup class=\"note-marker\" data-note=\"35\">35</sup>dat erfelijk bezitten; want wij zullen dat <sup class=\"note-marker\" data-note=\"36\">36</sup>vast en zeker overweldigen!</i></span>",
                     "sv1888": "Toen stilde Kaleb het volk voor Mozes, en zeide: Laat ons vrijmoedig optrekken, en dat erfelijk bezitten; want wij zullen dat voorzeker overweldigen!",
                     "notes": [
                         {
@@ -8350,7 +8350,7 @@
                         {
                             "marker": "36",
                             "kind": "explanatory",
-                            "text": "voorzeker overweldigen: Hebreeuws, overweldigende overweldigen.",
+                            "text": "vast en zeker overweldigen: Hebreeuws, overweldigende overweldigen.",
                             "sv1888": "voorzeker overweldigen: Hebreeuws, overweldigende overweldigen."
                         }
                     ],
@@ -8912,7 +8912,7 @@
                 {
                     "verse": 21,
                     "text": "Maar zeker, zo waarachtig als Ik leef, zo zal de hele aarde met de heerlijkheid van JAHWEH vervuld worden!",
-                    "html": "<span class=\"god-speaks\"><i>Maar zeker, zo waarachtig als Ik leef, zo zal de hele aarde met de <sup class=\"note-marker\" data-note=\"28\">28</sup>heerlijkheid van JAHWEH vervuld worden!</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar zeker, <span class=\"ov-added\">zo waarachtig als</span> Ik leef, zo zal de hele aarde met de <sup class=\"note-marker\" data-note=\"28\">28</sup>heerlijkheid van JAHWEH vervuld worden!</i></span>",
                     "sv1888": "Doch zekerlijk, zo waarachtig als Ik leef, zo zal de ganse aarde met de heerlijkheid des HEEREN vervuld worden!",
                     "notes": [
                         {
@@ -9078,7 +9078,7 @@
                 {
                     "verse": 28,
                     "text": "Zeg tot hen: Zo waarachtig als Ik leef, spreekt JAHWEH, als Ik u zo niet doe, zoals u in Mijn oren gesproken hebt!",
-                    "html": "<span class=\"god-speaks\"><i>Zeg tot hen: <sup class=\"note-marker\" data-note=\"k\">k</sup>Zo waarachtig als Ik leef, spreekt <sup class=\"note-marker\" data-note=\"36\">36</sup>JAHWEH, als Ik u zo niet doe, zoals u in Mijn oren <sup class=\"note-marker\" data-note=\"37\">37</sup>gesproken hebt!</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zeg tot hen: <sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"ov-added\">Zo waarachtig als</span> Ik leef, spreekt <sup class=\"note-marker\" data-note=\"36\">36</sup>JAHWEH, als Ik u zo niet doe, zoals u in Mijn oren <sup class=\"note-marker\" data-note=\"37\">37</sup>gesproken hebt!</i></span>",
                     "sv1888": "Zeg tot hen: Zo waarachtig als Ik leef, spreekt de HEERE, indien Ik ulieden zo niet doe, gelijk als gij in Mijn oren gesproken hebt!",
                     "notes": [
                         {
@@ -9869,7 +9869,7 @@
                 {
                     "verse": 26,
                     "text": "Het zal dan aan de hele gemeenschap van de Israëlieten vergeven worden, ook de vreemdeling die in het midden van hen als vreemdeling verblijft; want het is het hele volk door dwaling overkomen.",
-                    "html": "<span class=\"god-speaks\"><i>Het zal dan aan de hele gemeenschap van de Israëlieten vergeven worden, ook de vreemdeling die in het midden van hen als vreemdeling verblijft; want het is het hele volk door dwaling overkomen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Het zal dan aan de hele gemeenschap van de Israëlieten vergeven worden, ook de vreemdeling die in het midden van hen als vreemdeling verblijft; want het is het hele volk door dwaling <span class=\"ov-added\">overkomen</span>.</i></span>",
                     "sv1888": "Het zal dan aan de ganse vergadering der kinderen Israëls vergeven worden, ook den vreemdeling, die in het midden van henlieden als vreemdeling verkeert; want het is het ganse volk door dwaling overkomen.",
                     "notes": [],
                     "references": []
@@ -10437,14 +10437,14 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Toen werd Mozes zeer toornig, en hij zei tot JAHWEH: Zie hun offer niet aan! Ik heb niet één ezel van hen genomen, en niet één van hen kwaad gedaan.",
-                    "html": "Toen <sup class=\"note-marker\" data-note=\"24\">24</sup>werd Mozes zeer toornig, en hij zei tot JAHWEH: <sup class=\"note-marker\" data-note=\"25\">25</sup><span class=\"direct-speech\"><i>Zie hun offer niet aan! <sup class=\"note-marker\" data-note=\"b\">b</sup>Ik heb niet <sup class=\"note-marker\" data-note=\"26\">26</sup>één ezel van hen genomen, en niet één van hen kwaad gedaan.</i></span>",
+                    "text": "Toen werd Mozes zeer boos, en hij zei tot JAHWEH: Zie hun offer niet aan! Ik heb niet één ezel van hen genomen, en niet één van hen kwaad gedaan.",
+                    "html": "Toen <sup class=\"note-marker\" data-note=\"24\">24</sup>werd Mozes zeer boos, en hij zei tot JAHWEH: <sup class=\"note-marker\" data-note=\"25\">25</sup><span class=\"direct-speech\"><i>Zie hun offer niet aan! <sup class=\"note-marker\" data-note=\"b\">b</sup>Ik heb niet <sup class=\"note-marker\" data-note=\"26\">26</sup>één ezel van hen genomen, en niet één van hen kwaad gedaan.</i></span>",
                     "sv1888": "Toen ontstak Mozes zeer, en hij zeide tot den HEERE: Zie hun offer niet aan! Ik heb niet een ezel van hen genomen, en niet een van hen kwaad gedaan.",
                     "notes": [
                         {
                             "marker": "24",
                             "kind": "explanatory",
-                            "text": "werd Mozes zeer toornig: Hebreeuws, ontstak de Mozes; te weten, de toorn. Versta, een heilige boosheid, uit grote ijver voor Gods eer, tegen deze vijanden van God en zijn instelling. Vergelijk Gen. 4:5.",
+                            "text": "werd Mozes zeer boos: Hebreeuws, ontstak de Mozes; te weten, de toorn. Versta, een heilige boosheid, uit grote ijver voor Gods eer, tegen deze vijanden van God en zijn instelling. Vergelijk Gen. 4:5.",
                             "sv1888": "ontstak Mozes zeer: Hebreeuws, ontstak den Mozes; te weten, de toorn. Versta, een heilige toornigheid, uit groten ijver voor Gods eer, tegen deze vijanden Gods en zijner instelling. Vergelijk Gen. 4:5. Genesis 4:5: Maar Kaïn en zijn offer zag Hij niet aan. Toen ontstak Kaïn zeer, en zijn aangezicht verviel."
                         },
                         {
@@ -10649,7 +10649,7 @@
                 {
                     "verse": 28,
                     "text": "Toen zei Mozes: Hieraan zult u weten, dat JAHWEH mij gezonden heeft, om al deze daden te doen, dat zij niet uit mijn eigen hart zijn.",
-                    "html": "Toen zei Mozes: <span class=\"direct-speech\"><i>Hieraan zult u weten, dat JAHWEH mij gezonden heeft, om al deze daden te doen, <sup class=\"note-marker\" data-note=\"35\">35</sup>dat zij niet uit mijn eigen hart zijn.</i></span>",
+                    "html": "Toen zei Mozes: <span class=\"direct-speech\"><i>Hieraan zult u weten, dat JAHWEH mij gezonden heeft, om al deze daden te doen, <sup class=\"note-marker\" data-note=\"35\">35</sup>dat zij niet uit mijn <span class=\"ov-added\">eigen</span> hart zijn.</i></span>",
                     "sv1888": "Toen zeide Mozes: Hieraan zult gij bekennen, dat de HEERE mij gezonden heeft, om al deze daden te doen, dat zij niet uit mijn eigen hart zijn.",
                     "notes": [
                         {
@@ -10843,7 +10843,7 @@
                 {
                     "verse": 38,
                     "text": "Te weten de wierookvaten van deze, die tegen hun zielen gezondigd hebben; dat men daarvan uitgerekte platen maakt, tot een overtreksel voor het altaar; want zij hebben ze gebracht voor het aangezicht van JAHWEH, daarom zijn zij heilig; en zij zullen de Israëlieten tot een teken zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Te weten de wierookvaten van deze, <sup class=\"note-marker\" data-note=\"47\">47</sup>die tegen hun zielen gezondigd hebben; dat men <sup class=\"note-marker\" data-note=\"48\">48</sup>daarvan uitgerekte platen maakt, tot een overtreksel voor het altaar; want zij hebben ze gebracht voor het aangezicht van JAHWEH, daarom zijn zij heilig; en zij zullen de Israëlieten tot een <sup class=\"note-marker\" data-note=\"49\">49</sup>teken zijn.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i><span class=\"ov-added\">Te weten</span> de wierookvaten van deze, <sup class=\"note-marker\" data-note=\"47\">47</sup>die tegen hun zielen gezondigd hebben; dat men <sup class=\"note-marker\" data-note=\"48\">48</sup>daarvan uitgerekte platen maakt, tot een overtreksel voor het altaar; want zij hebben ze gebracht voor het aangezicht van JAHWEH, daarom zijn zij heilig; en zij zullen de Israëlieten tot een <sup class=\"note-marker\" data-note=\"49\">49</sup>teken zijn.</i></span>",
                     "sv1888": "Te weten de wierookvaten van dezen, die tegen hun zielen gezondigd hebben; dat men uitgerekte platen daarvan make, tot een overtreksel voor het altaar; want zij hebben ze gebracht voor het aangezicht des HEEREN, daarom zijn zij heilig; en zij zullen den kinderen Israëls tot een teken zijn.",
                     "notes": [
                         {
@@ -12918,7 +12918,7 @@
                 {
                     "verse": 14,
                     "text": "Daarna zond Mozes boden uit Kades tot de koning van Edom, die zeiden: Zo zegt uw broer Israël: U weet al de moeite die ons ontmoet is;",
-                    "html": "Daarna zond Mozes boden uit Kades tot de koning van <sup class=\"note-marker\" data-note=\"22\">22</sup>Edom, <sup class=\"note-marker\" data-note=\"h\">h</sup>die zeiden: <span class=\"direct-speech\"><i>Zo zegt uw <sup class=\"note-marker\" data-note=\"23\">23</sup>broer Israël: U weet al de moeite <sup class=\"note-marker\" data-note=\"24\">24</sup>die ons ontmoet is;</i></span>",
+                    "html": "Daarna zond Mozes boden uit Kades tot de koning van <sup class=\"note-marker\" data-note=\"22\">22</sup>Edom, <sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"ov-added\">die zeiden</span>: <span class=\"direct-speech\"><i>Zo zegt uw <sup class=\"note-marker\" data-note=\"23\">23</sup>broer Israël: U weet al de moeite <sup class=\"note-marker\" data-note=\"24\">24</sup>die ons ontmoet is;</i></span>",
                     "sv1888": "Daarna zond Mozes boden uit Kades tot den koning van Edom, welke zeiden: Alzo zegt uw broeder Israël: Gij weet al de moeite, die ons ontmoet is;",
                     "notes": [
                         {
@@ -13579,8 +13579,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Toen verreisden de Israëlieten, en zij sloegen hun kamp op te Oboth.",
-                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup>Toen verreisden de Israëlieten, en zij sloegen hun kamp op te Oboth.",
+                    "text": "Toen vertrokken de Israëlieten, en zij sloegen hun kamp op te Oboth.",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup>Toen vertrokken de Israëlieten, en zij sloegen hun kamp op te Oboth.",
                     "sv1888": "Toen verreisden de kinderen Israëls, en zij legerden zich te Oboth.",
                     "notes": [
                         {
@@ -14171,7 +14171,7 @@
                 {
                     "verse": 30,
                     "text": "En wij hebben hen neergeveld! Hesbon is verloren tot Dibon toe; en wij hebben hen verwoest tot Nofat toe, die tot Medeba toe reikt.",
-                    "html": "<span class=\"direct-speech\"><i>En wij hebben hen <sup class=\"note-marker\" data-note=\"48\">48</sup>neergeveld! Hesbon is verloren tot <sup class=\"note-marker\" data-note=\"49\">49</sup>Dibon toe; en wij hebben hen verwoest tot Nofat toe, die tot <sup class=\"note-marker\" data-note=\"50\">50</sup>Medeba toe reikt.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En wij hebben hen <sup class=\"note-marker\" data-note=\"48\">48</sup>neergeveld! Hesbon is verloren tot <sup class=\"note-marker\" data-note=\"49\">49</sup>Dibon toe; en wij hebben hen verwoest tot Nofat toe, die tot <sup class=\"note-marker\" data-note=\"50\">50</sup>Medeba toe <span class=\"ov-added\">reikt</span>.</i></span>",
                     "sv1888": "En wij hebben hen nedergeveld! Hesbon is verloren tot Dibon toe; en wij hebben hen verwoest tot Nofat toe, welke tot Medeba toe reikt.",
                     "notes": [
                         {
@@ -14847,7 +14847,7 @@
                 {
                     "verse": 30,
                     "text": "De ezelin nu zei tot Bileam: Ben ik niet uw ezelin, op welke u gereden hebt van toen af dat u mijn heer geweest bent, tot op deze dag? Ben ik ooit gewend geweest u zo te doen? Hij dan zei: Nee!",
-                    "html": "De ezelin nu zei tot Bileam: <span class=\"direct-speech\"><i>Ben ik niet uw ezelin, op welke u gereden hebt van toen af dat u mijn heer geweest bent, tot op deze dag? <sup class=\"note-marker\" data-note=\"28\">28</sup>Ben ik ooit gewend geweest u zo te doen?</i></span> Hij dan zei: <span class=\"direct-speech\"><i>Nee!</i></span>",
+                    "html": "De ezelin nu zei tot Bileam: <span class=\"direct-speech\"><i>Ben ik niet uw ezelin, op welke u gereden hebt van toen af dat u <span class=\"ov-added\">mijn heer</span> geweest bent, tot op deze dag? <sup class=\"note-marker\" data-note=\"28\">28</sup>Ben ik ooit gewend geweest u zo te doen?</i></span> Hij dan zei: <span class=\"direct-speech\"><i>Nee!</i></span>",
                     "sv1888": "De ezelin nu zeide tot Bileam: Ben ik niet uw ezelin, op welke gij gereden hebt van toen af, dat gij mijn heer geweest zijt, tot op dezen dag? Ben ik ooit gewend geweest u alzo te doen? Hij dan zeide: Neen!",
                     "notes": [
                         {
@@ -15190,7 +15190,7 @@
                 {
                     "verse": 10,
                     "text": "Wie zal het stof van Jakob tellen, en het getal, ja, het vierde deel van Israël? Mijn ziel sterve de dood van de oprechten, en mijn uiterste zij zoals het zijne!",
-                    "html": "<span class=\"direct-speech\"><i>Wie zal het <sup class=\"note-marker\" data-note=\"8\">8</sup>stof van Jakob tellen, en het getal, ja, <sup class=\"note-marker\" data-note=\"9\">9</sup>het vierde deel van Israël? <sup class=\"note-marker\" data-note=\"10\">10</sup>Mijn ziel sterve de dood van de <sup class=\"note-marker\" data-note=\"11\">11</sup>oprechten, en mijn uiterste zij zoals <sup class=\"note-marker\" data-note=\"12\">12</sup>het zijne!</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Wie zal het <sup class=\"note-marker\" data-note=\"8\">8</sup>stof van Jakob tellen, en het getal, <span class=\"ov-added\">ja</span>, <sup class=\"note-marker\" data-note=\"9\">9</sup>het vierde deel van Israël? <sup class=\"note-marker\" data-note=\"10\">10</sup>Mijn ziel sterve de dood van de <sup class=\"note-marker\" data-note=\"11\">11</sup>oprechten, en mijn uiterste zij zoals <sup class=\"note-marker\" data-note=\"12\">12</sup>het zijne!</i></span>",
                     "sv1888": "Wie zal het stof van Jakob tellen, en het getal, ja, het vierde deel van Israël? Mijn ziel sterve den dood der oprechten, en mijn uiterste zij gelijk het zijne!",
                     "notes": [
                         {
@@ -15803,8 +15803,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Hij heeft zich gekromd, hij heeft zich neergelegd, zoals een leeuw, en als een oude leeuw; wie zal hem doen opstaan? Zo wie u zegent, die zij gezegend, en vervloekt zij, wie u vervloekt!",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"direct-speech\"><i>Hij heeft zich gekromd, hij heeft zich neergelegd, zoals een leeuw, en als een oude leeuw; wie zal hem <sup class=\"note-marker\" data-note=\"15\">15</sup>doen opstaan? <sup class=\"note-marker\" data-note=\"16\">16</sup>Zo wie u zegent, die zij gezegend, en vervloekt zij, wie u vervloekt!</i></span>",
+                    "text": "Hij heeft zich gekromd, hij heeft zich neergelegd, zoals een leeuw, en als een oude leeuw; wie zal hem doen opstaan? Wie u zegent, die zij gezegend, en vervloekt zij, wie u vervloekt!",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"direct-speech\"><i>Hij heeft zich gekromd, hij heeft zich neergelegd, zoals een leeuw, en als een oude leeuw; wie zal hem <sup class=\"note-marker\" data-note=\"15\">15</sup>doen opstaan? <sup class=\"note-marker\" data-note=\"16\">16</sup>Wie u zegent, die zij gezegend, en vervloekt zij, wie u vervloekt!</i></span>",
                     "sv1888": "Hij heeft zich gekromd, hij heeft zich nedergelegd, gelijk een leeuw, en als een oude leeuw; wie zal hem doen opstaan? Zo wie u zegent, die zij gezegend, en vervloekt zij, wie u vervloekt!",
                     "notes": [
                         {
@@ -15822,7 +15822,7 @@
                         {
                             "marker": "16",
                             "kind": "explanatory",
-                            "text": "Zo wie u zegent: Volgens de belofte van God, Gen. 12:3.",
+                            "text": "Wie u zegent: Volgens de belofte van God, Gen. 12:3.",
                             "sv1888": "Zo wie u zegent: Volgens de belofte Gods, Gen. 12:3. Genesis 12:3: En Ik zal zegenen, die u zegenen, en vervloeken, die u vloekt; en in u zullen alle geslachten des aardrijks gezegend worden."
                         }
                     ],
@@ -15908,7 +15908,7 @@
                 {
                     "verse": 13,
                     "text": "Wanneer mij Balak zijn huis vol zilver en goud gave, zo kan ik het bevel van JAHWEH niet overtreden, om goed of kwaad te doen uit mijn eigen hart; wat JAHWEH spreken zal, dat zal ik spreken.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"direct-speech\"><i>Wanneer mij Balak zijn huis vol zilver en goud gave, zo kan ik het bevel van JAHWEH niet overtreden, om goed of kwaad te doen <sup class=\"note-marker\" data-note=\"23\">23</sup>uit mijn eigen hart; wat JAHWEH spreken zal, dat zal ik spreken.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"direct-speech\"><i>Wanneer mij Balak zijn huis vol zilver en goud gave, zo kan ik het bevel van JAHWEH niet overtreden, om goed of kwaad te doen <sup class=\"note-marker\" data-note=\"23\">23</sup>uit mijn <span class=\"ov-added\">eigen</span> hart; wat JAHWEH spreken zal, dat zal ik spreken.</i></span>",
                     "sv1888": "Wanneer mij Balak zijn huis vol zilver en goud gave, zo kan ik het bevel des HEEREN niet overtreden, doende goed of kwaad uit mijn eigen hart; wat de HEERE spreken zal, dat zal ik spreken.",
                     "notes": [
                         {
@@ -15937,7 +15937,7 @@
                 {
                     "verse": 14,
                     "text": "En nu, zie, ik ga tot mijn volk; kom, ik zal u raad geven, en zeggen wat dit volk aan uw volk doen zal in de laatste dagen.",
-                    "html": "<span class=\"direct-speech\"><i>En nu, zie, ik ga tot mijn volk; kom, <sup class=\"note-marker\" data-note=\"24\">24</sup>ik zal u raad geven, en zeggen wat dit volk aan uw volk doen zal <sup class=\"note-marker\" data-note=\"25\">25</sup>in de laatste dagen.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En nu, zie, ik ga tot mijn volk; kom, <sup class=\"note-marker\" data-note=\"24\">24</sup>ik zal u raad geven, <span class=\"ov-added\">en zeggen</span> wat dit volk aan uw volk doen zal <sup class=\"note-marker\" data-note=\"25\">25</sup>in de laatste dagen.</i></span>",
                     "sv1888": "En nu, zie, ik ga tot mijn volk; kom, ik zal u raad geven, en zeggen wat dit volk uw volk doen zal in de laatste dagen.",
                     "notes": [
                         {
@@ -15965,8 +15965,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "De hoorder van de redenen van God spreekt, en die de wetenschap van de Allerhoogste weet; die het visioen van de Almachtige ziet, die in vervoering raakt, en wie de ogen geopend worden.",
-                    "html": "<span class=\"direct-speech\"><i>De hoorder van de redenen van God spreekt, en die de wetenschap van de Allerhoogste weet; die het visioen van de Almachtige ziet, die in vervoering raakt, en wie de ogen geopend worden.</i></span>",
+                    "text": "De hoorder van de redenen van God spreekt, en die de kennis van de Allerhoogste heeft; die het visioen van de Almachtige ziet, die in vervoering raakt, en wie de ogen geopend worden.",
+                    "html": "<span class=\"direct-speech\"><i>De hoorder van de redenen van God spreekt, en die de kennis van de Allerhoogste heeft; die het visioen van de Almachtige ziet, die in vervoering raakt, en wie de ogen geopend worden.</i></span>",
                     "sv1888": "De hoorder der redenen Gods spreekt, en die de wetenschap des Allerhoogsten weet; die het gezicht des Almachtigen ziet, die verrukt wordt, en wien de ogen ontdekt worden.",
                     "notes": [],
                     "references": []
@@ -16058,7 +16058,7 @@
                 {
                     "verse": 19,
                     "text": "En er zal één uit Jakob heersen, en hij zal de overigen uit de steden ombrengen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"direct-speech\"><i>En er zal <sup class=\"note-marker\" data-note=\"37\">37</sup>één uit Jakob heersen, en hij zal de overigen <sup class=\"note-marker\" data-note=\"38\">38</sup>uit de steden ombrengen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"direct-speech\"><i>En er zal <sup class=\"note-marker\" data-note=\"37\">37</sup><span class=\"ov-added\">één</span> uit Jakob heersen, en hij zal de overigen <sup class=\"note-marker\" data-note=\"38\">38</sup>uit de steden ombrengen.</i></span>",
                     "sv1888": "En er zal een uit Jakob heersen, en hij zal de overigen uit de steden ombrengen.",
                     "notes": [
                         {
@@ -16134,8 +16134,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Evenwel zal Kaïn verteerd worden, totdat u Assur als gevangene wegvoeren zal!",
-                    "html": "<span class=\"direct-speech\"><i>Evenwel zal <sup class=\"note-marker\" data-note=\"43\">43</sup>Kaïn verteerd worden, <sup class=\"note-marker\" data-note=\"44\">44</sup>totdat u Assur als gevangene wegvoeren zal!</i></span>",
+                    "text": "Toch zal Kaïn verteerd worden, totdat u Assur als gevangene wegvoeren zal!",
+                    "html": "<span class=\"direct-speech\"><i>Toch zal <sup class=\"note-marker\" data-note=\"43\">43</sup>Kaïn verteerd worden, <sup class=\"note-marker\" data-note=\"44\">44</sup>totdat u Assur als gevangene wegvoeren zal!</i></span>",
                     "sv1888": "Evenwel zal Kaïn verteerd worden, totdat u Assur gevankelijk wegvoeren zal!",
                     "notes": [
                         {
@@ -16575,8 +16575,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "En hij zal hebben, en zijn zaad na hem, het verbond van het eeuwige priesterdom, daarom dat hij voor zijn God geijverd, en verzoening gedaan heeft voor de Israëlieten.",
-                    "html": "<span class=\"god-speaks\"><i>En hij zal hebben, en zijn zaad na hem, het <sup class=\"note-marker\" data-note=\"16\">16</sup>verbond van het eeuwige priesterdom, daarom dat hij voor zijn God geijverd, en verzoening gedaan heeft voor de Israëlieten.</i></span>",
+                    "text": "En hij zal hebben, en zijn zaad na hem, het verbond van het eeuwige priesterdom, omdat hij voor zijn God geijverd, en verzoening gedaan heeft voor de Israëlieten.",
+                    "html": "<span class=\"god-speaks\"><i>En hij zal hebben, en zijn zaad na hem, het <sup class=\"note-marker\" data-note=\"16\">16</sup>verbond van het eeuwige priesterdom, omdat hij voor zijn God geijverd, en verzoening gedaan heeft voor de Israëlieten.</i></span>",
                     "sv1888": "En hij zal hebben, en zijn zaad na hem, het verbond des eeuwigen priesterdoms, daarom dat hij voor zijn God geijverd, en verzoening gedaan heeft voor de kinderen Israëls.",
                     "notes": [
                         {
@@ -17371,7 +17371,7 @@
                 {
                     "verse": 40,
                     "text": "En de zonen van Bela waren Ard en Naäman; van Ard het geslacht van de Ardieten; van Naäman het geslacht van de Naämieten.",
-                    "html": "En de zonen van Bela waren Ard en Naäman; van Ard het geslacht van de Ardieten; van Naäman het geslacht van de Naämieten.",
+                    "html": "En de zonen van Bela waren Ard en Naäman; <span class=\"ov-added\">van Ard</span> het geslacht van de Ardieten; van Naäman het geslacht van de Naämieten.",
                     "sv1888": "En de zonen van Bela waren Ard en Naäman; van Ard het geslacht der Ardieten; van Naäman het geslacht der Naämieten.",
                     "notes": [],
                     "references": []
@@ -17706,8 +17706,8 @@
                 },
                 {
                     "verse": 59,
-                    "text": "En de naam van de huisvrouw van Amram was Jochebed, de dochter van Levi, die de huisvrouw van Levi baarde in Egypte; en deze baarde aan Amram, Aäron, en Mozes, en Mirjam, hun zus.",
-                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup>En de naam van de huisvrouw van Amram was Jochebed, de dochter van Levi, die <sup class=\"note-marker\" data-note=\"48\">48</sup>de huisvrouw van Levi baarde in Egypte; en deze baarde aan Amram, Aäron, en Mozes, en Mirjam, hun zus.",
+                    "text": "En de naam van de vrouw van Amram was Jochebed, de dochter van Levi, die de vrouw van Levi baarde in Egypte; en deze baarde aan Amram, Aäron, en Mozes, en Mirjam, hun zus.",
+                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup>En de naam van de vrouw van Amram was Jochebed, de dochter van Levi, die <sup class=\"note-marker\" data-note=\"48\">48</sup>de vrouw van Levi baarde in Egypte; en deze baarde aan Amram, Aäron, en Mozes, en Mirjam, hun zus.",
                     "sv1888": "En de naam der huisvrouw van Amram was Jochebed, de dochter van Levi, welke de huisvrouw van Levi baarde in Egypte; en deze baarde aan Amram, Aäron, en Mozes, en Mirjam, hun zuster.",
                     "notes": [
                         {
@@ -17719,7 +17719,7 @@
                         {
                             "marker": "48",
                             "kind": "explanatory",
-                            "text": "de huisvrouw van Levi: Hebreeuws, die zij de Levi baarde. Versta door deze barende, niet Jochebed [die de geboren persoon is], maar de huisvrouw van Levi, de moeder van Jochebed en de tante van Amram, van wie Levi de grootvader was.",
+                            "text": "de vrouw van Levi: Hebreeuws, die zij de Levi baarde. Versta door deze barende, niet Jochebed [die de geboren persoon is], maar de vrouw van Levi, de moeder van Jochebed en de tante van Amram, van wie Levi de grootvader was.",
                             "sv1888": "de huisvrouw van Levi: Hebreeuws, welke zij den Levi baarde. Versta door deze barende, niet Jochebed [die de geboren persoon is], maar de huisvrouw van Levi, de moeder van Jochebed en de moei van Amram, wiens grootvader Levi was."
                         }
                     ],
@@ -18443,7 +18443,7 @@
                 {
                     "verse": 20,
                     "text": "En leg op hem van uw heerlijkheid, opdat zij horen, te weten de hele gemeenschap van de Israëlieten.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"24\">24</sup>leg op hem van uw <sup class=\"note-marker\" data-note=\"25\">25</sup>heerlijkheid, opdat zij <sup class=\"note-marker\" data-note=\"26\">26</sup>horen, te weten de hele gemeenschap van de Israëlieten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"24\">24</sup>leg op hem van uw <sup class=\"note-marker\" data-note=\"25\">25</sup>heerlijkheid, opdat zij <sup class=\"note-marker\" data-note=\"26\">26</sup>horen, <span class=\"ov-added\">te weten</span> de hele gemeenschap van de Israëlieten.</i></span>",
                     "sv1888": "En leg op hem van uw heerlijkheid, opdat zij horen, te weten de ganse vergadering der kinderen Israëls.",
                     "notes": [
                         {
@@ -18933,7 +18933,7 @@
                 {
                     "verse": 17,
                     "text": "En op de vijftiende dag van die maand is het feest; zeven dagen zullen ongezuurde broden gegeten worden.",
-                    "html": "<span class=\"god-speaks\"><i>En op de vijftiende dag van die maand is het feest; zeven dagen zullen ongezuurde broden gegeten worden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En op de vijftiende dag van die maand is het feest; zeven dagen zullen ongezuurde <span class=\"ov-added\">broden</span> gegeten worden.</i></span>",
                     "sv1888": "En op den vijftienden dag derzelve maand is het feest; zeven dagen zullen ongezuurde broden gegeten worden.",
                     "notes": [],
                     "references": []
@@ -19932,8 +19932,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Dat zijn de voorschriften die JAHWEH Mozes geboden heeft, tussen een man en zijn huisvrouw, tussen een vader en zijn dochter, als zij in haar jeugd is, in het huis van haar vader.",
-                    "html": "Dat zijn de voorschriften die JAHWEH Mozes geboden heeft, tussen een man en zijn huisvrouw, tussen een vader en zijn dochter, als zij in haar jeugd is, in het huis van haar vader.",
+                    "text": "Dat zijn de voorschriften die JAHWEH Mozes geboden heeft, tussen een man en zijn vrouw, tussen een vader en zijn dochter, als zij in haar jeugd is, in het huis van haar vader.",
+                    "html": "Dat zijn de voorschriften die JAHWEH Mozes geboden heeft, tussen een man en zijn vrouw, tussen een vader en zijn dochter, als zij in haar jeugd is, in het huis van haar vader.",
                     "sv1888": "Dat zijn de inzettingen, die de HEERE Mozes geboden heeft, tussen een man en zijn huisvrouw, tussen een vader en zijn dochter, zijnde in haar jonkheid, ten huize haars vaders.",
                     "notes": [],
                     "references": []
@@ -20420,8 +20420,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Elk ding dat het vuur lijdt, zult u door het vuur laten doorgaan, dat het rein wordt; evenwel zal het door het water van de afzondering ontzondigd worden; maar al wat het vuur niet lijdt, zult u door het water laten doorgaan.",
-                    "html": "<span class=\"direct-speech\"><i>Elk ding <sup class=\"note-marker\" data-note=\"26\">26</sup>dat het vuur lijdt, zult u door het vuur laten doorgaan, dat het rein wordt; evenwel zal het <sup class=\"note-marker\" data-note=\"g\">g</sup>door <sup class=\"note-marker\" data-note=\"27\">27</sup>het water van de afzondering ontzondigd worden; maar al wat het vuur niet lijdt, zult u door het water laten doorgaan.</i></span>",
+                    "text": "Elk ding dat het vuur lijdt, zult u door het vuur laten doorgaan, dat het rein wordt; toch zal het door het water van de afzondering ontzondigd worden; maar al wat het vuur niet lijdt, zult u door het water laten doorgaan.",
+                    "html": "<span class=\"direct-speech\"><i>Elk ding <sup class=\"note-marker\" data-note=\"26\">26</sup>dat het vuur lijdt, zult u door het vuur laten doorgaan, dat het rein wordt; toch zal het <sup class=\"note-marker\" data-note=\"g\">g</sup>door <sup class=\"note-marker\" data-note=\"27\">27</sup>het water van de afzondering ontzondigd worden; maar al wat het vuur niet lijdt, zult u door het water laten doorgaan.</i></span>",
                     "sv1888": "Alle ding, dat het vuur lijdt, zult gij door het vuur laten doorgaan, dat het rein worde; evenwel zal het door het water der afzondering ontzondigd worden; maar al wat het vuur niet lijdt, zult gij door het water laten doorgaan.",
                     "notes": [
                         {
@@ -20650,7 +20650,7 @@
                 {
                     "verse": 36,
                     "text": "En de helft, te weten het deel van degenen die tot deze strijd uitgetrokken waren, was in getal driehonderdzevenendertigduizend vijfhonderd schapen.",
-                    "html": "En de helft, te weten het deel van degenen die tot deze strijd uitgetrokken waren, was in getal driehonderdzevenendertigduizend vijfhonderd schapen.",
+                    "html": "En de helft, <span class=\"ov-added\">te weten</span> het deel van degenen die tot deze strijd uitgetrokken waren, was in getal driehonderdzevenendertigduizend vijfhonderd schapen.",
                     "sv1888": "En de helft, te weten het deel dergenen, die tot dezen krijg uitgetogen waren, was in getal driehonderd zeven en dertig duizend en vijfhonderd schapen.",
                     "notes": [],
                     "references": []
@@ -21574,7 +21574,7 @@
                 {
                     "verse": 38,
                     "text": "En Nebo, en Baäl-Meon, veranderd van naam, en Sibma; en zij noemden de namen van de steden die zij bouwden, met andere namen.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"35\">35</sup>Nebo, en Baäl-Meon, <sup class=\"note-marker\" data-note=\"36\">36</sup>veranderd van naam, en Sibma; en zij noemden de namen van de steden die zij bouwden, met andere namen.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"35\">35</sup>Nebo, en Baäl-Meon, <sup class=\"note-marker\" data-note=\"36\">36</sup>veranderd van naam, en Sibma; en zij noemden de namen van de steden die zij bouwden, met <span class=\"ov-added\">andere</span> namen.",
                     "sv1888": "En Nebo, en Baäl-Meon, veranderd zijnde van naam, en Sibma; en zij noemden de namen der steden, die zij bouwden, met andere namen.",
                     "notes": [
                         {
@@ -21799,14 +21799,14 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Toen de Israëlieten van Rameses verreisd waren, zo legerden zij zich te Sukkoth.",
-                    "html": "Toen de Israëlieten van <sup class=\"note-marker\" data-note=\"7\">7</sup>Rameses verreisd waren, zo legerden zij zich te Sukkoth.",
+                    "text": "Toen de Israëlieten van Rameses vertrokken waren, zo legerden zij zich te Sukkoth.",
+                    "html": "Toen de Israëlieten van <sup class=\"note-marker\" data-note=\"7\">7</sup>Rameses vertrokken waren, zo legerden zij zich te Sukkoth.",
                     "sv1888": "Als de kinderen Israëls van Rameses verreisd waren, zo legerden zij zich te Sukkoth.",
                     "notes": [
                         {
                             "marker": "7",
                             "kind": "explanatory",
-                            "text": "Rameses verreisd waren: Zie Gen. 47:11.",
+                            "text": "Rameses vertrokken waren: Zie Gen. 47:11.",
                             "sv1888": "Rameses verreisd waren: Zie Gen. 47:11. Genesis 47:11: En Jozef bestelde voor Jakob en zijn broederen woningen, en hij gaf hun een bezitting in Egypteland, in het beste van het land, in het land Rameses, gelijk als Farao geboden had."
                         }
                     ],
@@ -21814,8 +21814,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En zij verreisden van Sukkoth, en sloegen hun kamp op in Etham, dat aan het einde van de woestijn is.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>En zij verreisden van Sukkoth, en sloegen hun kamp op in Etham, dat aan het einde van de woestijn is.",
+                    "text": "En zij vertrokken van Sukkoth, en sloegen hun kamp op in Etham, dat aan het einde van de woestijn is.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>En zij vertrokken van Sukkoth, en sloegen hun kamp op in Etham, dat aan het einde van de woestijn is.",
                     "sv1888": "En zij verreisden van Sukkoth, en legerden zich in Etham, hetwelk aan het einde der woestijn is.",
                     "notes": [
                         {
@@ -21837,8 +21837,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En zij verreisden van Etham, en keerden terug naar Pi-Hachiroth, dat tegenover Baäl-Zefon is, en zij sloegen hun kamp op voor Migdol.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>En zij verreisden van Etham, en keerden terug naar <sup class=\"note-marker\" data-note=\"8\">8</sup>Pi-Hachiroth, dat tegenover Baäl-Zefon is, en zij sloegen hun kamp op voor Migdol.",
+                    "text": "En zij vertrokken van Etham, en keerden terug naar Pi-Hachiroth, dat tegenover Baäl-Zefon is, en zij sloegen hun kamp op voor Migdol.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>En zij vertrokken van Etham, en keerden terug naar <sup class=\"note-marker\" data-note=\"8\">8</sup>Pi-Hachiroth, dat tegenover Baäl-Zefon is, en zij sloegen hun kamp op voor Migdol.",
                     "sv1888": "En zij verreisden van Etham, en keerden weder naar Pi-hachiroth, dat tegenover Baäl-sefon is, en zij legerden zich voor Migdol.",
                     "notes": [
                         {
@@ -21866,8 +21866,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "En zij verreisden van Hachiroth, en gingen over, door het midden van de zee, naar de woestijn, en zij gingen drie dagreizen in de woestijn Etham, en sloegen hun kamp op in Mara.",
-                    "html": "En zij verreisden van Hachiroth, en gingen over, door het midden van de zee, naar de woestijn, en zij gingen drie dagreizen in de woestijn Etham, en sloegen hun kamp op in <sup class=\"note-marker\" data-note=\"d\">d</sup>Mara.",
+                    "text": "En zij vertrokken van Hachiroth, en gingen over, door het midden van de zee, naar de woestijn, en zij gingen drie dagreizen in de woestijn Etham, en sloegen hun kamp op in Mara.",
+                    "html": "En zij vertrokken van Hachiroth, en gingen over, door het midden van de zee, naar de woestijn, en zij gingen drie dagreizen in de woestijn Etham, en sloegen hun kamp op in <sup class=\"note-marker\" data-note=\"d\">d</sup>Mara.",
                     "sv1888": "En zij verreisden van Hachiroth, en gingen over, door het midden van de zee, naar de woestijn, en zij gingen drie dagreizen in de woestijn Etham, en legerden zich in Mara.",
                     "notes": [
                         {
@@ -21896,8 +21896,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "En zij verreisden van Mara, en kwamen te Elim; in Elim nu waren twaalf waterbronnen en zeventig palmbomen, en zij sloegen hun kamp op daar.",
-                    "html": "En zij verreisden van Mara, en kwamen te <sup class=\"note-marker\" data-note=\"e\">e</sup>Elim; in Elim nu waren twaalf waterbronnen en zeventig palmbomen, en zij sloegen hun kamp op daar.",
+                    "text": "En zij vertrokken van Mara, en kwamen te Elim; in Elim nu waren twaalf waterbronnen en zeventig palmbomen, en zij sloegen hun kamp op daar.",
+                    "html": "En zij vertrokken van Mara, en kwamen te <sup class=\"note-marker\" data-note=\"e\">e</sup>Elim; in Elim nu waren twaalf waterbronnen en zeventig palmbomen, en zij sloegen hun kamp op daar.",
                     "sv1888": "En zij verreisden van Mara, en kwamen te Elim; in Elim nu waren twaalf waterfonteinen en zeventig palmbomen, en zij legerden zich aldaar.",
                     "notes": [
                         {
@@ -21919,16 +21919,16 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En zij verreisden van Elim, en sloegen hun kamp op aan de Schelfzee.",
-                    "html": "En zij verreisden van Elim, en sloegen hun kamp op aan de Schelfzee.",
+                    "text": "En zij vertrokken van Elim, en sloegen hun kamp op aan de Schelfzee.",
+                    "html": "En zij vertrokken van Elim, en sloegen hun kamp op aan de Schelfzee.",
                     "sv1888": "En zij verreisden van Elim, en legerden zich aan de Schelfzee.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 11,
-                    "text": "En zij verreisden van de Schelfzee, en sloegen hun kamp op in de woestijn Sin.",
-                    "html": "En zij verreisden van de Schelfzee, en <sup class=\"note-marker\" data-note=\"f\">f</sup>sloegen hun kamp op in de woestijn <sup class=\"note-marker\" data-note=\"9\">9</sup>Sin.",
+                    "text": "En zij vertrokken van de Schelfzee, en sloegen hun kamp op in de woestijn Sin.",
+                    "html": "En zij vertrokken van de Schelfzee, en <sup class=\"note-marker\" data-note=\"f\">f</sup>sloegen hun kamp op in de woestijn <sup class=\"note-marker\" data-note=\"9\">9</sup>Sin.",
                     "sv1888": "En zij verreisden van de Schelfzee, en legerden zich in de woestijn Sin.",
                     "notes": [
                         {
@@ -21956,24 +21956,24 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En zij verreisden uit de woestijn Sin, en zij sloegen hun kamp op in Dofka.",
-                    "html": "En zij verreisden uit de woestijn Sin, en zij sloegen hun kamp op in Dofka.",
+                    "text": "En zij vertrokken uit de woestijn Sin, en zij sloegen hun kamp op in Dofka.",
+                    "html": "En zij vertrokken uit de woestijn Sin, en zij sloegen hun kamp op in Dofka.",
                     "sv1888": "En zij verreisden uit de woestijn Sin, en zij legerden zich in Dofka.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 13,
-                    "text": "En zij verreisden van Dofka, en sloegen hun kamp op in Aluz.",
-                    "html": "En zij verreisden van Dofka, en sloegen hun kamp op in Aluz.",
+                    "text": "En zij vertrokken van Dofka, en sloegen hun kamp op in Aluz.",
+                    "html": "En zij vertrokken van Dofka, en sloegen hun kamp op in Aluz.",
                     "sv1888": "En zij verreisden van Dofka, en legerden zich in Aluz.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 14,
-                    "text": "En zij verreisden van Aluz, en sloegen hun kamp op in Rafidim; maar daar was geen water voor het volk, om te drinken.",
-                    "html": "En zij verreisden van Aluz, en sloegen hun kamp op in <sup class=\"note-marker\" data-note=\"g\">g</sup>Rafidim; maar daar was geen water voor het volk, om te drinken.",
+                    "text": "En zij vertrokken van Aluz, en sloegen hun kamp op in Rafidim; maar daar was geen water voor het volk, om te drinken.",
+                    "html": "En zij vertrokken van Aluz, en sloegen hun kamp op in <sup class=\"note-marker\" data-note=\"g\">g</sup>Rafidim; maar daar was geen water voor het volk, om te drinken.",
                     "sv1888": "En zij verreisden van Aluz, en legerden zich in Rafidim; doch daar was geen water voor het volk, om te drinken.",
                     "notes": [
                         {
@@ -21995,8 +21995,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "En zij verreisden van Rafidim, en sloegen hun kamp op in de woestijn van Sinaï.",
-                    "html": "En zij verreisden van Rafidim, en <sup class=\"note-marker\" data-note=\"h\">h</sup>sloegen hun kamp op in de woestijn van Sinaï.",
+                    "text": "En zij vertrokken van Rafidim, en sloegen hun kamp op in de woestijn van Sinaï.",
+                    "html": "En zij vertrokken van Rafidim, en <sup class=\"note-marker\" data-note=\"h\">h</sup>sloegen hun kamp op in de woestijn van Sinaï.",
                     "sv1888": "En zij verreisden van Rafidim, en legerden zich in de woestijn van Sinaï.",
                     "notes": [
                         {
@@ -22018,8 +22018,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En zij verreisden uit de woestijn van Sinaï, en sloegen hun kamp op in Kibroth-Thaava.",
-                    "html": "En zij verreisden uit de woestijn van Sinaï, en <sup class=\"note-marker\" data-note=\"i\">i</sup>sloegen hun kamp op in <sup class=\"note-marker\" data-note=\"10\">10</sup>Kibroth-Thaava.",
+                    "text": "En zij vertrokken uit de woestijn van Sinaï, en sloegen hun kamp op in Kibroth-Thaava.",
+                    "html": "En zij vertrokken uit de woestijn van Sinaï, en <sup class=\"note-marker\" data-note=\"i\">i</sup>sloegen hun kamp op in <sup class=\"note-marker\" data-note=\"10\">10</sup>Kibroth-Thaava.",
                     "sv1888": "En zij verreisden uit de woestijn van Sinaï, en legerden zich in Kibroth-thaava.",
                     "notes": [
                         {
@@ -22054,112 +22054,112 @@
                 },
                 {
                     "verse": 17,
-                    "text": "En zij verreisden van Kibroth-Thaava, en sloegen hun kamp op in Hazeroth.",
-                    "html": "En zij verreisden van Kibroth-Thaava, en sloegen hun kamp op in Hazeroth.",
+                    "text": "En zij vertrokken van Kibroth-Thaava, en sloegen hun kamp op in Hazeroth.",
+                    "html": "En zij vertrokken van Kibroth-Thaava, en sloegen hun kamp op in Hazeroth.",
                     "sv1888": "En zij verreisden van Kibroth-thaava, en legerden zich in Hazeroth.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 18,
-                    "text": "En zij verreisden van Hazeroth, en sloegen hun kamp op in Rithma.",
-                    "html": "En zij verreisden van Hazeroth, en sloegen hun kamp op in Rithma.",
+                    "text": "En zij vertrokken van Hazeroth, en sloegen hun kamp op in Rithma.",
+                    "html": "En zij vertrokken van Hazeroth, en sloegen hun kamp op in Rithma.",
                     "sv1888": "En zij verreisden van Hazeroth, en legerden zich in Rithma.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 19,
-                    "text": "En zij verreisden van Rithma, en sloegen hun kamp op in Rimmon-Perez.",
-                    "html": "En zij verreisden van Rithma, en sloegen hun kamp op in Rimmon-Perez.",
+                    "text": "En zij vertrokken van Rithma, en sloegen hun kamp op in Rimmon-Perez.",
+                    "html": "En zij vertrokken van Rithma, en sloegen hun kamp op in Rimmon-Perez.",
                     "sv1888": "En zij verreisden van Rithma, en legerden zich in Rimmon-perez.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 20,
-                    "text": "En zij verreisden van Rimmon-Perez, en sloegen hun kamp op in Libna.",
-                    "html": "En zij verreisden van Rimmon-Perez, en sloegen hun kamp op in Libna.",
+                    "text": "En zij vertrokken van Rimmon-Perez, en sloegen hun kamp op in Libna.",
+                    "html": "En zij vertrokken van Rimmon-Perez, en sloegen hun kamp op in Libna.",
                     "sv1888": "En zij verreisden van Rimmon-perez, en legerden zich in Libna.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 21,
-                    "text": "En zij verreisden van Libna, en sloegen hun kamp op in Rissa.",
-                    "html": "En zij verreisden van Libna, en sloegen hun kamp op in Rissa.",
+                    "text": "En zij vertrokken van Libna, en sloegen hun kamp op in Rissa.",
+                    "html": "En zij vertrokken van Libna, en sloegen hun kamp op in Rissa.",
                     "sv1888": "En zij verreisden van Libna, en legerden zich in Rissa.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 22,
-                    "text": "En zij verreisden van Rissa, en sloegen hun kamp op in Kehelatha.",
-                    "html": "En zij verreisden van Rissa, en sloegen hun kamp op in Kehelatha.",
+                    "text": "En zij vertrokken van Rissa, en sloegen hun kamp op in Kehelatha.",
+                    "html": "En zij vertrokken van Rissa, en sloegen hun kamp op in Kehelatha.",
                     "sv1888": "En zij verreisden van Rissa, en legerden zich in Kehelatha.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 23,
-                    "text": "En zij verreisden van Kehelatha, en sloegen hun kamp op in het gebergte van Safer.",
-                    "html": "En zij verreisden van Kehelatha, en sloegen hun kamp op in het gebergte van Safer.",
+                    "text": "En zij vertrokken van Kehelatha, en sloegen hun kamp op in het gebergte van Safer.",
+                    "html": "En zij vertrokken van Kehelatha, en sloegen hun kamp op in het gebergte van Safer.",
                     "sv1888": "En zij verreisden van Kehelatha, en legerden zich in het gebergte van Safer.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 24,
-                    "text": "En zij verreisden van het gebergte Safer, en sloegen hun kamp op in Harada.",
-                    "html": "En zij verreisden van het gebergte Safer, en sloegen hun kamp op in Harada.",
+                    "text": "En zij vertrokken van het gebergte Safer, en sloegen hun kamp op in Harada.",
+                    "html": "En zij vertrokken van het gebergte Safer, en sloegen hun kamp op in Harada.",
                     "sv1888": "En zij verreisden van het gebergte Safer, en legerden zich in Harada.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 25,
-                    "text": "En zij verreisden van Harada, en sloegen hun kamp op in Makheloth.",
-                    "html": "En zij verreisden van Harada, en sloegen hun kamp op in Makheloth.",
+                    "text": "En zij vertrokken van Harada, en sloegen hun kamp op in Makheloth.",
+                    "html": "En zij vertrokken van Harada, en sloegen hun kamp op in Makheloth.",
                     "sv1888": "En zij verreisden van Harada, en legerden zich in Makheloth.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 26,
-                    "text": "En zij verreisden van Makheloth, en sloegen hun kamp op in Tachath.",
-                    "html": "En zij verreisden van Makheloth, en sloegen hun kamp op in Tachath.",
+                    "text": "En zij vertrokken van Makheloth, en sloegen hun kamp op in Tachath.",
+                    "html": "En zij vertrokken van Makheloth, en sloegen hun kamp op in Tachath.",
                     "sv1888": "En zij verreisden van Makheloth, en legerden zich in Tachath.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 27,
-                    "text": "En zij verreisden van Tachath, en sloegen hun kamp op in Tharah.",
-                    "html": "En zij verreisden van Tachath, en sloegen hun kamp op in Tharah.",
+                    "text": "En zij vertrokken van Tachath, en sloegen hun kamp op in Tharah.",
+                    "html": "En zij vertrokken van Tachath, en sloegen hun kamp op in Tharah.",
                     "sv1888": "En zij verreisden van Tachath, en legerden zich in Tharah.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 28,
-                    "text": "En zij verreisden van Tharah, en sloegen hun kamp op in Mithka.",
-                    "html": "En zij verreisden van Tharah, en sloegen hun kamp op in Mithka.",
+                    "text": "En zij vertrokken van Tharah, en sloegen hun kamp op in Mithka.",
+                    "html": "En zij vertrokken van Tharah, en sloegen hun kamp op in Mithka.",
                     "sv1888": "En zij verreisden van Tharah, en legerden zich in Mithka.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 29,
-                    "text": "En zij verreisden van Mithka, en sloegen hun kamp op in Hasmona.",
-                    "html": "En zij verreisden van Mithka, en sloegen hun kamp op in Hasmona.",
+                    "text": "En zij vertrokken van Mithka, en sloegen hun kamp op in Hasmona.",
+                    "html": "En zij vertrokken van Mithka, en sloegen hun kamp op in Hasmona.",
                     "sv1888": "En zij verreisden van Mithka, en legerden zich in Hasmona.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 30,
-                    "text": "En zij verreisden van Hasmona, en sloegen hun kamp op in Moseroth.",
-                    "html": "En zij <sup class=\"note-marker\" data-note=\"k\">k</sup>verreisden van Hasmona, en sloegen hun kamp op in Moseroth.",
+                    "text": "En zij vertrokken van Hasmona, en sloegen hun kamp op in Moseroth.",
+                    "html": "En zij <sup class=\"note-marker\" data-note=\"k\">k</sup>vertrokken van Hasmona, en sloegen hun kamp op in Moseroth.",
                     "sv1888": "En zij verreisden van Hasmona, en legerden zich in Moseroth.",
                     "notes": [
                         {
@@ -22181,48 +22181,48 @@
                 },
                 {
                     "verse": 31,
-                    "text": "En zij verreisden van Moseroth, en sloegen hun kamp op in Bene-Jaakan.",
-                    "html": "En zij verreisden van Moseroth, en sloegen hun kamp op in Bene-Jaakan.",
+                    "text": "En zij vertrokken van Moseroth, en sloegen hun kamp op in Bene-Jaakan.",
+                    "html": "En zij vertrokken van Moseroth, en sloegen hun kamp op in Bene-Jaakan.",
                     "sv1888": "En zij verreisden van Moseroth, en legerden zich in Bene-jaakan.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 32,
-                    "text": "En zij verreisden van Bene-Jaakan, en sloegen hun kamp op in Hor-Gidgad.",
-                    "html": "En zij verreisden van Bene-Jaakan, en sloegen hun kamp op in Hor-Gidgad.",
+                    "text": "En zij vertrokken van Bene-Jaakan, en sloegen hun kamp op in Hor-Gidgad.",
+                    "html": "En zij vertrokken van Bene-Jaakan, en sloegen hun kamp op in Hor-Gidgad.",
                     "sv1888": "En zij verreisden van Bene-jaakan, en legerden zich in Hor-gidgad.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 33,
-                    "text": "En zij verreisden van Hor-Gidgad, en sloegen hun kamp op in Jotbatha.",
-                    "html": "En zij verreisden van Hor-Gidgad, en sloegen hun kamp op in Jotbatha.",
+                    "text": "En zij vertrokken van Hor-Gidgad, en sloegen hun kamp op in Jotbatha.",
+                    "html": "En zij vertrokken van Hor-Gidgad, en sloegen hun kamp op in Jotbatha.",
                     "sv1888": "En zij verreisden van Hor-gidgad, en legerden zich in Jotbatha.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 34,
-                    "text": "En zij verreisden van Jotbatha, en sloegen hun kamp op in Abrona.",
-                    "html": "En zij verreisden van Jotbatha, en sloegen hun kamp op in Abrona.",
+                    "text": "En zij vertrokken van Jotbatha, en sloegen hun kamp op in Abrona.",
+                    "html": "En zij vertrokken van Jotbatha, en sloegen hun kamp op in Abrona.",
                     "sv1888": "En zij verreisden van Jotbatha, en legerden zich in Abrona.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 35,
-                    "text": "En zij verreisden van Abrona, en sloegen hun kamp op in Ezeon-Geber.",
-                    "html": "En zij verreisden van Abrona, en sloegen hun kamp op in Ezeon-Geber.",
+                    "text": "En zij vertrokken van Abrona, en sloegen hun kamp op in Ezeon-Geber.",
+                    "html": "En zij vertrokken van Abrona, en sloegen hun kamp op in Ezeon-Geber.",
                     "sv1888": "En zij verreisden van Abrona, en legerden zich in Ezeon-geber.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 36,
-                    "text": "En zij verreisden van Ezeon-Geber, en sloegen hun kamp op in de woestijn Zin, dat is Kades.",
-                    "html": "En zij verreisden van Ezeon-Geber, en <sup class=\"note-marker\" data-note=\"l\">l</sup>sloegen hun kamp op in de woestijn <sup class=\"note-marker\" data-note=\"11\">11</sup>Zin, dat is Kades.",
+                    "text": "En zij vertrokken van Ezeon-Geber, en sloegen hun kamp op in de woestijn Zin, dat is Kades.",
+                    "html": "En zij vertrokken van Ezeon-Geber, en <sup class=\"note-marker\" data-note=\"l\">l</sup>sloegen hun kamp op in de woestijn <sup class=\"note-marker\" data-note=\"11\">11</sup>Zin, dat is Kades.",
                     "sv1888": "En zij verreisden van Ezeon-geber, en legerden zich in de woestijn Zin, dat is Kades.",
                     "notes": [
                         {
@@ -22250,8 +22250,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "En zij verreisden van Kades, en sloegen hun kamp op aan de berg Hor, aan het einde van het land van Edom.",
-                    "html": "En zij verreisden van Kades, en <sup class=\"note-marker\" data-note=\"m\">m</sup>sloegen hun kamp op aan de berg Hor, aan het einde van het land van Edom.",
+                    "text": "En zij vertrokken van Kades, en sloegen hun kamp op aan de berg Hor, aan het einde van het land van Edom.",
+                    "html": "En zij vertrokken van Kades, en <sup class=\"note-marker\" data-note=\"m\">m</sup>sloegen hun kamp op aan de berg Hor, aan het einde van het land van Edom.",
                     "sv1888": "En zij verreisden van Kades, en legerden zich aan den berg Hor, aan het einde des lands van Edom.",
                     "notes": [
                         {
@@ -22359,8 +22359,8 @@
                 },
                 {
                     "verse": 41,
-                    "text": "En zij verreisden van de berg Hor, en sloegen hun kamp op in Zalmona.",
-                    "html": "En zij <sup class=\"note-marker\" data-note=\"p\">p</sup>verreisden van de berg Hor, en sloegen hun kamp op in Zalmona.",
+                    "text": "En zij vertrokken van de berg Hor, en sloegen hun kamp op in Zalmona.",
+                    "html": "En zij <sup class=\"note-marker\" data-note=\"p\">p</sup>vertrokken van de berg Hor, en sloegen hun kamp op in Zalmona.",
                     "sv1888": "En zij verreisden van den berg Hor, en legerden zich in Zalmona.",
                     "notes": [
                         {
@@ -22382,16 +22382,16 @@
                 },
                 {
                     "verse": 42,
-                    "text": "En zij verreisden van Zalmona, en sloegen hun kamp op in Funon.",
-                    "html": "En zij verreisden van Zalmona, en sloegen hun kamp op in Funon.",
+                    "text": "En zij vertrokken van Zalmona, en sloegen hun kamp op in Funon.",
+                    "html": "En zij vertrokken van Zalmona, en sloegen hun kamp op in Funon.",
                     "sv1888": "En zij verreisden van Zalmona, en legerden zich in Funon.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 43,
-                    "text": "En zij verreisden van Funon, en sloegen hun kamp op in Oboth.",
-                    "html": "En zij verreisden van Funon, en <sup class=\"note-marker\" data-note=\"q\">q</sup>sloegen hun kamp op in Oboth.",
+                    "text": "En zij vertrokken van Funon, en sloegen hun kamp op in Oboth.",
+                    "html": "En zij vertrokken van Funon, en <sup class=\"note-marker\" data-note=\"q\">q</sup>sloegen hun kamp op in Oboth.",
                     "sv1888": "En zij verreisden van Funon, en legerden zich in Oboth.",
                     "notes": [
                         {
@@ -22413,8 +22413,8 @@
                 },
                 {
                     "verse": 44,
-                    "text": "En zij verreisden van Oboth, en sloegen hun kamp op aan de heuvels van Abarim, in het gebied van Moab.",
-                    "html": "En zij verreisden van Oboth, en sloegen hun kamp op aan de heuvels van <sup class=\"note-marker\" data-note=\"16\">16</sup>Abarim, in het gebied van Moab.",
+                    "text": "En zij vertrokken van Oboth, en sloegen hun kamp op aan de heuvels van Abarim, in het gebied van Moab.",
+                    "html": "En zij vertrokken van Oboth, en sloegen hun kamp op aan de heuvels van <sup class=\"note-marker\" data-note=\"16\">16</sup>Abarim, in het gebied van Moab.",
                     "sv1888": "En zij verreisden van Oboth, en legerden zich aan de heuvelen van Abarim, in de landpale van Moab.",
                     "notes": [
                         {
@@ -22428,8 +22428,8 @@
                 },
                 {
                     "verse": 45,
-                    "text": "En zij verreisden van de heuvels van Abarim, en sloegen hun kamp op in Dibon-Gad.",
-                    "html": "En zij verreisden van de heuvels van Abarim, en sloegen hun kamp op in <sup class=\"note-marker\" data-note=\"17\">17</sup>Dibon-Gad.",
+                    "text": "En zij vertrokken van de heuvels van Abarim, en sloegen hun kamp op in Dibon-Gad.",
+                    "html": "En zij vertrokken van de heuvels van Abarim, en sloegen hun kamp op in <sup class=\"note-marker\" data-note=\"17\">17</sup>Dibon-Gad.",
                     "sv1888": "En zij verreisden van de heuvelen van Abarim, en legerden zich in Dibon-gad.",
                     "notes": [
                         {
@@ -22443,16 +22443,16 @@
                 },
                 {
                     "verse": 46,
-                    "text": "En zij verreisden van Dibon-Gad, en sloegen hun kamp op in Almon-Diblathaim.",
-                    "html": "En zij verreisden van Dibon-Gad, en sloegen hun kamp op in Almon-Diblathaim.",
+                    "text": "En zij vertrokken van Dibon-Gad, en sloegen hun kamp op in Almon-Diblathaim.",
+                    "html": "En zij vertrokken van Dibon-Gad, en sloegen hun kamp op in Almon-Diblathaim.",
                     "sv1888": "En zij verreisden van Dibon-gad, en legerden zich in Almon-diblathaim.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 47,
-                    "text": "En zij verreisden van Almon-Diblathaim, en sloegen hun kamp op in de bergen Abarim, tegen Nebo.",
-                    "html": "En zij verreisden van Almon-Diblathaim, en sloegen hun kamp op in de bergen <sup class=\"note-marker\" data-note=\"18\">18</sup>Abarim, tegen <sup class=\"note-marker\" data-note=\"19\">19</sup>Nebo.",
+                    "text": "En zij vertrokken van Almon-Diblathaim, en sloegen hun kamp op in de bergen Abarim, tegen Nebo.",
+                    "html": "En zij vertrokken van Almon-Diblathaim, en sloegen hun kamp op in de bergen <sup class=\"note-marker\" data-note=\"18\">18</sup>Abarim, tegen <sup class=\"note-marker\" data-note=\"19\">19</sup>Nebo.",
                     "sv1888": "En zij verreisden van Almon-diblathaim, en legerden zich in de bergen Abarim, tegen Nebo.",
                     "notes": [
                         {
@@ -22472,8 +22472,8 @@
                 },
                 {
                     "verse": 48,
-                    "text": "En zij verreisden van de bergen Abarim, en sloegen hun kamp op in de vlakke velden van de Moabieten, aan de Jordaan van Jericho.",
-                    "html": "En zij verreisden van de bergen Abarim, en sloegen hun kamp op in de vlakke velden van de Moabieten, aan de Jordaan van <sup class=\"note-marker\" data-note=\"20\">20</sup>Jericho.",
+                    "text": "En zij vertrokken van de bergen Abarim, en sloegen hun kamp op in de vlakke velden van de Moabieten, aan de Jordaan van Jericho.",
+                    "html": "En zij vertrokken van de bergen Abarim, en sloegen hun kamp op in de vlakke velden van de Moabieten, aan de Jordaan van <sup class=\"note-marker\" data-note=\"20\">20</sup>Jericho.",
                     "sv1888": "En zij verreisden van de bergen Abarim, en legerden zich in de vlakke velden der Moabieten, aan de Jordaan van Jericho.",
                     "notes": [
                         {
@@ -23881,7 +23881,7 @@
                 {
                     "verse": 3,
                     "text": "Wanneer zij één van de zonen van de andere stammen van de Israëlieten tot vrouwen zouden worden, zo zou haar erfenis van de erfenis van onze vaders afgetrokken worden, en toegedaan tot de erfenis van die stam aan welke zij geworden zouden; zo zou van het lot van onze erfenis worden afgetrokken.",
-                    "html": "<span class=\"direct-speech\"><i>Wanneer zij één van de zonen van de andere stammen van de Israëlieten <sup class=\"note-marker\" data-note=\"8\">8</sup>tot vrouwen zouden worden, zo zou haar erfenis van de erfenis van onze vaders afgetrokken worden, en toegedaan tot de erfenis van die stam aan welke zij geworden zouden; zo zou van het lot van onze erfenis worden afgetrokken.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Wanneer zij één van de zonen van de <span class=\"ov-added\">andere</span> stammen van de Israëlieten <sup class=\"note-marker\" data-note=\"8\">8</sup>tot vrouwen zouden worden, zo zou haar erfenis van de erfenis van onze vaders afgetrokken worden, en toegedaan tot de erfenis van die stam aan welke zij geworden zouden; zo zou van het lot van onze erfenis worden afgetrokken.</i></span>",
                     "sv1888": "Wanneer zij een van de zonen der andere stammen van de kinderen Israëls tot vrouwen zouden worden, zo zou haar erfenis van de erfenis onzer vaderen afgetrokken worden, en toegedaan tot de erfenis van dien stam, aan welken zij geworden zouden; alzo zou van het lot onzer erfenis worden afgetrokken.",
                     "notes": [
                         {

@@ -9,7 +9,7 @@
     "chapters": [
         {
             "chapter": 1,
-            "summary": "Wanneer Hosea geprofeteerd heeft, vers 1. Op Gods bevel beeldt hij Israëls geestelijke hoererij en Gods oordelen af, door het trouwen van Gomer, 2, en verwekt bij haar Jizreël, 4. Lo-Ruchama, 6, en Lo-Ammi, 8. Evenwel belooft God Zijn kerk door de Messias heerlijk weer op te richten uit Joden en heidenen, 10.",
+            "summary": "Wanneer Hosea geprofeteerd heeft, vers 1. Op Gods bevel beeldt hij Israëls geestelijke hoererij en Gods oordelen af, door het trouwen van Gomer, 2, en verwekt bij haar Jizreël, 4. Lo-Ruchama, 6, en Lo-Ammi, 8. Toch belooft God Zijn kerk door de Messias heerlijk weer op te richten uit Joden en heidenen, 10.",
             "headings": [
                 {
                     "verse": 1,
@@ -1170,7 +1170,7 @@
                 {
                     "verse": 3,
                     "text": "En ik zei tot haar: U zult vele dagen na mij blijven zitten (u zult niet ontucht plegen, noch van een andere man worden), en ik ook na u.",
-                    "html": "En ik zei tot haar: <span class=\"direct-speech\"><i>U zult <sup class=\"note-marker\" data-note=\"8\">8</sup>vele dagen <sup class=\"note-marker\" data-note=\"9\">9</sup>na mij <sup class=\"note-marker\" data-note=\"a\">a</sup>blijven zitten (u zult niet ontucht plegen, noch van een andere man worden), en <sup class=\"note-marker\" data-note=\"10\">10</sup>ik ook na u.</i></span>",
+                    "html": "En ik zei tot haar: <span class=\"direct-speech\"><i>U zult <sup class=\"note-marker\" data-note=\"8\">8</sup>vele dagen <sup class=\"note-marker\" data-note=\"9\">9</sup>na mij <sup class=\"note-marker\" data-note=\"a\">a</sup>blijven zitten (u zult niet ontucht plegen, noch van een <span class=\"ov-added\">andere</span> man worden), en <sup class=\"note-marker\" data-note=\"10\">10</sup>ik ook na u.</i></span>",
                     "sv1888": "En ik zeide tot haar: Gij zult vele dagen na mij blijven zitten (gij zult niet hoereren, noch een anderen man geworden), en ik ook na u.",
                     "notes": [
                         {
@@ -1540,14 +1540,14 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Gelijk zij meerder geworden zijn, zo hebben zij tegen Mij gezondigd; Ik zal hun eer in schande veranderen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"20\">20</sup><span class=\"god-speaks\"><i>Gelijk zij meerder geworden zijn, zo hebben zij tegen Mij gezondigd; Ik zal hun <sup class=\"note-marker\" data-note=\"21\">21</sup>eer in schande veranderen.</i></span>",
+                    "text": "Gelijk zij talrijker geworden zijn, zo hebben zij tegen Mij gezondigd; Ik zal hun eer in schande veranderen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"20\">20</sup><span class=\"god-speaks\"><i>Gelijk zij talrijker geworden zijn, zo hebben zij tegen Mij gezondigd; Ik zal hun <sup class=\"note-marker\" data-note=\"21\">21</sup>eer in schande veranderen.</i></span>",
                     "sv1888": "Gelijk zij meerder geworden zijn, alzo hebben zij tegen Mij gezondigd; Ik zal hunlieder eer in schande veranderen.",
                     "notes": [
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "Gelijk zij meerder geworden zijn: Of, naar hun vermeerdering, of grootheid; dat is, hoe meer zij in getal, menigte, eer en grootheid gewassen en toegenomen zijn, hoe ondankbaarder zij tegen Mij geworden zijn en hoe gruwelijker zij gezondigd hebben. Zij zijn een bijzonder koninkrijk geworden, en hebben een nieuw bijzonder priesterdom opgericht. Daarop schijnen de volgende woorden te zien, voornamelijk op het priesterdom, [waarvan in vers 8]. Vergelijk de manier van spreken met onder Hos. 11:2.",
+                            "text": "Gelijk zij talrijker geworden zijn: Of, naar hun vermeerdering, of grootheid; dat is, hoe meer zij in getal, menigte, eer en grootheid gewassen en toegenomen zijn, hoe ondankbaarder zij tegen Mij geworden zijn en hoe gruwelijker zij gezondigd hebben. Zij zijn een bijzonder koninkrijk geworden, en hebben een nieuw bijzonder priesterdom opgericht. Daarop schijnen de volgende woorden te zien, voornamelijk op het priesterdom, [waarvan in vers 8]. Vergelijk de manier van spreken met onder Hos. 11:2.",
                             "sv1888": "20 Gelijk zij meerder geworden zijn: Of, naar hunne vermeerdering, of grootheid; dat is, hoe meer zij in getal, menigte, eer en grootheid gewassen en toegenomen zijn; zijnde een bijzonder koninkrijk geworden, en hebbende een nieuw bijzonder priesterdom opgericht, waarop de volgende woorden schijnen te zien, voornamelijk op het priesterdom, [waarvan in vers 8] hoe ondankbaarder zij tegen Mij geworden zijn en hoe gruwelijker gezondigd hebben. Vergelijk de manier van spreken met onder Hos. 11:2. Hosea 4:8: Zij eten de zonde Mijns volks, en verlangen, een ieder met zijn ziel, naar hun ongerechtigheid. Hosea 11:2: Maar gelijk zij henlieden riepen, alzo gingen zij van hun aangezicht weg; zij offerden den Baäls, en rookten den gesnedenen beelden."
                         },
                         {
@@ -1827,7 +1827,7 @@
                 {
                     "verse": 15,
                     "text": "Zo u, o Israël! wilt ontucht plegen, dat immers Juda niet schuldig wordt; kom toch niet te Gilgal, en ga niet op naar Beth-Aven, en zweer niet: Zo waarachtig als JAHWEH leeft.",
-                    "html": "<sup class=\"note-marker\" data-note=\"42\">42</sup><span class=\"god-speaks\"><i>Zo u, o Israël! wilt ontucht plegen, dat immers Juda niet schuldig wordt; kom toch niet te <sup class=\"note-marker\" data-note=\"43\">43</sup>Gilgal, en ga niet op naar <sup class=\"note-marker\" data-note=\"44\">44</sup>Beth-Aven, en zweer <sup class=\"note-marker\" data-note=\"45\">45</sup>niet: <span class=\"direct-speech\"><i>Zo waarachtig als JAHWEH leeft.</i></span></i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"42\">42</sup><span class=\"god-speaks\"><i>Zo u, o Israël! wilt ontucht plegen, dat <span class=\"ov-added\">immers</span> Juda niet schuldig wordt; kom toch niet te <sup class=\"note-marker\" data-note=\"43\">43</sup>Gilgal, en ga niet op naar <sup class=\"note-marker\" data-note=\"44\">44</sup>Beth-Aven, en zweer <sup class=\"note-marker\" data-note=\"45\">45</sup>niet: <span class=\"direct-speech\"><i>Zo waarachtig als JAHWEH leeft.</i></span></i></span>",
                     "sv1888": "Zo gij, o Israël! wilt hoereren, dat immers Juda niet schuldig worde; komt gij toch niet te Gilgal, en gaat niet op naar Beth-aven, en zweert niet: Zo waarachtig als de HEERE leeft.",
                     "notes": [
                         {
@@ -2754,7 +2754,7 @@
                 {
                     "verse": 9,
                     "text": "Gelijk de benden van de struikrovers op iemand wachten, zo is het gezelschap van de priesters; zij moorden op de weg naar Sichem, werkelijk, zij doen schandelijke daden.",
-                    "html": "<span class=\"god-speaks\"><i>Gelijk de <sup class=\"note-marker\" data-note=\"28\">28</sup>benden van de struikrovers op iemand <sup class=\"note-marker\" data-note=\"29\">29</sup>wachten, zo is het gezelschap van <sup class=\"note-marker\" data-note=\"30\">30</sup>de priesters; zij moorden op de weg naar <sup class=\"note-marker\" data-note=\"31\">31</sup>Sichem, werkelijk, zij doen <sup class=\"note-marker\" data-note=\"32\">32</sup>schandelijke daden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Gelijk de <sup class=\"note-marker\" data-note=\"28\">28</sup>benden van de struikrovers op iemand <sup class=\"note-marker\" data-note=\"29\">29</sup>wachten, <span class=\"ov-added\">zo</span> is het gezelschap van <sup class=\"note-marker\" data-note=\"30\">30</sup>de priesters; zij moorden op de weg naar <sup class=\"note-marker\" data-note=\"31\">31</sup>Sichem, werkelijk, zij doen <sup class=\"note-marker\" data-note=\"32\">32</sup>schandelijke daden.</i></span>",
                     "sv1888": "Gelijk de benden der straatschenders op iemand wachten, alzo is het gezelschap der priesteren; zij moorden op den weg naar Sichem, waarlijk, zij doen schandelijke daden.",
                     "notes": [
                         {
@@ -3407,7 +3407,7 @@
                 {
                     "verse": 1,
                     "text": "De bazuin aan uw mond; hij komt als een adelaar tegen het huis van JAHWEH; omdat zij Mijn verbond hebben overtreden, en zijn tegen Mijn wet afvallig geworden.",
-                    "html": "<span class=\"god-speaks\"><i>De <sup class=\"note-marker\" data-note=\"1\">1</sup>bazuin aan uw <sup class=\"note-marker\" data-note=\"2\">2</sup>mond; <sup class=\"note-marker\" data-note=\"3\">3</sup>hij komt als een <sup class=\"note-marker\" data-note=\"4\">4</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>adelaar tegen het <sup class=\"note-marker\" data-note=\"5\">5</sup>huis van JAHWEH; omdat zij Mijn <sup class=\"note-marker\" data-note=\"b\">b</sup>verbond hebben overtreden, en zijn tegen Mijn wet <sup class=\"note-marker\" data-note=\"6\">6</sup>afvallig geworden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>De <sup class=\"note-marker\" data-note=\"1\">1</sup>bazuin aan uw <sup class=\"note-marker\" data-note=\"2\">2</sup>mond; <sup class=\"note-marker\" data-note=\"3\">3</sup><span class=\"ov-added\">hij komt</span> als een <sup class=\"note-marker\" data-note=\"4\">4</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>adelaar tegen het <sup class=\"note-marker\" data-note=\"5\">5</sup>huis van JAHWEH; omdat zij Mijn <sup class=\"note-marker\" data-note=\"b\">b</sup>verbond hebben overtreden, en zijn tegen Mijn wet <sup class=\"note-marker\" data-note=\"6\">6</sup>afvallig geworden.</i></span>",
                     "sv1888": "De bazuin aan uw mond; hij komt als een arend tegen het huis des HEEREN; omdat zij Mijn verbond hebben overtreden, en zijn tegen Mijn wet afvallig geworden.",
                     "notes": [
                         {
@@ -5950,14 +5950,14 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Nog zegt Efraïm: Evenwel ben ik rijk geworden, ik heb mij groot bezit verkregen; in al mijn arbeid zullen zij mij geen ongerechtigheid vinden, die zonde zij.",
-                    "html": "Nog zegt Efraïm: <sup class=\"note-marker\" data-note=\"37\">37</sup><span class=\"direct-speech\"><i>Evenwel ben ik rijk geworden, ik heb mij groot bezit <sup class=\"note-marker\" data-note=\"38\">38</sup>verkregen; in al <sup class=\"note-marker\" data-note=\"39\">39</sup>mijn arbeid zullen zij mij geen ongerechtigheid vinden, die <sup class=\"note-marker\" data-note=\"40\">40</sup>zonde zij.</i></span>",
+                    "text": "Nog zegt Efraïm: Toch ben ik rijk geworden, ik heb mij groot bezit verkregen; in al mijn arbeid zullen zij mij geen ongerechtigheid vinden, die zonde zij.",
+                    "html": "Nog zegt Efraïm: <sup class=\"note-marker\" data-note=\"37\">37</sup><span class=\"direct-speech\"><i>Toch ben ik rijk geworden, ik heb mij groot bezit <sup class=\"note-marker\" data-note=\"38\">38</sup>verkregen; in al <sup class=\"note-marker\" data-note=\"39\">39</sup>mijn arbeid zullen zij mij geen ongerechtigheid vinden, die <sup class=\"note-marker\" data-note=\"40\">40</sup>zonde zij.</i></span>",
                     "sv1888": "Nog zegt Efraïm: Evenwel ben ik rijk geworden, ik heb mij groot goed verkregen; in al mijn arbeid zullen zij mij geen ongerechtigheid vinden, die zonde zij.",
                     "notes": [
                         {
                             "marker": "37",
                             "kind": "explanatory",
-                            "text": "Evenwel ben ik rijk geworden: Alsof zij zeiden: De profeten mogen zeggen wat zij willen, wij varen toch wel. Daarom moet ons doen God zo niet mishagen als zij ons willen wijsmaken. Dit was een soort van die onbeschaamde huichelarij, waarmee zij God en zijn profeten als het ware omsingelden [boven vers 1] en tergden, en misbruikten zo schandelijk het grote geduld van de Heer. Vergelijk Amos 6:13.",
+                            "text": "Toch ben ik rijk geworden: Alsof zij zeiden: De profeten mogen zeggen wat zij willen, wij varen toch wel. Daarom moet ons doen God zo niet mishagen als zij ons willen wijsmaken. Dit was een soort van die onbeschaamde huichelarij, waarmee zij God en zijn profeten als het ware omsingelden [boven vers 1] en tergden, en misbruikten zo schandelijk het grote geduld van de Heer. Vergelijk Amos 6:13.",
                             "sv1888": "37 Evenwel ben ik rijk geworden: Alsof zij zeiden: De profeten mogen zeggen wat zij willen, wij varen nochtans wel; daarom moet ons doen Gode zo niet mishagen als zij ons willen wijsmaken. Dit was ene soort van die onbeschaamde huichelarij, waarmede zij God en zijne profeten als omsingelden [boven vers 1] en tergden, misbruikende alzo schandelijk de grote lankmoedigheid des Heeren. Vergelijk Amos 6:13. Hosea 12:1: Die van Efraïm hebben Mij omsingeld met leugen, en het huis Israëls met bedrog; maar Juda heerste nog met God, en was met de heiligen getrouw. Amos 6:13: Gij, die blijde zijt over een nietig ding; gij, die zegt: Hebben wij ons niet door onze sterkte hoornen verkregen?"
                         },
                         {
@@ -6219,7 +6219,7 @@
                 {
                     "verse": 15,
                     "text": "Efraïm daarentegen heeft Hem zeer bitter vertoornd; daarom zal Hij zijn bloed op hem laten, en zijn Heere zal hem zijn smaad vergelden.",
-                    "html": "Efraïm daarentegen heeft Hem <sup class=\"note-marker\" data-note=\"59\">59</sup>zeer bitter vertoornd; daarom zal Hij zijn <sup class=\"note-marker\" data-note=\"60\">60</sup>bloed op hem <sup class=\"note-marker\" data-note=\"61\">61</sup>laten, en <sup class=\"note-marker\" data-note=\"62\">62</sup>zijn Heere zal hem zijn <sup class=\"note-marker\" data-note=\"63\">63</sup>smaad vergelden.",
+                    "html": "Efraïm <span class=\"ov-added\">daarentegen</span> heeft Hem <sup class=\"note-marker\" data-note=\"59\">59</sup>zeer bitter vertoornd; daarom zal Hij zijn <sup class=\"note-marker\" data-note=\"60\">60</sup>bloed op hem <sup class=\"note-marker\" data-note=\"61\">61</sup>laten, en <sup class=\"note-marker\" data-note=\"62\">62</sup>zijn Heere zal hem zijn <sup class=\"note-marker\" data-note=\"63\">63</sup>smaad vergelden.",
                     "sv1888": "Efraïm daarentegen heeft Hem zeer bitterlijk vertoornd; daarom zal Hij zijn bloed op hem laten, en zijn Heere zal hem zijn smaad vergelden.",
                     "notes": [
                         {
@@ -6485,8 +6485,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Daarna zijn zij, naardat hun weide was, verzadigd geworden; toen zij verzadigd waren geworden, heeft zich hun hart verheven; daarom hebben zij Mij vergeten.",
-                    "html": "<span class=\"god-speaks\"><i>Daarna zijn zij, naardat hun <sup class=\"note-marker\" data-note=\"19\">19</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>weide was, verzadigd geworden; toen zij verzadigd waren geworden, heeft zich hun <sup class=\"note-marker\" data-note=\"20\">20</sup>hart verheven; daarom hebben zij Mij <sup class=\"note-marker\" data-note=\"e\">e</sup>vergeten.</i></span>",
+                    "text": "Daarna zijn zij, naargelang hun weide was, verzadigd geworden; toen zij verzadigd waren geworden, heeft zich hun hart verheven; daarom hebben zij Mij vergeten.",
+                    "html": "<span class=\"god-speaks\"><i>Daarna zijn zij, naargelang hun <sup class=\"note-marker\" data-note=\"19\">19</sup><sup class=\"note-marker\" data-note=\"d\">d</sup>weide was, verzadigd geworden; toen zij verzadigd waren geworden, heeft zich hun <sup class=\"note-marker\" data-note=\"20\">20</sup>hart verheven; daarom hebben zij Mij <sup class=\"note-marker\" data-note=\"e\">e</sup>vergeten.</i></span>",
                     "sv1888": "Daarna zijn zij, naardat hunlieder weide was, zat geworden; als zij zat zijn geworden, heeft zich hun hart verheven; daarom hebben zij Mij vergeten.",
                     "notes": [
                         {
@@ -6736,7 +6736,7 @@
                 {
                     "verse": 13,
                     "text": "Smarten van een barende vrouw zullen hem aankomen; hij is een onwijs kind; want anders zou hij geen tijd in de kindergeboorte blijven staan.",
-                    "html": "<sup class=\"note-marker\" data-note=\"41\">41</sup>Smarten van een barende vrouw zullen hem aankomen; hij <span class=\"ov-added\">is</span> een onwijs <sup class=\"note-marker\" data-note=\"42\">42</sup>kind; <sup class=\"note-marker\" data-note=\"43\">43</sup>want anders zou hij geen tijd in de kindergeboorte blijven staan.",
+                    "html": "<sup class=\"note-marker\" data-note=\"41\">41</sup>Smarten van een barende <span class=\"ov-added\">vrouw</span> zullen hem aankomen; hij <span class=\"ov-added\">is</span> een onwijs <sup class=\"note-marker\" data-note=\"42\">42</sup>kind; <sup class=\"note-marker\" data-note=\"43\">43</sup>want anders zou hij geen tijd in de kindergeboorte blijven staan.",
                     "sv1888": "Smarten ener barende vrouw zullen hem aankomen; hij is een onwijs kind; want anders zou hij geen tijd in de kindergeboorte blijven staan.",
                     "notes": [
                         {
@@ -6918,7 +6918,7 @@
                 {
                     "verse": 1,
                     "text": "Samaria zal verwoest worden, want zij is opstandig geweest tegen haar God; zij zullen door het zwaard vallen, hun kinderen zullen verpletterd, en hun zwangere vrouwen zullen opengesneden worden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Samaria zal verwoest worden, want zij is opstandig geweest tegen haar God; <sup class=\"note-marker\" data-note=\"2\">2</sup>zij zullen door het zwaard vallen, hun <sup class=\"note-marker\" data-note=\"3\">3</sup>kinderen zullen <sup class=\"note-marker\" data-note=\"a\">a</sup>verpletterd, en <sup class=\"note-marker\" data-note=\"4\">4</sup>hun zwangere vrouwen zullen <sup class=\"note-marker\" data-note=\"5\">5</sup>opengesneden worden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Samaria zal verwoest worden, want zij is opstandig geweest tegen haar God; <sup class=\"note-marker\" data-note=\"2\">2</sup>zij zullen door het zwaard vallen, hun <sup class=\"note-marker\" data-note=\"3\">3</sup>kinderen zullen <sup class=\"note-marker\" data-note=\"a\">a</sup>verpletterd, en <sup class=\"note-marker\" data-note=\"4\">4</sup>hun zwangere <span class=\"ov-added\">vrouwen</span> zullen <sup class=\"note-marker\" data-note=\"5\">5</sup>opengesneden worden.",
                     "sv1888": "Samaria zal woest worden, want zij is wederspannig geweest tegen haar God; zij zullen door het zwaard vallen, hun kinderkens zullen verpletterd, en hun zwangere vrouwen zullen opengesneden worden.",
                     "notes": [
                         {
@@ -7269,7 +7269,7 @@
                 {
                     "verse": 10,
                     "text": "Wie is wijs? die versta deze dingen; wie is verstandig? die bekenne ze; want de wegen van JAHWEH zijn recht, en de rechtvaardigen zullen daarin wandelen, maar de overtreders zullen daarin vallen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"39\">39</sup>Wie is wijs? die versta deze dingen; wie is verstandig? die <sup class=\"note-marker\" data-note=\"40\">40</sup>bekenne ze; want de <sup class=\"note-marker\" data-note=\"41\">41</sup>wegen van JAHWEH zijn <sup class=\"note-marker\" data-note=\"42\">42</sup>recht, en de rechtvaardigen zullen daarin <sup class=\"note-marker\" data-note=\"43\">43</sup>wandelen, maar de <sup class=\"note-marker\" data-note=\"44\">44</sup>overtreders zullen daarin vallen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"39\">39</sup>Wie is wijs? die versta deze dingen; <span class=\"ov-added\">wie is</span> verstandig? die <sup class=\"note-marker\" data-note=\"40\">40</sup>bekenne ze; want de <sup class=\"note-marker\" data-note=\"41\">41</sup>wegen van JAHWEH zijn <sup class=\"note-marker\" data-note=\"42\">42</sup>recht, en de rechtvaardigen zullen daarin <sup class=\"note-marker\" data-note=\"43\">43</sup>wandelen, maar de <sup class=\"note-marker\" data-note=\"44\">44</sup>overtreders zullen daarin vallen.",
                     "sv1888": "Wie is wijs? die versta deze dingen; wie is verstandig? die bekenne ze; want des HEEREN wegen zijn recht, en de rechtvaardigen zullen daarin wandelen, maar de overtreders zullen daarin vallen.",
                     "notes": [
                         {

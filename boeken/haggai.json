@@ -403,7 +403,7 @@
                 {
                     "verse": 1,
                     "text": "Op de vierentwintigste dag van de maand, in de zesde maand, in het tweede jaar van de koning Darius.",
-                    "html": "Op <sup class=\"note-marker\" data-note=\"1\">1</sup>de vierentwintigste dag van de maand, in de zesde maand, in het tweede jaar van de koning Darius.",
+                    "html": "Op <sup class=\"note-marker\" data-note=\"1\">1</sup>de vierentwintigste dag van de maand, in de zesde <span class=\"ov-added\">maand</span>, in het tweede jaar van de koning Darius.",
                     "sv1888": "Op den vier en twintigsten dag der maand, in de zesde maand, in het tweede jaar van den koning Darius.",
                     "notes": [
                         {
@@ -418,7 +418,7 @@
                 {
                     "verse": 2,
                     "text": "In de zevende maand, op de eenentwintigste van de maand, kwam het woord van JAHWEH door de dienst van de profeet Haggai, en luidde:",
-                    "html": "<sup class=\"note-marker\" data-note=\"2\">2</sup>In de zevende maand, op de eenentwintigste van de maand, <sup class=\"note-marker\" data-note=\"3\">3</sup>kwam het woord van JAHWEH <sup class=\"note-marker\" data-note=\"4\">4</sup>door de dienst van de profeet Haggai, en luidde:",
+                    "html": "<sup class=\"note-marker\" data-note=\"2\">2</sup>In de zevende <span class=\"ov-added\">maand</span>, op de eenentwintigste van de maand, <sup class=\"note-marker\" data-note=\"3\">3</sup>kwam het woord van JAHWEH <sup class=\"note-marker\" data-note=\"4\">4</sup>door de dienst van de profeet Haggai, en luidde:",
                     "sv1888": "In de zevende maand, op den een en twintigsten der maand, geschiedde het woord des HEEREN door den dienst van den profeet Haggai, zeggende:",
                     "notes": [
                         {
@@ -642,7 +642,7 @@
                 {
                     "verse": 11,
                     "text": "Op de vierentwintigste dag van de negende maand, in het tweede jaar van Darius, kwam het woord van JAHWEH door de dienst van de profeet Haggai, en luidde:",
-                    "html": "Op de vierentwintigste dag <sup class=\"note-marker\" data-note=\"26\">26</sup>van de negende maand, in het tweede jaar van Darius, kwam het woord van JAHWEH door de dienst van de profeet Haggai, en luidde:",
+                    "html": "Op de vierentwintigste dag <sup class=\"note-marker\" data-note=\"26\">26</sup>van de negende <span class=\"ov-added\">maand</span>, in het tweede jaar van Darius, kwam het woord van JAHWEH door de dienst van de profeet Haggai, en luidde:",
                     "sv1888": "Op den vier en twintigsten dag der negende maand, in het tweede jaar van Darius, geschiedde het woord des HEEREN door den dienst van den profeet Haggai, zeggende:",
                     "notes": [
                         {
@@ -798,7 +798,7 @@
                 {
                     "verse": 17,
                     "text": "Eer die dingen gebeurden, kwam iemand tot de korenhoop van twintig maten, zo waren er maar tien; kwam hij tot de wijnbak, om vijftig maten van de pers te scheppen, zo waren er maar twintig.",
-                    "html": "<sup class=\"note-marker\" data-note=\"43\">43</sup><span class=\"god-speaks\"><i>Eer die dingen gebeurden, kwam iemand tot de korenhoop <sup class=\"note-marker\" data-note=\"44\">44</sup>van twintig maten, zo waren er maar tien; kwam hij tot de wijnbak, om vijftig <sup class=\"note-marker\" data-note=\"45\">45</sup>maten van de pers te scheppen, <sup class=\"note-marker\" data-note=\"46\">46</sup>zo waren er maar twintig.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"43\">43</sup><span class=\"god-speaks\"><i>Eer die dingen gebeurden, kwam iemand tot de korenhoop <sup class=\"note-marker\" data-note=\"44\">44</sup>van twintig <span class=\"ov-added\">maten</span>, zo waren er maar tien; kwam hij tot de wijnbak, om vijftig <sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"ov-added\">maten</span> van de pers te scheppen, <sup class=\"note-marker\" data-note=\"46\">46</sup>zo waren er maar twintig.</i></span>",
                     "sv1888": "Eer die dingen geschiedden, kwam iemand tot den koren hoop van twintig maten, zo waren er maar tien; komende tot den wijnbak, om vijftig maten van de pers te scheppen, zo waren er maar twintig.",
                     "notes": [
                         {
@@ -872,7 +872,7 @@
                 {
                     "verse": 19,
                     "text": "Stel er toch uw hart op, van deze dag af en omhoog; van de vierentwintigste dag van de negende maand af, van de dag af dat het fundament aan de tempel van JAHWEH is gelegd geworden, stel er uw hart op.",
-                    "html": "<sup class=\"note-marker\" data-note=\"50\">50</sup><span class=\"god-speaks\"><i>Stel er toch uw hart op, van deze dag af <sup class=\"note-marker\" data-note=\"51\">51</sup>en omhoog; van de vierentwintigste dag van de negende maand af, van de dag af <sup class=\"note-marker\" data-note=\"52\">52</sup>dat het fundament aan de tempel van JAHWEH is gelegd geworden, stel er uw hart op.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"50\">50</sup><span class=\"god-speaks\"><i>Stel er toch uw hart op, van deze dag af <sup class=\"note-marker\" data-note=\"51\">51</sup>en omhoog; van de vierentwintigste dag van de negende <span class=\"ov-added\">maand</span> af, van de dag af <sup class=\"note-marker\" data-note=\"52\">52</sup>dat het fundament aan de tempel van JAHWEH is gelegd geworden, stel er uw hart op.</i></span>",
                     "sv1888": "Stelt er toch uw hart op, van dezen dag af en opwaarts; van den vier en twintigsten dag der negende maand af, van den dag af, als het fondament aan den tempel des HEEREN is gelegd geworden, stelt er uw hart op.",
                     "notes": [
                         {

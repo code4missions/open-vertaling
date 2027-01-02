@@ -476,7 +476,7 @@
                 {
                     "verse": 19,
                     "text": "En JAHWEH was met Juda, dat hij de inwoners van het gebergte verdreef; maar hij ging niet voort om de inwoners van het dal te verdrijven, omdat zij ijzeren wagens hadden.",
-                    "html": "En JAHWEH was met Juda, dat hij de inwoners van het gebergte verdreef; maar <sup class=\"note-marker\" data-note=\"36\">36</sup>hij ging niet voort om de inwoners van het dal te verdrijven, <sup class=\"note-marker\" data-note=\"37\">37</sup>omdat zij ijzeren wagens hadden.",
+                    "html": "En JAHWEH was met Juda, dat hij <span class=\"ov-added\">de inwoners</span> van het gebergte verdreef; maar <sup class=\"note-marker\" data-note=\"36\">36</sup>hij ging niet voort om de inwoners van het dal te verdrijven, <sup class=\"note-marker\" data-note=\"37\">37</sup>omdat zij ijzeren wagens hadden.",
                     "sv1888": "En de HEERE was met Juda, dat hij de inwoners van het gebergte verdreef; maar hij ging niet voort om de inwoners des dals te verdrijven, omdat zij ijzeren wagenen hadden.",
                     "notes": [
                         {
@@ -1868,7 +1868,7 @@
                 {
                     "verse": 23,
                     "text": "Toen ging Ehud uit naar de voorzaal, en sloot de deuren van de opperzaal voor zich toe, en deed ze in het slot.",
-                    "html": "Toen ging Ehud uit naar de voorzaal, en sloot de deuren van de opperzaal <sup class=\"note-marker\" data-note=\"36\">36</sup>voor zich toe, en <sup class=\"note-marker\" data-note=\"37\">37</sup>deed ze in het slot.",
+                    "html": "Toen ging Ehud uit naar de voorzaal, en sloot de deuren van de opperzaal <sup class=\"note-marker\" data-note=\"36\">36</sup>voor zich toe, en <sup class=\"note-marker\" data-note=\"37\">37</sup>deed <span class=\"ov-added\">ze</span> in het slot.",
                     "sv1888": "Toen ging Ehud uit naar de voorzaal, en sloot de deuren der opperzaal voor zich toe, en deed ze in het slot.",
                     "notes": [
                         {
@@ -2126,8 +2126,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Debora nu, een vrouw die een profetesse was, de huisvrouw van Lappidoth, deze richtte in die tijd Israël.",
-                    "html": "Debora nu, een <sup class=\"note-marker\" data-note=\"7\">7</sup>vrouw die een profetesse was, de huisvrouw van <sup class=\"note-marker\" data-note=\"8\">8</sup>Lappidoth, deze richtte in die tijd Israël.",
+                    "text": "Debora nu, een vrouw die een profetesse was, de vrouw van Lappidoth, deze richtte in die tijd Israël.",
+                    "html": "Debora nu, een <sup class=\"note-marker\" data-note=\"7\">7</sup>vrouw die een profetesse was, de vrouw van <sup class=\"note-marker\" data-note=\"8\">8</sup>Lappidoth, deze richtte in die tijd Israël.",
                     "sv1888": "Debora nu, een vrouw, die een profetesse was, de huisvrouw van Lappidoth, deze richtte te dier tijd Israël.",
                     "notes": [
                         {
@@ -2441,8 +2441,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Maar Sisera vluchtte op zijn voeten naar de tent van Jaël, de huisvrouw van Heber, de Keniet; want er was vrede tussen Jabin, de koning van Hazor, en tussen het huis van Heber, de Keniet.",
-                    "html": "Maar Sisera vluchtte op zijn voeten naar de tent van Jaël, de huisvrouw van Heber, de Keniet; want er was vrede tussen Jabin, de koning van Hazor, en tussen het huis van Heber, de Keniet.",
+                    "text": "Maar Sisera vluchtte op zijn voeten naar de tent van Jaël, de vrouw van Heber, de Keniet; want er was vrede tussen Jabin, de koning van Hazor, en tussen het huis van Heber, de Keniet.",
+                    "html": "Maar Sisera vluchtte op zijn voeten naar de tent van Jaël, de vrouw van Heber, de Keniet; want er was vrede tussen Jabin, de koning van Hazor, en tussen het huis van Heber, de Keniet.",
                     "sv1888": "Maar Sisera vluchtte op zijn voeten naar de tent van Jaël, de huisvrouw van Heber, den Keniet; want er was vrede tussen Jabin, den koning van Hazor, en tussen het huis van Heber, den Keniet.",
                     "notes": [],
                     "references": []
@@ -2502,8 +2502,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Daarna nam Jaël, de huisvrouw van Heber, een nagel van de tent, en greep een hamer in haar hand, en ging stilletjes tot hem in, en dreef de nagel in de slaap van zijn hoofd, dat hij in de aarde indrong; hij nu was met een diepe slaap bevangen en vermoeid, en stierf.",
-                    "html": "<sup class=\"note-marker\" data-note=\"33\">33</sup>Daarna nam Jaël, de huisvrouw van Heber, een <sup class=\"note-marker\" data-note=\"34\">34</sup>nagel van de tent, en greep een hamer in haar hand, en ging stilletjes tot hem in, en dreef de nagel in de slaap van zijn hoofd, dat hij in de aarde <sup class=\"note-marker\" data-note=\"35\">35</sup>indrong; hij nu was met een diepe slaap bevangen en vermoeid, en stierf.",
+                    "text": "Daarna nam Jaël, de vrouw van Heber, een nagel van de tent, en greep een hamer in haar hand, en ging stilletjes tot hem in, en dreef de nagel in de slaap van zijn hoofd, dat hij in de aarde indrong; hij nu was met een diepe slaap bevangen en vermoeid, en stierf.",
+                    "html": "<sup class=\"note-marker\" data-note=\"33\">33</sup>Daarna nam Jaël, de vrouw van Heber, een <sup class=\"note-marker\" data-note=\"34\">34</sup>nagel van de tent, en greep een hamer in haar hand, en ging stilletjes tot hem in, en dreef de nagel in de slaap van zijn hoofd, dat hij in de aarde <sup class=\"note-marker\" data-note=\"35\">35</sup>indrong; hij nu was met een diepe slaap bevangen en vermoeid, en stierf.",
                     "sv1888": "Daarna nam Jaël, de huisvrouw van Heber, een nagel der tent, en greep een hamer in haar hand, en ging stilletjes tot hem in, en dreef den nagel in den slaap zijns hoofds, dat hij in de aarde vast werd; hij nu was met een diepen slaap bevangen en vermoeid, en stierf.",
                     "notes": [
                         {
@@ -2611,8 +2611,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Hoor, u koningen, neem ter ore, u vorsten! Ik, voor JAHWEH zal ik zingen, ik zal JAHWEH, de God van Israël, psalmzingen.",
-                    "html": "<span class=\"direct-speech\"><i>Hoor, u koningen, neem ter ore, u vorsten! Ik, voor JAHWEH zal ik zingen, ik zal JAHWEH, de God van Israël, psalmzingen.</i></span>",
+                    "text": "Hoor, u koningen, neem ter ore, u vorsten! Ik, voor JAHWEH zal ik zingen, ik zal voor JAHWEH, de God van Israël, psalmen zingen.",
+                    "html": "<span class=\"direct-speech\"><i>Hoor, u koningen, neem ter ore, u vorsten! Ik, voor JAHWEH zal ik zingen, ik zal voor JAHWEH, de God van Israël, psalmen zingen.</i></span>",
                     "sv1888": "Hoort, gij koningen, neemt ter oren, gij vorsten! Ik, den HEERE zal ik zingen, ik zal den HEERE, den God Israëls, psalmzingen.",
                     "notes": [],
                     "references": []
@@ -2872,7 +2872,7 @@
                 {
                     "verse": 11,
                     "text": "Van het geluid van de schutters, tussen de plaatsen waar men water schept, spreek daar samen van de gerechtigheden van JAHWEH, van de gerechtigheden, bewezen aan zijn dorpen in Israël; toen ging het volk van JAHWEH af tot de poorten.",
-                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"direct-speech\"><i>Van het geluid van <sup class=\"note-marker\" data-note=\"25\">25</sup>de schutters, tussen de plaatsen waar men water schept, <sup class=\"note-marker\" data-note=\"26\">26</sup>spreek daar samen van de <sup class=\"note-marker\" data-note=\"27\">27</sup>gerechtigheden van JAHWEH, van de <sup class=\"note-marker\" data-note=\"28\">28</sup>gerechtigheden, bewezen aan zijn dorpen in Israël; toen <sup class=\"note-marker\" data-note=\"29\">29</sup>ging het volk van JAHWEH af tot de poorten.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"24\">24</sup><span class=\"direct-speech\"><i>Van het geluid van <sup class=\"note-marker\" data-note=\"25\">25</sup>de schutters, tussen de plaatsen waar men water schept, <sup class=\"note-marker\" data-note=\"26\">26</sup>spreek daar samen van de <sup class=\"note-marker\" data-note=\"27\">27</sup>gerechtigheden van JAHWEH, van de <sup class=\"note-marker\" data-note=\"28\">28</sup>gerechtigheden, <span class=\"ov-added\">bewezen</span> aan zijn dorpen in Israël; toen <sup class=\"note-marker\" data-note=\"29\">29</sup>ging het volk van JAHWEH af tot de poorten.</i></span>",
                     "sv1888": "Van het gedruis der schutters, tussen de plaatsen, waar men water schept, spreekt aldaar te zamen van de gerechtigheden des HEEREN, van de gerechtigheden, bewezen aan zijn dorpen in Israël; toen ging des HEEREN volk af tot de poorten.",
                     "notes": [
                         {
@@ -3246,8 +3246,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Gezegend zij boven de vrouwen Jaël, de huisvrouw van Heber, de Keniet; gezegend zij ze boven de vrouwen in de tent!",
-                    "html": "<sup class=\"note-marker\" data-note=\"67\">67</sup><span class=\"direct-speech\"><i>Gezegend zij boven <sup class=\"note-marker\" data-note=\"68\">68</sup>de vrouwen Jaël, de huisvrouw van Heber, de Keniet; gezegend zij ze boven de vrouwen <sup class=\"note-marker\" data-note=\"69\">69</sup>in de tent!</i></span>",
+                    "text": "Gezegend zij boven de vrouwen Jaël, de vrouw van Heber, de Keniet; gezegend zij ze boven de vrouwen in de tent!",
+                    "html": "<sup class=\"note-marker\" data-note=\"67\">67</sup><span class=\"direct-speech\"><i>Gezegend zij boven <sup class=\"note-marker\" data-note=\"68\">68</sup>de vrouwen Jaël, de vrouw van Heber, de Keniet; gezegend zij ze boven de vrouwen <sup class=\"note-marker\" data-note=\"69\">69</sup>in de tent!</i></span>",
                     "sv1888": "Gezegend zij boven de vrouwen Jaël, de huisvrouw van Heber, den Keniet; gezegend zij ze boven de vrouwen in de tent!",
                     "notes": [
                         {
@@ -3321,8 +3321,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Tussen haar voeten kromde hij zich, viel heen, lag daar neer; tussen haar voeten kromde hij zich; hij viel; alwaar hij zich kromde, daar lag hij geheel geschonden!",
-                    "html": "<span class=\"direct-speech\"><i>Tussen haar voeten <sup class=\"note-marker\" data-note=\"75\">75</sup>kromde hij zich, viel heen, lag daar neer; tussen haar voeten kromde hij zich; hij viel; alwaar hij zich kromde, daar lag hij <sup class=\"note-marker\" data-note=\"76\">76</sup>geheel geschonden!</i></span>",
+                    "text": "Tussen haar voeten kromde hij zich, viel heen, lag daar neer; tussen haar voeten kromde hij zich; hij viel; waar hij zich kromde, daar lag hij geheel geschonden!",
+                    "html": "<span class=\"direct-speech\"><i>Tussen haar voeten <sup class=\"note-marker\" data-note=\"75\">75</sup>kromde hij zich, viel heen, lag daar neer; tussen haar voeten kromde hij zich; hij viel; waar hij zich kromde, daar lag hij <sup class=\"note-marker\" data-note=\"76\">76</sup>geheel geschonden!</i></span>",
                     "sv1888": "Tussen haar voeten kromde hij zich, viel henen, lag daar neder; tussen haar voeten kromde hij zich; hij viel; alwaar hij zich kromde, daar lag hij geheel geschonden!",
                     "notes": [
                         {
@@ -5255,8 +5255,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Toen zeiden Zebah en Tsalmuna: Staat u op, en val op ons aan, want naar dat de man is, zo is zijn macht. Zo stond Gideon op, en doodde Zebah en Tsalmuna, en nam de maantjes die aan de halzen van hun kamelen waren.",
-                    "html": "Toen zeiden Zebah en Tsalmuna: <span class=\"direct-speech\"><i>Staat u op, en val op ons aan, want naar dat de man is, zo is zijn macht.</i></span> <sup class=\"note-marker\" data-note=\"c\">c</sup>Zo stond Gideon op, en doodde Zebah en Tsalmuna, en nam de <sup class=\"note-marker\" data-note=\"30\">30</sup>maantjes die aan de halzen van hun kamelen waren.",
+                    "text": "Toen zeiden Zebah en Tsalmuna: Staat u op, en val op ons aan, want zoals de man is, zo is zijn macht. Zo stond Gideon op, en doodde Zebah en Tsalmuna, en nam de maantjes die aan de halzen van hun kamelen waren.",
+                    "html": "Toen zeiden Zebah en Tsalmuna: <span class=\"direct-speech\"><i>Staat u op, en val op ons aan, want zoals de man is, zo is zijn macht.</i></span> <sup class=\"note-marker\" data-note=\"c\">c</sup>Zo stond Gideon op, en doodde Zebah en Tsalmuna, en nam de <sup class=\"note-marker\" data-note=\"30\">30</sup>maantjes die aan de halzen van hun kamelen waren.",
                     "sv1888": "Toen zeiden Zebah en Tsalmuna: Sta gij op, en val op ons aan, want naar dat de man is, zo is zijn macht. Zo stond Gideon op, en doodde Zebah en Tsalmuna, en nam de maantjes, die aan de halzen hunner kemelen waren.",
                     "notes": [
                         {
@@ -5363,7 +5363,7 @@
                 {
                     "verse": 26,
                     "text": "En het gewicht van de gouden voorhoofdsierselen die hij begeerd had, was duizend en zevenhonderd sikkels goud, zonder de maantjes, en ketenen, en purperen kleren, die de koningen van de Midianieten aangehad hadden, en zonder de halsbanden die aan de halzen van hun kamelen geweest waren.",
-                    "html": "En het gewicht van de gouden voorhoofdsierselen die hij begeerd had, was duizend en zevenhonderd <sup class=\"note-marker\" data-note=\"38\">38</sup>sikkels goud, zonder de maantjes, en <sup class=\"note-marker\" data-note=\"39\">39</sup>ketenen, en purperen kleren, die de koningen van de Midianieten aangehad hadden, en zonder de halsbanden die aan de halzen van hun kamelen geweest waren.",
+                    "html": "En het gewicht van de gouden voorhoofdsierselen die hij begeerd had, was duizend en zevenhonderd <sup class=\"note-marker\" data-note=\"38\">38</sup><span class=\"ov-added\">sikkels</span> goud, zonder de maantjes, en <sup class=\"note-marker\" data-note=\"39\">39</sup>ketenen, en purperen kleren, die de koningen van de Midianieten aangehad hadden, en zonder de halsbanden die aan de halzen van hun kamelen geweest waren.",
                     "sv1888": "En het gewicht der gouden voorhoofdsierselen, die hij begeerd had, was duizend en zevenhonderd sikkelen gouds, zonder de maantjes, en ketenen, en purperen klederen, die de koningen der Midianieten aangehad hadden, en zonder de halsbanden, die aan de halzen hunner kemelen geweest waren.",
                     "notes": [
                         {
@@ -5930,8 +5930,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Maar u bent vandaag opgestaan tegen het huis van mijn vader, en hebt zijn zonen, zeventig mannen, op één steen gedood; en u hebt Abimelech, een zoon van zijn dienstmaagd, koning gemaakt over de burgers van Sichem, omdat hij uw broer is);",
-                    "html": "<span class=\"direct-speech\"><i>Maar u bent <sup class=\"note-marker\" data-note=\"30\">30</sup>vandaag opgestaan tegen het huis van mijn vader, en <sup class=\"note-marker\" data-note=\"31\">31</sup>hebt zijn zonen, zeventig mannen, op één steen gedood; en u hebt Abimelech, een zoon van zijn <sup class=\"note-marker\" data-note=\"32\">32</sup>dienstmaagd, koning gemaakt over de burgers van Sichem, omdat hij uw broer is);</i></span>",
+                    "text": "Maar u bent vandaag opgestaan tegen het huis van mijn vader, en hebt zijn zonen, zeventig mannen, op één steen gedood; en u hebt Abimelech, een zoon van zijn slavin, koning gemaakt over de burgers van Sichem, omdat hij uw broer is);",
+                    "html": "<span class=\"direct-speech\"><i>Maar u bent <sup class=\"note-marker\" data-note=\"30\">30</sup>vandaag opgestaan tegen het huis van mijn vader, en <sup class=\"note-marker\" data-note=\"31\">31</sup>hebt zijn zonen, zeventig mannen, op één steen gedood; en u hebt Abimelech, een zoon van zijn <sup class=\"note-marker\" data-note=\"32\">32</sup>slavin, koning gemaakt over de burgers van Sichem, omdat hij uw broer is);</i></span>",
                     "sv1888": "Maar gij zijt heden opgestaan tegen het huis mijns vaders, en hebt zijn zonen, zeventig mannen, op een steen gedood; en gij hebt Abimelech, een zoon zijner dienstmaagd, koning gemaakt over de burgers van Sichem, omdat hij uw broeder is);",
                     "notes": [
                         {
@@ -6018,7 +6018,7 @@
                 {
                     "verse": 24,
                     "text": "Opdat het geweld, gedaan aan de zeventig zonen van Jerubbaäl, kwam, en opdat hun bloed gelegd werd op Abimelech, hun broer, die hen gedood had, en op de burgers van Sichem, die zijn handen gesterkt hadden om zijn broers te doden.",
-                    "html": "Opdat het <sup class=\"note-marker\" data-note=\"36\">36</sup>geweld, <sup class=\"note-marker\" data-note=\"37\">37</sup>gedaan aan de zeventig zonen van Jerubbaäl, kwam, en opdat hun bloed <sup class=\"note-marker\" data-note=\"38\">38</sup>gelegd werd op Abimelech, hun broer, die hen gedood had, en op de burgers van Sichem, die <sup class=\"note-marker\" data-note=\"39\">39</sup>zijn handen gesterkt hadden om zijn broers te doden.",
+                    "html": "Opdat het <sup class=\"note-marker\" data-note=\"36\">36</sup>geweld, <sup class=\"note-marker\" data-note=\"37\">37</sup><span class=\"ov-added\">gedaan</span> aan de zeventig zonen van Jerubbaäl, kwam, en opdat hun bloed <sup class=\"note-marker\" data-note=\"38\">38</sup>gelegd werd op Abimelech, hun broer, die hen gedood had, en op de burgers van Sichem, die <sup class=\"note-marker\" data-note=\"39\">39</sup>zijn handen gesterkt hadden om zijn broers te doden.",
                     "sv1888": "Opdat het geweld, gedaan aan de zeventig zonen van Jerubbaäl, kwame, en opdat hun bloed gelegd wierd op Abimelech, hun broeder, die hen gedood had, en op de burgers van Sichem, die zijn handen gesterkt hadden om zijn broeders te doden.",
                     "notes": [
                         {
@@ -6093,7 +6093,7 @@
                 {
                     "verse": 27,
                     "text": "En zij trokken uit in het veld, en lazen hun wijnbergen af, en traden de druiven, en maakten lofliederen; en zij gingen in het huis van hun god, en aten en dronken, en vloekten Abimelech.",
-                    "html": "En zij trokken uit in <sup class=\"note-marker\" data-note=\"44\">44</sup>het veld, en lazen hun wijnbergen af, en traden de druiven, en maakten <sup class=\"note-marker\" data-note=\"45\">45</sup>lofliederen; en zij gingen in het huis <sup class=\"note-marker\" data-note=\"46\">46</sup>van hun god, en aten en dronken, en vloekten Abimelech.",
+                    "html": "En zij trokken uit in <sup class=\"note-marker\" data-note=\"44\">44</sup>het veld, en lazen hun wijnbergen af, en traden <span class=\"ov-added\">de druiven</span>, en maakten <sup class=\"note-marker\" data-note=\"45\">45</sup>lofliederen; en zij gingen in het huis <sup class=\"note-marker\" data-note=\"46\">46</sup>van hun god, en aten en dronken, en vloekten Abimelech.",
                     "sv1888": "En zij togen uit in het veld, en lazen hun wijnbergen af, en traden de druiven, en maakten lofliederen; en zij gingen in het huis huns gods, en aten en dronken, en vloekten Abimelech.",
                     "notes": [
                         {
@@ -6120,7 +6120,7 @@
                 {
                     "verse": 28,
                     "text": "En Gaäl, de zoon van Ebed, zei: Wie is Abimelech, en wat is Sichem, dat wij hem dienen zouden? is hij niet een zoon van Jerubbaäl? en Zebul zijn bevelhebber? dien liever de mannen van Hemor, de vader van Sichem; want waarom zouden wij hem dienen?",
-                    "html": "En Gaäl, de zoon van Ebed, zei: <sup class=\"note-marker\" data-note=\"47\">47</sup><span class=\"direct-speech\"><i>Wie is Abimelech, en <sup class=\"note-marker\" data-note=\"48\">48</sup>wat is Sichem, dat wij <sup class=\"note-marker\" data-note=\"49\">49</sup>hem dienen zouden? is hij niet <sup class=\"note-marker\" data-note=\"50\">50</sup>een zoon van Jerubbaäl? en <sup class=\"note-marker\" data-note=\"51\">51</sup>Zebul zijn bevelhebber? dien liever de mannen <sup class=\"note-marker\" data-note=\"52\">52</sup>van Hemor, de vader van Sichem; want waarom zouden wij hem dienen?</i></span>",
+                    "html": "En Gaäl, de zoon van Ebed, zei: <sup class=\"note-marker\" data-note=\"47\">47</sup><span class=\"direct-speech\"><i>Wie is Abimelech, en <sup class=\"note-marker\" data-note=\"48\">48</sup>wat is Sichem, dat wij <sup class=\"note-marker\" data-note=\"49\">49</sup>hem dienen zouden? is hij niet <sup class=\"note-marker\" data-note=\"50\">50</sup>een zoon van Jerubbaäl? en <sup class=\"note-marker\" data-note=\"51\">51</sup>Zebul zijn bevelhebber? dien <span class=\"ov-added\">liever</span> de mannen <sup class=\"note-marker\" data-note=\"52\">52</sup>van Hemor, de vader van Sichem; want waarom zouden wij hem dienen?</i></span>",
                     "sv1888": "En Gaäl, de zoon van Ebed, zeide: Wie is Abimelech, en wat is Sichem, dat wij hem dienen zouden? is hij niet een zoon van Jerubbaäl? en Zebul zijn bevelhebber? dient liever de mannen van Hemor, den vader van Sichem; want waarom zouden wij hem dienen?",
                     "notes": [
                         {
@@ -6792,7 +6792,7 @@
                 {
                     "verse": 8,
                     "text": "En zij onderdrukten en vertraden de Israëlieten in dat jaar; achttien jaren onderdrukten zij al de Israëlieten die aan de overzijde van de Jordaan waren, in het land van de Amorieten, dat in Gilead is.",
-                    "html": "En zij <sup class=\"note-marker\" data-note=\"12\">12</sup>onderdrukten en vertraden de Israëlieten in <sup class=\"note-marker\" data-note=\"13\">13</sup>dat jaar; <sup class=\"note-marker\" data-note=\"14\">14</sup>achttien jaren onderdrukten zij al de Israëlieten die aan de overzijde van de Jordaan waren, in het land van de Amorieten, dat in <sup class=\"note-marker\" data-note=\"15\">15</sup>Gilead is.",
+                    "html": "En zij <sup class=\"note-marker\" data-note=\"12\">12</sup>onderdrukten en vertraden de Israëlieten in <sup class=\"note-marker\" data-note=\"13\">13</sup>dat jaar; <sup class=\"note-marker\" data-note=\"14\">14</sup>achttien jaren <span class=\"ov-added\">onderdrukten zij</span> al de Israëlieten die aan de overzijde van de Jordaan waren, in het land van de Amorieten, dat in <sup class=\"note-marker\" data-note=\"15\">15</sup>Gilead is.",
                     "sv1888": "En zij onderdrukten en vertraden de kinderen Israëls in datzelve jaar; achttien jaren, onderdrukten zij al de kinderen Israëls, die aan gene zijde van de Jordaan waren, in het land der Amorieten, dat in Gilead is.",
                     "notes": [
                         {
@@ -7110,8 +7110,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Gileads huisvrouw baarde hem ook zonen; en toen de zonen van deze vrouw groot geworden waren, stootten zij Jeftha uit, en zeiden tot hem: U zult in het huis van onze vader niet erven, want u bent een zoon van een andere vrouw.",
-                    "html": "Gileads huisvrouw baarde hem ook zonen; en toen de zonen <sup class=\"note-marker\" data-note=\"4\">4</sup>van deze vrouw groot geworden waren, stootten zij Jeftha uit, en zeiden tot hem: <span class=\"direct-speech\"><i>U zult in het huis van onze vader niet erven, want u bent een zoon van een <sup class=\"note-marker\" data-note=\"5\">5</sup>andere vrouw.</i></span>",
+                    "text": "Gileads vrouw baarde hem ook zonen; en toen de zonen van deze vrouw groot geworden waren, stootten zij Jeftha uit, en zeiden tot hem: U zult in het huis van onze vader niet erven, want u bent een zoon van een andere vrouw.",
+                    "html": "Gileads vrouw baarde hem ook zonen; en toen de zonen <sup class=\"note-marker\" data-note=\"4\">4</sup>van deze vrouw groot geworden waren, stootten zij Jeftha uit, en zeiden tot hem: <span class=\"direct-speech\"><i>U zult in het huis van onze vader niet erven, want u bent een zoon van een <sup class=\"note-marker\" data-note=\"5\">5</sup>andere vrouw.</i></span>",
                     "sv1888": "Gileads huisvrouw baarde hem ook zonen; en de zonen dezer vrouw, groot geworden zijnde, stieten Jeftha uit, en zeiden tot hem: Gij zult in het huis onzes vaders niet erven, want gij zijt een zoon van een andere vrouw.",
                     "notes": [
                         {
@@ -7513,8 +7513,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Maar Sihon betrouwde Israël niet door zijn gebied door te trekken; maar Sihon verzamelde al zijn volk, en zij sloegen hun kamp op te Jaza; en hij streed tegen Israël.",
-                    "html": "<span class=\"direct-speech\"><i>Maar Sihon betrouwde Israël niet door zijn <sup class=\"note-marker\" data-note=\"33\">33</sup>gebied door te trekken; maar Sihon verzamelde al zijn volk, en zij sloegen hun kamp op te Jaza; en hij streed tegen Israël.</i></span>",
+                    "text": "Maar Sihon vertrouwde Israël niet door zijn gebied door te trekken; maar Sihon verzamelde al zijn volk, en zij sloegen hun kamp op te Jaza; en hij streed tegen Israël.",
+                    "html": "<span class=\"direct-speech\"><i>Maar Sihon vertrouwde Israël niet door zijn <sup class=\"note-marker\" data-note=\"33\">33</sup>gebied door te trekken; maar Sihon verzamelde al zijn volk, en zij sloegen hun kamp op te Jaza; en hij streed tegen Israël.</i></span>",
                     "sv1888": "Doch Sihon betrouwde Israël niet door zijn landpale door te trekken; maar Sihon verzamelde al zijn volk, en zij legerden zich te Jaza; en hij streed tegen Israël.",
                     "notes": [
                         {
@@ -7798,7 +7798,7 @@
                 {
                     "verse": 34,
                     "text": "Toen nu Jeftha te Mizpa bij zijn huis kwam, zie, zo ging zijn dochter uit hem tegemoet, met trommels en met reidansen. Zij nu was alleen, een enig kind; hij had uit zich anders geen zoon of dochter.",
-                    "html": "Toen nu Jeftha te Mizpa bij zijn huis kwam, zie, zo ging zijn dochter uit hem tegemoet, met trommels en met reidansen. Zij nu was alleen, een enig kind; hij had <sup class=\"note-marker\" data-note=\"55\">55</sup>uit zich anders geen zoon of dochter.",
+                    "html": "Toen nu Jeftha te Mizpa bij zijn huis kwam, zie, zo ging zijn dochter uit hem tegemoet, met trommels en met reidansen. Zij nu was alleen, een enig <span class=\"ov-added\">kind</span>; hij had <sup class=\"note-marker\" data-note=\"55\">55</sup>uit zich <span class=\"ov-added\">anders</span> geen zoon of dochter.",
                     "sv1888": "Toen nu Jeftha te Mizpa bij zijn huis kwam, ziet, zo ging zijn dochter uit hem tegemoet, met trommelen en met reien. Zij nu was alleen, een enig kind; hij had uit zich anders geen zoon of dochter.",
                     "notes": [
                         {
@@ -8347,8 +8347,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En er was een man van Zora, uit het geslacht van een Daniet, van wie de naam Manoach was; en zijn huisvrouw was onvruchtbaar en baarde niet.",
-                    "html": "En er was een man van <sup class=\"note-marker\" data-note=\"1\">1</sup>Zora, uit het geslacht van <sup class=\"note-marker\" data-note=\"2\">2</sup>een Daniet, van wie de naam Manoach was; en zijn huisvrouw was onvruchtbaar en baarde niet.",
+                    "text": "En er was een man van Zora, uit het geslacht van een Daniet, van wie de naam Manoach was; en zijn vrouw was onvruchtbaar en baarde niet.",
+                    "html": "En er was een man van <sup class=\"note-marker\" data-note=\"1\">1</sup>Zora, uit het geslacht van <sup class=\"note-marker\" data-note=\"2\">2</sup>een Daniet, van wie de naam Manoach was; en zijn vrouw was onvruchtbaar en baarde niet.",
                     "sv1888": "En er was een man van Zora, uit het geslacht van een Daniet, wiens naam was Manoach; en zijn huisvrouw was onvruchtbaar en baarde niet.",
                     "notes": [
                         {
@@ -8539,8 +8539,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Toen stond Manoach op, en ging zijn huisvrouw na; en hij kwam tot die Man, en zei tot Hem: Bent U die Man, Die tot deze vrouw gesproken hebt? En Hij zei: Ik ben het.",
-                    "html": "Toen stond Manoach op, en ging zijn huisvrouw na; en hij kwam tot die Man, en zei tot Hem: <span class=\"direct-speech\"><i>Bent U die Man, Die tot deze vrouw gesproken hebt?</i></span> En Hij zei: <span class=\"god-speaks\"><i>Ik <span class=\"ov-added\">ben</span> het.</i></span>",
+                    "text": "Toen stond Manoach op, en ging zijn vrouw na; en hij kwam tot die Man, en zei tot Hem: Bent U die Man, Die tot deze vrouw gesproken hebt? En Hij zei: Ik ben het.",
+                    "html": "Toen stond Manoach op, en ging zijn vrouw na; en hij kwam tot die Man, en zei tot Hem: <span class=\"direct-speech\"><i>Bent U die Man, Die tot deze vrouw gesproken hebt?</i></span> En Hij zei: <span class=\"god-speaks\"><i>Ik <span class=\"ov-added\">ben</span> het.</i></span>",
                     "sv1888": "Toen stond Manoach op, en ging zijn huisvrouw na; en hij kwam tot dien Man, en zeide tot Hem: Zijt gij die Man, Dewelke tot deze vrouw gesproken hebt? En Hij zeide: Ik ben het.",
                     "notes": [],
                     "references": []
@@ -8664,8 +8664,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Toen nam Manoach een geitenbokje, en het graanoffer, en offerde het op de rotssteen aan JAHWEH. En Hij handelde wonderlijk in Zijn doen; en Manoach en zijn huisvrouw zagen toe.",
-                    "html": "Toen nam Manoach een geitenbokje, en het graanoffer, en <sup class=\"note-marker\" data-note=\"22\">22</sup>offerde het op de rotssteen aan <sup class=\"note-marker\" data-note=\"23\">23</sup>JAHWEH. En <sup class=\"note-marker\" data-note=\"24\">24</sup>Hij handelde wonderlijk in Zijn doen; en Manoach en zijn huisvrouw zagen toe.",
+                    "text": "Toen nam Manoach een geitenbokje, en het graanoffer, en offerde het op de rotssteen aan JAHWEH. En Hij handelde wonderlijk in Zijn doen; en Manoach en zijn vrouw zagen toe.",
+                    "html": "Toen nam Manoach een geitenbokje, en het graanoffer, en <sup class=\"note-marker\" data-note=\"22\">22</sup>offerde het op de rotssteen aan <sup class=\"note-marker\" data-note=\"23\">23</sup>JAHWEH. En <sup class=\"note-marker\" data-note=\"24\">24</sup>Hij handelde wonderlijk in Zijn doen; en Manoach en zijn vrouw zagen toe.",
                     "sv1888": "Toen nam Manoach een geitenbokje, en het spijsoffer, en offerde het op den rotssteen, den HEERE. En Hij handelde wonderlijk in Zijn doen; en Manoach en zijn huisvrouw zagen toe.",
                     "notes": [
                         {
@@ -8691,16 +8691,16 @@
                 },
                 {
                     "verse": 20,
-                    "text": "En het gebeurde, als de vlam van het altaar opvoer naar de hemel, zo voer de Engel van JAHWEH op in de vlam van het altaar. Terwijl Manoach en zijn huisvrouw dat zagen, zo vielen zij op hun aangezichten ter aarde.",
-                    "html": "En het gebeurde, als de vlam van het altaar opvoer naar de hemel, zo voer de Engel van JAHWEH op in de vlam van het altaar. Terwijl Manoach en zijn huisvrouw dat zagen, zo vielen zij op hun aangezichten ter aarde.",
+                    "text": "En het gebeurde, als de vlam van het altaar opvoer naar de hemel, zo voer de Engel van JAHWEH op in de vlam van het altaar. Terwijl Manoach en zijn vrouw dat zagen, zo vielen zij op hun aangezichten ter aarde.",
+                    "html": "En het gebeurde, als de vlam van het altaar opvoer naar de hemel, zo voer de Engel van JAHWEH op in de vlam van het altaar. Terwijl Manoach en zijn vrouw dat zagen, zo vielen zij op hun aangezichten ter aarde.",
                     "sv1888": "En het geschiedde, als de vlam van het altaar opvoer naar den hemel, zo voer de Engel des HEEREN op in de vlam des altaars. Als Manoach en zijn huisvrouw dat zagen, zo vielen zij op hun aangezichten ter aarde.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 21,
-                    "text": "En de Engel van JAHWEH verscheen niet meer aan Manoach, en aan zijn huisvrouw. Toen begreep Manoach, dat het een Engel van JAHWEH was.",
-                    "html": "En de Engel van JAHWEH <sup class=\"note-marker\" data-note=\"25\">25</sup>verscheen niet meer aan Manoach, en aan zijn huisvrouw. Toen begreep Manoach, dat het een Engel van JAHWEH was.",
+                    "text": "En de Engel van JAHWEH verscheen niet meer aan Manoach, en aan zijn vrouw. Toen begreep Manoach, dat het een Engel van JAHWEH was.",
+                    "html": "En de Engel van JAHWEH <sup class=\"note-marker\" data-note=\"25\">25</sup>verscheen niet meer aan Manoach, en aan zijn vrouw. Toen begreep Manoach, dat het een Engel van JAHWEH was.",
                     "sv1888": "En de Engel des HEEREN verscheen niet meer aan Manoach, en aan zijn huisvrouw. Toen bekende Manoach, dat het een Engel des HEEREN was.",
                     "notes": [
                         {
@@ -8714,8 +8714,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "En Manoach zei tot zijn huisvrouw: Wij zullen zeker sterven, omdat wij God gezien hebben.",
-                    "html": "En Manoach zei tot zijn huisvrouw: <span class=\"direct-speech\"><i>Wij zullen <sup class=\"note-marker\" data-note=\"26\">26</sup>zeker <sup class=\"note-marker\" data-note=\"d\">d</sup>sterven, omdat wij God gezien hebben.</i></span>",
+                    "text": "En Manoach zei tot zijn vrouw: Wij zullen zeker sterven, omdat wij God gezien hebben.",
+                    "html": "En Manoach zei tot zijn vrouw: <span class=\"direct-speech\"><i>Wij zullen <sup class=\"note-marker\" data-note=\"26\">26</sup>zeker <sup class=\"note-marker\" data-note=\"d\">d</sup>sterven, omdat wij God gezien hebben.</i></span>",
                     "sv1888": "En Manoach zeide tot zijn huisvrouw: Wij zullen zekerlijk sterven, omdat wij God gezien hebben.",
                     "notes": [
                         {
@@ -8764,8 +8764,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Maar zijn huisvrouw zei tot hem: Zo JAHWEH lust had ons te doden, Hij had het brandoffer en graanoffer van onze hand niet aangenomen, noch ons dit alles getoond, noch ons om deze tijd zoiets als dit laten horen.",
-                    "html": "Maar zijn huisvrouw zei tot hem: <span class=\"direct-speech\"><i>Zo JAHWEH lust had ons te doden, Hij had het brandoffer en graanoffer van onze hand niet aangenomen, noch ons dit alles getoond, noch ons om deze tijd zoiets <sup class=\"note-marker\" data-note=\"27\">27</sup>als dit laten horen.</i></span>",
+                    "text": "Maar zijn vrouw zei tot hem: Zo JAHWEH lust had ons te doden, Hij had het brandoffer en graanoffer van onze hand niet aangenomen, noch ons dit alles getoond, noch ons om deze tijd zoiets als dit laten horen.",
+                    "html": "Maar zijn vrouw zei tot hem: <span class=\"direct-speech\"><i>Zo JAHWEH lust had ons te doden, Hij had het brandoffer en graanoffer van onze hand niet aangenomen, noch ons dit alles getoond, noch ons om deze tijd zoiets <sup class=\"note-marker\" data-note=\"27\">27</sup>als dit laten horen.</i></span>",
                     "sv1888": "Maar zijn huisvrouw zeide tot hem: Zo de HEERE lust had ons te doden, Hij had het brandoffer en spijsoffer van onze hand niet aangenomen, noch ons dit alles getoond, noch ons om dezen tijd laten horen, zulks als dit is.",
                     "notes": [
                         {
@@ -9168,8 +9168,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Daarna gebeurde het op de zevende dag, dat zij tot de huisvrouw van Simson zeiden: Overreed uw man, dat hij ons dat raadsel verklaart, opdat wij niet misschien u, en het huis van uw vader, met vuur verbranden. Hebt u ons genodigd, om het onze te bezitten; is het zo niet?",
-                    "html": "Daarna gebeurde het op de <sup class=\"note-marker\" data-note=\"33\">33</sup>zevende dag, dat zij tot de huisvrouw van Simson zeiden: <sup class=\"note-marker\" data-note=\"34\">34</sup><span class=\"direct-speech\"><i>Overreed uw man, dat hij ons dat raadsel verklaart, opdat wij niet misschien u, en het huis van uw vader, met vuur verbranden. Hebt u ons genodigd, om <sup class=\"note-marker\" data-note=\"35\">35</sup>het onze te bezitten; <sup class=\"note-marker\" data-note=\"36\">36</sup>is het zo niet?</i></span>",
+                    "text": "Daarna gebeurde het op de zevende dag, dat zij tot de vrouw van Simson zeiden: Overreed uw man, dat hij ons dat raadsel verklaart, opdat wij niet misschien u, en het huis van uw vader, met vuur verbranden. Hebt u ons genodigd, om het onze te bezitten; is het zo niet?",
+                    "html": "Daarna gebeurde het op de <sup class=\"note-marker\" data-note=\"33\">33</sup>zevende dag, dat zij tot de vrouw van Simson zeiden: <sup class=\"note-marker\" data-note=\"34\">34</sup><span class=\"direct-speech\"><i>Overreed uw man, dat hij ons dat raadsel verklaart, opdat wij niet misschien u, en het huis van uw vader, met vuur verbranden. Hebt u ons genodigd, om <sup class=\"note-marker\" data-note=\"35\">35</sup>het onze te bezitten; <sup class=\"note-marker\" data-note=\"36\">36</sup>is het zo niet?</i></span>",
                     "sv1888": "Daarna geschiedde het op den zevenden dag, dat zij tot de huisvrouw van Simson zeiden: Overreed uw man, dat hij ons dat raadsel verklare, opdat wij niet misschien u, en het huis uws vaders, met vuur verbranden. Hebt gijlieden ons genodigd, om het onze te bezitten; is het zo niet?",
                     "notes": [
                         {
@@ -9201,8 +9201,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En Simsons huisvrouw huilde voor hem en zei: U haat mij maar, en hebt mij niet lief; u hebt de kinderen van mijn volk een raadsel te raden gegeven, en hebt het mij niet verklaard. En hij zei tot haar: Zie, ik heb het mijn vader en mijn moeder niet verklaard, zou ik het u dan verklaren?",
-                    "html": "En Simsons huisvrouw huilde voor hem en zei: <sup class=\"note-marker\" data-note=\"37\">37</sup><span class=\"direct-speech\"><i>U haat mij maar, en hebt mij niet lief; u hebt de <sup class=\"note-marker\" data-note=\"38\">38</sup>kinderen van mijn volk een raadsel te raden gegeven, en hebt het mij niet verklaard.</i></span> En hij zei tot haar: <span class=\"direct-speech\"><i>Zie, ik heb het mijn vader en mijn moeder niet verklaard, zou ik het u dan verklaren?</i></span>",
+                    "text": "En Simsons vrouw huilde voor hem en zei: U haat mij maar, en hebt mij niet lief; u hebt de kinderen van mijn volk een raadsel te raden gegeven, en hebt het mij niet verklaard. En hij zei tot haar: Zie, ik heb het mijn vader en mijn moeder niet verklaard, zou ik het u dan verklaren?",
+                    "html": "En Simsons vrouw huilde voor hem en zei: <sup class=\"note-marker\" data-note=\"37\">37</sup><span class=\"direct-speech\"><i>U haat mij maar, en hebt mij niet lief; u hebt de <sup class=\"note-marker\" data-note=\"38\">38</sup>kinderen van mijn volk een raadsel te raden gegeven, en hebt het mij niet verklaard.</i></span> En hij zei tot haar: <span class=\"direct-speech\"><i>Zie, ik heb het mijn vader en mijn moeder niet verklaard, zou ik het u dan verklaren?</i></span>",
                     "sv1888": "En Simsons huisvrouw weende voor hem en zeide: Gij haat mij maar, en hebt mij niet lief; gij hebt den kinderen mijns volks een raadsel te raden gegeven, en hebt het mij niet verklaard. En hij zeide tot haar: Zie, ik heb het mijn vader en mijn moeder niet verklaard, zou ik het u dan verklaren?",
                     "notes": [
                         {
@@ -9291,8 +9291,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "En de huisvrouw van Simson werd van zijn metgezel, die hem vergezeld had.",
-                    "html": "En de huisvrouw van Simson <sup class=\"note-marker\" data-note=\"46\">46</sup>werd <sup class=\"note-marker\" data-note=\"47\">47</sup>van zijn metgezel, die <sup class=\"note-marker\" data-note=\"48\">48</sup>hem vergezeld had.",
+                    "text": "En de vrouw van Simson werd van zijn metgezel, die hem vergezeld had.",
+                    "html": "En de vrouw van Simson <sup class=\"note-marker\" data-note=\"46\">46</sup>werd <sup class=\"note-marker\" data-note=\"47\">47</sup>van zijn metgezel, die <sup class=\"note-marker\" data-note=\"48\">48</sup>hem vergezeld had.",
                     "sv1888": "En de huisvrouw van Simson werd zijns metgezels, die hem vergezelschapt had.",
                     "notes": [
                         {
@@ -9338,8 +9338,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "En het gebeurde na enige tijd, in de dagen van de tarweoogst, dat Simson zijn huisvrouw bezocht met een geitenbokje, en hij zei: Laat mij tot mijn huisvrouw ingaan in de kamer; maar haar vader liet hem niet toe in te gaan.",
-                    "html": "En het gebeurde na enige tijd, in de dagen van de tarweoogst, dat Simson zijn huisvrouw <sup class=\"note-marker\" data-note=\"1\">1</sup>bezocht met een geitenbokje, en hij zei: <span class=\"direct-speech\"><i>Laat mij tot mijn huisvrouw <sup class=\"note-marker\" data-note=\"2\">2</sup>ingaan in de kamer;</i></span> maar haar vader liet hem niet toe in te gaan.",
+                    "text": "En het gebeurde na enige tijd, in de dagen van de tarweoogst, dat Simson zijn vrouw bezocht met een geitenbokje, en hij zei: Laat mij tot mijn vrouw ingaan in de kamer; maar haar vader liet hem niet toe in te gaan.",
+                    "html": "En het gebeurde na enige tijd, in de dagen van de tarweoogst, dat Simson zijn vrouw <sup class=\"note-marker\" data-note=\"1\">1</sup>bezocht met een geitenbokje, en hij zei: <span class=\"direct-speech\"><i>Laat mij tot mijn vrouw <sup class=\"note-marker\" data-note=\"2\">2</sup>ingaan in de kamer;</i></span> maar haar vader liet hem niet toe in te gaan.",
                     "sv1888": "En het geschiedde na sommige dagen, in de dagen van den tarweoogst, dat Simson zijn huisvrouw bezocht met een geitenbokje, en hij zeide: Laat mij tot mijn huisvrouw ingaan in de kamer; maar haar vader liet hem niet toe in te gaan.",
                     "notes": [
                         {
@@ -9455,8 +9455,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Toen zeiden de Filistijnen: Wie heeft dit gedaan? En men zei: Simson, de schoonzoon van de Thimniet, omdat hij zijn huisvrouw heeft genomen, en heeft haar aan zijn metgezel gegeven. Toen kwamen de Filistijnen op, en verbrandden haar en haar vader met vuur.",
-                    "html": "Toen zeiden de Filistijnen: <span class=\"direct-speech\"><i>Wie heeft dit gedaan?</i></span> En men zei: <span class=\"direct-speech\"><i>Simson, de schoonzoon van de Thimniet, omdat <sup class=\"note-marker\" data-note=\"13\">13</sup>hij <sup class=\"note-marker\" data-note=\"14\">14</sup>zijn huisvrouw heeft genomen, en heeft haar aan zijn metgezel gegeven.</i></span> Toen kwamen de Filistijnen op, en verbrandden <sup class=\"note-marker\" data-note=\"15\">15</sup>haar en haar vader met vuur.",
+                    "text": "Toen zeiden de Filistijnen: Wie heeft dit gedaan? En men zei: Simson, de schoonzoon van de Thimniet, omdat hij zijn vrouw heeft genomen, en heeft haar aan zijn metgezel gegeven. Toen kwamen de Filistijnen op, en verbrandden haar en haar vader met vuur.",
+                    "html": "Toen zeiden de Filistijnen: <span class=\"direct-speech\"><i>Wie heeft dit gedaan?</i></span> En men zei: <span class=\"direct-speech\"><i>Simson, de schoonzoon van de Thimniet, omdat <sup class=\"note-marker\" data-note=\"13\">13</sup>hij <sup class=\"note-marker\" data-note=\"14\">14</sup>zijn vrouw heeft genomen, en heeft haar aan zijn metgezel gegeven.</i></span> Toen kwamen de Filistijnen op, en verbrandden <sup class=\"note-marker\" data-note=\"15\">15</sup>haar en haar vader met vuur.",
                     "sv1888": "Toen zeiden de Filistijnen: Wie heeft dit gedaan? En men zeide: Simson, de schoonzoon van den Thimniet, omdat hij zijn huisvrouw heeft genomen, en heeft haar aan zijn metgezel gegeven. Toen kwamen de Filistijnen op, en verbrandden haar en haar vader met vuur.",
                     "notes": [
                         {
@@ -9468,7 +9468,7 @@
                         {
                             "marker": "14",
                             "kind": "explanatory",
-                            "text": "zijn huisvrouw heeft genomen: Van Simson.",
+                            "text": "zijn vrouw heeft genomen: Van Simson.",
                             "sv1888": "zijn huisvrouw heeft genomen: Van Simson."
                         },
                         {
@@ -9939,8 +9939,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En Simson zei tot haar: Als zij mij bonden met zeven verse touwen, die niet verdroogd zijn, zo zou ik zwak worden, en wezen als een ander mens.",
-                    "html": "En Simson zei tot haar: <span class=\"direct-speech\"><i>Als zij mij bonden met zeven <sup class=\"note-marker\" data-note=\"15\">15</sup>verse touwen, die niet verdroogd zijn, zo zou ik zwak worden, en wezen als een <sup class=\"note-marker\" data-note=\"16\">16</sup>ander mens.</i></span>",
+                    "text": "En Simson zei tot haar: Als zij mij bonden met zeven verse touwen, die niet verdroogd zijn, zo zou ik zwak worden, en zijn als een ander mens.",
+                    "html": "En Simson zei tot haar: <span class=\"direct-speech\"><i>Als zij mij bonden met zeven <sup class=\"note-marker\" data-note=\"15\">15</sup>verse touwen, die niet verdroogd zijn, zo zou ik zwak worden, en zijn als een <sup class=\"note-marker\" data-note=\"16\">16</sup>ander mens.</i></span>",
                     "sv1888": "En Simson zeide tot haar: Indien zij mij bonden met zeven verse zelen, die niet verdroogd zijn, zo zou ik zwak worden, en wezen als een ander mens.",
                     "notes": [
                         {
@@ -10016,8 +10016,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En hij zei tot haar: Als zij mij vastbonden met nieuwe touwen, waarmee geen werk gedaan is, zo zou ik zwak worden, en wezen als een ander mens.",
-                    "html": "En hij zei tot haar: <span class=\"direct-speech\"><i>Als zij mij <sup class=\"note-marker\" data-note=\"22\">22</sup>vastbonden met nieuwe touwen, waarmee geen werk gedaan is, zo zou ik zwak worden, en wezen als een ander mens.</i></span>",
+                    "text": "En hij zei tot haar: Als zij mij vastbonden met nieuwe touwen, waarmee geen werk gedaan is, zo zou ik zwak worden, en zijn als een ander mens.",
+                    "html": "En hij zei tot haar: <span class=\"direct-speech\"><i>Als zij mij <sup class=\"note-marker\" data-note=\"22\">22</sup>vastbonden met nieuwe touwen, waarmee geen werk gedaan is, zo zou ik zwak worden, en zijn als een ander mens.</i></span>",
                     "sv1888": "En hij zeide tot haar: Indien zij mij vastbonden met nieuwe touwen, met dewelke geen werk gedaan is, zo zou ik zwak worden, en wezen als een ander mens.",
                     "notes": [
                         {
@@ -10117,8 +10117,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Zo verklaarde hij haar zijn hele hart, en zei tot haar: Er is nooit een scheermes op mijn hoofd gekomen, want ik ben een Nazireër van God van de schoot van mijn moeder af; als ik geschoren werd, zo zou mijn kracht van mij wijken, en ik zou zwak worden, en wezen als alle mensen.",
-                    "html": "Zo verklaarde hij haar zijn hele hart, en zei tot haar: <span class=\"direct-speech\"><i>Er is nooit een scheermes op mijn hoofd gekomen, want ik ben een <sup class=\"note-marker\" data-note=\"30\">30</sup>Nazireër van God van de schoot van mijn moeder af; als ik geschoren werd, zo zou mijn <sup class=\"note-marker\" data-note=\"31\">31</sup>kracht van mij wijken, en ik zou zwak worden, en wezen als alle mensen.</i></span>",
+                    "text": "Zo verklaarde hij haar zijn hele hart, en zei tot haar: Er is nooit een scheermes op mijn hoofd gekomen, want ik ben een Nazireër van God van de schoot van mijn moeder af; als ik geschoren werd, zo zou mijn kracht van mij wijken, en ik zou zwak worden, en zijn als alle mensen.",
+                    "html": "Zo verklaarde hij haar zijn hele hart, en zei tot haar: <span class=\"direct-speech\"><i>Er is nooit een scheermes op mijn hoofd gekomen, want ik ben een <sup class=\"note-marker\" data-note=\"30\">30</sup>Nazireër van God van de schoot van mijn moeder af; als ik geschoren werd, zo zou mijn <sup class=\"note-marker\" data-note=\"31\">31</sup>kracht van mij wijken, en ik zou zwak worden, en zijn als alle mensen.</i></span>",
                     "sv1888": "Zo verklaarde hij haar zijn ganse hart, en zeide tot haar: Er is nooit een scheermes op mijn hoofd gekomen, want ik ben een Nazireër Gods van mijner moeders buik af; indien ik geschoren wierd, zo zou mijn kracht van mij wijken, en ik zou zwak worden, en wezen als alle de mensen.",
                     "notes": [
                         {
@@ -10645,7 +10645,7 @@
                 {
                     "verse": 8,
                     "text": "En deze man was uit die stad, uit Bethlehem-Juda getrokken, om te verkeren waar hij gelegenheid zou vinden. Toen hij nu kwam aan het gebergte van Efraïm tot aan het huis van Micha, om zijn weg te gaan,",
-                    "html": "En deze man was uit die stad, uit Bethlehem-Juda getrokken, om te verkeren waar hij gelegenheid zou vinden. Toen hij nu kwam aan het gebergte van Efraïm tot aan het huis van Micha, om zijn weg te <sup class=\"note-marker\" data-note=\"19\">19</sup>gaan,",
+                    "html": "En deze man was uit die stad, uit Bethlehem-Juda getrokken, om te verkeren waar hij <span class=\"ov-added\">gelegenheid</span> zou vinden. Toen hij nu kwam aan het gebergte van Efraïm tot aan het huis van Micha, om zijn weg te <sup class=\"note-marker\" data-note=\"19\">19</sup>gaan,",
                     "sv1888": "En deze man was uit die stad, uit Bethlehem-juda getogen, om te verkeren, waar hij gelegenheid zou vinden. Als hij nu kwam aan het gebergte van Efraïm tot aan het huis van Micha, om zijn weg te gaan,",
                     "notes": [
                         {
@@ -10660,7 +10660,7 @@
                 {
                     "verse": 9,
                     "text": "Zo zei Micha tot hem: Vanwaar komt u? En hij zei tot hem: Ik ben een Leviet, van Bethlehem-Juda, en ik wandel, om te verkeren waar ik gelegenheid zal vinden.",
-                    "html": "Zo zei Micha tot hem: <span class=\"direct-speech\"><i>Vanwaar komt u?</i></span> En hij zei tot hem: <span class=\"direct-speech\"><i>Ik ben een Leviet, van Bethlehem-Juda, en ik wandel, om te verkeren waar ik gelegenheid zal vinden.</i></span>",
+                    "html": "Zo zei Micha tot hem: <span class=\"direct-speech\"><i>Vanwaar komt u?</i></span> En hij zei tot hem: <span class=\"direct-speech\"><i>Ik ben een Leviet, van Bethlehem-Juda, en ik wandel, om te verkeren waar ik <span class=\"ov-added\">gelegenheid</span> zal vinden.</i></span>",
                     "sv1888": "Zo zeide Micha tot hem: Van waar komt gij? En hij zeide tot hem: Ik ben een Leviet, van Bethlehem-juda, en ik wandel, om te verkeren, waar ik gelegenheid zal vinden.",
                     "notes": [],
                     "references": []
@@ -10766,7 +10766,7 @@
                 {
                     "verse": 1,
                     "text": "In die dagen was er geen koning in Israël; en in die dagen zocht de stam van de Danieten voor zich een erfenis om te wonen; want hun was tot op die dag onder de stammen van Israël niet genoegzaam ter erfenis toegevallen.",
-                    "html": "In die dagen was er <sup class=\"note-marker\" data-note=\"a\">a</sup>geen <sup class=\"note-marker\" data-note=\"1\">1</sup>koning in Israël; en in die dagen zocht de stam van de Danieten voor zich een erfenis om te wonen; want hun was tot op die dag onder de stammen van Israël niet genoegzaam ter erfenis <sup class=\"note-marker\" data-note=\"2\">2</sup>toegevallen.",
+                    "html": "In die dagen was er <sup class=\"note-marker\" data-note=\"a\">a</sup>geen <sup class=\"note-marker\" data-note=\"1\">1</sup>koning in Israël; en in die dagen zocht de stam van de Danieten voor zich een erfenis om te wonen; want hun was tot op die dag onder de stammen van Israël niet <span class=\"ov-added\">genoegzaam</span> ter erfenis <sup class=\"note-marker\" data-note=\"2\">2</sup>toegevallen.",
                     "sv1888": "In die dagen was er geen koning in Israël; en in dezelve dagen zocht de stam der Danieten voor zich een erfenis om te wonen; want hun was tot op dien dag onder de stammen van Israël niet genoegzaam ter erfenis toegevallen.",
                     "notes": [
                         {
@@ -10900,7 +10900,7 @@
                 {
                     "verse": 7,
                     "text": "Toen gingen die vijf mannen heen, en kwamen te Laïs; en zij zagen het volk, dat in haar midden was, gelegen in zorgeloosheid, naar de wijze van de Sidoniërs, stil en zorgeloos; en daar was geen erfheer die iemand om enige zaak schande aandeed in dat land; ook waren zij ver van de Sidoniërs, en hadden niets te doen met enige mens.",
-                    "html": "Toen gingen die vijf mannen heen, en kwamen te <sup class=\"note-marker\" data-note=\"11\">11</sup>Laïs; en zij zagen het volk, dat in haar midden was, <sup class=\"note-marker\" data-note=\"12\">12</sup>gelegen in zorgeloosheid, naar de wijze van de Sidoniërs, stil en <sup class=\"note-marker\" data-note=\"13\">13</sup>zorgeloos; en daar was <sup class=\"note-marker\" data-note=\"14\">14</sup>geen <sup class=\"note-marker\" data-note=\"15\">15</sup>erfheer die iemand <sup class=\"note-marker\" data-note=\"16\">16</sup>om enige zaak schande aandeed in dat land; ook waren zij <sup class=\"note-marker\" data-note=\"17\">17</sup>ver van de Sidoniërs, en <sup class=\"note-marker\" data-note=\"18\">18</sup>hadden niets te doen met enige mens.",
+                    "html": "Toen gingen die vijf mannen heen, en kwamen te <sup class=\"note-marker\" data-note=\"11\">11</sup>Laïs; en zij zagen het volk, dat in haar midden was, <sup class=\"note-marker\" data-note=\"12\">12</sup>gelegen in zorgeloosheid, naar de wijze van de Sidoniërs, stil en <sup class=\"note-marker\" data-note=\"13\">13</sup>zorgeloos; en daar was <sup class=\"note-marker\" data-note=\"14\">14</sup>geen <sup class=\"note-marker\" data-note=\"15\">15</sup>erfheer die <span class=\"ov-added\">iemand</span> <sup class=\"note-marker\" data-note=\"16\">16</sup>om enige zaak schande aandeed in dat land; ook waren zij <sup class=\"note-marker\" data-note=\"17\">17</sup>ver van de Sidoniërs, en <sup class=\"note-marker\" data-note=\"18\">18</sup>hadden niets te doen met enige mens.",
                     "sv1888": "Toen gingen die vijf mannen heen, en kwamen te Laïs; en zij zagen het volk, hetwelk in derzelver midden was, zijnde gelegen in zekerheid, naar de wijze der Sidoniërs, stil en zeker zijnde; en daar was geen erfheer, die iemand om enige zaak schande aandeed in dat land; ook waren zij verre van de Sidoniërs, en hadden niets te doen met enigen mens.",
                     "notes": [
                         {
@@ -10957,7 +10957,7 @@
                 {
                     "verse": 8,
                     "text": "En zij kwamen tot hun broers te Zora en te Esthaol, en hun broers zeiden tot hen: Wat zegt u?",
-                    "html": "En zij kwamen tot hun broers te Zora en te Esthaol, en hun broers zeiden tot hen: <span class=\"direct-speech\"><i>Wat zegt u?</i></span>",
+                    "html": "En zij kwamen tot hun broers te Zora en te Esthaol, en hun broers zeiden tot hen: <span class=\"direct-speech\"><i>Wat <span class=\"ov-added\">zegt</span> u?</i></span>",
                     "sv1888": "En zij kwamen tot hun broederen te Zora en te Esthaol, en hun broeders zeiden tot hen: Wat zegt gijlieden?",
                     "notes": [],
                     "references": []
@@ -10979,8 +10979,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "(Als u daarheen komt, zo zult u komen tot een zorgeloos volk, en dat land is wijd van ruimte) want God heeft het in uw hand gegeven; een plaats, alwaar geen gebrek is van iets dat op de aarde is.",
-                    "html": "<span class=\"direct-speech\"><i>(Als u daarheen komt, zo zult u komen tot een zorgeloos volk, en dat land <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"20\">20</sup>wijd van ruimte) want God heeft het in uw hand gegeven; een plaats, alwaar geen gebrek <span class=\"ov-added\">is</span> van iets dat op de aarde <span class=\"ov-added\">is</span>.</i></span>",
+                    "text": "(Als u daarheen komt, zo zult u komen tot een zorgeloos volk, en dat land is wijd van ruimte) want God heeft het in uw hand gegeven; een plaats, waar geen gebrek is van iets dat op de aarde is.",
+                    "html": "<span class=\"direct-speech\"><i>(Als u daarheen komt, zo zult u komen tot een zorgeloos volk, en dat land <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"20\">20</sup>wijd van ruimte) want God heeft het in uw hand gegeven; een plaats, waar geen gebrek <span class=\"ov-added\">is</span> van iets dat op de aarde <span class=\"ov-added\">is</span>.</i></span>",
                     "sv1888": "(Als gij daarhenen komt, zo zult gij komen tot een zorgeloos volk, en dat land is wijd van ruimte) want God heeft het in uw hand gegeven; een plaats, alwaar geen gebrek is van enig ding, dat op de aarde is.",
                     "notes": [
                         {
@@ -11529,7 +11529,7 @@
                 {
                     "verse": 2,
                     "text": "Maar zijn bijvrouw pleegde ontucht, toen zij bij hem was, en trok van hem weg naar het huis van haar vader, tot Bethlehem-Juda; en zij was daar enige dagen, te weten vier maanden.",
-                    "html": "Maar zijn bijvrouw pleegde ontucht, toen zij <sup class=\"note-marker\" data-note=\"5\">5</sup>bij hem was, en <sup class=\"note-marker\" data-note=\"6\">6</sup>trok van hem weg naar het huis van haar vader, tot Bethlehem-Juda; en zij was daar <sup class=\"note-marker\" data-note=\"7\">7</sup>enige dagen, te weten vier maanden.",
+                    "html": "Maar zijn bijvrouw pleegde ontucht, toen zij <sup class=\"note-marker\" data-note=\"5\">5</sup>bij hem was, en <sup class=\"note-marker\" data-note=\"6\">6</sup>trok van hem weg naar het huis van haar vader, tot Bethlehem-Juda; en zij was daar <sup class=\"note-marker\" data-note=\"7\">7</sup>enige dagen, <span class=\"ov-added\">te weten</span> vier maanden.",
                     "sv1888": "Maar zijn bijwijf hoereerde, bij hem zijnde, en toog van hem weg naar haars vaders huis, tot Bethlehem-juda; en zij was aldaar enige dagen, te weten vier maanden.",
                     "notes": [
                         {
@@ -11830,14 +11830,14 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Terwijl toch onze ezels zowel stro als voer hebben, en ook brood en wijn is voor mij, en voor uw dienstmaagd, en voor de jongen, die bij uw knechten is; er is aan geen ding gebrek.",
-                    "html": "<span class=\"direct-speech\"><i>Terwijl toch onze ezels zowel stro als voer hebben, en ook brood en wijn <sup class=\"note-marker\" data-note=\"30\">30</sup>is voor mij, en voor uw <sup class=\"note-marker\" data-note=\"31\">31</sup>dienstmaagd, en voor de jongen, die bij uw <sup class=\"note-marker\" data-note=\"32\">32</sup>knechten is; er is <sup class=\"note-marker\" data-note=\"33\">33</sup>aan geen ding gebrek.</i></span>",
+                    "text": "Terwijl toch onze ezels zowel stro als voer hebben, en ook brood en wijn is voor mij, en voor uw dienares, en voor de jongen, die bij uw knechten is; er is aan geen ding gebrek.",
+                    "html": "<span class=\"direct-speech\"><i>Terwijl toch onze ezels zowel stro als voer hebben, en ook brood en wijn <sup class=\"note-marker\" data-note=\"30\">30</sup>is voor mij, en voor uw <sup class=\"note-marker\" data-note=\"31\">31</sup>dienares, en voor de jongen, die bij uw <sup class=\"note-marker\" data-note=\"32\">32</sup>knechten is; er is <sup class=\"note-marker\" data-note=\"33\">33</sup>aan geen ding gebrek.</i></span>",
                     "sv1888": "Daar toch onze ezelen zowel stro als voeder hebben, en ook brood en wijn is voor mij, en voor uw dienstmaagd, en voor den jongen, die bij uw knechten is; er is aan geen ding gebrek.",
                     "notes": [
                         {
                             "marker": "30",
                             "kind": "explanatory",
-                            "text": "is voor mij: Versta, bij ons, dat wij voor ons tot de reis hebben meegenomen. Of zo: En ook brood en wijn bij uw knechten is, voor mij, en voor uw dienstmaagd, en voor de jongen.",
+                            "text": "is voor mij: Versta, bij ons, dat wij voor ons tot de reis hebben meegenomen. Of zo: En ook brood en wijn bij uw knechten is, voor mij, en voor uw dienares, en voor de jongen.",
                             "sv1888": "is voor mij: Versta, bij ons, dat wij voor ons tot de reis hebben medegenomen. Of aldus: En ook brood en wijn bij uw knechten is, voor mij, en voor uw dienstmaagd, en voor den jongen."
                         },
                         {
@@ -11969,8 +11969,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Zie, mijn dochter die maagd is, en zijn bijvrouw, die zal ik nu uitbrengen, dat u die schendt, en hun doet wat goed is in uw ogen; maar doe aan deze man zulk een dwaas ding niet.",
-                    "html": "<span class=\"direct-speech\"><i>Zie, mijn dochter die maagd is, en <sup class=\"note-marker\" data-note=\"41\">41</sup>zijn bijvrouw, die zal ik nu uitbrengen, <sup class=\"note-marker\" data-note=\"42\">42</sup>dat u die schendt, en hun doet wat <sup class=\"note-marker\" data-note=\"43\">43</sup>goed is in uw ogen; maar doe aan deze man zulk een <sup class=\"note-marker\" data-note=\"44\">44</sup>dwaas ding niet.</i></span>",
+                    "text": "Zie, mijn dochter die maagd is, en zijn bijvrouw, die zal ik nu uitbrengen, dat u die schendt, en hun doet wat goed is in uw ogen; maar doe aan deze man zo'n dwaas ding niet.",
+                    "html": "<span class=\"direct-speech\"><i>Zie, mijn dochter die maagd is, en <sup class=\"note-marker\" data-note=\"41\">41</sup>zijn bijvrouw, die zal ik nu uitbrengen, <sup class=\"note-marker\" data-note=\"42\">42</sup>dat u die schendt, en hun doet wat <sup class=\"note-marker\" data-note=\"43\">43</sup>goed is in uw ogen; maar doe aan deze man zo'n <sup class=\"note-marker\" data-note=\"44\">44</sup>dwaas ding niet.</i></span>",
                     "sv1888": "Ziet, mijn dochter die maagd is, en zijn bijwijf, die zal ik nu uitbrengen, dat gij die schendt, en haar doet, wat goed is in uw ogen; maar doet aan dezen man zulk een dwaas ding niet.",
                     "notes": [
                         {
@@ -12628,7 +12628,7 @@
                 {
                     "verse": 22,
                     "text": "Maar het volk versterkte zich, te weten de mannen van Israël, en zij beschikten de strijd opnieuw ter plaatse waar zij die van de vorige dag geschikt hadden.",
-                    "html": "Maar het volk <sup class=\"note-marker\" data-note=\"40\">40</sup>versterkte zich, te weten de mannen van Israël, en zij <sup class=\"note-marker\" data-note=\"41\">41</sup>beschikten de strijd opnieuw ter plaatse waar zij die van de vorige dag geschikt hadden.",
+                    "html": "Maar het volk <sup class=\"note-marker\" data-note=\"40\">40</sup>versterkte zich, <span class=\"ov-added\">te weten</span> de mannen van Israël, en zij <sup class=\"note-marker\" data-note=\"41\">41</sup>beschikten de strijd opnieuw ter plaatse waar zij die van de vorige dag geschikt hadden.",
                     "sv1888": "Doch het volk versterkte zich, te weten de mannen van Israël, en zij beschikten den strijd wederom ter plaatse, waar zij dien des vorigen daags geschikt hadden.",
                     "notes": [
                         {
@@ -12803,7 +12803,7 @@
                 {
                     "verse": 30,
                     "text": "En de Israëlieten trokken op, op de derde dag, tegen de kinderen van Benjamin; en zij schikten de strijd op Gibeä, als op de andere keren.",
-                    "html": "En de Israëlieten trokken op, op de derde dag, tegen de kinderen van Benjamin; en zij schikten de strijd op Gibeä, als op de andere keren.",
+                    "html": "En de Israëlieten trokken op, op de derde dag, tegen de kinderen van Benjamin; en zij schikten <span class=\"ov-added\">de strijd</span> op Gibeä, als op de andere keren.",
                     "sv1888": "En de kinderen Israëls togen op, aan den derden dag, tegen de kinderen van Benjamin; en zij schikten den strijd op Gibea, als op de andere malen.",
                     "notes": [],
                     "references": []
@@ -12853,7 +12853,7 @@
                 {
                     "verse": 33,
                     "text": "Toen maakten zich alle mannen van Israël op uit hun plaatsen, en schikten de strijd te Baäl-Thamar; ook brak Israëls hinderlaag op uit haar plaats, na de ontbloting van Gibeä.",
-                    "html": "Toen maakten zich alle mannen van Israël op uit hun plaatsen, en schikten de strijd te <sup class=\"note-marker\" data-note=\"59\">59</sup>Baäl-Thamar; ook brak Israëls hinderlaag op uit haar plaats, <sup class=\"note-marker\" data-note=\"60\">60</sup>na de ontbloting van <sup class=\"note-marker\" data-note=\"61\">61</sup>Gibeä.",
+                    "html": "Toen maakten zich alle mannen van Israël op uit hun plaatsen, en schikten <span class=\"ov-added\">de strijd</span> te <sup class=\"note-marker\" data-note=\"59\">59</sup>Baäl-Thamar; ook brak Israëls hinderlaag op uit haar plaats, <sup class=\"note-marker\" data-note=\"60\">60</sup>na de ontbloting van <sup class=\"note-marker\" data-note=\"61\">61</sup>Gibeä.",
                     "sv1888": "Toen maakten zich alle mannen van Israël op uit hun plaatsen, en schikten den strijd te Baäl-thamar; ook brak Israëls achterlage op uit haar plaats, na de ontbloting van Geba.",
                     "notes": [
                         {
@@ -13571,7 +13571,7 @@
                 {
                     "verse": 19,
                     "text": "Toen zeiden zij: Zie, er is een feest van JAHWEH te Silo, van jaar tot jaar, dat gehouden wordt tegen het noorden van het huis van God, tegen de opgang van de zon, aan de hoge weg die opgaat van het huis van God naar Sichem, en tegen het zuiden van Lebona.",
-                    "html": "Toen zeiden zij: <span class=\"direct-speech\"><i>Zie, er is een <sup class=\"note-marker\" data-note=\"23\">23</sup>feest van JAHWEH te Silo, van <sup class=\"note-marker\" data-note=\"24\">24</sup>jaar tot jaar, dat gehouden wordt <sup class=\"note-marker\" data-note=\"25\">25</sup>tegen het noorden van <sup class=\"note-marker\" data-note=\"26\">26</sup>het huis van God, tegen de opgang van de zon, aan de hoge weg die opgaat van het huis van God naar Sichem, en tegen het zuiden van Lebona.</i></span>",
+                    "html": "Toen zeiden zij: <span class=\"direct-speech\"><i>Zie, er is een <sup class=\"note-marker\" data-note=\"23\">23</sup>feest van JAHWEH te Silo, van <sup class=\"note-marker\" data-note=\"24\">24</sup>jaar tot jaar, dat <span class=\"ov-added\">gehouden wordt</span> <sup class=\"note-marker\" data-note=\"25\">25</sup>tegen het noorden van <sup class=\"note-marker\" data-note=\"26\">26</sup>het huis van God, tegen de opgang van de zon, aan de hoge weg die opgaat van het huis van God naar Sichem, en tegen het zuiden van Lebona.</i></span>",
                     "sv1888": "Toen zeiden zij: Ziet, er is een feest des HEEREN te Silo, van jaar tot jaar, dat gehouden wordt tegen het noorden van het huis Gods, tegen den opgang der zon, aan den hogen weg, die opgaat van het huis Gods naar Sichem, en tegen het zuiden van Lebona.",
                     "notes": [
                         {
@@ -13611,8 +13611,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "En let er op, en zie, als de dochters van Silo zullen uitgegaan zijn om de reidans te dansen, zo komt u voort uit de wijngaarden, en schaak u, een ieder zijn huisvrouw, uit de dochters van Silo; en ga heen in het land van Benjamin.",
-                    "html": "<span class=\"direct-speech\"><i>En let er op, en zie, als de dochters van Silo zullen uitgegaan zijn om <sup class=\"note-marker\" data-note=\"27\">27</sup>de reidans te dansen, zo komt u voort uit de wijngaarden, en <sup class=\"note-marker\" data-note=\"28\">28</sup>schaak u, een ieder zijn huisvrouw, uit de dochters van Silo; en ga heen <sup class=\"note-marker\" data-note=\"29\">29</sup>in het land van Benjamin.</i></span>",
+                    "text": "En let er op, en zie, als de dochters van Silo zullen uitgegaan zijn om de reidans te dansen, zo komt u voort uit de wijngaarden, en schaak u, een ieder zijn vrouw, uit de dochters van Silo; en ga heen in het land van Benjamin.",
+                    "html": "<span class=\"direct-speech\"><i>En let er op, en zie, als de dochters van Silo zullen uitgegaan zijn om <sup class=\"note-marker\" data-note=\"27\">27</sup>de reidans te dansen, zo komt u voort uit de wijngaarden, en <sup class=\"note-marker\" data-note=\"28\">28</sup>schaak u, een ieder zijn vrouw, uit de dochters van Silo; en ga heen <sup class=\"note-marker\" data-note=\"29\">29</sup>in het land van Benjamin.</i></span>",
                     "sv1888": "En let er op, en zie, als de dochters van Silo zullen uitgegaan zijn om met reien te dansen, zo komt gij voort uit de wijngaarden, en schaakt u, een ieder zijn huisvrouw, uit de dochteren van Silo; en gaat heen in het land van Benjamin.",
                     "notes": [
                         {
@@ -13638,8 +13638,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "En het zal gebeuren, wanneer hun vaders of hun broers zullen komen, om voor ons te rechten, dat wij tot hen zullen zeggen: Wees hun om onzentwil genadig, omdat wij geen huisvrouw voor een ieder van hen in deze strijd genomen hebben; want u hebt ze hun niet gegeven, dat u op deze tijd schuldig zou zijn.",
-                    "html": "<span class=\"direct-speech\"><i>En het zal gebeuren, wanneer hun vaders of hun broers zullen komen, om voor ons te rechten, dat wij tot hen zullen zeggen: <sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"direct-speech\"><i>Wees hun om onzentwil genadig, <sup class=\"note-marker\" data-note=\"31\">31</sup>omdat wij geen huisvrouw voor een ieder van hen in deze strijd genomen hebben; want u hebt ze hun niet <sup class=\"note-marker\" data-note=\"32\">32</sup>gegeven, dat u op deze tijd schuldig zou zijn.</i></span></i></span>",
+                    "text": "En het zal gebeuren, wanneer hun vaders of hun broers zullen komen, om voor ons te rechten, dat wij tot hen zullen zeggen: Wees hun om onzentwil genadig, omdat wij geen vrouw voor een ieder van hen in deze strijd genomen hebben; want u hebt ze hun niet gegeven, dat u op deze tijd schuldig zou zijn.",
+                    "html": "<span class=\"direct-speech\"><i>En het zal gebeuren, wanneer hun vaders of hun broers zullen komen, om voor ons te rechten, dat wij tot hen zullen zeggen: <sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"direct-speech\"><i>Wees hun om onzentwil genadig, <sup class=\"note-marker\" data-note=\"31\">31</sup>omdat wij geen vrouw voor een ieder van hen in deze strijd genomen hebben; want u hebt ze hun niet <sup class=\"note-marker\" data-note=\"32\">32</sup>gegeven, dat u op deze tijd schuldig zou zijn.</i></span></i></span>",
                     "sv1888": "En het zal geschieden, wanneer haar vaders of haar broeders zullen komen, om voor ons te rechten, dat wij tot hen zullen zeggen: Zijt hun om onzentwil genadig, omdat wij geen huisvrouw voor een ieder van hen in dezen krijg genomen hebben; want gijlieden hebt ze hun niet gegeven, dat gij te dezer tijd schuldig zoudt zijn.",
                     "notes": [
                         {
@@ -13651,7 +13651,7 @@
                         {
                             "marker": "31",
                             "kind": "explanatory",
-                            "text": "omdat wij geen huisvrouw: Dat is omdat wij daarop niet gelet hebben, dat wij voor al de overgebleven Benjaminieten vrouwen genoeg mochten overhouden van de inwoners van de stad Jabes in Gilead. Zie boven, vers 11, 21:12. Zo nemen zij op zich de schuld van onbedacht en onvoorzichtig gehandeld te hebben.",
+                            "text": "omdat wij geen vrouw: Dat is omdat wij daarop niet gelet hebben, dat wij voor al de overgebleven Benjaminieten vrouwen genoeg mochten overhouden van de inwoners van de stad Jabes in Gilead. Zie boven, vers 11, 21:12. Zo nemen zij op zich de schuld van onbedacht en onvoorzichtig gehandeld te hebben.",
                             "sv1888": "omdat wij geen huisvrouw: Dat is, omdat wij daarop niet gelet hebben, dat wij voor al de overgebleven Benjaminieten vrouwen genoeg mochten overhouden van de inwoners der stad Jabes in Gilead. Zie boven, vers 11, 21:12. Alzo nemen zij op zich de schuld van onbedachtelijk en onvoorzichtelijk gehandeld te hebben. Richteren 21:11: Doch dit is de zaak, die ge doen zult; al wat mannelijk is, en alle vrouwen, die de bijligging eens mans bekend hebben, zult gij verbannen. Richteren 21:12: En zij vonden onder de inwoners van Jabes in Gilead vierhonderd jonge dochters, die maagden waren, die geen man bekend hadden in bijligging des mans; en zij brachten die in het leger te Silo, dewelke is in het land Kanaän."
                         },
                         {

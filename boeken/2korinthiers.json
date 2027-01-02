@@ -275,7 +275,7 @@
                 {
                     "verse": 7,
                     "text": "En onze hoop van u is vast, als die weten, dat, zoals u gemeenschap hebt aan het lijden, u ook zo gemeenschap hebt aan de troost.",
-                    "html": "En onze hoop <sup class=\"note-marker\" data-note=\"12\">12</sup>van u is vast, als die weten, dat, zoals u gemeenschap hebt aan het lijden, u ook zo gemeenschap hebt aan de troost.",
+                    "html": "En onze hoop <sup class=\"note-marker\" data-note=\"12\">12</sup>van u is vast, als die weten, dat, zoals u gemeenschap hebt aan het lijden, u ook zo <span class=\"ov-added\">gemeenschap hebt</span> aan de troost.",
                     "sv1888": "En onze hoop van u is vast, als die weten, dat, gelijk gij gemeenschap hebt aan het lijden, gij ook alzo gemeenschap hebt aan de vertroosting.",
                     "notes": [
                         {
@@ -290,7 +290,7 @@
                 {
                     "verse": 8,
                     "text": "Want wij willen niet, broeders, dat u onwetend bent van onze verdrukking, die ons in Azië overkomen is, dat wij uitnemend zeer bezwaard zijn geweest boven onze macht, zodat wij zeer in twijfel waren, ook van het leven.",
-                    "html": "<sup class=\"note-marker\" data-note=\"13\">13</sup>Want wij willen niet, broeders, dat u onwetend bent van onze verdrukking, <sup class=\"note-marker\" data-note=\"g\">g</sup>die ons in Azië overkomen is, dat wij uitnemend zeer bezwaard zijn geweest <sup class=\"note-marker\" data-note=\"14\">14</sup>boven onze macht, zodat wij zeer in twijfel waren, ook van het leven.",
+                    "html": "<sup class=\"note-marker\" data-note=\"13\">13</sup>Want wij willen niet, broeders, dat u onwetend bent van onze verdrukking, <sup class=\"note-marker\" data-note=\"g\">g</sup>die ons in Azië overkomen is, dat wij uitnemend zeer bezwaard zijn geweest <sup class=\"note-marker\" data-note=\"14\">14</sup>boven <span class=\"ov-added\">onze</span> macht, zodat wij zeer in twijfel waren, ook van het leven.",
                     "sv1888": "Want wij willen niet, broeders, dat gij onwetende zijt van onze verdrukking, die ons in Azië overkomen is, dat wij uitnemend zeer bezwaard zijn geweest boven onze macht, alzo dat wij zeer in twijfel waren, ook van het leven.",
                     "notes": [
                         {
@@ -564,14 +564,14 @@
                 },
                 {
                     "verse": 15,
-                    "text": "En op dit betrouwen wilde ik tevoren tot u komen, opdat u een tweede genade zou hebben;",
-                    "html": "<sup class=\"note-marker\" data-note=\"n\">n</sup>En <sup class=\"note-marker\" data-note=\"31\">31</sup>op dit betrouwen <sup class=\"note-marker\" data-note=\"32\">32</sup>wilde ik tevoren tot u komen, opdat u <sup class=\"note-marker\" data-note=\"33\">33</sup>een tweede genade zou hebben;",
+                    "text": "En in dit vertrouwen wilde ik tevoren tot u komen, opdat u een tweede genade zou hebben;",
+                    "html": "<sup class=\"note-marker\" data-note=\"n\">n</sup>En <sup class=\"note-marker\" data-note=\"31\">31</sup>in dit vertrouwen <sup class=\"note-marker\" data-note=\"32\">32</sup>wilde ik tevoren tot u komen, opdat u <sup class=\"note-marker\" data-note=\"33\">33</sup>een tweede genade zou hebben;",
                     "sv1888": "En op dit betrouwen wilde ik te voren tot u komen, opdat gij een tweede genade zoudt hebben;",
                     "notes": [
                         {
                             "marker": "31",
                             "kind": "explanatory",
-                            "text": "op dit betrouwen: Namelijk dat u in zulke achting bij mij bent, en ik bij u was.",
+                            "text": "in dit vertrouwen: Namelijk dat u in zulke achting bij mij bent, en ik bij u was.",
                             "sv1888": "31 op dit betrouwen: Namelijk dat gij in zulke achting bij mij zijt, en ik bij u was."
                         },
                         {
@@ -620,8 +620,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Als ik dan dit voorgenomen heb, heb ik ook lichtvaardigheid gebruikt? Of neem ik het naar het vlees voor, wat ik voorneem, opdat bij mij zou wezen, ja, ja, en nee, nee?",
-                    "html": "Als ik dan dit voorgenomen heb, heb ik ook lichtvaardigheid gebruikt? Of neem ik het <sup class=\"note-marker\" data-note=\"35\">35</sup>naar het vlees voor, wat ik voorneem, opdat bij mij zou wezen, <sup class=\"note-marker\" data-note=\"36\">36</sup>ja, ja, en nee, nee?",
+                    "text": "Als ik dan dit voorgenomen heb, heb ik ook lichtvaardigheid gebruikt? Of neem ik het naar het vlees voor, wat ik voorneem, opdat bij mij zou zijn, ja, ja, en nee, nee?",
+                    "html": "Als ik dan dit voorgenomen heb, heb ik ook lichtvaardigheid gebruikt? Of neem ik het <sup class=\"note-marker\" data-note=\"35\">35</sup>naar het vlees voor, wat ik voorneem, opdat bij mij zou zijn, <sup class=\"note-marker\" data-note=\"36\">36</sup>ja, ja, en nee, nee?",
                     "sv1888": "Als ik dan dit voorgenomen heb, heb ik ook lichtvaardigheid gebruikt? Of neem ik het naar het vlees voor, hetgeen ik voorneem, opdat bij mij zou wezen, ja, ja, en neen, neen?",
                     "notes": [
                         {
@@ -690,7 +690,7 @@
                 {
                     "verse": 19,
                     "text": "Want de Zoon van God, Jezus Christus, Die onder u door ons is gepredikt, namelijk door mij, en Silvanus, en Timotheüs, was niet ja en nee, maar is geweest ja in Hem.",
-                    "html": "Want de Zoon van God, Jezus Christus, Die onder u door ons is gepredikt, namelijk door mij, en Silvanus, en Timotheüs, <sup class=\"note-marker\" data-note=\"40\">40</sup>was niet ja en nee, maar is geweest ja <sup class=\"note-marker\" data-note=\"41\">41</sup>in Hem.",
+                    "html": "Want de Zoon van God, Jezus Christus, Die onder u door ons is gepredikt, <span class=\"ov-added\">namelijk</span> door mij, en Silvanus, en Timotheüs, <sup class=\"note-marker\" data-note=\"40\">40</sup>was niet ja en nee, maar is geweest ja <sup class=\"note-marker\" data-note=\"41\">41</sup>in Hem.",
                     "sv1888": "Want de Zoon van God, Jezus Christus, Die onder u door ons is gepredikt, namelijk door mij, en Silvanus, en Timotheüs, was niet ja en neen, maar is geweest ja in Hem.",
                     "notes": [
                         {
@@ -978,7 +978,7 @@
                 {
                     "verse": 3,
                     "text": "En ditzelfde heb ik u geschreven, opdat ik, als ik daar kom, niet zou verdriet hebben van degenen van wie ik moest verblijd worden; en ik vertrouw van u allen, dat mijn blijdschap uw aller blijdschap is.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"3\">3</sup>ditzelfde heb ik u <sup class=\"note-marker\" data-note=\"4\">4</sup>geschreven, opdat ik, als ik daar kom, niet zou verdriet hebben <sup class=\"note-marker\" data-note=\"5\">5</sup>van degenen van wie ik moest verblijd worden; <sup class=\"note-marker\" data-note=\"a\">a</sup>en ik vertrouw van u allen, <sup class=\"note-marker\" data-note=\"6\">6</sup>dat mijn blijdschap uw aller blijdschap is.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"3\">3</sup>ditzelfde heb ik u <sup class=\"note-marker\" data-note=\"4\">4</sup>geschreven, opdat ik, als ik daar kom, niet zou verdriet hebben <sup class=\"note-marker\" data-note=\"5\">5</sup>van degenen van wie ik moest verblijd worden; <sup class=\"note-marker\" data-note=\"a\">a</sup>en ik vertrouw van u allen, <sup class=\"note-marker\" data-note=\"6\">6</sup>dat mijn blijdschap uw aller <span class=\"ov-added\">blijdschap</span> is.",
                     "sv1888": "En ditzelfde heb ik u geschreven, opdat ik, daar komende, niet zou droefheid hebben van degenen, van welke ik moest verblijd worden; vertrouwende van u allen, dat mijn blijdschap uw aller blijdschap is.",
                     "notes": [
                         {
@@ -1103,7 +1103,7 @@
                 {
                     "verse": 7,
                     "text": "Zodat u daarentegen hem liever moet vergeven en troosten, opdat zo iemand door al te overvloedig verdriet niet misschien wordt verslonden.",
-                    "html": "Zodat u daarentegen hem liever moet <sup class=\"note-marker\" data-note=\"12\">12</sup>vergeven en troosten, opdat zo iemand door al te overvloedig verdriet niet misschien wordt <sup class=\"note-marker\" data-note=\"13\">13</sup>verslonden.",
+                    "html": "Zodat u daarentegen hem liever <span class=\"ov-added\">moet</span> <sup class=\"note-marker\" data-note=\"12\">12</sup>vergeven en troosten, opdat zo iemand door al te overvloedig verdriet niet misschien wordt <sup class=\"note-marker\" data-note=\"13\">13</sup>verslonden.",
                     "sv1888": "Alzo dat gij daarentegen hem liever moet vergeven en vertroosten, opdat de zodanige door al te overvloedige droefheid niet enigszins worde verslonden.",
                     "notes": [
                         {
@@ -1166,7 +1166,7 @@
                 {
                     "verse": 10,
                     "text": "Wie u nu iets vergeeft, hem vergeef ik ook; want zo ik ook iets vergeven heb, die ik vergeven heb, heb ik het vergeven om uwentwil, voor het aangezicht van Christus, opdat de satan over ons geen voordeel krijgt;",
-                    "html": "Wie u nu iets <sup class=\"note-marker\" data-note=\"18\">18</sup>vergeeft, hem vergeef ik ook; want zo ik ook iets vergeven heb, die ik vergeven heb, heb ik het vergeven <sup class=\"note-marker\" data-note=\"19\">19</sup>om uwentwil, <sup class=\"note-marker\" data-note=\"20\">20</sup>voor het aangezicht van Christus, opdat de satan <sup class=\"note-marker\" data-note=\"21\">21</sup>over ons geen voordeel krijgt;",
+                    "html": "Wie u nu iets <sup class=\"note-marker\" data-note=\"18\">18</sup>vergeeft, hem vergeef ik ook; want zo ik ook iets vergeven heb, die ik vergeven heb, <span class=\"ov-added\">heb ik het vergeven</span> <sup class=\"note-marker\" data-note=\"19\">19</sup>om uwentwil, <sup class=\"note-marker\" data-note=\"20\">20</sup>voor het aangezicht van Christus, opdat de satan <sup class=\"note-marker\" data-note=\"21\">21</sup>over ons geen voordeel krijgt;",
                     "sv1888": "Dien gij nu iets vergeeft, dien vergeef ik ook; want zo ik ook iets vergeven heb, dien ik vergeven heb, heb ik het vergeven om uwentwil, voor het aangezicht van Christus, opdat de satan over ons geen voordeel krijge;",
                     "notes": [
                         {
@@ -1214,7 +1214,7 @@
                 {
                     "verse": 12,
                     "text": "Verder, toen ik te Troas kwam, om het Evangelie van Christus te prediken, en terwijl mij een deur geopend was in de Heere, zo heb ik geen rust gehad voor mijn geest, omdat ik Titus, mijn broeder, niet vond;",
-                    "html": "Verder, <sup class=\"note-marker\" data-note=\"c\">c</sup>toen ik te <sup class=\"note-marker\" data-note=\"23\">23</sup>Troas kwam, om het Evangelie van Christus te prediken, en terwijl mij <sup class=\"note-marker\" data-note=\"24\">24</sup>een deur geopend was in de Heere, zo heb ik <sup class=\"note-marker\" data-note=\"25\">25</sup>geen rust gehad voor mijn geest, omdat ik Titus, mijn broeder, niet vond;",
+                    "html": "Verder, <sup class=\"note-marker\" data-note=\"c\">c</sup>toen ik te <sup class=\"note-marker\" data-note=\"23\">23</sup>Troas kwam, om het Evangelie van Christus <span class=\"ov-added\">te prediken</span>, en terwijl mij <sup class=\"note-marker\" data-note=\"24\">24</sup>een deur geopend was in de Heere, zo heb ik <sup class=\"note-marker\" data-note=\"25\">25</sup>geen rust gehad voor mijn geest, omdat ik Titus, mijn broeder, niet vond;",
                     "sv1888": "Voorts, als ik te Troas kwam, om het Evangelie van Christus te prediken, en als mij een deur geopend was in den Heere, zo heb ik geen rust gehad voor mijn geest, omdat ik Titus, mijn broeder, niet vond;",
                     "notes": [
                         {
@@ -1411,7 +1411,7 @@
                 {
                     "verse": 1,
                     "text": "Beginnen wij onszelf opnieuw u aan te prijzen? Of behoeven wij ook, zoals sommigen, brieven van aanbeveling aan u, of brieven van aanbeveling van u?",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>Beginnen <sup class=\"note-marker\" data-note=\"1\">1</sup>wij onszelf opnieuw <sup class=\"note-marker\" data-note=\"2\">2</sup>u aan te prijzen? Of behoeven wij ook, zoals sommigen, <sup class=\"note-marker\" data-note=\"3\">3</sup>brieven van aanbeveling aan u, of brieven van aanbeveling van u?",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>Beginnen <sup class=\"note-marker\" data-note=\"1\">1</sup>wij onszelf opnieuw <sup class=\"note-marker\" data-note=\"2\">2</sup>u aan te prijzen? Of behoeven wij ook, zoals sommigen, <sup class=\"note-marker\" data-note=\"3\">3</sup>brieven van aanbeveling aan u, of <span class=\"ov-added\">brieven</span> van aanbeveling van u?",
                     "sv1888": "Beginnen wij onszelven wederom u aan te prijzen? Of behoeven wij ook, gelijk sommigen, brieven van voorschrijving aan u, of brieven van voorschrijving van u?",
                     "notes": [
                         {
@@ -1579,14 +1579,14 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En zulk een vertrouwen hebben wij door Christus bij God.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"12\">12</sup>zulk een vertrouwen hebben wij door Christus bij God.",
+                    "text": "En zo'n vertrouwen hebben wij door Christus bij God.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"12\">12</sup>zo'n vertrouwen hebben wij door Christus bij God.",
                     "sv1888": "En zodanig een vertrouwen hebben wij door Christus bij God.",
                     "notes": [
                         {
                             "marker": "12",
                             "kind": "explanatory",
-                            "text": "zulk een vertrouwen: Namelijk van de kracht en van de vruchten van onze dienst onder u.",
+                            "text": "zo'n vertrouwen: Namelijk van de kracht en van de vruchten van onze dienst onder u.",
                             "sv1888": "12 zodanig een vertrouwen: Namelijk van de kracht en van de vruchten van onzen dienst onder u."
                         }
                     ],
@@ -1703,7 +1703,7 @@
                 {
                     "verse": 7,
                     "text": "En als de bediening van de dood in letters bestaand, en in stenen ingedrukt, in heerlijkheid is geweest, zodat de Israëlieten het aangezicht van Mozes niet strak konden aanzien, om de heerlijkheid van zijn aangezicht, die tenietgedaan zou worden,",
-                    "html": "En als de bediening van de dood in letters bestaand, <sup class=\"note-marker\" data-note=\"g\">g</sup>en in stenen ingedrukt, in heerlijkheid is geweest, <sup class=\"note-marker\" data-note=\"h\">h</sup>zodat de Israëlieten het aangezicht van Mozes niet strak konden aanzien, <sup class=\"note-marker\" data-note=\"20\">20</sup>om de heerlijkheid van zijn aangezicht, <sup class=\"note-marker\" data-note=\"21\">21</sup>die tenietgedaan zou worden,",
+                    "html": "En als de bediening van de dood in letters <span class=\"ov-added\">bestaand</span>, <sup class=\"note-marker\" data-note=\"g\">g</sup>en in stenen ingedrukt, in heerlijkheid is geweest, <sup class=\"note-marker\" data-note=\"h\">h</sup>zodat de Israëlieten het aangezicht van Mozes niet strak konden aanzien, <sup class=\"note-marker\" data-note=\"20\">20</sup>om de heerlijkheid van zijn aangezicht, <sup class=\"note-marker\" data-note=\"21\">21</sup>die tenietgedaan zou worden,",
                     "sv1888": "En indien de bediening des doods in letteren bestaande, en in stenen ingedrukt, in heerlijkheid is geweest, alzo dat de kinderen Israëls het aangezicht van Mozes niet konden sterk aanzien, om de heerlijkheid zijns aangezichts, die te niet gedaan zou worden.",
                     "notes": [
                         {
@@ -1894,7 +1894,7 @@
                 {
                     "verse": 14,
                     "text": "Maar hun denken is verhard geworden; want tot op de dag van vandaag blijft dezelfde bedekking in het lezen van het Oude Testament, zonder opgelicht te worden, die door Christus tenietgedaan wordt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup>Maar hun denken is <sup class=\"note-marker\" data-note=\"30\">30</sup>verhard geworden; want tot op de dag van vandaag blijft <sup class=\"note-marker\" data-note=\"31\">31</sup>dezelfde bedekking in het lezen van het Oude Testament, zonder opgelicht te worden, <sup class=\"note-marker\" data-note=\"32\">32</sup>die door Christus tenietgedaan wordt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup>Maar hun denken is <sup class=\"note-marker\" data-note=\"30\">30</sup>verhard geworden; want tot op <span class=\"ov-added\">de dag</span> van vandaag blijft <sup class=\"note-marker\" data-note=\"31\">31</sup>dezelfde bedekking in het lezen van het Oude Testament, zonder opgelicht te worden, <sup class=\"note-marker\" data-note=\"32\">32</sup>die door Christus tenietgedaan wordt.",
                     "sv1888": "Maar hun zinnen zijn verhard geworden; want tot op den dag van heden blijft hetzelfde deksel in het lezen des Ouden Testaments, zonder ontdekt te worden, hetwelk door Christus te niet gedaan wordt.",
                     "notes": [
                         {
@@ -1963,7 +1963,7 @@
                 {
                     "verse": 15,
                     "text": "Maar tot de huidige dag toe, wanneer Mozes gelezen wordt, ligt een bedekking op hun hart.",
-                    "html": "Maar tot de huidige dag toe, wanneer Mozes gelezen wordt, ligt een bedekking op hun hart.",
+                    "html": "Maar tot de huidige <span class=\"ov-added\">dag</span> toe, wanneer Mozes gelezen wordt, ligt een bedekking op hun hart.",
                     "sv1888": "Maar tot den huidigen dag toe, wanneer Mozes gelezen wordt, ligt een deksel op hun hart.",
                     "notes": [],
                     "references": []
@@ -2322,7 +2322,7 @@
                 {
                     "verse": 6,
                     "text": "Want God, Die gezegd heeft, dat het licht uit de duisternis zou schijnen, is Degene, Die in onze harten geschenen heeft, om te geven verlichting van de kennis van de heerlijkheid van God in het aangezicht van Jezus Christus.",
-                    "html": "Want God, <sup class=\"note-marker\" data-note=\"f\">f</sup>Die <sup class=\"note-marker\" data-note=\"11\">11</sup>gezegd heeft, dat het licht uit de duisternis zou schijnen, <span class=\"ov-added\">is</span> Degene, <sup class=\"note-marker\" data-note=\"g\">g</sup>Die <sup class=\"note-marker\" data-note=\"12\">12</sup>in onze harten <sup class=\"note-marker\" data-note=\"13\">13</sup>geschenen heeft, om te geven verlichting van de kennis van de heerlijkheid van God <sup class=\"note-marker\" data-note=\"14\">14</sup>in het aangezicht van Jezus Christus.",
+                    "html": "Want God, <sup class=\"note-marker\" data-note=\"f\">f</sup>Die <sup class=\"note-marker\" data-note=\"11\">11</sup>gezegd heeft, dat het licht uit de duisternis zou schijnen, <span class=\"ov-added\">is</span> Degene, <sup class=\"note-marker\" data-note=\"g\">g</sup>Die <sup class=\"note-marker\" data-note=\"12\">12</sup>in onze harten <sup class=\"note-marker\" data-note=\"13\">13</sup>geschenen heeft, om <span class=\"ov-added\">te geven</span> verlichting van de kennis van de heerlijkheid van God <sup class=\"note-marker\" data-note=\"14\">14</sup>in het aangezicht van Jezus Christus.",
                     "sv1888": "Want God, Die gezegd heeft, dat het licht uit de duisternis zou schijnen, is Degene, Die in onze harten geschenen heeft, om te geven verlichting der kennis der heerlijkheid Gods in het aangezicht van Jezus Christus.",
                     "notes": [
                         {
@@ -3179,8 +3179,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Want wij allen moeten geopenbaard worden voor de rechterstoel van Christus, opdat ieder ontvangt, wat door het lichaam gebeurt, naardat hij gedaan heeft, hetzij goed, hetzij kwaad.",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Want wij allen moeten <sup class=\"note-marker\" data-note=\"19\">19</sup>geopenbaard worden voor de rechterstoel van <sup class=\"note-marker\" data-note=\"h\">h</sup>Christus, opdat ieder <sup class=\"note-marker\" data-note=\"20\">20</sup>ontvangt, wat <sup class=\"note-marker\" data-note=\"21\">21</sup>door het lichaam gebeurt, naardat hij gedaan heeft, <sup class=\"note-marker\" data-note=\"22\">22</sup>hetzij goed, <sup class=\"note-marker\" data-note=\"23\">23</sup>hetzij kwaad.",
+                    "text": "Want wij allen moeten geopenbaard worden voor de rechterstoel van Christus, opdat ieder ontvangt, wat door het lichaam gebeurt, naar wat hij gedaan heeft, hetzij goed, hetzij kwaad.",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Want wij allen moeten <sup class=\"note-marker\" data-note=\"19\">19</sup>geopenbaard worden voor de rechterstoel van <sup class=\"note-marker\" data-note=\"h\">h</sup>Christus, opdat ieder <sup class=\"note-marker\" data-note=\"20\">20</sup>ontvangt, wat <sup class=\"note-marker\" data-note=\"21\">21</sup>door het lichaam gebeurt, naar wat hij gedaan heeft, <sup class=\"note-marker\" data-note=\"22\">22</sup>hetzij goed, <sup class=\"note-marker\" data-note=\"23\">23</sup>hetzij kwaad.",
                     "sv1888": "Want wij allen moeten geopenbaard worden voor den rechterstoel van Christus, opdat een iegelijk wegdrage, hetgeen door het lichaam geschiedt, naardat hij gedaan heeft, hetzij goed, hetzij kwaad.",
                     "notes": [
                         {
@@ -3331,7 +3331,7 @@
                 {
                     "verse": 12,
                     "text": "Want wij prijzen onszelf u niet opnieuw aan, maar wij geven u oorzaak van roem over ons, opdat u stof zou hebben tegen degenen die in het aangezicht roemen en niet in het hart.",
-                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>Want wij <sup class=\"note-marker\" data-note=\"25\">25</sup>prijzen onszelf u niet opnieuw aan, maar wij geven u oorzaak <sup class=\"note-marker\" data-note=\"26\">26</sup>van roem over ons, opdat u stof zou hebben tegen degenen <sup class=\"note-marker\" data-note=\"27\">27</sup>die in het aangezicht roemen en niet in het hart.",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>Want wij <sup class=\"note-marker\" data-note=\"25\">25</sup>prijzen onszelf u niet opnieuw aan, maar wij geven u oorzaak <sup class=\"note-marker\" data-note=\"26\">26</sup>van roem over ons, opdat u <span class=\"ov-added\">stof</span> zou hebben tegen degenen <sup class=\"note-marker\" data-note=\"27\">27</sup>die in het aangezicht roemen en niet in het hart.",
                     "sv1888": "Want wij prijzen onszelven u niet wederom aan, maar wij geven u oorzaak van roem over ons, opdat gij stof zoudt hebben tegen degenen, die in het aangezicht roemen en niet in het hart.",
                     "notes": [
                         {
@@ -4251,7 +4251,7 @@
                 {
                     "verse": 13,
                     "text": "Nu, om dezelfde vergelding te doen, (ik spreek als tot mijn kinderen) zo wordt u ook uitgebreid.",
-                    "html": "Nu, om dezelfde vergelding te doen, (ik <sup class=\"note-marker\" data-note=\"h\">h</sup>spreek als tot mijn kinderen) zo <sup class=\"note-marker\" data-note=\"28\">28</sup>wordt u ook uitgebreid.",
+                    "html": "Nu, om dezelfde vergelding <span class=\"ov-added\">te doen</span>, (ik <sup class=\"note-marker\" data-note=\"h\">h</sup>spreek als tot <span class=\"ov-added\">mijn</span> kinderen) zo <sup class=\"note-marker\" data-note=\"28\">28</sup>wordt u ook uitgebreid.",
                     "sv1888": "Nu, om dezelfde vergelding te doen, (ik spreek als tot mijn kinderen) zo wordt gij ook uitgebreid.",
                     "notes": [
                         {
@@ -5036,7 +5036,7 @@
                 {
                     "verse": 14,
                     "text": "Want als ik iets bij hem over u geroemd heb, zo ben ik niet beschaamd geworden; maar zoals wij alles met waarheid tot u gesproken hebben, zo is ook onze roem, die ik bij Titus geroemd heb, waarheid geworden.",
-                    "html": "Want als ik iets bij hem over u geroemd heb, zo ben ik niet beschaamd geworden; maar zoals wij alles met waarheid tot u gesproken hebben, zo is ook onze roem, die ik bij Titus geroemd heb, <sup class=\"note-marker\" data-note=\"37\">37</sup>waarheid geworden.",
+                    "html": "Want als ik iets bij hem over u geroemd heb, zo ben ik niet beschaamd geworden; maar zoals wij alles met waarheid tot u gesproken hebben, zo is ook onze roem, die ik bij Titus <span class=\"ov-added\">geroemd heb</span>, <sup class=\"note-marker\" data-note=\"37\">37</sup>waarheid geworden.",
                     "sv1888": "Want indien ik iets bij hem over u geroemd heb, zo ben ik niet beschaamd geworden; maar gelijk wij alles met waarheid tot u gesproken hebben, alzo is ook onze roem, dien ik bij Titus geroemd heb, waarheid geworden.",
                     "notes": [
                         {
@@ -5241,7 +5241,7 @@
                 {
                     "verse": 5,
                     "text": "En zij deden niet alleen, zoals wij gehoopt hadden, maar gaven zichzelf eerst aan de Heere en daarna aan ons, door de wil van God.",
-                    "html": "En zij deden <sup class=\"note-marker\" data-note=\"12\">12</sup>niet alleen, zoals wij gehoopt hadden, maar <sup class=\"note-marker\" data-note=\"13\">13</sup>gaven zichzelf eerst aan de Heere en daarna aan ons, door de wil van God.",
+                    "html": "En zij deden <sup class=\"note-marker\" data-note=\"12\">12</sup>niet <span class=\"ov-added\">alleen</span>, zoals wij gehoopt hadden, maar <sup class=\"note-marker\" data-note=\"13\">13</sup>gaven zichzelf eerst aan de Heere en daarna aan ons, door de wil van God.",
                     "sv1888": "En zij deden niet alleen, gelijk wij gehoopt hadden, maar gaven zichzelven eerst aan den Heere en daarna aan ons, door den wil van God.",
                     "notes": [
                         {
@@ -5632,7 +5632,7 @@
                 {
                     "verse": 22,
                     "text": "Wij hebben ook met hen gezonden onze broeder, die wij in vele dingen dikwijls beproefd hebben, dat hij ijverig is; en nu veel naarstiger, door het groot vertrouwen dat hij heeft tot u.",
-                    "html": "Wij hebben ook met hen gezonden <sup class=\"note-marker\" data-note=\"38\">38</sup>onze broeder, die wij in vele <span class=\"ov-added\">dingen</span> dikwijls beproefd hebben, dat hij ijverig is; en nu veel naarstiger, door het groot vertrouwen <sup class=\"note-marker\" data-note=\"39\">39</sup>dat hij heeft tot u.",
+                    "html": "Wij hebben ook met hen gezonden <sup class=\"note-marker\" data-note=\"38\">38</sup>onze broeder, die wij in vele <span class=\"ov-added\">dingen</span> dikwijls beproefd hebben, dat hij ijverig is; en nu veel naarstiger, door het groot vertrouwen <sup class=\"note-marker\" data-note=\"39\">39</sup>dat <span class=\"ov-added\">hij heeft</span> tot u.",
                     "sv1888": "Wij hebben ook met hen gezonden onzen broeder, welken wij in vele dingen dikmaals beproefd hebben, dat hij naarstig is; en nu veel naarstiger, door het groot vertrouwen, dat hij heeft tot ulieden.",
                     "notes": [
                         {
@@ -5777,7 +5777,7 @@
                 {
                     "verse": 2,
                     "text": "Want ik weet de volvaardigheid van uw gemoed, van welke ik roem over u bij de Macedoniërs, dat Achaje van over een jaar bereid is geweest; en de ijver, van u begonnen, heeft er velen verwekt.",
-                    "html": "Want ik weet de volvaardigheid van uw gemoed, van welke ik roem over u bij de Macedoniërs, dat <sup class=\"note-marker\" data-note=\"3\">3</sup>Achaje van over een jaar bereid is geweest; en de ijver, van u begonnen, heeft er velen verwekt.",
+                    "html": "Want ik weet de volvaardigheid van uw gemoed, van welke ik roem over u bij de Macedoniërs, dat <sup class=\"note-marker\" data-note=\"3\">3</sup>Achaje van over een jaar bereid is geweest; en de ijver, van u <span class=\"ov-added\">begonnen</span>, heeft er velen verwekt.",
                     "sv1888": "Want ik weet de volvaardigheid uws gemoeds, van welke ik roem over u bij de Macedoniërs, dat Achaje van over een jaar bereid is geweest; en de ijver, van u begonnen, heeft er velen verwekt.",
                     "notes": [
                         {
@@ -5792,7 +5792,7 @@
                 {
                     "verse": 3,
                     "text": "Maar ik heb deze broeders gezonden, opdat onze roem, die wij over u hebben, niet zou ijdel gemaakt worden in dit opzicht; opdat (zoals ik gezegd heb) u bereid mag zijn;",
-                    "html": "Maar ik heb <sup class=\"note-marker\" data-note=\"4\">4</sup>deze broeders gezonden, opdat onze roem, die wij over u hebben, niet zou ijdel gemaakt worden in dit opzicht; opdat (zoals ik gezegd heb) u <sup class=\"note-marker\" data-note=\"5\">5</sup>bereid mag zijn;",
+                    "html": "Maar ik heb <sup class=\"note-marker\" data-note=\"4\">4</sup>deze broeders gezonden, opdat onze roem, die wij over u <span class=\"ov-added\">hebben</span>, niet zou ijdel gemaakt worden in dit opzicht; opdat (zoals ik gezegd heb) u <sup class=\"note-marker\" data-note=\"5\">5</sup>bereid mag zijn;",
                     "sv1888": "Maar ik heb deze broeders gezonden, opdat onze roem, dien wij over u hebben, niet zou ijdel gemaakt worden in dezen dele; opdat (gelijk ik gezegd heb) gij bereid moogt zijn;",
                     "notes": [
                         {
@@ -5861,7 +5861,7 @@
                 {
                     "verse": 6,
                     "text": "En dit zeg ik: Die karig zaait, zal ook karig maaien; en die in zegeningen zaait, zal ook in zegeningen maaien.",
-                    "html": "En dit zeg <sup class=\"note-marker\" data-note=\"b\">b</sup>ik: Die karig zaait, zal ook karig maaien; en die <sup class=\"note-marker\" data-note=\"11\">11</sup>in zegeningen zaait, zal ook in zegeningen <sup class=\"note-marker\" data-note=\"12\">12</sup>maaien.",
+                    "html": "En dit <span class=\"ov-added\">zeg <sup class=\"note-marker\" data-note=\"b\">b</sup>ik</span>: Die karig zaait, zal ook karig maaien; en die <sup class=\"note-marker\" data-note=\"11\">11</sup>in zegeningen zaait, zal ook in zegeningen <sup class=\"note-marker\" data-note=\"12\">12</sup>maaien.",
                     "sv1888": "En dit zeg ik: Die spaarzamelijk zaait, zal ook spaarzamelijk maaien; en die in zegeningen zaait, zal ook in zegeningen maaien.",
                     "notes": [
                         {
@@ -6371,8 +6371,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Ziet u aan wat voor ogen is? Als iemand bij zichzelf betrouwt, dat hij van Christus is, die denke dit opnieuw uit zichzelf, dat zoals hij van Christus is, zo ook wij van Christus zijn.",
-                    "html": "Ziet u aan wat <sup class=\"note-marker\" data-note=\"21\">21</sup>voor ogen is? Als iemand bij zichzelf betrouwt, dat hij van Christus <span class=\"ov-added\">is</span>, die denke dit opnieuw uit zichzelf, dat zoals hij van Christus <span class=\"ov-added\">is</span>, zo ook wij van Christus zijn.",
+                    "text": "Ziet u aan wat voor ogen is? Als iemand bij zichzelf ervan overtuigd is, dat hij van Christus is, die denke dit opnieuw uit zichzelf, dat zoals hij van Christus is, zo ook wij van Christus zijn.",
+                    "html": "Ziet u aan wat <sup class=\"note-marker\" data-note=\"21\">21</sup>voor ogen is? Als iemand bij zichzelf ervan overtuigd is, dat hij van Christus <span class=\"ov-added\">is</span>, die denke dit opnieuw uit zichzelf, dat zoals hij van Christus <span class=\"ov-added\">is</span>, zo ook wij van Christus zijn.",
                     "sv1888": "Ziet gij aan wat voor ogen is? Indien iemand bij zichzelven betrouwt, dat hij van Christus is, die denke dit wederom uit zichzelven, dat gelijkerwijs hij van Christus is, alzo ook wij van Christus zijn.",
                     "notes": [
                         {
@@ -6622,7 +6622,7 @@
                 {
                     "verse": 16,
                     "text": "Om het Evangelie te verkondigen in de plaatsen die aan de overzijde van u gelegen zijn; niet om te roemen in de regel van een ander over wat al bereid is.",
-                    "html": "Om het Evangelie te verkondigen in de plaatsen die aan de overzijde van u gelegen zijn; niet om te roemen <sup class=\"note-marker\" data-note=\"41\">41</sup>in de regel van een ander over wat al bereid is.",
+                    "html": "Om het Evangelie te verkondigen in de <span class=\"ov-added\">plaatsen</span> die aan de overzijde van u <span class=\"ov-added\">gelegen</span> zijn; niet om te roemen <sup class=\"note-marker\" data-note=\"41\">41</sup>in de regel van een ander over wat al bereid is.",
                     "sv1888": "Om het Evangelie te verkondigen in de plaatsen, die op gene zijde van u gelegen zijn; niet om te roemen in eens anders regel over hetgeen alrede bereid is.",
                     "notes": [
                         {
@@ -6799,7 +6799,7 @@
                 {
                     "verse": 3,
                     "text": "Maar ik vrees, dat niet misschien, zoals de slang Eva door haar sluwheid bedrogen heeft, zo uw denken bedorven wordt, om af te wijken van de oprechtheid die in Christus is.",
-                    "html": "Maar ik vrees, dat niet misschien, <sup class=\"note-marker\" data-note=\"b\">b</sup>zoals <sup class=\"note-marker\" data-note=\"6\">6</sup>de slang Eva <sup class=\"note-marker\" data-note=\"7\">7</sup>door haar sluwheid bedrogen heeft, zo uw denken bedorven wordt, om af te wijken van <sup class=\"note-marker\" data-note=\"8\">8</sup>de oprechtheid die in Christus is.",
+                    "html": "Maar ik vrees, dat niet misschien, <sup class=\"note-marker\" data-note=\"b\">b</sup>zoals <sup class=\"note-marker\" data-note=\"6\">6</sup>de slang Eva <sup class=\"note-marker\" data-note=\"7\">7</sup>door haar sluwheid bedrogen heeft, zo uw denken bedorven wordt, <span class=\"ov-added\">om af te wijken</span> van <sup class=\"note-marker\" data-note=\"8\">8</sup>de oprechtheid die in Christus is.",
                     "sv1888": "Doch ik vrees, dat niet enigszins, gelijk de slang Eva door haar arglistigheid bedrogen heeft, alzo uw zinnen bedorven worden, om af te wijken van de eenvoudigheid, die in Christus is.",
                     "notes": [
                         {
@@ -6847,7 +6847,7 @@
                 {
                     "verse": 4,
                     "text": "Want als degene die komt, een andere Jezus predikte, die wij niet gepredikt hebben, of als u een andere geest ontving, die u niet hebt ontvangen, of een ander Evangelie, dat u niet hebt aangenomen, zo verdroeg u hem met recht.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>Want als degene <sup class=\"note-marker\" data-note=\"9\">9</sup>die komt, <sup class=\"note-marker\" data-note=\"10\">10</sup>een andere Jezus predikte, die wij niet gepredikt hebben, of als u een andere geest ontving, die u niet hebt ontvangen, of een ander Evangelie, dat u niet hebt aangenomen, zo verdroeg u hem <sup class=\"note-marker\" data-note=\"11\">11</sup>met recht.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>Want als degene <sup class=\"note-marker\" data-note=\"9\">9</sup>die komt, <sup class=\"note-marker\" data-note=\"10\">10</sup>een andere Jezus predikte, die wij niet gepredikt hebben, of <span class=\"ov-added\">als</span> u een andere geest ontving, die u niet hebt ontvangen, of een ander Evangelie, dat u niet hebt aangenomen, zo verdroeg u hem <sup class=\"note-marker\" data-note=\"11\">11</sup>met recht.",
                     "sv1888": "Want indien degene, die komt, een anderen Jezus predikte, dien wij niet gepredikt hebben, of indien gij een anderen geest ontvingt, dien gij niet hebt ontvangen, of een ander Evangelie, dat gij niet hebt aangenomen, zo verdroegt gij hem met recht.",
                     "notes": [
                         {
@@ -6902,8 +6902,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En als ik ook eenvoudig ben in woorden, toch ben ik het niet in wetenschap; maar alleszins zijn wij in alle dingen onder u openbaar geworden.",
-                    "html": "En als ik ook <sup class=\"note-marker\" data-note=\"13\">13</sup>eenvoudig <span class=\"ov-added\">ben</span> in woorden, toch <span class=\"ov-added\">ben</span> ik het niet in wetenschap; maar alleszins zijn wij in alle <span class=\"ov-added\">dingen</span> <sup class=\"note-marker\" data-note=\"14\">14</sup>onder u openbaar geworden.",
+                    "text": "En als ik ook eenvoudig ben in woorden, toch ben ik het niet in kennis; maar alleszins zijn wij in alle dingen onder u openbaar geworden.",
+                    "html": "En als ik ook <sup class=\"note-marker\" data-note=\"13\">13</sup>eenvoudig <span class=\"ov-added\">ben</span> in woorden, toch <span class=\"ov-added\">ben</span> ik het niet in kennis; maar alleszins zijn wij in alle <span class=\"ov-added\">dingen</span> <sup class=\"note-marker\" data-note=\"14\">14</sup>onder u openbaar geworden.",
                     "sv1888": "En indien ik ook slecht ben in woorden, nochtans ben ik het niet in wetenschap; maar alleszins zijn wij in alle dingen onder u openbaar geworden.",
                     "notes": [
                         {
@@ -7098,7 +7098,7 @@
                 {
                     "verse": 12,
                     "text": "Maar wat ik doe, dat zal ik nog doen, om de oorzaak af te snijden van hen die oorzaak hebben willen, opdat zij in wat zij roemen, bevonden mochten worden zoals wij.",
-                    "html": "Maar wat ik doe, dat zal ik nog doen, om de oorzaak af te snijden van hen die oorzaak hebben willen, opdat zij in wat zij roemen, bevonden mochten worden <sup class=\"note-marker\" data-note=\"26\">26</sup>zoals wij.",
+                    "html": "Maar wat ik doe, dat zal ik nog doen, om de oorzaak af te snijden van hen die oorzaak <span class=\"ov-added\">hebben</span> willen, opdat zij in wat zij roemen, bevonden mochten worden <sup class=\"note-marker\" data-note=\"26\">26</sup>zoals wij.",
                     "sv1888": "Maar wat ik doe, dat zal ik nog doen, om de oorzaak af te snijden dengenen, die oorzaak hebben willen, opdat zij in hetgeen zij roemen, bevonden mochten worden gelijk als wij.",
                     "notes": [
                         {
@@ -7496,7 +7496,7 @@
                 {
                     "verse": 26,
                     "text": "In het reizen dikwijls in gevaren van rivieren, in gevaren van moordenaars, in gevaren van mijn geslacht, in gevaren van de heidenen, in gevaren in de stad, in gevaren in de woestijn, in gevaren op de zee, in gevaren onder de valse broeders;",
-                    "html": "In het reizen dikwijls in gevaren van rivieren, in gevaren van <sup class=\"note-marker\" data-note=\"45\">45</sup>moordenaars, in gevaren <sup class=\"note-marker\" data-note=\"46\">46</sup>van mijn geslacht, in gevaren <sup class=\"note-marker\" data-note=\"47\">47</sup>van de heidenen, in gevaren <sup class=\"note-marker\" data-note=\"48\">48</sup>in de stad, in gevaren in de woestijn, in gevaren op de zee, in gevaren onder de valse broeders;",
+                    "html": "In het reizen dikwijls in gevaren van rivieren, in gevaren van <sup class=\"note-marker\" data-note=\"45\">45</sup>moordenaars, in gevaren <sup class=\"note-marker\" data-note=\"46\">46</sup>van <span class=\"ov-added\">mijn</span> geslacht, in gevaren <sup class=\"note-marker\" data-note=\"47\">47</sup>van de heidenen, in gevaren <sup class=\"note-marker\" data-note=\"48\">48</sup>in de stad, in gevaren in de woestijn, in gevaren op de zee, in gevaren onder de valse broeders;",
                     "sv1888": "In het reizen menigmaal in gevaren van rivieren, in gevaren van moordenaars, in gevaren van mijn geslacht, in gevaren van de heidenen, in gevaren in de stad, in gevaren in de woestijn, in gevaren op de zee, in gevaren onder de valse broeders;",
                     "notes": [
                         {
@@ -7839,8 +7839,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "En ik ken zulk een mens (of het in het lichaam, of buiten het lichaam gebeurd is, weet ik niet, God weet het),",
-                    "html": "En ik ken zulk een mens (of het in het lichaam, of buiten het lichaam gebeurd is, weet ik niet, God weet het),",
+                    "text": "En ik ken zo'n mens (of het in het lichaam, of buiten het lichaam gebeurd is, weet ik niet, God weet het),",
+                    "html": "En ik ken zo'n mens (of het in het lichaam, of buiten het lichaam gebeurd is, weet ik niet, God weet het),",
                     "sv1888": "En ik ken een zodanig mens (of het in het lichaam, of buiten het lichaam geschied zij, weet ik niet, God weet het),",
                     "notes": [],
                     "references": []
@@ -7892,7 +7892,7 @@
                 {
                     "verse": 7,
                     "text": "En opdat ik mij door de uitnemendheid van de openbaringen niet zou verheffen, zo is mij gegeven een scherpe doorn in het vlees, namelijk een engel van de satan, dat hij mij met vuisten slaan zou, opdat ik mij niet zou verheffen.",
-                    "html": "En opdat ik mij door de uitnemendheid van de openbaringen niet zou verheffen, zo is mij gegeven <sup class=\"note-marker\" data-note=\"9\">9</sup>een scherpe doorn in het vlees, namelijk een <sup class=\"note-marker\" data-note=\"10\">10</sup>engel van de satan, <sup class=\"note-marker\" data-note=\"b\">b</sup>dat hij mij <sup class=\"note-marker\" data-note=\"11\">11</sup>met vuisten slaan zou, opdat ik mij niet zou verheffen.",
+                    "html": "En opdat ik mij door de uitnemendheid van de openbaringen niet zou verheffen, zo is mij gegeven <sup class=\"note-marker\" data-note=\"9\">9</sup>een scherpe doorn in het vlees, <span class=\"ov-added\">namelijk</span> een <sup class=\"note-marker\" data-note=\"10\">10</sup>engel van de satan, <sup class=\"note-marker\" data-note=\"b\">b</sup>dat hij mij <sup class=\"note-marker\" data-note=\"11\">11</sup>met vuisten slaan zou, opdat ik mij niet zou verheffen.",
                     "sv1888": "En opdat ik mij door de uitnemendheid der openbaringen niet zou verheffen, zo is mij gegeven een scherpe doorn in het vlees, namelijk een engel des satans, dat hij mij met vuisten slaan zou, opdat ik mij niet zou verheffen.",
                     "notes": [
                         {
@@ -8226,7 +8226,7 @@
                 {
                     "verse": 18,
                     "text": "Ik heb Titus gebeden, en de broeder medegezonden; heeft ook Titus van u zijn voordeel gezocht? Hebben wij niet in dezelfde geest gewandeld? Hebben wij niet gewandeld in dezelfde voetstappen?",
-                    "html": "Ik heb Titus gebeden, en de broeder medegezonden; heeft ook Titus van u zijn voordeel gezocht? Hebben wij niet <sup class=\"note-marker\" data-note=\"33\">33</sup>in dezelfde geest gewandeld? Hebben wij niet gewandeld in dezelfde voetstappen?",
+                    "html": "Ik heb Titus gebeden, en de broeder medegezonden; heeft ook Titus van u zijn voordeel gezocht? Hebben wij niet <sup class=\"note-marker\" data-note=\"33\">33</sup>in dezelfde geest gewandeld? <span class=\"ov-added\">Hebben wij</span> niet <span class=\"ov-added\">gewandeld</span> in dezelfde voetstappen?",
                     "sv1888": "Ik heb Titus gebeden, en den broeder medegezonden; heeft ook Titus van u zijn voordeel gezocht? Hebben wij niet in denzelfden geest gewandeld? Hebben wij niet gewandeld in dezelfde voetstappen?",
                     "notes": [
                         {

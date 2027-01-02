@@ -49,7 +49,7 @@
                 {
                     "verse": 2,
                     "text": "JAHWEH! hoe lang schreeuw ik, en U hoort niet, hoe lang roep ik geweld, tot U, en U verlost niet!",
-                    "html": "<span class=\"direct-speech\"><i>JAHWEH! hoe lang schreeuw ik, en U hoort niet, hoe lang roep ik <sup class=\"note-marker\" data-note=\"3\">3</sup>geweld, tot U, en U verlost niet!</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>JAHWEH! hoe lang schreeuw ik, en U hoort niet, <span class=\"ov-added\">hoe lang</span> roep ik <sup class=\"note-marker\" data-note=\"3\">3</sup>geweld, tot U, en U verlost niet!</i></span>",
                     "sv1888": "HEERE! hoe lang schreeuw ik, en Gij hoort niet, hoe lang roep ik geweld, tot U, en Gij verlost niet!",
                     "notes": [
                         {
@@ -444,7 +444,7 @@
                 {
                     "verse": 13,
                     "text": "U bent te rein van ogen, dan dat U het kwade zou zien, en de kwelling kunt U niet aanschouwen; waarom zou U aanschouwen die trouweloos handelen? Waarom zou U zwijgen, als de goddeloze die verslindt, die rechtvaardiger is dan hij?",
-                    "html": "<span class=\"direct-speech\"><i>U bent te rein van ogen, dan dat U <sup class=\"note-marker\" data-note=\"50\">50</sup>het kwade <sup class=\"note-marker\" data-note=\"51\">51</sup>zou zien, en <sup class=\"note-marker\" data-note=\"52\">52</sup>de kwelling <sup class=\"note-marker\" data-note=\"53\">53</sup>kunt U niet aanschouwen; waarom zou U aanschouwen <sup class=\"note-marker\" data-note=\"54\">54</sup>die trouweloos handelen? Waarom zou U <sup class=\"note-marker\" data-note=\"55\">55</sup>zwijgen, als <sup class=\"note-marker\" data-note=\"56\">56</sup>de goddeloze die verslindt, <sup class=\"note-marker\" data-note=\"57\">57</sup>die rechtvaardiger is dan hij?</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>U bent te rein van ogen, dan dat U <sup class=\"note-marker\" data-note=\"50\">50</sup>het kwade <sup class=\"note-marker\" data-note=\"51\">51</sup>zou zien, en <sup class=\"note-marker\" data-note=\"52\">52</sup>de kwelling <sup class=\"note-marker\" data-note=\"53\">53</sup>kunt U niet aanschouwen; waarom zou U aanschouwen <sup class=\"note-marker\" data-note=\"54\">54</sup>die trouweloos handelen? <span class=\"ov-added\">Waarom</span> zou U <sup class=\"note-marker\" data-note=\"55\">55</sup>zwijgen, als <sup class=\"note-marker\" data-note=\"56\">56</sup>de goddeloze die verslindt, <sup class=\"note-marker\" data-note=\"57\">57</sup>die rechtvaardiger is dan hij?</i></span>",
                     "sv1888": "Gij zijt te rein van ogen, dan dat Gij het kwade zoudt zien, en de kwelling kunt Gij niet aanschouwen; waarom zoudt Gij aanschouwen die trouwelooslijk handelen? Waarom zoudt Gij zwijgen, als de goddeloze dien verslindt, die rechtvaardiger is dan hij?",
                     "notes": [
                         {
@@ -501,7 +501,7 @@
                 {
                     "verse": 14,
                     "text": "En waarom zou U de mensen maken, als de vissen van de zee, als de kruipende dieren, die geen heerser hebben?",
-                    "html": "<span class=\"direct-speech\"><i>En <sup class=\"note-marker\" data-note=\"58\">58</sup>waarom zou U de mensen maken, als de vissen van de zee, als de kruipende dieren, <sup class=\"note-marker\" data-note=\"59\">59</sup>die geen heerser hebben?</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En <sup class=\"note-marker\" data-note=\"58\">58</sup><span class=\"ov-added\">waarom</span> zou U de mensen maken, als de vissen van de zee, als de kruipende dieren, <sup class=\"note-marker\" data-note=\"59\">59</sup>die geen heerser hebben?</i></span>",
                     "sv1888": "En waarom zoudt Gij de mensen maken, als de vissen der zee, als het kruipend gedierte, dat geen heerser heeft?",
                     "notes": [
                         {
@@ -2042,8 +2042,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Alhoewel de vijgenboom niet bloeien zal, en geen vrucht aan de wijnstok zijn zal, dat het werk van de olijfboom teleurstellen zal, en de velden geen voedsel voortbrengen; dat men de kudde uit de kooi afscheuren zal, en dat er geen rund in de stallingen wezen zal;",
-                    "html": "<sup class=\"note-marker\" data-note=\"75\">75</sup><span class=\"direct-speech\"><i>Alhoewel de vijgenboom niet bloeien zal, en geen vrucht aan de wijnstok zijn zal, <sup class=\"note-marker\" data-note=\"76\">76</sup>dat het werk van de olijfboom <sup class=\"note-marker\" data-note=\"77\">77</sup>teleurstellen zal, en de velden geen <sup class=\"note-marker\" data-note=\"78\">78</sup>voedsel <sup class=\"note-marker\" data-note=\"79\">79</sup>voortbrengen; dat men de <sup class=\"note-marker\" data-note=\"80\">80</sup>kudde uit de kooi afscheuren zal, en dat er <sup class=\"note-marker\" data-note=\"81\">81</sup>geen rund in de stallingen wezen zal;</i></span>",
+                    "text": "Alhoewel de vijgenboom niet bloeien zal, en geen vrucht aan de wijnstok zijn zal, dat het werk van de olijfboom teleurstellen zal, en de velden geen voedsel voortbrengen; dat men de kudde uit de kooi afscheuren zal, en dat er geen rund in de stallingen zijn zal;",
+                    "html": "<sup class=\"note-marker\" data-note=\"75\">75</sup><span class=\"direct-speech\"><i>Alhoewel de vijgenboom niet bloeien zal, en geen vrucht aan de wijnstok zijn zal, <sup class=\"note-marker\" data-note=\"76\">76</sup>dat het werk van de olijfboom <sup class=\"note-marker\" data-note=\"77\">77</sup>teleurstellen zal, en de velden geen <sup class=\"note-marker\" data-note=\"78\">78</sup>voedsel <sup class=\"note-marker\" data-note=\"79\">79</sup>voortbrengen; dat men de <sup class=\"note-marker\" data-note=\"80\">80</sup>kudde uit de kooi afscheuren zal, en dat er <sup class=\"note-marker\" data-note=\"81\">81</sup>geen rund in de stallingen zijn zal;</i></span>",
                     "sv1888": "Alhoewel de vijgeboom niet bloeien zal, en geen vrucht aan den wijnstok zijn zal, dat het werk des olijfbooms liegen zal, en de velden geen spijze voortbrengen; dat men de kudde uit de kooi afscheuren zal, en dat er geen rund in de stallingen wezen zal;",
                     "notes": [
                         {
@@ -2120,8 +2120,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "JAHWEH Heere is mijn Sterkte; en Hij zal mijn voeten maken als van de hinden, en Hij zal mij doen treden op mijn hoogten. Voor de opperzangmeester op mijn Neginoth.",
-                    "html": "<span class=\"direct-speech\"><i>JAHWEH Heere<sup class=\"note-marker\" data-note=\"85\">85</sup> <span class=\"ov-added\">is</span> mijn Sterkte; en <sup class=\"note-marker\" data-note=\"86\">86</sup>Hij zal mijn voeten maken <sup class=\"note-marker\" data-note=\"87\">87</sup>als van de hinden, en <sup class=\"note-marker\" data-note=\"88\">88</sup>Hij zal mij doen treden op mijn hoogten.</i></span> <sup class=\"note-marker\" data-note=\"89\">89</sup>Voor de opperzangmeester op mijn Neginoth.",
+                    "text": "JAHWEH Heere is mijn Sterkte; en Hij zal mijn voeten maken als van de hinden, en Hij zal mij doen treden op mijn hoogten. Voor de koorleider op mijn Neginoth.",
+                    "html": "<span class=\"direct-speech\"><i>JAHWEH Heere<sup class=\"note-marker\" data-note=\"85\">85</sup> <span class=\"ov-added\">is</span> mijn Sterkte; en <sup class=\"note-marker\" data-note=\"86\">86</sup>Hij zal mijn voeten maken <sup class=\"note-marker\" data-note=\"87\">87</sup>als van de hinden, en <sup class=\"note-marker\" data-note=\"88\">88</sup>Hij zal mij doen treden op mijn hoogten.</i></span> <sup class=\"note-marker\" data-note=\"89\">89</sup>Voor de koorleider op mijn Neginoth.",
                     "sv1888": "De HEERE Heere is mijn Sterkte; en Hij zal mijn voeten maken als der hinden, en Hij zal mij doen treden op mijn hoogten. Voor den opperzangmeester op mijn Neginoth.",
                     "notes": [
                         {
@@ -2151,7 +2151,7 @@
                         {
                             "marker": "89",
                             "kind": "explanatory",
-                            "text": "Voor de opperzangmeester op mijn Neginoth: De zin is, dit gebed van Habakuk is aan de opperzangmeester overgegeven, om te zingen in de verzameling van de gemeente op neginoth, of op neginothai. Anderen vertalen het met op mijn snarenspel, of op mijn instrument met snaren. Zie hiervan uitvoeriger Ps. 4:1. Dit laatste lid zou men ook alleen mogen schrijven, en na de woorden op mijn hoogten een nieuwe regel beginnen, als eigenlijk tot de psalm niet behorend, maar zo: op mijn hoogten. Voor de opperzangmeester op mijn neginoth.",
+                            "text": "Voor de koorleider op mijn Neginoth: De zin is, dit gebed van Habakuk is aan de koorleider overgegeven, om te zingen in de verzameling van de gemeente op neginoth, of op neginothai. Anderen vertalen het met op mijn snarenspel, of op mijn instrument met snaren. Zie hiervan uitvoeriger Ps. 4:1. Dit laatste lid zou men ook alleen mogen schrijven, en na de woorden op mijn hoogten een nieuwe regel beginnen, als eigenlijk tot de psalm niet behorend, maar zo: op mijn hoogten. Voor de koorleider op mijn neginoth.",
                             "sv1888": "89 Voor den opperzangmeester op mijn Neginoth: De zin is, dit gebed is van Habakuk den opperzangmeester overgegeven, om te zingen in de verzameling der gemeente op neginoth, of op neginothai. Anderen zetten het over op mijn snarenspel, of op mijn instrument met snaren. Zie hiervan breder Ps. 4:1. Dit laatste lid zou men ook alleen mogen schrijven, na de woorden op mijne hoogten een nieuwen regel beginnende, als eigenlijk tot den psalm niet behorende, maar aldus: op mijne hoogten. Voor den opperzangmeester op mijn neginoth. Psalmen 4:1: Een psalm van David, voor den opperzangmeester, op de Neginoth."
                         }
                     ],

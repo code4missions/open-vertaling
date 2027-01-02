@@ -57,7 +57,7 @@
                 {
                     "verse": 2,
                     "text": "Zo kwam Hanani, één van mijn broers, hij en sommige mannen uit Juda, en ik vroeg hen naar de Joden die ontkomen waren (die overgebleven waren van de gevangenis), en naar Jeruzalem.",
-                    "html": "Zo kwam Hanani, één van mijn <sup class=\"note-marker\" data-note=\"5\">5</sup>broers, hij en sommige mannen uit Juda, en ik vroeg hen naar de Joden <sup class=\"note-marker\" data-note=\"6\">6</sup>die ontkomen waren (die overgebleven waren van de gevangenis), en naar Jeruzalem.",
+                    "html": "Zo kwam Hanani, één van mijn <sup class=\"note-marker\" data-note=\"5\">5</sup>broers, hij en <span class=\"ov-added\">sommige</span> mannen uit Juda, en ik vroeg hen naar de Joden <sup class=\"note-marker\" data-note=\"6\">6</sup>die ontkomen waren (die overgebleven waren van de gevangenis), en naar Jeruzalem.",
                     "sv1888": "Zo kwam Hanani, een van mijn broederen, hij en sommige mannen uit Juda, en ik vraagde hen naar de Joden, die ontkomen waren (die overgebleven waren van de gevangenis), en naar Jeruzalem.",
                     "notes": [
                         {
@@ -99,7 +99,7 @@
                 {
                     "verse": 4,
                     "text": "En het gebeurde, toen ik deze woorden hoorde, zo zat ik neer, en huilde, en bedreef rouw, enige dagen; en ik vastte en bad voor het aangezicht van de God van de hemel.",
-                    "html": "En het gebeurde, toen ik deze woorden hoorde, zo zat ik neer, en huilde, en bedreef rouw, enige dagen; en ik vastte en bad voor het aangezicht van de God van de hemel.",
+                    "html": "En het gebeurde, toen ik deze woorden hoorde, zo zat ik neer, en huilde, en bedreef rouw, <span class=\"ov-added\">enige</span> dagen; en ik vastte en bad voor het aangezicht van de God van de hemel.",
                     "sv1888": "En het geschiedde, als ik deze woorden hoorde, zo zat ik neder, en weende, en bedreef rouw, enige dagen; en ik was vastende en biddende voor het aangezicht van den God des hemels.",
                     "notes": [],
                     "references": []
@@ -494,8 +494,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Toen zei de koning tot mij, terwijl de koningin naast hem zat: Hoe lang zal uw reis wezen, en wanneer zult u terugkomen? En het behaagde de koning, dat hij mij zond, toen ik hem zekere tijd gesteld had.",
-                    "html": "Toen zei de koning tot mij, <sup class=\"note-marker\" data-note=\"17\">17</sup>terwijl de <sup class=\"note-marker\" data-note=\"18\">18</sup>koningin naast hem zat: <span class=\"direct-speech\"><i>Hoe lang zal uw reis wezen, en wanneer zult u terugkomen?</i></span> En het <sup class=\"note-marker\" data-note=\"19\">19</sup>behaagde de koning, dat hij mij zond, toen ik hem zekere <sup class=\"note-marker\" data-note=\"20\">20</sup>tijd gesteld had.",
+                    "text": "Toen zei de koning tot mij, terwijl de koningin naast hem zat: Hoe lang zal uw reis zijn, en wanneer zult u terugkomen? En het behaagde de koning, dat hij mij zond, toen ik hem zekere tijd gesteld had.",
+                    "html": "Toen zei de koning tot mij, <sup class=\"note-marker\" data-note=\"17\">17</sup>terwijl de <sup class=\"note-marker\" data-note=\"18\">18</sup>koningin naast hem zat: <span class=\"direct-speech\"><i>Hoe lang zal uw reis zijn, en wanneer zult u terugkomen?</i></span> En het <sup class=\"note-marker\" data-note=\"19\">19</sup>behaagde de koning, dat hij mij zond, toen ik hem zekere <sup class=\"note-marker\" data-note=\"20\">20</sup>tijd gesteld had.",
                     "sv1888": "Toen zeide de koning tot mij, daar de koningin nevens hem zat: Hoe lang zal uw reis wezen, en wanneer zult gij wederkomen? En het behaagde den koning, dat hij mij zond, als ik hem zekeren tijd gesteld had.",
                     "notes": [
                         {
@@ -1625,8 +1625,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En het gebeurde, toen Sanballat, en Tobia, en de Arabieren, en de Ammonieten, en de Asdodieten hoorden, dat de verbetering aan de muren van Jeruzalem toenam, dat de scheuren begonnen gestopt te worden, zo werden zij zeer toornig;",
-                    "html": "En het gebeurde, toen Sanballat, en Tobia, en de Arabieren, en de <sup class=\"note-marker\" data-note=\"18\">18</sup>Ammonieten, en de Asdodieten hoorden, dat de <sup class=\"note-marker\" data-note=\"19\">19</sup>verbetering aan de muren van Jeruzalem <sup class=\"note-marker\" data-note=\"20\">20</sup>toenam, dat de scheuren begonnen gestopt te worden, zo werden zij zeer toornig;",
+                    "text": "En het gebeurde, toen Sanballat, en Tobia, en de Arabieren, en de Ammonieten, en de Asdodieten hoorden, dat de verbetering aan de muren van Jeruzalem toenam, dat de scheuren begonnen gestopt te worden, zo werden zij zeer boos;",
+                    "html": "En het gebeurde, toen Sanballat, en Tobia, en de Arabieren, en de <sup class=\"note-marker\" data-note=\"18\">18</sup>Ammonieten, en de Asdodieten hoorden, dat de <sup class=\"note-marker\" data-note=\"19\">19</sup>verbetering aan de muren van Jeruzalem <sup class=\"note-marker\" data-note=\"20\">20</sup>toenam, dat de scheuren begonnen gestopt te worden, zo werden zij zeer boos;",
                     "sv1888": "En het geschiedde, als Sanballat, en Tobia, en de Arabieren, en de Ammonieten, en de Asdodieten hoorden, dat de verbetering aan de muren van Jeruzalem toenam, dat de scheuren begonnen gestopt te worden, zo ontstaken zij zeer;",
                     "notes": [
                         {
@@ -2101,14 +2101,14 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Toen ik nu hun geroep en deze woorden hoorde, werd ik zeer toornig.",
-                    "html": "Toen ik nu hun geroep en deze woorden hoorde, <sup class=\"note-marker\" data-note=\"8\">8</sup>werd ik zeer toornig.",
+                    "text": "Toen ik nu hun geroep en deze woorden hoorde, werd ik zeer boos.",
+                    "html": "Toen ik nu hun geroep en deze woorden hoorde, <sup class=\"note-marker\" data-note=\"8\">8</sup>werd ik zeer boos.",
                     "sv1888": "Toen ik nu hun geroep en deze woorden hoorde, ontstak ik zeer.",
                     "notes": [
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "werd ik zeer toornig: Hebreeuws, וַיִּ֥חַר, mij ontstak zeer; te weten, de toorn.",
+                            "text": "werd ik zeer boos: Hebreeuws, וַיִּ֥חַר, mij ontstak zeer; te weten, de toorn.",
                             "sv1888": "ontstak ik zeer: Hebreeuws, וַיִּ֥חַר, mij ontstak zeer; te weten, de toorn."
                         }
                     ],
@@ -2213,7 +2213,7 @@
                 {
                     "verse": 11,
                     "text": "Geef hun toch als heden terug hun akkers, hun wijngaarden, hun olijfgaarden en hun huizen; en het honderdste deel van het geld, en van het koren, de nieuwe wijn en de olie, die u hun hebt afgevorderd.",
-                    "html": "<span class=\"direct-speech\"><i>Geef hun toch als heden terug hun akkers, hun wijngaarden, hun olijfgaarden en hun huizen; en het <sup class=\"note-marker\" data-note=\"19\">19</sup>honderdste deel van het geld, en van het koren, de nieuwe wijn en de olie, <sup class=\"note-marker\" data-note=\"20\">20</sup>die u hun hebt afgevorderd.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Geef hun toch als heden terug hun akkers, hun wijngaarden, hun olijfgaarden en hun huizen; en het <sup class=\"note-marker\" data-note=\"19\">19</sup>honderdste <span class=\"ov-added\">deel</span> van het geld, en van het koren, de nieuwe wijn en de olie, <sup class=\"note-marker\" data-note=\"20\">20</sup>die u hun hebt afgevorderd.</i></span>",
                     "sv1888": "Geeft hun toch als heden weder hun akkers, hun wijngaarden, hun olijfgaarden en hun huizen; en het honderdste deel van het geld, en van het koren, den most en de olie, die gij hun hebt afgevorderd.",
                     "notes": [
                         {
@@ -2532,8 +2532,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Daarin was geschreven: Het is onder de volken gehoord, en Gasmu zegt: U en de Joden denkt te rebelleren, daarom bouwt u de muur, en u zult hun tot koning zijn; naar dat deze zaken zijn.",
-                    "html": "Daarin was geschreven: <span class=\"direct-speech\"><i>Het is onder de volken gehoord, en <sup class=\"note-marker\" data-note=\"7\">7</sup>Gasmu zegt: U en de Joden denkt te rebelleren, daarom bouwt u de muur, en u zult hun tot koning zijn; <sup class=\"note-marker\" data-note=\"8\">8</sup>naar dat deze zaken zijn.</i></span>",
+                    "text": "Daarin was geschreven: Het is onder de volken gehoord, en Gasmu zegt: U en de Joden denkt te rebelleren, daarom bouwt u de muur, en u zult hun tot koning zijn; zoals deze zaken zijn.",
+                    "html": "Daarin was geschreven: <span class=\"direct-speech\"><i>Het is onder de volken gehoord, en <sup class=\"note-marker\" data-note=\"7\">7</sup>Gasmu zegt: U en de Joden denkt te rebelleren, daarom bouwt u de muur, en u zult hun tot koning zijn; <sup class=\"note-marker\" data-note=\"8\">8</sup>zoals deze zaken zijn.</i></span>",
                     "sv1888": "Daarin was geschreven: Het is onder de volken gehoord, en Gasmu zegt: Gij en de Joden denkt te rebelleren, daarom bouwt gij den muur, en gij zult hun ten koning zijn; naar dat deze zaken zijn.",
                     "notes": [
                         {
@@ -2545,7 +2545,7 @@
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "naar dat deze zaken zijn: Dat is, naardat deze zaken zich laten inzien. Anders, volgens deze woorden, of naardat men hiervan spreekt. Hebreeuws, אֵֽלֶּה, naar deze woorden, of zaken, dingen.",
+                            "text": "zoals deze zaken zijn: Dat is, zoals deze zaken zich laten inzien. Anders, volgens deze woorden, of zoals men hiervan spreekt. Hebreeuws, אֵֽלֶּה, naar deze woorden, of zaken, dingen.",
                             "sv1888": "naar dat deze zaken zijn: Dat is, naardat deze zaken zich laten inzien. Anders, volgens deze woorden, of naardat men hiervan spreekt. Hebreeuws, אֵֽלֶּה, naar deze woorden, of zaken, dingen."
                         }
                     ],
@@ -2553,8 +2553,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Dat u ook profeten hebt aangesteld, om van u te Jeruzalem uit te roepen, en te zeggen: Hij is koning in Juda. Nu zal het door de koning gehoord worden, naar dat deze zaken zijn; kom dan nu, en laat ons samen raadslaan.",
-                    "html": "<span class=\"direct-speech\"><i>Dat u ook profeten hebt aangesteld, om van u te Jeruzalem uit te roepen, en te zeggen: <sup class=\"note-marker\" data-note=\"9\">9</sup>Hij is koning in Juda. Nu zal het door de koning gehoord worden, <sup class=\"note-marker\" data-note=\"10\">10</sup>naar dat deze zaken zijn; kom dan nu, en laat ons samen <sup class=\"note-marker\" data-note=\"11\">11</sup>raadslaan.</i></span>",
+                    "text": "Dat u ook profeten hebt aangesteld, om van u te Jeruzalem uit te roepen, en te zeggen: Hij is koning in Juda. Nu zal het door de koning gehoord worden, zoals deze zaken zijn; kom dan nu, en laat ons samen raadslaan.",
+                    "html": "<span class=\"direct-speech\"><i>Dat u ook profeten hebt aangesteld, om van u te Jeruzalem uit te roepen, en te zeggen: <sup class=\"note-marker\" data-note=\"9\">9</sup>Hij is koning in Juda. Nu zal het door de koning gehoord worden, <sup class=\"note-marker\" data-note=\"10\">10</sup>zoals deze zaken zijn; kom dan nu, en laat ons samen <sup class=\"note-marker\" data-note=\"11\">11</sup>raadslaan.</i></span>",
                     "sv1888": "Dat gij ook profeten hebt besteld, om van u te Jeruzalem uit te roepen, zeggende: Hij is koning in Juda. Nu zal het van den koning gehoord worden, naar dat deze zaken zijn; kom dan nu, en laat ons te zamen raadslaan.",
                     "notes": [
                         {
@@ -2566,7 +2566,7 @@
                         {
                             "marker": "10",
                             "kind": "explanatory",
-                            "text": "naar dat deze zaken zijn: Dat is, zoals deze zaken gepasseerd zijn. Anders, achtervolgens deze woorden.",
+                            "text": "zoals deze zaken zijn: Dat is, zoals deze zaken gepasseerd zijn. Anders, achtervolgens deze woorden.",
                             "sv1888": "naar dat deze zaken zijn: Dat is, zoals deze zaken gepasseerd zijn. Anders, achtervolgens deze woorden."
                         },
                         {
@@ -3585,7 +3585,7 @@
                 {
                     "verse": 71,
                     "text": "En anderen van de familiehoofden gaven tot de schat van het werk, aan goud, twintigduizend drachmen, en aan zilver, tweeduizend tweehonderd ponden.",
-                    "html": "En anderen van de familiehoofden gaven tot de schat van het werk, aan goud, twintigduizend drachmen, en aan zilver, tweeduizend tweehonderd ponden.",
+                    "html": "En <span class=\"ov-added\">anderen</span> van de familiehoofden gaven tot de schat van het werk, aan goud, twintigduizend drachmen, en aan zilver, tweeduizend tweehonderd ponden.",
                     "sv1888": "En anderen van de hoofden der vaderen gaven tot den schat des werks, aan goud, twintig duizend drachmen, en aan zilver, twee duizend en tweehonderd ponden.",
                     "notes": [],
                     "references": []
@@ -3981,7 +3981,7 @@
                 {
                     "verse": 16,
                     "text": "En dat zij het zouden bekendmaken, en een stem laten doorgaan door al hun steden, en te Jeruzalem, met de woorden: Ga uit op het gebergte, en haal takken van olijfbomen, en takken van andere olieachtige bomen, en takken van mirtebomen, en takken van palmbomen, en takken van andere dichte bomen, om loofhutten te maken, als er geschreven is.",
-                    "html": "En dat zij het zouden <sup class=\"note-marker\" data-note=\"27\">27</sup>bekendmaken, en een <sup class=\"note-marker\" data-note=\"28\">28</sup>stem laten doorgaan door al hun steden, en te Jeruzalem, met de woorden: <span class=\"direct-speech\"><i>Ga uit op het gebergte, en haal <sup class=\"note-marker\" data-note=\"29\">29</sup>takken van olijfbomen, en takken van andere <sup class=\"note-marker\" data-note=\"30\">30</sup>olieachtige bomen, en takken van mirtebomen, en takken van palmbomen, en takken van andere <sup class=\"note-marker\" data-note=\"31\">31</sup>dichte bomen, om loofhutten te maken, als er geschreven is.</i></span>",
+                    "html": "En dat zij het zouden <sup class=\"note-marker\" data-note=\"27\">27</sup>bekendmaken, en een <sup class=\"note-marker\" data-note=\"28\">28</sup>stem laten doorgaan door al hun steden, en te Jeruzalem, met de woorden: <span class=\"direct-speech\"><i>Ga uit op het gebergte, en haal <sup class=\"note-marker\" data-note=\"29\">29</sup>takken van olijfbomen, en takken van <span class=\"ov-added\">andere</span> <sup class=\"note-marker\" data-note=\"30\">30</sup>olieachtige bomen, en takken van mirtebomen, en takken van palmbomen, en takken van <span class=\"ov-added\">andere</span> <sup class=\"note-marker\" data-note=\"31\">31</sup>dichte bomen, om loofhutten te maken, als er geschreven is.</i></span>",
                     "sv1888": "En dat zij het zouden luidbaar maken, en een stem laten doorgaan door al hun steden, en te Jeruzalem, zeggende: Gaat uit op het gebergte, en haalt takken van olijfbomen, en takken van andere olieachtige bomen, en takken van mirtebomen, en takken van palmbomen, en takken van andere dichte bomen, om loofhutten te maken, als er geschreven is.",
                     "notes": [
                         {
@@ -4715,8 +4715,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "En zij hebben geweigerd te horen, en niet gedacht aan Uw wonderen, die U bij hen gedaan had, en hebben hun nek verhard, en in hun opstandigheid een hoofd gesteld, om terug te keren tot hun dienstbaarheid. Maar U, een God van vergevingen, genadig en barmhartig, geduldig, en groot van goedertierenheid, hebt hen evenwel niet verlaten.",
-                    "html": "<span class=\"direct-speech\"><i>En zij hebben geweigerd te horen, en niet gedacht aan Uw wonderen, die U bij hen gedaan had, en hebben hun nek verhard, en in hun opstandigheid een <sup class=\"note-marker\" data-note=\"n\">n</sup>hoofd gesteld, om terug te keren tot hun dienstbaarheid. Maar U, <sup class=\"note-marker\" data-note=\"o\">o</sup>een God van <sup class=\"note-marker\" data-note=\"26\">26</sup>vergevingen, genadig en barmhartig, geduldig, en groot van <sup class=\"note-marker\" data-note=\"27\">27</sup>goedertierenheid, hebt hen evenwel niet verlaten.</i></span>",
+                    "text": "En zij hebben geweigerd te horen, en niet gedacht aan Uw wonderen, die U bij hen gedaan had, en hebben hun nek verhard, en in hun opstandigheid een hoofd gesteld, om terug te keren tot hun dienstbaarheid. Maar U, een God van vergevingen, genadig en barmhartig, geduldig, en groot van goedertierenheid, hebt hen toch niet verlaten.",
+                    "html": "<span class=\"direct-speech\"><i>En zij hebben geweigerd te horen, en niet gedacht aan Uw wonderen, die U bij hen gedaan had, en hebben hun nek verhard, en in hun opstandigheid een <sup class=\"note-marker\" data-note=\"n\">n</sup>hoofd gesteld, om terug te keren tot hun dienstbaarheid. Maar U, <sup class=\"note-marker\" data-note=\"o\">o</sup>een God van <sup class=\"note-marker\" data-note=\"26\">26</sup>vergevingen, genadig en barmhartig, geduldig, en groot van <sup class=\"note-marker\" data-note=\"27\">27</sup>goedertierenheid, hebt hen toch niet verlaten.</i></span>",
                     "sv1888": "En zij hebben geweigerd te horen, en niet gedacht aan Uw wonderen, die Gij bij hen gedaan hadt, en hebben hun nek verhard, en in hun wederspannigheid een hoofd gesteld, om weder te keren tot hun dienstbaarheid. Doch Gij, een God van vergevingen, genadig en barmhartig, lankmoedig, en groot van weldadigheid, hebt hen evenwel niet verlaten.",
                     "notes": [
                         {
@@ -5651,8 +5651,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "En het overige van het volk, de priesters, de Levieten, de poortwachters, de zangers, de tempelknechten, en al wie zich van de volken van de landen had afgescheiden tot Gods wet, hun vrouwen, hun zonen en hun dochters, al wie wetenschap en verstand had;",
-                    "html": "En het overige van <sup class=\"note-marker\" data-note=\"6\">6</sup>het volk, de priesters, de Levieten, de poortwachters, de zangers, de <sup class=\"note-marker\" data-note=\"7\">7</sup>tempelknechten, en al wie zich van de volken van de landen had <sup class=\"note-marker\" data-note=\"8\">8</sup>afgescheiden tot Gods wet, hun vrouwen, hun zonen en hun dochters, al wie wetenschap en verstand had;",
+                    "text": "En het overige van het volk, de priesters, de Levieten, de poortwachters, de zangers, de tempelknechten, en al wie zich van de volken van de landen had afgescheiden tot Gods wet, hun vrouwen, hun zonen en hun dochters, al wie kennis en verstand had;",
+                    "html": "En het overige van <sup class=\"note-marker\" data-note=\"6\">6</sup>het volk, de priesters, de Levieten, de poortwachters, de zangers, de <sup class=\"note-marker\" data-note=\"7\">7</sup>tempelknechten, en al wie zich van de volken van de landen had <sup class=\"note-marker\" data-note=\"8\">8</sup>afgescheiden tot Gods wet, hun vrouwen, hun zonen en hun dochters, al wie kennis en verstand had;",
                     "sv1888": "En het overige des volks, de priesteren, de Levieten, de poortiers, de zangers, de Nethinim, en al wie zich van de volken der landen had afgescheiden tot Gods wet, hun vrouwen, hun zonen en hun dochteren, al wie wetenschap en verstand had;",
                     "notes": [
                         {
@@ -5736,7 +5736,7 @@
                 {
                     "verse": 31,
                     "text": "Ook als de volken van het land waren en allerlei koren op de sabbatdag ten verkoop brengen, dat wij op de sabbat, of op een andere heilige dag van hen niet zouden nemen; en dat wij het zevende jaar zouden vrij laten, en ook elke schuldvordering.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Ook als de volken van het land waren en <sup class=\"note-marker\" data-note=\"12\">12</sup>allerlei koren op de sabbatdag ten verkoop brengen, dat wij op de sabbat, of op een andere heilige dag van hen niet zouden nemen; <sup class=\"note-marker\" data-note=\"c\">c</sup>en dat wij het <sup class=\"note-marker\" data-note=\"13\">13</sup>zevende jaar zouden vrij laten, en ook <sup class=\"note-marker\" data-note=\"14\">14</sup>elke schuldvordering.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Ook als de volken van het land waren en <sup class=\"note-marker\" data-note=\"12\">12</sup>allerlei koren op de sabbatdag ten verkoop brengen, dat wij op de sabbat, of op een <span class=\"ov-added\">andere</span> heilige dag van hen niet zouden nemen; <sup class=\"note-marker\" data-note=\"c\">c</sup>en dat wij het <sup class=\"note-marker\" data-note=\"13\">13</sup>zevende jaar zouden vrij laten, en ook <sup class=\"note-marker\" data-note=\"14\">14</sup>elke schuldvordering.",
                     "sv1888": "Ook als de volken des lands waren en alle koren op den sabbatdag ten verkoop brengen, dat wij op den sabbat, of op een anderen heiligen dag van hen niet zouden nemen; en dat wij het zevende jaar zouden vrij laten, mitsgaders allerhande bezwaarnis.",
                     "notes": [
                         {
@@ -6150,7 +6150,7 @@
                 {
                     "verse": 1,
                     "text": "Verder woonden de oversten van het volk te Jeruzalem; maar het overige van het volk wierpen loten, om uit tien één uit te brengen, die in de heilige stad Jeruzalem zou wonen, en negen delen in de andere steden.",
-                    "html": "Verder <sup class=\"note-marker\" data-note=\"1\">1</sup>woonden de oversten van het volk te Jeruzalem; maar het overige van het volk wierpen loten, om uit tien één uit te brengen, die in de <sup class=\"note-marker\" data-note=\"2\">2</sup>heilige stad Jeruzalem zou wonen, en negen <sup class=\"note-marker\" data-note=\"3\">3</sup>delen in de andere steden.",
+                    "html": "Verder <sup class=\"note-marker\" data-note=\"1\">1</sup>woonden de oversten van het volk te Jeruzalem; maar het overige van het volk wierpen loten, om uit tien één uit te brengen, die in de <sup class=\"note-marker\" data-note=\"2\">2</sup>heilige stad Jeruzalem zou wonen, en negen <sup class=\"note-marker\" data-note=\"3\">3</sup>delen in de <span class=\"ov-added\">andere</span> steden.",
                     "sv1888": "Voorts woonden de oversten des volks te Jeruzalem; maar het overige des volks wierpen loten, om uit tien een uit te brengen, die in de heilige stad Jeruzalem zou wonen, en negen delen in de andere steden.",
                     "notes": [
                         {
@@ -6225,7 +6225,7 @@
                 {
                     "verse": 4,
                     "text": "Te Jeruzalem dan woonden sommigen van de kinderen van Juda, en van de kinderen van Benjamin. Van de kinderen van Juda: Athaja, de zoon van Uzzia, de zoon van Zacharja, de zoon van Amarja, de zoon van Sefatja, de zoon van Mahalaleël, van de kinderen van Perez;",
-                    "html": "Te Jeruzalem dan woonden sommigen van de kinderen van Juda, en van de kinderen van Benjamin. Van de kinderen van Juda: Athaja, de zoon van Uzzia, de zoon van Zacharja, de zoon van Amarja, de zoon van Sefatja, de zoon van Mahalaleël, van de kinderen van Perez;",
+                    "html": "Te Jeruzalem dan woonden <span class=\"ov-added\">sommigen</span> van de kinderen van Juda, en van de kinderen van Benjamin. Van de kinderen van Juda: Athaja, de zoon van Uzzia, de zoon van Zacharja, de zoon van Amarja, de zoon van Sefatja, de zoon van Mahalaleël, van de kinderen van Perez;",
                     "sv1888": "Te Jeruzalem dan woonden sommigen van de kinderen van Juda, en van de kinderen van Benjamin. Van de kinderen van Juda: Athaja, de zoon van Uzzia, den zoon van Zacharja, den zoon van Amarja, den zoon van Sefatja, den zoon van Mahalaleël, van de kinderen van Perez;",
                     "notes": [],
                     "references": []
@@ -6496,7 +6496,7 @@
                 {
                     "verse": 25,
                     "text": "In de dorpen nu op hun akkers woonden sommigen van de kinderen van Juda, in Kirjath-Arba en haar bijbehorende plaatsen, en in Dibon en haar bijbehorende plaatsen, en in Jekabzeel en haar dorpen;",
-                    "html": "In de dorpen nu op hun akkers woonden sommigen van de kinderen van Juda, in <sup class=\"note-marker\" data-note=\"24\">24</sup>Kirjath-Arba en haar <sup class=\"note-marker\" data-note=\"25\">25</sup>bijbehorende plaatsen, en in Dibon en haar bijbehorende plaatsen, en in Jekabzeel en haar dorpen;",
+                    "html": "In de dorpen nu op hun akkers woonden <span class=\"ov-added\">sommigen</span> van de kinderen van Juda, in <sup class=\"note-marker\" data-note=\"24\">24</sup>Kirjath-Arba en haar <sup class=\"note-marker\" data-note=\"25\">25</sup>bijbehorende plaatsen, en in Dibon en haar bijbehorende plaatsen, en in Jekabzeel en haar dorpen;",
                     "sv1888": "In de dorpen nu op hun akkers woonden sommigen van de kinderen van Juda, in Kirjath-arba en haar onderhorige plaatsen, en in Dibon en haar onderhorige plaatsen, en in Jekabzeel en haar dorpen;",
                     "notes": [
                         {
@@ -6570,7 +6570,7 @@
                 {
                     "verse": 31,
                     "text": "De kinderen van Benjamin nu van Geba woonden in Michmas, en Aja, en Beth-El, en haar bijbehorende plaatsen,",
-                    "html": "De kinderen van Benjamin nu van Geba woonden in Michmas, en Aja, en Beth-El, en haar bijbehorende plaatsen,",
+                    "html": "De kinderen van Benjamin nu van Geba <span class=\"ov-added\">woonden</span> in Michmas, en Aja, en Beth-El, en haar bijbehorende plaatsen,",
                     "sv1888": "De kinderen van Benjamin nu van Geba woonden in Michmas, en Aja, en Beth-el, en haar onderhorige plaatsen,",
                     "notes": [],
                     "references": []
@@ -6617,7 +6617,7 @@
                 {
                     "verse": 36,
                     "text": "Van de Levieten nu, woonden sommigen in de verdelingen van Juda, en van Benjamin.",
-                    "html": "Van de Levieten nu, woonden sommigen in de <sup class=\"note-marker\" data-note=\"29\">29</sup>verdelingen van Juda, en van Benjamin.",
+                    "html": "Van de Levieten nu, <span class=\"ov-added\">woonden sommigen in</span> de <sup class=\"note-marker\" data-note=\"29\">29</sup>verdelingen van Juda, en van Benjamin.",
                     "sv1888": "Van de Levieten nu, woonden sommigen in de verdelingen van Juda, en van Benjamin.",
                     "notes": [
                         {
@@ -7129,7 +7129,7 @@
                 {
                     "verse": 36,
                     "text": "En zijn broers, Semaja, en Azareël, Milalai, Gilalai, Maäi, Nethaneël, en Juda, Hanani, met muziekinstrumenten van David, de man van God; en Ezra, de schriftgeleerde, ging voor hun aangezicht heen.",
-                    "html": "En zijn broers, Semaja, en Azareël, Milalai, Gilalai, Maäi, Nethaneël, en Juda, Hanani, met muziekinstrumenten van <sup class=\"note-marker\" data-note=\"29\">29</sup>David, de <sup class=\"note-marker\" data-note=\"30\">30</sup>man van God; en Ezra, de schriftgeleerde, ging voor hun aangezicht heen.",
+                    "html": "En zijn broers, Semaja, en Azareël, Milalai, Gilalai, Maäi, Nethaneël, en Juda, Hanani, met muziekinstrumenten van <sup class=\"note-marker\" data-note=\"29\">29</sup>David, de <sup class=\"note-marker\" data-note=\"30\">30</sup>man van God; en Ezra, de schriftgeleerde, <span class=\"ov-added\">ging</span> voor hun aangezicht heen.",
                     "sv1888": "En zijn broeders, Semaja, en Azareël, Milalai, Gilalai, Maäi, Nethaneël, en Juda, Hanani, met muziekinstrumenten van David, den man Gods; en Ezra, de schriftgeleerde, ging voor hun aangezicht heen.",
                     "notes": [
                         {
@@ -7526,8 +7526,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En hij had hem een grote kamer gemaakt, alwaar zij tevoren wegbrachten het graanoffer, de wierook en de voorwerpen, en de tienden van koren, van nieuwe wijn en van olie, die bevolen waren voor de Levieten, en de zangers, en de poortwachters, en ook het hefoffer van de priesters.",
-                    "html": "En hij had <sup class=\"note-marker\" data-note=\"9\">9</sup>hem een <sup class=\"note-marker\" data-note=\"10\">10</sup>grote kamer gemaakt, alwaar zij tevoren wegbrachten het graanoffer, de wierook en de voorwerpen, en de tienden van koren, van nieuwe wijn en van olie, <sup class=\"note-marker\" data-note=\"11\">11</sup>die bevolen waren voor de Levieten, en de zangers, en de poortwachters, en ook <sup class=\"note-marker\" data-note=\"12\">12</sup>het hefoffer van de priesters.",
+                    "text": "En hij had hem een grote kamer gemaakt, waar zij tevoren wegbrachten het graanoffer, de wierook en de voorwerpen, en de tienden van koren, van nieuwe wijn en van olie, die bevolen waren voor de Levieten, en de zangers, en de poortwachters, en ook het hefoffer van de priesters.",
+                    "html": "En hij had <sup class=\"note-marker\" data-note=\"9\">9</sup>hem een <sup class=\"note-marker\" data-note=\"10\">10</sup>grote kamer gemaakt, waar zij tevoren wegbrachten het graanoffer, de wierook en de voorwerpen, en de tienden van koren, van nieuwe wijn en van olie, <sup class=\"note-marker\" data-note=\"11\">11</sup>die bevolen waren voor de Levieten, en de zangers, en de poortwachters, en ook <sup class=\"note-marker\" data-note=\"12\">12</sup>het hefoffer van de priesters.",
                     "sv1888": "En hij had hem een grote kamer gemaakt, alwaar zij te voren henenleiden het spijsoffer, den wierook en de vaten, en de tienden van koren, van most en van olie, die bevolen waren voor de Levieten, en de zangers, en de poortiers, mitsgaders het hefoffer der priesteren.",
                     "notes": [
                         {
@@ -8027,7 +8027,7 @@
                 {
                     "verse": 25,
                     "text": "Zo twistte ik met hen, en vloekte hen, en sloeg sommige mannen van hen, en plukte hun het haar uit; en ik deed hen zweren bij God: Als u uw dochters hun zonen zult geven, en als u van hun dochters voor uw zonen of voor u zult nemen!",
-                    "html": "Zo twistte ik met hen, en <sup class=\"note-marker\" data-note=\"59\">59</sup>vloekte hen, en <sup class=\"note-marker\" data-note=\"60\">60</sup>sloeg sommige mannen van hen, en plukte hun het haar uit; en ik deed hen zweren bij God: <sup class=\"note-marker\" data-note=\"61\">61</sup><span class=\"direct-speech\"><i>Als u uw dochters hun zonen zult geven, en als u van hun dochters voor uw zonen of voor u zult nemen!</i></span><sup class=\"note-marker\" data-note=\"62\">62</sup>",
+                    "html": "Zo twistte ik met hen, en <sup class=\"note-marker\" data-note=\"59\">59</sup>vloekte hen, en <sup class=\"note-marker\" data-note=\"60\">60</sup>sloeg <span class=\"ov-added\">sommige</span> mannen van hen, en plukte hun het haar uit; en ik deed hen zweren bij God: <sup class=\"note-marker\" data-note=\"61\">61</sup><span class=\"direct-speech\"><i>Als u uw dochters hun zonen zult geven, en als u van hun dochters voor uw zonen of voor u zult nemen!</i></span><sup class=\"note-marker\" data-note=\"62\">62</sup>",
                     "sv1888": "Zo twistte ik met hen, en vloekte hen, en sloeg sommige mannen van hen, en plukte hun het haar uit; en ik deed hen zweren bij God: Indien gij uw dochteren hun zonen zult geven, en indien gij van hun dochteren voor uw zonen of voor u zult nemen!",
                     "notes": [
                         {

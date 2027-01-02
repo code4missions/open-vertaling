@@ -440,7 +440,7 @@
                 {
                     "verse": 15,
                     "text": "En zij namen Jona op, en wierpen hem in de zee. Toen stond de zee stil van haar toorn.",
-                    "html": "En zij namen Jona op, en wierpen hem in de zee. Toen stond de zee stil van haar toorn.",
+                    "html": "En zij namen Jona op, en wierpen hem in de zee. Toen stond de zee <span class=\"ov-added\">stil</span> van haar toorn.",
                     "sv1888": "En zij namen Jona op, en wierpen hem in de zee. Toen stond de zee stil van haar verbolgenheid.",
                     "notes": [],
                     "references": []

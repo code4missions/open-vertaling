@@ -1200,7 +1200,7 @@
                 {
                     "verse": 25,
                     "text": "Maar die inziet in de volmaakte wet, die van de vrijheid is, en daarbij blijft, deze, die geen vergetelijk hoorder geworden is, maar een dader van het werk, deze, zeg ik, zal gelukzalig zijn in dit zijn doen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup>Maar <sup class=\"note-marker\" data-note=\"85\">85</sup>die inziet <sup class=\"note-marker\" data-note=\"86\">86</sup>in de volmaakte wet, <sup class=\"note-marker\" data-note=\"87\">87</sup>die van de vrijheid is, en <sup class=\"note-marker\" data-note=\"88\">88</sup>daarbij blijft, deze, die geen vergetelijk hoorder geworden is, maar een dader van het werk, deze, zeg ik, zal gelukzalig zijn <sup class=\"note-marker\" data-note=\"89\">89</sup>in dit zijn doen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup>Maar <sup class=\"note-marker\" data-note=\"85\">85</sup>die inziet <sup class=\"note-marker\" data-note=\"86\">86</sup>in de volmaakte wet, <sup class=\"note-marker\" data-note=\"87\">87</sup>die van de vrijheid is, en <sup class=\"note-marker\" data-note=\"88\">88</sup>daarbij blijft, deze, die geen vergetelijk hoorder geworden is, maar een dader van het werk, deze, <span class=\"ov-added\">zeg ik</span>, zal gelukzalig zijn <sup class=\"note-marker\" data-note=\"89\">89</sup>in dit zijn doen.",
                     "sv1888": "Maar die inziet in de volmaakte wet, die der vrijheid is, en daarbij blijft, deze, geen vergetelijk hoorder geworden zijnde, maar een dader des werks, deze, zeg ik, zal gelukzalig zijn in dit zijn doen.",
                     "notes": [
                         {
@@ -1354,7 +1354,7 @@
         },
         {
             "chapter": 2,
-            "summary": "1 De apostel bestraft het aanzien van de persoon onder de christenen. 2 Dat men een rijke zou eren alleen om zijn rijkdom en sierlijk kleed. 3 En een gelovige, omdat hij arm is en een eenvoudig kleed draagt, verachten. 5 Bewijst dat dit onbetamelijk is, gezien de waardigheid van de gelovigen bij God en de boosheid van vele rijken. 8 Dat het ook strijdt tegen de liefde voor onze naaste en de mens tot een overtreder van de wet maakt, 10 al zou hij ook alle andere geboden houden. 13 En verklaart dat zo iemand een onbarmhartig oordeel kan verwachten. 14 Leert verder, tegen de mondchristenen, dat een geloof dat geen goede werken voortbrengt, geen zaligmakend geloof is. 15 Zoals de liefde geen oprechte liefde is wanneer zij alleen met woorden en niet met de daad betoond wordt. 17 Omdat zulk een geloof dood is, 18 en niet getoond kan worden. 19 Dat ook de duivels zulk geloof hebben. 20 En betuigt dat men niet gerechtvaardigd kan worden door zo'n geloof, wat hij bewijst met de voorbeelden van Abraham. 25 En van Rachab. 26 En met de gelijkenis van een dood lichaam zonder ziel.",
+            "summary": "1 De apostel bestraft het aanzien van de persoon onder de christenen. 2 Dat men een rijke zou eren alleen om zijn rijkdom en sierlijk kleed. 3 En een gelovige, omdat hij arm is en een eenvoudig kleed draagt, verachten. 5 Bewijst dat dit onbetamelijk is, gezien de waardigheid van de gelovigen bij God en de boosheid van vele rijken. 8 Dat het ook strijdt tegen de liefde voor onze naaste en de mens tot een overtreder van de wet maakt, 10 al zou hij ook alle andere geboden houden. 13 En verklaart dat zo iemand een onbarmhartig oordeel kan verwachten. 14 Leert verder, tegen de mondchristenen, dat een geloof dat geen goede werken voortbrengt, geen zaligmakend geloof is. 15 Zoals de liefde geen oprechte liefde is wanneer zij alleen met woorden en niet met de daad betoond wordt. 17 Omdat zo'n geloof dood is, 18 en niet getoond kan worden. 19 Dat ook de duivels zulk geloof hebben. 20 En betuigt dat men niet gerechtvaardigd kan worden door zo'n geloof, wat hij bewijst met de voorbeelden van Abraham. 25 En van Rachab. 26 En met de gelijkenis van een dood lichaam zonder ziel.",
             "headings": [
                 {
                     "verse": 1,
@@ -1892,7 +1892,7 @@
                 {
                     "verse": 13,
                     "text": "Want een onbarmhartig oordeel zal gaan over degene die geen barmhartigheid gedaan heeft; en de barmhartigheid roemt tegen het oordeel.",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Want <sup class=\"note-marker\" data-note=\"37\">37</sup>een onbarmhartig oordeel zal gaan over degene <sup class=\"note-marker\" data-note=\"38\">38</sup>die geen barmhartigheid gedaan heeft; en <sup class=\"note-marker\" data-note=\"39\">39</sup>de barmhartigheid roemt tegen het oordeel.",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Want <sup class=\"note-marker\" data-note=\"37\">37</sup>een onbarmhartig oordeel <span class=\"ov-added\">zal gaan</span> over degene <sup class=\"note-marker\" data-note=\"38\">38</sup>die geen barmhartigheid gedaan heeft; en <sup class=\"note-marker\" data-note=\"39\">39</sup>de barmhartigheid roemt tegen het oordeel.",
                     "sv1888": "Want een onbarmhartig oordeel zal gaan over dengene, die geen barmhartigheid gedaan heeft; en de barmhartigheid roemt tegen het oordeel.",
                     "notes": [
                         {
@@ -2885,7 +2885,7 @@
                 {
                     "verse": 13,
                     "text": "Wie is wijs en verstandig onder u? Die bewijze uit zijn goede wandel zijn werken in zachtmoedige wijsheid.",
-                    "html": "<sup class=\"note-marker\" data-note=\"38\">38</sup>Wie <span class=\"ov-added\">is</span> wijs en verstandig onder u? <sup class=\"note-marker\" data-note=\"f\">f</sup>Die bewijze uit <sup class=\"note-marker\" data-note=\"39\">39</sup>zijn goede wandel <sup class=\"note-marker\" data-note=\"40\">40</sup>zijn werken <sup class=\"note-marker\" data-note=\"41\">41</sup>in zachtmoedige wijsheid.",
+                    "html": "<sup class=\"note-marker\" data-note=\"38\">38</sup>Wie <span class=\"ov-added\">is</span> wijs en verstandig onder u? <sup class=\"note-marker\" data-note=\"f\">f</sup>Die bewijze uit <sup class=\"note-marker\" data-note=\"39\">39</sup><span class=\"ov-added\">zijn</span> goede wandel <sup class=\"note-marker\" data-note=\"40\">40</sup>zijn werken <sup class=\"note-marker\" data-note=\"41\">41</sup>in zachtmoedige wijsheid.",
                     "sv1888": "Wie is wijs en verstandig onder u? die bewijze uit zijn goeden wandel zijn werken in zachtmoedige wijsheid.",
                     "notes": [
                         {
@@ -3311,8 +3311,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Overspelers en overspeleressen, weet u niet, dat de vriendschap van de wereld een vijandschap van God is? Zo wie dan een vriend van de wereld wil zijn, die wordt een vijand van God gesteld.",
-                    "html": "<sup class=\"note-marker\" data-note=\"16\">16</sup>Overspelers en overspeleressen, <sup class=\"note-marker\" data-note=\"17\">17</sup>weet u niet, dat <sup class=\"note-marker\" data-note=\"18\">18</sup>de vriendschap van de wereld <sup class=\"note-marker\" data-note=\"19\">19</sup>een vijandschap van God is? <sup class=\"note-marker\" data-note=\"c\">c</sup>Zo wie dan een vriend van de wereld wil zijn, die wordt een vijand van God gesteld.",
+                    "text": "Overspelers en overspeleressen, weet u niet, dat de vriendschap van de wereld een vijandschap van God is? Wie dan een vriend van de wereld wil zijn, die wordt een vijand van God gesteld.",
+                    "html": "<sup class=\"note-marker\" data-note=\"16\">16</sup>Overspelers en overspeleressen, <sup class=\"note-marker\" data-note=\"17\">17</sup>weet u niet, dat <sup class=\"note-marker\" data-note=\"18\">18</sup>de vriendschap van de wereld <sup class=\"note-marker\" data-note=\"19\">19</sup>een vijandschap van God is? <sup class=\"note-marker\" data-note=\"c\">c</sup>Wie dan een vriend van de wereld wil zijn, die wordt een vijand van God gesteld.",
                     "sv1888": "Overspelers en overspeleressen, weet gij niet, dat de vriendschap der wereld een vijandschap Gods is? Zo wie dan een vriend der wereld wil zijn, die wordt een vijand van God gesteld.",
                     "notes": [
                         {
@@ -3426,7 +3426,7 @@
                 {
                     "verse": 6,
                     "text": "Ja, Hij geeft grotere genade. Daarom zegt de Schrift: God weerstaat de hoogmoedigen, maar de nederigen geeft Hij genade.",
-                    "html": "<sup class=\"note-marker\" data-note=\"25\">25</sup>Ja, Hij geeft <sup class=\"note-marker\" data-note=\"26\">26</sup>grotere genade. Daarom zegt de <sup class=\"note-marker\" data-note=\"e\">e</sup>Schrift: <span class=\"god-speaks\"><i>God weerstaat de hoogmoedigen, maar de nederigen geeft Hij genade.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"25\">25</sup>Ja, Hij geeft <sup class=\"note-marker\" data-note=\"26\">26</sup>grotere genade. Daarom zegt <span class=\"ov-added\">de <sup class=\"note-marker\" data-note=\"e\">e</sup>Schrift</span>: <span class=\"god-speaks\"><i>God weerstaat de hoogmoedigen, maar de nederigen geeft Hij genade.</i></span>",
                     "sv1888": "Ja, Hij geeft meerdere genade. Daarom zegt de Schrift: God wederstaat de hovaardigen, maar den nederigen geeft Hij genade.",
                     "notes": [
                         {
@@ -3563,7 +3563,7 @@
                 {
                     "verse": 9,
                     "text": "Gedraag u als ellendigen, en treur en huil; uw lachen worde veranderd in treuren, en uw blijdschap in bedroefdheid.",
-                    "html": "<sup class=\"note-marker\" data-note=\"34\">34</sup><sup class=\"note-marker\" data-note=\"h\">h</sup>Gedraag u als ellendigen, en treur en huil; uw lachen worde veranderd in treuren, en uw blijdschap in <sup class=\"note-marker\" data-note=\"35\">35</sup>bedroefdheid.",
+                    "html": "<sup class=\"note-marker\" data-note=\"34\">34</sup><sup class=\"note-marker\" data-note=\"h\">h</sup>Gedraag u als ellendigen, en treur en huil; uw lachen worde veranderd in treuren, en <span class=\"ov-added\">uw</span> blijdschap in <sup class=\"note-marker\" data-note=\"35\">35</sup>bedroefdheid.",
                     "sv1888": "Gedraagt u als ellendigen, en treurt en weent; uw lachen worde veranderd in treuren, en uw blijdschap in bedroefdheid.",
                     "notes": [
                         {
@@ -3656,7 +3656,7 @@
                 {
                     "verse": 11,
                     "text": "Broeders, spreek niet verkeerd van elkaar. Die van zijn broeder verkeerd spreekt en zijn broeder oordeelt, die spreekt verkeerd van de wet, en oordeelt de wet. Als u nu de wet oordeelt, zo bent u geen dader van de wet, maar een rechter.",
-                    "html": "Broeders, spreek <sup class=\"note-marker\" data-note=\"36\">36</sup>niet verkeerd van elkaar. Die van zijn broeder verkeerd spreekt en zijn broeder <sup class=\"note-marker\" data-note=\"37\">37</sup>oordeelt, die spreekt verkeerd van de wet, en <sup class=\"note-marker\" data-note=\"38\">38</sup>oordeelt de wet. Als u nu de wet oordeelt, zo bent u geen dader van de wet, maar <sup class=\"note-marker\" data-note=\"39\">39</sup>een rechter.",
+                    "html": "Broeders, spreek <sup class=\"note-marker\" data-note=\"36\">36</sup>niet verkeerd van elkaar. Die van <span class=\"ov-added\">zijn</span> broeder verkeerd spreekt en zijn broeder <sup class=\"note-marker\" data-note=\"37\">37</sup>oordeelt, die spreekt verkeerd van de wet, en <sup class=\"note-marker\" data-note=\"38\">38</sup>oordeelt de wet. Als u nu de wet oordeelt, zo bent u geen dader van de wet, maar <sup class=\"note-marker\" data-note=\"39\">39</sup>een rechter.",
                     "sv1888": "Broeders, spreekt niet kwalijk van elkander. Die van zijn broeder kwalijk spreekt en zijn broeder oordeelt, die spreekt kwalijk van de wet, en oordeelt de wet. Indien gij nu de wet oordeelt, zo zijt gij geen dader der wet, maar een rechter.",
                     "notes": [
                         {
@@ -3717,8 +3717,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Nu dan u, die daar zegt: Wij zullen vandaag of morgen naar zulk een stad reizen, en daar een jaar doorbrengen, en handel drijven, en winst doen.",
-                    "html": "Nu dan u, die daar zegt: <sup class=\"note-marker\" data-note=\"41\">41</sup><sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"direct-speech\"><i>Wij zullen vandaag of morgen naar zulk een stad reizen, en daar een jaar <sup class=\"note-marker\" data-note=\"42\">42</sup>doorbrengen, en <sup class=\"note-marker\" data-note=\"43\">43</sup>handel drijven, en winst doen.</i></span>",
+                    "text": "Nu dan u, die daar zegt: Wij zullen vandaag of morgen naar die en die stad reizen, en daar een jaar doorbrengen, en handel drijven, en winst doen.",
+                    "html": "Nu dan u, die daar zegt: <sup class=\"note-marker\" data-note=\"41\">41</sup><sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"direct-speech\"><i>Wij zullen vandaag of morgen naar die en die stad reizen, en daar een jaar <sup class=\"note-marker\" data-note=\"42\">42</sup>doorbrengen, en <sup class=\"note-marker\" data-note=\"43\">43</sup>handel drijven, en winst doen.</i></span>",
                     "sv1888": "Welaan nu gij, die daar zegt: Wij zullen heden of morgen naar zulk een stad reizen, en aldaar een jaar doorbrengen, en koopmanschap drijven, en winst doen.",
                     "notes": [
                         {
@@ -4515,8 +4515,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Is iemand onder u in lijden? Dat hij bidde. Is iemand goedsmoeds? Dat hij psalmzinge.",
-                    "html": "Is iemand onder u <sup class=\"note-marker\" data-note=\"46\">46</sup>in lijden? Dat hij bidde. Is iemand goedsmoeds? <sup class=\"note-marker\" data-note=\"i\">i</sup>Dat hij psalmzinge.",
+                    "text": "Is iemand onder u in lijden? Dat hij bidde. Is iemand goedsmoeds? Dat hij psalmen zinge.",
+                    "html": "Is iemand onder u <sup class=\"note-marker\" data-note=\"46\">46</sup>in lijden? Dat hij bidde. Is iemand goedsmoeds? <sup class=\"note-marker\" data-note=\"i\">i</sup>Dat hij psalmen zinge.",
                     "sv1888": "Is iemand onder u in lijden? Dat hij bidde. Is iemand goedsmoeds? Dat hij psalmzinge.",
                     "notes": [
                         {

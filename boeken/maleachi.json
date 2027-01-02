@@ -609,7 +609,7 @@
                 {
                     "verse": 1,
                     "text": "En nu, u priesters! tot u wordt dit gebod gezonden;",
-                    "html": "<span class=\"god-speaks\"><i>En nu, u priesters! tot u wordt <sup class=\"note-marker\" data-note=\"1\">1</sup>dit gebod <sup class=\"note-marker\" data-note=\"2\">2</sup>gezonden;</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En nu, u priesters! tot u wordt <sup class=\"note-marker\" data-note=\"1\">1</sup>dit gebod <sup class=\"note-marker\" data-note=\"2\">2</sup><span class=\"ov-added\">gezonden</span>;</i></span>",
                     "sv1888": "En nu, gij priesters! tot u wordt dit gebod gezonden;",
                     "notes": [
                         {
@@ -809,8 +809,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Want de lippen van de priester zullen de wetenschap bewaren, en men zal uit zijn mond de wet zoeken; want hij is een engel van JAHWEH van de legermachten.",
-                    "html": "<span class=\"god-speaks\"><i>Want <sup class=\"note-marker\" data-note=\"22\">22</sup>de lippen van de priester zullen de wetenschap bewaren, en men zal uit zijn mond de wet zoeken; want hij is <sup class=\"note-marker\" data-note=\"23\">23</sup>een engel van JAHWEH van de legermachten.</i></span>",
+                    "text": "Want de lippen van de priester zullen de kennis bewaren, en men zal uit zijn mond de wet zoeken; want hij is een engel van JAHWEH van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Want <sup class=\"note-marker\" data-note=\"22\">22</sup>de lippen van de priester zullen de kennis bewaren, en men zal uit zijn mond de wet zoeken; want hij is <sup class=\"note-marker\" data-note=\"23\">23</sup>een engel van JAHWEH van de legermachten.</i></span>",
                     "sv1888": "Want de lippen des priesters zullen de wetenschap bewaren, en men zal uit zijn mond de wet zoeken; want hij is een engel des HEEREN der heirscharen.",
                     "notes": [
                         {
@@ -1010,8 +1010,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "U nu zegt: Waarom? Daarom dat JAHWEH een Getuige geweest is, tussen u en tussen de huisvrouw van uw jeugd, met wie u trouweloos handelt; terwijl zij toch uw gezellin, en de huisvrouw van uw verbond is.",
-                    "html": "U nu zegt: <sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"direct-speech\"><i>Waarom?</i></span> Daarom dat JAHWEH <sup class=\"note-marker\" data-note=\"46\">46</sup>een Getuige geweest <span class=\"ov-added\">is</span>, tussen u en tussen <sup class=\"note-marker\" data-note=\"47\">47</sup>de huisvrouw van uw jeugd, met wie u trouweloos handelt; terwijl zij toch uw gezellin, en <sup class=\"note-marker\" data-note=\"48\">48</sup>de huisvrouw van uw verbond <span class=\"ov-added\">is</span>.",
+                    "text": "U nu zegt: Waarom? Omdat JAHWEH een Getuige geweest is, tussen u en tussen de vrouw van uw jeugd, met wie u trouweloos handelt; terwijl zij toch uw gezellin, en de vrouw van uw verbond is.",
+                    "html": "U nu zegt: <sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"direct-speech\"><i>Waarom?</i></span> Omdat JAHWEH <sup class=\"note-marker\" data-note=\"46\">46</sup>een Getuige geweest <span class=\"ov-added\">is</span>, tussen u en tussen <sup class=\"note-marker\" data-note=\"47\">47</sup>de vrouw van uw jeugd, met wie u trouweloos handelt; terwijl zij toch uw gezellin, en <sup class=\"note-marker\" data-note=\"48\">48</sup>de vrouw van uw verbond <span class=\"ov-added\">is</span>.",
                     "sv1888": "Gij nu zegt: Waarom? Daarom dat de HEERE een Getuige geweest is, tussen u en tussen de huisvrouw uwer jeugd, met dewelke gij trouwelooslijk handelt; daar zij toch uw gezellin, en de huisvrouw uws verbonds is.",
                     "notes": [
                         {
@@ -1023,19 +1023,19 @@
                         {
                             "marker": "46",
                             "kind": "explanatory",
-                            "text": "een Getuige geweest is: Te weten, een getuige van de belofte, die u uw eerste huisvrouw in het trouwen gedaan hebt, toen Hij van u daartoe verzocht was.",
+                            "text": "een Getuige geweest is: Te weten, een getuige van de belofte, die u uw eerste vrouw in het trouwen gedaan hebt, toen Hij van u daartoe verzocht was.",
                             "sv1888": "een Getuige geweest is: Te weten, een getuige der belofte, die gij uwe eerste huisvrouw in het trouwen gedaan hebt, van u daartoe verzocht zijnde."
                         },
                         {
                             "marker": "47",
                             "kind": "explanatory",
-                            "text": "de huisvrouw van uw jeugd: Dat is, die u in uw jeugd getrouwd hebt. Anders: uw jonge huisvrouw.",
+                            "text": "de vrouw van uw jeugd: Dat is, die u in uw jeugd getrouwd hebt. Anders: uw jonge vrouw.",
                             "sv1888": "de huisvrouw uwer jeugd: Dat is, die gij in uwe jeugd getrouwd hebt. Anders: uw jonge huisvrouw."
                         },
                         {
                             "marker": "48",
                             "kind": "explanatory",
-                            "text": "de huisvrouw van uw verbond is: Dat is, aan wie u door plechtig verbond en de band van het huwelijk, en door aanroeping van de Naam van God, vastgeknoopt en verbonden bent. Zie Spr. 2:17.",
+                            "text": "de vrouw van uw verbond is: Dat is, aan wie u door plechtig verbond en de band van het huwelijk, en door aanroeping van de Naam van God, vastgeknoopt en verbonden bent. Zie Spr. 2:17.",
                             "sv1888": "de huisvrouw uws verbonds is: Dat is, aan wie gij door plechtig verbond en den band van het huwelijk, en door aanroeping van den Naam Gods, vastgeknoopt en verbonden zijt. Zie Spreuk. 2:17. Spreuken 2:17: Die den leidsman harer jonkheid verlaat, en het verbond haars Gods vergeet;"
                         }
                     ],
@@ -1043,8 +1043,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Heeft Hij niet maar één gemaakt, hoewel Hij van de geest overig had? En waarom maar die ene? Hij zocht een zaad van God. Daarom, wees op uw hoede met uw geest, en dat niemand trouweloos handele tegen de huisvrouw van zijn jeugd.",
-                    "html": "Heeft <sup class=\"note-marker\" data-note=\"49\">49</sup>Hij niet maar <sup class=\"note-marker\" data-note=\"50\">50</sup>één gemaakt, hoewel <sup class=\"note-marker\" data-note=\"51\">51</sup>Hij van de geest overig had? En waarom maar <sup class=\"note-marker\" data-note=\"52\">52</sup>die ene? <sup class=\"note-marker\" data-note=\"53\">53</sup>Hij zocht een zaad van God. Daarom, wees op uw hoede <sup class=\"note-marker\" data-note=\"54\">54</sup>met uw geest, en dat niemand trouweloos handele tegen de huisvrouw van <sup class=\"note-marker\" data-note=\"55\">55</sup>zijn jeugd.",
+                    "text": "Heeft Hij niet maar één gemaakt, hoewel Hij van de geest overig had? En waarom maar die ene? Hij zocht een zaad van God. Daarom, wees op uw hoede met uw geest, en dat niemand trouweloos handele tegen de vrouw van zijn jeugd.",
+                    "html": "Heeft <sup class=\"note-marker\" data-note=\"49\">49</sup>Hij niet maar <sup class=\"note-marker\" data-note=\"50\">50</sup>één gemaakt, hoewel <sup class=\"note-marker\" data-note=\"51\">51</sup>Hij van de geest overig had? En waarom maar <sup class=\"note-marker\" data-note=\"52\">52</sup>die ene? <sup class=\"note-marker\" data-note=\"53\">53</sup>Hij zocht een zaad van God. Daarom, wees op uw hoede <sup class=\"note-marker\" data-note=\"54\">54</sup>met uw geest, en dat niemand trouweloos handele tegen de vrouw van <sup class=\"note-marker\" data-note=\"55\">55</sup>zijn jeugd.",
                     "sv1888": "Heeft Hij niet maar een gemaakt, hoewel Hij des geestes overig had? En waarom maar dien enen? Hij zocht een zaad Gods. Daarom, wacht u met uw geest, en dat niemand trouwelooslijk handele tegen de huisvrouw zijner jeugd.",
                     "notes": [
                         {
@@ -1074,7 +1074,7 @@
                         {
                             "marker": "53",
                             "kind": "explanatory",
-                            "text": "Hij zocht een zaad van God: Of, Hij zocht een goddelijk zaad; dat is, een wettig huwelijk van een man en een vrouw. Sommigen vertalen dit zo: Maar heeft de enige [te weten, Abraham] [dat] niet gedaan, en hij had een uitnemende geest? Wat [heeft gedaan] de enige? hij zocht het zaad van God. Zo is het eerst een tegenwerping van de Joden: heeft Abraham onze vader dat niet gedaan, omdat hij, toen hij enig zonder kinderen was, naast Sara, de huisvrouw van zijn jeugd, ook Hagar tot zijn vrouw genomen heeft. Toch had hij een voortreffelijke geest. Het antwoord is: Hij heeft dat niet gedaan. Maar wat heeft die enige, dat is, Abraham gedaan? Hij heeft het zaad van God, dat hem beloofd was, gezocht, en Hagar, die God kende, getrouwd, niet om Sara leed en smaad aan te doen, enz.",
+                            "text": "Hij zocht een zaad van God: Of, Hij zocht een goddelijk zaad; dat is, een wettig huwelijk van een man en een vrouw. Sommigen vertalen dit zo: Maar heeft de enige [te weten, Abraham] [dat] niet gedaan, en hij had een uitnemende geest? Wat [heeft gedaan] de enige? hij zocht het zaad van God. Zo is het eerst een tegenwerping van de Joden: heeft Abraham onze vader dat niet gedaan, omdat hij, toen hij enig zonder kinderen was, naast Sara, de vrouw van zijn jeugd, ook Hagar tot zijn vrouw genomen heeft. Toch had hij een voortreffelijke geest. Het antwoord is: Hij heeft dat niet gedaan. Maar wat heeft die enige, dat is, Abraham gedaan? Hij heeft het zaad van God, dat hem beloofd was, gezocht, en Hagar, die God kende, getrouwd, niet om Sara leed en smaad aan te doen, enz.",
                             "sv1888": "Hij zocht een zaad Gods: Of, Hij zocht een goddelijk zaad; dat is, een wettig huwelijk van een man en ene vrouw. Sommigen zetten dit aldus over: Maar heeft de enige [te weten, Abraham] [dat] niet gedaan, en hij had een uitnemenden geest? Wat [heeft gedaan] de enige? hij zocht het zaad Gods. Als zijnde eerst ene tegenwerping van de Joden: heeft Abraham onze vader dat niet gedaan, dewijl hij enig zonder kinderen zijnde, benevens Sara, de huisvrouw zijner jeugd, ook Hagar tot zijne vrouw genomen heeft? nochtans had hij een voortreffelijken geest. Het antwoord is: Hij heeft dat niet gedaan. Maar wat heeft die enige, dat is, Abraham gedaan? Hij heeft het zaad Gods, dat hem beloofd was, gezocht, en Hagar, die God kende, getrouwd, niet om Sara leed en spijt aan te doen, enz."
                         },
                         {
@@ -1338,8 +1338,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Dan zal de offergave van Juda en Jeruzalem JAHWEH zoet wezen, als in de oude dagen, en als in de vorige jaren.",
-                    "html": "<span class=\"god-speaks\"><i>Dan zal de offergave van Juda en Jeruzalem JAHWEH <sup class=\"note-marker\" data-note=\"14\">14</sup>zoet wezen, <sup class=\"note-marker\" data-note=\"15\">15</sup>als in de oude dagen, en als <sup class=\"note-marker\" data-note=\"16\">16</sup>in de vorige jaren.</i></span>",
+                    "text": "Dan zal de offergave van Juda en Jeruzalem JAHWEH zoet zijn, als in de oude dagen, en als in de vorige jaren.",
+                    "html": "<span class=\"god-speaks\"><i>Dan zal de offergave van Juda en Jeruzalem JAHWEH <sup class=\"note-marker\" data-note=\"14\">14</sup>zoet zijn, <sup class=\"note-marker\" data-note=\"15\">15</sup>als in de oude dagen, en als <sup class=\"note-marker\" data-note=\"16\">16</sup>in de vorige jaren.</i></span>",
                     "sv1888": "Dan zal het spijsoffer van Juda en Jeruzalem den HEERE zoet wezen, als in de oude dagen, en als in de vorige jaren.",
                     "notes": [
                         {
@@ -1604,8 +1604,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Breng al de tienden in het schathuis, opdat er voedsel is in Mijn huis; en beproef Mij nu daarin, zegt JAHWEH van de legermachten, of Ik u dan niet opendoen zal de vensters van de hemel, en u zegen afgieten, zodat er geen schuren genoeg wezen zullen.",
-                    "html": "<span class=\"god-speaks\"><i>Breng al de tienden <sup class=\"note-marker\" data-note=\"32\">32</sup>in het schathuis, opdat er voedsel is in Mijn huis; en <sup class=\"note-marker\" data-note=\"33\">33</sup>beproef Mij nu daarin,</i></span> zegt JAHWEH van de legermachten<span class=\"god-speaks\"><i>, of Ik u dan niet <sup class=\"note-marker\" data-note=\"34\">34</sup>opendoen zal <sup class=\"note-marker\" data-note=\"35\">35</sup>de vensters van de hemel, en u <sup class=\"note-marker\" data-note=\"36\">36</sup>zegen <sup class=\"note-marker\" data-note=\"37\">37</sup>afgieten, <sup class=\"note-marker\" data-note=\"38\">38</sup>zodat er geen schuren genoeg wezen zullen.</i></span>",
+                    "text": "Breng al de tienden in het schathuis, opdat er voedsel is in Mijn huis; en beproef Mij nu daarin, zegt JAHWEH van de legermachten, of Ik u dan niet opendoen zal de vensters van de hemel, en u zegen afgieten, zodat er geen schuren genoeg zijn zullen.",
+                    "html": "<span class=\"god-speaks\"><i>Breng al de tienden <sup class=\"note-marker\" data-note=\"32\">32</sup>in het schathuis, opdat er voedsel is in Mijn huis; en <sup class=\"note-marker\" data-note=\"33\">33</sup>beproef Mij nu daarin,</i></span> zegt JAHWEH van de legermachten<span class=\"god-speaks\"><i>, of Ik u dan niet <sup class=\"note-marker\" data-note=\"34\">34</sup>opendoen zal <sup class=\"note-marker\" data-note=\"35\">35</sup>de vensters van de hemel, en u <sup class=\"note-marker\" data-note=\"36\">36</sup>zegen <sup class=\"note-marker\" data-note=\"37\">37</sup>afgieten, <sup class=\"note-marker\" data-note=\"38\">38</sup>zodat er geen <span class=\"ov-added\">schuren</span> genoeg zijn zullen.</i></span>",
                     "sv1888": "Brengt al de tienden in het schathuis, opdat er spijze zij in Mijn huis; en beproeft Mij nu daarin, zegt de HEERE der heirscharen, of Ik u dan niet opendoen zal de vensteren des hemels, en u zegen afgieten, zodat er geen schuren genoeg wezen zullen.",
                     "notes": [
                         {
@@ -1884,7 +1884,7 @@
                 {
                     "verse": 18,
                     "text": "Dan zult u opnieuw zien, het onderscheid tussen de rechtvaardige en de goddeloze, tussen die, die God dient, en die, die Hem niet dient.",
-                    "html": "<sup class=\"note-marker\" data-note=\"63\">63</sup><span class=\"god-speaks\"><i>Dan zult u opnieuw zien, het onderscheid tussen de rechtvaardige en de goddeloze, tussen die, die God dient, en die, die Hem niet dient.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"63\">63</sup><span class=\"god-speaks\"><i>Dan zult u opnieuw zien, <span class=\"ov-added\">het onderscheid</span> tussen de rechtvaardige en de goddeloze, tussen die, die God dient, en die, die Hem niet dient.</i></span>",
                     "sv1888": "Dan zult gijlieden wederom zien, het onderscheid tussen den rechtvaardige en den goddeloze, tussen dien, die God dient, en dien, die Hem niet dient.",
                     "notes": [
                         {

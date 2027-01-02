@@ -407,7 +407,7 @@
                 {
                     "verse": 10,
                     "text": "En Zijn Zoon uit de hemelen te verwachten, Die Hij uit de doden verwekt heeft, namelijk Jezus, Die ons verlost van de komende toorn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>En Zijn Zoon <sup class=\"note-marker\" data-note=\"27\">27</sup>uit de hemelen te verwachten, Die Hij uit de doden verwekt heeft, namelijk Jezus, Die ons <sup class=\"note-marker\" data-note=\"28\">28</sup>verlost van de komende <sup class=\"note-marker\" data-note=\"29\">29</sup>toorn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>En Zijn Zoon <sup class=\"note-marker\" data-note=\"27\">27</sup>uit de hemelen te verwachten, Die Hij uit de doden verwekt heeft, <span class=\"ov-added\">namelijk</span> Jezus, Die ons <sup class=\"note-marker\" data-note=\"28\">28</sup>verlost van de komende <sup class=\"note-marker\" data-note=\"29\">29</sup>toorn.",
                     "sv1888": "En Zijn Zoon uit de hemelen te verwachten, Denwelken Hij uit de doden verwekt heeft, namelijk Jezus, Die ons verlost van den toekomenden toorn.",
                     "notes": [
                         {
@@ -793,8 +793,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Zo hebben wij, tot u zeer genegen, u graag willen mededelen niet alleen het Evangelie van God, maar ook onze eigen zielen, daarom dat u ons lief geworden was.",
-                    "html": "Zo hebben wij, <sup class=\"note-marker\" data-note=\"17\">17</sup>tot u zeer genegen, u graag willen mededelen niet alleen het Evangelie van God, maar ook <sup class=\"note-marker\" data-note=\"18\">18</sup>onze eigen zielen, daarom dat u ons <sup class=\"note-marker\" data-note=\"19\">19</sup>lief geworden was.",
+                    "text": "Zo hebben wij, tot u zeer genegen, u graag willen mededelen niet alleen het Evangelie van God, maar ook onze eigen zielen, omdat u ons lief geworden was.",
+                    "html": "Zo hebben wij, <sup class=\"note-marker\" data-note=\"17\">17</sup>tot u zeer genegen, u graag willen mededelen niet alleen het Evangelie van God, maar ook <sup class=\"note-marker\" data-note=\"18\">18</sup>onze eigen zielen, omdat u ons <sup class=\"note-marker\" data-note=\"19\">19</sup>lief geworden was.",
                     "sv1888": "Alzo wij, tot u zeer genegen zijnde, hebben u gaarne willen mededelen niet alleen het Evangelie van God, maar ook onze eigen zielen, daarom dat gij ons lief geworden waart.",
                     "notes": [
                         {
@@ -1476,8 +1476,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Daarom ook, omdat ik deze begeerte niet langer kon verdragen, heb ik hem gezonden, om van uw geloof te vernemen; of niet misschien de verzoeker u zou verzocht hebben, en onze arbeid ijdel zou wezen.",
-                    "html": "Daarom ook, omdat ik <sup class=\"note-marker\" data-note=\"8\">8</sup>deze begeerte niet langer kon verdragen, heb ik <sup class=\"note-marker\" data-note=\"9\">9</sup>hem gezonden, om van uw geloof te vernemen; of niet misschien <sup class=\"note-marker\" data-note=\"10\">10</sup>de verzoeker u zou verzocht hebben, en <sup class=\"note-marker\" data-note=\"11\">11</sup>onze arbeid <sup class=\"note-marker\" data-note=\"12\">12</sup>ijdel zou wezen.",
+                    "text": "Daarom ook, omdat ik deze begeerte niet langer kon verdragen, heb ik hem gezonden, om van uw geloof te vernemen; of niet misschien de verzoeker u zou verzocht hebben, en onze arbeid ijdel zou zijn.",
+                    "html": "Daarom ook, omdat ik <sup class=\"note-marker\" data-note=\"8\">8</sup>deze begeerte niet langer kon verdragen, heb ik <sup class=\"note-marker\" data-note=\"9\">9</sup>hem gezonden, om van uw geloof te vernemen; of niet misschien <sup class=\"note-marker\" data-note=\"10\">10</sup>de verzoeker u zou verzocht hebben, en <sup class=\"note-marker\" data-note=\"11\">11</sup>onze arbeid <sup class=\"note-marker\" data-note=\"12\">12</sup>ijdel zou zijn.",
                     "sv1888": "Daarom ook deze begeerte niet langer kunnende verdragen, heb ik hem gezonden, om uw geloof te verstaan; of niet misschien de verzoeker u zou verzocht hebben, en onze arbeid ijdel zou wezen.",
                     "notes": [
                         {
@@ -2406,8 +2406,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Daarna wij, die levend overgebleven zijn, zullen samen met hen opgenomen worden in de wolken, de Heere tegemoet, in de lucht; en zo zullen wij altijd met de Heere wezen.",
-                    "html": "Daarna wij, die levend overgebleven zijn, zullen samen met hen <sup class=\"note-marker\" data-note=\"38\">38</sup>opgenomen worden <sup class=\"note-marker\" data-note=\"39\">39</sup>in de wolken, de Heere tegemoet, <sup class=\"note-marker\" data-note=\"40\">40</sup>in de lucht; en zo zullen wij altijd <sup class=\"note-marker\" data-note=\"41\">41</sup>met de Heere wezen.",
+                    "text": "Daarna wij, die levend overgebleven zijn, zullen samen met hen opgenomen worden in de wolken, de Heere tegemoet, in de lucht; en zo zullen wij altijd met de Heere zijn.",
+                    "html": "Daarna wij, die levend overgebleven zijn, zullen samen met hen <sup class=\"note-marker\" data-note=\"38\">38</sup>opgenomen worden <sup class=\"note-marker\" data-note=\"39\">39</sup>in de wolken, de Heere tegemoet, <sup class=\"note-marker\" data-note=\"40\">40</sup>in de lucht; en zo zullen wij altijd <sup class=\"note-marker\" data-note=\"41\">41</sup>met de Heere zijn.",
                     "sv1888": "Daarna wij, die levend overgebleven zijn, zullen te zamen met hen opgenomen worden in de wolken, den Heere tegemoet, in de lucht; en alzo zullen wij altijd met den Heere wezen.",
                     "notes": [
                         {
@@ -3239,7 +3239,7 @@
                 {
                     "verse": 18,
                     "text": "Dank God in alles; want dit is de wil van God in Christus Jezus over u.",
-                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup>Dank God <sup class=\"note-marker\" data-note=\"38\">38</sup>in alles; want dit <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"39\">39</sup>de wil van God in Christus Jezus over u.",
+                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup>Dank <span class=\"ov-added\">God</span> <sup class=\"note-marker\" data-note=\"38\">38</sup>in alles; want dit <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"39\">39</sup>de wil van God in Christus Jezus over u.",
                     "sv1888": "Dankt God in alles; want dit is de wil van God in Christus Jezus over u.",
                     "notes": [
                         {

@@ -426,7 +426,7 @@
                 {
                     "verse": 16,
                     "text": "En ik gebood uw rechters in die tijd, en zei: Hoor de verschillen tussen uw broers, en richt recht tussen de man en tussen zijn broer, en tussen zijn vreemdeling.",
-                    "html": "En ik gebood uw rechters in die tijd, en zei: <sup class=\"note-marker\" data-note=\"34\">34</sup>Hoor de verschillen tussen uw broers, <sup class=\"note-marker\" data-note=\"d\">d</sup>en richt recht tussen de man en tussen zijn broer, en tussen <sup class=\"note-marker\" data-note=\"35\">35</sup>zijn vreemdeling.",
+                    "html": "En ik gebood uw rechters in die tijd, en zei: <sup class=\"note-marker\" data-note=\"34\">34</sup>Hoor <span class=\"ov-added\">de verschillen</span> tussen uw broers, <sup class=\"note-marker\" data-note=\"d\">d</sup>en richt recht tussen de man en tussen zijn broer, en tussen <sup class=\"note-marker\" data-note=\"35\">35</sup>zijn vreemdeling.",
                     "sv1888": "En ik gebood uw rechters ter zelfder tijd, zeggende: Hoort de verschillen tussen uw broederen, en richt recht tussen den man en tussen zijn broeder, en tussen deszelfs vreemdeling.",
                     "notes": [
                         {
@@ -3133,8 +3133,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Zo roep ik vandaag de hemel en de aarde tot getuige tegen u, dat u voorzeker spoedig zult omkomen van dat land waar u over de Jordaan naar toe trekt, om dat te erven; u zult uw dagen daarin niet verlengen, maar geheel vernietigd worden.",
-                    "html": "Zo roep ik vandaag de <sup class=\"note-marker\" data-note=\"29\">29</sup>hemel en de aarde tot getuige tegen u, dat u <sup class=\"note-marker\" data-note=\"30\">30</sup>voorzeker spoedig zult omkomen van dat land waar u over de Jordaan naar toe trekt, om dat te erven; u zult uw dagen daarin niet verlengen, maar <sup class=\"note-marker\" data-note=\"31\">31</sup>geheel vernietigd worden.",
+                    "text": "Zo roep ik vandaag de hemel en de aarde tot getuige tegen u, dat u vast en zeker spoedig zult omkomen van dat land waar u over de Jordaan naar toe trekt, om dat te erven; u zult uw dagen daarin niet verlengen, maar geheel vernietigd worden.",
+                    "html": "Zo roep ik vandaag de <sup class=\"note-marker\" data-note=\"29\">29</sup>hemel en de aarde tot getuige tegen u, dat u <sup class=\"note-marker\" data-note=\"30\">30</sup>vast en zeker spoedig zult omkomen van dat land waar u over de Jordaan naar toe trekt, om dat te erven; u zult uw dagen daarin niet verlengen, maar <sup class=\"note-marker\" data-note=\"31\">31</sup>geheel vernietigd worden.",
                     "sv1888": "Zo roep ik heden den hemel en de aarde tot getuigen tegen ulieden, dat gij voorzeker haast zult omkomen van dat land, waar gij over de Jordaan naar toe trekt, om dat te erven; gij zult uw dagen daarin niet verlengen, maar ganselijk verdelgd worden.",
                     "notes": [
                         {
@@ -3146,7 +3146,7 @@
                         {
                             "marker": "30",
                             "kind": "explanatory",
-                            "text": "voorzeker … omkomen: Hebreeuws, omkomende omkomen.",
+                            "text": "vast en zeker … omkomen: Hebreeuws, omkomende omkomen.",
                             "sv1888": "voorzeker … omkomen: Hebreeuws, omkomende omkomen."
                         },
                         {
@@ -3283,8 +3283,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Want, vraag toch naar de vorige dagen, die voor u geweest zijn, van die dag af dat God de mens op de aarde geschapen heeft, van het ene einde van de hemel tot aan het andere einde van de hemel, of zulk een groot ding gebeurd of gehoord is, als dit:",
-                    "html": "Want, vraag toch naar de vorige dagen, die voor u geweest zijn, van die dag af dat God de mens op de aarde geschapen heeft, van het <sup class=\"note-marker\" data-note=\"38\">38</sup>ene einde van de hemel tot aan het andere einde van de hemel, of zulk een groot ding gebeurd of gehoord is, als dit:",
+                    "text": "Want, vraag toch naar de vorige dagen, die voor u geweest zijn, van die dag af dat God de mens op de aarde geschapen heeft, van het ene einde van de hemel tot aan het andere einde van de hemel, of zo'n groot ding gebeurd of gehoord is, als dit:",
+                    "html": "Want, vraag toch naar de vorige dagen, die voor u geweest zijn, van die dag af dat God de mens op de aarde geschapen heeft, van het <sup class=\"note-marker\" data-note=\"38\">38</sup>ene einde van de hemel tot aan het <span class=\"ov-added\">andere</span> einde van de hemel, of zo'n groot ding gebeurd of gehoord is, als dit:",
                     "sv1888": "Want, vraag toch naar de vorige dagen, die voor u geweest zijn, van dien dag af, dat God den mens op de aarde geschapen heeft, van het ene einde des hemels tot aan het andere einde des hemels, of zulk een groot ding geschied of gehoord zij, als dit:",
                     "notes": [
                         {
@@ -4123,8 +4123,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Maar de zevende dag is de sabbat van JAHWEH, van uw God; dan zult u geen werk doen, u, noch uw zoon, noch uw dochter, noch uw dienaar, noch uw dienstmaagd, noch uw os, noch uw ezel, noch een van uw vee, noch de vreemdeling die in uw poorten is; opdat uw dienaar, en uw dienstmaagd rusten, zoals u.",
-                    "html": "<span class=\"god-speaks\"><i>Maar de zevende dag is de sabbat van JAHWEH, van uw God; dan zult u geen werk doen, u, noch uw zoon, noch uw dochter, noch uw dienaar, noch uw dienstmaagd, noch uw os, noch uw ezel, noch een van uw vee, noch de vreemdeling die in uw poorten is; opdat uw dienaar, en uw dienstmaagd rusten, zoals u.</i></span>",
+                    "text": "Maar de zevende dag is de sabbat van JAHWEH, van uw God; dan zult u geen werk doen, u, noch uw zoon, noch uw dochter, noch uw dienaar, noch uw dienares, noch uw os, noch uw ezel, noch een van uw vee, noch de vreemdeling die in uw poorten is; opdat uw dienaar, en uw dienares rusten, zoals u.",
+                    "html": "<span class=\"god-speaks\"><i>Maar de zevende dag is de sabbat van JAHWEH, van uw God; dan zult u geen werk doen, u, noch uw zoon, noch uw dochter, noch uw dienaar, noch uw dienares, noch uw os, noch uw ezel, noch een van uw vee, noch de vreemdeling die in uw poorten is; opdat uw dienaar, en uw dienares rusten, zoals u.</i></span>",
                     "sv1888": "Maar de zevende dag is de sabbat des HEEREN, uws Gods; dan zult gij geen werk doen, gij, noch uw zoon, noch uw dochter, noch uw dienstknecht, noch uw dienstmaagd, noch uw os, noch uw ezel, noch enig van uw vee, noch de vreemdeling, die in uw poorten is; opdat uw dienstknecht, en uw dienstmaagd ruste, gelijk als gij.",
                     "notes": [],
                     "references": []
@@ -4279,8 +4279,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "En u zult niet begeren de vrouw van uw naaste; en u zult niet belust zijn op het huis van uw naaste, zijn akker, noch zijn dienaar, noch zijn dienstmaagd, zijn os, noch zijn ezel, noch iets dat van uw naaste is.",
-                    "html": "<span class=\"god-speaks\"><i>En u zult niet begeren <sup class=\"note-marker\" data-note=\"17\">17</sup>de vrouw van uw naaste; en u <sup class=\"note-marker\" data-note=\"l\">l</sup>zult niet belust zijn op het huis van uw naaste, zijn akker, noch zijn dienaar, noch zijn dienstmaagd, zijn os, noch zijn ezel, noch iets dat van uw naaste is.</i></span>",
+                    "text": "En u zult niet begeren de vrouw van uw naaste; en u zult niet belust zijn op het huis van uw naaste, zijn akker, noch zijn dienaar, noch zijn dienares, zijn os, noch zijn ezel, noch iets dat van uw naaste is.",
+                    "html": "<span class=\"god-speaks\"><i>En u zult niet begeren <sup class=\"note-marker\" data-note=\"17\">17</sup>de vrouw van uw naaste; en u <sup class=\"note-marker\" data-note=\"l\">l</sup>zult niet belust zijn op het huis van uw naaste, zijn akker, noch zijn dienaar, noch zijn dienares, zijn os, noch zijn ezel, noch iets dat van uw naaste is.</i></span>",
                     "sv1888": "En gij zult niet begeren uws naasten vrouw; en gij zult u niet laten gelusten uws naasten huis, zijn akker, noch zijn dienstknecht, noch zijn dienstmaagd, zijn os, noch zijn ezel, noch iets, dat uws naasten is.",
                     "notes": [
                         {
@@ -4442,14 +4442,14 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Och, dat zij zulk een hart hadden, om Mij te vrezen, en al Mijn geboden altijd te onderhouden; opdat het hun en hun kinderen goed zou gaan in eeuwigheid!",
-                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"god-speaks\"><i>Och, dat zij zulk een hart hadden, om Mij te vrezen, en al Mijn geboden altijd te onderhouden; opdat het hun en hun kinderen goed zou gaan in eeuwigheid!</i></span>",
+                    "text": "Och, dat zij zo'n hart hadden, om Mij te vrezen, en al Mijn geboden altijd te onderhouden; opdat het hun en hun kinderen goed zou gaan in eeuwigheid!",
+                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup><span class=\"god-speaks\"><i>Och, dat zij zo'n hart hadden, om Mij te vrezen, en al Mijn geboden altijd te onderhouden; opdat het hun en hun kinderen goed zou gaan in eeuwigheid!</i></span>",
                     "sv1888": "Och, dat zij zulk een hart hadden, om Mij te vrezen, en al Mijn geboden te allen dage te onderhouden; opdat het hun en hun kinderen welging in eeuwigheid!",
                     "notes": [
                         {
                             "marker": "23",
                             "kind": "explanatory",
-                            "text": "Och, dat zij zulk een hart hadden: Hebreeuws, wie zal geven, dat zij dit hun hart hebben, enz. Dit is een menselijke manier van wensen, zoals elders dikwijls, die van God gebruikt wordt, om te tonen dat zulk een hart Hem aangenaam is. Zo plegen mensen te wensen naar dingen, die hun aangenaam zijn. Anders is God almachtig, Hij doet wat Hij wil en is aan geen zulke beweging onderworpen. Vergelijk Richt. 9:29; 2 Sam. 18:33; Job 6:8, en Job 11:5, enz.",
+                            "text": "Och, dat zij zo'n hart hadden: Hebreeuws, wie zal geven, dat zij dit hun hart hebben, enz. Dit is een menselijke manier van wensen, zoals elders dikwijls, die van God gebruikt wordt, om te tonen dat zo'n hart Hem aangenaam is. Zo plegen mensen te wensen naar dingen, die hun aangenaam zijn. Anders is God almachtig, Hij doet wat Hij wil en is aan geen zulke beweging onderworpen. Vergelijk Richt. 9:29; 2 Sam. 18:33; Job 6:8, en Job 11:5, enz.",
                             "sv1888": "Och, dat zij zulk een hart hadden: Hebreeuws, wie zal geven, dat zij dit hun hart hebben, enz.; een menselijke manier van wensen, gelijk elders dikwijls, die van God gebruikt wordt, om te tonen dat zulk een hart Hem aangenaam is; gelijk mensen plegen te wensen naar dingen, die hun aangenaam zijn. Anders is God almachtig, doende wat Hij wil en aan geen zulke beweging onderworpen. Vergelijk Richt. 9:29; 2 Sam. 18:33; Job 6:8, en Job 11:5, enz. Richteren 9:29: Och, dat dit volk in mijn hand ware! ik zoude Abimelech wel verdrijven. En tot Abimelech zeide hij: Vermeerder uw heir, en trek uit. 2 Samuël 18:33: Toen werd de koning zeer beroerd, en ging op naar de opperzaal der poort, en weende; en in zijn gaan zeide hij alzo: Mijn zoon Absalom, mijn zoon, mijn zoon Absalom! Och, dat ik, ik voor u gestorven ware, Absalom, mijn zoon, mijn zoon! Job 6:8: Och, of mijn begeerte kwame, en dat God mijn verwachting gave; Job 11:5: Maar gewisselijk, och, of God sprak, en Zijn lippen tegen u opende;"
                         }
                     ],
@@ -5043,8 +5043,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Wanneer JAHWEH, uw God, u zal gebracht hebben in het land waar u naar toe gaat, om dat te erven; en Hij vele volken voor uw aangezicht zal hebben uitgeworpen, de Hethieten, en de Girgasieten, en de Amorieten, en de Kanaänieten, en de Ferezieten, en de Hevieten, en de Jebusieten, zeven volken, die meerder en machtiger zijn dan u;",
-                    "html": "Wanneer JAHWEH, uw God, u zal gebracht hebben in het land waar u naar toe gaat, om dat te erven; en Hij <sup class=\"note-marker\" data-note=\"a\">a</sup>vele volken voor uw aangezicht zal hebben uitgeworpen, de <sup class=\"note-marker\" data-note=\"1\">1</sup>Hethieten, en de Girgasieten, en de Amorieten, en de Kanaänieten, en de Ferezieten, en de Hevieten, en de Jebusieten, zeven volken, die meerder en machtiger zijn dan u;",
+                    "text": "Wanneer JAHWEH, uw God, u zal gebracht hebben in het land waar u naar toe gaat, om dat te erven; en Hij vele volken voor uw aangezicht zal hebben uitgeworpen, de Hethieten, en de Girgasieten, en de Amorieten, en de Kanaänieten, en de Ferezieten, en de Hevieten, en de Jebusieten, zeven volken, die talrijker en machtiger zijn dan u;",
+                    "html": "Wanneer JAHWEH, uw God, u zal gebracht hebben in het land waar u naar toe gaat, om dat te erven; en Hij <sup class=\"note-marker\" data-note=\"a\">a</sup>vele volken voor uw aangezicht zal hebben uitgeworpen, de <sup class=\"note-marker\" data-note=\"1\">1</sup>Hethieten, en de Girgasieten, en de Amorieten, en de Kanaänieten, en de Ferezieten, en de Hevieten, en de Jebusieten, zeven volken, die talrijker en machtiger zijn dan u;",
                     "sv1888": "Wanneer u de HEERE, uw God, zal gebracht hebben in het land, waar gij naar toe gaat, om dat te erven; en Hij vele volken voor uw aangezicht zal hebben uitgeworpen, de Hethieten, en de Girgasieten, en de Amorieten, en de Kanaänieten, en de Ferezieten, en de Hevieten, en de Jebusieten, zeven volken, die meerder en machtiger zijn dan gij;",
                     "notes": [
                         {
@@ -5506,8 +5506,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Zo u in uw hart zei: Deze volken zijn meerder dan ik; hoe zou ik hen uit de bezitting kunnen verdrijven?",
-                    "html": "<sup class=\"note-marker\" data-note=\"14\">14</sup>Zo u in uw hart zei: Deze volken zijn meerder dan ik; hoe zou ik hen uit de bezitting kunnen verdrijven?",
+                    "text": "Zo u in uw hart zei: Deze volken zijn talrijker dan ik; hoe zou ik hen uit de bezitting kunnen verdrijven?",
+                    "html": "<sup class=\"note-marker\" data-note=\"14\">14</sup>Zo u in uw hart zei: Deze volken zijn talrijker dan ik; hoe zou ik hen uit de bezitting kunnen verdrijven?",
                     "sv1888": "Zo gij in uw hart zeidet: Deze volken zijn meerder dan ik; hoe zou ik hen uit de bezitting kunnen verdrijven?",
                     "notes": [
                         {
@@ -6183,8 +6183,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Maar als het gebeurt, dat u JAHWEH, uw God, geheel vergeet, en andere goden navolgt, en hen dient, en u daarvoor buigt, zo betuig ik vandaag tegen u, dat u voorzeker zult vergaan.",
-                    "html": "Maar als het gebeurt, dat u JAHWEH, uw God, <sup class=\"note-marker\" data-note=\"25\">25</sup>geheel vergeet, en andere goden navolgt, en hen dient, en u daarvoor buigt, zo betuig ik vandaag tegen u, dat u <sup class=\"note-marker\" data-note=\"26\">26</sup>voorzeker zult vergaan.",
+                    "text": "Maar als het gebeurt, dat u JAHWEH, uw God, geheel vergeet, en andere goden navolgt, en hen dient, en u daarvoor buigt, zo betuig ik vandaag tegen u, dat u vast en zeker zult vergaan.",
+                    "html": "Maar als het gebeurt, dat u JAHWEH, uw God, <sup class=\"note-marker\" data-note=\"25\">25</sup>geheel vergeet, en andere goden navolgt, en hen dient, en u daarvoor buigt, zo betuig ik vandaag tegen u, dat u <sup class=\"note-marker\" data-note=\"26\">26</sup>vast en zeker zult vergaan.",
                     "sv1888": "Maar indien het geschiedt, dat gij den HEERE, uw God, ganselijk vergeet, en andere goden navolgt, en hen dient, en u voor dezelve buigt, zo betuig ik heden tegen u, dat gij voorzeker zult vergaan.",
                     "notes": [
                         {
@@ -6196,7 +6196,7 @@
                         {
                             "marker": "26",
                             "kind": "explanatory",
-                            "text": "voorzeker zult vergaan: Hebreeuws, vergaande vergaan zult.",
+                            "text": "vast en zeker zult vergaan: Hebreeuws, vergaande vergaan zult.",
                             "sv1888": "voorzeker zult vergaan: Hebreeuws, vergaande vergaan zult."
                         }
                     ],
@@ -6687,8 +6687,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Laat van Mij af, dat Ik hen vernietige, en hun naam van onder de hemel uitdoe; en Ik zal u tot een machtiger en meerder volk maken, dan dit is.",
-                    "html": "<sup class=\"note-marker\" data-note=\"19\">19</sup><sup class=\"note-marker\" data-note=\"i\">i</sup><span class=\"god-speaks\"><i>Laat van Mij af, dat Ik hen vernietige, en hun naam van onder de hemel uitdoe; en Ik zal u tot een machtiger en meerder volk maken, dan dit is.</i></span>",
+                    "text": "Laat van Mij af, dat Ik hen vernietige, en hun naam van onder de hemel uitdoe; en Ik zal u tot een machtiger en talrijker volk maken, dan dit is.",
+                    "html": "<sup class=\"note-marker\" data-note=\"19\">19</sup><sup class=\"note-marker\" data-note=\"i\">i</sup><span class=\"god-speaks\"><i>Laat van Mij af, dat Ik hen vernietige, en hun naam van onder de hemel uitdoe; en Ik zal u tot een machtiger en talrijker volk maken, dan dit is.</i></span>",
                     "sv1888": "Laat van Mij af, dat Ik hen verdelge, en hun naam van onder den hemel uitdoe; en Ik zal u tot een machtiger en meerder volk maken, dan dit is.",
                     "notes": [
                         {
@@ -8522,8 +8522,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "U zult geheel vernielen al de plaatsen, alwaar de volken die u zult erven, hun goden gediend hebben; op de hoge bergen, en op de heuvels, en onder alle groene boom.",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>U zult <sup class=\"note-marker\" data-note=\"1\">1</sup>geheel vernielen <sup class=\"note-marker\" data-note=\"2\">2</sup>al de plaatsen, alwaar de volken <sup class=\"note-marker\" data-note=\"3\">3</sup>die u zult erven, hun goden gediend hebben; op de <sup class=\"note-marker\" data-note=\"4\">4</sup>hoge bergen, en op de heuvels, en onder <sup class=\"note-marker\" data-note=\"5\">5</sup>alle <sup class=\"note-marker\" data-note=\"6\">6</sup>groene boom.",
+                    "text": "U zult geheel vernielen al de plaatsen, waar de volken die u zult erven, hun goden gediend hebben; op de hoge bergen, en op de heuvels, en onder alle groene boom.",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>U zult <sup class=\"note-marker\" data-note=\"1\">1</sup>geheel vernielen <sup class=\"note-marker\" data-note=\"2\">2</sup>al de plaatsen, waar de volken <sup class=\"note-marker\" data-note=\"3\">3</sup>die u zult erven, hun goden gediend hebben; op de <sup class=\"note-marker\" data-note=\"4\">4</sup>hoge bergen, en op de heuvels, en onder <sup class=\"note-marker\" data-note=\"5\">5</sup>alle <sup class=\"note-marker\" data-note=\"6\">6</sup>groene boom.",
                     "sv1888": "Gij zult ganselijk vernielen al de plaatsen, alwaar de volken, die gij zult erven, hun goden gediend hebben; op de hoge bergen, en op de heuvelen, en onder allen groenen boom.",
                     "notes": [
                         {
@@ -8928,8 +8928,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Maar u zult dat eten voor het aangezicht van JAHWEH, van uw God, in de plaats die JAHWEH, uw God, verkiezen zal, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienstmaagd, en de Leviet die in uw poorten is; en u zult vrolijk zijn voor het aangezicht van JAHWEH, van uw God, over alles waaraan u uw handen geslagen hebt.",
-                    "html": "Maar u zult dat eten voor het aangezicht van JAHWEH, van uw God, in de plaats die JAHWEH, uw God, verkiezen zal, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienstmaagd, en de Leviet die in uw poorten is; en u zult vrolijk zijn voor het aangezicht van JAHWEH, van uw God, over alles <sup class=\"note-marker\" data-note=\"23\">23</sup>waaraan u uw handen geslagen hebt.",
+                    "text": "Maar u zult dat eten voor het aangezicht van JAHWEH, van uw God, in de plaats die JAHWEH, uw God, verkiezen zal, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienares, en de Leviet die in uw poorten is; en u zult vrolijk zijn voor het aangezicht van JAHWEH, van uw God, over alles waaraan u uw handen geslagen hebt.",
+                    "html": "Maar u zult dat eten voor het aangezicht van JAHWEH, van uw God, in de plaats die JAHWEH, uw God, verkiezen zal, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienares, en de Leviet die in uw poorten is; en u zult vrolijk zijn voor het aangezicht van JAHWEH, van uw God, over alles <sup class=\"note-marker\" data-note=\"23\">23</sup>waaraan u uw handen geslagen hebt.",
                     "sv1888": "Maar gij zult dat eten voor het aangezicht des HEEREN, uws Gods, in de plaats, die de HEERE, uw God, verkiezen zal, gij, en uw zoon, en uw dochter, en uw dienstknecht, en uw dienstmaagd, en de Leviet, die in uw poorten is; en gij zult vrolijk zijn voor het aangezicht des HEEREN, uws Gods, over alles, waaraan gij uw handen geslagen hebt.",
                     "notes": [
                         {
@@ -9488,8 +9488,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Zo zult u onderzoeken, en naspeuren, en wel navragen; en zie, het is de waarheid, de zaak is zeker, zulk een gruwel is in het midden van u gedaan;",
-                    "html": "Zo zult u onderzoeken, en naspeuren, en wel navragen; en zie, het is de waarheid, de zaak is zeker, zulk een gruwel is in het midden van u gedaan;",
+                    "text": "Zo zult u onderzoeken, en naspeuren, en wel navragen; en zie, het is de waarheid, de zaak is zeker, zo'n gruwel is in het midden van u gedaan;",
+                    "html": "Zo zult u onderzoeken, en naspeuren, en wel navragen; en zie, het is de waarheid, de zaak is zeker, zo'n gruwel is in het midden van u gedaan;",
                     "sv1888": "Zo zult gij onderzoeken, en naspeuren, en wel navragen; en ziet, het is de waarheid, de zaak is zeker, zulk een gruwel is in het midden van u gedaan;",
                     "notes": [],
                     "references": []
@@ -9737,7 +9737,7 @@
                 {
                     "verse": 7,
                     "text": "Maar deze zult u niet eten, van degenen die alleen herkauwen, of van degenen die alleen gespleten hoeven hebben: de kameel, en de haas, en het konijn; want deze herkauwen wel, maar zij hebben geen gespleten hoeven; onrein zullen zij u zijn.",
-                    "html": "Maar deze zult u niet eten, van degenen die alleen herkauwen, of van degenen die alleen gespleten hoeven hebben: de kameel, en de haas, en het konijn; want deze herkauwen wel, maar zij hebben geen gespleten hoeven; onrein zullen zij u zijn.",
+                    "html": "Maar deze zult u niet eten, van degenen die <span class=\"ov-added\">alleen</span> herkauwen, of van degenen die alleen gespleten hoeven hebben: de kameel, en de haas, en het konijn; want deze herkauwen wel, maar zij hebben geen gespleten hoeven; onrein zullen zij u zijn.",
                     "sv1888": "Maar deze zult gij niet eten, van degenen, die alleen herkauwen, of van degenen, die den gekloofden klauw alleen verdelen: den kemel, en den haas, en het konijn; want deze herkauwen wel, maar zij verdelen den klauw niet; onrein zullen zij ulieden zijn.",
                     "notes": [],
                     "references": []
@@ -10114,7 +10114,7 @@
         },
         {
             "chapter": 15,
-            "summary": "Wanneer en hoe zij het vrijjaar moesten houden, vers 1, enz. Een ernstig bevel om voor de armen in Israël te zorgen, met belofte van Gods zegen, 7. Over de vrijlating van de gekochte Hebreeuwse knechten en dienstmaagden, en hoe men met hen moest handelen indien zij wilden blijven, 12. Over het heiligen van het eerstgeboren vee, 19.",
+            "summary": "Wanneer en hoe zij het vrijjaar moesten houden, vers 1, enz. Een ernstig bevel om voor de armen in Israël te zorgen, met belofte van Gods zegen, 7. Over de vrijlating van de gekochte Hebreeuwse knechten en dienaressen, en hoe men met hen moest handelen indien zij wilden blijven, 12. Over het heiligen van het eerstgeboren vee, 19.",
             "headings": [
                 {
                     "verse": 1,
@@ -10570,8 +10570,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Zo zult u een priem nemen, en steken in zijn oor en in de deur, en hij zal eeuwig uw dienaar zijn; en aan uw dienstmaagd zult u ook zo doen.",
-                    "html": "Zo zult u <sup class=\"note-marker\" data-note=\"f\">f</sup>een priem nemen, en <sup class=\"note-marker\" data-note=\"34\">34</sup>steken in zijn oor en in de deur, en hij zal <sup class=\"note-marker\" data-note=\"35\">35</sup>eeuwig uw dienaar zijn; en aan uw dienstmaagd zult u ook zo doen.",
+                    "text": "Zo zult u een priem nemen, en steken in zijn oor en in de deur, en hij zal eeuwig uw dienaar zijn; en aan uw dienares zult u ook zo doen.",
+                    "html": "Zo zult u <sup class=\"note-marker\" data-note=\"f\">f</sup>een priem nemen, en <sup class=\"note-marker\" data-note=\"34\">34</sup>steken in zijn oor en in de deur, en hij zal <sup class=\"note-marker\" data-note=\"35\">35</sup>eeuwig uw dienaar zijn; en aan uw dienares zult u ook zo doen.",
                     "sv1888": "Zo zult gij een priem nemen, en steken in zijn oor en in de deur, en hij zal eeuwiglijk uw dienstknecht zijn; en aan uw dienstmaagd zult gij ook alzo doen.",
                     "notes": [
                         {
@@ -11080,8 +11080,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Daarna zult u voor JAHWEH, uw God, het wekenfeest houden; het zal een vrijwillige schatting van uw hand zijn, dat u geven zult, naardat JAHWEH, uw God, u zal gezegend hebben.",
-                    "html": "Daarna zult u voor JAHWEH, uw God, het <sup class=\"note-marker\" data-note=\"18\">18</sup>wekenfeest houden; het zal een <sup class=\"note-marker\" data-note=\"19\">19</sup>vrijwillige schatting van uw hand zijn, dat u geven zult, naardat JAHWEH, uw God, u zal gezegend hebben.",
+                    "text": "Daarna zult u voor JAHWEH, uw God, het wekenfeest houden; het zal een vrijwillige schatting van uw hand zijn, dat u geven zult, naarmate JAHWEH, uw God, u zal gezegend hebben.",
+                    "html": "Daarna zult u voor JAHWEH, uw God, het <sup class=\"note-marker\" data-note=\"18\">18</sup>wekenfeest houden; het zal een <sup class=\"note-marker\" data-note=\"19\">19</sup>vrijwillige schatting van uw hand zijn, dat u geven zult, naarmate JAHWEH, uw God, u zal gezegend hebben.",
                     "sv1888": "Daarna zult gij den HEERE, uw God, het feest der weken houden; het zal een vrijwillige schatting uwer hand zijn, dat gij geven zult, naardat u de HEERE, uw God, zal gezegend hebben.",
                     "notes": [
                         {
@@ -11101,8 +11101,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En u zult vrolijk zijn voor het aangezicht van JAHWEH, van uw God, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienstmaagd, en de Leviet die in uw poorten is, en de vreemdeling, en de wees, en de weduwe, die in het midden van u zijn; in de plaats die JAHWEH, uw God, zal verkiezen, om Zijn Naam daar te doen wonen.",
-                    "html": "En u zult vrolijk zijn voor het aangezicht van JAHWEH, van uw God, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienstmaagd, en de Leviet die in uw poorten is, en de vreemdeling, en de wees, en de weduwe, die in het midden van u zijn; in de plaats die JAHWEH, uw God, zal verkiezen, om Zijn Naam daar te doen wonen.",
+                    "text": "En u zult vrolijk zijn voor het aangezicht van JAHWEH, van uw God, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienares, en de Leviet die in uw poorten is, en de vreemdeling, en de wees, en de weduwe, die in het midden van u zijn; in de plaats die JAHWEH, uw God, zal verkiezen, om Zijn Naam daar te doen wonen.",
+                    "html": "En u zult vrolijk zijn voor het aangezicht van JAHWEH, van uw God, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienares, en de Leviet die in uw poorten is, en de vreemdeling, en de wees, en de weduwe, die in het midden van u zijn; in de plaats die JAHWEH, uw God, zal verkiezen, om Zijn Naam daar te doen wonen.",
                     "sv1888": "En gij zult vrolijk zijn voor het aangezicht des HEEREN, uws Gods, gij, en uw zoon, en uw dochter, en uw dienstknecht, en uw dienstmaagd, en de Leviet, die in uw poorten is, en de vreemdeling, en de wees, en de weduwe, die in het midden van u zijn; in de plaats, die de HEERE, uw God, zal verkiezen, om Zijnen Naam aldaar te doen wonen.",
                     "notes": [],
                     "references": []
@@ -11153,8 +11153,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En u zult vrolijk zijn op uw feest, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienstmaagd, en de Leviet, en de vreemdeling, en de wees, en de weduwe, die in uw poorten zijn.",
-                    "html": "En u zult vrolijk zijn op uw feest, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienstmaagd, en de Leviet, en de vreemdeling, en de wees, en de weduwe, die in uw poorten zijn.",
+                    "text": "En u zult vrolijk zijn op uw feest, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienares, en de Leviet, en de vreemdeling, en de wees, en de weduwe, die in uw poorten zijn.",
+                    "html": "En u zult vrolijk zijn op uw feest, u, en uw zoon, en uw dochter, en uw dienaar, en uw dienares, en de Leviet, en de vreemdeling, en de wees, en de weduwe, die in uw poorten zijn.",
                     "sv1888": "En gij zult vrolijk zijn op uw feest, gij, en uw zoon, en uw dochter, en uw dienstknecht, en uw dienstmaagd, en de Leviet, en de vreemdeling, en de wees, en de weduwe, die in uw poorten zijn.",
                     "notes": [],
                     "references": []
@@ -11479,8 +11479,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En het wordt u aangezegd, en u hoort het; zo zult u het wel onderzoeken; en zie, het is de waarheid, de zaak is zeker, zulk een gruwel is in Israël gedaan;",
-                    "html": "En het wordt u aangezegd, en u hoort het; zo zult u het wel onderzoeken; en zie, het is de waarheid, de zaak is zeker, zulk een gruwel is in Israël gedaan;",
+                    "text": "En het wordt u aangezegd, en u hoort het; zo zult u het wel onderzoeken; en zie, het is de waarheid, de zaak is zeker, zo'n gruwel is in Israël gedaan;",
+                    "html": "En het wordt u aangezegd, en u hoort het; zo zult u het wel onderzoeken; en zie, het is de waarheid, de zaak is zeker, zo'n gruwel is in Israël gedaan;",
                     "sv1888": "En het wordt u aangezegd, en gij hoort het; zo zult gij het wel onderzoeken; en ziet, het is de waarheid, de zaak is zeker, zulk een gruwel is in Israël gedaan;",
                     "notes": [],
                     "references": []
@@ -11488,7 +11488,7 @@
                 {
                     "verse": 5,
                     "text": "Zo zult u die man of die vrouw, die dit boze stuk gedaan hebben, tot uw poorten uitbrengen, die man zeg ik, of die vrouw; en u zult hen met stenen stenigen, dat zij sterven.",
-                    "html": "Zo zult u die man of die vrouw, die dit boze <sup class=\"note-marker\" data-note=\"7\">7</sup>stuk gedaan hebben, tot uw <sup class=\"note-marker\" data-note=\"8\">8</sup>poorten uitbrengen, die man zeg ik, of die vrouw; en u zult hen met stenen stenigen, dat zij sterven.",
+                    "html": "Zo zult u die man of die vrouw, die dit boze <sup class=\"note-marker\" data-note=\"7\">7</sup>stuk gedaan hebben, tot uw <sup class=\"note-marker\" data-note=\"8\">8</sup>poorten uitbrengen, die man <span class=\"ov-added\">zeg ik</span>, of die vrouw; en u zult hen met stenen stenigen, dat zij sterven.",
                     "sv1888": "Zo zult gij dien man of die vrouw, die ditzelve boze stuk gedaan hebben, tot uw poorten uitbrengen, dien man zeg ik, of die vrouw; en gij zult hen met stenen stenigen, dat zij sterven.",
                     "notes": [
                         {
@@ -12010,8 +12010,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Verder wanneer een Leviet zal komen uit één van uw poorten, uit geheel Israël, alwaar hij woont, en hij komt naar alle begeerte van zijn ziel, tot de plaats die JAHWEH zal hebben gekozen;",
-                    "html": "Verder wanneer een Leviet zal komen uit één van uw poorten, uit geheel Israël, alwaar hij woont, en hij komt naar alle begeerte van zijn ziel, tot de plaats die JAHWEH zal hebben gekozen;",
+                    "text": "Verder wanneer een Leviet zal komen uit één van uw poorten, uit geheel Israël, waar hij woont, en hij komt naar alle begeerte van zijn ziel, tot de plaats die JAHWEH zal hebben gekozen;",
+                    "html": "Verder wanneer een Leviet zal komen uit één van uw poorten, uit geheel Israël, waar hij woont, en hij komt naar alle begeerte van zijn ziel, tot de plaats die JAHWEH zal hebben gekozen;",
                     "sv1888": "Voorts wanneer een Leviet zal komen uit een uwer poorten, uit gans Israël, alwaar hij woont, en hij komt naar alle begeerte zijner ziel, tot de plaats, die de HEERE zal hebben verkoren;",
                     "notes": [],
                     "references": []
@@ -13048,8 +13048,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Wanneer u zult uittrekken tot de strijd tegen uw vijanden, en zult zien paarden en wagens, een volk, meerder dan u, zo zult u voor hen niet vrezen; want JAHWEH, uw God, is met u, Die u uit Egypteland heeft opgevoerd.",
-                    "html": "Wanneer u zult uittrekken tot de strijd tegen uw vijanden, en zult zien paarden en wagens, een volk, meerder dan u, zo zult u voor hen niet vrezen; want JAHWEH, uw God, is met u, Die u uit Egypteland heeft opgevoerd.",
+                    "text": "Wanneer u zult uittrekken tot de strijd tegen uw vijanden, en zult zien paarden en wagens, een volk, talrijker dan u, zo zult u voor hen niet vrezen; want JAHWEH, uw God, is met u, Die u uit Egypteland heeft opgevoerd.",
+                    "html": "Wanneer u zult uittrekken tot de strijd tegen uw vijanden, en zult zien paarden en wagens, een volk, talrijker dan u, zo zult u voor hen niet vrezen; want JAHWEH, uw God, is met u, Die u uit Egypteland heeft opgevoerd.",
                     "sv1888": "Wanneer gij zult uittrekken tot den strijd tegen uw vijanden, en zult zien paarden en wagenen, een volk, meerder dan gij, zo zult gij voor hen niet vrezen; want de HEERE, uw God, is met u, Die u uit Egypteland heeft opgevoerd.",
                     "notes": [],
                     "references": []
@@ -13600,8 +13600,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En het zal gebeuren, als u geen behagen in haar hebt, dat u haar zult laten gaan naar haar begeerte; maar u zult haar in geen geval voor geld verkopen, u zult met haar geen handel drijven, daarom dat u haar vernederd hebt.",
-                    "html": "En het zal gebeuren, als u geen behagen in haar hebt, dat u haar zult laten gaan naar haar <sup class=\"note-marker\" data-note=\"14\">14</sup>begeerte; maar u zult haar <sup class=\"note-marker\" data-note=\"15\">15</sup>in geen geval voor geld verkopen, u zult met haar <sup class=\"note-marker\" data-note=\"16\">16</sup>geen handel drijven, daarom dat u haar <sup class=\"note-marker\" data-note=\"17\">17</sup>vernederd hebt.",
+                    "text": "En het zal gebeuren, als u geen behagen in haar hebt, dat u haar zult laten gaan naar haar begeerte; maar u zult haar in geen geval voor geld verkopen, u zult met haar geen handel drijven, omdat u haar vernederd hebt.",
+                    "html": "En het zal gebeuren, als u geen behagen in haar hebt, dat u haar zult laten gaan naar haar <sup class=\"note-marker\" data-note=\"14\">14</sup>begeerte; maar u zult haar <sup class=\"note-marker\" data-note=\"15\">15</sup>in geen geval voor geld verkopen, u zult met haar <sup class=\"note-marker\" data-note=\"16\">16</sup>geen handel drijven, omdat u haar <sup class=\"note-marker\" data-note=\"17\">17</sup>vernederd hebt.",
                     "sv1888": "En het zal geschieden, indien gij geen behagen in haar hebt, dat gij haar zult laten gaan naar haar begeerte; doch gij zult haar geenszins voor geld verkopen, gij zult met haar geen gewin drijven, daarom dat gij haar vernederd hebt.",
                     "notes": [
                         {
@@ -15647,8 +15647,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "En het zal gebeuren, als de onrechtvaardige slagen verdiend heeft, dat de rechter hem zal doen neervallen, en hem doen slaan in zijn aanwezigheid, naar dat het voor zijn onrechtvaardigheid genoeg zal zijn, in getal.",
-                    "html": "En het zal gebeuren, als de onrechtvaardige <sup class=\"note-marker\" data-note=\"5\">5</sup>slagen verdiend heeft, dat de rechter hem zal doen neervallen, en hem doen slaan <sup class=\"note-marker\" data-note=\"6\">6</sup>in zijn aanwezigheid, <sup class=\"note-marker\" data-note=\"7\">7</sup>naar dat het voor zijn onrechtvaardigheid genoeg zal zijn, <sup class=\"note-marker\" data-note=\"8\">8</sup>in getal.",
+                    "text": "En het zal gebeuren, als de onrechtvaardige slagen verdiend heeft, dat de rechter hem zal doen neervallen, en hem doen slaan in zijn aanwezigheid, zoveel als het voor zijn onrechtvaardigheid genoeg zal zijn, in getal.",
+                    "html": "En het zal gebeuren, als de onrechtvaardige <sup class=\"note-marker\" data-note=\"5\">5</sup>slagen verdiend heeft, dat de rechter hem zal doen neervallen, en hem doen slaan <sup class=\"note-marker\" data-note=\"6\">6</sup>in zijn aanwezigheid, <sup class=\"note-marker\" data-note=\"7\">7</sup>zoveel als het voor zijn onrechtvaardigheid genoeg zal zijn, <sup class=\"note-marker\" data-note=\"8\">8</sup>in getal.",
                     "sv1888": "En het zal geschieden, indien de onrechtvaardige slagen verdiend heeft, dat de rechter hem zal doen nedervallen, en hem doen slaan in zijn tegenwoordigheid, naar dat het voor zijn onrechtvaardigheid genoeg zal zijn, in getal.",
                     "notes": [
                         {
@@ -15666,7 +15666,7 @@
                         {
                             "marker": "7",
                             "kind": "explanatory",
-                            "text": "naar dat het voor zijn: Hebreeuws, naar de genoegzaamheid van zijn onrechtvaardigheid.",
+                            "text": "zoveel als het voor zijn: Hebreeuws, naar de genoegzaamheid van zijn onrechtvaardigheid.",
                             "sv1888": "naar dat het voor zijn: Hebreeuws, naar de genoegzaamheid zijner onrechtvaardigheid."
                         },
                         {
@@ -15681,7 +15681,7 @@
                 {
                     "verse": 3,
                     "text": "Met veertig slagen zal hij hem doen slaan, hij zal er niet toedoen; opdat niet misschien zo hij doorgaat hem daarboven met meer slagen te doen slaan, uw broer dan voor uw ogen verachtelijk gehouden wordt.",
-                    "html": "Met <sup class=\"note-marker\" data-note=\"a\">a</sup>veertig slagen zal hij hem <sup class=\"note-marker\" data-note=\"9\">9</sup>doen slaan, <sup class=\"note-marker\" data-note=\"10\">10</sup>hij zal er niet toedoen; opdat niet misschien zo hij doorgaat hem daarboven met meer slagen te doen slaan, <sup class=\"note-marker\" data-note=\"11\">11</sup>uw broer dan voor uw ogen <sup class=\"note-marker\" data-note=\"12\">12</sup>verachtelijk gehouden wordt.",
+                    "html": "Met <sup class=\"note-marker\" data-note=\"a\">a</sup>veertig <span class=\"ov-added\">slagen</span> zal hij hem <sup class=\"note-marker\" data-note=\"9\">9</sup>doen slaan, <sup class=\"note-marker\" data-note=\"10\">10</sup>hij zal er niet toedoen; opdat niet misschien zo hij doorgaat hem daarboven met meer slagen te doen slaan, <sup class=\"note-marker\" data-note=\"11\">11</sup>uw broer dan voor uw ogen <sup class=\"note-marker\" data-note=\"12\">12</sup>verachtelijk gehouden wordt.",
                     "sv1888": "Met veertig slagen zal hij hem doen slaan, hij zal er niet toedoen; opdat niet misschien zo hij voortvoere hem daarboven met meer slagen te doen slaan, uw broeder dan voor uw ogen verachtelijk gehouden worde.",
                     "notes": [
                         {
@@ -16019,7 +16019,7 @@
                 {
                     "verse": 16,
                     "text": "Want al wie dat doet, is JAHWEH, uw God, een gruwel; ja, al wie onrecht doet.",
-                    "html": "Want al wie dat doet, <sup class=\"note-marker\" data-note=\"33\">33</sup>is JAHWEH, uw God, <sup class=\"note-marker\" data-note=\"e\">e</sup>een gruwel; ja, al wie onrecht doet.",
+                    "html": "Want al wie dat doet, <sup class=\"note-marker\" data-note=\"33\">33</sup>is JAHWEH, uw God, <sup class=\"note-marker\" data-note=\"e\">e</sup>een gruwel; <span class=\"ov-added\">ja</span>, al wie onrecht doet.",
                     "sv1888": "Want al wie zulks doet, is den HEERE, uw God, een gruwel; ja, al wie onrecht doet.",
                     "notes": [
                         {
@@ -17698,7 +17698,7 @@
                 {
                     "verse": 40,
                     "text": "Olijfbomen zult u hebben in al uw gebied, maar u zult u met olie niet zalven; want uw olijfboom zal zijn vrucht afwerpen.",
-                    "html": "Olijfbomen zult u hebben in al uw gebied, maar u zult u met olie niet zalven; want uw olijfboom zal zijn vrucht afwerpen.",
+                    "html": "Olijfbomen zult u hebben in al uw gebied, maar u zult u met olie niet zalven; want uw olijfboom zal <span class=\"ov-added\">zijn vrucht</span> afwerpen.",
                     "sv1888": "Olijfbomen zult gij hebben in al uw landpalen, maar gij zult u met olie niet zalven; want uw olijfboom zal zijn vrucht afwerpen.",
                     "notes": [],
                     "references": []
@@ -17950,8 +17950,8 @@
                 },
                 {
                     "verse": 54,
-                    "text": "Wat betreft de man die teder onder u, en die zeer verfijnd geweest is, zijn oog zal kwaad zijn tegen zijn broer, en tegen de huisvrouw van zijn schoot, en tegen zijn overige zonen, die hij overgehouden zal hebben;",
-                    "html": "Wat betreft de man die teder onder u, en die zeer <sup class=\"note-marker\" data-note=\"57\">57</sup>verfijnd geweest is, zijn oog <sup class=\"note-marker\" data-note=\"58\">58</sup>zal kwaad zijn tegen zijn broer, en tegen de <sup class=\"note-marker\" data-note=\"59\">59</sup>huisvrouw van zijn schoot, en tegen zijn overige zonen, die hij overgehouden zal hebben;",
+                    "text": "Wat betreft de man die teder onder u, en die zeer verfijnd geweest is, zijn oog zal kwaad zijn tegen zijn broer, en tegen de vrouw van zijn schoot, en tegen zijn overige zonen, die hij overgehouden zal hebben;",
+                    "html": "Wat betreft de man die teder onder u, en die zeer <sup class=\"note-marker\" data-note=\"57\">57</sup>verfijnd geweest is, zijn oog <sup class=\"note-marker\" data-note=\"58\">58</sup>zal kwaad zijn tegen zijn broer, en tegen de <sup class=\"note-marker\" data-note=\"59\">59</sup>vrouw van zijn schoot, en tegen zijn overige zonen, die hij overgehouden zal hebben;",
                     "sv1888": "Aangaande den man, die teder onder u, en die zeer wellustig geweest is, zijn oog zal kwaad zijn tegen zijn broeder, en tegen de huisvrouw zijns schoots, en tegen zijn overige zonen, die hij overgehouden zal hebben;",
                     "notes": [
                         {
@@ -17969,7 +17969,7 @@
                         {
                             "marker": "59",
                             "kind": "explanatory",
-                            "text": "huisvrouw van zijn schoot: Zie boven, hoofdstuk 13, vers 6.",
+                            "text": "vrouw van zijn schoot: Zie boven, hoofdstuk 13, vers 6.",
                             "sv1888": "59 huisvrouw zijns schoots: Zie boven, Deut. 13:6. Deuteronomium 13:6: Wanneer uw broeder, de zoon uwer moeder, of uw zoon, of uw dochter, of de vrouw van uw schoot, of uw vriend, die als uw ziel is, u zal aanporren in het heimelijke, zeggende: Laat ons gaan, en dienen andere goden, die gij niet gekend hebt, gij noch uw vaderen;"
                         }
                     ],
@@ -19257,14 +19257,14 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Zo verkondig ik u vandaag, dat u voorzeker zult omkomen; u zult de dagen niet verlengen op het land waarheen u over de Jordaan gaat, om daarin te komen, dat u het erfelijk bezit.",
-                    "html": "Zo verkondig ik u vandaag, dat u <sup class=\"note-marker\" data-note=\"17\">17</sup>voorzeker zult omkomen; u zult de dagen niet verlengen op het land waarheen u over de Jordaan gaat, om daarin te komen, dat u het erfelijk bezit.",
+                    "text": "Zo verkondig ik u vandaag, dat u vast en zeker zult omkomen; u zult de dagen niet verlengen op het land waarheen u over de Jordaan gaat, om daarin te komen, dat u het erfelijk bezit.",
+                    "html": "Zo verkondig ik u vandaag, dat u <sup class=\"note-marker\" data-note=\"17\">17</sup>vast en zeker zult omkomen; u zult de dagen niet verlengen op het land waarheen u over de Jordaan gaat, om daarin te komen, dat u het erfelijk bezit.",
                     "sv1888": "Zo verkondig ik ulieden heden, dat gij voorzeker zult omkomen; gij zult de dagen niet verlengen op het land, naar hetwelk gij over de Jordaan zijt heengaande, om daarin te komen, dat gij het erfelijk bezit.",
                     "notes": [
                         {
                             "marker": "17",
                             "kind": "explanatory",
-                            "text": "voorzeker zult omkomen: Hebreeuws, omkomende omkomen.",
+                            "text": "vast en zeker zult omkomen: Hebreeuws, omkomende omkomen.",
                             "sv1888": "voorzeker zult omkomen: Hebreeuws, omkomende omkomen."
                         }
                     ],
@@ -19814,7 +19814,7 @@
                 {
                     "verse": 20,
                     "text": "Want Ik zal dit volk inbrengen in het land dat Ik zijn vaders gezworen heb, dat vloeit van melk en honing, en het zal eten, en verzadigd, en vet worden; dan zal het zich wenden tot andere goden, en hen dienen, en zij zullen Mij tergen, en Mijn verbond verbreken.",
-                    "html": "<span class=\"god-speaks\"><i>Want Ik zal dit volk inbrengen in het land dat Ik zijn vaders gezworen heb, dat vloeit van melk en honing, en het zal eten, en verzadigd, en vet worden; dan zal het zich wenden tot andere goden, en hen dienen, en zij zullen Mij tergen, en Mijn verbond verbreken.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Want Ik zal dit <span class=\"ov-added\">volk</span> inbrengen in het land dat Ik zijn vaders gezworen heb, dat vloeit van melk en honing, en het zal eten, en verzadigd, en vet worden; dan zal het zich wenden tot andere goden, en hen dienen, en zij zullen Mij tergen, en Mijn verbond verbreken.</i></span>",
                     "sv1888": "Want Ik zal dit volk inbrengen in het land, dat Ik zijn vaderen gezworen heb, vloeiende van melk en honig, en het zal eten, en verzadigd, en vet worden; dan zal het zich wenden tot andere goden, en hen dienen, en zij zullen Mij tergen, en Mijn verbond vernietigen.",
                     "notes": [],
                     "references": []
@@ -20328,7 +20328,7 @@
                 {
                     "verse": 15,
                     "text": "Toen nu Jeschurun vet werd, zo sloeg hij achteruit (u bent vet, u bent dik, ja, met vet overdekt geworden!); en hij liet God varen, Die hem gemaakt heeft, en versmaadde de Rotssteen van zijn heil.",
-                    "html": "Toen nu <sup class=\"note-marker\" data-note=\"30\">30</sup>Jeschurun vet werd, zo <sup class=\"note-marker\" data-note=\"31\">31</sup>sloeg hij achteruit (u bent vet, u bent dik, ja, met vet overdekt geworden!); en hij liet God varen, <sup class=\"note-marker\" data-note=\"32\">32</sup>Die hem gemaakt heeft, en versmaadde de Rotssteen van zijn heil.",
+                    "html": "Toen nu <sup class=\"note-marker\" data-note=\"30\">30</sup>Jeschurun vet werd, zo <sup class=\"note-marker\" data-note=\"31\">31</sup>sloeg hij achteruit (u bent vet, u bent dik, <span class=\"ov-added\">ja, met vet</span> overdekt geworden!); en hij liet God varen, <sup class=\"note-marker\" data-note=\"32\">32</sup>Die hem gemaakt heeft, en versmaadde de Rotssteen van zijn heil.",
                     "sv1888": "Als nu Jeschurun vet werd, zo sloeg hij achteruit (gij zijt vet, gij zijt dik, ja, met vet overdekt geworden!); en hij liet God varen, Die hem gemaakt heeft, en versmaadde den Rotssteen zijns heils.",
                     "notes": [
                         {
@@ -20355,7 +20355,7 @@
                 {
                     "verse": 16,
                     "text": "Zij hebben Hem tot ijver verwekt door vreemde goden; door gruweldaden hebben zij Hem tot toorn verwekt.",
-                    "html": "Zij hebben Hem tot <sup class=\"note-marker\" data-note=\"33\">33</sup>ijver verwekt door vreemde goden; door gruweldaden hebben zij Hem tot toorn verwekt.",
+                    "html": "Zij hebben Hem tot <sup class=\"note-marker\" data-note=\"33\">33</sup>ijver verwekt door vreemde <span class=\"ov-added\">goden</span>; door gruweldaden hebben zij Hem tot toorn verwekt.",
                     "sv1888": "Zij hebben Hem tot ijver verwekt door vreemde goden; door gruwelen hebben zij Hem tot toorn verwekt.",
                     "notes": [
                         {
@@ -20420,8 +20420,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "En Hij zei: Ik zal Mijn aangezicht van hen verbergen; Ik zal zien, welk hun einde zal wezen; want zij zijn een geheel verkeerd geslacht, kinderen in wie geen trouw is.",
-                    "html": "En Hij zei: <span class=\"god-speaks\"><i>Ik zal Mijn <sup class=\"note-marker\" data-note=\"38\">38</sup>aangezicht van hen verbergen; Ik zal zien, welk hun <sup class=\"note-marker\" data-note=\"39\">39</sup>einde zal wezen; want zij zijn een <sup class=\"note-marker\" data-note=\"40\">40</sup>geheel verkeerd geslacht, kinderen in wie geen <sup class=\"note-marker\" data-note=\"41\">41</sup>trouw is.</i></span>",
+                    "text": "En Hij zei: Ik zal Mijn aangezicht van hen verbergen; Ik zal zien, welk hun einde zal zijn; want zij zijn een geheel verkeerd geslacht, kinderen in wie geen trouw is.",
+                    "html": "En Hij zei: <span class=\"god-speaks\"><i>Ik zal Mijn <sup class=\"note-marker\" data-note=\"38\">38</sup>aangezicht van hen verbergen; Ik zal zien, welk hun <sup class=\"note-marker\" data-note=\"39\">39</sup>einde zal zijn; want zij zijn een <sup class=\"note-marker\" data-note=\"40\">40</sup>geheel verkeerd geslacht, kinderen in wie geen <sup class=\"note-marker\" data-note=\"41\">41</sup>trouw is.</i></span>",
                     "sv1888": "En Hij zeide: Ik zal Mijn aangezicht van hen verbergen; Ik zal zien, welk hunlieder einde zal wezen; want zij zijn een gans verkeerd geslacht, kinderen, in welke geen trouw is.",
                     "notes": [
                         {
@@ -20433,7 +20433,7 @@
                         {
                             "marker": "39",
                             "kind": "explanatory",
-                            "text": "einde zal wezen: Hebreeuws, laatste, uiterste, achterste; zo onder, vers 29. Dat is, wat hun ten laatste overkomen zal, hoe hun dit bekomen zal. Vergelijk Ps. 37:37; Spreuk. 14:12, en Spreuk. 16:25, met de aantekeningen.",
+                            "text": "einde zal zijn: Hebreeuws, laatste, uiterste, achterste; zo onder, vers 29. Dat is, wat hun ten laatste overkomen zal, hoe hun dit bekomen zal. Vergelijk Ps. 37:37; Spreuk. 14:12, en Spreuk. 16:25, met de aantekeningen.",
                             "sv1888": "einde zal wezen: Hebreeuws, laatste, uiterste, achterste; alzo onder, vers 29. Dat is, wat hun ten laatste wedervaren zal, hoe hun dit bekomen zal. Vergelijk Ps. 37:37; Spreuk. 14:12, en Spreuk. 16:25, met de aantekeningen. Deuteronomium 32:29: O, dat zij wijs waren; zij zouden dit vernemen, zij zouden op hun einde merken. Psalmen 37:37: Schin. Let op den vrome, en zie naar den oprechte; want het einde van dien man zal vrede zijn. Spreuken 14:12: Er is een weg, die iemand recht schijnt; maar het laatste van dien zijn wegen des doods. Spreuken 16:25: Er is een weg, die iemand recht schijnt; maar het laatste van dien zijn wegen des doods."
                         },
                         {
@@ -21663,7 +21663,7 @@
                 {
                     "verse": 16,
                     "text": "En van het uitnemendste van de aarde en haar volheid, en van de goedgunstigheid van Degene, Die in het braambos woonde, kome de zegening op het hoofd van Jozef, en op de schedel van de afgezonderden van zijn broers!",
-                    "html": "<span class=\"direct-speech\"><i>En van het uitnemendste van de aarde en haar volheid, <sup class=\"note-marker\" data-note=\"46\">46</sup>en van de goedgunstigheid van Degene, <sup class=\"note-marker\" data-note=\"47\">47</sup>Die in het braambos woonde, kome de zegening op het hoofd van <sup class=\"note-marker\" data-note=\"48\">48</sup>Jozef, en op de schedel van <sup class=\"note-marker\" data-note=\"b\">b</sup>de <sup class=\"note-marker\" data-note=\"49\">49</sup>afgezonderden van zijn broers!</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En van het uitnemendste van de aarde en haar volheid, <sup class=\"note-marker\" data-note=\"46\">46</sup>en van de goedgunstigheid van Degene, <sup class=\"note-marker\" data-note=\"47\">47</sup>Die in het braambos woonde, kome <span class=\"ov-added\">de zegening</span> op het hoofd van <sup class=\"note-marker\" data-note=\"48\">48</sup>Jozef, en op de schedel van <sup class=\"note-marker\" data-note=\"b\">b</sup>de <sup class=\"note-marker\" data-note=\"49\">49</sup>afgezonderden van zijn broers!</i></span>",
                     "sv1888": "En van het uitnemendste der aarde en haar volheid, en van de goedgunstigheid Desgenen, Die in het braambos woonde, kome de zegening op het hoofd van Jozef, en op den schedel des afgezonderden van zijn broederen!",
                     "notes": [
                         {

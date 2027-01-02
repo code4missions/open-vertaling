@@ -134,7 +134,7 @@
                 {
                     "verse": 3,
                     "text": "En de koning zei tot Aspenaz, de overste van zijn hovelingen, dat hij voorbrengen zou enigen uit de Israëlieten, te weten, uit het koninklijk zaad, en uit de prinsen;",
-                    "html": "En de koning zei tot Aspenaz, <sup class=\"note-marker\" data-note=\"11\">11</sup>de overste van zijn <sup class=\"note-marker\" data-note=\"12\">12</sup>hovelingen, dat hij voorbrengen zou enigen uit de Israëlieten, te weten, <sup class=\"note-marker\" data-note=\"13\">13</sup>uit het koninklijk zaad, en uit de <sup class=\"note-marker\" data-note=\"14\">14</sup>prinsen;",
+                    "html": "En de koning zei tot Aspenaz, <sup class=\"note-marker\" data-note=\"11\">11</sup>de overste van zijn <sup class=\"note-marker\" data-note=\"12\">12</sup>hovelingen, dat hij voorbrengen zou <span class=\"ov-added\">enigen</span> uit de Israëlieten, te weten, <sup class=\"note-marker\" data-note=\"13\">13</sup>uit het koninklijk zaad, en uit de <sup class=\"note-marker\" data-note=\"14\">14</sup>prinsen;",
                     "sv1888": "En de koning zeide tot Aspenaz, den overste zijner kamerlingen, dat hij voorbrengen zou enigen uit de kinderen Israëls, te weten, uit het koninklijk zaad, en uit de prinsen;",
                     "notes": [
                         {
@@ -166,8 +166,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Jongemannen aan wie geen gebrek was, maar knap van uiterlijk, en vernuftig in alle wijsheid, en ervaren in wetenschap, en kloek van verstand, en in wie bekwaamheid was, om te staan in het paleis van de koning; en dat men hen onderwees in de boeken en taal van de Chaldeeën.",
-                    "html": "Jongemannen aan wie <sup class=\"note-marker\" data-note=\"15\">15</sup>geen gebrek was, maar <sup class=\"note-marker\" data-note=\"16\">16</sup>knap van uiterlijk, en <sup class=\"note-marker\" data-note=\"17\">17</sup>vernuftig in alle wijsheid, en ervaren <sup class=\"note-marker\" data-note=\"18\">18</sup>in wetenschap, en <sup class=\"note-marker\" data-note=\"19\">19</sup>kloek van verstand, en in wie <sup class=\"note-marker\" data-note=\"20\">20</sup>bekwaamheid was, <sup class=\"note-marker\" data-note=\"21\">21</sup>om te staan in het paleis van de koning; en dat men hen onderwees in <sup class=\"note-marker\" data-note=\"22\">22</sup>de boeken en <sup class=\"note-marker\" data-note=\"23\">23</sup>taal van de Chaldeeën.",
+                    "text": "Jongemannen aan wie geen gebrek was, maar knap van uiterlijk, en vernuftig in alle wijsheid, en ervaren in kennis, en met inzicht, en in wie bekwaamheid was, om te staan in het paleis van de koning; en dat men hen onderwees in de boeken en taal van de Chaldeeën.",
+                    "html": "Jongemannen aan wie <sup class=\"note-marker\" data-note=\"15\">15</sup>geen gebrek was, maar <sup class=\"note-marker\" data-note=\"16\">16</sup>knap van uiterlijk, en <sup class=\"note-marker\" data-note=\"17\">17</sup>vernuftig in alle wijsheid, en ervaren <sup class=\"note-marker\" data-note=\"18\">18</sup>in kennis, en <sup class=\"note-marker\" data-note=\"19\">19</sup>met inzicht, en in wie <sup class=\"note-marker\" data-note=\"20\">20</sup>bekwaamheid was, <sup class=\"note-marker\" data-note=\"21\">21</sup>om te staan in het paleis van de koning; en dat men hen onderwees in <sup class=\"note-marker\" data-note=\"22\">22</sup>de boeken en <sup class=\"note-marker\" data-note=\"23\">23</sup>taal van de Chaldeeën.",
                     "sv1888": "Jongelingen, aan dewelke geen gebrek ware, maar schoon van aangezicht, en vernuftig in alle wijsheid, en ervaren in wetenschap, en kloek van verstand, en in dewelke bekwaamheid ware, om te staan in des konings paleis; en dat men hen onderwees in de boeken en spraak der Chaldeeën.",
                     "notes": [
                         {
@@ -191,13 +191,13 @@
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "in wetenschap: Of, in kennis. Hebreeuws, kenners van de kennis (דַעַת).",
+                            "text": "in kennis: Hebreeuws, kenners van de kennis (דַעַת).",
                             "sv1888": "18 in wetenschap: Of, in kennis. Hebreeuws, kenners der kennis."
                         },
                         {
                             "marker": "19",
                             "kind": "explanatory",
-                            "text": "kloek van verstand: Hebreeuws, verstand hebbende in wetenschap.",
+                            "text": "met inzicht: Hebreeuws, verstand hebbende in kennis.",
                             "sv1888": "19 kloek van verstand: Hebreeuws, verstand hebbende in wetenschap."
                         },
                         {
@@ -283,7 +283,7 @@
                 {
                     "verse": 7,
                     "text": "En de overste van de hovelingen gaf hun andere namen, en Daniël noemde hij Beltsazar, en Hananja Sadrach, en Misaël Mesach, en Azarja Abed-Nego.",
-                    "html": "En de overste van de hovelingen <sup class=\"note-marker\" data-note=\"30\">30</sup>gaf hun <sup class=\"note-marker\" data-note=\"31\">31</sup>andere namen, en <sup class=\"note-marker\" data-note=\"32\">32</sup>Daniël noemde hij <sup class=\"note-marker\" data-note=\"33\">33</sup>Beltsazar, en Hananja Sadrach, en Misaël Mesach, en Azarja Abed-Nego.",
+                    "html": "En de overste van de hovelingen <sup class=\"note-marker\" data-note=\"30\">30</sup>gaf hun <sup class=\"note-marker\" data-note=\"31\">31</sup><span class=\"ov-added\">andere</span> namen, en <sup class=\"note-marker\" data-note=\"32\">32</sup>Daniël noemde hij <sup class=\"note-marker\" data-note=\"33\">33</sup>Beltsazar, en Hananja Sadrach, en Misaël Mesach, en Azarja Abed-Nego.",
                     "sv1888": "En de overste der kamerlingen gaf hun andere namen, en Daniël noemde hij Beltsazar, en Hananja Sadrach, en Misael Mesach, en Azarja Abed-nego.",
                     "notes": [
                         {
@@ -468,14 +468,14 @@
                 },
                 {
                     "verse": 13,
-                    "text": "En men zie voor uw aangezicht onze gedaanten, en de gedaante van de jongemannen die de stukken van het voedsel van de koning eten; en doe met uw knechten, naar dat u zien zult.",
-                    "html": "<span class=\"direct-speech\"><i>En men zie voor uw aangezicht onze gedaanten, en de gedaante van de jongemannen die de stukken van het voedsel van de koning eten; en doe met uw knechten, <sup class=\"note-marker\" data-note=\"52\">52</sup>naar dat u zien zult.</i></span>",
+                    "text": "En men zie voor uw aangezicht onze gedaanten, en de gedaante van de jongemannen die de stukken van het voedsel van de koning eten; en doe met uw knechten, zoals u zien zult.",
+                    "html": "<span class=\"direct-speech\"><i>En men zie voor uw aangezicht onze gedaanten, en de gedaante van de jongemannen die de stukken van het voedsel van de koning eten; en doe met uw knechten, <sup class=\"note-marker\" data-note=\"52\">52</sup>zoals u zien zult.</i></span>",
                     "sv1888": "En men zie voor uw aangezicht onze gedaanten, en de gedaante der jongelingen, die de stukken van de spijs des konings eten; en doe met uw knechten, naar dat gij zien zult.",
                     "notes": [
                         {
                             "marker": "52",
                             "kind": "explanatory",
-                            "text": "naar dat u zien zult: Dat is, naar gelegenheid van zaken, naardat u raadzaam zult vinden als u een proef aan ons zult gedaan hebben.",
+                            "text": "zoals u zien zult: Dat is, naar gelegenheid van zaken, zoals u raadzaam zult vinden als u een proef aan ons zult gedaan hebben.",
                             "sv1888": "52 naar dat gij zien zult: Dat is, naar gelegenheid van zaken, naardat gij raadzaam zult vinden als gij ene proef aan ons zult gedaan hebben."
                         }
                     ],
@@ -527,14 +527,14 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Aan deze vier jongemannen nu gaf God wetenschap en verstand in alle boeken, en wijsheid; maar Daniël gaf Hij verstand in allerlei visioenen en dromen.",
-                    "html": "Aan deze vier jongemannen nu gaf God <sup class=\"note-marker\" data-note=\"56\">56</sup>wetenschap en verstand in alle <sup class=\"note-marker\" data-note=\"57\">57</sup>boeken, en wijsheid; maar <sup class=\"note-marker\" data-note=\"58\">58</sup>Daniël gaf Hij verstand in allerlei <sup class=\"note-marker\" data-note=\"59\">59</sup>visioenen en dromen.",
+                    "text": "Aan deze vier jongemannen nu gaf God kennis en verstand in alle boeken, en wijsheid; maar Daniël gaf Hij verstand in allerlei visioenen en dromen.",
+                    "html": "Aan deze vier jongemannen nu gaf God <sup class=\"note-marker\" data-note=\"56\">56</sup>kennis en verstand in alle <sup class=\"note-marker\" data-note=\"57\">57</sup>boeken, en wijsheid; maar <sup class=\"note-marker\" data-note=\"58\">58</sup>Daniël gaf Hij verstand in allerlei <sup class=\"note-marker\" data-note=\"59\">59</sup>visioenen en dromen.",
                     "sv1888": "Aan deze vier jongelingen nu gaf God wetenschap en verstand in alle boeken, en wijsheid; maar Daniël gaf Hij verstand in allerlei gezichten en dromen.",
                     "notes": [
                         {
                             "marker": "56",
                             "kind": "explanatory",
-                            "text": "wetenschap en verstand: Te weten in de vrije kunsten, in staatkundige zaken en in natuurlijke dingen; maar niet in de kunst van toverij, die God verboden heeft; Deut. 18:11.",
+                            "text": "kennis en verstand: Te weten in de vrije kunsten, in staatkundige zaken en in natuurlijke dingen; maar niet in de kunst van toverij, die God verboden heeft; Deut. 18:11.",
                             "sv1888": "56 wetenschap en verstand: Te weten in de vrije kunsten, in staatkundige zaken en in natuurlijke dingen; maar niet in de kunst van toverij, welke God verboden heeft; Deut. 18:11. Deuteronomium 18:11: Of een bezweerder, die met bezwering omgaat, of die een waarzeggenden geest vraagt, of een duivelskunstenaar, of die de doden vraagt."
                         },
                         {
@@ -954,8 +954,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "De Chaldeeën antwoordden voor de koning, en zeiden: Er is geen mens op de aardbodem die het woord van de koning zou kunnen te kennen geven; daarom is er geen koning, grote of heerser, die zulk een zaak begeerd heeft van enige tovenaar, of sterrenkijker, of Chaldeeër.",
-                    "html": "De Chaldeeën antwoordden <sup class=\"note-marker\" data-note=\"29\">29</sup>voor de koning, en zeiden: <sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"direct-speech\"><i>Er is geen mens <sup class=\"note-marker\" data-note=\"31\">31</sup>op de aardbodem die het <sup class=\"note-marker\" data-note=\"32\">32</sup>woord van de koning zou kunnen te kennen geven; daarom is er geen koning, <sup class=\"note-marker\" data-note=\"33\">33</sup>grote of heerser, die zulk een zaak begeerd heeft van enige tovenaar, of sterrenkijker, of Chaldeeër.</i></span>",
+                    "text": "De Chaldeeën antwoordden voor de koning, en zeiden: Er is geen mens op de aardbodem die het woord van de koning zou kunnen te kennen geven; daarom is er geen koning, grote of heerser, die zo'n zaak begeerd heeft van enige tovenaar, of sterrenkijker, of Chaldeeër.",
+                    "html": "De Chaldeeën antwoordden <sup class=\"note-marker\" data-note=\"29\">29</sup>voor de koning, en zeiden: <sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"direct-speech\"><i>Er is geen mens <sup class=\"note-marker\" data-note=\"31\">31</sup>op de aardbodem die het <sup class=\"note-marker\" data-note=\"32\">32</sup>woord van de koning zou kunnen te kennen geven; daarom is er geen koning, <sup class=\"note-marker\" data-note=\"33\">33</sup>grote of heerser, die zo'n zaak begeerd heeft van enige tovenaar, of sterrenkijker, of Chaldeeër.</i></span>",
                     "sv1888": "De Chaldeeën antwoordden voor den koning, en zeiden: Er is geen mens op den aardbodem, die des konings woord zou kunnen te kennen geven; daarom is er geen koning, grote of heerser, die zulk een zaak begeerd heeft van enigen tovenaar, of sterrekijker, of Chaldeer.",
                     "notes": [
                         {
@@ -994,7 +994,7 @@
                 {
                     "verse": 11,
                     "text": "Want de zaak die de koning begeert, is te zwaar; en er is niemand anders die dat voor de koning te kennen kan geven, dan de goden, van wie de woning bij het vlees niet is.",
-                    "html": "<span class=\"direct-speech\"><i>Want de zaak die de koning begeert, <sup class=\"note-marker\" data-note=\"34\">34</sup>is te zwaar; en er is niemand anders die dat voor de koning te kennen kan geven, dan <sup class=\"note-marker\" data-note=\"35\">35</sup>de goden, van wie de woning <sup class=\"note-marker\" data-note=\"36\">36</sup>bij het vlees niet <span class=\"ov-added\">is</span>.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Want de zaak die de koning begeert, <sup class=\"note-marker\" data-note=\"34\">34</sup>is te zwaar; en er is niemand anders die dat voor de koning te kennen <span class=\"ov-added\">kan</span> geven, dan <sup class=\"note-marker\" data-note=\"35\">35</sup>de goden, van wie de woning <sup class=\"note-marker\" data-note=\"36\">36</sup>bij het vlees niet <span class=\"ov-added\">is</span>.</i></span>",
                     "sv1888": "Want de zaak die de koning begeert, is te zwaar; en er is niemand anders, die dezelve voor den koning te kennen kan geven, dan de goden, welker woning bij het vlees niet is.",
                     "notes": [
                         {
@@ -1020,8 +1020,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Daarom werd de koning boos en zeer toornig, en zei, dat men al de wijzen te Babel zou ombrengen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"37\">37</sup>Daarom werd de koning boos en zeer toornig, en <sup class=\"note-marker\" data-note=\"38\">38</sup>zei, dat men al de wijzen te Babel zou ombrengen.",
+                    "text": "Daarom werd de koning boos en zeer woedend, en zei, dat men al de wijzen te Babel zou ombrengen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"37\">37</sup>Daarom werd de koning boos en zeer woedend, en <sup class=\"note-marker\" data-note=\"38\">38</sup>zei, dat men al de wijzen te Babel zou ombrengen.",
                     "sv1888": "Daarom werd de koning toornig en zeer verbolgen, en zeide, dat men al de wijzen te Babel zou ombrengen.",
                     "notes": [
                         {
@@ -1221,8 +1221,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Want Hij verandert de tijden en tijdstippen; Hij zet de koningen af, en Hij bevestigt de koningen; Hij geeft de wijzen wijsheid, en wetenschap aan hen die verstand hebben;",
-                    "html": "<span class=\"direct-speech\"><i>Want <sup class=\"note-marker\" data-note=\"57\">57</sup>Hij verandert de tijden en tijdstippen; Hij <sup class=\"note-marker\" data-note=\"58\">58</sup>zet de koningen af, en Hij <sup class=\"note-marker\" data-note=\"59\">59</sup>bevestigt de koningen; Hij geeft de wijzen wijsheid, en wetenschap aan hen <sup class=\"note-marker\" data-note=\"60\">60</sup>die verstand hebben;</i></span>",
+                    "text": "Want Hij verandert de tijden en tijdstippen; Hij zet de koningen af, en Hij bevestigt de koningen; Hij geeft de wijzen wijsheid, en kennis aan hen die verstand hebben;",
+                    "html": "<span class=\"direct-speech\"><i>Want <sup class=\"note-marker\" data-note=\"57\">57</sup>Hij verandert de tijden en tijdstippen; Hij <sup class=\"note-marker\" data-note=\"58\">58</sup>zet de koningen af, en Hij <sup class=\"note-marker\" data-note=\"59\">59</sup>bevestigt de koningen; Hij geeft de wijzen wijsheid, en kennis aan hen <sup class=\"note-marker\" data-note=\"60\">60</sup>die verstand hebben;</i></span>",
                     "sv1888": "Want Hij verandert de tijden en stonden; Hij zet de koningen af, en Hij bevestigt de koningen; Hij geeft den wijzen wijsheid, en wetenschap dengenen, die verstand hebben;",
                     "notes": [
                         {
@@ -1737,7 +1737,7 @@
                 {
                     "verse": 40,
                     "text": "En het vierde koninkrijk zal hard zijn, gelijk ijzer; aangezien het ijzer alles vermaalt en verzwakt; gelijk nu het ijzer, dat dat alles verbreekt, zo zal het vermalen en verbreken.",
-                    "html": "<span class=\"direct-speech\"><i>En <sup class=\"note-marker\" data-note=\"112\">112</sup>het vierde koninkrijk zal hard zijn, gelijk ijzer; aangezien het ijzer alles vermaalt en verzwakt; <sup class=\"note-marker\" data-note=\"113\">113</sup>gelijk nu het ijzer, dat dat alles verbreekt, zo zal het vermalen en verbreken.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En <sup class=\"note-marker\" data-note=\"112\">112</sup>het vierde koninkrijk zal hard zijn, gelijk ijzer; aangezien het ijzer alles vermaalt en verzwakt; <sup class=\"note-marker\" data-note=\"113\">113</sup>gelijk nu het ijzer, dat dat alles verbreekt, <span class=\"ov-added\">zo</span> zal het vermalen en verbreken.</i></span>",
                     "sv1888": "En het vierde koninkrijk zal hard zijn, gelijk ijzer; aangezien het ijzer alles vermaalt en verzwakt; gelijk nu het ijzer, dat zulks alles verbreekt, alzo zal het vermalen en verbreken.",
                     "notes": [
                         {
@@ -2036,7 +2036,7 @@
                 {
                     "verse": 49,
                     "text": "Toen verzocht Daniël van de koning; en hij stelde Sadrach, Mesach en Abed-Nego over de bediening van het gewest van Babel; maar Daniël bleef aan de poort van de koning.",
-                    "html": "<sup class=\"note-marker\" data-note=\"139\">139</sup>Toen verzocht Daniël van de koning; en hij stelde Sadrach, Mesach en Abed-Nego <sup class=\"note-marker\" data-note=\"140\">140</sup>over <sup class=\"note-marker\" data-note=\"141\">141</sup>de bediening van het gewest van Babel; <sup class=\"note-marker\" data-note=\"142\">142</sup>maar Daniël bleef aan de poort van de koning.",
+                    "html": "<sup class=\"note-marker\" data-note=\"139\">139</sup>Toen verzocht Daniël van de koning; en hij stelde Sadrach, Mesach en Abed-Nego <sup class=\"note-marker\" data-note=\"140\">140</sup>over <sup class=\"note-marker\" data-note=\"141\">141</sup>de bediening van het gewest van Babel; <sup class=\"note-marker\" data-note=\"142\">142</sup>maar Daniël <span class=\"ov-added\">bleef</span> aan de poort van de koning.",
                     "sv1888": "Toen verzocht Daniël van den koning; en hij stelde Sadrach, Mesach en Abed-nego over de bediening van het landschap van Babel; maar Daniël bleef aan de poort des konings.",
                     "notes": [
                         {
@@ -3535,8 +3535,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Daarom, o koning! laat mijn raad u behagen, en breek uw zonden af door gerechtigheid, en uw ongerechtigheden door genade te bewijzen aan de ellendigen, of er verlenging van uw vrede mocht wezen.",
-                    "html": "<span class=\"direct-speech\"><i>Daarom, o koning! <sup class=\"note-marker\" data-note=\"73\">73</sup>laat mijn raad u behagen, en <sup class=\"note-marker\" data-note=\"74\">74</sup>breek uw zonden af door gerechtigheid, en uw ongerechtigheden door genade te bewijzen <sup class=\"note-marker\" data-note=\"75\">75</sup>aan de ellendigen, <sup class=\"note-marker\" data-note=\"76\">76</sup>of er verlenging van uw vrede mocht wezen.</i></span>",
+                    "text": "Daarom, o koning! laat mijn raad u behagen, en breek uw zonden af door gerechtigheid, en uw ongerechtigheden door genade te bewijzen aan de ellendigen, of er verlenging van uw vrede mocht zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom, o koning! <sup class=\"note-marker\" data-note=\"73\">73</sup>laat mijn raad u behagen, en <sup class=\"note-marker\" data-note=\"74\">74</sup>breek uw zonden af door gerechtigheid, en uw ongerechtigheden door genade te bewijzen <sup class=\"note-marker\" data-note=\"75\">75</sup>aan de ellendigen, <sup class=\"note-marker\" data-note=\"76\">76</sup>of er verlenging van uw vrede mocht zijn.</i></span>",
                     "sv1888": "Daarom, o koning! laat mijn raad u behagen, en breek uw zonden af door gerechtigheid, en uw ongerechtigheden door genade te bewijzen aan de ellendigen, of er verlenging van uw vrede mocht wezen.",
                     "notes": [
                         {
@@ -3560,7 +3560,7 @@
                         {
                             "marker": "76",
                             "kind": "explanatory",
-                            "text": "of er verlenging van uw vrede mocht wezen: Anders: of er misschien verlenging mocht wezen, enz. Het woord misschien betekent niet altijd twijfeling. Vergelijk Joz. 14:12; 1 Sam. 14:6; Hand. 8:22, en zie de aantekening daar. De zin is hier: Als u mijn raad volgt [te weten die ik u geef, vers 27], zo hebt u te hopen dat God zich over u zal ontfermen, en uw vrede, rust, welstand zal verlengen. Anders: zie, dit zal een verlenging van uw voorspoed [of rust] zijn.",
+                            "text": "of er verlenging van uw vrede mocht zijn: Anders: of er misschien verlenging mocht zijn, enz. Het woord misschien betekent niet altijd twijfeling. Vergelijk Joz. 14:12; 1 Sam. 14:6; Hand. 8:22, en zie de aantekening daar. De zin is hier: Als u mijn raad volgt [te weten die ik u geef, vers 27], zo hebt u te hopen dat God zich over u zal ontfermen, en uw vrede, rust, welstand zal verlengen. Anders: zie, dit zal een verlenging van uw voorspoed [of rust] zijn.",
                             "sv1888": "76 of er verlenging van uw vrede mocht wezen: Anders: of er misschien verlenging mocht wezen, enz. Het woord misschien betekent niet altoos twijfeling. Vergelijk Joz. 14:12; 1 Sam. 14:6; Hand. 8:22, en zie de aantekening aldaar. De zin is hier: Indien gij mijn raad volgt [te weten dien ik u geef, vers 27], zo hebt gij te hopen dat God, zich over u ontfermende, uw vrede, rust, welstand zal verlengen. Anders: zie, dit zal ene verlenging van uw voorspoed [of rust] zijn. Jozua 14:12: En nu, geef mij dit gebergte, waarvan de HEERE te dien dage gesproken heeft; want gij hebt het te dienzelven dage gehoord, dat de Enakieten aldaar waren, en dat er grote vaste steden waren; of de HEERE met mij ware, dat ik hen verdreef, gelijk als de HEERE gesproken heeft. 1 Samuël 14:6: Jonathan nu zeide tot den jongen, die zijn wapenen droeg: Kom, en laat ons tot de bezetting dezer onbesnedenen overgaan; misschien zal de HEERE voor ons werken; want bij den HEERE is geen verhindering, om te verlossen door velen of door weinigen. Handelingen 8:22: Bekeer u dan van deze uw boosheid, en bid God, of misschien u deze overlegging uws harten vergeven wierd. Daniël 4:27: Daarom, o koning! laat mijn raad u behagen, en breek uw zonden af door gerechtigheid, en uw ongerechtigheden door genade te bewijzen aan de ellendigen, of er verlenging van uw vrede mocht wezen."
                         }
                     ],
@@ -4300,14 +4300,14 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Omdat een voortreffelijke geest, en wetenschap, en verstand van één die dromen uitlegt, en van de aanwijzing van raadselen, en van één die knopen ontbindt, gevonden werd in hem, in Daniël, aan wie de koning de naam van Beltsazar gaf; laat nu Daniël geroepen worden, die zal de uitlegging te kennen geven.",
-                    "html": "<span class=\"direct-speech\"><i>Omdat een voortreffelijke geest, en wetenschap, en verstand van één die dromen uitlegt, en van de aanwijzing van raadselen, en van één <sup class=\"note-marker\" data-note=\"43\">43</sup>die knopen ontbindt, gevonden werd in hem, in Daniël, aan wie de koning de naam van Beltsazar <sup class=\"note-marker\" data-note=\"44\">44</sup>gaf; laat nu Daniël geroepen worden, die zal de uitlegging te kennen geven.</i></span>",
+                    "text": "Omdat een voortreffelijke geest, en kennis, en verstand van één die dromen uitlegt, en van de aanwijzing van raadselen, en van één die knopen ontbindt, gevonden werd in hem, in Daniël, aan wie de koning de naam van Beltsazar gaf; laat nu Daniël geroepen worden, die zal de uitlegging te kennen geven.",
+                    "html": "<span class=\"direct-speech\"><i>Omdat een voortreffelijke geest, en kennis, en verstand van één die dromen uitlegt, en van de aanwijzing van raadselen, en van één <sup class=\"note-marker\" data-note=\"43\">43</sup>die knopen ontbindt, gevonden werd in hem, in Daniël, aan wie de koning de naam van Beltsazar <sup class=\"note-marker\" data-note=\"44\">44</sup>gaf; laat nu Daniël geroepen worden, die zal de uitlegging te kennen geven.</i></span>",
                     "sv1888": "Omdat een voortreffelijke geest, en wetenschap, en verstand van een, die dromen uitlegt, en der aanwijzing van raadselen, en van een, die knopen ontbindt, gevonden werd in hem, in Daniël, dien de koning den naam van Beltsazar gaf; laat nu Daniël geroepen worden, die zal de uitlegging te kennen geven.",
                     "notes": [
                         {
                             "marker": "43",
                             "kind": "explanatory",
-                            "text": "die knopen ontbindt: Dat is, die ingewikkelde en verwarde dingen ontknoopt, of die zware en moeilijke kwesties, die met banden van de donkerheid als vast toegeknoopt zijn, kan beantwoorden en uitleggen; zie Dan. 4:9. Sommigen vertalen het begin van vers 12 zo: Omdat een voortreffelijke geest, met wetenschap en verstand, die [te weten geest] dromen en aanwijzing [of, voorstelling] van raadselen uitlegt, en die knopen ontbindt, enz., of, die dromen uitlegt en raadselen aanwijst, enz.",
+                            "text": "die knopen ontbindt: Dat is, die ingewikkelde en verwarde dingen ontknoopt, of die zware en moeilijke kwesties, die met banden van de donkerheid als vast toegeknoopt zijn, kan beantwoorden en uitleggen; zie Dan. 4:9. Sommigen vertalen het begin van vers 12 zo: Omdat een voortreffelijke geest, met kennis en verstand, die [te weten geest] dromen en aanwijzing [of, voorstelling] van raadselen uitlegt, en die knopen ontbindt, enz., of, die dromen uitlegt en raadselen aanwijst, enz.",
                             "sv1888": "43 die knopen ontbindt: Dat is, die ingewikkelde en verwarde dingen ontknoopt, of die zware en moeilijke kwestiën, die met banden der donkerheid als vast toegeknoopt zijn, kan beantwoorden en uitleggen; zie Dan. 4:9. Sommigen zetten het begin van vers 12 aldus over: Omdat een voortreffelijke geest, met wetenschap en verstand, die [te weten geest] dromen en aanwijzing [of, voorstelling] van raadselen uitlegt, en die knopen ontbindt, enz., of, dromen uitleggende en raadselen aanwijzende, enz. Daniël 4:9: Beltsazar, gij overste der tovenaars! dewijl ik weet, dat de geest der heilige goden in u is, en geen verborgenheid u zwaar is, zo zeg de gezichten mijns drooms, dien ik gezien heb, te weten zijn uitlegging. Daniël 5:12: Omdat een voortreffelijke geest, en wetenschap, en verstand van een, die dromen uitlegt, en der aanwijzing van raadselen, en van een, die knopen ontbindt, gevonden werd in hem, in Daniël, dien de koning den naam van Beltsazar gaf; laat nu Daniël geroepen worden, die zal de uitlegging te kennen geven."
                         },
                         {
@@ -4840,8 +4840,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Toen overtrof deze Daniël die vorsten en die stadhouders, daarom dat een voortreffelijke geest in hem was; en de koning dacht hem te stellen over het hele koninkrijk.",
-                    "html": "<sup class=\"note-marker\" data-note=\"8\">8</sup>Toen overtrof deze Daniël die vorsten en die stadhouders, daarom dat een voortreffelijke geest in hem was; en <sup class=\"note-marker\" data-note=\"9\">9</sup>de koning dacht hem te stellen over het hele koninkrijk.",
+                    "text": "Toen overtrof deze Daniël die vorsten en die stadhouders, omdat een voortreffelijke geest in hem was; en de koning dacht hem te stellen over het hele koninkrijk.",
+                    "html": "<sup class=\"note-marker\" data-note=\"8\">8</sup>Toen overtrof deze Daniël die vorsten en die stadhouders, omdat een voortreffelijke geest in hem was; en <sup class=\"note-marker\" data-note=\"9\">9</sup>de koning dacht hem te stellen over het hele koninkrijk.",
                     "sv1888": "Toen overtrof deze Daniël die vorsten en die stadhouders, daarom dat een voortreffelijke geest in hem was; en de koning dacht hem te stellen over het gehele koninkrijk.",
                     "notes": [
                         {
@@ -4901,7 +4901,7 @@
                 {
                     "verse": 6,
                     "text": "Toen zeiden die mannen: Wij zullen tegen deze Daniël geen gelegenheid vinden, tenzij wij tegen hem iets vinden in de wet van zijn God.",
-                    "html": "Toen zeiden die mannen: <span class=\"direct-speech\"><i>Wij zullen tegen deze Daniël <sup class=\"note-marker\" data-note=\"15\">15</sup>geen gelegenheid vinden, tenzij wij tegen hem iets vinden <sup class=\"note-marker\" data-note=\"16\">16</sup>in de wet van zijn God.</i></span>",
+                    "html": "Toen zeiden die mannen: <span class=\"direct-speech\"><i>Wij zullen tegen deze Daniël <sup class=\"note-marker\" data-note=\"15\">15</sup>geen gelegenheid vinden, tenzij wij tegen hem <span class=\"ov-added\">iets</span> vinden <sup class=\"note-marker\" data-note=\"16\">16</sup>in de wet van zijn God.</i></span>",
                     "sv1888": "Toen zeiden die mannen: Wij zullen tegen dezen Daniël geen gelegenheid vinden, tenzij wij tegen hem iets vinden in de wet zijns Gods.",
                     "notes": [
                         {
@@ -5126,7 +5126,7 @@
                 {
                     "verse": 13,
                     "text": "Toen kwamen zij nader, en spraken voor de koning van het gebod van de koning: Hebt u niet een gebod getekend, dat elke man die in dertig dagen van enige god of mens iets verzoeken zou, behalve van u, o koning! in de kuil van de leeuwen zou geworpen worden? De koning antwoordde en zei: Het is een vaste rede, naar de wet van de Meden en Perzen, die niet mag herroepen worden.",
-                    "html": "Toen kwamen zij nader, en spraken voor de koning van het gebod van de koning: <span class=\"direct-speech\"><i>Hebt u niet een gebod getekend, dat elke man die in dertig dagen van enige god of mens iets verzoeken zou, behalve van u, o koning! in de kuil van de leeuwen zou geworpen worden?</i></span> De koning antwoordde en zei: <span class=\"direct-speech\"><i><sup class=\"note-marker\" data-note=\"34\">34</sup>Het <span class=\"ov-added\">is</span> een vaste rede, naar de wet van de Meden en Perzen, die niet mag herroepen worden.</i></span>",
+                    "html": "Toen kwamen zij nader, en spraken voor de koning van het gebod van de koning: <span class=\"direct-speech\"><i>Hebt u niet een gebod getekend, dat elke man die in dertig dagen van enige god of mens <span class=\"ov-added\">iets</span> verzoeken zou, behalve van u, o koning! in de kuil van de leeuwen zou geworpen worden?</i></span> De koning antwoordde en zei: <span class=\"direct-speech\"><i><sup class=\"note-marker\" data-note=\"34\">34</sup>Het <span class=\"ov-added\">is</span> een vaste rede, naar de wet van de Meden en Perzen, die niet mag herroepen worden.</i></span>",
                     "sv1888": "Toen kwamen zij nader, en spraken voor den koning van het gebod des konings: Hebt gij niet een gebod getekend, dat alle man, die in dertig dagen van enigen god of mens iets verzoeken zou, behalve van u, o koning! in den kuil der leeuwen zou geworpen worden? De koning antwoordde en zeide: Het is een vaste rede, naar de wet der Meden en Perzen, die niet mag herroepen worden.",
                     "notes": [
                         {
@@ -5830,7 +5830,7 @@
                 {
                     "verse": 6,
                     "text": "Daarna zag ik, en zie, er was een ander dier, gelijk een luipaard, en het had vier vleugels van een vogel op zijn rug; ook had dit dier vier hoofden, en daaraan werd de heerschappij gegeven.",
-                    "html": "<span class=\"direct-speech\"><i>Daarna <sup class=\"note-marker\" data-note=\"28\">28</sup>zag ik, en zie, er was <sup class=\"note-marker\" data-note=\"29\">29</sup>een ander dier, gelijk <sup class=\"note-marker\" data-note=\"30\">30</sup>een luipaard, en het had <sup class=\"note-marker\" data-note=\"31\">31</sup>vier vleugels van een vogel op zijn rug; ook had dit dier <sup class=\"note-marker\" data-note=\"32\">32</sup>vier hoofden, en <sup class=\"note-marker\" data-note=\"33\">33</sup>daaraan werd de heerschappij gegeven.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Daarna <sup class=\"note-marker\" data-note=\"28\">28</sup>zag ik, en zie, er was <sup class=\"note-marker\" data-note=\"29\">29</sup>een ander <span class=\"ov-added\">dier</span>, gelijk <sup class=\"note-marker\" data-note=\"30\">30</sup>een luipaard, en het had <sup class=\"note-marker\" data-note=\"31\">31</sup>vier vleugels van een vogel op zijn rug; ook had dit dier <sup class=\"note-marker\" data-note=\"32\">32</sup>vier hoofden, en <sup class=\"note-marker\" data-note=\"33\">33</sup>daaraan werd de heerschappij gegeven.</i></span>",
                     "sv1888": "Daarna zag ik, en ziet, er was een ander dier, gelijk een luipaard, en het had vier vleugels eens vogels op zijn rug; ook had hetzelve dier vier hoofden, en aan hetzelve werd de heerschappij gegeven.",
                     "notes": [
                         {
@@ -6346,7 +6346,7 @@
                 {
                     "verse": 18,
                     "text": "Maar de heiligen van de hoge plaatsen zullen dat Koninkrijk ontvangen, en zij zullen het Rijk bezitten tot in eeuwigheid, ja, tot in alle eeuwigheden.",
-                    "html": "<span class=\"angel-speaks\"><i>Maar de heiligen <sup class=\"note-marker\" data-note=\"88\">88</sup>van de hoge plaatsen zullen <sup class=\"note-marker\" data-note=\"89\">89</sup>dat Koninkrijk ontvangen, en zij zullen het Rijk bezitten tot in eeuwigheid, ja, <sup class=\"note-marker\" data-note=\"140\">140</sup>tot in alle eeuwigheden.</i></span>",
+                    "html": "<span class=\"angel-speaks\"><i>Maar de heiligen <sup class=\"note-marker\" data-note=\"88\">88</sup>van de hoge <span class=\"ov-added\">plaatsen</span> zullen <sup class=\"note-marker\" data-note=\"89\">89</sup>dat Koninkrijk ontvangen, en zij zullen het Rijk bezitten tot in eeuwigheid, ja, <sup class=\"note-marker\" data-note=\"140\">140</sup>tot in alle eeuwigheden.</i></span>",
                     "sv1888": "Maar de heiligen der hoge plaatsen zullen dat Koninkrijk ontvangen, en zij zullen het Rijk bezitten tot in der eeuwigheid, ja, tot in eeuwigheid der eeuwigheden.",
                     "notes": [
                         {
@@ -6459,7 +6459,7 @@
                 {
                     "verse": 22,
                     "text": "Totdat de Oude van dagen kwam, en het gericht gegeven werd aan de heiligen van de hoge plaatsen, en dat de bestemde tijd kwam, dat de heiligen het Rijk bezaten.",
-                    "html": "Totdat de <sup class=\"note-marker\" data-note=\"100\">100</sup>Oude van dagen <sup class=\"note-marker\" data-note=\"101\">101</sup>kwam, en <sup class=\"note-marker\" data-note=\"102\">102</sup>het gericht gegeven werd aan <sup class=\"note-marker\" data-note=\"103\">103</sup>de heiligen van de hoge plaatsen, en dat de bestemde tijd kwam, dat de heiligen <sup class=\"note-marker\" data-note=\"104\">104</sup>het Rijk bezaten.",
+                    "html": "Totdat de <sup class=\"note-marker\" data-note=\"100\">100</sup>Oude van dagen <sup class=\"note-marker\" data-note=\"101\">101</sup>kwam, en <sup class=\"note-marker\" data-note=\"102\">102</sup>het gericht gegeven werd aan <sup class=\"note-marker\" data-note=\"103\">103</sup>de heiligen van de hoge <span class=\"ov-added\">plaatsen</span>, en dat de bestemde tijd kwam, dat de heiligen <sup class=\"note-marker\" data-note=\"104\">104</sup>het Rijk bezaten.",
                     "sv1888": "Totdat de Oude van dagen kwam, en het gericht gegeven werd aan de heiligen der hoge plaatsen, en dat de bestemde tijd kwam, dat de heiligen het Rijk bezaten.",
                     "notes": [
                         {
@@ -7123,7 +7123,7 @@
                 {
                     "verse": 9,
                     "text": "En uit één daarvan kwam voort een kleine hoorn, die uitnemend groot werd, tegen het zuiden, en tegen het oosten, en tegen het sierlijke land.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"43\">43</sup>uit één daarvan kwam voort <sup class=\"note-marker\" data-note=\"44\">44</sup>een kleine hoorn, die uitnemend groot werd, <sup class=\"note-marker\" data-note=\"45\">45</sup>tegen het zuiden, en tegen het oosten, en tegen <sup class=\"note-marker\" data-note=\"46\">46</sup>het sierlijke land.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"43\">43</sup>uit één daarvan kwam voort <sup class=\"note-marker\" data-note=\"44\">44</sup>een kleine hoorn, die uitnemend groot werd, <sup class=\"note-marker\" data-note=\"45\">45</sup>tegen het zuiden, en tegen het oosten, en tegen <sup class=\"note-marker\" data-note=\"46\">46</sup>het sierlijke <span class=\"ov-added\">land</span>.",
                     "sv1888": "En uit een van die kwam voort een kleine hoorn, welke uitnemend groot werd, tegen het zuiden, en tegen het oosten, en tegen het sierlijke land.",
                     "notes": [
                         {
@@ -7689,8 +7689,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "En door zijn kloekheid zo zal hij de bedriegerij doen gelukken in zijn hand; en hij zal zich in zijn hart verheffen; en in stille rust zal hij er velen verderven, en zal staan tegen de Vorst van de vorsten, maar hij zal zonder hand verbroken worden.",
-                    "html": "<span class=\"angel-speaks\"><i>En <sup class=\"note-marker\" data-note=\"110\">110</sup>door zijn <sup class=\"note-marker\" data-note=\"111\">111</sup>kloekheid <sup class=\"note-marker\" data-note=\"112\">112</sup>zo zal hij de bedriegerij <sup class=\"note-marker\" data-note=\"113\">113</sup>doen gelukken <sup class=\"note-marker\" data-note=\"114\">114</sup>in zijn hand; en hij zal zich in zijn hart <sup class=\"note-marker\" data-note=\"115\">115</sup>verheffen; en <sup class=\"note-marker\" data-note=\"116\">116</sup>in stille rust zal hij er velen verderven, en zal staan <sup class=\"note-marker\" data-note=\"117\">117</sup>tegen de Vorst van de vorsten, maar hij zal <sup class=\"note-marker\" data-note=\"118\">118</sup>zonder hand verbroken worden.</i></span>",
+                    "text": "En door zijn sluwheid zo zal hij de bedriegerij doen gelukken in zijn hand; en hij zal zich in zijn hart verheffen; en in stille rust zal hij er velen verderven, en zal staan tegen de Vorst van de vorsten, maar hij zal zonder hand verbroken worden.",
+                    "html": "<span class=\"angel-speaks\"><i>En <sup class=\"note-marker\" data-note=\"110\">110</sup>door zijn <sup class=\"note-marker\" data-note=\"111\">111</sup>sluwheid <sup class=\"note-marker\" data-note=\"112\">112</sup>zo zal hij de bedriegerij <sup class=\"note-marker\" data-note=\"113\">113</sup>doen gelukken <sup class=\"note-marker\" data-note=\"114\">114</sup>in zijn hand; en hij zal zich in zijn hart <sup class=\"note-marker\" data-note=\"115\">115</sup>verheffen; en <sup class=\"note-marker\" data-note=\"116\">116</sup>in stille rust zal hij er velen verderven, en zal staan <sup class=\"note-marker\" data-note=\"117\">117</sup>tegen de Vorst van de vorsten, maar hij zal <sup class=\"note-marker\" data-note=\"118\">118</sup>zonder hand verbroken worden.</i></span>",
                     "sv1888": "En door zijn kloekheid zo zal hij de bedriegerij doen gedijen in zijn hand; en hij zal zich in zijn hart verheffen; en in stille rust zal hij er velen verderven, en zal staan tegen den Vorst der vorsten, doch hij zal zonder hand verbroken worden.",
                     "notes": [
                         {
@@ -7786,7 +7786,7 @@
                 {
                     "verse": 27,
                     "text": "Toen werd ik, Daniël, zwak, en was enige dagen ziek; daarna stond ik op, en deed het werk van de koning; en ik was ontzet over dit visioen; maar niemand merkte het.",
-                    "html": "Toen werd ik, Daniël, <sup class=\"note-marker\" data-note=\"123\">123</sup>zwak, en <sup class=\"note-marker\" data-note=\"124\">124</sup>was enige dagen ziek; daarna stond ik op, en <sup class=\"note-marker\" data-note=\"125\">125</sup>deed het werk van de koning; en ik was ontzet <sup class=\"note-marker\" data-note=\"126\">126</sup>over dit visioen; maar <sup class=\"note-marker\" data-note=\"127\">127</sup>niemand merkte het.",
+                    "html": "Toen werd ik, Daniël, <sup class=\"note-marker\" data-note=\"123\">123</sup>zwak, en <sup class=\"note-marker\" data-note=\"124\">124</sup>was <span class=\"ov-added\">enige</span> dagen ziek; daarna stond ik op, en <sup class=\"note-marker\" data-note=\"125\">125</sup>deed het werk van de koning; en ik was ontzet <sup class=\"note-marker\" data-note=\"126\">126</sup>over dit visioen; maar <sup class=\"note-marker\" data-note=\"127\">127</sup>niemand merkte het.",
                     "sv1888": "Toen werd ik, Daniël, zwak, en was enige dagen krank; daarna stond ik op, en deed des konings werk; en ik was ontzet over dit gezicht; maar niemand merkte het.",
                     "notes": [
                         {
@@ -8287,7 +8287,7 @@
                 {
                     "verse": 13,
                     "text": "Zoals in de wet van Mozes geschreven is, zo is al dat kwaad over ons gekomen; en wij smeekten het aangezicht van JAHWEH, van onze God, niet, om ons af te keren van onze ongerechtigheden, en verstandig acht te geven op Uw waarheid.",
-                    "html": "<span class=\"direct-speech\"><i>Zoals <sup class=\"note-marker\" data-note=\"34\">34</sup>in de wet van Mozes geschreven <span class=\"ov-added\">is</span>, zo <span class=\"ov-added\">is</span> al dat kwaad over ons gekomen; en wij smeekten het aangezicht van JAHWEH, van onze God, niet, om ons af te keren van onze ongerechtigheden, en verstandig acht te geven <sup class=\"note-marker\" data-note=\"35\">35</sup>op Uw waarheid.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Zoals <sup class=\"note-marker\" data-note=\"34\">34</sup>in de wet van Mozes geschreven <span class=\"ov-added\">is</span>, <span class=\"ov-added\">zo</span> <span class=\"ov-added\">is</span> al dat kwaad over ons gekomen; en wij smeekten het aangezicht van JAHWEH, van onze God, niet, om ons af te keren van onze ongerechtigheden, en verstandig acht te geven <sup class=\"note-marker\" data-note=\"35\">35</sup>op Uw waarheid.</i></span>",
                     "sv1888": "Gelijk als in de wet van Mozes geschreven is, alzo is al dat kwaad over ons gekomen; en wij smeekten het aangezicht des HEEREN, onzes Gods, niet, afkerende van onze ongerechtigheden, en verstandelijk acht gevende op Uw waarheid.",
                     "notes": [
                         {
@@ -8603,7 +8603,7 @@
                 {
                     "verse": 23,
                     "text": "In het begin van uw smekingen is het woord uitgegaan, en ik ben gekomen, om u dat te kennen te geven; want u bent een zeer gewenst man; versta dan dit woord, en merk op dit visioen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"66\">66</sup><span class=\"angel-speaks\"><i>In het begin van uw smekingen is <sup class=\"note-marker\" data-note=\"67\">67</sup>het woord uitgegaan, en ik ben gekomen, om u dat te kennen te geven; want u bent <sup class=\"note-marker\" data-note=\"68\">68</sup>een zeer gewenst man; versta dan <sup class=\"note-marker\" data-note=\"69\">69</sup>dit woord, en <sup class=\"note-marker\" data-note=\"70\">70</sup>merk op dit visioen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"66\">66</sup><span class=\"angel-speaks\"><i>In het begin van uw smekingen is <sup class=\"note-marker\" data-note=\"67\">67</sup>het woord uitgegaan, en ik ben gekomen, om u dat te kennen te geven; want u bent <sup class=\"note-marker\" data-note=\"68\">68</sup>een zeer gewenst <span class=\"ov-added\">man</span>; versta dan <sup class=\"note-marker\" data-note=\"69\">69</sup>dit woord, en <sup class=\"note-marker\" data-note=\"70\">70</sup>merk op dit visioen.</i></span>",
                     "sv1888": "In het begin uwer smekingen is het woord uitgegaan, en ik ben gekomen, om u dat te kennen te geven; want gij zijt een zeer gewenst man; versta dan dit woord, en merk op dit gezicht.",
                     "notes": [
                         {
@@ -9321,7 +9321,7 @@
                 {
                     "verse": 14,
                     "text": "Nu ben Ik gekomen, om u te doen verstaan, wat uw volk overkomen zal in het vervolg van de dagen, want het visioen is nog voor vele dagen.",
-                    "html": "<span class=\"angel-speaks\"><i>Nu ben Ik gekomen, om u te doen verstaan, wat <sup class=\"note-marker\" data-note=\"41\">41</sup>uw volk overkomen zal <sup class=\"note-marker\" data-note=\"42\">42</sup>in het vervolg van de dagen, <sup class=\"note-marker\" data-note=\"43\">43</sup>want het visioen is nog voor vele dagen.</i></span>",
+                    "html": "<span class=\"angel-speaks\"><i>Nu ben Ik gekomen, om u te doen verstaan, wat <sup class=\"note-marker\" data-note=\"41\">41</sup>uw volk overkomen zal <sup class=\"note-marker\" data-note=\"42\">42</sup>in het vervolg van de dagen, <sup class=\"note-marker\" data-note=\"43\">43</sup>want het visioen is nog voor <span class=\"ov-added\">vele</span> dagen.</i></span>",
                     "sv1888": "Nu ben Ik gekomen, om u te doen verstaan, hetgeen uw volk bejegenen zal in het vervolg der dagen, want het gezicht is nog voor vele dagen.",
                     "notes": [
                         {
@@ -9742,7 +9742,7 @@
                 {
                     "verse": 6,
                     "text": "Op het einde nu van sommige jaren, zullen zij zich met elkaar bevrienden, en de dochter van de koning van het Zuiden zal komen tot de koning van het Noorden, om redelijke voorwaarden te maken; maar zij zal de macht van de arm niet behouden, daarom zal hij, noch zijn arm, bestaan; maar zij zal overgegeven worden, en die haar gebracht hebben, en die haar verwekt heeft, en die haar gesterkt heeft in die tijden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"22\">22</sup><span class=\"angel-speaks\"><i>Op het einde nu van sommige jaren, zullen <sup class=\"note-marker\" data-note=\"23\">23</sup>zij zich met elkaar bevrienden, en <sup class=\"note-marker\" data-note=\"24\">24</sup>de dochter van de koning van het Zuiden <sup class=\"note-marker\" data-note=\"25\">25</sup>zal komen tot de koning van het Noorden, <sup class=\"note-marker\" data-note=\"26\">26</sup>om redelijke voorwaarden te maken; maar <sup class=\"note-marker\" data-note=\"27\">27</sup>zij zal de macht van de arm niet behouden, daarom zal <sup class=\"note-marker\" data-note=\"28\">28</sup>hij, noch zijn arm, bestaan; maar <sup class=\"note-marker\" data-note=\"29\">29</sup>zij zal overgegeven worden, en die haar gebracht hebben, en <sup class=\"note-marker\" data-note=\"30\">30</sup>die haar verwekt heeft, en <sup class=\"note-marker\" data-note=\"31\">31</sup>die haar gesterkt heeft in die tijden.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"22\">22</sup><span class=\"angel-speaks\"><i>Op het einde nu van <span class=\"ov-added\">sommige</span> jaren, zullen <sup class=\"note-marker\" data-note=\"23\">23</sup>zij zich met elkaar bevrienden, en <sup class=\"note-marker\" data-note=\"24\">24</sup>de dochter van de koning van het Zuiden <sup class=\"note-marker\" data-note=\"25\">25</sup>zal komen tot de koning van het Noorden, <sup class=\"note-marker\" data-note=\"26\">26</sup>om redelijke voorwaarden te maken; maar <sup class=\"note-marker\" data-note=\"27\">27</sup>zij zal de macht van de arm niet behouden, daarom zal <sup class=\"note-marker\" data-note=\"28\">28</sup>hij, noch zijn arm, bestaan; maar <sup class=\"note-marker\" data-note=\"29\">29</sup>zij zal overgegeven worden, en die haar gebracht hebben, en <sup class=\"note-marker\" data-note=\"30\">30</sup>die haar verwekt heeft, en <sup class=\"note-marker\" data-note=\"31\">31</sup>die haar gesterkt heeft in die tijden.</i></span>",
                     "sv1888": "Op het einde nu van sommige jaren, zullen zij zich met elkander bevrienden, en de dochter des konings van het Zuiden zal komen tot den koning van het Noorden, om billijke voorwaarden te maken; doch zij zal de macht des arms niet behouden, daarom zal hij, noch zijn arm, niet bestaan; maar zij zal overgegeven worden, en die haar gebracht hebben, en die haar gegenereerd heeft, en die haar gesterkt heeft in die tijden.",
                     "notes": [
                         {
@@ -9844,7 +9844,7 @@
                 {
                     "verse": 8,
                     "text": "Ook zal hij hun goden, met hun vorsten, met hun gewenste voorwerpen van zilver en goud, in de gevangenis naar Egypte brengen; en hij zal enige jaren staande blijven boven de koning van het Noorden.",
-                    "html": "<span class=\"angel-speaks\"><i>Ook zal hij <sup class=\"note-marker\" data-note=\"36\">36</sup>hun goden, met hun vorsten, met <sup class=\"note-marker\" data-note=\"37\">37</sup>hun gewenste voorwerpen van zilver en goud, in de gevangenis naar Egypte brengen; en hij zal enige jaren <sup class=\"note-marker\" data-note=\"38\">38</sup>staande blijven boven de koning van het Noorden.</i></span>",
+                    "html": "<span class=\"angel-speaks\"><i>Ook zal hij <sup class=\"note-marker\" data-note=\"36\">36</sup>hun goden, met hun vorsten, met <sup class=\"note-marker\" data-note=\"37\">37</sup>hun gewenste voorwerpen van zilver en goud, in de gevangenis naar Egypte brengen; en hij zal <span class=\"ov-added\">enige</span> jaren <sup class=\"note-marker\" data-note=\"38\">38</sup>staande blijven boven de koning van het Noorden.</i></span>",
                     "sv1888": "Ook zal hij hun goden, met hun vorsten, met hun gewenste vaten van zilver en goud, in de gevangenis naar Egypte brengen; en hij zal enige jaren staande blijven boven den koning van het Noorden.",
                     "notes": [
                         {
@@ -9898,7 +9898,7 @@
                 {
                     "verse": 10,
                     "text": "Maar zijn zonen zullen zich in strijd mengen, en zij zullen een menigte van grote legers verzamelen; en één van hen zal snel komen, en als een vloed overstromen en doortrekken; en hij zal opnieuw komen, en zich in de strijd mengen, tot aan zijn sterke plaats toe.",
-                    "html": "<span class=\"angel-speaks\"><i>Maar <sup class=\"note-marker\" data-note=\"42\">42</sup>zijn zonen zullen zich <sup class=\"note-marker\" data-note=\"43\">43</sup>in strijd mengen, en zij zullen een menigte van grote legers verzamelen; en <sup class=\"note-marker\" data-note=\"44\">44</sup>één van hen <sup class=\"note-marker\" data-note=\"45\">45</sup>zal snel komen, en als een vloed <sup class=\"note-marker\" data-note=\"46\">46</sup>overstromen en doortrekken; en <sup class=\"note-marker\" data-note=\"47\">47</sup>hij zal opnieuw komen, en zich in de strijd mengen, tot aan <sup class=\"note-marker\" data-note=\"48\">48</sup>zijn sterke plaats toe.</i></span>",
+                    "html": "<span class=\"angel-speaks\"><i>Maar <sup class=\"note-marker\" data-note=\"42\">42</sup>zijn zonen zullen zich <sup class=\"note-marker\" data-note=\"43\">43</sup>in strijd mengen, en zij zullen een menigte van grote legers verzamelen; en <sup class=\"note-marker\" data-note=\"44\">44</sup>één van hen <sup class=\"note-marker\" data-note=\"45\">45</sup>zal snel komen, en als een vloed <sup class=\"note-marker\" data-note=\"46\">46</sup>overstromen en doortrekken; en <sup class=\"note-marker\" data-note=\"47\">47</sup>hij zal opnieuw komen, en zich <span class=\"ov-added\">in de strijd</span> mengen, tot aan <sup class=\"note-marker\" data-note=\"48\">48</sup>zijn sterke plaats toe.</i></span>",
                     "sv1888": "Doch zijn zonen zullen zich in strijd mengen, en zij zullen een menigte van grote heiren verzamelen; en een van hen zal snellijk komen, en als een vloed overstromen en doortrekken; en hij zal wederom komen, en zich in den strijd mengen, tot aan zijn sterke plaats toe.",
                     "notes": [
                         {
@@ -9975,8 +9975,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Als die menigte zal weggenomen zijn, zal zijn hart zich verheffen, en hij zal er enige tienduizenden neervellen; evenwel zal hij niet gesterkt worden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"52\">52</sup><span class=\"angel-speaks\"><i>Als die menigte zal weggenomen zijn, zal <sup class=\"note-marker\" data-note=\"53\">53</sup>zijn hart zich verheffen, en hij zal er <sup class=\"note-marker\" data-note=\"54\">54</sup>enige tienduizenden neervellen; evenwel <sup class=\"note-marker\" data-note=\"55\">55</sup>zal hij niet gesterkt worden.</i></span>",
+                    "text": "Als die menigte zal weggenomen zijn, zal zijn hart zich verheffen, en hij zal er enige tienduizenden neervellen; toch zal hij niet gesterkt worden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"52\">52</sup><span class=\"angel-speaks\"><i>Als die menigte zal weggenomen zijn, zal <sup class=\"note-marker\" data-note=\"53\">53</sup>zijn hart zich verheffen, en hij zal er <sup class=\"note-marker\" data-note=\"54\">54</sup>enige tienduizenden neervellen; toch <sup class=\"note-marker\" data-note=\"55\">55</sup>zal hij niet gesterkt worden.</i></span>",
                     "sv1888": "Als die menigte zal weggenomen zijn, zal zijn hart zich verheffen, en hij zal er enige tien duizenden nedervellen; evenwel zal hij niet gesterkt worden.",
                     "notes": [
                         {
@@ -10131,8 +10131,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Maar hij die tegen hem komt, zal doen naar zijn welgevallen, en niemand zal voor zijn aangezicht bestaan; hij zal ook staan in het land van het sieraad, en de verderving zal in zijn hand wezen.",
-                    "html": "<span class=\"angel-speaks\"><i>Maar <sup class=\"note-marker\" data-note=\"72\">72</sup>hij die <sup class=\"note-marker\" data-note=\"73\">73</sup>tegen hem komt, zal doen naar zijn welgevallen, en niemand zal voor zijn aangezicht bestaan; hij zal ook staan <sup class=\"note-marker\" data-note=\"74\">74</sup>in het land van het sieraad, en <sup class=\"note-marker\" data-note=\"75\">75</sup>de verderving zal in zijn hand wezen.</i></span>",
+                    "text": "Maar hij die tegen hem komt, zal doen naar zijn welgevallen, en niemand zal voor zijn aangezicht bestaan; hij zal ook staan in het land van het sieraad, en de verderving zal in zijn hand zijn.",
+                    "html": "<span class=\"angel-speaks\"><i>Maar <sup class=\"note-marker\" data-note=\"72\">72</sup>hij die <sup class=\"note-marker\" data-note=\"73\">73</sup>tegen hem komt, zal doen naar zijn welgevallen, en niemand zal voor zijn aangezicht bestaan; hij zal ook staan <sup class=\"note-marker\" data-note=\"74\">74</sup>in het land van het sieraad, en <sup class=\"note-marker\" data-note=\"75\">75</sup>de verderving zal in zijn hand zijn.</i></span>",
                     "sv1888": "Maar hij, die tegen hem komt, zal doen naar zijn welgevallen, en niemand zal voor zijn aangezicht bestaan; hij zal ook staan in het land des sieraads, en de verderving zal in zijn hand wezen.",
                     "notes": [
                         {
@@ -10156,7 +10156,7 @@
                         {
                             "marker": "75",
                             "kind": "explanatory",
-                            "text": "de verderving zal in zijn hand wezen: Dat is, hij zal het hele Joodse land kunnen verderven. Of de zin is: Hij zal kunnen doen en volbrengen wat hij wil. Zo wordt het woord voleinding soms genomen voor vervulling en volbrenging, maar meest betekent het een uiterste verderving. Zie Gen. 18:21. Zie de vervulling van deze profetie bij Josefus boek 12. Antiq. hoofdstuk 3, en Polyb. boek 11.",
+                            "text": "de verderving zal in zijn hand zijn: Dat is, hij zal het hele Joodse land kunnen verderven. Of de zin is: Hij zal kunnen doen en volbrengen wat hij wil. Zo wordt het woord voleinding soms genomen voor vervulling en volbrenging, maar meest betekent het een uiterste verderving. Zie Gen. 18:21. Zie de vervulling van deze profetie bij Josefus boek 12. Antiq. hoofdstuk 3, en Polyb. boek 11.",
                             "sv1888": "75 de verderving zal in zijn hand wezen: Dat is, hij zal het gehele Joodse land kunnen verderven. Of de zin is: Hij zal kunnen doen en volbrengen wat hij wil. Alzo wordt het woord voleinding somtijds genomen voor vervulling en volbrenging, maar meest betekent het een uiterste verderving. Zie Gen. 18:21. Zie de vervulling dezer profetie bij Josefus lib. 12. Antiq. cap. 3, en Polyb. lib. 11. Genesis 18:21: Zal Ik nu afgaan en bezien, of zij naar hun geroep, dat tot Mij gekomen is, het uiterste gedaan hebben, en zo niet, Ik zal het weten."
                         }
                     ],
@@ -10420,7 +10420,7 @@
                 {
                     "verse": 24,
                     "text": "Met stilheid zal hij ook in de vette plaatsen van het gewest komen, en hij zal doen, wat zijn vaders, of de vaders van zijn vaders, niet gedaan hebben; roof, en buit, en goederen, zal hij onder hen uitstrooien, en hij zal tegen de vestingen zijn gedachten denken, maar tot een zekere tijd toe.",
-                    "html": "<span class=\"angel-speaks\"><i>Met stilheid zal hij ook in de vette plaatsen <sup class=\"note-marker\" data-note=\"108\">108</sup>van het gewest komen, en <sup class=\"note-marker\" data-note=\"109\">109</sup>hij zal doen, wat zijn vaders, of de vaders van zijn vaders, niet gedaan hebben; <sup class=\"note-marker\" data-note=\"110\">110</sup>roof, en buit, en goederen, zal hij <sup class=\"note-marker\" data-note=\"111\">111</sup>onder hen <sup class=\"note-marker\" data-note=\"112\">112</sup>uitstrooien, en hij zal tegen <sup class=\"note-marker\" data-note=\"113\">113</sup>de vestingen zijn gedachten denken, maar <sup class=\"note-marker\" data-note=\"114\">114</sup>tot een zekere tijd toe.</i></span>",
+                    "html": "<span class=\"angel-speaks\"><i>Met stilheid zal hij ook in de vette plaatsen <sup class=\"note-marker\" data-note=\"108\">108</sup>van het gewest komen, en <sup class=\"note-marker\" data-note=\"109\">109</sup>hij zal doen, wat zijn vaders, of de vaders van zijn vaders, niet gedaan hebben; <sup class=\"note-marker\" data-note=\"110\">110</sup>roof, en buit, en goederen, zal hij <sup class=\"note-marker\" data-note=\"111\">111</sup>onder hen <sup class=\"note-marker\" data-note=\"112\">112</sup>uitstrooien, en hij zal tegen <sup class=\"note-marker\" data-note=\"113\">113</sup>de vestingen zijn gedachten denken, maar <sup class=\"note-marker\" data-note=\"114\">114</sup>tot een <span class=\"ov-added\">zekere</span> tijd toe.</i></span>",
                     "sv1888": "Met stilheid zal hij ook in de vette plaatsen des landschaps komen, en hij zal doen, dat zijn vaders, of de vaders zijner vaderen, niet gedaan hebben; roof, en buit, en goederen, zal hij onder hen uitstrooien, en hij zal tegen de vastigheden zijn gedachten denken, doch tot een zekeren tijd toe.",
                     "notes": [
                         {
@@ -10548,8 +10548,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "En het hart van beide deze koningen zal wezen om kwaad te doen, en aan één tafel zullen zij leugen spreken; en het zal niet gelukken, want het zal nog een einde hebben op de vastgestelde tijd.",
-                    "html": "<span class=\"angel-speaks\"><i>En het hart <sup class=\"note-marker\" data-note=\"125\">125</sup>van beide deze koningen zal wezen om kwaad te doen, en aan één tafel zullen zij <sup class=\"note-marker\" data-note=\"126\">126</sup>leugen spreken; en <sup class=\"note-marker\" data-note=\"127\">127</sup>het zal niet gelukken, want het zal nog een einde hebben <sup class=\"note-marker\" data-note=\"128\">128</sup>op de vastgestelde tijd.</i></span>",
+                    "text": "En het hart van beide deze koningen zal zijn om kwaad te doen, en aan één tafel zullen zij leugen spreken; en het zal niet gelukken, want het zal nog een einde hebben op de vastgestelde tijd.",
+                    "html": "<span class=\"angel-speaks\"><i>En het hart <sup class=\"note-marker\" data-note=\"125\">125</sup>van beide deze koningen zal zijn om kwaad te doen, en aan één tafel zullen zij <sup class=\"note-marker\" data-note=\"126\">126</sup>leugen spreken; en <sup class=\"note-marker\" data-note=\"127\">127</sup>het zal niet gelukken, want het zal nog een einde hebben <sup class=\"note-marker\" data-note=\"128\">128</sup>op de vastgestelde tijd.</i></span>",
                     "sv1888": "En het hart van beide deze koningen zal wezen om kwaad te doen, en aan een tafel zullen zij leugen spreken; en het zal niet gelukken, want het zal nog een einde hebben ter bestemder tijd.",
                     "notes": [
                         {
@@ -10621,7 +10621,7 @@
                 {
                     "verse": 29,
                     "text": "Op de bestemde tijd zal hij terugkeren, en tegen het Zuiden komen, maar het zal niet zijn gelijk de eerste, noch gelijk de laatste reis.",
-                    "html": "<sup class=\"note-marker\" data-note=\"134\">134</sup><span class=\"angel-speaks\"><i>Op de bestemde tijd zal hij terugkeren, en <sup class=\"note-marker\" data-note=\"135\">135</sup>tegen het Zuiden komen, maar <sup class=\"note-marker\" data-note=\"136\">136</sup>het zal niet zijn gelijk de eerste, noch gelijk de laatste reis.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"134\">134</sup><span class=\"angel-speaks\"><i>Op de bestemde tijd zal hij terugkeren, en <sup class=\"note-marker\" data-note=\"135\">135</sup>tegen het Zuiden komen, maar <sup class=\"note-marker\" data-note=\"136\">136</sup>het zal niet zijn gelijk de eerste, noch gelijk de laatste <span class=\"ov-added\">reis</span>.</i></span>",
                     "sv1888": "Ter bestemder tijd zal hij wederkeren, en tegen het Zuiden komen, doch het zal niet zijn gelijk de eerste, noch gelijk de laatste reize.",
                     "notes": [
                         {
@@ -10789,7 +10789,7 @@
                 {
                     "verse": 33,
                     "text": "En de leraars van het volk zullen er velen onderwijzen, en zij zullen vallen door het zwaard en door vlam, door gevangenis en door beroving, vele dagen.",
-                    "html": "<span class=\"angel-speaks\"><i>En <sup class=\"note-marker\" data-note=\"156\">156</sup>de leraars van het volk zullen er velen <sup class=\"note-marker\" data-note=\"157\">157</sup>onderwijzen, en zij <sup class=\"note-marker\" data-note=\"158\">158</sup>zullen vallen door het zwaard en door vlam, door gevangenis en door beroving, <sup class=\"note-marker\" data-note=\"159\">159</sup>vele dagen.</i></span>",
+                    "html": "<span class=\"angel-speaks\"><i>En <sup class=\"note-marker\" data-note=\"156\">156</sup>de leraars van het volk zullen er velen <sup class=\"note-marker\" data-note=\"157\">157</sup>onderwijzen, en zij <sup class=\"note-marker\" data-note=\"158\">158</sup>zullen vallen door het zwaard en door vlam, door gevangenis en door beroving, <sup class=\"note-marker\" data-note=\"159\">159</sup><span class=\"ov-added\">vele</span> dagen.</i></span>",
                     "sv1888": "En de leraars des volks zullen er velen onderwijzen, en zij zullen vallen door het zwaard en door vlam, door gevangenis en door beroving, vele dagen.",
                     "notes": [
                         {
@@ -11085,7 +11085,7 @@
                 {
                     "verse": 41,
                     "text": "En hij zal komen in het land van het sieraad, en vele landen zullen neergeworpen worden; maar deze zullen zijn hand ontkomen, Edom en Moab, en de eerstelingen van de kinderen van Ammon.",
-                    "html": "<span class=\"angel-speaks\"><i>En hij zal komen <sup class=\"note-marker\" data-note=\"191\">191</sup>in het land van het sieraad, en <sup class=\"note-marker\" data-note=\"192\">192</sup>vele landen zullen neergeworpen worden; maar deze zullen <sup class=\"note-marker\" data-note=\"193\">193</sup>zijn hand ontkomen, Edom en Moab, en <sup class=\"note-marker\" data-note=\"194\">194</sup>de eerstelingen van de kinderen van Ammon.</i></span>",
+                    "html": "<span class=\"angel-speaks\"><i>En hij zal komen <sup class=\"note-marker\" data-note=\"191\">191</sup>in het land van het sieraad, en <sup class=\"note-marker\" data-note=\"192\">192</sup>vele <span class=\"ov-added\">landen</span> zullen neergeworpen worden; maar deze zullen <sup class=\"note-marker\" data-note=\"193\">193</sup>zijn hand ontkomen, Edom en Moab, en <sup class=\"note-marker\" data-note=\"194\">194</sup>de eerstelingen van de kinderen van Ammon.</i></span>",
                     "sv1888": "En hij zal komen in het land des sieraads, en vele landen zullen ternedergeworpen worden; doch deze zullen zijn hand ontkomen, Edom en Moab, en de eerstelingen der kinderen Ammons.",
                     "notes": [
                         {
@@ -11138,8 +11138,8 @@
                 },
                 {
                     "verse": 43,
-                    "text": "En hij zal heersen over de verborgen schatten van het goud en van het zilver, en over al de gewenste dingen van Egypte; en die van Libye, en de Moren zullen in zijn gangen wezen.",
-                    "html": "<span class=\"angel-speaks\"><i>En hij zal heersen over de verborgen schatten van het goud en van het zilver, en over al de gewenste dingen van Egypte; en <sup class=\"note-marker\" data-note=\"197\">197</sup>die van Libye, en de Moren <sup class=\"note-marker\" data-note=\"198\">198</sup>zullen in zijn gangen wezen.</i></span>",
+                    "text": "En hij zal heersen over de verborgen schatten van het goud en van het zilver, en over al de gewenste dingen van Egypte; en die van Libye, en de Moren zullen in zijn gangen zijn.",
+                    "html": "<span class=\"angel-speaks\"><i>En hij zal heersen over de verborgen schatten van het goud en van het zilver, en over al de gewenste dingen van Egypte; en <sup class=\"note-marker\" data-note=\"197\">197</sup>die van Libye, en de Moren <sup class=\"note-marker\" data-note=\"198\">198</sup>zullen in zijn gangen zijn.</i></span>",
                     "sv1888": "En hij zal heersen over de verborgen schatten des gouds en des zilvers, en over al de gewenste dingen van Egypte; en die van Libye, en de Moren zullen in zijn gangen wezen.",
                     "notes": [
                         {
@@ -11151,7 +11151,7 @@
                         {
                             "marker": "198",
                             "kind": "explanatory",
-                            "text": "zullen in zijn gangen wezen: Of, zullen zijn gangen vergezellen; maar naar de letter is het: Zullen in zijn gangen wezen; dat is, zij zullen hem ten dienste staan en alle gehoorzaamheid bewijzen. De manier van spreken is genomen van de slaven en dienaren, die achter of rondom hun heren gaan en staan, om bij alle gelegenheid op hun bevel te passen. Die volken hebben van alle kanten met Antiochus [op wie sommigen dit duiden] Egypte aangevallen, door hem met grote bezoldigingen daartoe gekocht, want tevoren hadden zij Ptolomeus Filometor hulp gedaan. Of, in zijn gangen; dat is, hij zal door hun land passeren, hij zal voortgaan, of zijn voortgangen zullen zijn in zijn landen. Daardoor verstaan sommigen Oost- en West-Indië, omdat het kennelijk is dat de Moren vroeger wijd en breed in Oost-Indië geregeerd hebben, en ook van Afrika gemakkelijk naar Amerika, dat tegenover ligt, hebben kunnen overtrekken.",
+                            "text": "zullen in zijn gangen zijn: Of, zullen zijn gangen vergezellen; maar naar de letter is het: Zullen in zijn gangen zijn; dat is, zij zullen hem ten dienste staan en alle gehoorzaamheid bewijzen. De manier van spreken is genomen van de slaven en dienaren, die achter of rondom hun heren gaan en staan, om bij alle gelegenheid op hun bevel te passen. Die volken hebben van alle kanten met Antiochus [op wie sommigen dit duiden] Egypte aangevallen, door hem met grote bezoldigingen daartoe gekocht, want tevoren hadden zij Ptolomeus Filometor hulp gedaan. Of, in zijn gangen; dat is, hij zal door hun land passeren, hij zal voortgaan, of zijn voortgangen zullen zijn in zijn landen. Daardoor verstaan sommigen Oost- en West-Indië, omdat het kennelijk is dat de Moren vroeger wijd en breed in Oost-Indië geregeerd hebben, en ook van Afrika gemakkelijk naar Amerika, dat tegenover ligt, hebben kunnen overtrekken.",
                             "sv1888": "198 zullen in zijn gangen wezen: Of, zullen zijne gangen vergezelschappen; doch naar de letter is het: Zullen in zijne gangen wezen; dat is, zij zullen hem ten dienste staan en alle gehoorzaamheid bewijzen. De manier van spreken is genomen van de slaven en dienstknechten, die achter of omtrent hunne heren gaan en staan, om bij alle gelegenheid op hun bevel te passen. Die volken hebben van allen kanten met Antiochus [op wien sommigen dit duiden] Egypte aangevallen, van hem met grote bezoldigingen daartoe gekocht zijnde, want daar tevoren hadden zij Ptolomeus Filometor hulp gedaan. Of, in zijne gangen; dat is, hij zal door derzelver land passeren, hij zal voortgaan, of zijne voortgangen zullen zijn in zijne landen, waardoor sommigen Oost- en West-Indië verstaan, omdat het kennelijk is dat de Moren eertijds wijd en breed in Oost-Indië geregeerd hebben, en ook van Afrika lichtelijk in Amerika, tegenover liggende, hebben kunnen overtrekken."
                         }
                     ],
@@ -11229,8 +11229,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "En in die tijd zal Michaël opstaan, die grote vorst, die voor de kinderen van uw volk staat, als het zulk een tijd van benauwdheid zijn zal, als er niet geweest is, sinds er een volk geweest is, tot op die tijd toe; en in die tijd zal uw volk verlost worden, al wie gevonden wordt geschreven te zijn in het boek.",
-                    "html": "<span class=\"angel-speaks\"><i>En <sup class=\"note-marker\" data-note=\"1\">1</sup>in die tijd zal <sup class=\"note-marker\" data-note=\"2\">2</sup>Michaël <sup class=\"note-marker\" data-note=\"3\">3</sup>opstaan, die grote vorst, die <sup class=\"note-marker\" data-note=\"4\">4</sup>voor de kinderen van uw volk staat, als het zulk een tijd van benauwdheid zijn zal, als er niet geweest is, sinds er een volk geweest is, tot op die tijd toe; en in die tijd zal uw volk <sup class=\"note-marker\" data-note=\"5\">5</sup>verlost worden, al wie gevonden wordt <sup class=\"note-marker\" data-note=\"6\">6</sup>geschreven te zijn in het boek.</i></span>",
+                    "text": "En in die tijd zal Michaël opstaan, die grote vorst, die voor de kinderen van uw volk staat, als het zo'n tijd van benauwdheid zijn zal, als er niet geweest is, sinds er een volk geweest is, tot op die tijd toe; en in die tijd zal uw volk verlost worden, al wie gevonden wordt geschreven te zijn in het boek.",
+                    "html": "<span class=\"angel-speaks\"><i>En <sup class=\"note-marker\" data-note=\"1\">1</sup>in die tijd zal <sup class=\"note-marker\" data-note=\"2\">2</sup>Michaël <sup class=\"note-marker\" data-note=\"3\">3</sup>opstaan, die grote vorst, die <sup class=\"note-marker\" data-note=\"4\">4</sup>voor de kinderen van uw volk staat, als het zo'n tijd van benauwdheid zijn zal, als er niet geweest is, sinds er een volk geweest is, tot op die tijd toe; en in die tijd zal uw volk <sup class=\"note-marker\" data-note=\"5\">5</sup>verlost worden, al wie gevonden wordt <sup class=\"note-marker\" data-note=\"6\">6</sup>geschreven te zijn in het boek.</i></span>",
                     "sv1888": "En te dier tijd zal Michaël opstaan, die grote vorst, die voor de kinderen uws volks staat, als het zulk een tijd der benauwdheid zijn zal, als er niet geweest is, sinds dat er een volk geweest is, tot op dienzelven tijd toe; en te dier tijd zal uw volk verlost worden, al wie gevonden wordt geschreven te zijn in het boek.",
                     "notes": [
                         {
@@ -11381,8 +11381,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En u, Daniël! sluit deze woorden toe, en verzegel dit boek, tot de tijd van het einde; velen zullen het naspeuren, en de wetenschap zal vermenigvuldigd worden.",
-                    "html": "<span class=\"angel-speaks\"><i>En u, Daniël! <sup class=\"note-marker\" data-note=\"16\">16</sup>sluit deze woorden toe, en verzegel dit boek, tot <sup class=\"note-marker\" data-note=\"17\">17</sup>de tijd van het einde; velen zullen <sup class=\"note-marker\" data-note=\"18\">18</sup>het naspeuren, en de wetenschap zal vermenigvuldigd worden.</i></span>",
+                    "text": "En u, Daniël! sluit deze woorden toe, en verzegel dit boek, tot de tijd van het einde; velen zullen het naspeuren, en de kennis zal vermenigvuldigd worden.",
+                    "html": "<span class=\"angel-speaks\"><i>En u, Daniël! <sup class=\"note-marker\" data-note=\"16\">16</sup>sluit deze woorden toe, en verzegel dit boek, tot <sup class=\"note-marker\" data-note=\"17\">17</sup>de tijd van het einde; velen zullen <sup class=\"note-marker\" data-note=\"18\">18</sup>het naspeuren, en de kennis zal vermenigvuldigd worden.</i></span>",
                     "sv1888": "En gij, Daniël! sluit deze woorden toe, en verzegel dit boek, tot den tijd van het einde; velen zullen het naspeuren, en de wetenschap zal vermenigvuldigd worden.",
                     "notes": [
                         {
@@ -11435,8 +11435,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En hij zei tot de Man, bekleed met linnen, Die boven op het water van de rivier was: Tot hoe lang zal het zijn, dat er een einde van deze wonderen zal wezen?",
-                    "html": "En <sup class=\"note-marker\" data-note=\"22\">22</sup>hij zei tot de <sup class=\"note-marker\" data-note=\"23\">23</sup>Man, <sup class=\"note-marker\" data-note=\"c\">c</sup>bekleed met linnen, <sup class=\"note-marker\" data-note=\"24\">24</sup>Die boven op het water van de rivier was: <span class=\"angel-speaks\"><i>Tot hoe lang zal het zijn, <sup class=\"note-marker\" data-note=\"25\">25</sup>dat er een einde van deze wonderen zal wezen?</i></span>",
+                    "text": "En hij zei tot de Man, bekleed met linnen, Die boven op het water van de rivier was: Tot hoe lang zal het zijn, dat er een einde van deze wonderen zal zijn?",
+                    "html": "En <sup class=\"note-marker\" data-note=\"22\">22</sup>hij zei tot de <sup class=\"note-marker\" data-note=\"23\">23</sup>Man, <sup class=\"note-marker\" data-note=\"c\">c</sup>bekleed met linnen, <sup class=\"note-marker\" data-note=\"24\">24</sup>Die boven op het water van de rivier was: <span class=\"angel-speaks\"><i>Tot hoe lang zal het zijn, <sup class=\"note-marker\" data-note=\"25\">25</sup>dat er een einde van deze wonderen zal zijn?</i></span>",
                     "sv1888": "En hij zeide tot den Man, bekleed met linnen, Die boven op het water der rivier was: Tot hoe lang zal het zijn, dat er een einde van deze wonderen zal wezen?",
                     "notes": [
                         {
@@ -11460,7 +11460,7 @@
                         {
                             "marker": "25",
                             "kind": "explanatory",
-                            "text": "dat er een einde van deze wonderen zal wezen: Wanneer zullen dan deze dingen, die in ons verstand wonderlijk zijn, een einde nemen?",
+                            "text": "dat er een einde van deze wonderen zal zijn: Wanneer zullen dan deze dingen, die in ons verstand wonderlijk zijn, een einde nemen?",
                             "sv1888": "25 dat er een einde van deze wonderen zal wezen: Wanneer zullen dan deze dingen, welke in ons verstand wonderlijk zijn, een einde nemen?"
                         },
                         {
@@ -11543,7 +11543,7 @@
                 {
                     "verse": 8,
                     "text": "Dit hoorde ik, maar ik verstond het niet; en ik zei: Mijn Heere! wat zal het einde zijn van deze dingen?",
-                    "html": "Dit hoorde ik, maar <sup class=\"note-marker\" data-note=\"31\">31</sup>ik verstond het niet; en ik zei: <sup class=\"note-marker\" data-note=\"32\">32</sup><span class=\"direct-speech\"><i>Mijn Heere! wat zal <sup class=\"note-marker\" data-note=\"33\">33</sup>het einde zijn van deze dingen?</i></span>",
+                    "html": "Dit hoorde ik, maar <sup class=\"note-marker\" data-note=\"31\">31</sup>ik verstond het niet; en ik zei: <sup class=\"note-marker\" data-note=\"32\">32</sup><span class=\"direct-speech\"><i>Mijn Heere! wat zal <sup class=\"note-marker\" data-note=\"33\">33</sup>het einde zijn van deze <span class=\"ov-added\">dingen</span>?</i></span>",
                     "sv1888": "Dit hoorde ik, doch ik verstond het niet; en ik zeide: Mijn Heere! wat zal het einde zijn van deze dingen?",
                     "notes": [
                         {

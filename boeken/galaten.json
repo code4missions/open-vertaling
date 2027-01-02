@@ -28,7 +28,7 @@
                 {
                     "verse": 1,
                     "text": "Paulus, een apostel, geroepen niet van mensen, noch door een mens, maar door Jezus Christus, en God de Vader, Die Hem uit de doden opgewekt heeft,",
-                    "html": "Paulus, <sup class=\"note-marker\" data-note=\"1\">1</sup>een apostel, geroepen <sup class=\"note-marker\" data-note=\"2\">2</sup>niet van mensen, noch door een mens, maar <sup class=\"note-marker\" data-note=\"a\">a</sup>door Jezus Christus, en God de Vader, <sup class=\"note-marker\" data-note=\"3\">3</sup>Die Hem uit de doden opgewekt heeft,",
+                    "html": "Paulus, <sup class=\"note-marker\" data-note=\"1\">1</sup>een apostel, <span class=\"ov-added\">geroepen</span> <sup class=\"note-marker\" data-note=\"2\">2</sup>niet van mensen, noch door een mens, maar <sup class=\"note-marker\" data-note=\"a\">a</sup>door Jezus Christus, en God de Vader, <sup class=\"note-marker\" data-note=\"3\">3</sup>Die Hem uit de doden opgewekt heeft,",
                     "sv1888": "Paulus, een apostel, geroepen niet van mensen, noch door een mens, maar door Jezus Christus, en God den Vader, Die Hem uit de doden opgewekt heeft,",
                     "notes": [
                         {
@@ -1507,7 +1507,7 @@
                 {
                     "verse": 9,
                     "text": "En toen Jakobus, en Cefas, en Johannes, die geacht waren pilaren te zijn, de genade die mij gegeven was, erkenden, gaven zij mij en Barnabas de rechterhand van de gemeenschap, opdat wij tot de heidenen, en zij tot de besnijdenis zouden gaan;",
-                    "html": "En toen <sup class=\"note-marker\" data-note=\"40\">40</sup>Jakobus, en <sup class=\"note-marker\" data-note=\"41\">41</sup>Cefas, en <sup class=\"note-marker\" data-note=\"42\">42</sup>Johannes, die geacht waren <sup class=\"note-marker\" data-note=\"43\">43</sup>pilaren te zijn, <sup class=\"note-marker\" data-note=\"44\">44</sup>de genade die mij gegeven was, erkenden, gaven zij mij en Barnabas <sup class=\"note-marker\" data-note=\"45\">45</sup>de rechterhand van de gemeenschap, opdat <sup class=\"note-marker\" data-note=\"46\">46</sup>wij tot de heidenen, en <sup class=\"note-marker\" data-note=\"47\">47</sup>zij tot <sup class=\"note-marker\" data-note=\"48\">48</sup>de besnijdenis zouden gaan;",
+                    "html": "En toen <sup class=\"note-marker\" data-note=\"40\">40</sup>Jakobus, en <sup class=\"note-marker\" data-note=\"41\">41</sup>Cefas, en <sup class=\"note-marker\" data-note=\"42\">42</sup>Johannes, die geacht waren <sup class=\"note-marker\" data-note=\"43\">43</sup>pilaren te zijn, <sup class=\"note-marker\" data-note=\"44\">44</sup>de genade die mij gegeven was, erkenden, gaven zij mij en Barnabas <sup class=\"note-marker\" data-note=\"45\">45</sup>de rechterhand van de gemeenschap, opdat <sup class=\"note-marker\" data-note=\"46\">46</sup>wij tot de heidenen, en <sup class=\"note-marker\" data-note=\"47\">47</sup>zij tot <sup class=\"note-marker\" data-note=\"48\">48</sup>de besnijdenis <span class=\"ov-added\">zouden gaan</span>;",
                     "sv1888": "En als Jakobus, en Cefas, en Johannes, die geacht waren pilaren te zijn, de genade, die mij gegeven was, bekenden, gaven zij mij en Barnabas de rechterhand der gemeenschap, opdat wij tot de heidenen, en zij tot de besnijdenis zouden gaan;",
                     "notes": [
                         {
@@ -1824,8 +1824,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Maar omdat wij weten, dat de mens niet gerechtvaardigd wordt uit de werken van de wet, maar door het geloof van Jezus Christus, zo hebben wij ook in Christus Jezus geloofd, opdat wij zouden gerechtvaardigd worden uit het geloof van Christus, en niet uit de werken van de wet; daarom dat uit de werken van de wet geen vlees zal gerechtvaardigd worden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup><span class=\"direct-speech\"><i>Maar <sup class=\"note-marker\" data-note=\"72\">72</sup>omdat wij weten, dat <sup class=\"note-marker\" data-note=\"73\">73</sup>de mens niet <sup class=\"note-marker\" data-note=\"74\">74</sup>gerechtvaardigd wordt uit de werken <sup class=\"note-marker\" data-note=\"75\">75</sup>van de wet, <sup class=\"note-marker\" data-note=\"76\">76</sup>maar <sup class=\"note-marker\" data-note=\"77\">77</sup>door het geloof van Jezus Christus, <sup class=\"note-marker\" data-note=\"78\">78</sup>zo hebben wij ook in Christus Jezus geloofd, opdat wij zouden gerechtvaardigd worden uit het geloof van Christus, en niet uit de werken van de wet; <sup class=\"note-marker\" data-note=\"79\">79</sup><sup class=\"note-marker\" data-note=\"k\">k</sup>daarom dat uit de werken van de wet <sup class=\"note-marker\" data-note=\"80\">80</sup>geen <sup class=\"note-marker\" data-note=\"81\">81</sup>vlees zal gerechtvaardigd worden.</i></span>",
+                    "text": "Maar omdat wij weten, dat de mens niet gerechtvaardigd wordt uit de werken van de wet, maar door het geloof van Jezus Christus, zo hebben wij ook in Christus Jezus geloofd, opdat wij zouden gerechtvaardigd worden uit het geloof van Christus, en niet uit de werken van de wet; omdat uit de werken van de wet geen vlees zal gerechtvaardigd worden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup><span class=\"direct-speech\"><i>Maar <sup class=\"note-marker\" data-note=\"72\">72</sup>omdat wij weten, dat <sup class=\"note-marker\" data-note=\"73\">73</sup>de mens niet <sup class=\"note-marker\" data-note=\"74\">74</sup>gerechtvaardigd wordt uit de werken <sup class=\"note-marker\" data-note=\"75\">75</sup>van de wet, <sup class=\"note-marker\" data-note=\"76\">76</sup>maar <sup class=\"note-marker\" data-note=\"77\">77</sup>door het geloof van Jezus Christus, <sup class=\"note-marker\" data-note=\"78\">78</sup>zo hebben wij ook in Christus Jezus geloofd, opdat wij zouden gerechtvaardigd worden uit het geloof van Christus, en niet uit de werken van de wet; <sup class=\"note-marker\" data-note=\"79\">79</sup><sup class=\"note-marker\" data-note=\"k\">k</sup>omdat uit de werken van de wet <sup class=\"note-marker\" data-note=\"80\">80</sup>geen <sup class=\"note-marker\" data-note=\"81\">81</sup>vlees zal gerechtvaardigd worden.</i></span>",
                     "sv1888": "Doch wetende, dat de mens niet gerechtvaardigd wordt uit de werken der wet, maar door het geloof van Jezus Christus, zo hebben wij ook in Christus Jezus geloofd, opdat wij zouden gerechtvaardigd worden uit het geloof van Christus, en niet uit de werken der wet; daarom dat uit de werken der wet geen vlees zal gerechtvaardigd worden.",
                     "notes": [
                         {
@@ -1885,7 +1885,7 @@
                         {
                             "marker": "79",
                             "kind": "explanatory",
-                            "text": "daarom dat uit: Dit bewijs is genomen uit de Schriftuur van het Oude Testament, Ps. 143:2.",
+                            "text": "omdat uit: Dit bewijs is genomen uit de Schriftuur van het Oude Testament, Ps. 143:2.",
                             "sv1888": "daarom dat uit: Dit bewijs is genomen uit de Schriftuur des Ouden Testaments, Ps. 143:2. Psalmen 143:2: En ga niet in het gericht met Uw knecht; want niemand, die leeft, zal voor Uw aangezicht rechtvaardig zijn."
                         },
                         {
@@ -2399,7 +2399,7 @@
                 {
                     "verse": 5,
                     "text": "Die u dan de Geest verleent, en krachten onder u werkt, doet Hij dat uit de werken van de wet, of uit de prediking van het geloof?",
-                    "html": "Die u dan <sup class=\"note-marker\" data-note=\"18\">18</sup>de Geest verleent, en <sup class=\"note-marker\" data-note=\"19\">19</sup>krachten onder u werkt, doet Hij dat uit de werken van de wet, of <sup class=\"note-marker\" data-note=\"20\">20</sup>uit de prediking van het geloof?",
+                    "html": "Die u dan <sup class=\"note-marker\" data-note=\"18\">18</sup>de Geest verleent, en <sup class=\"note-marker\" data-note=\"19\">19</sup>krachten onder u werkt, <span class=\"ov-added\">doet Hij dat</span> uit de werken van de wet, of <sup class=\"note-marker\" data-note=\"20\">20</sup>uit de prediking van het geloof?",
                     "sv1888": "Die u dan den Geest verleent, en krachten onder u werkt, doet Hij dat uit de werken der wet, of uit de prediking des geloofs?",
                     "notes": [
                         {
@@ -3306,7 +3306,7 @@
                 {
                     "verse": 20,
                     "text": "En de Middelaar is niet Middelaar van één, maar God is één.",
-                    "html": "En de Middelaar is niet Middelaar <sup class=\"note-marker\" data-note=\"89\">89</sup>van één, maar God <sup class=\"note-marker\" data-note=\"90\">90</sup>is één.",
+                    "html": "En de Middelaar is niet <span class=\"ov-added\">Middelaar</span> <sup class=\"note-marker\" data-note=\"89\">89</sup>van één, maar God <sup class=\"note-marker\" data-note=\"90\">90</sup>is één.",
                     "sv1888": "En de Middelaar is niet Middelaar van een, maar God is een.",
                     "notes": [
                         {
@@ -4677,8 +4677,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Want er is geschreven, dat Abraham twee zonen had, één uit de dienstmaagd, en één uit de vrije.",
-                    "html": "<sup class=\"note-marker\" data-note=\"86\">86</sup>Want er is geschreven, dat Abraham twee zonen had, <sup class=\"note-marker\" data-note=\"87\">87</sup><sup class=\"note-marker\" data-note=\"m\">m</sup>één uit <sup class=\"note-marker\" data-note=\"88\">88</sup>de dienstmaagd, <sup class=\"note-marker\" data-note=\"n\">n</sup>en <sup class=\"note-marker\" data-note=\"89\">89</sup>één uit <sup class=\"note-marker\" data-note=\"90\">90</sup>de vrije.",
+                    "text": "Want er is geschreven, dat Abraham twee zonen had, één uit de slavin, en één uit de vrije.",
+                    "html": "<sup class=\"note-marker\" data-note=\"86\">86</sup>Want er is geschreven, dat Abraham twee zonen had, <sup class=\"note-marker\" data-note=\"87\">87</sup><sup class=\"note-marker\" data-note=\"m\">m</sup>één uit <sup class=\"note-marker\" data-note=\"88\">88</sup>de slavin, <sup class=\"note-marker\" data-note=\"n\">n</sup>en <sup class=\"note-marker\" data-note=\"89\">89</sup>één uit <sup class=\"note-marker\" data-note=\"90\">90</sup>de vrije.",
                     "sv1888": "Want er is geschreven, dat Abraham twee zonen had, een uit de dienstmaagd, en een uit de vrije.",
                     "notes": [
                         {
@@ -4702,7 +4702,7 @@
                         {
                             "marker": "88",
                             "kind": "explanatory",
-                            "text": "de dienstmaagd: Of, slavin; namelijk, Hagar.",
+                            "text": "de slavin: Namelijk, Hagar.",
                             "sv1888": "de dienstmaagd: Of, slavin; namelijk, Agar (Hagar)."
                         },
                         {
@@ -4757,8 +4757,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Maar de één, die uit de dienstmaagd was, is naar het vlees geboren geweest; maar de ander, die uit de vrije was, door de belofte;",
-                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup>Maar de één, die uit de dienstmaagd was, is <sup class=\"note-marker\" data-note=\"91\">91</sup>naar het vlees geboren geweest; maar de ander, die uit de vrije was, <sup class=\"note-marker\" data-note=\"92\">92</sup>door de belofte;",
+                    "text": "Maar de één, die uit de slavin was, is naar het vlees geboren geweest; maar de ander, die uit de vrije was, door de belofte;",
+                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup>Maar de één, die uit de slavin was, is <sup class=\"note-marker\" data-note=\"91\">91</sup>naar het vlees geboren geweest; maar de ander, die uit de vrije was, <sup class=\"note-marker\" data-note=\"92\">92</sup>door de belofte;",
                     "sv1888": "Maar gene, die uit de dienstmaagd was, is naar het vlees geboren geweest; doch deze, die uit de vrije was, door de beloftenis;",
                     "notes": [
                         {
@@ -4857,7 +4857,7 @@
                 {
                     "verse": 25,
                     "text": "Want dit, namelijk Hagar, is Sinaï, een berg in Arabië, en komt overeen met Jeruzalem, dat nu is, en dienstbaar is met haar kinderen.",
-                    "html": "Want <sup class=\"note-marker\" data-note=\"101\">101</sup>dit, namelijk Hagar, <sup class=\"note-marker\" data-note=\"102\">102</sup>is Sinaï, <sup class=\"note-marker\" data-note=\"103\">103</sup>een berg in Arabië, en <sup class=\"note-marker\" data-note=\"104\">104</sup>komt overeen <sup class=\"note-marker\" data-note=\"105\">105</sup>met Jeruzalem, <sup class=\"note-marker\" data-note=\"106\">106</sup>dat nu is, en <sup class=\"note-marker\" data-note=\"107\">107</sup>dienstbaar is <sup class=\"note-marker\" data-note=\"108\">108</sup>met haar kinderen.",
+                    "html": "Want <sup class=\"note-marker\" data-note=\"101\">101</sup>dit, <span class=\"ov-added\">namelijk</span> Hagar, <sup class=\"note-marker\" data-note=\"102\">102</sup>is Sinaï, <sup class=\"note-marker\" data-note=\"103\">103</sup>een berg in Arabië, en <sup class=\"note-marker\" data-note=\"104\">104</sup>komt overeen <sup class=\"note-marker\" data-note=\"105\">105</sup>met Jeruzalem, <sup class=\"note-marker\" data-note=\"106\">106</sup>dat nu is, en <sup class=\"note-marker\" data-note=\"107\">107</sup>dienstbaar is <sup class=\"note-marker\" data-note=\"108\">108</sup>met haar kinderen.",
                     "sv1888": "Want dit, namelijk Agar, is Sina, een berg in Arabië, en komt overeen met Jeruzalem, dat nu is, en dienstbaar is met haar kinderen.",
                     "notes": [
                         {
@@ -5062,7 +5062,7 @@
                 {
                     "verse": 29,
                     "text": "Maar zoals toen, die naar het vlees geboren was, vervolgde degene die naar de Geest geboren was, zo ook nu.",
-                    "html": "<sup class=\"note-marker\" data-note=\"121\">121</sup>Maar zoals toen, die <sup class=\"note-marker\" data-note=\"122\">122</sup>naar het vlees geboren was, <sup class=\"note-marker\" data-note=\"s\">s</sup><sup class=\"note-marker\" data-note=\"123\">123</sup>vervolgde degene die <sup class=\"note-marker\" data-note=\"124\">124</sup>naar de Geest geboren was, <sup class=\"note-marker\" data-note=\"125\">125</sup>zo ook nu.",
+                    "html": "<sup class=\"note-marker\" data-note=\"121\">121</sup>Maar zoals toen, die <sup class=\"note-marker\" data-note=\"122\">122</sup>naar het vlees geboren was, <sup class=\"note-marker\" data-note=\"s\">s</sup><sup class=\"note-marker\" data-note=\"123\">123</sup>vervolgde degene die <sup class=\"note-marker\" data-note=\"124\">124</sup>naar de Geest <span class=\"ov-added\">geboren was</span>, <sup class=\"note-marker\" data-note=\"125\">125</sup>zo ook nu.",
                     "sv1888": "Doch gelijkerwijs toen, die naar het vlees geboren was, vervolgde dengene, die naar den Geest geboren was, alzo ook nu.",
                     "notes": [
                         {
@@ -5114,8 +5114,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Maar wat zegt de Schrift? Werp de dienstmaagd uit en haar zoon; want de zoon van de dienstmaagd zal in geen geval erven met de zoon van de vrije.",
-                    "html": "Maar <sup class=\"note-marker\" data-note=\"126\">126</sup>wat zegt de Schrift? <sup class=\"note-marker\" data-note=\"t\">t</sup><sup class=\"note-marker\" data-note=\"127\">127</sup><span class=\"direct-speech\"><i>Werp de dienstmaagd uit en haar zoon; want de zoon van de dienstmaagd zal in geen geval erven met de zoon van de vrije.</i></span>",
+                    "text": "Maar wat zegt de Schrift? Werp de slavin uit en haar zoon; want de zoon van de slavin zal in geen geval erven met de zoon van de vrije.",
+                    "html": "Maar <sup class=\"note-marker\" data-note=\"126\">126</sup>wat zegt de Schrift? <sup class=\"note-marker\" data-note=\"t\">t</sup><sup class=\"note-marker\" data-note=\"127\">127</sup><span class=\"direct-speech\"><i>Werp de slavin uit en haar zoon; want de zoon van de slavin zal in geen geval erven met de zoon van de vrije.</i></span>",
                     "sv1888": "Maar wat zegt de Schrift? Werp de dienstmaagd uit en haar zoon; want de zoon der dienstmaagd zal geenszins erven met den zoon der vrije.",
                     "notes": [
                         {
@@ -5133,7 +5133,7 @@
                         {
                             "marker": "127",
                             "kind": "explanatory",
-                            "text": "Werp de dienstmaagd: Door deze uitwerping van Hagar en Ismaël uit het huis van Abraham werd afgebeeld, dat zo ook allen die door het verbond van de wet zoeken zalig te worden, uit het huis van God zullen uitgeworpen worden, en de erfenis van het eeuwige leven niet verkrijgen. Maar dat die uit het geloof van Christus zijn, daarin blijven zullen en alleen zalig worden.",
+                            "text": "Werp de slavin: Door deze uitwerping van Hagar en Ismaël uit het huis van Abraham werd afgebeeld, dat zo ook allen die door het verbond van de wet zoeken zalig te worden, uit het huis van God zullen uitgeworpen worden, en de erfenis van het eeuwige leven niet verkrijgen. Maar dat die uit het geloof van Christus zijn, daarin blijven zullen en alleen zalig worden.",
                             "sv1888": "Werp de dienstmaagd: Door deze uitwerping van Hagar en Ismaël uit het huis van Abraham werd afgebeeld, dat alzo ook allen, die door het verbond der wet zoeken zalig te worden, uit het huis Gods zullen uitgeworpen worden, en de erfenis des eeuwigen levens niet verkrijgen. Maar dat die uit het geloof van Christus zijn, daarin blijven zullen en alleen zalig worden."
                         }
                     ],
@@ -5149,8 +5149,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Zo dan, broeders, wij zijn niet kinderen van de dienstmaagd, maar van de vrije.",
-                    "html": "Zo dan, broeders, <sup class=\"note-marker\" data-note=\"128\">128</sup>wij zijn niet kinderen <sup class=\"note-marker\" data-note=\"129\">129</sup>van de dienstmaagd, maar <sup class=\"note-marker\" data-note=\"130\">130</sup>van de vrije.",
+                    "text": "Zo dan, broeders, wij zijn niet kinderen van de slavin, maar van de vrije.",
+                    "html": "Zo dan, broeders, <sup class=\"note-marker\" data-note=\"128\">128</sup>wij zijn niet kinderen <sup class=\"note-marker\" data-note=\"129\">129</sup>van de slavin, maar <sup class=\"note-marker\" data-note=\"130\">130</sup>van de vrije.",
                     "sv1888": "Zo dan, broeders, wij zijn niet kinderen der dienstmaagd, maar der vrije.",
                     "notes": [
                         {
@@ -5162,7 +5162,7 @@
                         {
                             "marker": "129",
                             "kind": "explanatory",
-                            "text": "van de dienstmaagd: Namelijk van Hagar, dat is, van het verbond van de wet, waarvan Hagar een voorbeeld was, die niet erven zullen, maar uitgeworpen worden.",
+                            "text": "van de slavin: Namelijk van Hagar, dat is, van het verbond van de wet, waarvan Hagar een voorbeeld was, die niet erven zullen, maar uitgeworpen worden.",
                             "sv1888": "der dienstmaagd: Namelijk van Agar, dat is, van het verbond der wet, waarvan Agar een voorbeeld was, die niet erven zullen, maar uitgeworpen worden."
                         },
                         {
@@ -5351,7 +5351,7 @@
                 {
                     "verse": 4,
                     "text": "Christus is u ijdel geworden, die door de wet gerechtvaardigd wilt worden; u bent van de genade vervallen.",
-                    "html": "Christus is u <sup class=\"note-marker\" data-note=\"13\">13</sup>ijdel geworden, die door de wet gerechtvaardigd <sup class=\"note-marker\" data-note=\"14\">14</sup>wilt worden; u bent <sup class=\"note-marker\" data-note=\"15\">15</sup>van de genade <sup class=\"note-marker\" data-note=\"16\">16</sup>vervallen.",
+                    "html": "Christus is u <sup class=\"note-marker\" data-note=\"13\">13</sup>ijdel geworden, die door de wet gerechtvaardigd <sup class=\"note-marker\" data-note=\"14\">14</sup><span class=\"ov-added\">wilt</span> worden; u bent <sup class=\"note-marker\" data-note=\"15\">15</sup>van de genade <sup class=\"note-marker\" data-note=\"16\">16</sup>vervallen.",
                     "sv1888": "Christus is u ijdel geworden, die door de wet gerechtvaardigd wilt worden; gij zijt van de genade vervallen.",
                     "notes": [
                         {
@@ -5836,7 +5836,7 @@
                 {
                     "verse": 14,
                     "text": "Want de hele wet wordt in één woord vervuld, namelijk in dit: U zult uw naaste liefhebben, zoals uzelf.",
-                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup>Want <sup class=\"note-marker\" data-note=\"51\">51</sup>de hele wet wordt in <sup class=\"note-marker\" data-note=\"52\">52</sup>één woord <sup class=\"note-marker\" data-note=\"53\">53</sup>vervuld, namelijk in dit: <sup class=\"note-marker\" data-note=\"n\">n</sup>U zult uw naaste liefhebben, zoals uzelf.",
+                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup>Want <sup class=\"note-marker\" data-note=\"51\">51</sup>de hele wet wordt in <sup class=\"note-marker\" data-note=\"52\">52</sup>één woord <sup class=\"note-marker\" data-note=\"53\">53</sup>vervuld, <span class=\"ov-added\">namelijk</span> in dit: <sup class=\"note-marker\" data-note=\"n\">n</sup>U zult uw naaste liefhebben, zoals uzelf.",
                     "sv1888": "Want de gehele wet wordt in een woord vervuld, namelijk in dit: Gij zult uw naaste liefhebben, gelijk uzelven.",
                     "notes": [
                         {
@@ -6823,8 +6823,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Dwaal niet; God laat Zich niet bespotten; want zo wat de mens zaait, dat zal hij ook maaien.",
-                    "html": "<sup class=\"note-marker\" data-note=\"28\">28</sup><sup class=\"note-marker\" data-note=\"e\">e</sup>Dwaal niet; God laat Zich niet <sup class=\"note-marker\" data-note=\"29\">29</sup>bespotten; <sup class=\"note-marker\" data-note=\"f\">f</sup>want zo wat de mens <sup class=\"note-marker\" data-note=\"30\">30</sup>zaait, dat zal hij ook maaien.",
+                    "text": "Dwaal niet; God laat Zich niet bespotten; want wat de mens zaait, dat zal hij ook maaien.",
+                    "html": "<sup class=\"note-marker\" data-note=\"28\">28</sup><sup class=\"note-marker\" data-note=\"e\">e</sup>Dwaal niet; God laat Zich niet <sup class=\"note-marker\" data-note=\"29\">29</sup>bespotten; <sup class=\"note-marker\" data-note=\"f\">f</sup>want wat de mens <sup class=\"note-marker\" data-note=\"30\">30</sup>zaait, dat zal hij ook maaien.",
                     "sv1888": "Dwaalt niet; God laat Zich niet bespotten; want zo wat de mens zaait, dat zal hij ook maaien.",
                     "notes": [
                         {

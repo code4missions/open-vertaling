@@ -169,7 +169,7 @@
                 {
                     "verse": 3,
                     "text": "Zoals ons Zijn Goddelijke kracht alles wat tot het leven en de godzaligheid behoort, geschonken heeft, door de kennis van Degene, Die ons geroepen heeft tot heerlijkheid en deugd;",
-                    "html": "Zoals ons <sup class=\"note-marker\" data-note=\"13\">13</sup>Zijn Goddelijke kracht alles wat tot <sup class=\"note-marker\" data-note=\"14\">14</sup>het leven en <sup class=\"note-marker\" data-note=\"15\">15</sup>de godzaligheid behoort, <sup class=\"note-marker\" data-note=\"16\">16</sup>geschonken heeft, door de kennis <sup class=\"note-marker\" data-note=\"17\">17</sup>van Degene, Die ons geroepen heeft <sup class=\"note-marker\" data-note=\"18\">18</sup>tot heerlijkheid en deugd;",
+                    "html": "Zoals ons <sup class=\"note-marker\" data-note=\"13\">13</sup>Zijn Goddelijke kracht alles wat tot <sup class=\"note-marker\" data-note=\"14\">14</sup>het leven en <sup class=\"note-marker\" data-note=\"15\">15</sup>de godzaligheid <span class=\"ov-added\">behoort</span>, <sup class=\"note-marker\" data-note=\"16\">16</sup>geschonken heeft, door de kennis <sup class=\"note-marker\" data-note=\"17\">17</sup>van Degene, Die ons geroepen heeft <sup class=\"note-marker\" data-note=\"18\">18</sup>tot heerlijkheid en deugd;",
                     "sv1888": "Gelijk ons Zijn Goddelijke kracht alles, wat tot het leven en de godzaligheid behoort, geschonken heeft, door de kennis Desgenen, Die ons geroepen heeft tot heerlijkheid en deugd;",
                     "notes": [
                         {
@@ -768,8 +768,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Want Hij heeft van God de Vader eer en heerlijkheid ontvangen, toen zulk een stem door de hoogwaardige heerlijkheid tot Hem gebracht werd: Deze is Mijn geliefde Zoon, in Wie Ik Mijn welbehagen heb.",
-                    "html": "Want Hij heeft van God de Vader eer en heerlijkheid ontvangen, toen zulk een stem <sup class=\"note-marker\" data-note=\"62\">62</sup>door de hoogwaardige heerlijkheid tot Hem gebracht werd: <sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>Deze is Mijn geliefde Zoon, in Wie Ik Mijn welbehagen heb.</i></span>",
+                    "text": "Want Hij heeft van God de Vader eer en heerlijkheid ontvangen, toen zo'n stem door de hoogwaardige heerlijkheid tot Hem gebracht werd: Deze is Mijn geliefde Zoon, in Wie Ik Mijn welbehagen heb.",
+                    "html": "Want Hij heeft van God de Vader eer en heerlijkheid ontvangen, toen zo'n stem <sup class=\"note-marker\" data-note=\"62\">62</sup>door de hoogwaardige heerlijkheid tot Hem gebracht werd: <sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>Deze is Mijn geliefde Zoon, in Wie Ik Mijn welbehagen heb.</i></span>",
                     "sv1888": "Want Hij heeft van God den Vader eer en heerlijkheid ontvangen, als zodanig een stem van de hoogwaardige heerlijkheid tot Hem gebracht werd: Deze is Mijn geliefde Zoon, in Denwelken Ik Mijn welbehagen heb.",
                     "notes": [
                         {
@@ -1618,8 +1618,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Terwijl de engelen, die in sterkte en kracht meerder zijn, geen lasterlijk oordeel tegen hen voor de Heere voortbrengen.",
-                    "html": "Terwijl <sup class=\"note-marker\" data-note=\"44\">44</sup>de engelen, die in sterkte en kracht <sup class=\"note-marker\" data-note=\"45\">45</sup>meerder zijn, <sup class=\"note-marker\" data-note=\"46\">46</sup>geen lasterlijk oordeel tegen hen voor de Heere voortbrengen.",
+                    "text": "Terwijl de engelen, die in sterkte en kracht groter zijn, geen lasterlijk oordeel tegen hen voor de Heere voortbrengen.",
+                    "html": "Terwijl <sup class=\"note-marker\" data-note=\"44\">44</sup>de engelen, die in sterkte en kracht <sup class=\"note-marker\" data-note=\"45\">45</sup>groter zijn, <sup class=\"note-marker\" data-note=\"46\">46</sup>geen lasterlijk oordeel tegen hen voor de Heere voortbrengen.",
                     "sv1888": "Daar de engelen in sterkte en kracht meerder zijnde, geen lasterlijk oordeel tegen hen voor den Heere voortbrengen.",
                     "notes": [
                         {
@@ -1631,7 +1631,7 @@
                         {
                             "marker": "45",
                             "kind": "explanatory",
-                            "text": "meerder zijn: Namelijk dan enige mensen zijn.",
+                            "text": "groter zijn: Namelijk dan enige mensen zijn.",
                             "sv1888": "45 meerder zijnde: Namelijk dan enige mensen zijn."
                         },
                         {
@@ -2126,7 +2126,7 @@
                 {
                     "verse": 22,
                     "text": "Maar hun is overkomen, wat met een waar spreekwoord gezegd wordt: De hond is teruggekeerd tot zijn eigen uitbraaksel; en de gewassen zeug tot de wenteling in het slijk.",
-                    "html": "Maar hun is overkomen, wat met een waar spreekwoord gezegd <sup class=\"note-marker\" data-note=\"s\">s</sup>wordt: <span class=\"direct-speech\"><i>De hond is teruggekeerd tot zijn eigen uitbraaksel; en de gewassen zeug tot de wenteling in het slijk.</i></span>",
+                    "html": "Maar hun is overkomen, wat met een waar spreekwoord <span class=\"ov-added\">gezegd <sup class=\"note-marker\" data-note=\"s\">s</sup>wordt</span>: <span class=\"direct-speech\"><i>De hond is teruggekeerd tot zijn eigen uitbraaksel; en de gewassen zeug tot de wenteling in het slijk.</i></span>",
                     "sv1888": "Maar hun is overkomen, hetgeen met een waar spreekwoord gezegd wordt: De hond is wedergekeerd tot zijn eigen uitbraaksel; en de gewassen zeug tot de wenteling in het slijk.",
                     "notes": [
                         {
@@ -2169,7 +2169,7 @@
                 {
                     "verse": 1,
                     "text": "Deze tweede zendbrief, geliefden, schrijf ik nu aan u, in welke beide ik door vermaning uw oprecht gemoed opwek;",
-                    "html": "Deze tweede zendbrief, geliefden, schrijf ik nu aan u, in welke <sup class=\"note-marker\" data-note=\"1\">1</sup>beide <sup class=\"note-marker\" data-note=\"a\">a</sup>ik <sup class=\"note-marker\" data-note=\"2\">2</sup>door vermaning uw <sup class=\"note-marker\" data-note=\"3\">3</sup>oprecht <sup class=\"note-marker\" data-note=\"4\">4</sup>gemoed opwek;",
+                    "html": "Deze tweede zendbrief, geliefden, schrijf ik nu aan u, in welke <sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"ov-added\">beide</span> <sup class=\"note-marker\" data-note=\"a\">a</sup>ik <sup class=\"note-marker\" data-note=\"2\">2</sup>door vermaning uw <sup class=\"note-marker\" data-note=\"3\">3</sup>oprecht <sup class=\"note-marker\" data-note=\"4\">4</sup>gemoed opwek;",
                     "sv1888": "Dezen tweeden zendbrief, geliefden, schrijf ik nu aan u, in welke beide ik door vermaning uw oprecht gemoed opwekke;",
                     "notes": [
                         {
@@ -3010,7 +3010,7 @@
                 {
                     "verse": 16,
                     "text": "Zoals ook in alle zendbrieven, waarin hij van deze dingen spreekt; in welke dingen sommige zwaar zijn om te verstaan, die de ongeleerde en onvaste mensen verdraaien, zoals ook de andere Schriften, tot hun eigen verderf.",
-                    "html": "Zoals ook <sup class=\"note-marker\" data-note=\"r\">r</sup>in alle zendbrieven, waarin hij <sup class=\"note-marker\" data-note=\"61\">61</sup>van deze dingen spreekt; <sup class=\"note-marker\" data-note=\"62\">62</sup>in welke dingen <sup class=\"note-marker\" data-note=\"63\">63</sup>sommige zwaar zijn om te verstaan, die <sup class=\"note-marker\" data-note=\"64\">64</sup>de ongeleerde en <sup class=\"note-marker\" data-note=\"65\">65</sup>onvaste mensen <sup class=\"note-marker\" data-note=\"66\">66</sup>verdraaien, zoals ook de andere Schriften, <sup class=\"note-marker\" data-note=\"67\">67</sup>tot hun eigen verderf.",
+                    "html": "Zoals ook <sup class=\"note-marker\" data-note=\"r\">r</sup>in alle zendbrieven, waarin hij <sup class=\"note-marker\" data-note=\"61\">61</sup>van deze dingen spreekt; <sup class=\"note-marker\" data-note=\"62\">62</sup>in welke dingen <sup class=\"note-marker\" data-note=\"63\">63</sup>sommige zwaar zijn om te verstaan, die <sup class=\"note-marker\" data-note=\"64\">64</sup>de ongeleerde en <sup class=\"note-marker\" data-note=\"65\">65</sup>onvaste <span class=\"ov-added\">mensen</span> <sup class=\"note-marker\" data-note=\"66\">66</sup>verdraaien, zoals ook de andere Schriften, <sup class=\"note-marker\" data-note=\"67\">67</sup>tot hun eigen verderf.",
                     "sv1888": "Gelijk ook in alle zendbrieven, daarin van deze dingen sprekende; in welke dingen sommige zwaar zijn om te verstaan, die de ongeleerde en onvaste mensen verdraaien, gelijk ook de andere Schriften, tot hun eigen verderf.",
                     "notes": [
                         {

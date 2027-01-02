@@ -186,7 +186,7 @@
                 {
                     "verse": 6,
                     "text": "Hoe zijn Ezau's goederen nagespeurd, zijn verborgen schatten opgezocht!",
-                    "html": "<span class=\"god-speaks\"><i>Hoe zijn <sup class=\"note-marker\" data-note=\"13\">13</sup>Ezau's goederen nagespeurd, zijn verborgen <sup class=\"note-marker\" data-note=\"14\">14</sup>schatten opgezocht!</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Hoe zijn <sup class=\"note-marker\" data-note=\"13\">13</sup>Ezau's <span class=\"ov-added\">goederen</span> nagespeurd, zijn verborgen <sup class=\"note-marker\" data-note=\"14\">14</sup>schatten opgezocht!</i></span>",
                     "sv1888": "Hoe zijn Ezau's goederen nagespeurd, zijn verborgen schatten opgezocht!",
                     "notes": [
                         {
@@ -207,7 +207,7 @@
                 {
                     "verse": 7,
                     "text": "Al uw bondgenoten hebben u tot aan de grens uitgeleid; uw vredegenoten hebben u bedrogen, zij hebben u overweldigd; die uw brood eten, zullen een gezwel onder u zetten, er is geen verstand in hem.",
-                    "html": "<span class=\"god-speaks\"><i>Al uw <sup class=\"note-marker\" data-note=\"15\">15</sup>bondgenoten hebben u tot aan de grens <sup class=\"note-marker\" data-note=\"16\">16</sup>uitgeleid; uw vredegenoten hebben u bedrogen, zij hebben u <sup class=\"note-marker\" data-note=\"17\">17</sup>overweldigd; <sup class=\"note-marker\" data-note=\"18\">18</sup>die uw brood eten, <sup class=\"note-marker\" data-note=\"19\">19</sup>zullen <sup class=\"note-marker\" data-note=\"20\">20</sup>een gezwel onder u zetten, <sup class=\"note-marker\" data-note=\"21\">21</sup>er is geen verstand in hem.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Al uw <sup class=\"note-marker\" data-note=\"15\">15</sup>bondgenoten hebben u tot aan de grens <sup class=\"note-marker\" data-note=\"16\">16</sup>uitgeleid; uw vredegenoten hebben u bedrogen, zij hebben u <sup class=\"note-marker\" data-note=\"17\">17</sup>overweldigd; <sup class=\"note-marker\" data-note=\"18\">18</sup>die uw brood <span class=\"ov-added\">eten</span>, <sup class=\"note-marker\" data-note=\"19\">19</sup>zullen <sup class=\"note-marker\" data-note=\"20\">20</sup>een gezwel onder u zetten, <sup class=\"note-marker\" data-note=\"21\">21</sup>er is geen verstand in hem.</i></span>",
                     "sv1888": "Al uw bondgenoten hebben u tot aan de landpale uitgeleid; uw vredegenoten hebben u bedrogen, zij hebben u overmocht; die uw brood eten, zullen een gezwel onder u zetten, er is geen verstand in hem.",
                     "notes": [
                         {

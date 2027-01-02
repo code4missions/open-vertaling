@@ -752,8 +752,8 @@
                 },
                 {
                     "verse": 50,
-                    "text": "Toen Baäl-Hanan stierf, zo regeerde Hadad in zijn plaats, en de naam van zijn stad was Pahi, en de naam van zijn huisvrouw was Mehetabeel, de dochter van Matred, dochter van Mee-Sahab.",
-                    "html": "Toen Baäl-Hanan stierf, zo regeerde <sup class=\"note-marker\" data-note=\"22\">22</sup>Hadad in zijn plaats, en de naam van zijn stad was <sup class=\"note-marker\" data-note=\"23\">23</sup>Pahi, en de naam van zijn huisvrouw was Mehetabeel, de dochter van <sup class=\"note-marker\" data-note=\"24\">24</sup>Matred, <sup class=\"note-marker\" data-note=\"25\">25</sup>dochter van Mee-Sahab.",
+                    "text": "Toen Baäl-Hanan stierf, zo regeerde Hadad in zijn plaats, en de naam van zijn stad was Pahi, en de naam van zijn vrouw was Mehetabeel, de dochter van Matred, dochter van Mee-Sahab.",
+                    "html": "Toen Baäl-Hanan stierf, zo regeerde <sup class=\"note-marker\" data-note=\"22\">22</sup>Hadad in zijn plaats, en de naam van zijn stad was <sup class=\"note-marker\" data-note=\"23\">23</sup>Pahi, en de naam van zijn vrouw was Mehetabeel, de dochter van <sup class=\"note-marker\" data-note=\"24\">24</sup>Matred, <sup class=\"note-marker\" data-note=\"25\">25</sup>dochter van Mee-Sahab.",
                     "sv1888": "Als Baäl-hanan stierf, zo regeerde Hadad in zijn plaats, en de naam zijner stad was Pahi, en de naam zijner huisvrouw was Mehetabeel, de dochter van Matred, dochter van Mee-sahab.",
                     "notes": [
                         {
@@ -1399,8 +1399,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "En na de dood van Hezron, in Kaleb-Efratha, heeft Abia, Hezrons huisvrouw, hem ook gebaard Asschur, de vader van Thekoa.",
-                    "html": "En na de dood van Hezron, <sup class=\"note-marker\" data-note=\"27\">27</sup>in <sup class=\"note-marker\" data-note=\"28\">28</sup>Kaleb-Efratha, heeft Abia, Hezrons huisvrouw, hem ook gebaard Asschur, de vader van <sup class=\"note-marker\" data-note=\"29\">29</sup>Thekoa.",
+                    "text": "En na de dood van Hezron, in Kaleb-Efratha, heeft Abia, Hezrons vrouw, hem ook gebaard Asschur, de vader van Thekoa.",
+                    "html": "En na de dood van Hezron, <sup class=\"note-marker\" data-note=\"27\">27</sup>in <sup class=\"note-marker\" data-note=\"28\">28</sup>Kaleb-Efratha, heeft Abia, Hezrons vrouw, hem ook gebaard Asschur, de vader van <sup class=\"note-marker\" data-note=\"29\">29</sup>Thekoa.",
                     "sv1888": "En na den dood van Hezron, in Kaleb-Efratha, heeft Abia, Hezrons huisvrouw, hem ook gebaard Asschur, den vader van Thekoa.",
                     "notes": [
                         {
@@ -1412,7 +1412,7 @@
                         {
                             "marker": "28",
                             "kind": "explanatory",
-                            "text": "Dit schijnt een plaats geweest te zijn door Kaleb genoemd naar hem en zijn huisvrouw.",
+                            "text": "Dit schijnt een plaats geweest te zijn door Kaleb genoemd naar hem en zijn vrouw.",
                             "sv1888": "Dit schijnt een plaats geweest te zijn door Kaleb alzo genoemd naar hem en zijn huisvrouw."
                         },
                         {
@@ -1465,8 +1465,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "De naam nu van de huisvrouw van Abisur was Abihaïl: die baarde hem Achban en Molid.",
-                    "html": "De naam nu van de huisvrouw van Abisur was Abihaïl: die baarde hem Achban en Molid.",
+                    "text": "De naam nu van de vrouw van Abisur was Abihaïl: die baarde hem Achban en Molid.",
+                    "html": "De naam nu van de vrouw van Abisur was Abihaïl: die baarde hem Achban en Molid.",
                     "sv1888": "De naam nu der huisvrouw van Abisur was Abihaïl: die baarde hem Achban en Molid.",
                     "notes": [],
                     "references": []
@@ -1693,8 +1693,8 @@
                 },
                 {
                     "verse": 49,
-                    "text": "En de huisvrouw van Saäf, de vader van Madmanna, baarde Seva, de vader van Machbena, en de vader van Gibeä; en de dochter van Kaleb was Achsa.",
-                    "html": "En de huisvrouw van Saäf, de <sup class=\"note-marker\" data-note=\"41\">41</sup>vader van Madmanna, baarde Seva, de vader van Machbena, en de vader van Gibeä; en de dochter van Kaleb was <sup class=\"note-marker\" data-note=\"42\">42</sup>Achsa.",
+                    "text": "En de vrouw van Saäf, de vader van Madmanna, baarde Seva, de vader van Machbena, en de vader van Gibeä; en de dochter van Kaleb was Achsa.",
+                    "html": "En de vrouw van Saäf, de <sup class=\"note-marker\" data-note=\"41\">41</sup>vader van Madmanna, baarde Seva, de vader van Machbena, en de vader van Gibeä; en de dochter van Kaleb was <sup class=\"note-marker\" data-note=\"42\">42</sup>Achsa.",
                     "sv1888": "En de huisvrouw van Saäf, den vader van Madmanna, baarde Seva, den vader van Machbena, en den vader van Gibea; en de dochter van Kaleb was Achsa.",
                     "notes": [
                         {
@@ -1905,14 +1905,14 @@
                 },
                 {
                     "verse": 3,
-                    "text": "De vijfde Sefatja, van Abital; de zesde Jithream, van zijn huisvrouw Egla.",
-                    "html": "De vijfde Sefatja, van Abital; de zesde Jithream, van zijn <sup class=\"note-marker\" data-note=\"4\">4</sup>huisvrouw Egla.",
+                    "text": "De vijfde Sefatja, van Abital; de zesde Jithream, van zijn vrouw Egla.",
+                    "html": "De vijfde Sefatja, van Abital; de zesde Jithream, van zijn <sup class=\"note-marker\" data-note=\"4\">4</sup>vrouw Egla.",
                     "sv1888": "De vijfde Sefatja, van Abital; de zesde Jithream, van zijn huisvrouw Egla.",
                     "notes": [
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "huisvrouw Egla: Het woord huisvrouw, of het wel alleen hier staat, zo past het toch ook op de vrouwen in de naast voorgaande verzen genoemd.",
+                            "text": "vrouw Egla: Het woord vrouw, of het wel alleen hier staat, zo past het toch ook op de vrouwen in de naast voorgaande verzen genoemd.",
                             "sv1888": "huisvrouw Egla: Het woord huisvrouw, of het wel alleen hier staat, zo past het nochtans ook op de vrouwen in de naast voorgaande verzen genoemd."
                         }
                     ],
@@ -2827,14 +2827,14 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En zijn Joodse huisvrouw baarde Jered, de vader van Gedor, en Heber, de vader van Socho, en Jekuthiël, de vader van Zanoah; en die zijn kinderen van Bitja, de dochter van Farao, die Mered genomen had.",
-                    "html": "En zijn <sup class=\"note-marker\" data-note=\"28\">28</sup>Joodse huisvrouw baarde Jered, de vader van Gedor, en Heber, de vader van Socho, en Jekuthiël, de vader van Zanoah; en <sup class=\"note-marker\" data-note=\"29\">29</sup>die zijn kinderen van Bitja, de dochter van Farao, die Mered genomen had.",
+                    "text": "En zijn Joodse vrouw baarde Jered, de vader van Gedor, en Heber, de vader van Socho, en Jekuthiël, de vader van Zanoah; en die zijn kinderen van Bitja, de dochter van Farao, die Mered genomen had.",
+                    "html": "En zijn <sup class=\"note-marker\" data-note=\"28\">28</sup>Joodse vrouw baarde Jered, de vader van Gedor, en Heber, de vader van Socho, en Jekuthiël, de vader van Zanoah; en <sup class=\"note-marker\" data-note=\"29\">29</sup>die zijn kinderen van Bitja, de dochter van Farao, die Mered genomen had.",
                     "sv1888": "En zijn Joodse huisvrouw baarde Jered, den vader van Gedor, en Heber, den vader van Socho, en Jekuthiël, den vader van Zanoah; en die zijn kinderen van Bitja, de dochter van Farao, die Mered genomen had.",
                     "notes": [
                         {
                             "marker": "28",
                             "kind": "explanatory",
-                            "text": "Joodse huisvrouw: Deze wordt zo onderscheiden van Mereds andere huisvrouw, namelijk, van Bitja, die vreemd was, een dochter van Farao uit Egypte. Enigen menen dat dit, te weten, Jehudijah, dat is Joodse of jodin, haar eigen naam geweest is; of immers Hodijah, zoals zij vers 19 genoemd wordt, dat ook een Jodin betekent. Anderen menen dat Hodijah een derde vrouw van Mered is geweest, en dat hij zo drieërlei kinderen heeft gehad.",
+                            "text": "Joodse vrouw: Deze wordt zo onderscheiden van Mereds andere vrouw, namelijk, van Bitja, die vreemd was, een dochter van Farao uit Egypte. Enigen menen dat dit, te weten, Jehudijah, dat is Joodse of jodin, haar eigen naam geweest is; of immers Hodijah, zoals zij vers 19 genoemd wordt, dat ook een Jodin betekent. Anderen menen dat Hodijah een derde vrouw van Mered is geweest, en dat hij zo drieërlei kinderen heeft gehad.",
                             "sv1888": "Joodse huisvrouw: Deze wordt aldus onderscheiden van Mereds andere huisvrouw, namelijk, van Bitja, die vreemd was, zijnde een dochter van Farao uit Egypte. Enigen menen dat dit, te weten, Jehudijah, dat is Joodse of Jodin, haar eigen naam geweest is; of immers Hodijah, gelijk zij vers 19 genoemd wordt, hetwelk ook een Jodin betekent. Anderen menen dat Hodijah een derde vrouw van Mered is geweest, en dat hij alzo drieërlei kinderen heeft gehad. 1 Kronieken 4:19: En de kinderen van de huisvrouw Hodija, de zuster van Naham, waren Abi-kehila, de Garmiet, en Esthemoa, de Maächathiet."
                         },
                         {
@@ -2848,14 +2848,14 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En de kinderen van de huisvrouw Hodija, de zus van Naham, waren Abi-Kehila, de Garmiet, en Esthemoa, de Maächathiet.",
-                    "html": "En de kinderen van de <sup class=\"note-marker\" data-note=\"30\">30</sup>huisvrouw Hodija, de zus van Naham, waren Abi-Kehila, de Garmiet, en Esthemoa, de Maächathiet.",
+                    "text": "En de kinderen van de vrouw Hodija, de zus van Naham, waren Abi-Kehila, de Garmiet, en Esthemoa, de Maächathiet.",
+                    "html": "En de kinderen van de <sup class=\"note-marker\" data-note=\"30\">30</sup>vrouw Hodija, de zus van Naham, waren Abi-Kehila, de Garmiet, en Esthemoa, de Maächathiet.",
                     "sv1888": "En de kinderen van de huisvrouw Hodija, de zuster van Naham, waren Abi-kehila, de Garmiet, en Esthemoa, de Maächathiet.",
                     "notes": [
                         {
                             "marker": "30",
                             "kind": "explanatory",
-                            "text": "huisvrouw Hodija: Anders, de Joodse.",
+                            "text": "vrouw Hodija: Anders, de Joodse.",
                             "sv1888": "huisvrouw Hodija: Anders, de Joodse."
                         }
                     ],
@@ -3224,7 +3224,7 @@
                 {
                     "verse": 42,
                     "text": "Ook gingen uit hen, te weten uit de kinderen van Simeon, vijfhonderd mannen, tot het gebergte van Seïr; en Pelatja, en Nearja, en Refaja, en Uzziël, de zonen van Iseï, waren hun tot hoofden.",
-                    "html": "Ook gingen uit hen, te weten uit de kinderen van Simeon, vijfhonderd mannen, tot het gebergte van Seïr; en Pelatja, en Nearja, en Refaja, en Uzziël, de zonen van Iseï, waren hun tot hoofden.",
+                    "html": "Ook gingen uit hen, <span class=\"ov-added\">te weten</span> uit de kinderen van Simeon, vijfhonderd mannen, tot het gebergte van Seïr; en Pelatja, en Nearja, en Refaja, en Uzziël, de zonen van Iseï, waren hun tot hoofden.",
                     "sv1888": "Ook gingen uit hen, te weten uit de kinderen van Simeon, vijfhonderd mannen, tot het gebergte van Seïr; en Pelatja, en Nearja, en Refaja, en Uzziël, de zonen van Iseï, waren hun tot hoofden.",
                     "notes": [],
                     "references": []
@@ -3267,7 +3267,7 @@
                 {
                     "verse": 1,
                     "text": "De kinderen van Ruben nu, de eerstgeborene van Israël (want hij was de eerstgeborene; maar omdat hij het bed van zijn vader ontheiligd had, werd zijn eerstgeboorte gegeven aan de kinderen van Jozef, de zoon van Israël; maar niet zo, dat hij zich in het geslachtsregister naar de eerstgeboorte rekenen mocht;",
-                    "html": "De kinderen van Ruben nu, de eerstgeborene van Israël (want hij was de eerstgeborene; maar omdat hij het bed van zijn vader <sup class=\"note-marker\" data-note=\"1\">1</sup>ontheiligd had, werd zijn <sup class=\"note-marker\" data-note=\"2\">2</sup>eerstgeboorte gegeven aan de kinderen van Jozef, de zoon van Israël; maar niet zo, dat hij zich in het geslachtsregister naar de eerstgeboorte rekenen mocht;",
+                    "html": "De kinderen van Ruben nu, de eerstgeborene van Israël (want hij was de eerstgeborene; maar omdat hij het bed van zijn vader <sup class=\"note-marker\" data-note=\"1\">1</sup>ontheiligd had, werd zijn <sup class=\"note-marker\" data-note=\"2\">2</sup>eerstgeboorte gegeven aan de kinderen van Jozef, de zoon van Israël; maar niet <span class=\"ov-added\">zo</span>, dat hij zich in het geslachtsregister naar de eerstgeboorte rekenen mocht;",
                     "sv1888": "De kinderen van Ruben nu, den eerstgeborene van Israël; (want hij was de eerstgeborene; maar dewijl hij zijns vaders bed ontheiligd had, werd zijn eerstgeboorte gegeven aan de kinderen van Jozef, den zoon van Israël; doch niet alzo, dat hij zich in het geslachtsregister naar de eerstgeboorte rekenen mocht;",
                     "notes": [
                         {
@@ -3502,7 +3502,7 @@
                 {
                     "verse": 12,
                     "text": "Joël was het hoofd; en Safam de tweede; maar Jaenai en Safat bleven in Bazan.",
-                    "html": "Joël was het hoofd; en Safam de tweede; maar Jaenai en Safat <sup class=\"note-marker\" data-note=\"17\">17</sup>bleven in Bazan.",
+                    "html": "Joël was het hoofd; en Safam de tweede; maar Jaenai en Safat <sup class=\"note-marker\" data-note=\"17\">17</sup><span class=\"ov-added\">bleven</span> in Bazan.",
                     "sv1888": "Joël was het hoofd; en Safam de tweede; maar Jaenai en Safat bleven in Basan.",
                     "notes": [
                         {
@@ -4309,7 +4309,7 @@
                 {
                     "verse": 31,
                     "text": "Deze nu zijn het die David gesteld heeft tot het ambt van het gezang in het huis van JAHWEH, nadat de ark tot rust gekomen was.",
-                    "html": "Deze nu zijn het die David gesteld heeft <sup class=\"note-marker\" data-note=\"32\">32</sup>tot het ambt van het gezang in het huis van JAHWEH, <sup class=\"note-marker\" data-note=\"33\">33</sup>nadat de ark tot rust gekomen was.",
+                    "html": "Deze nu zijn het die David gesteld heeft <sup class=\"note-marker\" data-note=\"32\">32</sup>tot het ambt van het gezang in het huis van JAHWEH, <sup class=\"note-marker\" data-note=\"33\">33</sup>nadat de ark tot rust <span class=\"ov-added\">gekomen</span> was.",
                     "sv1888": "Dezen nu zijn het, die David gesteld heeft tot het ambt des gezangs in het huis des HEEREN, nadat de ark tot rust gekomen was.",
                     "notes": [
                         {
@@ -4472,7 +4472,7 @@
                 {
                     "verse": 44,
                     "text": "Hun broers nu, de kinderen van Merari, stonden aan de linkerzijde, namelijk Ethan, de zoon van Kisi, de zoon van Abdi, de zoon van Malluch,",
-                    "html": "Hun <sup class=\"note-marker\" data-note=\"41\">41</sup>broers nu, de kinderen van Merari, stonden aan de linkerzijde, namelijk <sup class=\"note-marker\" data-note=\"42\">42</sup>Ethan, de zoon van Kisi, de zoon van Abdi, de zoon van Malluch,",
+                    "html": "Hun <sup class=\"note-marker\" data-note=\"41\">41</sup>broers nu, de kinderen van Merari, <span class=\"ov-added\">stonden</span> aan de linkerzijde, namelijk <sup class=\"note-marker\" data-note=\"42\">42</sup>Ethan, de zoon van Kisi, de zoon van Abdi, de zoon van Malluch,",
                     "sv1888": "Hunne broeders nu, de kinderen van Merari, stonden aan de linkerzijde, namelijk Ethan, de zoon van Kisi, den zoon van Abdi, den zoon van Malluch,",
                     "notes": [
                         {
@@ -4908,7 +4908,7 @@
                 {
                     "verse": 70,
                     "text": "En uit de halve stam van Manasse: Aner en haar voorsteden, en Bileam en haar voorsteden. De huisgezinnen van de overige kinderen van Kahath hadden deze steden.",
-                    "html": "En uit de halve stam van Manasse: <sup class=\"note-marker\" data-note=\"66\">66</sup>Aner en haar voorsteden, en <sup class=\"note-marker\" data-note=\"67\">67</sup>Bileam en haar voorsteden. De huisgezinnen van de overige kinderen van Kahath hadden deze steden.",
+                    "html": "En uit de halve stam van Manasse: <sup class=\"note-marker\" data-note=\"66\">66</sup>Aner en haar voorsteden, en <sup class=\"note-marker\" data-note=\"67\">67</sup>Bileam en haar voorsteden. De huisgezinnen van de overige kinderen van Kahath hadden <span class=\"ov-added\">deze steden</span>.",
                     "sv1888": "En uit den halven stam van Manasse: Aner en haar voorsteden, en Bileam en haar voorsteden. De huisgezinnen der overige kinderen van Kahath hadden deze steden:",
                     "notes": [
                         {
@@ -5353,8 +5353,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En Maächa, de huisvrouw van Machir, baarde een zoon, en zij noemde zijn naam Peres, en de naam van zijn broer was Seres, en zijn zonen waren Ulam en Rekem.",
-                    "html": "En Maächa, de huisvrouw van Machir, baarde een zoon, en zij noemde zijn naam Peres, en de naam van zijn broer was Seres, en zijn zonen waren Ulam en Rekem.",
+                    "text": "En Maächa, de vrouw van Machir, baarde een zoon, en zij noemde zijn naam Peres, en de naam van zijn broer was Seres, en zijn zonen waren Ulam en Rekem.",
+                    "html": "En Maächa, de vrouw van Machir, baarde een zoon, en zij noemde zijn naam Peres, en de naam van zijn broer was Seres, en zijn zonen waren Ulam en Rekem.",
                     "sv1888": "En Maächa, de huisvrouw van Machir, baarde een zoon, en zij noemde zijn naam Peres, en de naam zijns broeders was Seres, en zijn zonen waren Ulam en Rekem.",
                     "notes": [],
                     "references": []
@@ -5476,14 +5476,14 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Daarna ging hij in tot zijn huisvrouw, en zij werd zwanger, en baarde een zoon; en hij noemde zijn naam Beria, omdat zij in ellende was in zijn huis.",
-                    "html": "Daarna <sup class=\"note-marker\" data-note=\"20\">20</sup>ging hij in tot zijn huisvrouw, en zij werd zwanger, en baarde een zoon; en hij noemde zijn naam <sup class=\"note-marker\" data-note=\"21\">21</sup>Beria, omdat <sup class=\"note-marker\" data-note=\"22\">22</sup>zij in ellende was in zijn huis.",
+                    "text": "Daarna ging hij in tot zijn vrouw, en zij werd zwanger, en baarde een zoon; en hij noemde zijn naam Beria, omdat zij in ellende was in zijn huis.",
+                    "html": "Daarna <sup class=\"note-marker\" data-note=\"20\">20</sup>ging hij in tot zijn vrouw, en zij werd zwanger, en baarde een zoon; en hij noemde zijn naam <sup class=\"note-marker\" data-note=\"21\">21</sup>Beria, omdat <sup class=\"note-marker\" data-note=\"22\">22</sup>zij in ellende was in zijn huis.",
                     "sv1888": "Daarna ging hij in tot zijn huisvrouw, en zij werd zwanger, en baarde een zoon; en hij noemde zijn naam Beria, omdat zij in ellende was in zijn huis.",
                     "notes": [
                         {
                             "marker": "20",
                             "kind": "explanatory",
-                            "text": "hij in tot zijn huisvrouw: Te weten, opdat hij opnieuw kinderen mocht krijgen in de plaats van de gedoden.",
+                            "text": "hij in tot zijn vrouw: Te weten, opdat hij opnieuw kinderen mocht krijgen in de plaats van de gedoden.",
                             "sv1888": "hij in tot zijn huisvrouw: Te weten, opdat hij wederom kinderen mocht krijgen in de plaats der gedoden."
                         },
                         {
@@ -5912,8 +5912,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "En uit Hodes, zijn huisvrouw, verwekte hij Jobab, en Zibja, en Mesa, en Malcham,",
-                    "html": "En uit <sup class=\"note-marker\" data-note=\"10\">10</sup>Hodes, zijn huisvrouw, verwekte hij Jobab, en Zibja, en Mesa, en Malcham,",
+                    "text": "En uit Hodes, zijn vrouw, verwekte hij Jobab, en Zibja, en Mesa, en Malcham,",
+                    "html": "En uit <sup class=\"note-marker\" data-note=\"10\">10</sup>Hodes, zijn vrouw, verwekte hij Jobab, en Zibja, en Mesa, en Malcham,",
                     "sv1888": "En uit Hodes, zijn huisvrouw, gewon hij Jobab, en Zibja, en Mesa, en Malcham,",
                     "notes": [
                         {
@@ -6137,8 +6137,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "En te Gibeon woonde de vader van Gibeon; en de naam van zijn huisvrouw was Maächa.",
-                    "html": "En te Gibeon woonde <sup class=\"note-marker\" data-note=\"20\">20</sup>de vader van Gibeon; en de naam van zijn huisvrouw was Maächa.",
+                    "text": "En te Gibeon woonde de vader van Gibeon; en de naam van zijn vrouw was Maächa.",
+                    "html": "En te Gibeon woonde <sup class=\"note-marker\" data-note=\"20\">20</sup>de vader van Gibeon; en de naam van zijn vrouw was Maächa.",
                     "sv1888": "En te Gibeon woonde de vader van Gibeon; en de naam zijner huisvrouw was Maächa.",
                     "notes": [
                         {
@@ -6727,7 +6727,7 @@
                 {
                     "verse": 25,
                     "text": "En hun broers waren op hun dorpen, en kwamen in op de zevende dag van tijd tot tijd, om met hen te dienen;",
-                    "html": "En hun <sup class=\"note-marker\" data-note=\"34\">34</sup>broers waren op hun dorpen, <sup class=\"note-marker\" data-note=\"35\">35</sup>en kwamen in op de zevende dag van tijd tot tijd, om <sup class=\"note-marker\" data-note=\"36\">36</sup>met hen te dienen;",
+                    "html": "En hun <sup class=\"note-marker\" data-note=\"34\">34</sup>broers waren op hun dorpen, <sup class=\"note-marker\" data-note=\"35\">35</sup>en kwamen in op de zevende dag van tijd tot tijd, om <sup class=\"note-marker\" data-note=\"36\">36</sup>met hen <span class=\"ov-added\">te dienen</span>;",
                     "sv1888": "En hun broeders waren op hun dorpen, inkomende ten zevenden dage van tijd tot tijd, om met hen te dienen;",
                     "notes": [
                         {
@@ -6802,7 +6802,7 @@
                 {
                     "verse": 28,
                     "text": "En enigen van hen waren over de voorwerpen van de dienst; want bij getal droegen zij ze in, en bij getal droegen zij ze uit.",
-                    "html": "En enigen van hen waren over de voorwerpen <sup class=\"note-marker\" data-note=\"42\">42</sup>van de dienst; want bij getal droegen zij ze in, en bij getal droegen zij ze uit.",
+                    "html": "En <span class=\"ov-added\">enigen</span> van hen waren over de voorwerpen <sup class=\"note-marker\" data-note=\"42\">42</sup>van de dienst; want bij getal droegen zij ze in, en bij getal droegen zij ze uit.",
                     "sv1888": "En enigen van hen waren over de vaten van den dienst; want bij getal droegen zij ze in, en bij getal droegen zij ze uit.",
                     "notes": [
                         {
@@ -6867,7 +6867,7 @@
                 {
                     "verse": 32,
                     "text": "En uit de kinderen van de Kahathieten, uit hun broers, waren enigen over de broden van de toerichting, om die alle sabbatten te bereiden.",
-                    "html": "En uit de kinderen van de Kahathieten, uit hun broers, waren enigen over <sup class=\"note-marker\" data-note=\"47\">47</sup>de broden van de toerichting, om die <sup class=\"note-marker\" data-note=\"48\">48</sup>alle sabbatten te bereiden.",
+                    "html": "En uit de kinderen van de Kahathieten, uit hun broers, waren <span class=\"ov-added\">enigen</span> over <sup class=\"note-marker\" data-note=\"47\">47</sup>de broden van de toerichting, om die <sup class=\"note-marker\" data-note=\"48\">48</sup>alle sabbatten te bereiden.",
                     "sv1888": "En uit de kinderen der Kahathieten, uit hun broederen, waren enigen over de broden der toerichting, om die alle sabbatten te bereiden.",
                     "notes": [
                         {
@@ -7303,7 +7303,7 @@
         },
         {
             "chapter": 11,
-            "summary": "Alle Israëlieten verzamelen zich te Hebron, vers 1 enz. en zalven David tot koning over hen, 3. Daarna trekken zij samen naar Jeruzalem, 4. David overwint die stad, 5, door Joab, 6. David gaat op de burcht te Jeruzalem wonen, 7. Die stad wordt vernieuwd, 8. David wordt dagelijks groter, 9. Verder worden verhaald de helden en voornaamste oversten van David en hun kloeke daden, 10. Zoals Jasobam, 11. Eleazar, 12. Davids verlangen om water te mogen drinken uit de welput onder de poort van Bethlehem, 17, dat die drie helden hem halen, maar hij wilde het niet drinken, 18. Abisai is de derde onder die helden, 20. Benaja verslaat twee leeuwen, 22, en een grote Egyptische man, 23. Helden onder het krijgsvolk, 26.",
+            "summary": "Alle Israëlieten verzamelen zich te Hebron, vers 1 enz. en zalven David tot koning over hen, 3. Daarna trekken zij samen naar Jeruzalem, 4. David overwint die stad, 5, door Joab, 6. David gaat op de burcht te Jeruzalem wonen, 7. Die stad wordt vernieuwd, 8. David wordt dagelijks groter, 9. Verder worden verhaald de helden en voornaamste oversten van David en hun dappere daden, 10. Zoals Jasobam, 11. Eleazar, 12. Davids verlangen om water te mogen drinken uit de welput onder de poort van Bethlehem, 17, dat die drie helden hem halen, maar hij wilde het niet drinken, 18. Abisai is de derde onder die helden, 20. Benaja verslaat twee leeuwen, 22, en een grote Egyptische man, 23. Helden onder het krijgsvolk, 26.",
             "headings": [
                 {
                     "verse": 1,
@@ -8578,8 +8578,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "En Zadok was een jongeling, een kloek held; en uit het huis van zijn vader waren tweeëntwintig oversten;",
-                    "html": "En Zadok was een jongeling, een kloek held; en uit het huis van zijn vader <sup class=\"note-marker\" data-note=\"31\">31</sup>waren tweeëntwintig oversten;",
+                    "text": "En Zadok was een jongeling, een dappere held; en uit het huis van zijn vader waren tweeëntwintig oversten;",
+                    "html": "En Zadok was een jongeling, een dappere held; en uit het huis van zijn vader <sup class=\"note-marker\" data-note=\"31\">31</sup>waren tweeëntwintig oversten;",
                     "sv1888": "En Zadok was een jongeling, een kloek held; en uit zijns vaders huis waren twee en twintig oversten;",
                     "notes": [
                         {
@@ -8651,7 +8651,7 @@
                 {
                     "verse": 32,
                     "text": "En van de kinderen van Issaschar, die ervaren waren in het verstand van de tijden, om te weten wat Israël doen moest; hun hoofden waren tweehonderd, en al hun broers pasten op hun woord;",
-                    "html": "En van de kinderen van Issaschar, die <sup class=\"note-marker\" data-note=\"37\">37</sup>ervaren waren in het verstand van de tijden, om te weten wat Israël doen moest; hun hoofden waren tweehonderd, en al hun broers pasten op hun <sup class=\"note-marker\" data-note=\"38\">38</sup>woord;",
+                    "html": "En van de kinderen van Issaschar, die <sup class=\"note-marker\" data-note=\"37\">37</sup>ervaren waren in het verstand van de tijden, om te weten wat Israël doen moest; hun hoofden waren tweehonderd, en al hun broers <span class=\"ov-added\">pasten</span> op hun <sup class=\"note-marker\" data-note=\"38\">38</sup>woord;",
                     "sv1888": "En van de kinderen van Issaschar, die ervaren waren in het verstand van de tijden, om te weten wat Israël doen moest; hun hoofden waren tweehonderd, en alle hun broeders pasten op hun woord;",
                     "notes": [
                         {
@@ -8740,7 +8740,7 @@
                 {
                     "verse": 39,
                     "text": "En zij waren daar bij David drie dagen lang, etend en drinkend; want hun broers hadden voor hen wat toebereid.",
-                    "html": "En zij waren <sup class=\"note-marker\" data-note=\"42\">42</sup>daar bij David drie dagen lang, <sup class=\"note-marker\" data-note=\"43\">43</sup>etend en drinkend; <sup class=\"note-marker\" data-note=\"44\">44</sup>want <sup class=\"note-marker\" data-note=\"45\">45</sup>hun broers hadden voor hen wat toebereid.",
+                    "html": "En zij waren <sup class=\"note-marker\" data-note=\"42\">42</sup>daar bij David drie dagen lang, <sup class=\"note-marker\" data-note=\"43\">43</sup>etend en drinkend; <sup class=\"note-marker\" data-note=\"44\">44</sup>want <sup class=\"note-marker\" data-note=\"45\">45</sup>hun broers hadden voor hen <span class=\"ov-added\">wat</span> toebereid.",
                     "sv1888": "En zij waren daar bij David drie dagen lang, etende en drinkende; want hun broeders hadden voor hen wat toebereid.",
                     "notes": [
                         {
@@ -9009,8 +9009,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En David werd toornig, dat JAHWEH een scheur gescheurd had aan Uza; daarom noemde hij die plaats Perez-Uza, tot op deze dag.",
-                    "html": "En David <sup class=\"note-marker\" data-note=\"17\">17</sup>werd toornig, dat JAHWEH een scheur gescheurd had aan Uza; daarom noemde <sup class=\"note-marker\" data-note=\"18\">18</sup>hij die plaats <sup class=\"note-marker\" data-note=\"19\">19</sup>Perez-Uza, <sup class=\"note-marker\" data-note=\"20\">20</sup>tot op deze dag.",
+                    "text": "En David werd boos, dat JAHWEH een scheur gescheurd had aan Uza; daarom noemde hij die plaats Perez-Uza, tot op deze dag.",
+                    "html": "En David <sup class=\"note-marker\" data-note=\"17\">17</sup>werd boos, dat JAHWEH een scheur gescheurd had aan Uza; daarom noemde <sup class=\"note-marker\" data-note=\"18\">18</sup>hij die plaats <sup class=\"note-marker\" data-note=\"19\">19</sup>Perez-Uza, <sup class=\"note-marker\" data-note=\"20\">20</sup>tot op deze dag.",
                     "sv1888": "En David ontstak, dat de HEERE een scheur gescheurd had aan Uza; daarom noemde hij diezelve plaats Perez-uza, tot op dezen dag.",
                     "notes": [
                         {
@@ -9589,7 +9589,7 @@
                 {
                     "verse": 12,
                     "text": "En hij zei tot hen: U bent familiehoofden onder de Levieten; heilig u, u en uw broers, dat u de ark van JAHWEH, van de God van Israël, opbrengt, ter plaatse die ik voor haar bereid heb.",
-                    "html": "En hij zei tot hen: <span class=\"direct-speech\"><i>U bent familiehoofden onder de Levieten; <sup class=\"note-marker\" data-note=\"10\">10</sup>heilig u, u en uw broers, dat u de ark van JAHWEH, van de God van Israël, opbrengt, ter <sup class=\"note-marker\" data-note=\"11\">11</sup>plaatse die ik voor haar bereid heb.</i></span>",
+                    "html": "En hij zei tot hen: <span class=\"direct-speech\"><i>U bent familiehoofden onder de Levieten; <sup class=\"note-marker\" data-note=\"10\">10</sup>heilig u, u en uw broers, dat u de ark van JAHWEH, van de God van Israël, opbrengt, ter <sup class=\"note-marker\" data-note=\"11\">11</sup><span class=\"ov-added\">plaatse die</span> ik voor haar bereid heb.</i></span>",
                     "sv1888": "En hij zeide tot hen: Gijlieden zijt hoofden der vaderen onder de Levieten; heiligt u, gij en uw broeders, dat gij de ark des HEEREN, des Gods van Israël, opbrengt, ter plaatse, die ik voor haar bereid heb.",
                     "notes": [
                         {
@@ -9999,7 +9999,7 @@
                 {
                     "verse": 3,
                     "text": "En hij deelde ieder in Israël, van de man tot de vrouw, ieder een rond brood, en een mooi stuk vlees, en een fles wijn.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"b\">b</sup>hij deelde ieder in Israël, van de man tot de vrouw, ieder een rond brood, en <sup class=\"note-marker\" data-note=\"5\">5</sup>een mooi stuk vlees, en een fles wijn.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"b\">b</sup>hij deelde ieder in Israël, van de man tot de vrouw, ieder een rond brood, en <sup class=\"note-marker\" data-note=\"5\">5</sup>een mooi stuk vlees, en een fles <span class=\"ov-added\">wijn</span>.",
                     "sv1888": "En hij deelde een iegelijk in Israël, van den man tot de vrouw, een iegelijk een bol broods, en een schoon stuk vlees, en een fles wijn.",
                     "notes": [
                         {
@@ -10066,7 +10066,7 @@
                 {
                     "verse": 7,
                     "text": "Op die dag gaf David ten eerste deze psalm, om JAHWEH te loven, door de dienst van Asaf, en zijn broers.",
-                    "html": "Op die dag gaf David <sup class=\"note-marker\" data-note=\"8\">8</sup>ten eerste deze psalm, om JAHWEH te loven, <sup class=\"note-marker\" data-note=\"9\">9</sup>door de dienst van Asaf, en zijn <sup class=\"note-marker\" data-note=\"10\">10</sup>broers.",
+                    "html": "Op die dag gaf David <sup class=\"note-marker\" data-note=\"8\">8</sup>ten eerste <span class=\"ov-added\">deze psalm</span>, om JAHWEH te loven, <sup class=\"note-marker\" data-note=\"9\">9</sup>door de dienst van Asaf, en zijn <sup class=\"note-marker\" data-note=\"10\">10</sup>broers.",
                     "sv1888": "Te dienzelven dage gaf David ten eerste dezen psalm, om den HEERE te loven, door den dienst van Asaf, en zijn broederen.",
                     "notes": [
                         {
@@ -10113,8 +10113,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Zing voor Hem, psalmzing voor Hem, spreek aandachtig van al Zijn wonderwerken.",
-                    "html": "<span class=\"direct-speech\"><i>Zing voor Hem, psalmzing voor Hem, spreek aandachtig van al Zijn wonderwerken.</i></span>",
+                    "text": "Zing voor Hem, zing psalmen voor Hem, spreek aandachtig van al Zijn wonderwerken.",
+                    "html": "<span class=\"direct-speech\"><i>Zing voor Hem, zing psalmen voor Hem, spreek aandachtig van al Zijn wonderwerken.</i></span>",
                     "sv1888": "Zingt Hem, psalmzingt Hem, spreekt aandachtelijk van al Zijn wonderwerken.",
                     "notes": [],
                     "references": []
@@ -10949,7 +10949,7 @@
                 {
                     "verse": 5,
                     "text": "Want Ik heb in geen huis gewoond van die dag af dat Ik Israël heb opgevoerd tot deze dag toe; maar Ik ben gegaan van tent tot tent, en van tabernakel tot tabernakel.",
-                    "html": "<span class=\"god-speaks\"><i>Want Ik heb in geen huis gewoond van die dag af dat Ik Israël heb <sup class=\"note-marker\" data-note=\"3\">3</sup>opgevoerd tot deze dag toe; maar <sup class=\"note-marker\" data-note=\"4\">4</sup>Ik ben <sup class=\"note-marker\" data-note=\"5\">5</sup>gegaan <sup class=\"note-marker\" data-note=\"6\">6</sup>van tent tot tent, en van tabernakel tot tabernakel.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Want Ik heb in geen huis gewoond van die dag af dat Ik Israël heb <sup class=\"note-marker\" data-note=\"3\">3</sup>opgevoerd tot deze dag toe; maar <sup class=\"note-marker\" data-note=\"4\">4</sup>Ik ben <sup class=\"note-marker\" data-note=\"5\">5</sup>gegaan <sup class=\"note-marker\" data-note=\"6\">6</sup>van tent tot tent, en van tabernakel <span class=\"ov-added\">tot tabernakel</span>.</i></span>",
                     "sv1888": "Want Ik heb in geen huis gewoond van dien dag af, dat Ik Israël heb opgevoerd tot dezen dag toe; maar Ik ben gegaan van tent tot tent, en van tabernakel tot tabernakel.",
                     "notes": [
                         {
@@ -11055,8 +11055,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En van die dagen af dat Ik geboden heb richters te wezen over Mijn volk Israël; en heb al uw vijanden vernederd; ook heb Ik u te kennen gegeven, dat JAHWEH u een huis bouwen zal.",
-                    "html": "<span class=\"god-speaks\"><i>En van die dagen af dat Ik geboden heb richters te wezen over Mijn volk Israël; en heb al uw vijanden <sup class=\"note-marker\" data-note=\"10\">10</sup>vernederd; ook heb Ik u te kennen gegeven, <sup class=\"note-marker\" data-note=\"11\">11</sup>dat JAHWEH u <sup class=\"note-marker\" data-note=\"12\">12</sup>een huis bouwen zal.</i></span>",
+                    "text": "En van die dagen af dat Ik geboden heb richters te zijn over Mijn volk Israël; en heb al uw vijanden vernederd; ook heb Ik u te kennen gegeven, dat JAHWEH u een huis bouwen zal.",
+                    "html": "<span class=\"god-speaks\"><i>En van die dagen af dat Ik geboden heb richters te zijn over Mijn volk Israël; en heb al uw vijanden <sup class=\"note-marker\" data-note=\"10\">10</sup>vernederd; ook heb Ik u te kennen gegeven, <sup class=\"note-marker\" data-note=\"11\">11</sup>dat JAHWEH u <sup class=\"note-marker\" data-note=\"12\">12</sup>een huis bouwen zal.</i></span>",
                     "sv1888": "En van die dagen af, dat Ik geboden heb richters te wezen over Mijn volk Israël; en heb al uw vijanden vernederd; ook heb Ik u te kennen gegeven, dat u de HEERE een huis bouwen zal.",
                     "notes": [
                         {
@@ -11526,7 +11526,7 @@
                 {
                     "verse": 25,
                     "text": "Want U, mijn God, hebt voor het oor van Uw knecht geopenbaard, dat U hem een huis bouwen zou; daarom heeft Uw knecht in zijn hart gevonden, om voor Uw aangezicht te bidden.",
-                    "html": "<span class=\"direct-speech\"><i>Want U, mijn God, <sup class=\"note-marker\" data-note=\"37\">37</sup>hebt voor het oor van Uw knecht geopenbaard, dat U hem een huis bouwen zou; daarom heeft Uw knecht <sup class=\"note-marker\" data-note=\"38\">38</sup>in zijn hart gevonden, om voor Uw aangezicht <sup class=\"note-marker\" data-note=\"39\">39</sup>te bidden.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Want U, mijn God, <sup class=\"note-marker\" data-note=\"37\">37</sup>hebt voor het oor van Uw knecht geopenbaard, dat U hem een huis bouwen zou; daarom heeft Uw knecht <sup class=\"note-marker\" data-note=\"38\">38</sup><span class=\"ov-added\">in zijn hart</span> gevonden, om voor Uw aangezicht <sup class=\"note-marker\" data-note=\"39\">39</sup>te bidden.</i></span>",
                     "sv1888": "Want Gij, mijn God, hebt voor het oor Uws knechts geopenbaard, dat Gij hem een huis bouwen zoudt; daarom heeft Uw knecht in zijn hart gevonden, om voor Uw aangezicht te bidden.",
                     "notes": [
                         {
@@ -11678,7 +11678,7 @@
                 {
                     "verse": 6,
                     "text": "En David legde bezetting in Syrië van Damascus, zodat de Syriërs Davids knechten werden, en brachten geschenken. En JAHWEH behoedde David overal waar hij heenging.",
-                    "html": "En David legde <sup class=\"note-marker\" data-note=\"9\">9</sup>bezetting in Syrië van Damascus, zodat de Syriërs Davids <sup class=\"note-marker\" data-note=\"10\">10</sup>knechten werden, en brachten geschenken. En JAHWEH <sup class=\"note-marker\" data-note=\"11\">11</sup>behoedde David overal waar hij heenging.",
+                    "html": "En David legde <sup class=\"note-marker\" data-note=\"9\">9</sup><span class=\"ov-added\">bezetting</span> in Syrië van Damascus, zodat de Syriërs Davids <sup class=\"note-marker\" data-note=\"10\">10</sup>knechten werden, en brachten geschenken. En JAHWEH <sup class=\"note-marker\" data-note=\"11\">11</sup>behoedde David overal waar hij heenging.",
                     "sv1888": "En David leide bezetting in Syrië van Damaskus, alzo dat de Syriërs Davids knechten werden, geschenken brengende. En de HEERE behoedde David overal, waar hij heenging.",
                     "notes": [
                         {
@@ -12047,7 +12047,7 @@
                 {
                     "verse": 10,
                     "text": "Toen Joab zag, dat de spits van de slagorde van voren en van achteren tegen hem was, zo verkoos hij enigen uit alle uitgelezenen in Israël, en hij stelde hen in orde tegen de Syriërs aan.",
-                    "html": "Toen Joab zag, dat de spits van de slagorde van voren en van achteren tegen hem was, zo verkoos hij enigen uit alle uitgelezenen in Israël, en hij stelde hen in orde tegen de Syriërs aan.",
+                    "html": "Toen Joab zag, dat de spits van de slagorde van voren en van achteren tegen hem was, zo verkoos hij <span class=\"ov-added\">enigen</span> uit alle uitgelezenen in Israël, en hij stelde hen in orde tegen de Syriërs aan.",
                     "sv1888": "Toen Joab zag, dat de spits der slagorde van voren en van achteren tegen hem was, zo verkoos hij enigen uit alle uitgelezenen in Israël, en hij stelde hen in orde tegen de Syriërs aan.",
                     "notes": [],
                     "references": []
@@ -12243,7 +12243,7 @@
                 {
                     "verse": 2,
                     "text": "En David nam de kroon van hun koning van zijn hoofd, en hij bevond haar in gewicht een talent goud, en daar was edelgesteente aan; en zij werd op Davids hoofd gezet, en hij voerde zeer veel roof uit de stad.",
-                    "html": "<sup class=\"note-marker\" data-note=\"5\">5</sup>En David nam de kroon van hun koning van zijn hoofd, en hij bevond haar in gewicht een talent goud, en daar was edelgesteente aan; en zij werd op Davids hoofd gezet, <sup class=\"note-marker\" data-note=\"6\">6</sup>en hij voerde zeer veel roof uit de stad.",
+                    "html": "<sup class=\"note-marker\" data-note=\"5\">5</sup>En David nam de kroon van hun koning van zijn hoofd, en hij bevond haar in gewicht een talent goud, en daar was edelgesteente aan; en zij werd op Davids hoofd <span class=\"ov-added\">gezet</span>, <sup class=\"note-marker\" data-note=\"6\">6</sup>en hij voerde zeer veel roof uit de stad.",
                     "sv1888": "En David nam de kroon huns konings van zijn hoofd, en hij bevond haar in gewicht een talent gouds, en daar was edelgesteente aan; en zij werd op Davids hoofd gezet, en hij voerde zeer veel roofs uit de stad.",
                     "notes": [
                         {
@@ -12962,7 +12962,7 @@
                 {
                     "verse": 5,
                     "text": "Want David zei: Mijn zoon Salomo is een jongeling en zwak; en het huis dat men JAHWEH bouwen zal, zal men ten hoogste groot maken, tot een Naam en tot heerlijkheid in alle landen; ik zal hem nu voorraad bereiden. Zo bereidde David voorraad in menigte voor zijn dood.",
-                    "html": "Want David zei: <span class=\"direct-speech\"><i>Mijn zoon Salomo is <sup class=\"note-marker\" data-note=\"5\">5</sup>een jongeling en zwak; en het huis dat men JAHWEH bouwen zal, zal men ten hoogste groot maken, <sup class=\"note-marker\" data-note=\"6\">6</sup>tot een Naam en tot heerlijkheid in alle landen; ik zal hem nu voorraad bereiden.</i></span> Zo bereidde David voorraad in menigte voor zijn dood.",
+                    "html": "Want David zei: <span class=\"direct-speech\"><i>Mijn zoon Salomo is <sup class=\"note-marker\" data-note=\"5\">5</sup>een jongeling en zwak; en het huis dat men JAHWEH bouwen zal, zal men ten hoogste groot maken, <sup class=\"note-marker\" data-note=\"6\">6</sup>tot een Naam en tot heerlijkheid in alle landen; ik zal hem nu <span class=\"ov-added\">voorraad</span> bereiden.</i></span> Zo bereidde David <span class=\"ov-added\">voorraad</span> in menigte voor zijn dood.",
                     "sv1888": "Want David zeide: Mijn zoon Salomo is een jongeling en teder; en het huis, dat men den HEERE bouwen zal, zal men ten hoogste groot maken, tot een Naam en tot heerlijkheid in alle landen; ik zal hem nu voorraad bereiden. Alzo bereidde David voorraad in menigte voor zijn dood.",
                     "notes": [
                         {
@@ -13106,8 +13106,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Alleen JAHWEH geve u kloekheid en verstand, en geve u bevel over Israël, en dat om te onderhouden de wet van JAHWEH, van uw God.",
-                    "html": "<span class=\"direct-speech\"><i>Alleen JAHWEH geve u <sup class=\"note-marker\" data-note=\"13\">13</sup>kloekheid en verstand, en geve u bevel over Israël, en dat om te onderhouden de wet van JAHWEH, van uw God.</i></span>",
+                    "text": "Alleen JAHWEH geve u inzicht en verstand, en geve u bevel over Israël, en dat om te onderhouden de wet van JAHWEH, van uw God.",
+                    "html": "<span class=\"direct-speech\"><i>Alleen JAHWEH geve u <sup class=\"note-marker\" data-note=\"13\">13</sup>inzicht en verstand, en geve u bevel over Israël, en dat om te onderhouden de wet van JAHWEH, van uw God.</i></span>",
                     "sv1888": "Alleenlijk de HEERE geve u kloekheid en verstand, en geve u bevel over Israël, en dat om te onderhouden de wet des HEEREN, uws Gods.",
                     "notes": [
                         {
@@ -13334,7 +13334,7 @@
                 {
                     "verse": 5,
                     "text": "En vierduizend poortwachters, en vierduizend lofzangers van JAHWEH, met instrumenten die ik gemaakt heb, zei David, om lof te zingen.",
-                    "html": "<span class=\"direct-speech\"><i>En vierduizend poortwachters, en <sup class=\"note-marker\" data-note=\"6\">6</sup>vierduizend <sup class=\"note-marker\" data-note=\"7\">7</sup>lofzangers van JAHWEH, met instrumenten die ik gemaakt heb,</i></span> zei David, <span class=\"direct-speech\"><i><sup class=\"note-marker\" data-note=\"8\">8</sup>om lof te zingen.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En vierduizend poortwachters, en <sup class=\"note-marker\" data-note=\"6\">6</sup>vierduizend <sup class=\"note-marker\" data-note=\"7\">7</sup>lofzangers van JAHWEH, met instrumenten die ik gemaakt heb,</i></span> <span class=\"ov-added\">zei David</span>, <span class=\"direct-speech\"><i><sup class=\"note-marker\" data-note=\"8\">8</sup>om lof te zingen.</i></span>",
                     "sv1888": "En vier duizend poortiers, en vier duizend lofzangers des HEEREN, met instrumenten, die ik gemaakt heb, zeide David, om lof te zingen.",
                     "notes": [
                         {
@@ -14257,7 +14257,7 @@
                 {
                     "verse": 23,
                     "text": "En van de kinderen van Hebron was Jeria de eerste, Amarja de tweede, Jahaziël de derde, Jekameam de vierde.",
-                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup>En van de kinderen van Hebron was Jeria de eerste, Amarja de tweede, Jahaziël de derde, Jekameam de vierde.",
+                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup>En van de kinderen van Hebron was Jeria <span class=\"ov-added\">de eerste</span>, Amarja de tweede, Jahaziël de derde, Jekameam de vierde.",
                     "sv1888": "En van de kinderen van Hebron was Jeria de eerste, Amarja de tweede, Jahaziël de derde, Jekameam de vierde.",
                     "notes": [
                         {
@@ -14513,7 +14513,7 @@
                 {
                     "verse": 6,
                     "text": "Deze waren allemaal aan de handen van hun vader gesteld tot het gezang van het huis van JAHWEH, op cimbalen, luiten, en harpen, tot de dienst van het huis van God, aan de handen van de koning, van Asaf, Jeduthun, en van Heman.",
-                    "html": "Deze waren allemaal <sup class=\"note-marker\" data-note=\"15\">15</sup>aan de handen van hun vader gesteld tot het gezang van het huis van JAHWEH, op cimbalen, luiten, en harpen, tot de dienst van het huis van God, aan de handen van de koning, van Asaf, Jeduthun, en van Heman.",
+                    "html": "Deze waren allemaal <sup class=\"note-marker\" data-note=\"15\">15</sup>aan de handen van hun vader <span class=\"ov-added\">gesteld</span> tot het gezang van het huis van JAHWEH, op cimbalen, luiten, en harpen, tot de dienst van het huis van God, aan de handen van de koning, van Asaf, Jeduthun, en van Heman.",
                     "sv1888": "Dezen waren altemaal aan de handen huns vaders gesteld tot het gezang van het huis des HEEREN, op cimbalen, luiten, en harpen, tot den dienst van het huis Gods, aan de handen van den koning, van Asaf, Jeduthun, en van Heman.",
                     "notes": [
                         {
@@ -14876,8 +14876,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "De kinderen van Semaja waren Othni, en Refael, en Obed, en Elzabad, zijn broers, kloeke mensen; Elihu, en Semachja.",
-                    "html": "De kinderen van Semaja waren Othni, en Refael, en <sup class=\"note-marker\" data-note=\"8\">8</sup>Obed, en Elzabad, zijn broers, <sup class=\"note-marker\" data-note=\"9\">9</sup>kloeke mensen; Elihu, en Semachja.",
+                    "text": "De kinderen van Semaja waren Othni, en Refael, en Obed, en Elzabad, zijn broers, bekwame mensen; Elihu, en Semachja.",
+                    "html": "De kinderen van Semaja waren Othni, en Refael, en <sup class=\"note-marker\" data-note=\"8\">8</sup>Obed, en Elzabad, zijn broers, <sup class=\"note-marker\" data-note=\"9\">9</sup>bekwame mensen; Elihu, en Semachja.",
                     "sv1888": "De kinderen van Semaja waren Othni, en Refael, en Obed, en Elzabad, zijn broeders, kloeke lieden; Elihu, en Semachja.",
                     "notes": [
                         {
@@ -14889,7 +14889,7 @@
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "kloeke mensen: Hebreeuws, חָ֑יִל, kinderen, of zonen van de kloekheid.",
+                            "text": "bekwame mensen: Hebreeuws, חָ֑יִל, kinderen, of zonen van de bekwaamheid.",
                             "sv1888": "kloeke lieden: Hebreeuws, חָ֑יִל, kinderen, of zonen der kloekheid."
                         }
                     ],
@@ -14897,16 +14897,16 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Deze allen waren uit de kinderen van Obed-Edom; zij, en hun kinderen, en hun broers, kloeke mannen in kracht tot de dienst; daar waren er tweeënzestig van Obed-Edom.",
-                    "html": "Deze allen waren uit de kinderen van Obed-Edom; zij, en hun kinderen, en hun broers, kloeke mannen in kracht tot de dienst; daar waren er tweeënzestig van Obed-Edom.",
+                    "text": "Deze allen waren uit de kinderen van Obed-Edom; zij, en hun kinderen, en hun broers, bekwame mannen in kracht tot de dienst; daar waren er tweeënzestig van Obed-Edom.",
+                    "html": "Deze allen waren uit de kinderen van Obed-Edom; zij, en hun kinderen, en hun broers, bekwame mannen in kracht tot de dienst; daar waren er tweeënzestig van Obed-Edom.",
                     "sv1888": "Deze allen waren uit de kinderen van Obed-Edom; zij, en hun kinderen, en hun broeders, kloeke mannen in kracht tot den dienst; daar waren er twee en zestig van Obed-Edom.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 9,
-                    "text": "Meselemja nu had kinderen en broers, kloeke mensen, achttien.",
-                    "html": "Meselemja nu had kinderen en broers, kloeke mensen, achttien.",
+                    "text": "Meselemja nu had kinderen en broers, bekwame mensen, achttien.",
+                    "html": "Meselemja nu had kinderen en broers, bekwame mensen, achttien.",
                     "sv1888": "Meselemja nu had kinderen en broeders, kloeke lieden, achttien.",
                     "notes": [],
                     "references": []
@@ -15215,7 +15215,7 @@
                 {
                     "verse": 28,
                     "text": "Ook alles wat Samuël, de ziener, geheiligd had, en Saul, de zoon van Kis, en Abner, de zoon van Ner, en Joab, de zoon van Zeruja; al wat iemand geheiligd had, was onder de hand van Selomith en zijn broers.",
-                    "html": "Ook alles wat Samuël, <sup class=\"note-marker\" data-note=\"34\">34</sup>de ziener, geheiligd had, en Saul, de zoon van Kis, en Abner, de zoon van Ner, en Joab, de zoon van Zeruja; al wat iemand geheiligd had, was onder de hand van Selomith en zijn broers.",
+                    "html": "Ook alles wat Samuël, <sup class=\"note-marker\" data-note=\"34\">34</sup>de ziener, geheiligd had, en Saul, de zoon van Kis, en Abner, de zoon van Ner, en Joab, de zoon van Zeruja; al wat <span class=\"ov-added\">iemand</span> geheiligd had, was onder de hand van Selomith en zijn broers.",
                     "sv1888": "Ook alles, wat Samuël, de ziener, geheiligd had, en Saul, de zoon van Kis, en Abner, de zoon van Ner, en Joab, de zoon van Zeruja; al wat iemand geheiligd had, was onder de hand van Selomith en zijn broederen.",
                     "notes": [
                         {
@@ -15244,8 +15244,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Van de Hebronieten was Hasabja, en zijn broers, kloeke mannen, duizend en zevenhonderd, over de ambten van Israël op deze zijde van de Jordaan tegen het westen, over al het werk van JAHWEH, en tot de dienst van de koning.",
-                    "html": "Van de Hebronieten was Hasabja, en zijn broers, kloeke mannen, duizend en zevenhonderd, over de ambten van Israël op deze zijde van de Jordaan tegen het westen, over al het werk van JAHWEH, en tot de dienst van de koning.",
+                    "text": "Van de Hebronieten was Hasabja, en zijn broers, bekwame mannen, duizend en zevenhonderd, over de ambten van Israël op deze zijde van de Jordaan tegen het westen, over al het werk van JAHWEH, en tot de dienst van de koning.",
+                    "html": "Van de Hebronieten was Hasabja, en zijn broers, bekwame mannen, duizend en zevenhonderd, over de ambten van Israël op deze zijde van de Jordaan tegen het westen, over al het werk van JAHWEH, en tot de dienst van de koning.",
                     "sv1888": "Van de Hebronieten was Hasabja, en zijn broeders, kloeke mannen, duizend en zevenhonderd, over de ambten van Israël op deze zijde van de Jordaan tegen het westen, over al het werk des HEEREN, en tot den dienst des konings.",
                     "notes": [],
                     "references": []
@@ -15273,8 +15273,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "En zijn broers waren kloeke mensen, tweeduizend en zevenhonderd familiehoofden; en de koning David stelde hen over de Rubenieten, en Gadieten, en de halve stam van de Manassieten, tot alle zaken van God en de zaken van de koning.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"38\">38</sup>zijn <sup class=\"note-marker\" data-note=\"39\">39</sup>broers waren <sup class=\"note-marker\" data-note=\"40\">40</sup>kloeke mensen, tweeduizend en zevenhonderd familiehoofden; en de koning David stelde hen over de Rubenieten, en Gadieten, en de halve stam van de Manassieten, tot alle zaken van God <sup class=\"note-marker\" data-note=\"41\">41</sup>en de zaken van de koning.",
+                    "text": "En zijn broers waren bekwame mensen, tweeduizend en zevenhonderd familiehoofden; en de koning David stelde hen over de Rubenieten, en Gadieten, en de halve stam van de Manassieten, tot alle zaken van God en de zaken van de koning.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"38\">38</sup>zijn <sup class=\"note-marker\" data-note=\"39\">39</sup>broers waren <sup class=\"note-marker\" data-note=\"40\">40</sup>bekwame mensen, tweeduizend en zevenhonderd familiehoofden; en de koning David stelde hen over de Rubenieten, en Gadieten, en de halve stam van de Manassieten, tot alle zaken van God <sup class=\"note-marker\" data-note=\"41\">41</sup>en de zaken van de koning.",
                     "sv1888": "En zijn broeders waren kloeke lieden, twee duizend en zevenhonderd hoofden der vaderen; en de koning David stelde hen over de Rubenieten, en Gadieten, en den halven stam der Manassieten, tot alle zaken Gods en de zaken des konings.",
                     "notes": [
                         {
@@ -15292,7 +15292,7 @@
                         {
                             "marker": "40",
                             "kind": "explanatory",
-                            "text": "kloeke mensen: Zie boven, vers 7.",
+                            "text": "bekwame mensen: Zie boven, vers 7.",
                             "sv1888": "kloeke lieden: Zie boven, vers 7. 1 Kronieken 26:7: De kinderen van Semaja waren Othni, en Refael, en Obed, en Elzabad, zijn broeders, kloeke lieden; Elihu, en Semachja."
                         },
                         {
@@ -15856,8 +15856,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Toen verzamelde David te Jeruzalem alle oversten van Israël, de oversten van de stammen, en de oversten van de verdelingen, die de koning dienden, en de oversten van de duizenden, en de oversten van de honderden, en de oversten van alle bezittingen en vee van de koning en van zijn zonen, met de hovelingen, en de helden, ja, elke kloeke held.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Toen verzamelde David te Jeruzalem alle oversten van Israël, de oversten van de stammen, en <sup class=\"note-marker\" data-note=\"2\">2</sup>de oversten van de verdelingen, die de koning dienden, en de oversten van de duizenden, en de oversten van de honderden, en de oversten van alle bezittingen en vee van de koning en van <sup class=\"note-marker\" data-note=\"3\">3</sup>zijn zonen, met <sup class=\"note-marker\" data-note=\"4\">4</sup>de hovelingen, en de helden, ja, elke kloeke held.",
+                    "text": "Toen verzamelde David te Jeruzalem alle oversten van Israël, de oversten van de stammen, en de oversten van de verdelingen, die de koning dienden, en de oversten van de duizenden, en de oversten van de honderden, en de oversten van alle bezittingen en vee van de koning en van zijn zonen, met de hovelingen, en de helden, ja, elke dappere held.",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Toen verzamelde David te Jeruzalem alle oversten van Israël, de oversten van de stammen, en <sup class=\"note-marker\" data-note=\"2\">2</sup>de oversten van de verdelingen, die de koning dienden, en de oversten van de duizenden, en de oversten van de honderden, en de oversten van alle bezittingen en vee van de koning en van <sup class=\"note-marker\" data-note=\"3\">3</sup>zijn zonen, met <sup class=\"note-marker\" data-note=\"4\">4</sup>de hovelingen, en de helden, ja, elke dappere held.",
                     "sv1888": "Toen vergaderde David te Jeruzalem alle oversten van Israël, de oversten der stammen, en de oversten der verdelingen, den koning dienende, en de oversten der duizenden, en de oversten der honderden, en de oversten van alle have en vee des konings en zijner zonen, met de kamerlingen, en de helden, ja, allen kloeken held.",
                     "notes": [
                         {
@@ -15959,8 +15959,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Nu heeft mij JAHWEH, de God van Israël, gekozen uit heel het huis van mijn vader, dat ik tot koning over Israël wezen zou in eeuwigheid; want Hij heeft Juda tot een vorst gekozen, en het huis van mijn vader in het huis van Juda; en onder de zonen van mijn vader heeft Hij een welgevallen aan mij gehad, dat Hij mij tot koning maakte over geheel Israël.",
-                    "html": "<span class=\"direct-speech\"><i>Nu heeft mij JAHWEH, de God van Israël, gekozen uit heel het huis van mijn vader, dat ik tot koning over Israël wezen zou <sup class=\"note-marker\" data-note=\"9\">9</sup>in eeuwigheid; want Hij heeft <sup class=\"note-marker\" data-note=\"10\">10</sup>Juda tot een vorst gekozen, en het huis van mijn vader in het huis van Juda; en onder de zonen van mijn vader heeft Hij een welgevallen aan mij gehad, <sup class=\"note-marker\" data-note=\"b\">b</sup>dat Hij mij tot koning maakte over geheel Israël.</i></span>",
+                    "text": "Nu heeft mij JAHWEH, de God van Israël, gekozen uit heel het huis van mijn vader, dat ik tot koning over Israël zijn zou in eeuwigheid; want Hij heeft Juda tot een vorst gekozen, en het huis van mijn vader in het huis van Juda; en onder de zonen van mijn vader heeft Hij een welgevallen aan mij gehad, dat Hij mij tot koning maakte over geheel Israël.",
+                    "html": "<span class=\"direct-speech\"><i>Nu heeft mij JAHWEH, de God van Israël, gekozen uit heel het huis van mijn vader, dat ik tot koning over Israël zijn zou <sup class=\"note-marker\" data-note=\"9\">9</sup>in eeuwigheid; want Hij heeft <sup class=\"note-marker\" data-note=\"10\">10</sup>Juda tot een vorst gekozen, en het huis van mijn vader in het huis van Juda; en onder de zonen van mijn vader heeft Hij een welgevallen aan mij gehad, <sup class=\"note-marker\" data-note=\"b\">b</sup>dat Hij mij tot koning maakte over geheel Israël.</i></span>",
                     "sv1888": "Nu heeft mij de HEERE, de God Israëls, verkoren uit mijns vaders ganse huis, dat ik tot koning over Israël wezen zou in eeuwigheid; want Hij heeft Juda tot een voorganger verkoren, en mijns vaders huis in het huis van Juda; en onder de zonen mijns vaders heeft Hij een welgevallen aan mij gehad, dat Hij mij ten koning maakte over gans Israël.",
                     "notes": [
                         {
@@ -16045,8 +16045,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En Ik zal zijn koninkrijk bevestigen tot in eeuwigheid, als hij sterk wezen zal, om Mijn geboden en Mijn rechten te doen, zoals op deze dag.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>En Ik zal zijn koninkrijk bevestigen tot <sup class=\"note-marker\" data-note=\"11\">11</sup>in eeuwigheid, als hij sterk wezen zal, om Mijn geboden en Mijn rechten te doen, <sup class=\"note-marker\" data-note=\"12\">12</sup>zoals op deze dag.</i></span></i></span>",
+                    "text": "En Ik zal zijn koninkrijk bevestigen tot in eeuwigheid, als hij sterk zijn zal, om Mijn geboden en Mijn rechten te doen, zoals op deze dag.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>En Ik zal zijn koninkrijk bevestigen tot <sup class=\"note-marker\" data-note=\"11\">11</sup>in eeuwigheid, als hij sterk zijn zal, om Mijn geboden en Mijn rechten te doen, <sup class=\"note-marker\" data-note=\"12\">12</sup>zoals op deze dag.</i></span></i></span>",
                     "sv1888": "En Ik zal zijn koninkrijk bevestigen tot in eeuwigheid, indien hij sterk wezen zal, om Mijn geboden en Mijn rechten te doen, gelijk te dezen dage.",
                     "notes": [
                         {
@@ -16237,7 +16237,7 @@
                 {
                     "verse": 14,
                     "text": "Het goud gaf hij naar het goudgewicht, tot alle voorwerpen van elke dienst; ook zilver tot alle zilveren voorwerpen bij gewicht, tot al de voorwerpen van elke dienst;",
-                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup>Het goud gaf hij naar het goudgewicht, tot alle voorwerpen <sup class=\"note-marker\" data-note=\"24\">24</sup>van elke dienst; ook zilver tot alle zilveren voorwerpen bij gewicht, tot al de voorwerpen <sup class=\"note-marker\" data-note=\"25\">25</sup>van elke dienst;",
+                    "html": "<sup class=\"note-marker\" data-note=\"23\">23</sup>Het goud gaf hij naar het goudgewicht, tot alle voorwerpen <sup class=\"note-marker\" data-note=\"24\">24</sup>van elke dienst; <span class=\"ov-added\">ook zilver</span> tot alle zilveren voorwerpen bij gewicht, tot al de voorwerpen <sup class=\"note-marker\" data-note=\"25\">25</sup>van elke dienst;",
                     "sv1888": "Het goud gaf hij naar het goudgewicht, tot alle vaten van elken dienst; ook zilver tot alle zilveren vaten bij gewicht, tot al de vaten van elken dienst;",
                     "notes": [
                         {
@@ -16321,7 +16321,7 @@
                 {
                     "verse": 18,
                     "text": "En tot het reukaltaar gelouterd goud in gewicht; en goud tot het ontwerp van de wagen, te weten van de cherubim, die de vleugels zouden uitbreiden, en de ark van het verbond van JAHWEH overdekken.",
-                    "html": "En tot het reukaltaar gelouterd goud in gewicht; en goud tot het ontwerp <sup class=\"note-marker\" data-note=\"31\">31</sup>van de wagen, te weten van de cherubim, die de vleugels zouden uitbreiden, en de ark van het verbond van JAHWEH overdekken.",
+                    "html": "En tot het reukaltaar gelouterd goud in gewicht; en goud tot het ontwerp <sup class=\"note-marker\" data-note=\"31\">31</sup>van de wagen, te weten van de cherubim, die <span class=\"ov-added\">de vleugels</span> zouden uitbreiden, en de ark van het verbond van JAHWEH overdekken.",
                     "sv1888": "En tot het reukaltaar gelouterd goud in gewicht; en goud tot het voorbeeld des wagens, te weten der cherubim, die de vleugels zouden uitbreiden, en de ark des verbonds des HEEREN overdekken.",
                     "notes": [
                         {
@@ -16336,7 +16336,7 @@
                 {
                     "verse": 19,
                     "text": "Dit alles heeft men mij, zei David, bij geschrift te verstaan gegeven van de hand van JAHWEH, te weten al de werken van dit ontwerp.",
-                    "html": "<span class=\"direct-speech\"><i>Dit alles <sup class=\"note-marker\" data-note=\"32\">32</sup>heeft men mij,</i></span> zei David, <span class=\"direct-speech\"><i><sup class=\"note-marker\" data-note=\"33\">33</sup>bij geschrift te verstaan gegeven van de hand van JAHWEH, te weten al de werken van dit ontwerp.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Dit alles <sup class=\"note-marker\" data-note=\"32\">32</sup>heeft men mij,</i></span> <span class=\"ov-added\">zei David</span>, <span class=\"direct-speech\"><i><sup class=\"note-marker\" data-note=\"33\">33</sup>bij geschrift te verstaan gegeven van de hand van JAHWEH, te weten al de werken van dit ontwerp.</i></span>",
                     "sv1888": "Dit alles heeft men mij, zeide David, bij geschrift te verstaan gegeven van de hand des HEEREN, te weten al de werken dezes voorbeelds.",
                     "notes": [
                         {
@@ -16394,7 +16394,7 @@
                 {
                     "verse": 21,
                     "text": "En zie, daar zijn de verdelingen van de priesters en van de Levieten, tot elke dienst van het huis van God; en bij u zijn tot al het werk allerlei vrijwilligen, met kunde tot elke dienst, ook de vorsten, en het hele volk, bereid tot al uw bevelen.",
-                    "html": "<span class=\"direct-speech\"><i>En zie, daar zijn de verdelingen van de priesters en van de Levieten, tot elke dienst van het huis van God; en bij u zijn tot al het werk allerlei vrijwilligen, met kunde tot elke dienst, ook de vorsten, en het hele volk, bereid tot al uw <sup class=\"note-marker\" data-note=\"34\">34</sup>bevelen.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En zie, daar zijn de verdelingen van de priesters en van de Levieten, tot elke dienst van het huis van God; en bij u zijn tot al het werk allerlei vrijwilligen, met kunde tot elke dienst, ook de vorsten, en het hele volk, <span class=\"ov-added\">bereid</span> tot al uw <sup class=\"note-marker\" data-note=\"34\">34</sup>bevelen.</i></span>",
                     "sv1888": "En zie, daar zijn de verdelingen der priesteren en der Levieten, tot allen dienst van het huis Gods; en bij u zijn tot alle werk allerlei vrijwilligen, met wijsheid tot allen dienst, ook de vorsten, en het ganse volk, bereid tot al uw bevelen.",
                     "notes": [
                         {
@@ -16466,7 +16466,7 @@
                 {
                     "verse": 2,
                     "text": "Ik heb nu uit al mijn kracht bereid tot het huis van mijn God, goud tot gouden, en zilver tot zilveren, en koper tot koperen, ijzer tot ijzeren, en hout tot houten werken; sardonixstenen en vervullende stenen, versierstenen en borduursel, en allerlei kostbare stenen, en marmerstenen in menigte.",
-                    "html": "<span class=\"direct-speech\"><i>Ik heb nu uit al mijn kracht bereid tot het huis van mijn God, goud tot gouden, en zilver tot zilveren, en koper tot koperen, ijzer tot ijzeren, en hout tot houten werken; sardonixstenen en vervullende stenen, <sup class=\"note-marker\" data-note=\"5\">5</sup>versierstenen en borduursel, en allerlei kostbare stenen, en marmerstenen in menigte.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb nu uit al mijn kracht bereid tot het huis van mijn God, goud tot gouden, en zilver tot zilveren, en koper tot koperen, ijzer tot ijzeren, en hout tot houten <span class=\"ov-added\">werken</span>; sardonixstenen en vervullende <span class=\"ov-added\">stenen</span>, <sup class=\"note-marker\" data-note=\"5\">5</sup>versierstenen en borduursel, en allerlei kostbare stenen, en marmerstenen in menigte.</i></span>",
                     "sv1888": "Ik heb nu uit al mijn kracht bereid tot het huis mijns Gods, goud tot gouden, en zilver tot zilveren, en koper tot koperen, ijzer tot ijzeren, en hout tot houten werken; sardonixstenen en vervullende stenen, versierstenen en borduursel, en allerlei kostelijke stenen, en marmerstenen in menigte.",
                     "notes": [
                         {
@@ -16523,7 +16523,7 @@
                 {
                     "verse": 5,
                     "text": "Goud tot de gouden, en zilver tot de zilveren voorwerpen, en tot al het werk, door de hand van de werkmeesters te maken. En wie is er gewillig, vandaag zijn hand voor JAHWEH te vullen?",
-                    "html": "<span class=\"direct-speech\"><i>Goud tot de gouden, en zilver tot de zilveren voorwerpen, en tot al het werk, door de hand van de werkmeesters te maken. En <sup class=\"note-marker\" data-note=\"10\">10</sup>wie is er gewillig, vandaag <sup class=\"note-marker\" data-note=\"11\">11</sup>zijn hand voor JAHWEH te vullen?</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Goud tot de gouden, en zilver tot de zilveren voorwerpen, en tot al het werk, door de hand van de werkmeesters <span class=\"ov-added\">te maken</span>. En <sup class=\"note-marker\" data-note=\"10\">10</sup>wie is er gewillig, vandaag <sup class=\"note-marker\" data-note=\"11\">11</sup>zijn hand voor JAHWEH te vullen?</i></span>",
                     "sv1888": "Goud tot de gouden, en zilver tot de zilveren vaten, en tot alle werk, door de hand der werkmeesteren te maken. En wie is er willig, heden zijn hand den HEERE te vullen?",
                     "notes": [
                         {

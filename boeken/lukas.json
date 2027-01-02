@@ -334,8 +334,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En u zal blijdschap en verheuging zijn, en velen zullen zich over zijn geboorte verblijden.",
-                    "html": "<span class=\"angel-speaks\"><i>En u zal blijdschap en verheuging zijn, en velen <sup class=\"note-marker\" data-note=\"e\">e</sup>zullen zich over zijn geboorte verblijden.</i></span>",
+                    "text": "En u zal blijdschap en vreugde zijn, en velen zullen zich over zijn geboorte verblijden.",
+                    "html": "<span class=\"angel-speaks\"><i>En u zal blijdschap en vreugde zijn, en velen <sup class=\"note-marker\" data-note=\"e\">e</sup>zullen zich over zijn geboorte verblijden.</i></span>",
                     "sv1888": "En u zal blijdschap en verheuging zijn, en velen zullen zich over zijn geboorte verblijden.",
                     "notes": [
                         {
@@ -911,14 +911,14 @@
                 },
                 {
                     "verse": 34,
-                    "text": "En Maria zei tot de engel: Hoe zal dat wezen, omdat ik met geen man gemeenschap heb?",
-                    "html": "En Maria zei tot de engel: <sup class=\"note-marker\" data-note=\"42\">42</sup><span class=\"direct-speech\"><i>Hoe zal dat wezen, omdat ik met geen man gemeenschap heb?</i></span>",
+                    "text": "En Maria zei tot de engel: Hoe zal dat zijn, omdat ik met geen man gemeenschap heb?",
+                    "html": "En Maria zei tot de engel: <sup class=\"note-marker\" data-note=\"42\">42</sup><span class=\"direct-speech\"><i>Hoe zal dat zijn, omdat ik met geen man gemeenschap heb?</i></span>",
                     "sv1888": "En Maria zeide tot den engel: Hoe zal dat wezen, dewijl ik geen man bekenne?",
                     "notes": [
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "Hoe zal dat wezen: Dit vraagt zij omdat de engel haar, die maagd was, dat aanzei, zonder melding te maken van haar toekomende man. Ook verstond zij uit de woorden van de engel dat dat dadelijk zou gebeuren. Zo kwam deze vraag van Maria niet voort uit enig ongeloof, zoals de vraag van Zacharias, vers 18, maar alleen uit een begeerte om in deze nader onderricht te worden.",
+                            "text": "Hoe zal dat zijn: Dit vraagt zij omdat de engel haar, die maagd was, dat aanzei, zonder melding te maken van haar toekomende man. Ook verstond zij uit de woorden van de engel dat dat dadelijk zou gebeuren. Zo kwam deze vraag van Maria niet voort uit enig ongeloof, zoals de vraag van Zacharias, vers 18, maar alleen uit een begeerte om in deze nader onderricht te worden.",
                             "sv1888": "Hoe zal dat wezen: Dit vraagt zij overmits de engel haar, maagd zijnde, zulks aanzeide, zonder gewag te maken van haar toekomenden man; en zij verstond uit de woorden des engels dat zulks dadelijk zou geschieden, alzo dat deze vraag van Maria niet voortkwam uit enig ongeloof, gelijk de vraag van Zacharias, vers 18, maar alleen uit ene begeerte om in dezen nader onderricht te worden. Lukas 1:18: En Zacharias zeide tot den engel: Waarbij zal ik dat weten? Want ik ben oud, en mijn vrouw is verre op haar dagen gekomen."
                         }
                     ],
@@ -1025,8 +1025,8 @@
                 },
                 {
                     "verse": 38,
-                    "text": "En Maria zei: Zie, de dienstmaagd van de Heere; mij gebeure naar uw woord. En de engel ging weg van haar.",
-                    "html": "En Maria zei: <span class=\"direct-speech\"><i>Zie, de dienstmaagd van de Heere; mij gebeure naar uw woord.</i></span> En de engel ging weg van haar.",
+                    "text": "En Maria zei: Zie, de dienares van de Heere; mij gebeure naar uw woord. En de engel ging weg van haar.",
+                    "html": "En Maria zei: <span class=\"direct-speech\"><i>Zie, de dienares van de Heere; mij gebeure naar uw woord.</i></span> En de engel ging weg van haar.",
                     "sv1888": "En Maria zeide: Zie, de dienstmaagd des Heeren; mij geschiede naar uw woord. En de engel ging weg van haar.",
                     "notes": [],
                     "references": []
@@ -1153,8 +1153,8 @@
                 },
                 {
                     "verse": 48,
-                    "text": "Omdat Hij de nederigheid van Zijn dienstmaagd heeft aangezien; want zie, van nu aan zullen mij zalig spreken al de geslachten.",
-                    "html": "<span class=\"direct-speech\"><i>Omdat Hij <sup class=\"note-marker\" data-note=\"53\">53</sup>de nederigheid van Zijn dienstmaagd heeft aangezien; want zie, van nu aan zullen mij zalig spreken al de geslachten.</i></span>",
+                    "text": "Omdat Hij de nederigheid van Zijn dienares heeft aangezien; want zie, van nu aan zullen mij zalig spreken al de geslachten.",
+                    "html": "<span class=\"direct-speech\"><i>Omdat Hij <sup class=\"note-marker\" data-note=\"53\">53</sup>de nederigheid van Zijn dienares heeft aangezien; want zie, van nu aan zullen mij zalig spreken al de geslachten.</i></span>",
                     "sv1888": "Omdat Hij de nederheid Zijner dienstmaagd heeft aangezien; want zie, van nu aan zullen mij zalig spreken al de geslachten.",
                     "notes": [
                         {
@@ -1502,7 +1502,7 @@
                 {
                     "verse": 60,
                     "text": "En zijn moeder antwoordde en zei: Niet zo, maar hij zal Johannes heten.",
-                    "html": "En zijn moeder antwoordde en zei: <span class=\"direct-speech\"><i>Niet zo, maar <sup class=\"note-marker\" data-note=\"f\">f</sup>hij zal Johannes heten.</i></span>",
+                    "html": "En zijn moeder antwoordde en zei: <span class=\"direct-speech\"><i>Niet <span class=\"ov-added\">zo</span>, maar <sup class=\"note-marker\" data-note=\"f\">f</sup>hij zal Johannes heten.</i></span>",
                     "sv1888": "En zijn moeder antwoordde en zeide: Niet alzo, maar hij zal Johannes heten.",
                     "notes": [
                         {
@@ -1592,8 +1592,8 @@
                 },
                 {
                     "verse": 66,
-                    "text": "En allen die het hoorden, namen het ter harte, en zeiden: Wat zal toch dit kind wezen? En de hand van de Heere was met hem.",
-                    "html": "En allen die het hoorden, <sup class=\"note-marker\" data-note=\"65\">65</sup>namen het ter harte, en zeiden: <span class=\"direct-speech\"><i>Wat zal toch dit kind wezen?</i></span> En <sup class=\"note-marker\" data-note=\"66\">66</sup>de hand van de Heere was met hem.",
+                    "text": "En allen die het hoorden, namen het ter harte, en zeiden: Wat zal toch dit kind zijn? En de hand van de Heere was met hem.",
+                    "html": "En allen die het hoorden, <sup class=\"note-marker\" data-note=\"65\">65</sup>namen het ter harte, en zeiden: <span class=\"direct-speech\"><i>Wat zal toch dit kind zijn?</i></span> En <sup class=\"note-marker\" data-note=\"66\">66</sup>de hand van de Heere was met hem.",
                     "sv1888": "En allen, die het hoorden, namen het ter harte, zeggende: Wat zal toch dit kindeken wezen? En de hand des Heeren was met hem.",
                     "notes": [
                         {
@@ -1672,7 +1672,7 @@
                 {
                     "verse": 70,
                     "text": "Zoals Hij gesproken heeft door de mond van Zijn heilige profeten, die van het begin van de wereld geweest zijn;",
-                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"direct-speech\"><i>Zoals Hij gesproken heeft door de mond van Zijn heilige profeten, die <sup class=\"note-marker\" data-note=\"70\">70</sup>van het begin van de wereld geweest zijn;</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"direct-speech\"><i>Zoals Hij gesproken heeft door de mond van Zijn heilige profeten, die <sup class=\"note-marker\" data-note=\"70\">70</sup>van het begin van de wereld <span class=\"ov-added\">geweest zijn</span>;</i></span>",
                     "sv1888": "Gelijk Hij gesproken heeft door den mond Zijner heilige profeten, die van het begin der wereld geweest zijn;",
                     "notes": [
                         {
@@ -2285,8 +2285,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En de engel zei tot hen: Vrees niet, want, zie, ik verkondig u grote blijdschap, die voor al het volk wezen zal;",
-                    "html": "En de engel zei tot hen: <span class=\"angel-speaks\"><i>Vrees niet, want, zie, ik <sup class=\"note-marker\" data-note=\"14\">14</sup>verkondig u grote blijdschap, die voor <sup class=\"note-marker\" data-note=\"15\">15</sup>al het volk wezen zal;</i></span>",
+                    "text": "En de engel zei tot hen: Vrees niet, want, zie, ik verkondig u grote blijdschap, die voor al het volk zijn zal;",
+                    "html": "En de engel zei tot hen: <span class=\"angel-speaks\"><i>Vrees niet, want, zie, ik <sup class=\"note-marker\" data-note=\"14\">14</sup>verkondig u grote blijdschap, die voor <sup class=\"note-marker\" data-note=\"15\">15</sup>al het volk zijn zal;</i></span>",
                     "sv1888": "En de engel zeide tot hen: Vreest niet, want, ziet, ik verkondig u grote blijdschap, die al den volke wezen zal;",
                     "notes": [
                         {
@@ -2298,7 +2298,7 @@
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "al het volk wezen zal: Namelijk Gods volk. Zie Matt. 1:21.",
+                            "text": "al het volk zijn zal: Namelijk Gods volk. Zie Matt. 1:21.",
                             "sv1888": "al den volke wezen zal: Namelijk Gods volk. Zie Matth. 1:21. Mattheüs 1:21: En zij zal een Zoon baren, en gij zult Zijn naam heten JEZUS; want Hij zal Zijn volk zalig maken van hun zonden."
                         }
                     ],
@@ -2987,7 +2987,7 @@
                 {
                     "verse": 37,
                     "text": "En zij was een weduwe van ongeveer vierentachtig jaren, die niet week uit de tempel, en met vasten en bidden God diende nacht en dag.",
-                    "html": "En zij <span class=\"ov-added\">was</span> een weduwe van ongeveer vierentachtig jaren, die <sup class=\"note-marker\" data-note=\"46\">46</sup>niet week uit de tempel, en met vasten en bidden <sup class=\"note-marker\" data-note=\"s\">s</sup>God diende nacht en dag.",
+                    "html": "En zij <span class=\"ov-added\">was</span> een weduwe van ongeveer vierentachtig jaren, die <sup class=\"note-marker\" data-note=\"46\">46</sup>niet week uit de tempel, en met vasten en bidden <sup class=\"note-marker\" data-note=\"s\">s</sup><span class=\"ov-added\">God</span> diende nacht en dag.",
                     "sv1888": "En zij was een weduwe van omtrent vier en tachtig jaren, dewelke niet week uit den tempel, met vasten en bidden, God dienende nacht en dag.",
                     "notes": [
                         {
@@ -3037,7 +3037,7 @@
                 {
                     "verse": 39,
                     "text": "En toen zij alles voltooid hadden, wat naar de wet van de Heere te doen was, keerden zij terug naar Galilea, tot hun stad Nazareth.",
-                    "html": "En toen zij alles voltooid hadden, wat naar de wet van de Heere te doen was, keerden zij terug naar Galilea, tot hun stad Nazareth.",
+                    "html": "En toen zij alles voltooid hadden, wat naar de wet van de Heere <span class=\"ov-added\">te doen</span> was, keerden zij terug naar Galilea, tot hun stad Nazareth.",
                     "sv1888": "En als zij alles voleindigd hadden, wat naar de wet des Heeren te doen was, keerden zij weder naar Galilea, tot hun stad Nazareth.",
                     "notes": [],
                     "references": []
@@ -3130,7 +3130,7 @@
                 {
                     "verse": 42,
                     "text": "En toen Hij twaalf jaar oud geworden was, en zij naar Jeruzalem opgegaan waren, naar de gewoonte van de feestdag;",
-                    "html": "En toen Hij twaalf jaar oud geworden was, en zij naar Jeruzalem opgegaan waren, naar de gewoonte van de feestdag;",
+                    "html": "En toen Hij twaalf jaar <span class=\"ov-added\">oud</span> geworden was, en zij naar Jeruzalem opgegaan waren, naar de gewoonte van de feestdag;",
                     "sv1888": "En toen Hij twaalf jaren oud geworden was, en zij naar Jeruzalem opgegaan waren, naar de gewoonte van den feestdag;",
                     "notes": [],
                     "references": []
@@ -3529,7 +3529,7 @@
                 {
                     "verse": 5,
                     "text": "Alle dal zal gevuld worden, en alle berg en heuvel zal vernederd worden, en de kromme wegen zullen tot een rechte weg worden, en de oneffen tot effen wegen.",
-                    "html": "Alle dal zal gevuld worden, en alle berg en heuvel zal vernederd worden, en de kromme wegen zullen tot een rechte weg worden, en de oneffen tot effen wegen.",
+                    "html": "Alle dal zal gevuld worden, en alle berg en heuvel zal vernederd worden, en de kromme <span class=\"ov-added\">wegen</span> zullen tot een rechte <span class=\"ov-added\">weg</span> worden, en de oneffen tot effen wegen.",
                     "sv1888": "Alle dal zal gevuld worden, en alle berg en heuvel zal vernederd worden, en de kromme wegen zullen tot een rechten weg worden, en de oneffen tot effen wegen.",
                     "notes": [],
                     "references": []
@@ -5288,7 +5288,7 @@
                 {
                     "verse": 34,
                     "text": "En zei: Laat af, wat hebben wij met U te doen, U Jezus Nazarener? Bent U gekomen, om ons te verderven? Ik ken U, wie U bent, namelijk de Heilige van God.",
-                    "html": "En zei: <span class=\"devil-speaks\"><i>Laat af, wat hebben wij met U te doen, U Jezus Nazarener? Bent U gekomen, om ons te verderven? Ik ken U, wie U bent, namelijk <sup class=\"note-marker\" data-note=\"33\">33</sup>de Heilige van God.</i></span>",
+                    "html": "En zei: <span class=\"devil-speaks\"><i>Laat af, wat hebben wij met U <span class=\"ov-added\">te doen</span>, U Jezus Nazarener? Bent U gekomen, om ons te verderven? Ik ken U, wie U bent, namelijk <sup class=\"note-marker\" data-note=\"33\">33</sup>de Heilige van God.</i></span>",
                     "sv1888": "Zeggende: Laat af, wat hebben wij met U te doen, Gij Jezus Nazarener? Zijt Gij gekomen, om ons te verderven? Ik ken U, wie Gij zijt, namelijk de Heilige Gods.",
                     "notes": [
                         {
@@ -5376,7 +5376,7 @@
                 {
                     "verse": 39,
                     "text": "En Hij stond boven haar, en bestrafte de koorts, en de koorts verliet haar; en zij stond ogenblikkelijk op, en diende hen.",
-                    "html": "En Hij stond <sup class=\"note-marker\" data-note=\"37\">37</sup>boven haar, en bestrafte de koorts, en de koorts verliet haar; en zij stond ogenblikkelijk op, en diende hen.",
+                    "html": "En Hij stond <sup class=\"note-marker\" data-note=\"37\">37</sup>boven haar, en bestrafte de koorts, en <span class=\"ov-added\">de koorts</span> verliet haar; en zij stond ogenblikkelijk op, en diende hen.",
                     "sv1888": "En staande boven haar, bestrafte Hij de koorts, en de koorts verliet haar; en zij van stonde aan opstaande, diende henlieden.",
                     "notes": [
                         {
@@ -5618,7 +5618,7 @@
                 {
                     "verse": 2,
                     "text": "En Hij zag twee schepen aan de oever van het meer liggen, en de vissers waren daaruit gegaan, en spoelden de netten.",
-                    "html": "En Hij zag twee schepen <sup class=\"note-marker\" data-note=\"3\">3</sup>aan de oever van het meer liggen, en de vissers waren daaruit gegaan, en spoelden de netten.",
+                    "html": "En Hij zag twee schepen <sup class=\"note-marker\" data-note=\"3\">3</sup>aan <span class=\"ov-added\">de oever</span> van het meer liggen, en de vissers waren daaruit gegaan, en spoelden de netten.",
                     "sv1888": "En Hij zag twee schepen aan den oever van het meer liggende, en de vissers waren daaruit gegaan, en spoelden de netten.",
                     "notes": [
                         {
@@ -5900,7 +5900,7 @@
                 {
                     "verse": 14,
                     "text": "En Hij gebood hem, dat hij het niemand zeggen zou; maar ga heen, zei Hij, vertoon uzelf aan de priester, en offer voor uw reiniging, zoals Mozes geboden heeft, hun tot een getuigenis.",
-                    "html": "En Hij gebood hem, dat hij het niemand zeggen zou; <span class=\"god-speaks\"><i>maar ga heen,</i></span> zei Hij, <span class=\"god-speaks\"><i><sup class=\"note-marker\" data-note=\"15\">15</sup>vertoon uzelf aan de priester, en offer voor uw reiniging, <sup class=\"note-marker\" data-note=\"f\">f</sup>zoals Mozes geboden heeft, hun tot een getuigenis.</i></span>",
+                    "html": "En Hij gebood hem, dat hij het niemand zeggen zou; <span class=\"god-speaks\"><i>maar ga heen,</i></span> <span class=\"ov-added\">zei Hij</span>, <span class=\"god-speaks\"><i><sup class=\"note-marker\" data-note=\"15\">15</sup>vertoon uzelf aan de priester, en offer voor uw reiniging, <sup class=\"note-marker\" data-note=\"f\">f</sup>zoals Mozes geboden heeft, hun tot een getuigenis.</i></span>",
                     "sv1888": "En Hij gebood hem, dat hij het niemand zeggen zou; maar ga heen, zeide Hij, vertoon uzelven den priester, en offer voor uw reiniging, gelijk Mozes geboden heeft, hun tot een getuigenis.",
                     "notes": [
                         {
@@ -6423,7 +6423,7 @@
                 {
                     "verse": 36,
                     "text": "En Hij zei ook tot hen een gelijkenis: Niemand zet een lap van een nieuw kleed op een oud kleed; anders zo scheurt ook dat nieuwe het oude, en de lap van het nieuwe komt met het oude niet overeen.",
-                    "html": "En Hij zei ook tot hen een <sup class=\"note-marker\" data-note=\"36\">36</sup>gelijkenis: <span class=\"god-speaks\"><i>Niemand zet een lap van een nieuw kleed op een oud kleed; anders zo scheurt ook dat nieuwe het oude, en de lap van het nieuwe komt met het oude niet overeen.</i></span>",
+                    "html": "En Hij zei ook tot hen een <sup class=\"note-marker\" data-note=\"36\">36</sup>gelijkenis: <span class=\"god-speaks\"><i>Niemand zet een lap van een nieuw kleed op een oud kleed; anders zo scheurt ook dat nieuwe <span class=\"ov-added\">het oude</span>, en de lap van het nieuwe komt met het oude niet overeen.</i></span>",
                     "sv1888": "En Hij zeide ook tot hen een gelijkenis: Niemand zet een lap van een nieuw kleed op een oud kleed; anders zo scheurt ook dat nieuwe het oude, en de lap van het nieuwe komt met het oude niet overeen.",
                     "notes": [
                         {
@@ -6715,7 +6715,7 @@
                 {
                     "verse": 7,
                     "text": "En de Schriftgeleerden en de Farizeeën letten op Hem, of Hij op de sabbat genezen zou; opdat zij enige beschuldiging tegen Hem mochten vinden.",
-                    "html": "En de Schriftgeleerden en de Farizeeën letten op Hem, of Hij op de sabbat genezen zou; opdat zij enige <sup class=\"note-marker\" data-note=\"4\">4</sup>beschuldiging tegen Hem mochten vinden.",
+                    "html": "En de Schriftgeleerden en de Farizeeën letten op Hem, of Hij op de sabbat genezen zou; opdat zij <span class=\"ov-added\">enige</span> <sup class=\"note-marker\" data-note=\"4\">4</sup>beschuldiging tegen Hem mochten vinden.",
                     "sv1888": "En de Schriftgeleerden en de Farizeën namen Hem waar, of Hij op den sabbat genezen zou; opdat zij enige beschuldiging tegen Hem mochten vinden.",
                     "notes": [
                         {
@@ -7387,7 +7387,7 @@
                 {
                     "verse": 29,
                     "text": "Degene die u aan de wang slaat, bied ook de andere; en degene die u de mantel neemt, verhinder ook de rok niet te nemen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"z\">z</sup><span class=\"god-speaks\"><i>Degene die u aan de wang slaat, <sup class=\"note-marker\" data-note=\"29\">29</sup>bied ook de andere; en degene die u de mantel neemt, verhinder ook de rok niet te nemen.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"z\">z</sup><span class=\"god-speaks\"><i>Degene die u aan de wang slaat, <sup class=\"note-marker\" data-note=\"29\">29</sup>bied ook de andere; en degene die u de mantel neemt, verhinder ook de rok niet <span class=\"ov-added\">te nemen</span>.</i></span>",
                     "sv1888": "Dengene, die u aan de wang slaat, biedt ook de andere; en dengene, die u den mantel neemt, verhindert ook den rok niet te nemen.",
                     "notes": [
                         {
@@ -7756,7 +7756,7 @@
                 {
                     "verse": 40,
                     "text": "De discipel is niet boven zijn meester; maar iedere volmaakte discipel zal zijn zoals zijn meester.",
-                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"god-speaks\"><i>De discipel is niet boven zijn <sup class=\"note-marker\" data-note=\"43\">43</sup>meester; maar iedere <sup class=\"note-marker\" data-note=\"44\">44</sup>volmaakte discipel zal zijn zoals zijn meester.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"god-speaks\"><i>De discipel is niet boven zijn <sup class=\"note-marker\" data-note=\"43\">43</sup>meester; maar iedere <sup class=\"note-marker\" data-note=\"44\">44</sup>volmaakte <span class=\"ov-added\">discipel</span> zal zijn zoals zijn meester.</i></span>",
                     "sv1888": "De discipel is niet boven zijn meester; maar een iegelijk volmaakt discipel zal zijn gelijk zijn meester.",
                     "notes": [
                         {
@@ -8234,7 +8234,7 @@
                 {
                     "verse": 6,
                     "text": "En Jezus ging met hen. En terwijl Hij nu niet ver van het huis was, zond de hoofdman over honderd tot Hem enige vrienden, en zei tot Hem: Heere, neem de moeite niet; want ik ben niet waardig, dat U onder mijn dak zou inkomen.",
-                    "html": "En Jezus ging met hen. En terwijl Hij nu niet ver van het huis was, zond de hoofdman over honderd tot Hem enige vrienden, en <sup class=\"note-marker\" data-note=\"10\">10</sup>zei tot Hem: <span class=\"direct-speech\"><i>Heere, neem de moeite niet; want ik ben niet waardig, dat U onder mijn dak zou inkomen.</i></span>",
+                    "html": "En Jezus ging met hen. En terwijl Hij nu niet ver van het huis was, zond de hoofdman over honderd tot Hem <span class=\"ov-added\">enige</span> vrienden, en <sup class=\"note-marker\" data-note=\"10\">10</sup>zei tot Hem: <span class=\"direct-speech\"><i>Heere, neem de moeite niet; want ik ben niet waardig, dat U onder mijn dak zou inkomen.</i></span>",
                     "sv1888": "En Jezus ging met hen. En als Hij nu niet verre van het huis was, zond de hoofdman over honderd tot Hem enige vrienden, en zeide tot Hem: Heere, neem de moeite niet; want ik ben niet waardig, dat Gij onder mijn dak zoudt inkomen.",
                     "notes": [
                         {
@@ -8302,7 +8302,7 @@
                 {
                     "verse": 11,
                     "text": "En het gebeurde op de volgende dag, dat Hij ging naar een stad, genaamd Nain, en met Hem gingen velen van Zijn discipelen, en een grote menigte.",
-                    "html": "En het gebeurde op de volgende dag, dat Hij ging naar een stad, genaamd <sup class=\"note-marker\" data-note=\"14\">14</sup>Nain, en met Hem gingen velen van Zijn discipelen, en een grote menigte.",
+                    "html": "En het gebeurde op de volgende <span class=\"ov-added\">dag</span>, dat Hij ging naar een stad, genaamd <sup class=\"note-marker\" data-note=\"14\">14</sup>Nain, en met Hem gingen velen van Zijn discipelen, en een grote menigte.",
                     "sv1888": "En het geschiedde op den volgenden dag, dat Hij ging naar een stad, genaamd Nain, en met Hem gingen velen van Zijn discipelen, en een grote schare.",
                     "notes": [
                         {
@@ -8674,8 +8674,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Want Ik zeg u: Onder die van vrouwen geboren zijn, is niemand meerder profeet, dan Johannes de Doper; maar de minste in het Koninkrijk van God is meerder dan hij.",
-                    "html": "<span class=\"god-speaks\"><i>Want Ik zeg u: Onder die van vrouwen geboren zijn, is niemand meerder profeet, dan Johannes de Doper; maar de <sup class=\"note-marker\" data-note=\"28\">28</sup>minste in het Koninkrijk van God is meerder dan hij.</i></span>",
+                    "text": "Want Ik zeg u: Onder die van vrouwen geboren zijn, is geen groter profeet dan Johannes de Doper; maar de minste in het Koninkrijk van God is groter dan hij.",
+                    "html": "<span class=\"god-speaks\"><i>Want Ik zeg u: Onder die van vrouwen geboren zijn, is geen groter profeet dan Johannes de Doper; maar de <sup class=\"note-marker\" data-note=\"28\">28</sup>minste in het Koninkrijk van God is groter dan hij.</i></span>",
                     "sv1888": "Want Ik zeg ulieden: Onder die van vrouwen geboren zijn, is niemand meerder profeet, dan Johannes de Doper; maar de minste in het Koninkrijk Gods is meerder dan hij.",
                     "notes": [
                         {
@@ -8953,7 +8953,7 @@
                 {
                     "verse": 41,
                     "text": "Jezus zei: Een zeker schuldeiser had twee schuldenaars; de één was schuldig vijfhonderd penningen, en de andere vijftig;",
-                    "html": "Jezus zei: <sup class=\"note-marker\" data-note=\"41\">41</sup><span class=\"god-speaks\"><i>Een zeker <sup class=\"note-marker\" data-note=\"42\">42</sup>schuldeiser had twee schuldenaars; de één was schuldig vijfhonderd <sup class=\"note-marker\" data-note=\"43\">43</sup>penningen, en de andere vijftig;</i></span>",
+                    "html": "<span class=\"ov-added\">Jezus zei</span>: <sup class=\"note-marker\" data-note=\"41\">41</sup><span class=\"god-speaks\"><i>Een zeker <sup class=\"note-marker\" data-note=\"42\">42</sup>schuldeiser had twee schuldenaars; de één was schuldig vijfhonderd <sup class=\"note-marker\" data-note=\"43\">43</sup>penningen, en de andere vijftig;</i></span>",
                     "sv1888": "Jezus zeide: Een zeker schuldheer had twee schuldenaars; de een was schuldig vijfhonderd penningen, en de andere vijftig;",
                     "notes": [
                         {
@@ -9221,8 +9221,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "En Johanna, de huisvrouw van Chusas, de rentmeester van Herodes, en Susanna, en vele anderen, die Hem dienden van hun goederen.",
-                    "html": "En Johanna, de huisvrouw van Chusas, de <sup class=\"note-marker\" data-note=\"4\">4</sup>rentmeester van Herodes, en Susanna, en vele anderen, die Hem <sup class=\"note-marker\" data-note=\"5\">5</sup>dienden van hun goederen.",
+                    "text": "En Johanna, de vrouw van Chusas, de rentmeester van Herodes, en Susanna, en vele anderen, die Hem dienden van hun goederen.",
+                    "html": "En Johanna, de vrouw van Chusas, de <sup class=\"note-marker\" data-note=\"4\">4</sup>rentmeester van Herodes, en Susanna, en vele anderen, die Hem <sup class=\"note-marker\" data-note=\"5\">5</sup>dienden van hun goederen.",
                     "sv1888": "En Johanna, de huisvrouw van Chusas, den rentmeester van Herodes, en Susanna, en vele anderen, die Hem dienden van haar goederen.",
                     "notes": [
                         {
@@ -9324,8 +9324,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "En Zijn discipelen vroegen Hem, en zeiden: Wat mag deze gelijkenis wezen?",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>En Zijn discipelen vroegen Hem, en zeiden: <span class=\"direct-speech\"><i>Wat mag deze gelijkenis <sup class=\"note-marker\" data-note=\"9\">9</sup>wezen?</i></span>",
+                    "text": "En Zijn discipelen vroegen Hem, en zeiden: Wat mag deze gelijkenis zijn?",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>En Zijn discipelen vroegen Hem, en zeiden: <span class=\"direct-speech\"><i>Wat mag deze gelijkenis <sup class=\"note-marker\" data-note=\"9\">9</sup>zijn?</i></span>",
                     "sv1888": "En Zijn discipelen vraagden Hem, zeggende: Wat mag deze gelijkenis wezen?",
                     "notes": [
                         {
@@ -9361,7 +9361,7 @@
                 {
                     "verse": 10,
                     "text": "En Hij zei: U is het gegeven, de verborgenheden van het Koninkrijk van God te begrijpen; maar tot de anderen spreek Ik in gelijkenissen, opdat zij ziende niet zien, en horende niet begrijpen.",
-                    "html": "En Hij zei: <sup class=\"note-marker\" data-note=\"10\">10</sup><span class=\"god-speaks\"><i>U <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"e\">e</sup>het gegeven, de verborgenheden van het Koninkrijk van God te begrijpen; <sup class=\"note-marker\" data-note=\"f\">f</sup>maar tot de anderen spreek Ik in gelijkenissen, <sup class=\"note-marker\" data-note=\"g\">g</sup>opdat zij ziende niet zien, en horende niet begrijpen.</i></span>",
+                    "html": "En Hij zei: <sup class=\"note-marker\" data-note=\"10\">10</sup><span class=\"god-speaks\"><i>U <span class=\"ov-added\">is</span> <sup class=\"note-marker\" data-note=\"e\">e</sup>het gegeven, de verborgenheden van het Koninkrijk van God te begrijpen; <sup class=\"note-marker\" data-note=\"f\">f</sup>maar tot de anderen <span class=\"ov-added\">spreek Ik</span> in gelijkenissen, <sup class=\"note-marker\" data-note=\"g\">g</sup>opdat zij ziende niet zien, en horende niet begrijpen.</i></span>",
                     "sv1888": "En Hij zeide: U is het gegeven, de verborgenheden van het Koninkrijk Gods te verstaan; maar tot de anderen spreek Ik in gelijkenissen, opdat zij ziende niet zien, en horende niet verstaan.",
                     "notes": [
                         {
@@ -9501,7 +9501,7 @@
                 {
                     "verse": 12,
                     "text": "En die bij de weg bezaaid worden, zijn deze, die horen; daarna komt de duivel, en neemt het Woord uit hun hart weg, opdat zij niet zouden geloven, en zalig worden.",
-                    "html": "<span class=\"god-speaks\"><i>En die bij de weg bezaaid worden, zijn deze, die horen; daarna komt de duivel, en neemt het Woord uit hun hart weg, opdat zij niet zouden geloven, en zalig worden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En die bij de weg <span class=\"ov-added\">bezaaid worden</span>, zijn deze, die horen; daarna komt de duivel, en neemt het Woord uit hun hart weg, opdat zij niet zouden geloven, en zalig worden.</i></span>",
                     "sv1888": "En die bij den weg bezaaid worden, zijn dezen, die horen; daarna komt de duivel, en neemt het Woord uit hun hart weg, opdat zij niet zouden geloven, en zalig worden.",
                     "notes": [],
                     "references": []
@@ -9509,7 +9509,7 @@
                 {
                     "verse": 13,
                     "text": "En die op de steenrots bezaaid worden, zijn deze, die, wanneer zij het gehoord hebben, het Woord met vreugde ontvangen; en deze hebben geen wortel, die maar voor een tijd geloven, en in de tijd van de verzoeking wijken zij af.",
-                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup><span class=\"god-speaks\"><i>En die op de steenrots bezaaid worden, zijn deze, die, wanneer zij het gehoord hebben, het Woord met vreugde ontvangen; en deze hebben geen wortel, die maar voor een tijd geloven, en in de tijd van de verzoeking wijken zij af.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup><span class=\"god-speaks\"><i>En die op de steenrots <span class=\"ov-added\">bezaaid worden</span>, zijn deze, die, wanneer zij het gehoord hebben, het Woord met vreugde ontvangen; en deze hebben geen wortel, die maar voor een tijd geloven, en in de tijd van de verzoeking wijken zij af.</i></span>",
                     "sv1888": "En die op de steenrots bezaaid worden, zijn dezen, die, wanneer zij het gehoord hebben, het Woord met vreugde ontvangen; en dezen hebben geen wortel, die maar voor een tijd geloven, en in den tijd der verzoeking wijken zij af.",
                     "notes": [
                         {
@@ -9539,7 +9539,7 @@
                 {
                     "verse": 14,
                     "text": "En dat in de doornen valt, zijn deze, die gehoord hebben, en heengaan, en verstikt worden door de zorgen, en rijkdom, en genoegens van het leven, en voldragen geen vrucht.",
-                    "html": "<span class=\"god-speaks\"><i>En dat in de doornen valt, zijn deze, die gehoord hebben, en heengaan, en <sup class=\"note-marker\" data-note=\"k\">k</sup>verstikt worden door de zorgen, en rijkdom, en genoegens van het leven, en voldragen geen vrucht.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En dat in de doornen valt, zijn deze, die gehoord hebben, en heengaan, en <sup class=\"note-marker\" data-note=\"k\">k</sup>verstikt worden door de zorgen, en rijkdom, en genoegens van het leven, en voldragen geen <span class=\"ov-added\">vrucht</span>.</i></span>",
                     "sv1888": "En dat in de doornen valt, zijn dezen, die gehoord hebben, en heengaande verstikt worden door de zorgvuldigheden, en rijkdom, en wellusten des levens, en voldragen geen vrucht.",
                     "notes": [
                         {
@@ -9583,7 +9583,7 @@
                 {
                     "verse": 15,
                     "text": "En dat in de goede aarde valt, zijn deze, die het Woord gehoord hebben, en het in een eerlijk en goed hart bewaren, en in volharding vruchten voortbrengen.",
-                    "html": "<span class=\"god-speaks\"><i>En dat in de goede aarde valt, zijn deze, die het Woord gehoord hebben, en het in een <sup class=\"note-marker\" data-note=\"12\">12</sup>eerlijk en goed hart bewaren, en <sup class=\"note-marker\" data-note=\"13\">13</sup>in volharding vruchten voortbrengen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En dat in de goede aarde <span class=\"ov-added\">valt</span>, zijn deze, die het Woord gehoord hebben, en het in een <sup class=\"note-marker\" data-note=\"12\">12</sup>eerlijk en goed hart bewaren, en <sup class=\"note-marker\" data-note=\"13\">13</sup>in volharding vruchten voortbrengen.</i></span>",
                     "sv1888": "En dat in de goede aarde valt, zijn dezen, die, het Woord gehoord hebbende, hetzelve in een eerlijk en goed hart bewaren, en in volstandigheid vruchten voortbrengen.",
                     "notes": [
                         {
@@ -9696,8 +9696,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Zie dan, hoe u hoort; want zo wie heeft, die zal gegeven worden; en zo wie niet heeft, ook wat hij meent te hebben, zal van hem genomen worden.",
-                    "html": "<span class=\"god-speaks\"><i>Zie dan, <sup class=\"note-marker\" data-note=\"16\">16</sup>hoe u hoort; <sup class=\"note-marker\" data-note=\"n\">n</sup>want zo wie heeft, die zal gegeven worden; en zo wie niet heeft, ook wat hij <sup class=\"note-marker\" data-note=\"17\">17</sup>meent te hebben, zal van hem genomen worden.</i></span>",
+                    "text": "Zie dan, hoe u hoort; want wie heeft, die zal gegeven worden; en wie niet heeft, ook wat hij meent te hebben, zal van hem genomen worden.",
+                    "html": "<span class=\"god-speaks\"><i>Zie dan, <sup class=\"note-marker\" data-note=\"16\">16</sup>hoe u hoort; <sup class=\"note-marker\" data-note=\"n\">n</sup>want wie heeft, die zal gegeven worden; en wie niet heeft, ook wat hij <sup class=\"note-marker\" data-note=\"17\">17</sup>meent te hebben, zal van hem genomen worden.</i></span>",
                     "sv1888": "Ziet dan, hoe gij hoort; want zo wie heeft, dien zal gegeven worden; en zo wie niet heeft, ook hetgeen hij meent te hebben, zal van hem genomen worden.",
                     "notes": [
                         {
@@ -9884,7 +9884,7 @@
                 {
                     "verse": 23,
                     "text": "En terwijl zij voeren, viel Hij in slaap; en er kwam een storm van wind op het meer, en zij werden vol water, en waren in nood.",
-                    "html": "En terwijl zij voeren, viel Hij in slaap; en er <sup class=\"note-marker\" data-note=\"21\">21</sup>kwam <sup class=\"note-marker\" data-note=\"22\">22</sup>een storm van wind op het meer, en <sup class=\"note-marker\" data-note=\"23\">23</sup>zij werden vol water, en waren in nood.",
+                    "html": "En terwijl zij voeren, viel Hij in slaap; en er <sup class=\"note-marker\" data-note=\"21\">21</sup>kwam <sup class=\"note-marker\" data-note=\"22\">22</sup>een storm van wind op het meer, en <sup class=\"note-marker\" data-note=\"23\">23</sup>zij werden vol <span class=\"ov-added\">water</span>, en waren in nood.",
                     "sv1888": "En als zij voeren, viel Hij in slaap; en er kwam een storm van wind op het meer, en zij werden vol waters, en waren in nood.",
                     "notes": [
                         {
@@ -10013,7 +10013,7 @@
                 {
                     "verse": 28,
                     "text": "En toen hij Jezus zag, riep hij zeer, viel voor Hem neer, en zei met een luide stem: Wat heb ik met U te doen, Jezus, U Zoon van God, van de Allerhoogste, ik bid U, dat U mij niet pijnigt!",
-                    "html": "En toen hij Jezus zag, riep hij zeer, <sup class=\"note-marker\" data-note=\"28\">28</sup>viel voor Hem neer, en zei met een luide stem: <sup class=\"note-marker\" data-note=\"29\">29</sup><span class=\"devil-speaks\"><i>Wat heb ik met U te doen, Jezus, U Zoon van God, van de Allerhoogste, ik bid U, dat U mij niet <sup class=\"note-marker\" data-note=\"30\">30</sup>pijnigt!</i></span>",
+                    "html": "En toen hij Jezus zag, riep hij zeer, <sup class=\"note-marker\" data-note=\"28\">28</sup>viel voor Hem neer, en zei met een luide stem: <sup class=\"note-marker\" data-note=\"29\">29</sup><span class=\"devil-speaks\"><i>Wat heb ik met U <span class=\"ov-added\">te doen</span>, Jezus, U Zoon van God, van de Allerhoogste, ik bid U, dat U mij niet <sup class=\"note-marker\" data-note=\"30\">30</sup>pijnigt!</i></span>",
                     "sv1888": "En hij, Jezus ziende, en zeer roepende, viel voor Hem neder, en zeide met een grote stem: Wat heb ik met U te doen, Jezus, Gij Zone Gods, des Allerhoogsten, ik bid U, dat Gij mij niet pijnigt!",
                     "notes": [
                         {
@@ -10746,8 +10746,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En zo wie u niet zullen ontvangen, ga uit van die stad, en schud ook het stof af van uw voeten, tot een getuigenis tegen hen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"god-speaks\"><i>En zo wie u niet zullen ontvangen, ga uit van die stad, en schud ook het <sup class=\"note-marker\" data-note=\"7\">7</sup>stof af van uw voeten, tot een getuigenis tegen hen.</i></span>",
+                    "text": "En wie u niet zullen ontvangen, ga uit van die stad, en schud ook het stof af van uw voeten, tot een getuigenis tegen hen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"god-speaks\"><i>En wie u niet zullen ontvangen, ga uit van die stad, en schud ook het <sup class=\"note-marker\" data-note=\"7\">7</sup>stof af van uw voeten, tot een getuigenis tegen hen.</i></span>",
                     "sv1888": "En zo wie u niet zullen ontvangen, uitgaande van die stad, schudt ook het stof af van uw voeten, tot een getuigenis tegen hen.",
                     "notes": [
                         {
@@ -11343,8 +11343,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Want zo wie zijn leven behouden wil, die zal het verliezen; maar zo wie zijn leven verliezen zal, om Mijnentwil, die zal het behouden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup><span class=\"god-speaks\"><i>Want zo wie zijn <sup class=\"note-marker\" data-note=\"26\">26</sup>leven behouden wil, die zal het verliezen; maar zo wie zijn <sup class=\"note-marker\" data-note=\"27\">27</sup>leven verliezen zal, om Mijnentwil, die zal het <sup class=\"note-marker\" data-note=\"28\">28</sup>behouden.</i></span>",
+                    "text": "Want wie zijn leven behouden wil, die zal het verliezen; maar wie zijn leven verliezen zal, om Mijnentwil, die zal het behouden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup><span class=\"god-speaks\"><i>Want wie zijn <sup class=\"note-marker\" data-note=\"26\">26</sup>leven behouden wil, die zal het verliezen; maar wie zijn <sup class=\"note-marker\" data-note=\"27\">27</sup>leven verliezen zal, om Mijnentwil, die zal het <sup class=\"note-marker\" data-note=\"28\">28</sup>behouden.</i></span>",
                     "sv1888": "Want zo wie zijn leven behouden wil, die zal het verliezen; maar zo wie zijn leven verliezen zal, om Mijnentwil, die zal het behouden.",
                     "notes": [
                         {
@@ -11427,8 +11427,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Want zo wie zich voor Mij en Mijn woorden zal geschaamd hebben, diens zal de Zoon des mensen Zich schamen, wanneer Hij komen zal in Zijn heerlijkheid, en in de heerlijkheid van de Vader, en van de heilige engelen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup><span class=\"god-speaks\"><i>Want zo wie zich voor Mij en Mijn woorden zal geschaamd hebben, diens zal de Zoon des mensen Zich schamen, wanneer Hij komen zal in Zijn heerlijkheid, en in de heerlijkheid van de Vader, en van de heilige engelen.</i></span>",
+                    "text": "Want wie zich voor Mij en Mijn woorden zal geschaamd hebben, diens zal de Zoon des mensen Zich schamen, wanneer Hij komen zal in Zijn heerlijkheid, en in de heerlijkheid van de Vader, en van de heilige engelen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup><span class=\"god-speaks\"><i>Want wie zich voor Mij en Mijn woorden zal geschaamd hebben, diens zal de Zoon des mensen Zich schamen, wanneer Hij komen zal in Zijn heerlijkheid, en in de heerlijkheid van de Vader, en van de heilige engelen.</i></span>",
                     "sv1888": "Want zo wie zich Mijns en Mijner woorden zal geschaamd hebben, diens zal de Zoon des mensen Zich schamen, wanneer Hij komen zal in Zijn heerlijkheid, en in de heerlijkheid des Vaders, en der heilige engelen.",
                     "notes": [
                         {
@@ -11992,8 +11992,8 @@
                 },
                 {
                     "verse": 48,
-                    "text": "En zei tot hen: Zo wie dit kind ontvangen zal in Mijn Naam, die ontvangt Mij; en zo wie Mij ontvangen zal, ontvangt Hem, Die Mij gezonden heeft. Want die de minste onder u allen is, die zal groot zijn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>En zei tot hen: <span class=\"god-speaks\"><i>Zo wie dit kind ontvangen zal in Mijn Naam, die ontvangt Mij; <sup class=\"note-marker\" data-note=\"d\">d</sup>en zo wie Mij ontvangen zal, ontvangt Hem, Die Mij gezonden heeft. <sup class=\"note-marker\" data-note=\"e\">e</sup>Want <sup class=\"note-marker\" data-note=\"49\">49</sup>die de minste onder u allen is, die zal <sup class=\"note-marker\" data-note=\"50\">50</sup>groot zijn.</i></span>",
+                    "text": "En zei tot hen: Wie dit kind ontvangen zal in Mijn Naam, die ontvangt Mij; en wie Mij ontvangen zal, ontvangt Hem, Die Mij gezonden heeft. Want die de minste onder u allen is, die zal groot zijn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>En zei tot hen: <span class=\"god-speaks\"><i>Wie dit kind ontvangen zal in Mijn Naam, die ontvangt Mij; <sup class=\"note-marker\" data-note=\"d\">d</sup>en wie Mij ontvangen zal, ontvangt Hem, Die Mij gezonden heeft. <sup class=\"note-marker\" data-note=\"e\">e</sup>Want <sup class=\"note-marker\" data-note=\"49\">49</sup>die de minste onder u allen is, die zal <sup class=\"note-marker\" data-note=\"50\">50</sup>groot zijn.</i></span>",
                     "sv1888": "En zeide tot hen: Zo wie dit kindeken ontvangen zal in Mijn Naam, die ontvangt Mij; en zo wie Mij ontvangen zal, ontvangt Hem, Die Mij gezonden heeft. Want die de minste onder u allen is, die zal groot zijn.",
                     "notes": [
                         {
@@ -12719,7 +12719,7 @@
                 {
                     "verse": 6,
                     "text": "En als daar een zoon van de vrede is, zo zal uw vrede op hem rusten; maar als niet, zo zal uw vrede tot u terugkeren.",
-                    "html": "<span class=\"god-speaks\"><i>En als daar <sup class=\"note-marker\" data-note=\"8\">8</sup>een zoon van de vrede is, zo zal uw vrede op hem rusten; maar als niet, zo zal uw vrede tot u terugkeren.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En als daar <sup class=\"note-marker\" data-note=\"8\">8</sup>een zoon van de vrede is, zo zal uw vrede op hem rusten; maar als niet, zo zal <span class=\"ov-added\">uw vrede</span> tot u terugkeren.</i></span>",
                     "sv1888": "En indien aldaar een zoon des vredes is, zo zal uw vrede op hem rusten; maar indien niet, zo zal uw vrede tot u wederkeren.",
                     "notes": [
                         {
@@ -12734,7 +12734,7 @@
                 {
                     "verse": 7,
                     "text": "En blijf in dat huis, en eet en drink, wat van hen voorgezet wordt; want de arbeider is zijn loon waard; ga niet over van het ene huis in het andere huis.",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>En blijf in dat huis, en eet en drink, wat van hen voorgezet <sup class=\"note-marker\" data-note=\"h\">h</sup>wordt; want de arbeider is zijn loon waard; <sup class=\"note-marker\" data-note=\"9\">9</sup>ga niet over van het ene huis in het andere huis.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>En blijf in dat huis, en eet en drink, wat van hen <span class=\"ov-added\">voorgezet <sup class=\"note-marker\" data-note=\"h\">h</sup>wordt</span>; want de arbeider is zijn loon waard; <sup class=\"note-marker\" data-note=\"9\">9</sup>ga niet over van het ene huis in <span class=\"ov-added\">het andere</span> huis.</i></span>",
                     "sv1888": "En blijft in datzelve huis, etende en drinkende, hetgeen van hen voorgezet wordt; want de arbeider is zijn loon waardig; gaat niet over van het ene huis in het andere huis.",
                     "notes": [
                         {
@@ -12913,8 +12913,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En Ik zeg u, dat het die van Sodom verdragelijker wezen zal in die dag, dan die stad.",
-                    "html": "<span class=\"god-speaks\"><i>En Ik zeg u, dat het die van Sodom verdragelijker wezen zal in <sup class=\"note-marker\" data-note=\"12\">12</sup>die dag, dan die stad.</i></span>",
+                    "text": "En Ik zeg u, dat het die van Sodom verdragelijker zijn zal in die dag, dan die stad.",
+                    "html": "<span class=\"god-speaks\"><i>En Ik zeg u, dat het die van Sodom verdragelijker zijn zal in <sup class=\"note-marker\" data-note=\"12\">12</sup>die dag, dan die stad.</i></span>",
                     "sv1888": "En Ik zeg u, dat het dien van Sodom verdragelijker wezen zal in dien dag, dan dezelve stad.",
                     "notes": [
                         {
@@ -13635,8 +13635,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "En toen hij op de volgende dag wegging, haalde hij twee penningen tevoorschijn, en gaf ze de waard, en zei tot hem: Draag zorg voor hem; en zo wat u meer aan hem ten koste zult leggen, dat zal ik u teruggeven, als ik terugkom.",
-                    "html": "<span class=\"god-speaks\"><i>En toen hij op de volgende dag wegging, haalde hij twee <sup class=\"note-marker\" data-note=\"41\">41</sup>penningen tevoorschijn, en gaf ze de waard, en zei tot hem: <span class=\"direct-speech\"><i>Draag zorg voor hem; en zo wat u meer aan hem ten koste zult leggen, dat zal ik u teruggeven, als ik terugkom.</i></span></i></span>",
+                    "text": "En toen hij op de volgende dag wegging, haalde hij twee penningen tevoorschijn, en gaf ze de waard, en zei tot hem: Draag zorg voor hem; en wat u meer aan hem ten koste zult leggen, dat zal ik u teruggeven, als ik terugkom.",
+                    "html": "<span class=\"god-speaks\"><i>En toen hij op de volgende dag wegging, haalde hij twee <sup class=\"note-marker\" data-note=\"41\">41</sup>penningen tevoorschijn, en gaf ze de waard, en zei tot hem: <span class=\"direct-speech\"><i>Draag zorg voor hem; en wat u meer aan hem ten koste zult leggen, dat zal ik u teruggeven, als ik terugkom.</i></span></i></span>",
                     "sv1888": "En des anderen daags weggaande, langde hij twee penningen uit, en gaf ze den waard, en zeide tot hem: Draag zorg voor hem: en zo wat gij meer aan hem ten koste zult leggen, dat zal ik u wedergeven, als ik wederkom.",
                     "notes": [
                         {
@@ -13831,7 +13831,7 @@
                 {
                     "verse": 2,
                     "text": "En Hij zei tot hen: Wanneer u bidt, zo zeg: Onze Vader, Die in de hemelen bent! Uw Naam worde geheiligd. Uw Koninkrijk kome. Uw wil gebeure, zoals in de hemel, zo ook op de aarde.",
-                    "html": "En Hij zei tot hen: <sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"god-speaks\"><i>Wanneer u bidt, zo zeg: <sup class=\"note-marker\" data-note=\"2\">2</sup>Onze Vader, Die in de hemelen bent! Uw Naam worde geheiligd. Uw Koninkrijk kome. Uw wil gebeure, zoals in de hemel, zo ook op de aarde.</i></span>",
+                    "html": "En Hij zei tot hen: <sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"god-speaks\"><i>Wanneer u bidt, zo zeg: <sup class=\"note-marker\" data-note=\"2\">2</sup>Onze Vader, Die in de hemelen bent! Uw Naam worde geheiligd. Uw Koninkrijk kome. Uw wil gebeure, zoals in de hemel, <span class=\"ov-added\">zo</span> ook op de aarde.</i></span>",
                     "sv1888": "En Hij zeide tot hen: Wanneer gij bidt, zo zegt: Onze Vader, Die in de hemelen zijt! Uw Naam worde geheiligd. Uw Koninkrijk kome. Uw wil geschiede, gelijk in den hemel, alzo ook op de aarde.",
                     "notes": [
                         {
@@ -14301,7 +14301,7 @@
                 {
                     "verse": 21,
                     "text": "Wanneer een sterke gewapende zijn hof bewaart, zo is al wat hij heeft in vrede.",
-                    "html": "<span class=\"god-speaks\"><i>Wanneer een sterke gewapende zijn <sup class=\"note-marker\" data-note=\"21\">21</sup>hof bewaart, zo is <sup class=\"note-marker\" data-note=\"22\">22</sup>al wat hij heeft in <sup class=\"note-marker\" data-note=\"23\">23</sup>vrede.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Wanneer een sterke gewapende zijn <sup class=\"note-marker\" data-note=\"21\">21</sup>hof bewaart, zo is <sup class=\"note-marker\" data-note=\"22\">22</sup><span class=\"ov-added\">al</span> wat hij heeft in <sup class=\"note-marker\" data-note=\"23\">23</sup>vrede.</i></span>",
                     "sv1888": "Wanneer een sterke gewapende zijn hof bewaart, zo is al wat hij heeft in vrede.",
                     "notes": [
                         {
@@ -14421,7 +14421,7 @@
                 {
                     "verse": 25,
                     "text": "En als hij komt, vindt hij het met bezemen gekeerd en geordend.",
-                    "html": "<span class=\"god-speaks\"><i>En als hij komt, vindt hij het <sup class=\"note-marker\" data-note=\"28\">28</sup>met bezemen gekeerd en geordend.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En als hij komt, vindt hij het <sup class=\"note-marker\" data-note=\"28\">28</sup><span class=\"ov-added\">met bezemen</span> gekeerd en geordend.</i></span>",
                     "sv1888": "En komende, vindt hij het met bezemen gekeerd en versierd.",
                     "notes": [
                         {
@@ -15162,7 +15162,7 @@
                 {
                     "verse": 49,
                     "text": "Waarom ook de wijsheid van God zegt: Ik zal profeten en apostelen tot hen zenden, en van die zullen zij sommigen doden, en sommigen zullen zij uitjagen;",
-                    "html": "<span class=\"god-speaks\"><i>Waarom ook <sup class=\"note-marker\" data-note=\"52\">52</sup>de wijsheid van God <sup class=\"note-marker\" data-note=\"53\">53</sup>zegt: <sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"direct-speech\"><i>Ik zal profeten en apostelen tot hen zenden, en van die zullen zij sommigen doden, en sommigen zullen zij uitjagen;</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Waarom ook <sup class=\"note-marker\" data-note=\"52\">52</sup>de wijsheid van God <sup class=\"note-marker\" data-note=\"53\">53</sup>zegt: <sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"direct-speech\"><i>Ik zal profeten en apostelen tot hen zenden, en van die zullen zij <span class=\"ov-added\">sommigen</span> doden, en <span class=\"ov-added\">sommigen</span> zullen zij uitjagen;</i></span></i></span>",
                     "sv1888": "Waarom ook de wijsheid Gods zegt: Ik zal profeten en apostelen tot hen zenden, en van die zullen zij sommigen doden, en sommigen zullen zij uitjagen;",
                     "notes": [
                         {
@@ -15832,7 +15832,7 @@
                 {
                     "verse": 15,
                     "text": "En Hij zei tot hen: Zie toe en wees op uw hoede voor de hebzucht; want het is niet in de overvloed gelegen, dat iemand leeft uit zijn goederen.",
-                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Zie toe en wees op uw hoede <sup class=\"note-marker\" data-note=\"k\">k</sup>voor <sup class=\"note-marker\" data-note=\"15\">15</sup>de hebzucht; <sup class=\"note-marker\" data-note=\"16\">16</sup>want het is niet in de overvloed gelegen, dat iemand leeft uit zijn goederen.</i></span>",
+                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Zie toe en wees op uw hoede <sup class=\"note-marker\" data-note=\"k\">k</sup>voor <sup class=\"note-marker\" data-note=\"15\">15</sup>de hebzucht; <sup class=\"note-marker\" data-note=\"16\">16</sup>want het is niet in de overvloed <span class=\"ov-added\">gelegen</span>, dat iemand leeft uit zijn goederen.</i></span>",
                     "sv1888": "En Hij zeide tot hen: Ziet toe en wacht u van de gierigheid; want het is niet in den overvloed gelegen, dat iemand leeft uit zijn goederen.",
                     "notes": [
                         {
@@ -16634,7 +16634,7 @@
                 {
                     "verse": 47,
                     "text": "En die dienaar, die geweten heeft de wil van zijn heer, en zich niet bereid, noch naar zijn wil gedaan heeft, die zal met vele slagen geslagen worden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>En die dienaar, die geweten heeft de wil van zijn heer, en zich niet bereid, noch naar zijn wil gedaan heeft, die zal met vele slagen geslagen worden.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>En die dienaar, die geweten heeft de wil van zijn heer, en zich niet bereid, noch naar zijn wil gedaan heeft, die zal met vele <span class=\"ov-added\">slagen</span> geslagen worden.</i></span>",
                     "sv1888": "En die dienstknecht, welke geweten heeft den wil zijns heeren, en zich niet bereid, noch naar zijn wil gedaan heeft, die zal met vele slagen geslagen worden.",
                     "notes": [
                         {
@@ -16657,7 +16657,7 @@
                 {
                     "verse": 48,
                     "text": "Maar die het niet geweten heeft, en gedaan heeft dingen die slagen waard zijn, die zal met weinig slagen geslagen worden. En een ieder wie veel gegeven is, van die zal veel geëist worden; en wie men veel toevertrouwd heeft, van die zal men overvloediger eisen.",
-                    "html": "<span class=\"god-speaks\"><i>Maar die het niet geweten heeft, en gedaan heeft <span class=\"ov-added\">dingen</span> die slagen waard zijn, die zal met weinig slagen geslagen worden. En een ieder wie veel gegeven is, van die zal veel geëist worden; en <sup class=\"note-marker\" data-note=\"42\">42</sup>wie men veel toevertrouwd heeft, van die zal men overvloediger eisen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar die het niet geweten heeft, en gedaan heeft <span class=\"ov-added\">dingen</span> die slagen waard zijn, die zal met weinig <span class=\"ov-added\">slagen</span> geslagen worden. En een ieder wie veel gegeven is, van die zal veel geëist worden; en <sup class=\"note-marker\" data-note=\"42\">42</sup>wie men veel toevertrouwd heeft, van die zal men overvloediger eisen.</i></span>",
                     "sv1888": "Maar die denzelven niet geweten heeft, en gedaan heeft dingen, die slagen waardig zijn, die zal met weinige slagen geslagen worden. En een iegelijk, wien veel gegeven is, van dien zal veel geëist worden; en wien men veel vertrouwd heeft, van dien zal men overvloediger eisen.",
                     "notes": [
                         {
@@ -17047,7 +17047,7 @@
                 {
                     "verse": 9,
                     "text": "En als hij vrucht zal voortbrengen, laat hem staan; maar als niet, zo zult u hem later uithouwen.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>En als hij vrucht zal voortbrengen, laat hem staan; maar als niet, zo zult u hem later uithouwen.</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>En als hij vrucht zal voortbrengen, <span class=\"ov-added\">laat hem staan</span>; maar als niet, zo zult u hem later uithouwen.</i></span></i></span>",
                     "sv1888": "En indien hij vrucht zal voortbrengen, laat hem staan; maar indien niet, zo zult gij hem namaals uithouwen.",
                     "notes": [],
                     "references": []
@@ -17667,7 +17667,7 @@
                 {
                     "verse": 32,
                     "text": "En Hij zei tot hen: Ga heen, en zeg die vos: Zie, Ik werp demonen uit, en maak gezond, vandaag en morgen, en op de derde dag word Ik volmaakt.",
-                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Ga heen, en zeg die <sup class=\"note-marker\" data-note=\"26\">26</sup>vos: Zie, Ik werp demonen uit, en <sup class=\"note-marker\" data-note=\"27\">27</sup>maak gezond, <sup class=\"note-marker\" data-note=\"28\">28</sup>vandaag en morgen, en <sup class=\"note-marker\" data-note=\"29\">29</sup>op de derde dag <sup class=\"note-marker\" data-note=\"30\">30</sup>word Ik volmaakt.</i></span>",
+                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Ga heen, en zeg die <sup class=\"note-marker\" data-note=\"26\">26</sup>vos: Zie, Ik werp demonen uit, en <sup class=\"note-marker\" data-note=\"27\">27</sup>maak gezond, <sup class=\"note-marker\" data-note=\"28\">28</sup>vandaag en morgen, en <sup class=\"note-marker\" data-note=\"29\">29</sup>op de derde <span class=\"ov-added\">dag</span> <sup class=\"note-marker\" data-note=\"30\">30</sup>word Ik volmaakt.</i></span>",
                     "sv1888": "En Hij zeide tot hen: Gaat heen, en zegt dien vos: Zie, Ik werp duivelen uit, en maak gezond, heden en morgen, en ten derden dage worde Ik voleindigd.",
                     "notes": [
                         {
@@ -17706,7 +17706,7 @@
                 {
                     "verse": 33,
                     "text": "Maar Ik moet vandaag, en morgen, en de volgende dag reizen; want het gebeurt niet, dat een profeet gedood wordt buiten Jeruzalem.",
-                    "html": "<sup class=\"note-marker\" data-note=\"31\">31</sup><span class=\"god-speaks\"><i>Maar Ik moet vandaag, en morgen, en de volgende dag reizen; want het gebeurt <sup class=\"note-marker\" data-note=\"32\">32</sup>niet, dat een profeet gedood wordt buiten Jeruzalem.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"31\">31</sup><span class=\"god-speaks\"><i>Maar Ik moet vandaag, en morgen, en de volgende <span class=\"ov-added\">dag</span> reizen; want het gebeurt <sup class=\"note-marker\" data-note=\"32\">32</sup>niet, dat een profeet gedood wordt buiten Jeruzalem.</i></span>",
                     "sv1888": "Doch Ik moet heden, en morgen, en den volgenden dag reizen; want het gebeurt niet, dat een profeet gedood wordt buiten Jeruzalem.",
                     "notes": [
                         {
@@ -18146,7 +18146,7 @@
                 {
                     "verse": 12,
                     "text": "En Hij zei ook tot degene die Hem uitgenodigd had: Wanneer u een middagmaal of avondmaal zult houden, zo roep niet uw vrienden, noch uw broers, noch uw familieleden, noch uw rijke buren; opdat ook zij u niet te eniger tijd terug uitnodigen, en het u vergolden wordt.",
-                    "html": "En Hij zei ook tot degene die Hem uitgenodigd had: <sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"god-speaks\"><i>Wanneer u een middagmaal of avondmaal zult houden, <sup class=\"note-marker\" data-note=\"8\">8</sup>zo roep niet uw vrienden, noch uw broers, noch uw familieleden, noch uw rijke buren; opdat ook zij u niet te eniger tijd terug uitnodigen, en het u vergolden wordt.</i></span>",
+                    "html": "En Hij zei ook tot degene die Hem uitgenodigd had: <sup class=\"note-marker\" data-note=\"d\">d</sup><span class=\"god-speaks\"><i>Wanneer u een middagmaal of avondmaal zult houden, <sup class=\"note-marker\" data-note=\"8\">8</sup>zo roep niet uw vrienden, noch uw broers, noch uw familieleden, noch <span class=\"ov-added\">uw</span> rijke buren; opdat ook zij u niet te eniger tijd terug uitnodigen, en het u vergolden wordt.</i></span>",
                     "sv1888": "En Hij zeide ook tot dengene, die Hem genood had: Wanneer gij een middagmaal of avondmaal zult houden, zo roep niet uw vrienden, noch uw broeders, noch uw magen, noch uw rijke geburen; opdat ook dezelve u niet te eniger tijd wedernoden, en u vergelding geschiede.",
                     "notes": [
                         {
@@ -18534,7 +18534,7 @@
                 {
                     "verse": 32,
                     "text": "Anders zendt hij gezanten uit, terwijl degene nog ver is, en begeert, wat tot vrede dient.",
-                    "html": "<span class=\"god-speaks\"><i>Anders zendt hij gezanten uit, terwijl degene nog ver is, en begeert, wat tot vrede dient.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Anders zendt hij gezanten uit, terwijl degene nog ver is, en begeert, wat tot vrede <span class=\"ov-added\">dient</span>.</i></span>",
                     "sv1888": "Anderszins zendt hij gezanten uit, terwijl degene nog verre is, en begeert, hetgeen tot vrede dient.",
                     "notes": [],
                     "references": []
@@ -18795,7 +18795,7 @@
                 {
                     "verse": 8,
                     "text": "Of wat vrouw die tien penningen heeft, als zij een penning verliest, ontsteekt niet een kaars, en keert het huis met bezemen, en zoekt ijverig, totdat zij die vindt?",
-                    "html": "<span class=\"god-speaks\"><i>Of wat vrouw die tien <sup class=\"note-marker\" data-note=\"6\">6</sup>penningen heeft, als zij een penning verliest, ontsteekt niet een kaars, en keert het huis met bezemen, en zoekt ijverig, totdat zij die vindt?</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Of wat vrouw die tien <sup class=\"note-marker\" data-note=\"6\">6</sup>penningen heeft, als zij een penning verliest, ontsteekt niet een kaars, en keert het huis <span class=\"ov-added\">met bezemen</span>, en zoekt ijverig, totdat zij die vindt?</i></span>",
                     "sv1888": "Of wat vrouw, hebbende tien penningen, indien zij een penning verliest, ontsteekt niet een kaars, en keert het huis met bezemen, en zoekt naarstiglijk, totdat zij dien vindt?",
                     "notes": [
                         {
@@ -18868,7 +18868,7 @@
                 {
                     "verse": 13,
                     "text": "En niet vele dagen daarna, heeft de jongste zoon alles bijeenvergaderd, en is weggereisd in een ver gelegen land, en heeft daar zijn bezit verkwist, en leefde overdadig.",
-                    "html": "<span class=\"god-speaks\"><i>En niet vele dagen daarna, heeft de jongste zoon alles bijeenvergaderd, en is weggereisd in een ver gelegen land, en heeft daar zijn bezit <sup class=\"note-marker\" data-note=\"11\">11</sup>verkwist, en leefde overdadig.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En niet vele dagen daarna, heeft de jongste zoon alles bijeenvergaderd, en is weggereisd in een ver <span class=\"ov-added\">gelegen</span> land, en heeft daar zijn bezit <sup class=\"note-marker\" data-note=\"11\">11</sup>verkwist, en leefde overdadig.</i></span>",
                     "sv1888": "En niet vele dagen daarna, de jongste zoon, alles bijeenvergaderd hebbende, is weggereisd in een ver gelegen land, en heeft aldaar zijn goed doorgebracht, levende overdadiglijk.",
                     "notes": [
                         {
@@ -19215,8 +19215,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Ik weet, wat ik doen zal, opdat, wanneer ik van het rentmeesterschap afgezet zal wezen, zij mij in hun huizen ontvangen.",
-                    "html": "<span class=\"god-speaks\"><i>Ik weet, wat ik doen zal, opdat, wanneer ik van het rentmeesterschap afgezet zal wezen, <sup class=\"note-marker\" data-note=\"4\">4</sup>zij mij in hun huizen ontvangen.</i></span>",
+                    "text": "Ik weet, wat ik doen zal, opdat, wanneer ik van het rentmeesterschap afgezet zal zijn, zij mij in hun huizen ontvangen.",
+                    "html": "<span class=\"god-speaks\"><i>Ik weet, wat ik doen zal, opdat, wanneer ik van het rentmeesterschap afgezet zal zijn, <sup class=\"note-marker\" data-note=\"4\">4</sup>zij mij in hun huizen ontvangen.</i></span>",
                     "sv1888": "Ik weet, wat ik doen zal, opdat, wanneer ik van het rentmeesterschap afgezet zal wezen, zij mij in hun huizen ontvangen.",
                     "notes": [
                         {
@@ -19955,8 +19955,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "En Hij zei tot de discipelen: Het kan niet wezen, dat er geen struikelblokken komen; maar wee hem door wie zij komen;",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>En Hij zei tot de discipelen: <sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"god-speaks\"><i>Het kan niet wezen, dat er geen struikelblokken komen; maar wee hem door wie zij komen;</i></span>",
+                    "text": "En Hij zei tot de discipelen: Het kan niet zijn, dat er geen struikelblokken komen; maar wee hem door wie zij komen;",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup>En Hij zei tot de discipelen: <sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"god-speaks\"><i>Het kan niet zijn, dat er geen struikelblokken komen; maar wee hem door wie zij komen;</i></span>",
                     "sv1888": "En Hij zeide tot de discipelen: Het kan niet wezen, dat er geen ergernissen komen; doch wee hem, door welken zij komen;",
                     "notes": [
                         {
@@ -19968,7 +19968,7 @@
                         {
                             "marker": "1",
                             "kind": "explanatory",
-                            "text": "Het kan niet wezen: Grieks, het is ongebeurlijk; dat is, het kan niet gebeuren. Zie hiervan Matt. 18:7.",
+                            "text": "Het kan niet zijn: Grieks, het is ongebeurlijk; dat is, het kan niet gebeuren. Zie hiervan Matt. 18:7.",
                             "sv1888": "Het kan niet wezen: Grieks het is ongebeurlijk; dat is, het kan niet gebeuren. Zie hiervan Matth. 18:7. Mattheüs 18:7: Wee der wereld van de ergernissen, want het is noodzakelijk, dat de ergernissen komen; doch wee dien mens, door welken de ergernis komt!"
                         }
                     ],
@@ -20466,8 +20466,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Want zoals de bliksem, die van het ene einde onder de hemel bliksemt, tot het andere onder de hemel schijnt, zo zal ook de Zoon des mensen wezen in Zijn dag.",
-                    "html": "<span class=\"god-speaks\"><i>Want zoals de bliksem, die van het ene einde onder de hemel bliksemt, tot het andere onder de hemel schijnt, zo zal ook de Zoon des mensen wezen <sup class=\"note-marker\" data-note=\"21\">21</sup>in Zijn dag.</i></span>",
+                    "text": "Want zoals de bliksem, die van het ene einde onder de hemel bliksemt, tot het andere onder de hemel schijnt, zo zal ook de Zoon des mensen zijn in Zijn dag.",
+                    "html": "<span class=\"god-speaks\"><i>Want zoals de bliksem, die van het ene einde onder de hemel bliksemt, tot het andere onder de hemel schijnt, zo zal ook de Zoon des mensen zijn <sup class=\"note-marker\" data-note=\"21\">21</sup>in Zijn dag.</i></span>",
                     "sv1888": "Want gelijk de bliksem, die van het ene einde onder den hemel bliksemt, tot het andere onder den hemel schijnt, alzo zal ook de Zoon des mensen wezen in Zijn dag.",
                     "notes": [
                         {
@@ -20795,8 +20795,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Zo wie zijn leven zal zoeken te behouden, die zal het verliezen; en zo wie het zal verliezen, die zal het in het leven behouden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>Zo wie zijn <sup class=\"note-marker\" data-note=\"31\">31</sup>leven zal zoeken te behouden, die zal het verliezen; en zo wie het zal verliezen, die zal het <sup class=\"note-marker\" data-note=\"32\">32</sup>in het leven behouden.</i></span>",
+                    "text": "Wie zijn leven zal zoeken te behouden, die zal het verliezen; en wie het zal verliezen, die zal het in het leven behouden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>Wie zijn <sup class=\"note-marker\" data-note=\"31\">31</sup>leven zal zoeken te behouden, die zal het verliezen; en wie het zal verliezen, die zal het <sup class=\"note-marker\" data-note=\"32\">32</sup>in het leven behouden.</i></span>",
                     "sv1888": "Zo wie zijn leven zal zoeken te behouden, die zal het verliezen; en zo wie hetzelve zal verliezen, die zal het in het leven behouden.",
                     "notes": [
                         {
@@ -20914,7 +20914,7 @@
                 {
                     "verse": 35,
                     "text": "Twee vrouwen zullen samen malen; de ene zal aangenomen, en de andere zal verlaten worden.",
-                    "html": "<span class=\"god-speaks\"><i>Twee vrouwen zullen samen <sup class=\"note-marker\" data-note=\"36\">36</sup>malen; de ene zal aangenomen, en de andere zal verlaten worden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Twee <span class=\"ov-added\">vrouwen</span> zullen samen <sup class=\"note-marker\" data-note=\"36\">36</sup>malen; de ene zal aangenomen, en de andere zal verlaten worden.</i></span>",
                     "sv1888": "Twee vrouwen zullen te zamen malen; de ene zal aangenomen, en de andere zal verlaten worden.",
                     "notes": [
                         {
@@ -21078,7 +21078,7 @@
                 {
                     "verse": 4,
                     "text": "En hij wilde voor een lange tijd niet; maar daarna zei hij bij zichzelf: Hoewel ik God niet vrees, en geen mens ontzie;",
-                    "html": "<span class=\"god-speaks\"><i>En hij wilde voor een lange tijd niet; maar daarna zei hij bij zichzelf: <span class=\"direct-speech\"><i>Hoewel ik God niet vrees, en geen mens ontzie;</i></span></i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En hij wilde voor een <span class=\"ov-added\">lange</span> tijd niet; maar daarna zei hij bij zichzelf: <span class=\"direct-speech\"><i>Hoewel ik God niet vrees, en geen mens ontzie;</i></span></i></span>",
                     "sv1888": "En hij wilde voor een langen tijd niet; maar daarna zeide hij bij zichzelven: Hoewel ik God niet vreze, en geen mens ontzie;",
                     "notes": [],
                     "references": []
@@ -21473,8 +21473,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Voorwaar, zeg Ik u: Zo wie het Koninkrijk van God niet zal ontvangen als een kind, die zal in geen geval daarin komen.",
-                    "html": "<span class=\"god-speaks\"><i>Voorwaar, zeg Ik u: Zo wie het Koninkrijk van God niet zal ontvangen <sup class=\"note-marker\" data-note=\"23\">23</sup>als een kind, die zal in geen geval daarin komen.</i></span>",
+                    "text": "Voorwaar, zeg Ik u: Wie het Koninkrijk van God niet zal ontvangen als een kind, die zal in geen geval daarin komen.",
+                    "html": "<span class=\"god-speaks\"><i>Voorwaar, zeg Ik u: Wie het Koninkrijk van God niet zal ontvangen <sup class=\"note-marker\" data-note=\"23\">23</sup>als een kind, die zal in geen geval daarin komen.</i></span>",
                     "sv1888": "Voorwaar, zeg Ik u: Zo wie het Koninkrijk Gods niet zal ontvangen als een kindeken, die zal geenszins in hetzelve komen.",
                     "notes": [
                         {
@@ -22955,7 +22955,7 @@
                 {
                     "verse": 42,
                     "text": "En zei: Och, of u ook erkende, ook nog in deze uw dag, wat tot uw vrede dient! Maar nu is het verborgen voor uw ogen.",
-                    "html": "En zei: <span class=\"god-speaks\"><i>Och, of u ook erkende, ook nog in <sup class=\"note-marker\" data-note=\"37\">37</sup>deze uw dag, wat tot uw vrede dient! Maar nu is het verborgen voor uw ogen.</i></span>",
+                    "html": "En zei: <span class=\"god-speaks\"><i>Och, of u ook erkende, ook nog in <sup class=\"note-marker\" data-note=\"37\">37</sup>deze uw dag, wat tot uw vrede <span class=\"ov-added\">dient</span>! Maar nu is het verborgen voor uw ogen.</i></span>",
                     "sv1888": "Zeggende: Och, of gij ook bekendet, ook nog in dezen uw dag, hetgeen tot uw vrede dient! Maar nu is het verborgen voor uw ogen.",
                     "notes": [
                         {
@@ -22990,8 +22990,8 @@
                 },
                 {
                     "verse": 44,
-                    "text": "En zullen u tot de grond neerwerpen, en uw kinderen in u; en zij zullen in u de ene steen op de andere steen niet laten; daarom dat u de tijd van uw bezoeking niet bekend hebt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>En zullen u tot de grond neerwerpen, en uw <sup class=\"note-marker\" data-note=\"40\">40</sup>kinderen in u; en zij zullen in u de ene steen op de andere steen niet laten; daarom dat u <sup class=\"note-marker\" data-note=\"41\">41</sup>de tijd van uw bezoeking niet bekend hebt.</i></span>",
+                    "text": "En zullen u tot de grond neerwerpen, en uw kinderen in u; en zij zullen in u de ene steen op de andere steen niet laten; omdat u de tijd van uw bezoeking niet bekend hebt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"god-speaks\"><i>En zullen u tot de grond neerwerpen, en uw <sup class=\"note-marker\" data-note=\"40\">40</sup>kinderen in u; en zij zullen in u de ene steen op de <span class=\"ov-added\">andere</span> steen niet laten; omdat u <sup class=\"note-marker\" data-note=\"41\">41</sup>de tijd van uw bezoeking niet bekend hebt.</i></span>",
                     "sv1888": "En zullen u tot den grond nederwerpen, en uw kinderen in u; en zij zullen in u den enen steen op den anderen steen niet laten; daarom dat gij den tijd uwer bezoeking niet bekend hebt.",
                     "notes": [
                         {
@@ -24170,7 +24170,7 @@
                 {
                     "verse": 38,
                     "text": "God nu is niet een God van de doden, maar van de levenden; want zij leven Hem allen.",
-                    "html": "<span class=\"god-speaks\"><i>God nu is niet een God van de doden, maar van de levenden; want <sup class=\"note-marker\" data-note=\"40\">40</sup>zij leven Hem allen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i><span class=\"ov-added\">God</span> nu is niet een God van de doden, maar van de levenden; want <sup class=\"note-marker\" data-note=\"40\">40</sup>zij leven Hem allen.</i></span>",
                     "sv1888": "God nu is niet een God der doden, maar der levenden; want zij leven Hem allen.",
                     "notes": [
                         {
@@ -24620,7 +24620,7 @@
                 {
                     "verse": 6,
                     "text": "Wat deze dingen betreft, die u aanschouwt, er zullen dagen komen, waarin niet een steen op de andere steen zal gelaten worden, die niet zal worden afgebroken.",
-                    "html": "<span class=\"god-speaks\"><i>Wat deze dingen betreft, die u aanschouwt, <sup class=\"note-marker\" data-note=\"d\">d</sup>er zullen dagen komen, waarin niet een steen op de andere steen zal gelaten worden, die niet zal worden afgebroken.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i><span class=\"ov-added\">Wat</span> deze dingen betreft, die u aanschouwt, <sup class=\"note-marker\" data-note=\"d\">d</sup>er zullen dagen komen, waarin niet een steen op <span class=\"ov-added\">de andere</span> steen zal gelaten worden, die niet zal worden afgebroken.</i></span>",
                     "sv1888": "Wat deze dingen aangaat, die gij aanschouwt, er zullen dagen komen, in welke niet een steen op den anderen steen zal gelaten worden, die niet zal worden afgebroken.",
                     "notes": [
                         {
@@ -24665,7 +24665,7 @@
                 {
                     "verse": 8,
                     "text": "En Hij zei: Zie, dat u niet verleid wordt; want velen zullen er komen onder Mijn Naam, en zeggen: Ik ben de Christus; en de tijd is nabij gekomen, ga dan hen niet na.",
-                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup>En Hij zei: <span class=\"god-speaks\"><i>Zie, dat u niet verleid wordt; <sup class=\"note-marker\" data-note=\"f\">f</sup>want velen zullen er komen <sup class=\"note-marker\" data-note=\"8\">8</sup>onder Mijn Naam, en zeggen: <span class=\"direct-speech\"><i><sup class=\"note-marker\" data-note=\"9\">9</sup>Ik ben de Christus; en de tijd is nabij gekomen,</i></span> ga dan hen niet na.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup>En Hij zei: <span class=\"god-speaks\"><i>Zie, dat u niet verleid wordt; <sup class=\"note-marker\" data-note=\"f\">f</sup>want velen zullen er komen <sup class=\"note-marker\" data-note=\"8\">8</sup>onder Mijn Naam, en zeggen: <span class=\"direct-speech\"><i><sup class=\"note-marker\" data-note=\"9\">9</sup>Ik ben <span class=\"ov-added\">de Christus</span>; en de tijd is nabij gekomen,</i></span> ga dan hen niet na.</i></span>",
                     "sv1888": "En Hij zeide: Ziet, dat gij niet verleid wordt; want velen zullen er komen onder Mijn Naam, zeggende: Ik ben de Christus; en de tijd is nabij gekomen, gaat dan hen niet na.",
                     "notes": [
                         {
@@ -24776,7 +24776,7 @@
                 {
                     "verse": 10,
                     "text": "Toen zei Hij tot hen: Het ene volk zal tegen het andere volk opstaan, en het ene koninkrijk tegen het andere koninkrijk.",
-                    "html": "Toen zei Hij tot hen: <sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>Het ene volk zal tegen het andere volk opstaan, en het ene koninkrijk tegen het andere koninkrijk.</i></span>",
+                    "html": "Toen zei Hij tot hen: <sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>Het ene volk zal tegen het <span class=\"ov-added\">andere</span> volk opstaan, en het ene koninkrijk tegen het <span class=\"ov-added\">andere</span> koninkrijk.</i></span>",
                     "sv1888": "Toen zeide Hij tot hen: Het ene volk zal tegen het andere volk opstaan, en het ene koninkrijk tegen het andere koninkrijk.",
                     "notes": [
                         {
@@ -24798,8 +24798,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En er zullen grote aardbevingen wezen in verscheidene plaatsen, en hongersnoden, en pestziekten; er zullen ook schrikkelijke dingen, en grote tekenen van de hemel gebeuren.",
-                    "html": "<span class=\"god-speaks\"><i>En er zullen grote aardbevingen wezen in verscheidene plaatsen, en hongersnoden, en pestziekten; er zullen ook <sup class=\"note-marker\" data-note=\"12\">12</sup>schrikkelijke dingen, en grote tekenen van de hemel <sup class=\"note-marker\" data-note=\"13\">13</sup>gebeuren.</i></span>",
+                    "text": "En er zullen grote aardbevingen zijn in verscheidene plaatsen, en hongersnoden, en pestziekten; er zullen ook schrikkelijke dingen, en grote tekenen van de hemel gebeuren.",
+                    "html": "<span class=\"god-speaks\"><i>En er zullen grote aardbevingen zijn in verscheidene plaatsen, en hongersnoden, en pestziekten; er zullen ook <sup class=\"note-marker\" data-note=\"12\">12</sup>schrikkelijke dingen, en grote tekenen van de hemel <sup class=\"note-marker\" data-note=\"13\">13</sup>gebeuren.</i></span>",
                     "sv1888": "En er zullen grote aardbevingen wezen in verscheidene plaatsen, en hongersnoden, en pestilentien; er zullen ook schrikkelijke dingen, en grote tekenen van den hemel geschieden.",
                     "notes": [
                         {
@@ -24945,7 +24945,7 @@
                 {
                     "verse": 14,
                     "text": "Neem dan in uw harten voor, van tevoren niet te overdenken, hoe u zich verantwoorden zult;",
-                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup><sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>Neem dan in uw harten voor, van tevoren niet te overdenken, hoe u zich verantwoorden zult;</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"17\">17</sup><sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>Neem dan in uw harten voor, van tevoren niet te overdenken, <span class=\"ov-added\">hoe</span> u zich verantwoorden zult;</i></span>",
                     "sv1888": "Neemt dan in uw harten voor, van te voren niet te overdenken, hoe gij u verantwoorden zult;",
                     "notes": [
                         {
@@ -25276,7 +25276,7 @@
                 {
                     "verse": 23,
                     "text": "Maar wee de zwangere en de zogende vrouwen in die dagen, want er zal grote nood zijn in het land, en toorn over dit volk.",
-                    "html": "<span class=\"god-speaks\"><i>Maar <sup class=\"note-marker\" data-note=\"24\">24</sup>wee de zwangere en de zogende vrouwen in die dagen, want er zal grote nood zijn in <sup class=\"note-marker\" data-note=\"25\">25</sup>het land, en toorn over dit volk.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar <sup class=\"note-marker\" data-note=\"24\">24</sup>wee de zwangere en de zogende <span class=\"ov-added\">vrouwen</span> in die dagen, want er zal grote nood zijn in <sup class=\"note-marker\" data-note=\"25\">25</sup>het land, en toorn over dit volk.</i></span>",
                     "sv1888": "Doch wee den bevruchten en den zogenden vrouwen in die dagen, want er zal grote nood zijn in het land, en toorn over dit volk.",
                     "notes": [
                         {
@@ -26630,8 +26630,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Want wie is meerder, die aanzit, of die dient? Is het niet die aanzit? Maar Ik ben in het midden van u, als één die dient.",
-                    "html": "<span class=\"god-speaks\"><i>Want wie <span class=\"ov-added\">is</span> meerder, die <sup class=\"note-marker\" data-note=\"36\">36</sup>aanzit, of die dient? <span class=\"ov-added\">Is</span> het niet die aanzit? <sup class=\"note-marker\" data-note=\"m\">m</sup>Maar Ik ben in het midden van u, als één die dient.</i></span>",
+                    "text": "Want wie is groter, die aanzit, of die dient? Is het niet die aanzit? Maar Ik ben in het midden van u, als één die dient.",
+                    "html": "<span class=\"god-speaks\"><i>Want wie <span class=\"ov-added\">is</span> groter, die <sup class=\"note-marker\" data-note=\"36\">36</sup>aanzit, of die dient? <span class=\"ov-added\">Is</span> het niet die aanzit? <sup class=\"note-marker\" data-note=\"m\">m</sup>Maar Ik ben in het midden van u, als één die dient.</i></span>",
                     "sv1888": "Want wie is meerder, die aanzit, of die dient? Is het niet die aanzit? Maar Ik ben in het midden van u, als een die dient.",
                     "notes": [
                         {
@@ -26912,7 +26912,7 @@
                 {
                     "verse": 37,
                     "text": "Want Ik zeg u, dat nog dit, dat geschreven is, in Mij moet volbracht worden, namelijk: En Hij is met de misdadigen gerekend. Want ook die dingen die van Mij geschreven zijn, hebben een einde.",
-                    "html": "<span class=\"god-speaks\"><i>Want Ik zeg u, dat nog dit, dat geschreven is, in Mij moet volbracht worden, namelijk: <sup class=\"note-marker\" data-note=\"s\">s</sup>En Hij is met <sup class=\"note-marker\" data-note=\"46\">46</sup>de misdadigen gerekend. Want ook die dingen die van Mij geschreven zijn, <sup class=\"note-marker\" data-note=\"47\">47</sup>hebben een einde.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Want Ik zeg u, dat nog dit, dat geschreven is, in Mij moet volbracht worden, namelijk: <sup class=\"note-marker\" data-note=\"s\">s</sup>En Hij is met <sup class=\"note-marker\" data-note=\"46\">46</sup>de misdadigen gerekend. Want ook die dingen die van Mij <span class=\"ov-added\">geschreven zijn</span>, <sup class=\"note-marker\" data-note=\"47\">47</sup>hebben een einde.</i></span>",
                     "sv1888": "Want Ik zeg u, dat nog dit, hetwelk geschreven is, in Mij moet volbracht worden, namelijk: En Hij is met de misdadigen gerekend. Want ook die dingen, die van Mij geschreven zijn, hebben een einde.",
                     "notes": [
                         {
@@ -27430,8 +27430,8 @@
                 },
                 {
                     "verse": 56,
-                    "text": "En een zekere dienstmaagd zag hem bij het vuur zitten, hield haar ogen op hem, en zei: Ook deze was met Hem.",
-                    "html": "En een zekere dienstmaagd zag hem bij <sup class=\"note-marker\" data-note=\"62\">62</sup>het vuur zitten, hield haar ogen op hem, en zei: <span class=\"direct-speech\"><i>Ook deze was met Hem.</i></span>",
+                    "text": "En een zekere dienares zag hem bij het vuur zitten, hield haar ogen op hem, en zei: Ook deze was met Hem.",
+                    "html": "En een zekere dienares zag hem bij <sup class=\"note-marker\" data-note=\"62\">62</sup>het vuur zitten, hield haar ogen op hem, en zei: <span class=\"direct-speech\"><i>Ook deze was met Hem.</i></span>",
                     "sv1888": "En een zekere dienstmaagd, ziende hem bij het vuur zitten, en haar ogen op hem houdende, zeide: Ook deze was met Hem.",
                     "notes": [
                         {
@@ -29831,7 +29831,7 @@
                 {
                     "verse": 17,
                     "text": "En Hij zei tot hen: Wat redenen zijn dit, die u, wandelend, onder elkaar verhandelt, en waarom ziet u droevig?",
-                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Wat redenen zijn dit, die u, wandelend, onder elkaar verhandelt, en waarom ziet u <sup class=\"note-marker\" data-note=\"18\">18</sup>droevig?</i></span>",
+                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Wat redenen zijn dit, die u, wandelend, onder elkaar verhandelt, en <span class=\"ov-added\">waarom</span> ziet u <sup class=\"note-marker\" data-note=\"18\">18</sup>droevig?</i></span>",
                     "sv1888": "En Hij zeide tot hen: Wat redenen zijn dit, die gij, wandelende, onder elkander verhandelt, en waarom ziet gij droevig?",
                     "notes": [
                         {
@@ -30032,7 +30032,7 @@
                 {
                     "verse": 26,
                     "text": "Moest de Christus niet deze dingen lijden, en zo in Zijn heerlijkheid ingaan?",
-                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>Moest de Christus niet deze dingen lijden, en zo in Zijn heerlijkheid <sup class=\"note-marker\" data-note=\"27\">27</sup>ingaan?</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup><span class=\"god-speaks\"><i>Moest de Christus niet deze dingen lijden, en <span class=\"ov-added\">zo</span> in Zijn heerlijkheid <sup class=\"note-marker\" data-note=\"27\">27</sup>ingaan?</i></span>",
                     "sv1888": "Moest de Christus niet deze dingen lijden, en alzo in Zijn heerlijkheid ingaan?",
                     "notes": [
                         {
@@ -30089,7 +30089,7 @@
                 {
                     "verse": 27,
                     "text": "En Hij begon van Mozes en van al de profeten, en legde hun uit, in al de Schriften, wat van Hem geschreven was.",
-                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup>En Hij begon van Mozes en <sup class=\"note-marker\" data-note=\"n\">n</sup>van al de profeten, en legde hun uit, in al de Schriften, wat van Hem geschreven was.",
+                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup>En Hij begon van Mozes en <sup class=\"note-marker\" data-note=\"n\">n</sup>van al de profeten, en legde hun uit, in al de Schriften, wat van Hem <span class=\"ov-added\">geschreven</span> was.",
                     "sv1888": "En begonnen hebbende van Mozes en van al de profeten, legde Hij hun uit, in al de Schriften, hetgeen van Hem geschreven was.",
                     "notes": [
                         {
@@ -30428,7 +30428,7 @@
                 {
                     "verse": 38,
                     "text": "En Hij zei tot hen: Wat bent u verontrust, en waarom klimmen zulke overdenkingen in uw harten?",
-                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Wat bent u verontrust, en waarom klimmen zulke overdenkingen in uw harten?</i></span>",
+                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Wat bent u verontrust, en waarom klimmen <span class=\"ov-added\">zulke</span> overdenkingen in uw harten?</i></span>",
                     "sv1888": "En Hij zeide tot hen: Wat zijt gij ontroerd, en waarom klimmen zulke overleggingen in uw harten?",
                     "notes": [],
                     "references": []

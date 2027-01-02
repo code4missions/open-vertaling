@@ -80,7 +80,7 @@
                 {
                     "verse": 2,
                     "text": "Aan Timotheüs, mijn oprechte zoon in het geloof; genade, barmhartigheid, vrede zij u van God, onze Vader, en Christus Jezus, onze Heere.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>Aan Timotheüs, <sup class=\"note-marker\" data-note=\"3\">3</sup>mijn oprechte <sup class=\"note-marker\" data-note=\"d\">d</sup>zoon <sup class=\"note-marker\" data-note=\"4\">4</sup>in het geloof; <sup class=\"note-marker\" data-note=\"5\">5</sup><sup class=\"note-marker\" data-note=\"e\">e</sup>genade, <sup class=\"note-marker\" data-note=\"6\">6</sup>barmhartigheid, vrede zij u van God, onze Vader, en Christus Jezus, onze Heere.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>Aan Timotheüs, <sup class=\"note-marker\" data-note=\"3\">3</sup><span class=\"ov-added\">mijn</span> oprechte <sup class=\"note-marker\" data-note=\"d\">d</sup>zoon <sup class=\"note-marker\" data-note=\"4\">4</sup>in het geloof; <sup class=\"note-marker\" data-note=\"5\">5</sup><sup class=\"note-marker\" data-note=\"e\">e</sup>genade, <sup class=\"note-marker\" data-note=\"6\">6</sup>barmhartigheid, vrede zij u van God, onze Vader, en Christus Jezus, onze Heere.",
                     "sv1888": "Aan Timotheüs, mijn oprechten zoon in het geloof; genade, barmhartigheid, vrede zij u van God, onzen Vader, en Christus Jezus, onzen Heere.",
                     "notes": [
                         {
@@ -531,7 +531,7 @@
                 {
                     "verse": 12,
                     "text": "En ik dank Hem, Die mij bekrachtigd heeft, namelijk Christus Jezus, onze Heere, dat Hij mij getrouw geacht heeft, en mij in de bediening gesteld heeft;",
-                    "html": "En ik dank Hem, Die mij <sup class=\"note-marker\" data-note=\"30\">30</sup>bekrachtigd heeft, namelijk Christus Jezus, onze Heere, dat Hij mij <sup class=\"note-marker\" data-note=\"31\">31</sup>getrouw geacht heeft, en mij <sup class=\"note-marker\" data-note=\"32\">32</sup>in de bediening gesteld heeft;",
+                    "html": "En ik dank Hem, Die mij <sup class=\"note-marker\" data-note=\"30\">30</sup>bekrachtigd heeft, <span class=\"ov-added\">namelijk</span> Christus Jezus, onze Heere, dat Hij mij <sup class=\"note-marker\" data-note=\"31\">31</sup>getrouw geacht heeft, en mij <sup class=\"note-marker\" data-note=\"32\">32</sup>in de bediening gesteld heeft;",
                     "sv1888": "En ik dank Hem, Die mij bekrachtigd heeft, namelijk Christus Jezus, onzen Heere, dat Hij mij getrouw geacht heeft, mij in de bediening gesteld hebbende;",
                     "notes": [
                         {
@@ -793,7 +793,7 @@
                 {
                     "verse": 18,
                     "text": "Dit gebod beveel ik u, mijn zoon Timotheüs, dat u naar de profetieën die van u voorgegaan zijn, daarin de goede strijd strijdt;",
-                    "html": "Dit gebod <sup class=\"note-marker\" data-note=\"45\">45</sup>beveel ik u, mijn zoon Timotheüs, dat u <sup class=\"note-marker\" data-note=\"46\">46</sup>naar de profetieën die van u voorgegaan zijn, <sup class=\"note-marker\" data-note=\"r\">r</sup><sup class=\"note-marker\" data-note=\"47\">47</sup>daarin <sup class=\"note-marker\" data-note=\"48\">48</sup>de goede strijd strijdt;",
+                    "html": "Dit gebod <sup class=\"note-marker\" data-note=\"45\">45</sup>beveel ik u, <span class=\"ov-added\">mijn</span> zoon Timotheüs, dat u <sup class=\"note-marker\" data-note=\"46\">46</sup>naar de profetieën die van u voorgegaan zijn, <sup class=\"note-marker\" data-note=\"r\">r</sup><sup class=\"note-marker\" data-note=\"47\">47</sup>daarin <sup class=\"note-marker\" data-note=\"48\">48</sup>de goede strijd strijdt;",
                     "sv1888": "Dit gebod beveel ik u, mijn zoon Timotheüs, dat gij naar de profetieën, die van u voorgegaan zijn, in dezelve den goeden strijd strijdt;",
                     "notes": [
                         {
@@ -905,7 +905,7 @@
                 {
                     "verse": 20,
                     "text": "Onder wie is Hymeneüs en Alexander, die ik de satan overgegeven heb, opdat zij zouden leren niet meer te lasteren.",
-                    "html": "Onder wie is <sup class=\"note-marker\" data-note=\"t\">t</sup>Hymeneüs en <sup class=\"note-marker\" data-note=\"56\">56</sup><sup class=\"note-marker\" data-note=\"v\">v</sup>Alexander, <sup class=\"note-marker\" data-note=\"x\">x</sup>die ik <sup class=\"note-marker\" data-note=\"57\">57</sup>de satan overgegeven heb, opdat zij <sup class=\"note-marker\" data-note=\"58\">58</sup>zouden leren niet meer te <sup class=\"note-marker\" data-note=\"59\">59</sup>lasteren.",
+                    "html": "Onder wie is <sup class=\"note-marker\" data-note=\"t\">t</sup>Hymeneüs en <sup class=\"note-marker\" data-note=\"56\">56</sup><sup class=\"note-marker\" data-note=\"v\">v</sup>Alexander, <sup class=\"note-marker\" data-note=\"x\">x</sup>die ik <sup class=\"note-marker\" data-note=\"57\">57</sup>de satan overgegeven heb, opdat zij <sup class=\"note-marker\" data-note=\"58\">58</sup>zouden leren niet <span class=\"ov-added\">meer</span> te <sup class=\"note-marker\" data-note=\"59\">59</sup>lasteren.",
                     "sv1888": "Onder welken is Hymeneüs en Alexander, die ik den satan overgegeven heb, opdat zij zouden leren niet meer te lasteren.",
                     "notes": [
                         {
@@ -1464,7 +1464,7 @@
                 {
                     "verse": 12,
                     "text": "Maar ik laat de vrouw niet toe, dat zij leert, noch over de man heerst, maar wil, dat zij in stilheid is.",
-                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup>Maar ik laat de vrouw niet toe, <sup class=\"note-marker\" data-note=\"25\">25</sup>dat zij <sup class=\"note-marker\" data-note=\"m\">m</sup>leert, noch over de man heerst, maar wil, dat zij in stilheid is.",
+                    "html": "<sup class=\"note-marker\" data-note=\"l\">l</sup>Maar ik laat de vrouw niet toe, <sup class=\"note-marker\" data-note=\"25\">25</sup>dat zij <sup class=\"note-marker\" data-note=\"m\">m</sup>leert, noch over de man heerst, maar <span class=\"ov-added\">wil</span>, dat zij in stilheid is.",
                     "sv1888": "Doch ik laat de vrouw niet toe, dat zij lere, noch over den man heerse, maar wil, dat zij in stilheid zij.",
                     "notes": [
                         {
@@ -1821,8 +1821,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "De diakenen ook moeten eerbaar zijn, niet tweetongig, niet die zich tot veel wijn begeven, geen vuil-gewinzoekers;",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>De <sup class=\"note-marker\" data-note=\"20\">20</sup>diakenen ook moeten <sup class=\"note-marker\" data-note=\"21\">21</sup>eerbaar zijn, niet <sup class=\"note-marker\" data-note=\"22\">22</sup>tweetongig, niet die zich tot veel wijn begeven, geen vuil-gewinzoekers;",
+                    "text": "De diakenen ook moeten eerbaar zijn, niet tweetongig, niet die zich tot veel wijn begeven, geen zoekers van oneerlijk gewin;",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>De <sup class=\"note-marker\" data-note=\"20\">20</sup>diakenen ook moeten <sup class=\"note-marker\" data-note=\"21\">21</sup>eerbaar zijn, niet <sup class=\"note-marker\" data-note=\"22\">22</sup>tweetongig, niet die zich tot veel wijn begeven, geen zoekers van oneerlijk gewin;",
                     "sv1888": "De diakenen insgelijks moeten eerbaar zijn, niet tweetongig, niet die zich tot veel wijns begeven, geen vuil-gewinzoekers;",
                     "notes": [
                         {
@@ -3712,7 +3712,7 @@
                 {
                     "verse": 23,
                     "text": "Drink niet langer water alleen, maar gebruik een weinig wijn, om uw maag en uw veelvuldige zwakheden.",
-                    "html": "Drink niet langer water <sup class=\"note-marker\" data-note=\"45\">45</sup>alleen, maar gebruik een weinig wijn, <sup class=\"note-marker\" data-note=\"r\">r</sup>om uw maag en uw veelvuldige <sup class=\"note-marker\" data-note=\"46\">46</sup>zwakheden.",
+                    "html": "Drink niet langer water <sup class=\"note-marker\" data-note=\"45\">45</sup><span class=\"ov-added\">alleen</span>, maar gebruik een weinig wijn, <sup class=\"note-marker\" data-note=\"r\">r</sup>om uw maag en uw veelvuldige <sup class=\"note-marker\" data-note=\"46\">46</sup>zwakheden.",
                     "sv1888": "Drink niet langer water alleen, maar gebruik een weinig wijn, om uw maag en uw menigvuldige zwakheden.",
                     "notes": [
                         {
@@ -4611,8 +4611,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "O Timotheüs, bewaar het pand u toebetrouwd, en heb een afkeer van het ongoddelijk ijdel-roepen, en van de tegenstellingen van de vals genaamde wetenschap;",
-                    "html": "O Timotheüs, bewaar <sup class=\"note-marker\" data-note=\"34\">34</sup>het pand u <sup class=\"note-marker\" data-note=\"v\">v</sup>toebetrouwd, en heb een afkeer van <sup class=\"note-marker\" data-note=\"35\">35</sup>het ongoddelijk ijdel-roepen, en van de <sup class=\"note-marker\" data-note=\"36\">36</sup>tegenstellingen van de vals genaamde wetenschap;",
+                    "text": "O Timotheüs, bewaar het pand u toebetrouwd, en heb een afkeer van het ongoddelijk ijdel-roepen, en van de tegenstellingen van de vals genaamde kennis;",
+                    "html": "O Timotheüs, bewaar <sup class=\"note-marker\" data-note=\"34\">34</sup>het pand u <sup class=\"note-marker\" data-note=\"v\">v</sup>toebetrouwd, en heb een afkeer van <sup class=\"note-marker\" data-note=\"35\">35</sup>het ongoddelijk ijdel-roepen, en van de <sup class=\"note-marker\" data-note=\"36\">36</sup>tegenstellingen van de vals genaamde kennis;",
                     "sv1888": "O Timotheüs, bewaar het pand u toebetrouwd, een afkeer hebbende van het ongoddelijk ijdel-roepen, en van de tegenstellingen der valselijk genaamde wetenschap;",
                     "notes": [
                         {

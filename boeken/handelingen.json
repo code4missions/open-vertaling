@@ -1671,7 +1671,7 @@
                 {
                     "verse": 10,
                     "text": "En Frygië, en Pamfylië, Egypte, en de delen van Libië, dat bij Cyrene ligt, en uitlandse Romeinen, zowel Joden als bekeerlingen tot het Jodendom;",
-                    "html": "<span class=\"direct-speech\"><i>En Frygië, en Pamfylië, Egypte, en de delen van Libië, dat bij <sup class=\"note-marker\" data-note=\"28\">28</sup>Cyrene ligt, en <sup class=\"note-marker\" data-note=\"29\">29</sup>uitlandse Romeinen, zowel <sup class=\"note-marker\" data-note=\"30\">30</sup>Joden als <sup class=\"note-marker\" data-note=\"31\">31</sup>bekeerlingen tot het Jodendom;</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En Frygië, en Pamfylië, Egypte, en de delen van Libië, dat bij <sup class=\"note-marker\" data-note=\"28\">28</sup>Cyrene <span class=\"ov-added\">ligt</span>, en <sup class=\"note-marker\" data-note=\"29\">29</sup>uitlandse Romeinen, zowel <sup class=\"note-marker\" data-note=\"30\">30</sup>Joden als <sup class=\"note-marker\" data-note=\"31\">31</sup>bekeerlingen tot het Jodendom;</i></span>",
                     "sv1888": "En Frygië, en Pamfylië, Egypte, en de delen van Libye, hetwelk bij Cyrene ligt, en uitlandse Romeinen, beiden Joden en Jodengenoten;",
                     "notes": [
                         {
@@ -2161,8 +2161,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "U hebt mij de wegen van het leven bekend gemaakt; U zult mij vervullen met verheuging door Uw aangezicht.",
-                    "html": "<span class=\"direct-speech\"><i>U hebt mij de wegen van het leven <sup class=\"note-marker\" data-note=\"57\">57</sup>bekend gemaakt; U zult mij vervullen met verheuging door Uw aangezicht.</i></span>",
+                    "text": "U hebt mij de wegen van het leven bekend gemaakt; U zult mij vervullen met vreugde door Uw aangezicht.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt mij de wegen van het leven <sup class=\"note-marker\" data-note=\"57\">57</sup>bekend gemaakt; U zult mij vervullen met vreugde door Uw aangezicht.</i></span>",
                     "sv1888": "Gij hebt mij de wegen des levens bekend gemaakt; Gij zult mij vervullen met verheuging door Uw aangezicht.",
                     "notes": [
                         {
@@ -2845,8 +2845,8 @@
                 },
                 {
                     "verse": 45,
-                    "text": "En zij verkochten hun goederen en bezittingen, en verdeelden ze onder allen, naar dat elk nodig had.",
-                    "html": "En zij verkochten hun <sup class=\"note-marker\" data-note=\"95\">95</sup>goederen en bezittingen, <sup class=\"note-marker\" data-note=\"d\">d</sup>en verdeelden ze onder allen, naar dat elk nodig had.",
+                    "text": "En zij verkochten hun goederen en bezittingen, en verdeelden ze onder allen, zoveel als elk nodig had.",
+                    "html": "En zij verkochten hun <sup class=\"note-marker\" data-note=\"95\">95</sup>goederen en bezittingen, <sup class=\"note-marker\" data-note=\"d\">d</sup>en verdeelden ze onder allen, zoveel als elk nodig had.",
                     "sv1888": "En zij verkochten hun goederen en have, en verdeelden dezelve aan allen, naar dat elk van node had.",
                     "notes": [
                         {
@@ -2881,8 +2881,8 @@
                 },
                 {
                     "verse": 46,
-                    "text": "En dagelijks eensgezind in de tempel volhardend, en van huis tot huis brood brekend, aten zij samen met verheuging en oprechtheid van het hart;",
-                    "html": "En dagelijks <sup class=\"note-marker\" data-note=\"e\">e</sup>eensgezind in de tempel volhardend, en <sup class=\"note-marker\" data-note=\"96\">96</sup>van huis tot huis <sup class=\"note-marker\" data-note=\"97\">97</sup>brood brekend, <sup class=\"note-marker\" data-note=\"98\">98</sup>aten zij samen met verheuging en oprechtheid van het hart;",
+                    "text": "En dagelijks eensgezind in de tempel volhardend, en van huis tot huis brood brekend, aten zij samen met vreugde en oprechtheid van het hart;",
+                    "html": "En dagelijks <sup class=\"note-marker\" data-note=\"e\">e</sup>eensgezind in de tempel volhardend, en <sup class=\"note-marker\" data-note=\"96\">96</sup>van huis tot huis <sup class=\"note-marker\" data-note=\"97\">97</sup>brood brekend, <sup class=\"note-marker\" data-note=\"98\">98</sup>aten zij samen met vreugde en oprechtheid van het hart;",
                     "sv1888": "En dagelijks eendrachtelijk in den tempel volhardende, en van huis tot huis brood brekende, aten zij te zamen met verheuging en eenvoudigheid des harten;",
                     "notes": [
                         {
@@ -3085,7 +3085,7 @@
                 {
                     "verse": 5,
                     "text": "En hij hield de ogen op hen, en verwachtte, dat hij iets van hen zou ontvangen.",
-                    "html": "En hij hield de ogen op hen, en verwachtte, dat hij <sup class=\"note-marker\" data-note=\"6\">6</sup>iets van hen zou ontvangen.",
+                    "html": "En hij hield <span class=\"ov-added\">de ogen</span> op hen, en verwachtte, dat hij <sup class=\"note-marker\" data-note=\"6\">6</sup>iets van hen zou ontvangen.",
                     "sv1888": "En hij hield de ogen op hen, verwachtende, dat hij iets van hen zou ontvangen.",
                     "notes": [
                         {
@@ -3181,7 +3181,7 @@
                 {
                     "verse": 11,
                     "text": "En terwijl de kreupele, die gezond gemaakt was, aan Petrus en Johannes vasthield, liep al het volk gezamenlijk tot hen in het voorhof dat Salomo's voorhof genoemd wordt, verbijsterd.",
-                    "html": "En terwijl de kreupele, die gezond gemaakt was, aan Petrus en Johannes <sup class=\"note-marker\" data-note=\"11\">11</sup>vasthield, liep al het volk gezamenlijk tot hen in het voorhof dat <sup class=\"note-marker\" data-note=\"12\">12</sup>Salomo's voorhof genoemd wordt, verbijsterd.",
+                    "html": "En terwijl de kreupele, die gezond gemaakt was, aan Petrus en Johannes <sup class=\"note-marker\" data-note=\"11\">11</sup>vasthield, liep al het volk gezamenlijk tot hen in het voorhof dat <sup class=\"note-marker\" data-note=\"12\">12</sup>Salomo's <span class=\"ov-added\">voorhof</span> genoemd wordt, verbijsterd.",
                     "sv1888": "En als de kreupele, die gezond gemaakt was, aan Petrus en Johannes vasthield, liep al het volk gezamenlijk tot hen in het voorhof, hetwelk Salomo's voorhof genaamd wordt, verbaasd zijnde.",
                     "notes": [
                         {
@@ -3501,7 +3501,7 @@
                 {
                     "verse": 21,
                     "text": "Die de hemel moet ontvangen tot de tijden van de wederoprichting van alle dingen, die God gesproken heeft door de mond van al Zijn heilige profeten van alle eeuw.",
-                    "html": "<span class=\"direct-speech\"><i>Die de hemel moet <sup class=\"note-marker\" data-note=\"33\">33</sup>ontvangen <sup class=\"note-marker\" data-note=\"34\">34</sup>tot de tijden van de wederoprichting van alle dingen, die God gesproken heeft door de mond van al Zijn heilige profeten <sup class=\"note-marker\" data-note=\"35\">35</sup>van alle eeuw.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Die de hemel moet <sup class=\"note-marker\" data-note=\"33\">33</sup>ontvangen <sup class=\"note-marker\" data-note=\"34\">34</sup>tot de tijden van de wederoprichting van alle dingen, die God gesproken heeft door de mond van al Zijn heilige profeten <sup class=\"note-marker\" data-note=\"35\">35</sup>van <span class=\"ov-added\">alle</span> eeuw.</i></span>",
                     "sv1888": "Welken de hemel moet ontvangen tot de tijden der wederoprichting aller dingen, die God gesproken heeft door den mond van al Zijn heilige profeten van alle eeuw.",
                     "notes": [
                         {
@@ -3969,7 +3969,7 @@
                 {
                     "verse": 10,
                     "text": "Zo zij u allen duidelijk, en heel het volk Israël, dat door de Naam van Jezus Christus, de Nazarener, Die u gekruisigd hebt, Die God van de doden heeft opgewekt, door Hem, zeg ik, staat deze hier voor u gezond.",
-                    "html": "<span class=\"direct-speech\"><i>Zo zij u allen duidelijk, en heel het volk Israël, dat <sup class=\"note-marker\" data-note=\"21\">21</sup>door de Naam van Jezus Christus, de Nazarener, Die u gekruisigd hebt, Die God van de doden heeft opgewekt, <sup class=\"note-marker\" data-note=\"22\">22</sup>door Hem, zeg ik, staat deze hier voor u gezond.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Zo zij u allen duidelijk, en heel het volk Israël, dat <sup class=\"note-marker\" data-note=\"21\">21</sup>door de Naam van Jezus Christus, de Nazarener, Die u gekruisigd hebt, Die God van de doden heeft opgewekt, <sup class=\"note-marker\" data-note=\"22\">22</sup>door Hem, <span class=\"ov-added\">zeg ik</span>, staat deze hier voor u gezond.</i></span>",
                     "sv1888": "Zo zij u allen kennelijk, en het ganse volk Israël, dat door den Naam van Jezus Christus, den Nazarener, Dien gij gekruist hebt, Welken God van de doden heeft opgewekt, door Hem, zeg ik, staat deze hier voor u gezond.",
                     "notes": [
                         {
@@ -4736,7 +4736,7 @@
                 {
                     "verse": 34,
                     "text": "Want er was ook niemand onder hen die gebrek had; want zovelen als er bezitters waren van landen of huizen, die verkochten zij, en brachten de prijs van de verkochte goederen, en legden die aan de voeten van de apostelen.",
-                    "html": "Want er was ook niemand onder hen die gebrek had; want zovelen als er bezitters waren van landen of huizen, die verkochten zij, en brachten de prijs van de verkochte goederen, en legden die <sup class=\"note-marker\" data-note=\"70\">70</sup>aan de voeten van de apostelen.",
+                    "html": "Want er was ook niemand onder hen die gebrek had; want zovelen als er bezitters waren van landen of huizen, die verkochten zij, en brachten de prijs van de verkochte <span class=\"ov-added\">goederen</span>, en legden die <sup class=\"note-marker\" data-note=\"70\">70</sup>aan de voeten van de apostelen.",
                     "sv1888": "Want er was ook niemand onder hen, die gebrek had; want zovelen als er bezitters waren van landen of huizen, die verkochten zij, en brachten den prijs der verkochte goederen, en legden dien aan de voeten der apostelen.",
                     "notes": [
                         {
@@ -4750,8 +4750,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "En aan ieder werd uitgedeeld, naar dat elk nodig had.",
-                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup>En aan ieder werd uitgedeeld, naar dat elk nodig had.",
+                    "text": "En aan ieder werd uitgedeeld, zoveel als elk nodig had.",
+                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup>En aan ieder werd uitgedeeld, zoveel als elk nodig had.",
                     "sv1888": "En aan een iegelijk werd uitgedeeld, naar dat elk van node had.",
                     "notes": [
                         {
@@ -5053,7 +5053,7 @@
                 {
                     "verse": 10,
                     "text": "En zij viel meteen neer voor zijn voeten, en gaf de geest. En toen de jongemannen ingekomen waren, vonden zij haar dood en droegen ze uit, en begroeven haar bij haar man.",
-                    "html": "En zij viel meteen neer voor zijn voeten, en gaf de geest. En toen de jongemannen ingekomen waren, vonden zij haar dood en droegen ze uit, en begroeven haar bij haar man.",
+                    "html": "En zij viel meteen neer voor zijn voeten, en gaf de geest. En toen de jongemannen ingekomen waren, vonden zij haar dood en droegen <span class=\"ov-added\">ze</span> uit, en begroeven haar bij haar man.",
                     "sv1888": "En zij viel terstond neder voor zijn voeten, en gaf den geest. En de jongelingen ingekomen zijnde, vonden haar dood en droegen ze uit, en begroeven haar bij haar man.",
                     "notes": [],
                     "references": []
@@ -5652,7 +5652,7 @@
                 {
                     "verse": 33,
                     "text": "Toen zij nu dit hoorden, barstte hun het hart, en zij hielden raad, om hen te doden.",
-                    "html": "Toen zij nu dit hoorden, <sup class=\"note-marker\" data-note=\"50\">50</sup>barstte hun het hart, en zij hielden raad, om hen te doden.",
+                    "html": "Toen zij nu dit hoorden, <sup class=\"note-marker\" data-note=\"50\">50</sup>barstte hun <span class=\"ov-added\">het hart</span>, en zij hielden raad, om hen te doden.",
                     "sv1888": "Als zij nu dit hoorden, barstte hun het hart, en zij hielden raad, om hen te doden.",
                     "notes": [
                         {
@@ -5667,7 +5667,7 @@
                 {
                     "verse": 34,
                     "text": "Maar een zekere Farizeeër stond op in de raad, met de naam Gamaliël, een leraar van de wet, in waarde gehouden bij al het volk, en gebood, dat men de apostelen een weinig zou doen buiten staan.",
-                    "html": "Maar een zekere Farizeeër stond op in de raad, met de naam <sup class=\"note-marker\" data-note=\"51\">51</sup>Gamaliël, een leraar van de wet, in waarde gehouden bij al het volk, en gebood, dat men de apostelen <sup class=\"note-marker\" data-note=\"52\">52</sup>een weinig zou doen buiten staan.",
+                    "html": "Maar een zekere Farizeeër stond op in de raad, met de naam <sup class=\"note-marker\" data-note=\"51\">51</sup>Gamaliël, een leraar van de wet, in waarde gehouden bij al het volk, en gebood, dat men de apostelen <sup class=\"note-marker\" data-note=\"52\">52</sup>een weinig zou doen buiten <span class=\"ov-added\">staan</span>.",
                     "sv1888": "Maar een zeker Farizeër stond op in den raad, met name Gamaliël, een leraar der wet, in waarde gehouden bij al het volk, en gebood, dat men de apostelen een weinig zou doen buiten staan.",
                     "notes": [
                         {
@@ -6052,7 +6052,7 @@
                 {
                     "verse": 3,
                     "text": "Zie dan om, broeders, naar zeven mannen uit u, die goede getuigenis hebben, vol van de Heilige Geest en van de wijsheid, die wij mogen stellen over deze nodige zaak.",
-                    "html": "<sup class=\"note-marker\" data-note=\"8\">8</sup><sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"direct-speech\"><i>Zie dan om, broeders, naar zeven mannen uit u, die goede getuigenis hebben, vol van <sup class=\"note-marker\" data-note=\"9\">9</sup>de Heilige Geest en van de wijsheid, die wij mogen <sup class=\"note-marker\" data-note=\"10\">10</sup>stellen over deze nodige zaak.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"8\">8</sup><sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"direct-speech\"><i>Zie dan om, broeders, naar zeven mannen uit u, die <span class=\"ov-added\">goede</span> getuigenis hebben, vol van <sup class=\"note-marker\" data-note=\"9\">9</sup>de Heilige Geest en van de wijsheid, die wij mogen <sup class=\"note-marker\" data-note=\"10\">10</sup>stellen over deze nodige zaak.</i></span>",
                     "sv1888": "Ziet dan om, broeders, naar zeven mannen uit u, die goede getuigenis hebben, vol des Heiligen Geestes en der wijsheid, welke wij mogen stellen over deze nodige zaak.",
                     "notes": [
                         {
@@ -6942,7 +6942,7 @@
                 {
                     "verse": 9,
                     "text": "En de patriarchen waren jaloers, en verkochten Jozef, om naar Egypte gebracht te worden; en God was met hem,",
-                    "html": "<span class=\"direct-speech\"><i>En de patriarchen waren jaloers, en <sup class=\"note-marker\" data-note=\"l\">l</sup><sup class=\"note-marker\" data-note=\"m\">m</sup>verkochten Jozef, om naar Egypte gebracht te worden; en God <sup class=\"note-marker\" data-note=\"21\">21</sup>was met hem,</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En de patriarchen waren jaloers, en <sup class=\"note-marker\" data-note=\"l\">l</sup><sup class=\"note-marker\" data-note=\"m\">m</sup>verkochten Jozef, om naar Egypte <span class=\"ov-added\">gebracht te worden</span>; en God <sup class=\"note-marker\" data-note=\"21\">21</sup>was met hem,</i></span>",
                     "sv1888": "En de patriarchen, nijdig zijnde, verkochten Jozef, om naar Egypte gebracht te worden; en God was met hem,",
                     "notes": [
                         {
@@ -7091,7 +7091,7 @@
                 {
                     "verse": 13,
                     "text": "En in de tweede reis werd Jozef aan zijn broers bekend; en het geslacht van Jozef werd aan Farao openbaar.",
-                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup><span class=\"direct-speech\"><i>En in de tweede <sup class=\"note-marker\" data-note=\"26\">26</sup>reis werd Jozef aan zijn broers bekend; en het geslacht van Jozef werd aan Farao openbaar.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"q\">q</sup><span class=\"direct-speech\"><i>En in de tweede <sup class=\"note-marker\" data-note=\"26\">26</sup><span class=\"ov-added\">reis</span> werd Jozef aan zijn broers bekend; en het geslacht van Jozef werd aan Farao openbaar.</i></span>",
                     "sv1888": "En in de tweede reize werd Jozef zijn broederen bekend; en het geslacht van Jozef werd aan Farao openbaar.",
                     "notes": [
                         {
@@ -7763,7 +7763,7 @@
                 {
                     "verse": 35,
                     "text": "Deze Mozes, die zij verloochend hadden, en gezegd: Wie heeft u tot een overste en rechter gesteld? deze, zeg ik, heeft God tot een overste en verlosser gezonden, door de hand van de Engel, Die hem verschenen was in het doornenbos.",
-                    "html": "<span class=\"direct-speech\"><i>Deze Mozes, die zij verloochend hadden, en gezegd: <span class=\"direct-speech\"><i>Wie heeft u tot een overste en rechter gesteld?</i></span> deze, zeg ik, heeft God tot een overste en verlosser gezonden, <sup class=\"note-marker\" data-note=\"59\">59</sup>door de hand van de Engel, Die hem verschenen was in het doornenbos.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Deze Mozes, die zij verloochend hadden, en gezegd: <span class=\"direct-speech\"><i>Wie heeft u tot een overste en rechter gesteld?</i></span> deze, <span class=\"ov-added\">zeg ik</span>, heeft God tot een overste en verlosser gezonden, <sup class=\"note-marker\" data-note=\"59\">59</sup>door de hand van de Engel, Die hem verschenen was in het doornenbos.</i></span>",
                     "sv1888": "Dezen Mozes, welken zij verloochend hadden, zeggende: Wie heeft u tot een overste en rechter gesteld? dezen, zeg ik, heeft God tot een overste en verlosser gezonden, door de hand des Engels, Die hem verschenen was in het doornenbos.",
                     "notes": [
                         {
@@ -8007,7 +8007,7 @@
                 {
                     "verse": 40,
                     "text": "En zeiden tot Aäron: Maak ons goden die voor ons heengaan; want wat deze Mozes betreft, die ons uit het land van Egypte geleid heeft, wij weten niet wat er met hem is gebeurd.",
-                    "html": "<span class=\"direct-speech\"><i>En zeiden tot Aäron: <sup class=\"note-marker\" data-note=\"n\">n</sup><span class=\"direct-speech\"><i>Maak ons goden die voor ons heengaan; want wat deze Mozes betreft, die ons uit het land van Egypte geleid heeft, wij weten niet wat er met hem is gebeurd.</i></span></i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En zeiden tot Aäron: <sup class=\"note-marker\" data-note=\"n\">n</sup><span class=\"direct-speech\"><i>Maak ons goden die voor ons heengaan; want <span class=\"ov-added\">wat</span> deze Mozes betreft, die ons uit het land van Egypte geleid heeft, wij weten niet wat er met hem is gebeurd.</i></span></i></span>",
                     "sv1888": "Zeggende tot Aäron: Maak ons goden, die voor ons heengaan; want wat dezen Mozes aangaat, die ons uit het land van Egypte geleid heeft, wij weten niet, wat hem geschied is.",
                     "notes": [
                         {
@@ -8474,7 +8474,7 @@
                 {
                     "verse": 51,
                     "text": "U hardnekkigen en onbesnedenen van hart en oren, u weerstaat altijd de Heilige Geest; zoals uw vaders, zo ook u.",
-                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"direct-speech\"><i>U hardnekkigen en <sup class=\"note-marker\" data-note=\"90\">90</sup>onbesnedenen van hart en oren, u <sup class=\"note-marker\" data-note=\"91\">91</sup>weerstaat altijd de Heilige Geest; <sup class=\"note-marker\" data-note=\"92\">92</sup>zoals uw vaders, zo ook u.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"a\">a</sup><span class=\"direct-speech\"><i>U hardnekkigen en <sup class=\"note-marker\" data-note=\"90\">90</sup>onbesnedenen van hart en oren, u <sup class=\"note-marker\" data-note=\"91\">91</sup>weerstaat altijd de Heilige Geest; <sup class=\"note-marker\" data-note=\"92\">92</sup>zoals uw vaders, <span class=\"ov-added\">zo</span> ook u.</i></span>",
                     "sv1888": "Gij hardnekkigen en onbesnedenen van hart en oren, gij wederstaat altijd den Heiligen Geest; gelijk uw vaders, alzo ook gij.",
                     "notes": [
                         {
@@ -8556,7 +8556,7 @@
                 {
                     "verse": 53,
                     "text": "U, die de wet ontvangen hebt door verordeningen van de engelen, en hebt ze niet gehouden!",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"direct-speech\"><i>U, die de wet ontvangen hebt <sup class=\"note-marker\" data-note=\"96\">96</sup>door verordeningen van de engelen, en hebt ze niet <sup class=\"note-marker\" data-note=\"97\">97</sup>gehouden!</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"direct-speech\"><i>U, die de wet ontvangen hebt <sup class=\"note-marker\" data-note=\"96\">96</sup>door verordeningen van de engelen, en hebt <span class=\"ov-added\">ze</span> niet <sup class=\"note-marker\" data-note=\"97\">97</sup>gehouden!</i></span>",
                     "sv1888": "Gij, die de wet ontvangen hebt door bestellingen der engelen, en hebt ze niet gehouden!",
                     "notes": [
                         {
@@ -9045,7 +9045,7 @@
                 {
                     "verse": 4,
                     "text": "Zij dan nu, die verstrooid waren, gingen het land door, en verkondigden het Woord.",
-                    "html": "Zij dan nu, die verstrooid waren, <sup class=\"note-marker\" data-note=\"e\">e</sup>gingen het land door, en <sup class=\"note-marker\" data-note=\"8\">8</sup>verkondigden het Woord.",
+                    "html": "Zij dan nu, die verstrooid waren, <sup class=\"note-marker\" data-note=\"e\">e</sup>gingen <span class=\"ov-added\">het land</span> door, en <sup class=\"note-marker\" data-note=\"8\">8</sup>verkondigden het Woord.",
                     "sv1888": "Zij dan nu, die verstrooid waren, gingen het land door, en verkondigden het Woord.",
                     "notes": [
                         {
@@ -9359,8 +9359,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En zei: Geef ook mij deze macht, opdat, zo wie ik de handen opleg, hij de Heilige Geest ontvangt.",
-                    "html": "En zei: <span class=\"direct-speech\"><i>Geef ook mij deze macht, opdat, zo wie ik de handen opleg, hij <sup class=\"note-marker\" data-note=\"19\">19</sup>de Heilige Geest ontvangt.</i></span>",
+                    "text": "En zei: Geef ook mij deze macht, opdat, wie ik de handen opleg, hij de Heilige Geest ontvangt.",
+                    "html": "En zei: <span class=\"direct-speech\"><i>Geef ook mij deze macht, opdat, wie ik de handen opleg, hij <sup class=\"note-marker\" data-note=\"19\">19</sup>de Heilige Geest ontvangt.</i></span>",
                     "sv1888": "Zeggende: Geeft ook mij deze macht, opdat, zo wien ik de handen opleg, hij den Heiligen Geest ontvange.",
                     "notes": [
                         {
@@ -10015,7 +10015,7 @@
                 {
                     "verse": 6,
                     "text": "En hij, bevend en verbijsterd, zei: Heere, wat wilt U, dat ik doen zal? En de Heere zei tot hem: Sta op, en ga in de stad, en u zal daar gezegd worden, wat u doen moet.",
-                    "html": "En hij, bevend en verbijsterd, zei: <span class=\"direct-speech\"><i>Heere, <sup class=\"note-marker\" data-note=\"f\">f</sup>wat wilt U, dat ik doen zal?</i></span> En de Heere zei tot hem: <span class=\"god-speaks\"><i>Sta op, en ga in de stad, en u zal daar gezegd worden, <sup class=\"note-marker\" data-note=\"11\">11</sup>wat u doen moet.</i></span>",
+                    "html": "En hij, bevend en verbijsterd, zei: <span class=\"direct-speech\"><i>Heere, <sup class=\"note-marker\" data-note=\"f\">f</sup>wat wilt U, dat ik doen zal?</i></span> En de Heere <span class=\"ov-added\">zei</span> tot hem: <span class=\"god-speaks\"><i>Sta op, en ga in de stad, en u zal daar gezegd worden, <sup class=\"note-marker\" data-note=\"11\">11</sup>wat u doen moet.</i></span>",
                     "sv1888": "En hij, bevende en verbaasd zijnde, zeide: Heere, wat wilt Gij, dat ik doen zal? En de Heere zeide tot hem: Sta op, en ga in de stad, en u zal aldaar gezegd worden, wat gij doen moet.",
                     "notes": [
                         {
@@ -10150,7 +10150,7 @@
                 {
                     "verse": 11,
                     "text": "En de Heere zei tot hem: Sta op, en ga in de straat, genaamd de Rechte, en vraag in het huis van Judas naar een, met de naam Saulus, van Tarsen; want zie, hij bidt.",
-                    "html": "En de Heere zei tot hem: <span class=\"god-speaks\"><i>Sta op, en ga in de straat, genaamd de Rechte, en vraag in het huis van Judas naar een, met de naam Saulus, <sup class=\"note-marker\" data-note=\"h\">h</sup>van <sup class=\"note-marker\" data-note=\"19\">19</sup>Tarsen; want zie, hij bidt.</i></span>",
+                    "html": "En de Heere <span class=\"ov-added\">zei</span> tot hem: <span class=\"god-speaks\"><i>Sta op, en ga in de straat, genaamd de Rechte, en vraag in het huis van Judas naar een, met de naam Saulus, <sup class=\"note-marker\" data-note=\"h\">h</sup>van <sup class=\"note-marker\" data-note=\"19\">19</sup>Tarsen; want zie, hij bidt.</i></span>",
                     "sv1888": "En de Heere zeide tot hem: Sta op, en ga in de straat, genaamd de Rechte, en vraag in het huis van Judas naar een, met name Saulus, van Tarsen; want zie, hij bidt.",
                     "notes": [
                         {
@@ -11842,7 +11842,7 @@
                 {
                     "verse": 38,
                     "text": "Wat betreft Jezus van Nazareth, hoe Hem God gezalfd heeft met de Heilige Geest en met kracht; Die het land doorgegaan is, en goeddeed, en allen genas, die door de duivel overweldigd waren; want God was met Hem.",
-                    "html": "<span class=\"direct-speech\"><i>Wat betreft Jezus van Nazareth, <sup class=\"note-marker\" data-note=\"n\">n</sup>hoe Hem God <sup class=\"note-marker\" data-note=\"39\">39</sup>gezalfd heeft met de Heilige Geest en met kracht; Die het land doorgegaan is, en goeddeed, en allen genas, die door de duivel overweldigd waren; want <sup class=\"note-marker\" data-note=\"40\">40</sup>God was met Hem.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Wat betreft Jezus van Nazareth, <sup class=\"note-marker\" data-note=\"n\">n</sup>hoe Hem God <sup class=\"note-marker\" data-note=\"39\">39</sup>gezalfd heeft met de Heilige Geest en met kracht; Die <span class=\"ov-added\">het land</span> doorgegaan is, en goeddeed, en allen genas, die door de duivel overweldigd waren; want <sup class=\"note-marker\" data-note=\"40\">40</sup>God was met Hem.</i></span>",
                     "sv1888": "Belangende Jezus van Nazareth, hoe Hem God gezalfd heeft met den Heiligen Geest en met kracht; Welke het land doorgegaan is, goeddoende, en genezende allen, die van den duivel overweldigd waren; want God was met Hem.",
                     "notes": [
                         {
@@ -11950,7 +11950,7 @@
                 {
                     "verse": 41,
                     "text": "Niet aan al het volk, maar de getuigen die door God tevoren gekozen waren, ons namelijk, die met Hem gegeten en gedronken hebben, nadat Hij uit de doden opgestaan was.",
-                    "html": "<span class=\"direct-speech\"><i>Niet aan al het volk, maar de getuigen die door God <sup class=\"note-marker\" data-note=\"41\">41</sup>tevoren gekozen waren, ons namelijk, die met Hem gegeten en gedronken hebben, nadat Hij uit de doden opgestaan was.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Niet aan al het volk, maar de getuigen die door God <sup class=\"note-marker\" data-note=\"41\">41</sup>tevoren gekozen waren, ons <span class=\"ov-added\">namelijk</span>, die met Hem gegeten en gedronken hebben, nadat Hij uit de doden opgestaan was.</i></span>",
                     "sv1888": "Niet al den volke, maar den getuigen, die van God te voren verkoren waren, ons namelijk, die met Hem gegeten en gedronken hebben, nadat Hij uit de doden opgestaan was.",
                     "notes": [
                         {
@@ -12728,7 +12728,7 @@
                 {
                     "verse": 19,
                     "text": "Degenen nu die verstrooid waren door de verdrukking die over Stefanus was gekomen, gingen het land door tot Fenicië toe, en Cyprus, en Antiochië, en spraken tot niemand het Woord, dan alleen tot de Joden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup>Degenen nu die verstrooid waren door de verdrukking die <sup class=\"note-marker\" data-note=\"12\">12</sup>over Stefanus was gekomen, gingen het land door tot <sup class=\"note-marker\" data-note=\"13\">13</sup>Fenicië toe, en <sup class=\"note-marker\" data-note=\"14\">14</sup>Cyprus, en <sup class=\"note-marker\" data-note=\"15\">15</sup>Antiochië, en spraken tot niemand het Woord, dan <sup class=\"note-marker\" data-note=\"16\">16</sup>alleen tot de Joden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup>Degenen nu die verstrooid waren door de verdrukking die <sup class=\"note-marker\" data-note=\"12\">12</sup>over Stefanus was gekomen, gingen <span class=\"ov-added\">het land</span> door tot <sup class=\"note-marker\" data-note=\"13\">13</sup>Fenicië toe, en <sup class=\"note-marker\" data-note=\"14\">14</sup>Cyprus, en <sup class=\"note-marker\" data-note=\"15\">15</sup>Antiochië, en spraken tot niemand het Woord, dan <sup class=\"note-marker\" data-note=\"16\">16</sup>alleen tot de Joden.",
                     "sv1888": "Degenen nu, die verstrooid waren door de verdrukking, die over Stefanus geschied was, gingen het land door tot Fenicië toe, en Cyprus, en Antiochië, tot niemand het Woord sprekende, dan alleen tot de Joden.",
                     "notes": [
                         {
@@ -12857,7 +12857,7 @@
                 {
                     "verse": 22,
                     "text": "En het gerucht van hen kwam tot de oren van de Gemeente die te Jeruzalem was; en zij zonden Barnabas uit, dat hij het land doorging tot Antiochië toe.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"22\">22</sup>het gerucht van hen <sup class=\"note-marker\" data-note=\"23\">23</sup>kwam tot de oren van de Gemeente die te Jeruzalem was; en zij zonden <sup class=\"note-marker\" data-note=\"24\">24</sup>Barnabas uit, dat hij het land doorging tot Antiochië toe.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"22\">22</sup>het gerucht van hen <sup class=\"note-marker\" data-note=\"23\">23</sup>kwam tot de oren van de Gemeente die te Jeruzalem was; en zij zonden <sup class=\"note-marker\" data-note=\"24\">24</sup>Barnabas uit, dat hij <span class=\"ov-added\">het land</span> doorging tot Antiochië toe.",
                     "sv1888": "En het gerucht van hen kwam tot de oren der Gemeente, die te Jeruzalem was; en zij zonden Barnabas uit, dat hij het land doorging tot Antiochië toe.",
                     "notes": [
                         {
@@ -13014,8 +13014,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "En één uit hen, met de naam Agabus, stond op, en gaf te kennen door de Geest, dat er een grote hongersnood zou wezen over heel de wereld; die ook gekomen is onder de keizer Claudius.",
-                    "html": "En één uit hen, met de naam <sup class=\"note-marker\" data-note=\"n\">n</sup>Agabus, stond op, en <sup class=\"note-marker\" data-note=\"30\">30</sup>gaf te kennen door de Geest, dat er een grote hongersnood zou wezen over heel de wereld; die ook gekomen is <sup class=\"note-marker\" data-note=\"31\">31</sup>onder de keizer Claudius.",
+                    "text": "En één uit hen, met de naam Agabus, stond op, en gaf te kennen door de Geest, dat er een grote hongersnood zou zijn over heel de wereld; die ook gekomen is onder de keizer Claudius.",
+                    "html": "En één uit hen, met de naam <sup class=\"note-marker\" data-note=\"n\">n</sup>Agabus, stond op, en <sup class=\"note-marker\" data-note=\"30\">30</sup>gaf te kennen door de Geest, dat er een grote hongersnood zou zijn over heel de wereld; die ook gekomen is <sup class=\"note-marker\" data-note=\"31\">31</sup>onder de keizer Claudius.",
                     "sv1888": "En een uit hen, met name Agabus, stond op, en gaf te kennen door den Geest, dat er een grote hongersnood zou wezen over de gehele wereld; dewelke ook gekomen is onder den keizer Claudius.",
                     "notes": [
                         {
@@ -13050,7 +13050,7 @@
                 {
                     "verse": 29,
                     "text": "En naar gelang een ieder van de discipelen vermocht, besloot elk van hen iets te sturen voor de hulp aan de broeders die in Judea woonden.",
-                    "html": "En naar gelang een ieder van <sup class=\"note-marker\" data-note=\"32\">32</sup>de discipelen vermocht, besloot elk van hen iets te sturen voor <sup class=\"note-marker\" data-note=\"33\">33</sup>de hulp aan de broeders die in Judea woonden.",
+                    "html": "En naar gelang een ieder van <sup class=\"note-marker\" data-note=\"32\">32</sup>de discipelen vermocht, besloot elk van hen <span class=\"ov-added\">iets</span> te sturen voor <sup class=\"note-marker\" data-note=\"33\">33</sup>de hulp aan de broeders die in Judea woonden.",
                     "sv1888": "En naardat een iegelijk der discipelen vermocht, besloot elk van hen iets te zenden ten dienste der broederen, die in Judea woonden.",
                     "notes": [
                         {
@@ -13374,7 +13374,7 @@
                 {
                     "verse": 12,
                     "text": "En toen hij alles overlegd had, ging hij naar het huis van Maria, de moeder van Johannes, die bijgenaamd was Markus, waar velen samenvergaderd waren en baden.",
-                    "html": "En toen hij alles overlegd <sup class=\"note-marker\" data-note=\"f\">f</sup>had, ging hij naar het huis van Maria, de moeder van Johannes, die bijgenaamd was <sup class=\"note-marker\" data-note=\"15\">15</sup>Markus, waar velen samenvergaderd waren en baden.",
+                    "html": "En toen hij <span class=\"ov-added\">alles</span> overlegd <sup class=\"note-marker\" data-note=\"f\">f</sup>had, ging hij naar het huis van Maria, de moeder van Johannes, die bijgenaamd was <sup class=\"note-marker\" data-note=\"15\">15</sup>Markus, waar velen samenvergaderd waren en baden.",
                     "sv1888": "En als hij alles overlegd had, ging hij naar het huis van Maria, de moeder van Johannes, die toegenaamd was Markus, alwaar velen samenvergaderd en biddende waren.",
                     "notes": [
                         {
@@ -13402,8 +13402,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "En toen Petrus aan de deur van de voorpoort klopte, kwam een dienstmaagd voor om te luisteren, met de naam Rhode.",
-                    "html": "En toen Petrus aan de deur <sup class=\"note-marker\" data-note=\"16\">16</sup>van de voorpoort klopte, kwam <sup class=\"note-marker\" data-note=\"17\">17</sup>een dienstmaagd voor om te <sup class=\"note-marker\" data-note=\"18\">18</sup>luisteren, met de naam Rhode.",
+                    "text": "En toen Petrus aan de deur van de voorpoort klopte, kwam een dienares voor om te luisteren, met de naam Rhode.",
+                    "html": "En toen Petrus aan de deur <sup class=\"note-marker\" data-note=\"16\">16</sup>van de voorpoort klopte, kwam <sup class=\"note-marker\" data-note=\"17\">17</sup>een dienares voor om te <sup class=\"note-marker\" data-note=\"18\">18</sup>luisteren, met de naam Rhode.",
                     "sv1888": "En als Petrus aan de deur van de voorpoort klopte, kwam een dienstmaagd voor om te luisteren, met name Rhode.",
                     "notes": [
                         {
@@ -13625,8 +13625,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "En meteen sloeg hem een engel van de Heere, daarom dat hij God de eer niet gaf; en hij werd van de wormen gegeten, en gaf de geest.",
-                    "html": "En meteen sloeg hem een engel van de Heere, daarom <sup class=\"note-marker\" data-note=\"34\">34</sup>dat hij God de eer niet gaf; en hij werd van de wormen gegeten, en gaf de geest.",
+                    "text": "En meteen sloeg hem een engel van de Heere, omdat hij God de eer niet gaf; en hij werd van de wormen gegeten, en gaf de geest.",
+                    "html": "En meteen sloeg hem een engel van de Heere, <sup class=\"note-marker\" data-note=\"34\">34</sup>omdat hij God de eer niet gaf; en hij werd van de wormen gegeten, en gaf de geest.",
                     "sv1888": "En van stonde aan sloeg hem een engel des Heeren, daarom dat hij Gode de eer niet gaf; en hij werd van de wormen gegeten, en gaf den geest.",
                     "notes": [
                         {
@@ -14138,7 +14138,7 @@
                 {
                     "verse": 13,
                     "text": "En Paulus, en die met hem waren, voeren van Pafos af, en kwamen te Perge, een stad in Pamfylië. Maar Johannes scheidde van hen, en keerde terug naar Jeruzalem.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"17\">17</sup>Paulus, en die met hem waren, voeren van Pafos af, en kwamen te Perge, een stad in <sup class=\"note-marker\" data-note=\"18\">18</sup>Pamfylië. <sup class=\"note-marker\" data-note=\"i\">i</sup>Maar <sup class=\"note-marker\" data-note=\"19\">19</sup>Johannes scheidde van hen, en <sup class=\"note-marker\" data-note=\"20\">20</sup>keerde terug naar Jeruzalem.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"17\">17</sup>Paulus, en die met hem waren, voeren van Pafos af, en kwamen te Perge, <span class=\"ov-added\">een stad</span> in <sup class=\"note-marker\" data-note=\"18\">18</sup>Pamfylië. <sup class=\"note-marker\" data-note=\"i\">i</sup>Maar <sup class=\"note-marker\" data-note=\"19\">19</sup>Johannes scheidde van hen, en <sup class=\"note-marker\" data-note=\"20\">20</sup>keerde terug naar Jeruzalem.",
                     "sv1888": "En Paulus, en die met hem waren, van Pafos afgevaren zijnde, kwamen te Perge, een stad in Pamfylië. Maar Johannes, van hen scheidende, keerde weder naar Jeruzalem.",
                     "notes": [
                         {
@@ -14185,7 +14185,7 @@
                 {
                     "verse": 14,
                     "text": "En zij gingen van Perge het land door, en kwamen te Antiochië, een stad in Pisidië; en zij gingen in de synagoge op de dag van de sabbat, en zaten neer.",
-                    "html": "En zij gingen van Perge het land door, en kwamen te Antiochië, een stad <sup class=\"note-marker\" data-note=\"21\">21</sup>in Pisidië; en zij gingen in de synagoge op de dag van de sabbat, en zaten neer.",
+                    "html": "En zij gingen van Perge het land door, en kwamen te Antiochië, <span class=\"ov-added\">een stad</span> <sup class=\"note-marker\" data-note=\"21\">21</sup>in Pisidië; en zij gingen in de synagoge op de dag van de sabbat, en zaten neer.",
                     "sv1888": "En zij, van Perge het land doorgaande, kwamen te Antiochië, een stad in Pisidië; en gegaan zijnde in de synagoge op den dag des sabbats, zaten zij neder.",
                     "notes": [
                         {
@@ -14578,7 +14578,7 @@
                 {
                     "verse": 25,
                     "text": "Maar toen Johannes de loop vervulde, zei hij: Wie denkt u, dat ik ben? Ik ben de Christus niet; maar zie, Hij komt na mij, Wie ik niet waardig ben de schoenen van Zijn voeten te ontbinden.",
-                    "html": "<span class=\"direct-speech\"><i>Maar toen Johannes de loop <sup class=\"note-marker\" data-note=\"33\">33</sup>vervulde, zei hij: <span class=\"direct-speech\"><i>Wie denkt u, dat ik ben? <sup class=\"note-marker\" data-note=\"v\">v</sup>Ik ben de Christus niet; maar zie, Hij komt na mij, <sup class=\"note-marker\" data-note=\"x\">x</sup>Wie ik niet waardig ben de schoenen van Zijn voeten te ontbinden.</i></span></i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Maar toen Johannes de loop <sup class=\"note-marker\" data-note=\"33\">33</sup>vervulde, zei hij: <span class=\"direct-speech\"><i>Wie denkt u, dat ik ben? <sup class=\"note-marker\" data-note=\"v\">v</sup>Ik ben <span class=\"ov-added\">de Christus</span> niet; maar zie, Hij komt na mij, <sup class=\"note-marker\" data-note=\"x\">x</sup>Wie ik niet waardig ben de schoenen van Zijn voeten te ontbinden.</i></span></i></span>",
                     "sv1888": "Doch als Johannes den loop vervulde, zeide hij: Wien meent gijlieden, dat ik ben? Ik ben de Christus niet; maar ziet, Hij komt na mij, Wien ik niet waardig ben de schoenen Zijner voeten te ontbinden.",
                     "notes": [
                         {
@@ -15087,7 +15087,7 @@
                 {
                     "verse": 35,
                     "text": "Waarom hij ook in een andere psalm zegt: U zult Uw Heilige niet overgeven, om verderving te zien.",
-                    "html": "<span class=\"direct-speech\"><i>Waarom hij ook in een andere psalm <sup class=\"note-marker\" data-note=\"f\">f</sup>zegt: <span class=\"god-speaks\"><i>U zult <sup class=\"note-marker\" data-note=\"47\">47</sup>Uw Heilige niet overgeven, om verderving te zien.</i></span></i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Waarom hij ook in een andere <span class=\"ov-added\">psalm</span> <sup class=\"note-marker\" data-note=\"f\">f</sup>zegt: <span class=\"god-speaks\"><i>U zult <sup class=\"note-marker\" data-note=\"47\">47</sup>Uw Heilige niet overgeven, om verderving te zien.</i></span></i></span>",
                     "sv1888": "Waarom hij ook in een anderen psalm zegt: Gij zult Uw Heilige niet over geven, om verderving te zien.",
                     "notes": [
                         {
@@ -17152,7 +17152,7 @@
                 {
                     "verse": 22,
                     "text": "Toen heeft het de apostelen en de ouderlingen, met heel de gemeente, goed gedacht, enige mannen uit zich te verkiezen, en met Paulus en Barnabas te zenden naar Antiochië: namelijk Judas, die bijgenaamd wordt Barsabas, en Silas, mannen die voorgangers waren onder de broeders.",
-                    "html": "Toen heeft het de apostelen en de ouderlingen, <sup class=\"note-marker\" data-note=\"52\">52</sup>met heel de gemeente, goed gedacht, enige mannen uit zich te verkiezen, en met Paulus en Barnabas te zenden naar Antiochië: namelijk Judas, die bijgenaamd wordt Barsabas, en <sup class=\"note-marker\" data-note=\"53\">53</sup>Silas, mannen die <sup class=\"note-marker\" data-note=\"54\">54</sup>voorgangers waren onder de broeders.",
+                    "html": "Toen heeft het de apostelen en de ouderlingen, <sup class=\"note-marker\" data-note=\"52\">52</sup>met heel de gemeente, goed gedacht, <span class=\"ov-added\">enige</span> mannen uit zich te verkiezen, en met Paulus en Barnabas te zenden naar Antiochië: namelijk Judas, die bijgenaamd wordt Barsabas, en <sup class=\"note-marker\" data-note=\"53\">53</sup>Silas, mannen die <sup class=\"note-marker\" data-note=\"54\">54</sup>voorgangers waren onder de broeders.",
                     "sv1888": "Toen heeft het den apostelen en den ouderlingen, met de gehele Gemeente, goed gedacht, enige mannen uit zich te verkiezen, en met Paulus en Barnabas te zenden naar Antiochië: namelijk Judas, die toegenaamd wordt Barsabas, en Silas, mannen, die voorgangers waren onder de broeders.",
                     "notes": [
                         {
@@ -17179,7 +17179,7 @@
                 {
                     "verse": 23,
                     "text": "En zij schreven door hen dit navolgende: De apostelen, en de ouderlingen, en de broeders wensen de broeders uit de heidenen, die in Antiochië, en Syrië, en Cilicië zijn, zaligheid.",
-                    "html": "En zij schreven <sup class=\"note-marker\" data-note=\"55\">55</sup>door hen dit navolgende: <span class=\"direct-speech\"><i>De apostelen, en de ouderlingen, en <sup class=\"note-marker\" data-note=\"56\">56</sup>de broeders wensen de broeders uit de heidenen, die in Antiochië, en Syrië, en Cilicië zijn, <sup class=\"note-marker\" data-note=\"57\">57</sup>zaligheid.</i></span>",
+                    "html": "En zij schreven <sup class=\"note-marker\" data-note=\"55\">55</sup>door hen dit navolgende: <span class=\"direct-speech\"><i>De apostelen, en de ouderlingen, en <sup class=\"note-marker\" data-note=\"56\">56</sup>de broeders <span class=\"ov-added\">wensen</span> de broeders uit de heidenen, die in Antiochië, en Syrië, en Cilicië zijn, <sup class=\"note-marker\" data-note=\"57\">57</sup>zaligheid.</i></span>",
                     "sv1888": "En zij schreven door hen dit navolgende: De apostelen, en de ouderlingen, en de broeders wensen den broederen uit de heidenen, die in Antiochië, en Syrië, en Cilicië zijn, zaligheid.",
                     "notes": [
                         {
@@ -17477,7 +17477,7 @@
                 {
                     "verse": 33,
                     "text": "En toen zij daar een tijd lang vertoefd hadden, lieten hen de broeders weer gaan met vrede, tot de apostelen.",
-                    "html": "En toen zij daar <sup class=\"note-marker\" data-note=\"75\">75</sup>een tijd lang <sup class=\"note-marker\" data-note=\"76\">76</sup>vertoefd hadden, lieten hen de broeders weer gaan <sup class=\"note-marker\" data-note=\"77\">77</sup>met vrede, <sup class=\"note-marker\" data-note=\"78\">78</sup>tot de apostelen.",
+                    "html": "En toen zij daar <sup class=\"note-marker\" data-note=\"75\">75</sup>een tijd <span class=\"ov-added\">lang</span> <sup class=\"note-marker\" data-note=\"76\">76</sup>vertoefd hadden, lieten hen de broeders weer gaan <sup class=\"note-marker\" data-note=\"77\">77</sup>met vrede, <sup class=\"note-marker\" data-note=\"78\">78</sup>tot de apostelen.",
                     "sv1888": "En als zij daar een tijd lang vertoefd hadden, lieten hen de broeders wederom gaan met vrede, tot de apostelen.",
                     "notes": [
                         {
@@ -17690,7 +17690,7 @@
         },
         {
             "chapter": 16,
-            "summary": "1 Wanneer Paulus te Derbe en Lystre gekomen is, besnijdt hij Timotheüs, en neemt hem mee op reis, 4 en geeft de gemeenten waar hij doorheen reist de opdracht de verordeningen van de apostelen te onderhouden. 6 Hij wordt door de Heilige Geest verhinderd het Evangelie in Azië en Mysië te prediken, 9 en wordt door een visioen naar Macedonië geroepen. 13 Hij predikt buiten Filippi, waar Lydia, die hem hoort, in Christus gelooft, en met haar huisgezin gedoopt wordt. 16 Hij drijft een waarzeggende geest uit een dienstmaagd. 19 Waarover hij en Silas door de heren van de dienstmaagd bij de overheden worden beschuldigd, 22 en door de hoofdmannen gegeseld en in de gevangenis geworpen, 25 die door een aardbeving 's nachts geopend wordt. 27 Wanneer de gevangenbewaarder hiervan ontwaakt, wil hij zichzelf doden, 28 maar door Paulus' toespraak en onderrichting gelooft hij in Christus, wordt met de zijnen gedoopt, en bewijst hun alle vriendschap. 35 De hoofdmannen bevelen door hun boden dat men hen zal vrijlaten. 37 Maar Paulus beroept zich op zijn Romeins burgerschap, en wil door henzelf uitgeleid worden, 39 wat daarna gebeurt, en zij vertrekken vandaar.",
+            "summary": "1 Wanneer Paulus te Derbe en Lystre gekomen is, besnijdt hij Timotheüs, en neemt hem mee op reis, 4 en geeft de gemeenten waar hij doorheen reist de opdracht de verordeningen van de apostelen te onderhouden. 6 Hij wordt door de Heilige Geest verhinderd het Evangelie in Azië en Mysië te prediken, 9 en wordt door een visioen naar Macedonië geroepen. 13 Hij predikt buiten Filippi, waar Lydia, die hem hoort, in Christus gelooft, en met haar huisgezin gedoopt wordt. 16 Hij drijft een waarzeggende geest uit een dienares. 19 Waarover hij en Silas door de heren van de dienares bij de overheden worden beschuldigd, 22 en door de hoofdmannen gegeseld en in de gevangenis geworpen, 25 die door een aardbeving 's nachts geopend wordt. 27 Wanneer de gevangenbewaarder hiervan ontwaakt, wil hij zichzelf doden, 28 maar door Paulus' toespraak en onderrichting gelooft hij in Christus, wordt met de zijnen gedoopt, en bewijst hun alle vriendschap. 35 De hoofdmannen bevelen door hun boden dat men hen zal vrijlaten. 37 Maar Paulus beroept zich op zijn Romeins burgerschap, en wil door henzelf uitgeleid worden, 39 wat daarna gebeurt, en zij vertrekken vandaar.",
             "headings": [
                 {
                     "verse": 1,
@@ -18200,8 +18200,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Toen wij op weg waren naar het gebed, ontmoette ons een dienstmaagd die een waarzeggende geest had, die haar heren grote winst toebracht met waarzeggen.",
-                    "html": "Toen wij op weg waren <sup class=\"note-marker\" data-note=\"41\">41</sup>naar het gebed, ontmoette ons een <sup class=\"note-marker\" data-note=\"42\">42</sup>dienstmaagd<sup class=\"note-marker\" data-note=\"f\">f</sup> die <sup class=\"note-marker\" data-note=\"43\">43</sup>een waarzeggende geest had, die haar heren <sup class=\"note-marker\" data-note=\"g\">g</sup>grote winst toebracht met waarzeggen.",
+                    "text": "Toen wij op weg waren naar het gebed, ontmoette ons een dienares die een waarzeggende geest had, die haar heren grote winst toebracht met waarzeggen.",
+                    "html": "Toen wij op weg waren <sup class=\"note-marker\" data-note=\"41\">41</sup>naar het gebed, ontmoette ons een <sup class=\"note-marker\" data-note=\"42\">42</sup>dienares<sup class=\"note-marker\" data-note=\"f\">f</sup> die <sup class=\"note-marker\" data-note=\"43\">43</sup>een waarzeggende geest had, die haar heren <sup class=\"note-marker\" data-note=\"g\">g</sup>grote winst toebracht met waarzeggen.",
                     "sv1888": "En het geschiedde, als wij tot het gebed heengingen, dat een zekere dienstmaagd, hebbende een waarzeggenden geest, ons ontmoette, welke haar heren groot gewin toebracht met waarzeggen.",
                     "notes": [
                         {
@@ -18213,7 +18213,7 @@
                         {
                             "marker": "42",
                             "kind": "explanatory",
-                            "text": "Grieks, Paidiske; dat in het algemeen een meisje betekent, Hand. 12:13, maar hier een dienstmaagd of slavin, want er wordt van haar heren gesproken, vers 19.",
+                            "text": "Grieks, Paidiske; dat in het algemeen een meisje betekent, Hand. 12:13, maar hier een dienares of slavin, want er wordt van haar heren gesproken, vers 19.",
                             "sv1888": "Grieks Paidiske; hetwelk in het algemeen een meisje betekent, Hand. 12:13, maar hier ene dienstmaagd of slavin, want er wordt van hare heren gesproken, vers 19. Handelingen 12:13: En als Petrus aan de deur van de voorpoort klopte, kwam een dienstmaagd voor om te luisteren, met name Rhode. Handelingen 16:19: Als nu de heren van dezelve zagen, dat de hoop huns gewins weg was, grepen zij Paulus en Silas, en trokken hen naar de markt voor de oversten."
                         },
                         {
@@ -18483,8 +18483,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Die, toen hij zulk een gebod ontvangen had, wierp hen in de binnenste kerker, en verzekerde hun voeten in de stok.",
-                    "html": "Die, toen hij zulk een gebod ontvangen had, wierp hen in de binnenste kerker, en verzekerde hun voeten in de <sup class=\"note-marker\" data-note=\"60\">60</sup>stok.",
+                    "text": "Die, toen hij zo'n gebod ontvangen had, wierp hen in de binnenste kerker, en verzekerde hun voeten in de stok.",
+                    "html": "Die, toen hij zo'n gebod ontvangen had, wierp hen in de binnenste kerker, en verzekerde hun voeten in de <sup class=\"note-marker\" data-note=\"60\">60</sup>stok.",
                     "sv1888": "Dewelke, zulk een gebod ontvangen hebbende, wierp hen in den binnensten kerker, en verzekerde hun voeten in den stok.",
                     "notes": [
                         {
@@ -18884,7 +18884,7 @@
                 {
                     "verse": 40,
                     "text": "En toen zij uitgegaan waren uit de gevangenis, gingen zij in tot Lydia; en toen zij de broeders gezien hadden, troostten zij hen en vertrokken uit de stad.",
-                    "html": "En toen zij uitgegaan waren uit de gevangenis, gingen zij in <sup class=\"note-marker\" data-note=\"81\">81</sup>tot Lydia; en toen zij de broeders gezien hadden, <sup class=\"note-marker\" data-note=\"82\">82</sup>troostten <sup class=\"note-marker\" data-note=\"83\">83</sup>zij hen en vertrokken uit de stad.",
+                    "html": "En toen zij uitgegaan waren uit de gevangenis, gingen zij in <sup class=\"note-marker\" data-note=\"81\">81</sup>tot Lydia; en toen zij de broeders gezien hadden, <sup class=\"note-marker\" data-note=\"82\">82</sup>troostten <sup class=\"note-marker\" data-note=\"83\">83</sup>zij hen en vertrokken uit <span class=\"ov-added\">de stad</span>.",
                     "sv1888": "En uitgegaan zijnde uit de gevangenis, gingen zij in tot Lydia; en de broeders gezien hebbende, vertroostten zij dezelve, en gingen uit de stad.",
                     "notes": [
                         {
@@ -19149,7 +19149,7 @@
                 {
                     "verse": 7,
                     "text": "Die Jason in zijn huis genomen heeft; en al dezen doen tegen de geboden van de keizer, en zeggen, dat er een andere Koning is, namelijk een Jezus.",
-                    "html": "<span class=\"direct-speech\"><i>Die Jason in zijn huis genomen heeft; en al dezen doen tegen de <sup class=\"note-marker\" data-note=\"19\">19</sup>geboden van de <sup class=\"note-marker\" data-note=\"d\">d</sup>keizer, en zeggen, dat er <sup class=\"note-marker\" data-note=\"20\">20</sup>een andere Koning is, namelijk een Jezus.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Die Jason in <span class=\"ov-added\">zijn huis</span> genomen heeft; en al dezen doen tegen de <sup class=\"note-marker\" data-note=\"19\">19</sup>geboden van de <sup class=\"note-marker\" data-note=\"d\">d</sup>keizer, en zeggen, dat er <sup class=\"note-marker\" data-note=\"20\">20</sup>een andere Koning is, namelijk een Jezus.</i></span>",
                     "sv1888": "Welke Jason in zijn huis genomen heeft; en alle dezen doen tegen de geboden des keizers, zeggende, dat er een andere Koning is, namelijk een Jezus.",
                     "notes": [
                         {
@@ -19451,7 +19451,7 @@
                 {
                     "verse": 18,
                     "text": "En sommigen van de Epikureïsche en Stoïsche wijsgeren streden met hem; en sommigen zeiden: Wat wil toch deze praatjesmaker zeggen? Maar anderen zeiden: Hij schijnt een verkondiger te zijn van vreemde goden; omdat hij hun Jezus en de opstanding verkondigde.",
-                    "html": "En sommigen van de <sup class=\"note-marker\" data-note=\"38\">38</sup>Epikureïsche en <sup class=\"note-marker\" data-note=\"39\">39</sup>Stoïsche wijsgeren streden met hem; en sommigen zeiden: <span class=\"direct-speech\"><i>Wat wil toch deze <sup class=\"note-marker\" data-note=\"40\">40</sup>praatjesmaker zeggen?</i></span> Maar anderen zeiden: <span class=\"direct-speech\"><i>Hij schijnt een verkondiger te zijn van vreemde goden;</i></span> omdat hij hun Jezus en de opstanding <sup class=\"note-marker\" data-note=\"41\">41</sup>verkondigde.",
+                    "html": "En sommigen van de <sup class=\"note-marker\" data-note=\"38\">38</sup>Epikureïsche en <sup class=\"note-marker\" data-note=\"39\">39</sup>Stoïsche wijsgeren streden met hem; en sommigen zeiden: <span class=\"direct-speech\"><i>Wat wil toch deze <sup class=\"note-marker\" data-note=\"40\">40</sup>praatjesmaker zeggen?</i></span> Maar anderen <span class=\"ov-added\">zeiden</span>: <span class=\"direct-speech\"><i>Hij schijnt een verkondiger te zijn van vreemde goden;</i></span> omdat hij hun Jezus en de opstanding <sup class=\"note-marker\" data-note=\"41\">41</sup>verkondigde.",
                     "sv1888": "En sommigen van de Epikureische en Stoische wijsgeren streden met hem; en sommigen zeiden: Wat wil toch deze klapper zeggen? Maar anderen zeiden: Hij schijnt een verkondiger te zijn van vreemde goden; omdat hij hun Jezus en de opstanding verkondigde.",
                     "notes": [
                         {
@@ -19484,7 +19484,7 @@
                 {
                     "verse": 19,
                     "text": "En zij namen hem, en brachten hem op de plaats, genaamd Areopagus, en zeiden: Kunnen wij niet weten, welke deze nieuwe leer zij, waar u van spreekt?",
-                    "html": "En zij namen hem, en brachten hem op de plaats, genaamd <sup class=\"note-marker\" data-note=\"42\">42</sup>Areopagus, en zeiden: <span class=\"direct-speech\"><i>Kunnen wij niet weten, welke deze nieuwe leer zij, waar u van spreekt?</i></span>",
+                    "html": "En zij namen hem, en brachten hem op de <span class=\"ov-added\">plaats, genaamd</span> <sup class=\"note-marker\" data-note=\"42\">42</sup>Areopagus, en zeiden: <span class=\"direct-speech\"><i>Kunnen wij niet weten, welke deze nieuwe leer zij, waar u van spreekt?</i></span>",
                     "sv1888": "En zij namen hem, en brachten hem op de plaats, genaamd Areopagus, zeggende: Kunnen wij niet weten, welke deze nieuwe leer zij, daar gij van spreekt?",
                     "notes": [
                         {
@@ -19535,7 +19535,7 @@
                 {
                     "verse": 22,
                     "text": "En Paulus stond in het midden van de plaats, genaamd Areopagus, en zei: U mannen van Athene! ik merk dat u in alle opzichten zeer godsdienstig bent.",
-                    "html": "En Paulus stond in het midden van de plaats, genaamd Areopagus, en zei: <span class=\"direct-speech\"><i>U mannen van Athene! ik <sup class=\"note-marker\" data-note=\"46\">46</sup>merk dat u in alle opzichten zeer <sup class=\"note-marker\" data-note=\"47\">47</sup>godsdienstig bent.</i></span>",
+                    "html": "En Paulus stond in het midden van de <span class=\"ov-added\">plaats, genaamd</span> Areopagus, en zei: <span class=\"direct-speech\"><i>U mannen van Athene! ik <sup class=\"note-marker\" data-note=\"46\">46</sup>merk dat u in alle opzichten zeer <sup class=\"note-marker\" data-note=\"47\">47</sup>godsdienstig bent.</i></span>",
                     "sv1888": "En Paulus, staande in het midden van de plaats, genaamd Areopagus, zeide: Gij mannen van Athene! ik bemerke, dat gij alleszins gelijk als godsdienstiger zijt.",
                     "notes": [
                         {
@@ -20307,7 +20307,7 @@
                 {
                     "verse": 10,
                     "text": "Want Ik ben met u, en niemand zal de hand aan u leggen om u kwaad te doen; want Ik heb veel volk in deze stad.",
-                    "html": "<span class=\"god-speaks\"><i>Want Ik ben <sup class=\"note-marker\" data-note=\"21\">21</sup>met u, en niemand zal de hand aan u leggen om u kwaad te doen; want Ik heb <sup class=\"note-marker\" data-note=\"22\">22</sup>veel volk in deze stad.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Want Ik ben <sup class=\"note-marker\" data-note=\"21\">21</sup>met u, en niemand zal <span class=\"ov-added\">de hand</span> aan u leggen om u kwaad te doen; want Ik heb <sup class=\"note-marker\" data-note=\"22\">22</sup>veel volk in deze stad.</i></span>",
                     "sv1888": "Want Ik ben met u, en niemand zal de hand aan u leggen om u kwaad te doen; want Ik heb veel volks in deze stad.",
                     "notes": [
                         {
@@ -20385,7 +20385,7 @@
                 {
                     "verse": 14,
                     "text": "En toen Paulus zijn mond zou opendoen, zei Gallio tot de Joden: Zo er enig ongelijk, of kwaad stuk begaan was, o Joden, zo zou ik met reden u verdragen;",
-                    "html": "En toen Paulus <sup class=\"note-marker\" data-note=\"28\">28</sup>zijn mond zou opendoen, zei Gallio tot de Joden: <sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"direct-speech\"><i>Zo er enig ongelijk, of <sup class=\"note-marker\" data-note=\"29\">29</sup>kwaad stuk begaan was, o Joden, zo zou ik <sup class=\"note-marker\" data-note=\"30\">30</sup>met reden u <sup class=\"note-marker\" data-note=\"31\">31</sup>verdragen;</i></span>",
+                    "html": "En toen Paulus <sup class=\"note-marker\" data-note=\"28\">28</sup>zijn mond zou opendoen, zei Gallio tot de Joden: <sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"direct-speech\"><i>Zo er enig ongelijk, of <sup class=\"note-marker\" data-note=\"29\">29</sup>kwaad stuk <span class=\"ov-added\">begaan</span> was, o Joden, zo zou ik <sup class=\"note-marker\" data-note=\"30\">30</sup>met reden u <sup class=\"note-marker\" data-note=\"31\">31</sup>verdragen;</i></span>",
                     "sv1888": "En als Paulus zijn mond zou opendoen, zeide Gallio tot de Joden: Zo er enig ongelijk, of kwaad stuk begaan ware, o Joden, zo zou ik met reden ulieden verdragen;",
                     "notes": [
                         {
@@ -20495,7 +20495,7 @@
                 {
                     "verse": 18,
                     "text": "En toen Paulus er nog vele dagen gebleven was, nam hij afscheid van de broeders, en scheepte van daar naar Syrië; en Priscilla en Aquila met hem, nadat hij zijn hoofd te Kenchreën geschoren had; want hij had een gelofte gedaan.",
-                    "html": "En toen Paulus er nog vele dagen gebleven was, <sup class=\"note-marker\" data-note=\"38\">38</sup>nam hij afscheid van de broeders, en scheepte van daar <sup class=\"note-marker\" data-note=\"39\">39</sup>naar Syrië; en Priscilla en Aquila met hem, nadat hij <sup class=\"note-marker\" data-note=\"40\">40</sup>zijn hoofd <sup class=\"note-marker\" data-note=\"41\">41</sup>te Kenchreën <sup class=\"note-marker\" data-note=\"42\">42</sup><sup class=\"note-marker\" data-note=\"h\">h</sup>geschoren had; want hij had <sup class=\"note-marker\" data-note=\"43\">43</sup>een gelofte gedaan.",
+                    "html": "En toen Paulus er nog vele dagen gebleven was, <sup class=\"note-marker\" data-note=\"38\">38</sup>nam hij afscheid van de broeders, en scheepte van daar <sup class=\"note-marker\" data-note=\"39\">39</sup>naar Syrië; en Priscilla en Aquila met hem, nadat hij <sup class=\"note-marker\" data-note=\"40\">40</sup>zijn hoofd <sup class=\"note-marker\" data-note=\"41\">41</sup>te Kenchreën <sup class=\"note-marker\" data-note=\"42\">42</sup><sup class=\"note-marker\" data-note=\"h\">h</sup>geschoren had; want hij had <sup class=\"note-marker\" data-note=\"43\">43</sup>een gelofte <span class=\"ov-added\">gedaan</span>.",
                     "sv1888": "En als Paulus er nog vele dagen gebleven was, nam hij afscheid van de broederen, en scheepte van daar naar Syrië; en Priscilla en Aquila met hem, zijn hoofd te Kenchreën geschoren hebbende; want hij had een gelofte gedaan.",
                     "notes": [
                         {
@@ -21031,7 +21031,7 @@
                 {
                     "verse": 6,
                     "text": "En toen Paulus hun de handen opgelegd had, kwam de Heilige Geest op hen; en zij spraken met vreemde talen, en profeteerden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>En toen Paulus hun <sup class=\"note-marker\" data-note=\"11\">11</sup>de handen opgelegd had, kwam <sup class=\"note-marker\" data-note=\"12\">12</sup>de Heilige Geest op hen; en zij spraken met <sup class=\"note-marker\" data-note=\"13\">13</sup>vreemde talen, en <sup class=\"note-marker\" data-note=\"14\">14</sup>profeteerden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>En toen Paulus hun <sup class=\"note-marker\" data-note=\"11\">11</sup>de handen opgelegd had, kwam <sup class=\"note-marker\" data-note=\"12\">12</sup>de Heilige Geest op hen; en zij spraken met <sup class=\"note-marker\" data-note=\"13\">13</sup><span class=\"ov-added\">vreemde</span> talen, en <sup class=\"note-marker\" data-note=\"14\">14</sup>profeteerden.",
                     "sv1888": "En als Paulus hun de handen opgelegd had, kwam de Heilige Geest op hen; en zij spraken met vreemde talen, en profeteerden.",
                     "notes": [
                         {
@@ -21108,7 +21108,7 @@
                 {
                     "verse": 9,
                     "text": "Maar toen sommigen verhard werden, en ongehoorzaam waren, en kwaadspraken van de weg van de Heere voor de menigte, week hij van hen, en scheidde de discipelen af, en handelde dagelijks in de school van een zekere Tyrannus.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Maar toen sommigen verhard werden, en <sup class=\"note-marker\" data-note=\"16\">16</sup>ongehoorzaam waren, en kwaadspraken van de <sup class=\"note-marker\" data-note=\"17\">17</sup>weg van de Heere voor de menigte, week hij van hen, en scheidde de discipelen af, en handelde dagelijks in de school van een zekere <sup class=\"note-marker\" data-note=\"18\">18</sup>Tyrannus.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>Maar toen sommigen verhard werden, en <sup class=\"note-marker\" data-note=\"16\">16</sup>ongehoorzaam waren, en kwaadspraken van de <sup class=\"note-marker\" data-note=\"17\">17</sup>weg <span class=\"ov-added\">van de Heere</span> voor de menigte, week hij van hen, en scheidde de discipelen af, en handelde dagelijks in de school van een zekere <sup class=\"note-marker\" data-note=\"18\">18</sup>Tyrannus.",
                     "sv1888": "Maar als sommigen verhard werden, en ongehoorzaam waren, kwaadsprekende van den weg des Heeren voor de menigte, week hij van hen, en scheidde de discipelen af, dagelijks handelende in de school van zekeren Tyrannus.",
                     "notes": [
                         {
@@ -21469,7 +21469,7 @@
                 {
                     "verse": 22,
                     "text": "En toen hij naar Macedonië gezonden had twee van degenen die hem dienden, namelijk Timotheüs en Erastus, bleef hij zelf een tijd lang in Azië.",
-                    "html": "En toen hij naar Macedonië <sup class=\"note-marker\" data-note=\"43\">43</sup>gezonden had twee van degenen <sup class=\"note-marker\" data-note=\"44\">44</sup>die hem dienden, namelijk Timotheüs en Erastus, bleef hij zelf een tijd lang in Azië.",
+                    "html": "En toen hij naar Macedonië <sup class=\"note-marker\" data-note=\"43\">43</sup>gezonden had twee van degenen <sup class=\"note-marker\" data-note=\"44\">44</sup>die hem dienden, <span class=\"ov-added\">namelijk</span> Timotheüs en Erastus, bleef hij zelf een tijd <span class=\"ov-added\">lang</span> in Azië.",
                     "sv1888": "En als hij naar Macedonië gezonden had twee van degenen, die hem dienden, namelijk Timotheüs en Erastus, bleef hij zelf een tijd lang in Azië.",
                     "notes": [
                         {
@@ -21490,7 +21490,7 @@
                 {
                     "verse": 23,
                     "text": "Maar op diezelfde tijd ontstond er geen kleine opschudding, vanwege de weg van de Heere.",
-                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>Maar op diezelfde tijd ontstond er geen kleine opschudding, vanwege <sup class=\"note-marker\" data-note=\"45\">45</sup>de weg van de Heere.",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>Maar op diezelfde tijd ontstond er geen kleine opschudding, vanwege <sup class=\"note-marker\" data-note=\"45\">45</sup>de weg <span class=\"ov-added\">van de Heere</span>.",
                     "sv1888": "Maar op dienzelfden tijd ontstond er geen kleine beroerte, vanwege den weg des Heeren.",
                     "notes": [
                         {
@@ -21519,7 +21519,7 @@
                 {
                     "verse": 24,
                     "text": "Want één, met de naam Demetrius, een zilversmid, die kleine zilveren tempelen van Artemis maakte, bracht die van die kunst geen kleine winst toe;",
-                    "html": "Want één, met de naam Demetrius, <sup class=\"note-marker\" data-note=\"46\">46</sup>een zilversmid, die <sup class=\"note-marker\" data-note=\"47\">47</sup>kleine zilveren tempelen van Artemis maakte, <sup class=\"note-marker\" data-note=\"k\">k</sup>bracht die van die kunst geen kleine winst toe;",
+                    "html": "Want één, met de naam Demetrius, <sup class=\"note-marker\" data-note=\"46\">46</sup>een zilversmid, die <sup class=\"note-marker\" data-note=\"47\">47</sup><span class=\"ov-added\">kleine</span> zilveren tempelen van Artemis maakte, <sup class=\"note-marker\" data-note=\"k\">k</sup>bracht die van die kunst geen kleine winst toe;",
                     "sv1888": "Want een, met name Demetrius, een zilversmid, die kleine zilveren tempelen van Diana maakte, bracht dien van die kunst geen klein gewin toe;",
                     "notes": [
                         {
@@ -21737,8 +21737,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Zij riepen dan de een dit, de ander wat anders; want de vergadering was verward en het meerderdeel wist niet, om wat oorzaak zij samengekomen waren.",
-                    "html": "Zij riepen dan de een dit, de ander wat anders; want <sup class=\"note-marker\" data-note=\"60\">60</sup>de vergadering was verward en het meerderdeel wist niet, om wat oorzaak zij samengekomen waren.",
+                    "text": "Zij riepen dan de een dit, de ander wat anders; want de vergadering was verward en de meerderheid wist niet, om wat oorzaak zij samengekomen waren.",
+                    "html": "Zij riepen dan de een dit, de ander wat anders; want <sup class=\"note-marker\" data-note=\"60\">60</sup>de vergadering was verward en de meerderheid wist niet, om wat oorzaak zij samengekomen waren.",
                     "sv1888": "Zij riepen dan de ene dit, de andere wat anders; want de vergadering was verward en het meerderdeel wisten niet, om wat oorzaak zij samengekomen waren.",
                     "notes": [
                         {
@@ -22320,7 +22320,7 @@
                 {
                     "verse": 11,
                     "text": "En toen hij weer boven gegaan was, en brood gebroken en wat gegeten had, en lang, tot de dageraad toe, met hen gesproken had, vertrok hij zo.",
-                    "html": "En toen hij weer boven gegaan was, en <sup class=\"note-marker\" data-note=\"24\">24</sup>brood gebroken en wat <sup class=\"note-marker\" data-note=\"25\">25</sup>gegeten had, en lang, tot de dageraad toe, met hen gesproken had, vertrok hij <sup class=\"note-marker\" data-note=\"26\">26</sup>zo.",
+                    "html": "En toen hij weer boven gegaan was, en <sup class=\"note-marker\" data-note=\"24\">24</sup>brood gebroken en <span class=\"ov-added\">wat</span> <sup class=\"note-marker\" data-note=\"25\">25</sup>gegeten had, en lang, tot de dageraad toe, met hen gesproken had, vertrok hij <sup class=\"note-marker\" data-note=\"26\">26</sup>zo.",
                     "sv1888": "En als hij weder boven gegaan was, en brood gebroken en wat gegeten had, en lang, tot den dageraad toe, met hen gesproken had, vertrok hij alzo.",
                     "notes": [
                         {
@@ -22404,7 +22404,7 @@
                 {
                     "verse": 15,
                     "text": "En toen wij van daar afgescheept waren, kwamen wij de volgende dag tegen Chios over, en op de andere dag legden wij aan te Samos, en bleven te Trogyllion, en de dag daaraan kwamen wij te Milete.",
-                    "html": "En toen wij van daar afgescheept waren, kwamen wij de volgende dag tegen <sup class=\"note-marker\" data-note=\"32\">32</sup>Chios over, en op de andere dag legden wij aan te <sup class=\"note-marker\" data-note=\"33\">33</sup>Samos, en bleven te <sup class=\"note-marker\" data-note=\"34\">34</sup>Trogyllion, en de dag daaraan kwamen wij te <sup class=\"note-marker\" data-note=\"35\">35</sup>Milete.",
+                    "html": "En toen wij van daar afgescheept waren, kwamen wij de volgende <span class=\"ov-added\">dag</span> tegen <sup class=\"note-marker\" data-note=\"32\">32</sup>Chios over, en op de andere <span class=\"ov-added\">dag</span> legden wij aan te <sup class=\"note-marker\" data-note=\"33\">33</sup>Samos, en bleven te <sup class=\"note-marker\" data-note=\"34\">34</sup>Trogyllion, en de <span class=\"ov-added\">dag</span> daaraan kwamen wij te <sup class=\"note-marker\" data-note=\"35\">35</sup>Milete.",
                     "sv1888": "En van daar afgescheept zijnde, kwamen wij den volgenden dag tegen Chios over, en des anderen daags legden wij aan te Samos, en bleven te Trogyllion, en den dag daaraan kwamen wij te Milete.",
                     "notes": [
                         {
@@ -23771,7 +23771,7 @@
                 {
                     "verse": 21,
                     "text": "En zij zijn aangaande u bericht, dat u al de Joden die onder de heidenen zijn, leert van Mozes afvallen, en zegt: dat zij de kinderen niet zouden besnijden, noch naar de wijze van de wet wandelen.",
-                    "html": "<span class=\"direct-speech\"><i>En zij zijn aangaande u <sup class=\"note-marker\" data-note=\"39\">39</sup>bericht, dat u al de Joden die onder de heidenen zijn, leert van <sup class=\"note-marker\" data-note=\"40\">40</sup>Mozes <sup class=\"note-marker\" data-note=\"41\">41</sup>afvallen, en zegt: dat zij de kinderen niet zouden besnijden, noch naar <sup class=\"note-marker\" data-note=\"42\">42</sup>de wijze van de wet wandelen.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>En zij zijn aangaande u <sup class=\"note-marker\" data-note=\"39\">39</sup>bericht, dat u al de Joden die onder de heidenen zijn, leert van <sup class=\"note-marker\" data-note=\"40\">40</sup>Mozes <sup class=\"note-marker\" data-note=\"41\">41</sup>afvallen, en zegt: dat zij de kinderen niet zouden besnijden, noch naar <sup class=\"note-marker\" data-note=\"42\">42</sup>de wijze <span class=\"ov-added\">van de wet</span> wandelen.</i></span>",
                     "sv1888": "En zij zijn aangaande u bericht, dat gij al de Joden, die onder de heidenen zijn, leert van Mozes afvallen, zeggende: dat zij de kinderen niet zouden besnijden, noch naar de wijze der wet wandelen.",
                     "notes": [
                         {
@@ -23804,7 +23804,7 @@
                 {
                     "verse": 22,
                     "text": "Wat is er dan te doen? Het is volstrekt nodig, dat de menigte samenkomt; want zij zullen horen, dat u gekomen bent.",
-                    "html": "<span class=\"direct-speech\"><i>Wat is er dan te doen? Het is volstrekt nodig, dat <sup class=\"note-marker\" data-note=\"43\">43</sup>de menigte <sup class=\"note-marker\" data-note=\"44\">44</sup>samenkomt; want zij zullen horen, dat u gekomen bent.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Wat is er dan <span class=\"ov-added\">te doen</span>? Het is volstrekt nodig, dat <sup class=\"note-marker\" data-note=\"43\">43</sup>de menigte <sup class=\"note-marker\" data-note=\"44\">44</sup>samenkomt; want zij zullen horen, dat u gekomen bent.</i></span>",
                     "sv1888": "Wat is er dan te doen? Het is gans nodig, dat de menigte samenkome; want zij zullen horen, dat gij gekomen zijt.",
                     "notes": [
                         {
@@ -23852,7 +23852,7 @@
                 {
                     "verse": 24,
                     "text": "Neem deze tot u, en heilig u met hen, en doe de onkosten naast hen, opdat zij het hoofd scheren mogen; en allen mogen weten, dat er niets is aan dat, waarvan zij, aangaande u, bericht zijn; maar dat u zo wandelt, dat u ook zelf de wet onderhoudt.",
-                    "html": "<span class=\"direct-speech\"><i>Neem deze tot u, en <sup class=\"note-marker\" data-note=\"48\">48</sup>heilig u met hen, en doe <sup class=\"note-marker\" data-note=\"49\">49</sup>de onkosten naast hen, opdat zij het hoofd scheren mogen; en allen mogen weten, dat er niets is aan dat, waarvan zij, aangaande u, bericht zijn; maar dat u zo wandelt, dat u ook zelf <sup class=\"note-marker\" data-note=\"50\">50</sup>de wet <sup class=\"note-marker\" data-note=\"51\">51</sup>onderhoudt.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Neem deze tot u, en <sup class=\"note-marker\" data-note=\"48\">48</sup>heilig u met hen, en doe <sup class=\"note-marker\" data-note=\"49\">49</sup>de onkosten naast hen, opdat zij het hoofd scheren mogen; en allen mogen weten, dat er niets is aan dat, waarvan zij, aangaande u, bericht zijn; maar dat u <span class=\"ov-added\">zo</span> wandelt, dat u ook zelf <sup class=\"note-marker\" data-note=\"50\">50</sup>de wet <sup class=\"note-marker\" data-note=\"51\">51</sup>onderhoudt.</i></span>",
                     "sv1888": "Neem dezen tot u, en heilig u met hen, en doe de onkosten nevens hen, opdat zij het hoofd bescheren mogen; en alle mogen weten, dat er niets is aan hetgeen, waarvan zij, aangaande u, bericht zijn; maar dat gij alzo wandelt, dat gij ook zelve de wet onderhoudt.",
                     "notes": [
                         {
@@ -24424,7 +24424,7 @@
                 {
                     "verse": 1,
                     "text": "Broeders en vaders, hoor mijn verantwoording, die ik tegenwoordig tot u doen zal.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"direct-speech\"><i>Broeders en vaders, hoor mijn verantwoording, die ik tegenwoordig tot u doen zal.</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup><span class=\"direct-speech\"><i>Broeders en vaders, hoor mijn verantwoording, die ik tegenwoordig tot u <span class=\"ov-added\">doen zal</span>.</i></span>",
                     "sv1888": "Mannen broeders en vaders, hoort mijn verantwoording, die ik tegenwoordig tot u doen zal.",
                     "notes": [
                         {
@@ -24999,8 +24999,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Zij hoorden hem nu tot dit woord toe; en zij verhieven hun stem, en zeiden: Weg van de aarde met zulk een, want het is niet gepast dat hij blijft leven.",
-                    "html": "Zij hoorden hem nu <sup class=\"note-marker\" data-note=\"21\">21</sup>tot dit woord toe; en zij verhieven hun stem, en zeiden: <sup class=\"note-marker\" data-note=\"n\">n</sup><span class=\"direct-speech\"><i>Weg van de aarde met zulk een, want het <span class=\"ov-added\">is</span> niet gepast dat hij blijft leven.</i></span>",
+                    "text": "Zij hoorden hem nu tot dit woord toe; en zij verhieven hun stem, en zeiden: Weg van de aarde met zo iemand, want het is niet gepast dat hij blijft leven.",
+                    "html": "Zij hoorden hem nu <sup class=\"note-marker\" data-note=\"21\">21</sup>tot dit woord toe; en zij verhieven hun stem, en zeiden: <sup class=\"note-marker\" data-note=\"n\">n</sup><span class=\"direct-speech\"><i>Weg van de aarde met zo iemand, want het <span class=\"ov-added\">is</span> niet gepast dat hij blijft leven.</i></span>",
                     "sv1888": "Zij hoorden hem nu tot dit woord toe; en zij verhieven hun stem, zeggende: Weg van de aarde met zulk een, want het is niet behoorlijk, dat hij leve.",
                     "notes": [
                         {
@@ -25114,7 +25114,7 @@
                 {
                     "verse": 28,
                     "text": "En de overste antwoordde: Ik heb dit burgerrecht voor een grote som geld verkregen. En Paulus zei: Maar ik ben ook een burger geboren.",
-                    "html": "En de overste antwoordde: <span class=\"direct-speech\"><i>Ik heb dit burgerrecht voor een grote som geld verkregen.</i></span> En Paulus zei: <span class=\"direct-speech\"><i>Maar ik ben ook een burger <sup class=\"note-marker\" data-note=\"29\">29</sup>geboren.</i></span>",
+                    "html": "En de overste antwoordde: <span class=\"direct-speech\"><i>Ik heb dit burgerrecht voor een grote som geld verkregen.</i></span> En Paulus zei: <span class=\"direct-speech\"><i>Maar ik ben ook <span class=\"ov-added\">een burger</span> <sup class=\"note-marker\" data-note=\"29\">29</sup>geboren.</i></span>",
                     "sv1888": "En de overste antwoordde: Ik heb dit burgerrecht voor een grote som gelds verkregen. En Paulus zeide: Maar ik ben ook een burger geboren.",
                     "notes": [
                         {
@@ -25877,7 +25877,7 @@
                 {
                     "verse": 34,
                     "text": "En toen de stadhouder de brief gelezen had, vroeg hij, uit wat provincie hij was; en toen hij verstond, dat hij van Cilicië was,",
-                    "html": "En toen de stadhouder de brief gelezen had, vroeg hij, uit wat provincie hij was; en toen hij verstond, dat hij van Cilicië was,",
+                    "html": "En toen de stadhouder <span class=\"ov-added\">de brief</span> gelezen had, vroeg hij, uit wat provincie hij was; en toen hij verstond, dat hij van Cilicië was,",
                     "sv1888": "En de stadhouder, den brief gelezen hebbende, vraagde, uit wat provincie hij was; en verstaande, dat hij van Cilicië was,",
                     "notes": [],
                     "references": []
@@ -26154,7 +26154,7 @@
                 {
                     "verse": 12,
                     "text": "En zij hebben mij noch in de tempel gevonden, terwijl ik tot iemand sprak, of enige samenspanning van het volk maakte, noch in de synagogen, noch in de stad;",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"direct-speech\"><i>En zij hebben mij noch in de tempel gevonden, terwijl ik <sup class=\"note-marker\" data-note=\"17\">17</sup>tot iemand sprak, of enige samenspanning van het volk maakte, noch in de synagogen, noch in de stad;</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"direct-speech\"><i>En zij hebben mij noch in de tempel gevonden, terwijl ik <sup class=\"note-marker\" data-note=\"17\">17</sup>tot iemand sprak, of <span class=\"ov-added\">enige</span> samenspanning van het volk maakte, noch in de synagogen, noch in de stad;</i></span>",
                     "sv1888": "En zij hebben mij noch in den tempel gevonden tot iemand sprekende, of enige samenrotting des volks makende, noch in de synagogen, noch in de stad;",
                     "notes": [
                         {
@@ -26225,8 +26225,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "En hoop heb op God, welke dezen ook zelf verwachten, dat er een opstanding van de doden wezen zal, zowel van de rechtvaardigen als van de onrechtvaardigen.",
-                    "html": "<span class=\"direct-speech\"><i>En hoop heb op God, welke dezen ook zelf verwachten, dat er <sup class=\"note-marker\" data-note=\"21\">21</sup>een opstanding van de doden wezen zal, zowel van de rechtvaardigen als <sup class=\"note-marker\" data-note=\"22\">22</sup>van de onrechtvaardigen.</i></span>",
+                    "text": "En hoop heb op God, welke dezen ook zelf verwachten, dat er een opstanding van de doden zijn zal, zowel van de rechtvaardigen als van de onrechtvaardigen.",
+                    "html": "<span class=\"direct-speech\"><i>En hoop heb op God, welke dezen ook zelf verwachten, dat er <sup class=\"note-marker\" data-note=\"21\">21</sup>een opstanding van de doden zijn zal, zowel van de rechtvaardigen als <sup class=\"note-marker\" data-note=\"22\">22</sup>van de onrechtvaardigen.</i></span>",
                     "sv1888": "Hebbende hoop op God, welke dezen ook zelf verwachten, dat er een opstanding der doden wezen zal, beiden der rechtvaardigen en der onrechtvaardigen.",
                     "notes": [
                         {
@@ -26404,14 +26404,14 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Toen nu Felix dit gehoord had, stelde hij hen uit, en zei: Als ik nadere wetenschap van deze weg zal hebben, wanneer Lysias, de overste, zal afgekomen zijn, zo zal ik volle kennis nemen van uw zaken.",
-                    "html": "Toen nu Felix dit gehoord had, stelde hij hen uit, en zei: <sup class=\"note-marker\" data-note=\"29\">29</sup><span class=\"direct-speech\"><i>Als ik nadere wetenschap <sup class=\"note-marker\" data-note=\"30\">30</sup>van deze weg zal hebben, wanneer Lysias, de overste, zal afgekomen zijn, zo zal ik volle kennis nemen van uw zaken.</i></span>",
+                    "text": "Toen nu Felix dit gehoord had, stelde hij hen uit, en zei: Als ik nadere kennis van deze weg zal hebben, wanneer Lysias, de overste, zal afgekomen zijn, zo zal ik volle kennis nemen van uw zaken.",
+                    "html": "Toen nu Felix dit gehoord had, stelde hij hen uit, en zei: <sup class=\"note-marker\" data-note=\"29\">29</sup><span class=\"direct-speech\"><i>Als ik nadere kennis <sup class=\"note-marker\" data-note=\"30\">30</sup>van deze weg zal hebben, wanneer Lysias, de overste, zal afgekomen zijn, zo zal ik volle kennis nemen van uw zaken.</i></span>",
                     "sv1888": "Toen nu Felix dit gehoord had, stelde hij hen uit, zeggende: Als ik nader wetenschap van dezen weg zal hebben, wanneer Lysias, de overste, zal afgekomen zijn, zo zal ik volle kennis nemen van uw zaken.",
                     "notes": [
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "Als: Of, als die nadere wetenschap had van die weg, en zei.",
+                            "text": "Als: Of, als die nadere kennis had van die weg, en zei.",
                             "sv1888": "Als: Of, als nader wetenschap hebbende van dien weg, en zeide."
                         },
                         {
@@ -26921,7 +26921,7 @@
                 {
                     "verse": 17,
                     "text": "Toen zij dan gezamenlijk hier gekomen waren, zo heb ik, zonder uitstel te nemen, de dag daarna op de rechterstoel gezeten, en beval, dat de man zou voorgebracht worden;",
-                    "html": "<span class=\"direct-speech\"><i>Toen zij dan gezamenlijk hier gekomen waren, zo heb ik, zonder uitstel <sup class=\"note-marker\" data-note=\"25\">25</sup>te nemen, de dag daarna op de rechterstoel gezeten, en beval, dat de man zou voorgebracht worden;</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Toen zij dan gezamenlijk hier gekomen waren, zo heb ik, zonder uitstel <sup class=\"note-marker\" data-note=\"25\">25</sup>te nemen, de <span class=\"ov-added\">dag</span> daarna op de rechterstoel gezeten, en beval, dat de man zou voorgebracht worden;</i></span>",
                     "sv1888": "Als zij dan gezamenlijk alhier gekomen waren, zo heb ik, geen uitstel nemende, des daags daaraan op den rechterstoel gezeten, en beval, dat de man zoude voor gebracht worden;",
                     "notes": [
                         {
@@ -28248,8 +28248,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En zo de haven ongelegen was om te overwinteren, vond het meerderdeel geraden ook van daar te varen, of zij enigszins te Fenix konden aankomen om te overwinteren, wat een haven in Kreta is, die strekt tegen het zuidwesten en tegen het noordwesten.",
-                    "html": "En zo de haven ongelegen was om te overwinteren, vond het meerderdeel geraden ook van daar te varen, of zij enigszins te Fenix konden aankomen om te overwinteren, <sup class=\"note-marker\" data-note=\"27\">27</sup>wat een haven in Kreta is, die <sup class=\"note-marker\" data-note=\"28\">28</sup>strekt <sup class=\"note-marker\" data-note=\"29\">29</sup>tegen het zuidwesten en tegen het noordwesten.",
+                    "text": "En zo de haven ongelegen was om te overwinteren, vond de meerderheid geraden ook van daar te varen, of zij enigszins te Fenix konden aankomen om te overwinteren, wat een haven in Kreta is, die strekt tegen het zuidwesten en tegen het noordwesten.",
+                    "html": "En zo de haven ongelegen was om te overwinteren, vond de meerderheid geraden ook van daar te varen, of zij enigszins te Fenix konden aankomen om te overwinteren, <sup class=\"note-marker\" data-note=\"27\">27</sup>wat een haven in Kreta is, die <sup class=\"note-marker\" data-note=\"28\">28</sup>strekt <sup class=\"note-marker\" data-note=\"29\">29</sup>tegen het zuidwesten en tegen het noordwesten.",
                     "sv1888": "En alzo de haven ongelegen was om te overwinteren, vond het meerderdeel geraden ook van daar te varen, of zij enigszins te Fenix konden aankomen om te overwinteren, zijnde een haven in Kreta, strekkende tegen het zuidwesten en tegen het noordwesten.",
                     "notes": [
                         {
@@ -28347,7 +28347,7 @@
                 {
                     "verse": 17,
                     "text": "Toen zij die opgehaald hadden, gebruikten zij alle behulpselen, en ondergordden het schip; en zo zij vreesden, dat zij op de droogte Syrtis vervallen zouden, streken zij het zeil, en dreven zo heen.",
-                    "html": "Toen zij die opgehaald hadden, gebruikten zij alle behulpselen, en ondergordden het schip; <sup class=\"note-marker\" data-note=\"36\">36</sup>en zo zij vreesden, dat zij op <sup class=\"note-marker\" data-note=\"37\">37</sup>de droogte Syrtis vervallen zouden, streken zij <sup class=\"note-marker\" data-note=\"38\">38</sup>het zeil, en dreven zo heen.",
+                    "html": "Toen zij die opgehaald hadden, gebruikten zij <span class=\"ov-added\">alle</span> behulpselen, en ondergordden het schip; <sup class=\"note-marker\" data-note=\"36\">36</sup>en zo zij vreesden, dat zij op <sup class=\"note-marker\" data-note=\"37\">37</sup>de <span class=\"ov-added\">droogte</span> Syrtis vervallen zouden, streken zij <sup class=\"note-marker\" data-note=\"38\">38</sup>het zeil, en dreven zo heen.",
                     "sv1888": "Dewelke opgehaald hebbende, gebruikten zij alle behulpselen, het schip ondergordende; en alzo zij vreesden, dat zij op de droogte Syrtis vervallen zouden, streken zij het zeil, en dreven alzo henen.",
                     "notes": [
                         {
@@ -28446,7 +28446,7 @@
                 {
                     "verse": 22,
                     "text": "Maar alsnu vermaan ik u vol moed te zijn; want er zal geen verlies gebeuren van iemands leven onder u, maar alleen van het schip.",
-                    "html": "<span class=\"direct-speech\"><i>Maar alsnu vermaan ik u vol moed te zijn; want er zal geen verlies gebeuren van iemands <sup class=\"note-marker\" data-note=\"45\">45</sup>leven onder u, maar alleen van het schip.</i></span>",
+                    "html": "<span class=\"direct-speech\"><i>Maar alsnu vermaan ik u vol moed te zijn; want er zal geen verlies gebeuren van <span class=\"ov-added\">iemands</span> <sup class=\"note-marker\" data-note=\"45\">45</sup>leven onder u, maar alleen van het schip.</i></span>",
                     "sv1888": "Doch alsnu vermaan ik ulieden goedsmoeds te zijn; want er zal geen verlies geschieden van iemands leven onder u, maar alleen van het schip.",
                     "notes": [
                         {
@@ -28866,7 +28866,7 @@
                 {
                     "verse": 44,
                     "text": "En de anderen, sommigen op planken, en sommigen op enige stukken van het schip. En zo is het gebeurd dat zij allen behouden aan land zijn gekomen.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"71\">71</sup>de anderen, sommigen op planken, en sommigen op enige stukken van het schip. En zo is het gebeurd dat zij allen behouden aan land zijn gekomen.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"71\">71</sup>de anderen, sommigen op planken, en sommigen op enige <span class=\"ov-added\">stukken</span> van het schip. En zo is het gebeurd dat zij allen behouden aan land zijn gekomen.",
                     "sv1888": "En de anderen, sommigen op planken, en sommigen op enige stukken van het schip. En alzo is het geschied, dat zij allen behouden aan het land gekomen zijn.",
                     "notes": [
                         {

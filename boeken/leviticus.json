@@ -566,7 +566,7 @@
                 {
                     "verse": 5,
                     "text": "En als uw offergave graanoffer is, in de pan gekookt, zij zal zijn van ongezuurde meelbloem, met olie gemengd.",
-                    "html": "<span class=\"god-speaks\"><i>En als uw offergave graanoffer is, in de pan gekookt, zij zal zijn van ongezuurde meelbloem, met olie gemengd.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En als uw offergave graanoffer is, in de pan <span class=\"ov-added\">gekookt</span>, zij zal zijn van ongezuurde meelbloem, met olie gemengd.</i></span>",
                     "sv1888": "En indien uw offerande spijsoffer is, in de pan gekookt, zij zal zijn van ongezuurde meelbloem, met olie gemengd.",
                     "notes": [],
                     "references": []
@@ -2419,7 +2419,7 @@
                 {
                     "verse": 13,
                     "text": "Zo zal de priester voor hem verzoening doen over zijn zonde die hij gezondigd heeft in enige van die stukken, en het zal hem vergeven worden; en het zal van de priester zijn, zoals het graanoffer.",
-                    "html": "<span class=\"god-speaks\"><i>Zo zal de priester voor hem verzoening doen over zijn zonde die hij gezondigd heeft in enige van die <sup class=\"note-marker\" data-note=\"28\">28</sup>stukken, en het zal hem vergeven worden; en <sup class=\"note-marker\" data-note=\"g\">g</sup>het <sup class=\"note-marker\" data-note=\"29\">29</sup>zal van de priester zijn, zoals het graanoffer.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Zo zal de priester voor hem verzoening doen over zijn zonde die hij gezondigd heeft in enige van die <sup class=\"note-marker\" data-note=\"28\">28</sup><span class=\"ov-added\">stukken</span>, en het zal hem vergeven worden; en <sup class=\"note-marker\" data-note=\"g\">g</sup>het <sup class=\"note-marker\" data-note=\"29\">29</sup>zal van de priester zijn, zoals het graanoffer.</i></span>",
                     "sv1888": "Zo zal de priester voor hem verzoening doen over zijn zonde, die hij gezondigd heeft in enige van die stukken, en het zal hem vergeven worden; en het zal des priesters zijn, gelijk het spijsoffer.",
                     "notes": [
                         {
@@ -2578,14 +2578,14 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Het is een schuldoffer; hij heeft zich voorzeker schuldig gemaakt aan JAHWEH.",
-                    "html": "<span class=\"god-speaks\"><i>Het is een schuldoffer; hij heeft zich <sup class=\"note-marker\" data-note=\"38\">38</sup>voorzeker schuldig gemaakt aan JAHWEH.</i></span>",
+                    "text": "Het is een schuldoffer; hij heeft zich vast en zeker schuldig gemaakt aan JAHWEH.",
+                    "html": "<span class=\"god-speaks\"><i>Het is een schuldoffer; hij heeft zich <sup class=\"note-marker\" data-note=\"38\">38</sup>vast en zeker schuldig gemaakt aan JAHWEH.</i></span>",
                     "sv1888": "Het is een schuldoffer; hij heeft zich voorzeker schuldig gemaakt aan den HEERE.",
                     "notes": [
                         {
                             "marker": "38",
                             "kind": "explanatory",
-                            "text": "voorzeker schuldig gemaakt: Hebreeuws, zich schuldig makende, heeft hij zich schuldig gemaakt. Dat is, hoewel hij door onwetendheid, of onvoorzichtigheid, of vergetenheid, of haastigheid, of enige andere zwakheid zich vergrepen heeft, zo heeft hij toch zonde gedaan, die strafwaardig is. Vergelijk Luk. 12:48.",
+                            "text": "vast en zeker schuldig gemaakt: Hebreeuws, zich schuldig makende, heeft hij zich schuldig gemaakt. Dat is, hoewel hij door onwetendheid, of onvoorzichtigheid, of vergetenheid, of haastigheid, of enige andere zwakheid zich vergrepen heeft, zo heeft hij toch zonde gedaan, die strafwaardig is. Vergelijk Luk. 12:48.",
                             "sv1888": "voorzeker schuldig gemaakt: Hebreeuws, zich schuldig makende, heeft hij zich schuldig gemaakt; dat is, ofschoon hij door onwetendheid, of onvoorzichtigheid, of vergetenheid, of haastigheid, of enige andere zwakheid zich vergrepen heeft, zo heeft hij nochtans zonde gedaan, die strafwaardig is. Vergelijk Luk. 12:48. Lukas 12:48: Maar die denzelven niet geweten heeft, en gedaan heeft dingen, die slagen waardig zijn, die zal met weinige slagen geslagen worden. En een iegelijk, wien veel gegeven is, van dien zal veel geëist worden; en wien men veel vertrouwd heeft, van dien zal men overvloediger eisen."
                         }
                     ],
@@ -3178,8 +3178,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Al wat het vlees daarvan zal aanraken, zal heilig zijn; zo wie van zijn bloed op een kleed zal gesprengd hebben, dat, waarop hij gesprengd zal hebben, zult u in de heilige plaats wassen.",
-                    "html": "<span class=\"god-speaks\"><i>Al <sup class=\"note-marker\" data-note=\"44\">44</sup>wat het vlees daarvan zal aanraken, zal <sup class=\"note-marker\" data-note=\"45\">45</sup>heilig zijn; zo wie van zijn bloed op een kleed zal gesprengd hebben, <sup class=\"note-marker\" data-note=\"46\">46</sup>dat, waarop hij gesprengd zal hebben, zult u in <sup class=\"note-marker\" data-note=\"47\">47</sup>de heilige plaats wassen.</i></span>",
+                    "text": "Al wat het vlees daarvan zal aanraken, zal heilig zijn; wie van zijn bloed op een kleed zal gesprengd hebben, dat, waarop hij gesprengd zal hebben, zult u in de heilige plaats wassen.",
+                    "html": "<span class=\"god-speaks\"><i>Al <sup class=\"note-marker\" data-note=\"44\">44</sup>wat het vlees daarvan zal aanraken, zal <sup class=\"note-marker\" data-note=\"45\">45</sup>heilig zijn; wie van zijn bloed op een kleed zal gesprengd hebben, <sup class=\"note-marker\" data-note=\"46\">46</sup>dat, waarop hij gesprengd zal hebben, zult u in <sup class=\"note-marker\" data-note=\"47\">47</sup>de heilige plaats wassen.</i></span>",
                     "sv1888": "Al wat deszelfs vlees zal aanroeren, zal heilig zijn; zo wie van zijn bloed op een kleed zal gesprengd hebben, dat, waarop hij gesprengd zal hebben, zult gij in de heilige plaats wassen.",
                     "notes": [
                         {
@@ -3645,7 +3645,7 @@
                 {
                     "verse": 19,
                     "text": "En het vlees dat iets onreins aangeraakt zal hebben, zal niet gegeten worden; met vuur zal het verbrand worden; maar aangaande het andere vlees, dat vlees zal een ieder die rein is, mogen eten.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"28\">28</sup>het vlees dat iets onreins aangeraakt zal hebben, zal niet gegeten worden; met vuur zal het verbrand worden; maar <sup class=\"note-marker\" data-note=\"29\">29</sup>aangaande het andere vlees, dat vlees zal <sup class=\"note-marker\" data-note=\"30\">30</sup>een ieder die rein is, mogen eten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"28\">28</sup>het vlees dat iets onreins aangeraakt zal hebben, zal niet gegeten worden; met vuur zal het verbrand worden; maar <sup class=\"note-marker\" data-note=\"29\">29</sup>aangaande het <span class=\"ov-added\">andere</span> vlees, dat vlees zal <sup class=\"note-marker\" data-note=\"30\">30</sup>een ieder die rein is, mogen eten.</i></span>",
                     "sv1888": "En het vlees, dat iets onreins aangeroerd zal hebben, zal niet gegeten worden; met vuur zal het verbrand worden; maar aangaande het andere vlees, dat vlees zal een ieder, die rein is, mogen eten.",
                     "notes": [
                         {
@@ -5269,7 +5269,7 @@
                 {
                     "verse": 19,
                     "text": "En het vet van de os, en van de ram, de staart, en wat het ingewand bedekt, en de nieren, en het net van de lever;",
-                    "html": "En het vet van de os, en van de ram, de staart, en <sup class=\"note-marker\" data-note=\"24\">24</sup>wat het ingewand bedekt, en de nieren, en het net van de lever;",
+                    "html": "En het vet van de os, en van de ram, de staart, en <sup class=\"note-marker\" data-note=\"24\">24</sup>wat het <span class=\"ov-added\">ingewand</span> bedekt, en de nieren, en het net van de lever;",
                     "sv1888": "En het vet van den os, en van den ram, den staart, en wat het ingewand bedekt, en de nieren, en het net der lever;",
                     "notes": [
                         {
@@ -6109,7 +6109,7 @@
                 {
                     "verse": 4,
                     "text": "Deze toch zult u niet eten, van degenen die alleen herkauwen, of alleen gespleten hoeven hebben: de kameel, want hij herkauwt wel, maar heeft geen gespleten hoeven; die zal u onrein zijn;",
-                    "html": "<span class=\"god-speaks\"><i>Deze toch zult u niet eten, van degenen <sup class=\"note-marker\" data-note=\"6\">6</sup>die alleen herkauwen, of alleen gespleten hoeven hebben: de kameel, want hij herkauwt wel, maar <sup class=\"note-marker\" data-note=\"7\">7</sup>heeft geen gespleten hoeven; die zal u onrein zijn;</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Deze toch zult u niet eten, van degenen <sup class=\"note-marker\" data-note=\"6\">6</sup>die <span class=\"ov-added\">alleen</span> herkauwen, of alleen gespleten hoeven hebben: de kameel, want hij herkauwt wel, maar <sup class=\"note-marker\" data-note=\"7\">7</sup>heeft geen gespleten hoeven; die zal u onrein zijn;</i></span>",
                     "sv1888": "Deze nochtans zult gij niet eten, van degenen, die alleen herkauwen, of de klauwen alleen verdelen: den kemel, want hij herkauwt wel, maar verdeelt den klauw niet; die zal u onrein zijn;",
                     "notes": [
                         {
@@ -6331,7 +6331,7 @@
                 {
                     "verse": 20,
                     "text": "Alle kruipend gevogelte dat op vier voeten gaat, zal voor u afschuwelijk zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Alle kruipend gevogelte dat op vier voeten gaat, zal voor u afschuwelijk zijn.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Alle kruipend gevogelte dat op vier <span class=\"ov-added\">voeten</span> gaat, zal voor u afschuwelijk zijn.</i></span>",
                     "sv1888": "Alle kruipend gevogelte, dat op vier voeten gaat, zal u een verfoeisel zijn.",
                     "notes": [],
                     "references": []
@@ -6339,7 +6339,7 @@
                 {
                     "verse": 21,
                     "text": "Dit toch zult u eten van al het kruipend gevogelte dat op vier voeten gaat, dat boven aan zijn voeten poten heeft, om daarmee op de aarde te springen;",
-                    "html": "<span class=\"god-speaks\"><i>Dit toch zult u eten van al het kruipend gevogelte dat op vier voeten gaat, <sup class=\"note-marker\" data-note=\"20\">20</sup>dat boven aan zijn voeten poten heeft, om daarmee op de aarde te springen;</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Dit toch zult u eten van al het kruipend gevogelte dat op vier <span class=\"ov-added\">voeten</span> gaat, <sup class=\"note-marker\" data-note=\"20\">20</sup>dat boven aan zijn voeten poten heeft, om daarmee op de aarde te springen;</i></span>",
                     "sv1888": "Dit nochtans zult gij eten van al het kruipend gevogelte, dat op vier voeten gaat, hetwelk boven aan zijn voeten schenkelen heeft, om daarmede op de aarde te springen;",
                     "notes": [
                         {
@@ -6382,8 +6382,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "En aan deze zult u verontreinigd worden; zo wie hun kadaver zal aangeraakt hebben, zal onrein zijn tot aan de avond.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"23\">23</sup>aan deze zult u <sup class=\"note-marker\" data-note=\"24\">24</sup>verontreinigd worden; zo wie hun kadaver zal aangeraakt hebben, <sup class=\"note-marker\" data-note=\"25\">25</sup>zal onrein zijn tot aan de avond.</i></span>",
+                    "text": "En aan deze zult u verontreinigd worden; wie hun kadaver zal aangeraakt hebben, zal onrein zijn tot aan de avond.",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"23\">23</sup>aan deze zult u <sup class=\"note-marker\" data-note=\"24\">24</sup>verontreinigd worden; wie hun kadaver zal aangeraakt hebben, <sup class=\"note-marker\" data-note=\"25\">25</sup>zal onrein zijn tot aan de avond.</i></span>",
                     "sv1888": "En aan deze zult gij verontreinigd worden; zo wie hun dood aas zal aangeroerd hebben, zal onrein zijn tot aan den avond.",
                     "notes": [
                         {
@@ -6409,16 +6409,16 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Zo wie van hun kadaver gedragen zal hebben, zal zijn kleren wassen, en onrein zijn tot aan de avond.",
-                    "html": "<span class=\"god-speaks\"><i>Zo wie van hun kadaver gedragen zal hebben, zal zijn kleren wassen, en onrein zijn tot aan de avond.</i></span>",
+                    "text": "Wie van hun kadaver gedragen zal hebben, zal zijn kleren wassen, en onrein zijn tot aan de avond.",
+                    "html": "<span class=\"god-speaks\"><i>Wie van hun kadaver gedragen zal hebben, zal zijn kleren wassen, en onrein zijn tot aan de avond.</i></span>",
                     "sv1888": "Zo wie van hun dood aas gedragen zal hebben, zal zijn klederen wassen, en onrein zijn tot aan den avond.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 26,
-                    "text": "Alle beest dat gespleten hoeven heeft, maar de kloof niet in tweeën klieft, en niet herkauwt, zal u onrein zijn; zo wie het aangeraakt zal hebben, zal onrein zijn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup><span class=\"god-speaks\"><i>Alle beest <sup class=\"note-marker\" data-note=\"27\">27</sup>dat gespleten hoeven heeft, maar de kloof niet in tweeën klieft, en niet herkauwt, zal u onrein zijn; zo wie het aangeraakt zal hebben, zal onrein zijn.</i></span>",
+                    "text": "Alle beest dat gespleten hoeven heeft, maar de kloof niet in tweeën klieft, en niet herkauwt, zal u onrein zijn; wie het aangeraakt zal hebben, zal onrein zijn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"26\">26</sup><span class=\"god-speaks\"><i>Alle beest <sup class=\"note-marker\" data-note=\"27\">27</sup>dat gespleten hoeven heeft, maar de kloof niet in tweeën klieft, en niet herkauwt, zal u onrein zijn; wie het aangeraakt zal hebben, zal onrein zijn.</i></span>",
                     "sv1888": "Alle beest, dat den klauw verdeelt, doch de klove niet in tweeën klieft, en niet herkauwt, zal u onrein zijn; zo wie hetzelve aangeroerd zal hebben, zal onrein zijn.",
                     "notes": [
                         {
@@ -6439,7 +6439,7 @@
                 {
                     "verse": 27,
                     "text": "En al wat op zijn poten gaat onder alle dieren die op vier voeten gaan, die zullen u onrein zijn; al wie hun kadaver aangeraakt zal hebben, zal onrein zijn tot aan de avond.",
-                    "html": "<span class=\"god-speaks\"><i>En al wat op zijn poten gaat onder alle dieren die op vier voeten gaan, die zullen u onrein zijn; al wie hun kadaver aangeraakt zal hebben, zal onrein zijn tot aan de avond.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En al wat op zijn poten gaat onder alle dieren die op vier <span class=\"ov-added\">voeten</span> gaan, die zullen u onrein zijn; al wie hun kadaver aangeraakt zal hebben, zal onrein zijn tot aan de avond.</i></span>",
                     "sv1888": "En al wat op zijn poten gaat onder alle gedierte, op vier voeten gaande, die zullen u onrein zijn; al wie hun dood aas aangeroerd zal hebben, zal onrein zijn tot aan den avond.",
                     "notes": [],
                     "references": []
@@ -6483,8 +6483,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Die zullen u onrein zijn onder alle kruipende dieren; zo wie die zal aangeraakt hebben, als zij dood zijn, zal onrein zijn tot aan de avond.",
-                    "html": "<sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"god-speaks\"><i>Die zullen u onrein zijn onder alle kruipende dieren; zo wie die zal aangeraakt hebben, als zij dood zijn, zal onrein zijn tot aan de avond.</i></span>",
+                    "text": "Die zullen u onrein zijn onder alle kruipende dieren; wie die zal aangeraakt hebben, als zij dood zijn, zal onrein zijn tot aan de avond.",
+                    "html": "<sup class=\"note-marker\" data-note=\"30\">30</sup><span class=\"god-speaks\"><i>Die zullen u onrein zijn onder alle kruipende dieren; wie die zal aangeraakt hebben, als zij dood zijn, zal onrein zijn tot aan de avond.</i></span>",
                     "sv1888": "Die zullen u onrein zijn onder alle kruipend gedierte; zo wie die zal aangeroerd hebben, als zij dood zijn, zal onrein zijn tot aan den avond.",
                     "notes": [
                         {
@@ -6616,7 +6616,7 @@
                 {
                     "verse": 39,
                     "text": "En wanneer van de dieren die u tot voedsel zijn, iets zal gestorven zijn, wie het kadaver daarvan zal aangeraakt hebben, zal onrein zijn tot aan de avond.",
-                    "html": "<span class=\"god-speaks\"><i>En wanneer van de dieren die u tot voedsel zijn, iets zal gestorven zijn, wie het kadaver daarvan zal aangeraakt hebben, zal onrein zijn tot aan de avond.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En wanneer van de dieren die u tot voedsel zijn, <span class=\"ov-added\">iets</span> zal gestorven zijn, wie het kadaver daarvan zal aangeraakt hebben, zal onrein zijn tot aan de avond.</i></span>",
                     "sv1888": "En wanneer van de dieren, die u tot spijze zijn, iets zal gestorven zijn, wie deszelfs dood aas zal aangeroerd hebben, zal onrein zijn tot aan den avond.",
                     "notes": [],
                     "references": []
@@ -6647,7 +6647,7 @@
                 {
                     "verse": 42,
                     "text": "Al wat op zijn buik gaat, en al wat gaat op zijn vier voeten, of al wat vele voeten heeft, onder alle kruipende dieren die op de aarde kruipen, die zult u niet eten, want zij zijn afschuwelijk.",
-                    "html": "<span class=\"god-speaks\"><i>Al wat op zijn buik gaat, en al wat gaat op zijn vier voeten, of <sup class=\"note-marker\" data-note=\"39\">39</sup>al wat vele voeten heeft, onder alle kruipende dieren die op de aarde kruipen, die zult u niet eten, want zij zijn afschuwelijk.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Al wat op zijn buik gaat, en al wat gaat op zijn vier <span class=\"ov-added\">voeten</span>, of <sup class=\"note-marker\" data-note=\"39\">39</sup>al wat vele voeten heeft, onder alle kruipende dieren die op de aarde kruipen, die zult u niet eten, want zij zijn afschuwelijk.</i></span>",
                     "sv1888": "Al wat op zijn buik gaat, en al wat gaat op zijn vier voeten, of al wat vele voeten heeft, onder alle kruipend gedierte, dat op de aarde kruipt, die zult gij niet eten, want zij zijn een verfoeisel.",
                     "notes": [
                         {
@@ -7067,14 +7067,14 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Daarna zal de priester op de zevende dag hem bekijken; als, zie, de plaag, naar dat hij zien kan, is staande gebleven, en de plaag in de huid niet uitgespreid is, zo zal de priester hem zeven andere dagen opsluiten.",
-                    "html": "<span class=\"god-speaks\"><i>Daarna zal de priester op de zevende dag hem bekijken; als, zie, de plaag, <sup class=\"note-marker\" data-note=\"8\">8</sup>naar dat hij zien kan, is staande gebleven, en de plaag in de huid niet uitgespreid is, zo zal de priester hem zeven andere dagen opsluiten.</i></span>",
+                    "text": "Daarna zal de priester op de zevende dag hem bekijken; als, zie, de plaag, voor zover hij zien kan, is staande gebleven, en de plaag in de huid niet uitgespreid is, zo zal de priester hem zeven andere dagen opsluiten.",
+                    "html": "<span class=\"god-speaks\"><i>Daarna zal de priester op de zevende dag hem bekijken; als, zie, de plaag, <sup class=\"note-marker\" data-note=\"8\">8</sup>voor zover hij zien kan, is staande gebleven, en de plaag in de huid niet uitgespreid is, zo zal de priester hem zeven andere dagen opsluiten.</i></span>",
                     "sv1888": "Daarna zal de priester op den zevenden dag hem bezien; indien, ziet, de plaag, naar dat hij zien kan, is staande gebleven, en de plaag in het vel niet uitgespreid is, zo zal de priester hem zeven andere dagen opsluiten.",
                     "notes": [
                         {
                             "marker": "8",
                             "kind": "explanatory",
-                            "text": "naar dat hij zien kan: Hebreeuws, in zijn ogen; dat is, naardat hij met zijn ogen zien en met zijn verstand beoordelen kan. Zo onder, vers 37.",
+                            "text": "voor zover hij zien kan: Hebreeuws, in zijn ogen; dat is, voor zover hij met zijn ogen zien en met zijn verstand beoordelen kan. Zo onder, vers 37.",
                             "sv1888": "naar dat hij zien kan: Hebreeuws, in zijne ogen; dat is, naardat hij met zijne ogen zien en met zijn verstand beoordelen kan. Alzo onder, vers 37. Leviticus 13:37: Maar indien die schurftheid, naar dat hij zien kan, is staande gebleven, en zwart haar daarop gewassen is, die schurftheid is genezen, hij is rein; daarom zal de priester hem rein verklaren."
                         }
                     ],
@@ -7523,14 +7523,14 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Maar als die schurft, naar dat hij zien kan, is staande gebleven, en zwart haar daarop gegroeid is, die schurft is genezen, hij is rein; daarom zal de priester hem rein verklaren.",
-                    "html": "<span class=\"god-speaks\"><i>Maar als die schurft, <sup class=\"note-marker\" data-note=\"38\">38</sup>naar dat hij zien kan, is staande gebleven, en zwart haar daarop gegroeid is, die schurft is genezen, hij is rein; daarom zal de priester hem rein verklaren.</i></span>",
+                    "text": "Maar als die schurft, voor zover hij zien kan, is staande gebleven, en zwart haar daarop gegroeid is, die schurft is genezen, hij is rein; daarom zal de priester hem rein verklaren.",
+                    "html": "<span class=\"god-speaks\"><i>Maar als die schurft, <sup class=\"note-marker\" data-note=\"38\">38</sup>voor zover hij zien kan, is staande gebleven, en zwart haar daarop gegroeid is, die schurft is genezen, hij is rein; daarom zal de priester hem rein verklaren.</i></span>",
                     "sv1888": "Maar indien die schurftheid, naar dat hij zien kan, is staande gebleven, en zwart haar daarop gewassen is, die schurftheid is genezen, hij is rein; daarom zal de priester hem rein verklaren.",
                     "notes": [
                         {
                             "marker": "38",
                             "kind": "explanatory",
-                            "text": "naar dat hij zien kan: Hebreeuws, in zijn ogen. Zie boven, vers 5.",
+                            "text": "voor zover hij zien kan: Hebreeuws, in zijn ogen. Zie boven, vers 5.",
                             "sv1888": "naar dat hij zien kan: Hebreeuws, in zijne ogen. Zie boven, vers 5. Leviticus 13:5: Daarna zal de priester op den zevenden dag hem bezien; indien, ziet, de plaag, naar dat hij zien kan, is staande gebleven, en de plaag in het vel niet uitgespreid is, zo zal de priester hem zeven andere dagen opsluiten."
                         }
                     ],
@@ -7676,8 +7676,8 @@
                 },
                 {
                     "verse": 46,
-                    "text": "Al de dagen waarin deze plaag aan hem zal zijn, zal hij onrein zijn; onrein is hij, hij zal alleen wonen; buiten het leger zal zijn woning wezen.",
-                    "html": "<span class=\"god-speaks\"><i>Al de dagen waarin deze plaag aan hem zal zijn, zal hij onrein zijn; onrein is hij, <sup class=\"note-marker\" data-note=\"48\">48</sup>hij zal alleen wonen; buiten het leger zal zijn woning wezen.</i></span>",
+                    "text": "Al de dagen waarin deze plaag aan hem zal zijn, zal hij onrein zijn; onrein is hij, hij zal alleen wonen; buiten het leger zal zijn woning zijn.",
+                    "html": "<span class=\"god-speaks\"><i>Al de dagen waarin deze plaag aan hem zal zijn, zal hij onrein zijn; onrein is hij, <sup class=\"note-marker\" data-note=\"48\">48</sup>hij zal alleen wonen; buiten het leger zal zijn woning zijn.</i></span>",
                     "sv1888": "Al de dagen, in welke deze plaag aan hem zal zijn, zal hij onrein zijn; onrein is hij, hij zal alleen wonen; buiten het leger zal zijn woning wezen.",
                     "notes": [
                         {
@@ -7824,7 +7824,7 @@
                 {
                     "verse": 57,
                     "text": "Maar zo zij nog aan het kleed, of aan de schering, of aan de inslag, of aan een leren voorwerp, gezien wordt, het is uitbrekende melaatsheid; u zult wat, waaraan de plaag is, met vuur verbranden.",
-                    "html": "<span class=\"god-speaks\"><i>Maar zo zij nog aan het kleed, of aan de schering, of aan de inslag, of aan een leren voorwerp, gezien wordt, het is uitbrekende melaatsheid; u zult wat, waaraan de plaag is, met vuur verbranden.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar zo zij nog aan het kleed, of aan de schering, of aan de inslag, of aan een leren voorwerp, gezien wordt, het is uitbrekende <span class=\"ov-added\">melaatsheid</span>; u zult wat, waaraan de plaag is, met vuur verbranden.</i></span>",
                     "sv1888": "Maar zo zij nog aan het kleed, of aan den scheerdraad, of aan den inslag, of aan enig vellentuig, gezien wordt, het is uitbottende melaatsheid; gij zult hetgeen, waaraan de plaag is, met vuur verbranden.",
                     "notes": [],
                     "references": []
@@ -8945,8 +8945,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Ook alle kleed, en alle huid, waaraan zaad wezen zal, dat zal met water gewassen worden, en onrein zijn tot aan de avond.",
-                    "html": "<span class=\"god-speaks\"><i>Ook alle kleed, en alle huid, waaraan zaad wezen zal, dat zal met water gewassen worden, en onrein zijn tot aan de avond.</i></span>",
+                    "text": "Ook alle kleed, en alle huid, waaraan zaad zijn zal, dat zal met water gewassen worden, en onrein zijn tot aan de avond.",
+                    "html": "<span class=\"god-speaks\"><i>Ook alle kleed, en alle huid, waaraan zaad zijn zal, dat zal met water gewassen worden, en onrein zijn tot aan de avond.</i></span>",
                     "sv1888": "Ook alle kleed, en alle vel, aan hetwelk het zaad des bijliggens wezen zal, dat zal met water gewassen worden, en onrein zijn tot aan den avond.",
                     "notes": [],
                     "references": []
@@ -9125,8 +9125,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "En zo wie die dingen aanraakt, zal onrein zijn; daarom zal hij zijn kleren wassen, en zich met water baden, en onrein zijn tot aan de avond.",
-                    "html": "<span class=\"god-speaks\"><i>En zo wie die dingen aanraakt, zal onrein zijn; daarom zal hij zijn kleren wassen, en zich met water baden, en onrein zijn tot aan de avond.</i></span>",
+                    "text": "En wie die dingen aanraakt, zal onrein zijn; daarom zal hij zijn kleren wassen, en zich met water baden, en onrein zijn tot aan de avond.",
+                    "html": "<span class=\"god-speaks\"><i>En wie die dingen aanraakt, zal onrein zijn; daarom zal hij zijn kleren wassen, en zich met water baden, en onrein zijn tot aan de avond.</i></span>",
                     "sv1888": "En zo wie die dingen aanroert, zal onrein zijn; daarom zal hij zijn klederen wassen, en zich met water baden, en onrein zijn tot aan den avond.",
                     "notes": [],
                     "references": []
@@ -10019,7 +10019,7 @@
                 {
                     "verse": 3,
                     "text": "Een ieder van het huis van Israël, die een os, of lam, of geit in het leger slachten zal, of die ze slachten zal buiten het leger;",
-                    "html": "<sup class=\"note-marker\" data-note=\"2\">2</sup><span class=\"god-speaks\"><i>Een ieder van het huis van Israël, die een os, of lam, of geit <sup class=\"note-marker\" data-note=\"3\">3</sup>in het leger <sup class=\"note-marker\" data-note=\"4\">4</sup>slachten zal, of die ze slachten zal buiten het leger;</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"2\">2</sup><span class=\"god-speaks\"><i>Een ieder van het huis van Israël, die een os, of lam, of geit <sup class=\"note-marker\" data-note=\"3\">3</sup>in het leger <sup class=\"note-marker\" data-note=\"4\">4</sup>slachten zal, of die <span class=\"ov-added\">ze</span> slachten zal buiten het leger;</i></span>",
                     "sv1888": "Een ieder van het huis Israëls, die een os, of lam, of geit in het leger slachten zal, of die ze slachten zal buiten het leger;",
                     "notes": [
                         {
@@ -10269,8 +10269,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Want het is de ziel van alle vlees; zijn bloed is voor zijn ziel; daarom heb Ik tot de Israëlieten gezegd: U zult van geen enkel vlees het bloed eten; want de ziel van alle vlees, dat is zijn bloed; zo wie dat eet, zal uitgeroeid worden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>Want het is de ziel van alle vlees; zijn bloed is <sup class=\"note-marker\" data-note=\"15\">15</sup>voor zijn ziel; daarom heb Ik tot de Israëlieten gezegd: <span class=\"god-speaks\"><i>U zult van geen enkel vlees het bloed eten; want <sup class=\"note-marker\" data-note=\"16\">16</sup>de ziel van alle vlees, dat is zijn bloed; zo wie dat eet, zal uitgeroeid worden.</i></span></i></span>",
+                    "text": "Want het is de ziel van alle vlees; zijn bloed is voor zijn ziel; daarom heb Ik tot de Israëlieten gezegd: U zult van geen enkel vlees het bloed eten; want de ziel van alle vlees, dat is zijn bloed; wie dat eet, zal uitgeroeid worden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>Want het is de ziel van alle vlees; zijn bloed is <sup class=\"note-marker\" data-note=\"15\">15</sup>voor zijn ziel; daarom heb Ik tot de Israëlieten gezegd: <span class=\"god-speaks\"><i>U zult van geen enkel vlees het bloed eten; want <sup class=\"note-marker\" data-note=\"16\">16</sup>de ziel van alle vlees, dat is zijn bloed; wie dat eet, zal uitgeroeid worden.</i></span></i></span>",
                     "sv1888": "Want het is de ziel van alle vlees; zijn bloed is voor zijn ziel; daarom heb Ik tot de kinderen Israëls gezegd: Gij zult geens vleses bloed eten; want de ziel van alle vlees, dat is zijn bloed; zo wie dat eet, zal uitgeroeid worden.",
                     "notes": [
                         {
@@ -10536,8 +10536,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "U zult de naaktheid van de huisvrouw van uw vader niet onthullen; het is de naaktheid van uw vader.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>U zult de naaktheid <sup class=\"note-marker\" data-note=\"9\">9</sup>van de huisvrouw <sup class=\"note-marker\" data-note=\"10\">10</sup>van uw vader niet onthullen; het is de naaktheid van uw vader.</i></span>",
+                    "text": "U zult de naaktheid van de vrouw van uw vader niet onthullen; het is de naaktheid van uw vader.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>U zult de naaktheid <sup class=\"note-marker\" data-note=\"9\">9</sup>van de vrouw <sup class=\"note-marker\" data-note=\"10\">10</sup>van uw vader niet onthullen; het is de naaktheid van uw vader.</i></span>",
                     "sv1888": "Gij zult de schaamte der huisvrouw uws vaders niet ontdekken; het is de schaamte uws vaders.",
                     "notes": [
                         {
@@ -10549,7 +10549,7 @@
                         {
                             "marker": "9",
                             "kind": "explanatory",
-                            "text": "van de huisvrouw van uw vader: Dat is, van uw stiefmoeder; zo ook van uw stiefvader. Want onder één voorbeeld moeten de gelijke trappen begrepen worden.",
+                            "text": "van de vrouw van uw vader: Dat is, van uw stiefmoeder; zo ook van uw stiefvader. Want onder één voorbeeld moeten de gelijke trappen begrepen worden.",
                             "sv1888": "der huisvrouw uws vaders: Dat is, van uwe stiefmoeder; alzo ook van uw stiefvader. Want onder één exempel moeten de gelijke trappen begrepen worden."
                         },
                         {
@@ -10632,8 +10632,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "De naaktheid van de dochter van de huisvrouw van uw vader, die uw vader geboren is (zij is uw zus), haar naaktheid zult u niet onthullen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>De naaktheid van de dochter van de huisvrouw van uw vader, die uw vader geboren is (zij is uw zus), haar naaktheid zult u niet onthullen.</i></span>",
+                    "text": "De naaktheid van de dochter van de vrouw van uw vader, die uw vader geboren is (zij is uw zus), haar naaktheid zult u niet onthullen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>De naaktheid van de dochter van de vrouw van uw vader, die uw vader geboren is (zij is uw zus), haar naaktheid zult u niet onthullen.</i></span>",
                     "sv1888": "De schaamte van de dochter der huisvrouw uws vaders, die uw vader geboren is (zij is uw zuster), haar schaamte zult gij niet ontdekken.",
                     "notes": [
                         {
@@ -10692,8 +10692,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "U zult de naaktheid van de broer van uw vader niet onthullen; tot zijn huisvrouw zult u niet naderen; zij is uw tante.",
-                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"god-speaks\"><i>U zult de naaktheid van de <sup class=\"note-marker\" data-note=\"18\">18</sup>broer van uw vader niet onthullen; tot zijn huisvrouw zult u niet <sup class=\"note-marker\" data-note=\"19\">19</sup>naderen; zij is <sup class=\"note-marker\" data-note=\"20\">20</sup>uw tante.</i></span>",
+                    "text": "U zult de naaktheid van de broer van uw vader niet onthullen; tot zijn vrouw zult u niet naderen; zij is uw tante.",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"god-speaks\"><i>U zult de naaktheid van de <sup class=\"note-marker\" data-note=\"18\">18</sup>broer van uw vader niet onthullen; tot zijn vrouw zult u niet <sup class=\"note-marker\" data-note=\"19\">19</sup>naderen; zij is <sup class=\"note-marker\" data-note=\"20\">20</sup>uw tante.</i></span>",
                     "sv1888": "Gij zult de schaamte van den broeder uws vaders niet ontdekken; tot zijn huisvrouw zult gij niet naderen; zij is uw moei.",
                     "notes": [
                         {
@@ -10705,7 +10705,7 @@
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "broer van uw vader: Dat is, van de huisvrouw van de broer van uw vader, zoals de volgende woorden meebrengen. Haar naaktheid wordt de naaktheid van de oom genoemd, omdat zij met hem één vlees is.",
+                            "text": "broer van uw vader: Dat is, van de vrouw van de broer van uw vader, zoals de volgende woorden meebrengen. Haar naaktheid wordt de naaktheid van de oom genoemd, omdat zij met hem één vlees is.",
                             "sv1888": "broeder uws vaders: Dat is, van de huisvrouw des broeders van uw vader, gelijk de volgende woorden medebrengen; welker schaamte des ooms schaamte genoemd wordt, omdat zij met hem één vlees is."
                         },
                         {
@@ -10740,8 +10740,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "U zult de naaktheid van uw schoondochter niet onthullen; zij is de huisvrouw van uw zoon; u zult haar naaktheid niet onthullen.",
-                    "html": "<span class=\"god-speaks\"><i>U <sup class=\"note-marker\" data-note=\"f\">f</sup>zult de naaktheid van uw schoondochter niet onthullen; <sup class=\"note-marker\" data-note=\"21\">21</sup>zij is de huisvrouw van uw zoon; u zult haar naaktheid niet onthullen.</i></span>",
+                    "text": "U zult de naaktheid van uw schoondochter niet onthullen; zij is de vrouw van uw zoon; u zult haar naaktheid niet onthullen.",
+                    "html": "<span class=\"god-speaks\"><i>U <sup class=\"note-marker\" data-note=\"f\">f</sup>zult de naaktheid van uw schoondochter niet onthullen; <sup class=\"note-marker\" data-note=\"21\">21</sup>zij is de vrouw van uw zoon; u zult haar naaktheid niet onthullen.</i></span>",
                     "sv1888": "Gij zult de schaamte uwer schoondochter niet ontdekken; zij is uws zoons huisvrouw; gij zult haar schaamte niet ontdekken.",
                     "notes": [
                         {
@@ -10753,7 +10753,7 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "de huisvrouw van uw zoon: Ook was ongeoorloofd het huwelijk tussen de schoonzoon en de behuwde moeder; onder Lev. 20:14.",
+                            "text": "de vrouw van uw zoon: Ook was ongeoorloofd het huwelijk tussen de schoonzoon en de behuwde moeder; onder Lev. 20:14.",
                             "sv1888": "uws zoons huisvrouw: Insgelijks was ongeoorloofd het huwelijk tussen den schoonzoon en de behuwde moeder; onder Lev. 20:14. Leviticus 20:14: En wanneer een man een vrouw en haar moeder zal genomen hebben, het is een schandelijke daad; men zal hem, en diezelve met vuur verbranden, opdat geen schandelijke daad in het midden van u zij."
                         }
                     ],
@@ -10769,8 +10769,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "U zult de naaktheid van de huisvrouw van uw broer niet onthullen; het is de naaktheid van uw broer.",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>U zult de naaktheid van de <sup class=\"note-marker\" data-note=\"22\">22</sup>huisvrouw van uw broer niet onthullen; het is de naaktheid van uw broer.</i></span>",
+                    "text": "U zult de naaktheid van de vrouw van uw broer niet onthullen; het is de naaktheid van uw broer.",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup><span class=\"god-speaks\"><i>U zult de naaktheid van de <sup class=\"note-marker\" data-note=\"22\">22</sup>vrouw van uw broer niet onthullen; het is de naaktheid van uw broer.</i></span>",
                     "sv1888": "Gij zult de schaamte der huisvrouw uws broeders niet ontdekken; het is de schaamte uws broeders.",
                     "notes": [
                         {
@@ -10782,7 +10782,7 @@
                         {
                             "marker": "22",
                             "kind": "explanatory",
-                            "text": "huisvrouw van uw broer: Van deze wet werd toenmaals uitgezonderd, wanneer de broer zonder mannelijke erfgenamen na te laten gestorven was. Want dan moest de naaste broer of bloedverwant de weduwe trouwen, om zijn gestorven broer zaad te verwekken; Deut. 25:5; Matt. 22:24. Uit deze wet volgt noodzakelijk dat een vrouw, die met de ene broer getrouwd was, na zijn dood met de andere broer niet mag trouwen. Eveneens mag een man die met de ene zus getrouwd was, na haar dood de andere zus niet trouwen.",
+                            "text": "vrouw van uw broer: Van deze wet werd toenmaals uitgezonderd, wanneer de broer zonder mannelijke erfgenamen na te laten gestorven was. Want dan moest de naaste broer of bloedverwant de weduwe trouwen, om zijn gestorven broer zaad te verwekken; Deut. 25:5; Matt. 22:24. Uit deze wet volgt noodzakelijk dat een vrouw, die met de ene broer getrouwd was, na zijn dood met de andere broer niet mag trouwen. Eveneens mag een man die met de ene zus getrouwd was, na haar dood de andere zus niet trouwen.",
                             "sv1888": "huisvrouw uws broeders: Van deze wet werd toenmaals uitgenomen, wanneer de broeder zonder mannelijke erfgenamen na te laten gestorven was; want dan moest de naaste broeder of bloedvriend de weduwe trouwen, om zijnen gestorven broeder zaad te verwekken; Deut. 25:5; Matth. 22:24. Uit deze wet volgt noodzakelijk dat ene vrouw, met den enen broeder getrouwd zijnde, na zijn dood met den anderen broeder niet mag trouwen; en eveneens een man met de ene zuster getrouwd zijnde, mag na haar dood de andere zuster niet trouwen. Deuteronomium 25:5: Wanneer broeders samenwonen, en een van hen sterft, en geen zoon heeft, zo zal de vrouw des verstorvenen aan geen vreemden man daarbuiten geworden; haar mans broeder zal tot haar ingaan, en nemen haar zich ter vrouwe, en doen haar den plicht van eens mans broeder. Mattheüs 22:24: Zeggende: Meester! Mozes heeft gezegd: Indien iemand sterft, geen kinderen hebbende, zo zal zijn broeder deszelfs vrouw trouwen, en zijn broeder zaad verwekken."
                         }
                     ],
@@ -10889,8 +10889,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "En u zult niet liggen bij de huisvrouw van uw naaste om gemeenschap met haar te hebben, en zo met haar onrein te worden.",
-                    "html": "<sup class=\"note-marker\" data-note=\"29\">29</sup><sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"god-speaks\"><i>En u zult niet liggen bij de huisvrouw van uw naaste om gemeenschap met haar te hebben, en zo met haar onrein te worden.</i></span>",
+                    "text": "En u zult niet liggen bij de vrouw van uw naaste om gemeenschap met haar te hebben, en zo met haar onrein te worden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"29\">29</sup><sup class=\"note-marker\" data-note=\"k\">k</sup><span class=\"god-speaks\"><i>En u zult niet liggen bij de vrouw van uw naaste om gemeenschap met haar te hebben, en zo met haar onrein te worden.</i></span>",
                     "sv1888": "En gij zult niet liggen bij uws naasten huisvrouw ter bezading, om met haar onrein te worden.",
                     "notes": [
                         {
@@ -10902,7 +10902,7 @@
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "En u zult niet liggen bij: Hebreeuws, en tot de huisvrouw van uw naaste zult u niet geven uw bijliggen tot zaad, of, bezading. Zo in het volgende meermalen.",
+                            "text": "En u zult niet liggen bij: Hebreeuws, en tot de vrouw van uw naaste zult u niet geven uw bijliggen tot zaad, of, bezading. Zo in het volgende meermalen.",
                             "sv1888": "En gij zult niet liggen bij: Hebreeuws, en tot de huisvrouw uws naasten zult gij niet geven uw bijliggen tot zaad, of, bezading. Alzo in het volgende meermalen."
                         }
                     ],
@@ -11165,7 +11165,7 @@
                 },
                 {
                     "verse": 20,
-                    "title": "Zonde met een dienstmaagd"
+                    "title": "Zonde met een dienares"
                 },
                 {
                     "verse": 23,
@@ -11400,8 +11400,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "En zo wie dat eet, zal zijn ongerechtigheid dragen, omdat hij het heilige van JAHWEH ontheiligd heeft; daarom zal die ziel, uit haar volken uitgeroeid worden.",
-                    "html": "<span class=\"god-speaks\"><i>En zo wie dat eet, zal zijn <sup class=\"note-marker\" data-note=\"10\">10</sup>ongerechtigheid dragen, omdat hij <sup class=\"note-marker\" data-note=\"11\">11</sup>het heilige van JAHWEH ontheiligd heeft; daarom <sup class=\"note-marker\" data-note=\"12\">12</sup>zal die ziel, uit haar volken uitgeroeid worden.</i></span>",
+                    "text": "En wie dat eet, zal zijn ongerechtigheid dragen, omdat hij het heilige van JAHWEH ontheiligd heeft; daarom zal die ziel, uit haar volken uitgeroeid worden.",
+                    "html": "<span class=\"god-speaks\"><i>En wie dat eet, zal zijn <sup class=\"note-marker\" data-note=\"10\">10</sup>ongerechtigheid dragen, omdat hij <sup class=\"note-marker\" data-note=\"11\">11</sup>het heilige van JAHWEH ontheiligd heeft; daarom <sup class=\"note-marker\" data-note=\"12\">12</sup>zal die ziel, uit haar volken uitgeroeid worden.</i></span>",
                     "sv1888": "En zo wie dat eet, zal zijn ongerechtigheid dragen, omdat hij het heilige des HEEREN ontheiligd heeft; daarom zal dezelve ziel, uit haar volken uitgeroeid worden.",
                     "notes": [
                         {
@@ -11766,7 +11766,7 @@
                 {
                     "verse": 18,
                     "text": "U zult niet wreken, noch toorn behouden tegen de kinderen van uw volk; maar u zult uw naaste liefhebben als uzelf; Ik ben JAHWEH!",
-                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup><span class=\"god-speaks\"><i>U zult niet wreken, noch toorn behouden tegen de kinderen van uw volk; <sup class=\"note-marker\" data-note=\"p\">p</sup>maar u zult uw naaste liefhebben als uzelf; Ik ben JAHWEH!</i></span>",
+                    "html": "<sup class=\"note-marker\" data-note=\"o\">o</sup><span class=\"god-speaks\"><i>U zult niet wreken, noch <span class=\"ov-added\">toorn</span> behouden tegen de kinderen van uw volk; <sup class=\"note-marker\" data-note=\"p\">p</sup>maar u zult uw naaste liefhebben als uzelf; Ik ben JAHWEH!</i></span>",
                     "sv1888": "Gij zult niet wreken, noch toorn behouden tegen de kinderen uws volks; maar gij zult uw naaste liefhebben als uzelven; Ik ben de HEERE!",
                     "notes": [
                         {
@@ -11872,7 +11872,7 @@
                 {
                     "verse": 19,
                     "text": "U zult Mijn voorschriften houden; u zult geen tweeërlei aard van uw beesten laten samen te doen hebben; uw akker zult u niet met tweeërlei zaad bezaaien, en een kleed van tweeërlei stof, dooreen vermengd, zal aan u niet komen.",
-                    "html": "<span class=\"god-speaks\"><i>U zult Mijn voorschriften houden; u zult geen tweeërlei aard van uw beesten laten samen te doen hebben; <sup class=\"note-marker\" data-note=\"q\">q</sup>uw akker zult u niet <sup class=\"note-marker\" data-note=\"28\">28</sup>met tweeërlei zaad bezaaien, en een kleed van <sup class=\"note-marker\" data-note=\"29\">29</sup>tweeërlei stof, dooreen vermengd, zal aan u niet komen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>U zult Mijn voorschriften houden; u zult geen tweeërlei aard van uw beesten laten samen te doen hebben; <sup class=\"note-marker\" data-note=\"q\">q</sup>uw akker zult u niet <sup class=\"note-marker\" data-note=\"28\">28</sup>met tweeërlei <span class=\"ov-added\">zaad</span> bezaaien, en een kleed van <sup class=\"note-marker\" data-note=\"29\">29</sup>tweeërlei stof, dooreen vermengd, zal aan u niet komen.</i></span>",
                     "sv1888": "Gij zult Mijn inzettingen houden; gij zult geen tweeërlei aard uwer beesten laten samen te doen hebben; uwen akker zult gij niet met tweeërlei zaad bezaaien, en een kleed van tweeërlei stof, dooreen vermengd, zal aan u niet komen.",
                     "notes": [
                         {
@@ -11906,8 +11906,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "En wanneer een man gemeenschap met een vrouw zal gehad hebben, die een dienstmaagd is, bij de man versmaad, en helemaal niet vrijgekocht is, en haar geen vrijheid is gegeven; die zullen gegeseld worden; zij zullen niet gedood worden; want zij was niet vrijgemaakt.",
-                    "html": "<span class=\"god-speaks\"><i>En wanneer een <sup class=\"note-marker\" data-note=\"30\">30</sup>man gemeenschap met een vrouw zal gehad hebben, die een dienstmaagd is, bij de <sup class=\"note-marker\" data-note=\"31\">31</sup>man <sup class=\"note-marker\" data-note=\"32\">32</sup>versmaad, en <sup class=\"note-marker\" data-note=\"33\">33</sup>helemaal niet vrijgekocht is, en haar geen vrijheid is gegeven; <sup class=\"note-marker\" data-note=\"34\">34</sup>die zullen gegeseld worden; zij zullen niet gedood worden; want zij was niet <sup class=\"note-marker\" data-note=\"35\">35</sup>vrijgemaakt.</i></span>",
+                    "text": "En wanneer een man gemeenschap met een vrouw zal gehad hebben, die een dienares is, bij de man versmaad, en helemaal niet vrijgekocht is, en haar geen vrijheid is gegeven; die zullen gegeseld worden; zij zullen niet gedood worden; want zij was niet vrijgemaakt.",
+                    "html": "<span class=\"god-speaks\"><i>En wanneer een <sup class=\"note-marker\" data-note=\"30\">30</sup>man gemeenschap met een vrouw zal gehad hebben, die een dienares is, bij de <sup class=\"note-marker\" data-note=\"31\">31</sup>man <sup class=\"note-marker\" data-note=\"32\">32</sup>versmaad, en <sup class=\"note-marker\" data-note=\"33\">33</sup>helemaal niet vrijgekocht is, en haar geen vrijheid is gegeven; <sup class=\"note-marker\" data-note=\"34\">34</sup>die zullen gegeseld worden; zij zullen niet gedood worden; want zij was niet <sup class=\"note-marker\" data-note=\"35\">35</sup>vrijgemaakt.</i></span>",
                     "sv1888": "En wanneer een man, door bijligging des zaads, bij een vrouw zal gelegen hebben, die een dienstmaagd is, bij den man versmaad, en geenszins gelost is, en haar geen vrijheid is gegeven; die zullen gegeseld worden; zij zullen niet gedood worden; want zij was niet vrij gemaakt.",
                     "notes": [
                         {
@@ -12568,8 +12568,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Een man ook die met iemands huisvrouw overspel zal gedaan hebben, omdat hij met de vrouw van zijn naaste overspel gedaan heeft, zal zeker gedood worden, de overspeler en de overspeelster.",
-                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"god-speaks\"><i>Een man ook die met iemands huisvrouw overspel zal gedaan hebben, omdat hij met de vrouw van zijn naaste overspel gedaan heeft, zal zeker gedood worden, de overspeler en de overspeelster.</i></span>",
+                    "text": "Een man ook die met iemands vrouw overspel zal gedaan hebben, omdat hij met de vrouw van zijn naaste overspel gedaan heeft, zal zeker gedood worden, de overspeler en de overspeelster.",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup><span class=\"god-speaks\"><i>Een man ook die met iemands vrouw overspel zal gedaan hebben, omdat hij met de vrouw van zijn naaste overspel gedaan heeft, zal zeker gedood worden, de overspeler en de overspeelster.</i></span>",
                     "sv1888": "Een man ook, die met iemands huisvrouw overspel zal gedaan hebben, dewijl hij met zijns naasten vrouw overspel gedaan heeft, zal zekerlijk gedood worden, de overspeler en de overspeelster.",
                     "notes": [
                         {
@@ -12605,8 +12605,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En een man die bij de huisvrouw van zijn vader zal gelegen hebben, heeft de naaktheid van zijn vader onthuld; zij beiden zullen zeker gedood worden; hun bloed is op hen!",
-                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>En een man die bij de huisvrouw van zijn vader zal gelegen hebben, heeft de naaktheid van zijn vader onthuld; zij beiden zullen zeker gedood worden; hun bloed is op hen!</i></span>",
+                    "text": "En een man die bij de vrouw van zijn vader zal gelegen hebben, heeft de naaktheid van zijn vader onthuld; zij beiden zullen zeker gedood worden; hun bloed is op hen!",
+                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>En een man die bij de vrouw van zijn vader zal gelegen hebben, heeft de naaktheid van zijn vader onthuld; zij beiden zullen zeker gedood worden; hun bloed is op hen!</i></span>",
                     "sv1888": "En een man, die bij zijns vaders huisvrouw zal gelegen hebben, heeft zijns vaders schaamte ontdekt; zij beiden zullen zekerlijk gedood worden; hun bloed is op hen!",
                     "notes": [
                         {
@@ -12744,8 +12744,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Zo wanneer een vrouw tot een beest genaderd zal zijn, om daarmee te doen te hebben, zo zult u die vrouw en dat beest doden; zij zullen zeker gedood worden; hun bloed is op hen!",
-                    "html": "<span class=\"god-speaks\"><i>Zo wanneer een vrouw tot een beest genaderd zal zijn, om daarmee te doen te hebben, zo zult u die vrouw en <sup class=\"note-marker\" data-note=\"22\">22</sup>dat beest doden; zij zullen zeker gedood worden; hun bloed is op hen!</i></span>",
+                    "text": "Wanneer een vrouw tot een beest genaderd zal zijn, om daarmee te doen te hebben, zo zult u die vrouw en dat beest doden; zij zullen zeker gedood worden; hun bloed is op hen!",
+                    "html": "<span class=\"god-speaks\"><i>Wanneer een vrouw tot een beest genaderd zal zijn, om daarmee te doen te hebben, zo zult u die vrouw en <sup class=\"note-marker\" data-note=\"22\">22</sup>dat beest doden; zij zullen zeker gedood worden; hun bloed is op hen!</i></span>",
                     "sv1888": "Alzo wanneer een vrouw tot enig beest genaderd zal zijn, om daarmede te doen te hebben, zo zult gij die vrouw en dat beest doden; zij zullen zekerlijk gedood worden; hun bloed is op hen!",
                     "notes": [
                         {
@@ -12888,8 +12888,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "En wanneer een man de huisvrouw van zijn broer zal genomen hebben, het is onreinheid; hij heeft de naaktheid van zijn broer onthuld; zij zullen zonder kinderen zijn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup><span class=\"god-speaks\"><i>En wanneer een man de huisvrouw van zijn broer zal genomen hebben, het is <sup class=\"note-marker\" data-note=\"28\">28</sup>onreinheid; hij heeft de naaktheid van zijn broer onthuld; zij zullen <sup class=\"note-marker\" data-note=\"29\">29</sup>zonder kinderen zijn.</i></span>",
+                    "text": "En wanneer een man de vrouw van zijn broer zal genomen hebben, het is onreinheid; hij heeft de naaktheid van zijn broer onthuld; zij zullen zonder kinderen zijn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup><span class=\"god-speaks\"><i>En wanneer een man de vrouw van zijn broer zal genomen hebben, het is <sup class=\"note-marker\" data-note=\"28\">28</sup>onreinheid; hij heeft de naaktheid van zijn broer onthuld; zij zullen <sup class=\"note-marker\" data-note=\"29\">29</sup>zonder kinderen zijn.</i></span>",
                     "sv1888": "En wanneer een man zijns broeders huisvrouw zal genomen hebben, het is onreinigheid; hij heeft de schaamte zijns broeders ontdekt; zij zullen zonder kinderen zijn.",
                     "notes": [
                         {
@@ -13122,7 +13122,7 @@
                 {
                     "verse": 1,
                     "text": "Daarna zei JAHWEH tot Mozes: Spreek tot de priesters, de zonen van Aäron, en zeg tot hen: Over een dode zal een priester zich niet verontreinigen onder zijn volken.",
-                    "html": "Daarna zei JAHWEH tot Mozes: <span class=\"god-speaks\"><i>Spreek tot de priesters, de zonen van Aäron, en zeg tot hen: <span class=\"direct-speech\"><i>Over <sup class=\"note-marker\" data-note=\"1\">1</sup>een dode zal een priester zich niet <sup class=\"note-marker\" data-note=\"2\">2</sup>verontreinigen onder zijn volken.</i></span></i></span>",
+                    "html": "Daarna zei JAHWEH tot Mozes: <span class=\"god-speaks\"><i>Spreek tot de priesters, de zonen van Aäron, en zeg tot hen: <span class=\"direct-speech\"><i>Over <sup class=\"note-marker\" data-note=\"1\">1</sup>een dode zal <span class=\"ov-added\">een priester</span> zich niet <sup class=\"note-marker\" data-note=\"2\">2</sup>verontreinigen onder zijn volken.</i></span></i></span>",
                     "sv1888": "Daarna zeide de HEERE tot Mozes: Spreek tot de priesters, de zonen van Aäron, en zeg tot hen: Over een dode zal een priester zich niet verontreinigen onder zijn volken.",
                     "notes": [
                         {
@@ -13332,7 +13332,7 @@
                 {
                     "verse": 11,
                     "text": "Hij zal ook bij geen dode lichamen komen; zelfs over zijn vader en over zijn moeder zal hij zich niet verontreinigen.",
-                    "html": "<span class=\"god-speaks\"><i>Hij zal ook bij geen dode lichamen komen; zelfs <sup class=\"note-marker\" data-note=\"21\">21</sup>over zijn vader en over zijn moeder zal hij zich niet verontreinigen.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Hij zal ook bij geen dode lichamen komen; <span class=\"ov-added\">zelfs</span> <sup class=\"note-marker\" data-note=\"21\">21</sup>over zijn vader en over zijn moeder zal hij zich niet verontreinigen.</i></span>",
                     "sv1888": "Hij zal ook bij geen dode lichamen komen; zelfs over zijn vader en over zijn moeder zal hij zich niet verontreinigen.",
                     "notes": [
                         {
@@ -13559,7 +13559,7 @@
                 {
                     "verse": 24,
                     "text": "En Mozes sprak dat tot Aäron en tot zijn zonen, en tot al de Israëlieten.",
-                    "html": "En Mozes sprak dat tot Aäron en tot zijn zonen, en tot al de Israëlieten.",
+                    "html": "En Mozes sprak <span class=\"ov-added\">dat</span> tot Aäron en tot zijn zonen, en tot al de Israëlieten.",
                     "sv1888": "En Mozes sprak zulks tot Aäron en tot zijn zonen, en tot al de kinderen Israëls.",
                     "notes": [],
                     "references": []
@@ -13699,8 +13699,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Of zo wie aangeraakt zal hebben enig kruipend dier waarvan hij onrein is, of een mens waarvan hij onrein is, naar al zijn onreinheid;",
-                    "html": "<span class=\"god-speaks\"><i>Of zo wie aangeraakt zal hebben enig kruipend dier waarvan hij onrein is, of een mens waarvan hij onrein is, <sup class=\"note-marker\" data-note=\"11\">11</sup>naar al zijn onreinheid;</i></span>",
+                    "text": "Of wie aangeraakt zal hebben enig kruipend dier waarvan hij onrein is, of een mens waarvan hij onrein is, naar al zijn onreinheid;",
+                    "html": "<span class=\"god-speaks\"><i>Of wie aangeraakt zal hebben enig kruipend dier waarvan hij onrein is, of een mens waarvan hij onrein is, <sup class=\"note-marker\" data-note=\"11\">11</sup>naar al zijn onreinheid;</i></span>",
                     "sv1888": "Of zo wie aangeroerd zal hebben enig kruipend gedierte, waarvan hij onrein is, of een mens, waarvan hij onrein is, naar al zijn onreinigheid;",
                     "notes": [
                         {
@@ -13951,14 +13951,14 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Spreek tot Aäron, en tot zijn zonen, en tot al de Israëlieten, en zeg tot hen: Zo wie uit het huis van Israël, en uit de vreemdelingen in Israël is, die zijn offergave zal offeren naar al hun geloften, en naar al hun vrijwillige offers, die zij aan JAHWEH als brandoffer zullen offeren;",
-                    "html": "<span class=\"god-speaks\"><i>Spreek tot Aäron, en tot zijn zonen, en tot al de Israëlieten, en zeg tot hen: <sup class=\"note-marker\" data-note=\"27\">27</sup><span class=\"direct-speech\"><i>Zo wie uit het huis van Israël, en uit de <sup class=\"note-marker\" data-note=\"28\">28</sup>vreemdelingen in Israël is, die zijn offergave zal offeren naar al hun <sup class=\"note-marker\" data-note=\"29\">29</sup>geloften, en naar al hun vrijwillige offers, die zij aan JAHWEH als brandoffer zullen offeren;</i></span></i></span>",
+                    "text": "Spreek tot Aäron, en tot zijn zonen, en tot al de Israëlieten, en zeg tot hen: Wie uit het huis van Israël, en uit de vreemdelingen in Israël is, die zijn offergave zal offeren naar al hun geloften, en naar al hun vrijwillige offers, die zij aan JAHWEH als brandoffer zullen offeren;",
+                    "html": "<span class=\"god-speaks\"><i>Spreek tot Aäron, en tot zijn zonen, en tot al de Israëlieten, en zeg tot hen: <sup class=\"note-marker\" data-note=\"27\">27</sup><span class=\"direct-speech\"><i>Wie uit het huis van Israël, en uit de <sup class=\"note-marker\" data-note=\"28\">28</sup>vreemdelingen in Israël is, die zijn offergave zal offeren naar al hun <sup class=\"note-marker\" data-note=\"29\">29</sup>geloften, en naar al hun vrijwillige offers, die zij aan JAHWEH als brandoffer zullen offeren;</i></span></i></span>",
                     "sv1888": "Spreek tot Aäron, en tot zijn zonen, en tot al de kinderen Israëls, en zeg tot hen: Zo wie uit het huis van Israël, en uit de vreemdelingen in Israël is, die zijn offerande zal offeren naar al hun geloften, en naar al hun vrijwillige offeren, die zij den HEERE ten brandoffer zullen offeren;",
                     "notes": [
                         {
                             "marker": "27",
                             "kind": "explanatory",
-                            "text": "Zo wie: Hebreeuws, man man.",
+                            "text": "Wie: Hebreeuws, man man.",
                             "sv1888": "Zo wie: Hebreeuws, man man."
                         },
                         {
@@ -14386,7 +14386,7 @@
                 {
                     "verse": 6,
                     "text": "En op de vijftiende dag van die maand is het feest van de ongezuurde broden van JAHWEH; zeven dagen zult u ongezuurde broden eten.",
-                    "html": "<span class=\"god-speaks\"><i>En op de vijftiende dag van die maand is het feest van de ongezuurde broden van JAHWEH; zeven dagen zult u ongezuurde broden eten.</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>En op de vijftiende dag van die maand is het feest van de ongezuurde broden van JAHWEH; zeven dagen zult u ongezuurde <span class=\"ov-added\">broden</span> eten.</i></span>",
                     "sv1888": "En op den vijftienden dag der derzelver maand is het feest van de ongezuurde broden des HEEREN; zeven dagen zult gij ongezuurde broden eten.",
                     "notes": [],
                     "references": []
@@ -14414,8 +14414,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Maar u zult zeven dagen vuuroffer voor JAHWEH offeren; en op de zevende dag zal een heilige samenroeping wezen; geen dienstwerk zult u doen.",
-                    "html": "<span class=\"god-speaks\"><i>Maar u zult zeven dagen <sup class=\"note-marker\" data-note=\"9\">9</sup>vuuroffer voor JAHWEH offeren; en op de zevende dag zal een heilige samenroeping wezen; geen dienstwerk zult u doen.</i></span>",
+                    "text": "Maar u zult zeven dagen vuuroffer voor JAHWEH offeren; en op de zevende dag zal een heilige samenroeping zijn; geen dienstwerk zult u doen.",
+                    "html": "<span class=\"god-speaks\"><i>Maar u zult zeven dagen <sup class=\"note-marker\" data-note=\"9\">9</sup>vuuroffer voor JAHWEH offeren; en op de zevende dag zal een heilige samenroeping zijn; geen dienstwerk zult u doen.</i></span>",
                     "sv1888": "Maar gij zult zeven dagen vuuroffer den HEERE offeren; en op den zevenden dag zal een heilige samenroeping wezen; geen dienstwerk zult gij doen.",
                     "notes": [
                         {
@@ -15685,8 +15685,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En de inkomst van de sabbat van het land zal voor u tot voedsel zijn, voor u, en voor uw knecht, en voor uw dienstmaagd, en voor uw dagloner, en voor uw bijwoner, die bij u als vreemdelingen verkeren;",
-                    "html": "<span class=\"god-speaks\"><i>En de <sup class=\"note-marker\" data-note=\"7\">7</sup>inkomst van de sabbat van het land zal voor u tot voedsel zijn, voor u, en voor uw knecht, en voor uw dienstmaagd, en voor uw dagloner, en voor uw bijwoner, die bij u als vreemdelingen verkeren;</i></span>",
+                    "text": "En de inkomst van de sabbat van het land zal voor u tot voedsel zijn, voor u, en voor uw knecht, en voor uw dienares, en voor uw dagloner, en voor uw bijwoner, die bij u als vreemdelingen verkeren;",
+                    "html": "<span class=\"god-speaks\"><i>En de <sup class=\"note-marker\" data-note=\"7\">7</sup><span class=\"ov-added\">inkomst van</span> de sabbat van het land zal voor u tot voedsel zijn, voor u, en voor uw knecht, en voor uw dienares, en voor uw dagloner, en voor uw bijwoner, die bij u als vreemdelingen verkeren;</i></span>",
                     "sv1888": "En de inkomst van den sabbat des lands zal voor u tot spijze zijn, voor u, en voor uw knecht, en voor uw dienstmaagd, en voor uw dagloner, en voor uw bijwoner, die bij u als vreemdelingen verkeren;",
                     "notes": [
                         {
@@ -16047,8 +16047,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Ook, wanneer iemand een woonhuis in een bemuurde stad zal verkocht hebben, zo zal zijn lossing zijn, totdat het jaar van zijn verkoping volkomen zal zijn; in een vol jaar zal zijn lossing wezen.",
-                    "html": "<span class=\"god-speaks\"><i>Ook, wanneer iemand een woonhuis in een <sup class=\"note-marker\" data-note=\"34\">34</sup>bemuurde stad zal verkocht hebben, zo zal zijn lossing zijn, totdat het jaar van zijn verkoping volkomen zal zijn; in een <sup class=\"note-marker\" data-note=\"35\">35</sup>vol jaar zal zijn lossing wezen.</i></span>",
+                    "text": "Ook, wanneer iemand een woonhuis in een bemuurde stad zal verkocht hebben, zo zal zijn lossing zijn, totdat het jaar van zijn verkoping volkomen zal zijn; in een vol jaar zal zijn lossing zijn.",
+                    "html": "<span class=\"god-speaks\"><i>Ook, wanneer iemand een woonhuis in een <sup class=\"note-marker\" data-note=\"34\">34</sup>bemuurde stad zal verkocht hebben, zo zal zijn lossing zijn, totdat het jaar van zijn verkoping volkomen zal zijn; in een <sup class=\"note-marker\" data-note=\"35\">35</sup>vol jaar zal zijn lossing zijn.</i></span>",
                     "sv1888": "Insgelijks, wanneer iemand een woonhuis in een bemuurde stad zal verkocht hebben, zo zal zijn lossing zijn, totdat het jaar zijner verkoping volkomen zal zijn; in een vol jaar zal zijn lossing wezen.",
                     "notes": [
                         {
@@ -16060,7 +16060,7 @@
                         {
                             "marker": "35",
                             "kind": "explanatory",
-                            "text": "vol jaar zal zijn lossing wezen: Hebreeuws, dagen. Zo wordt dit woordje voor een volkomen jaar genomen, Ex. 13:10; 1 Sam. 1:3, en 1 Sam. 27:7. De zin is, dat het recht van deze lossing duurde een geheel en volkomen jaar nadat de verkoping gebeurd was.",
+                            "text": "vol jaar zal zijn lossing zijn: Hebreeuws, dagen. Zo wordt dit woordje voor een volkomen jaar genomen, Ex. 13:10; 1 Sam. 1:3, en 1 Sam. 27:7. De zin is, dat het recht van deze lossing duurde een geheel en volkomen jaar nadat de verkoping gebeurd was.",
                             "sv1888": "vol jaar zal zijn lossing wezen: Hebreeuws, dagen. Alzo wordt dit woordje voor een volkomen jaar genomen, Exod. 13:10; 1 Sam. 1:3, en 1 Sam. 27:7. De zin is, dat het recht dezer lossing duurde een geheel en volkomen jaar nadat de verkoping geschied was. Exodus 13:10: Daarom onderhoudt deze inzetting ter bestemder tijd, van jaar tot jaar. 1 Samuël 1:3: Deze man nu ging opwaarts uit zijn stad van jaar tot jaar om te aanbidden, en om te offeren den HEERE der heirscharen te Silo; en aldaar waren priesters des HEEREN, Hofni, en Pinehas, de twee zonen van Eli. 1 Samuël 27:7: Het getal nu der dagen, die David in het land der Filistijnen woonde, was een jaar en vier maanden."
                         }
                     ],
@@ -17655,7 +17655,7 @@
                 {
                     "verse": 45,
                     "text": "Maar Ik zal hun ten beste gedenken aan het verbond van de voorouders, die Ik uit Egypteland voor de ogen van de heidenen uitgevoerd heb, opdat Ik hun tot een God was; Ik ben JAHWEH!",
-                    "html": "<span class=\"god-speaks\"><i>Maar Ik zal hun <sup class=\"note-marker\" data-note=\"64\">64</sup>ten beste gedenken aan het verbond <sup class=\"note-marker\" data-note=\"65\">65</sup>van de voorouders, die Ik uit Egypteland voor de ogen van de heidenen uitgevoerd heb, opdat Ik hun tot een God was; Ik ben JAHWEH!</i></span>",
+                    "html": "<span class=\"god-speaks\"><i>Maar Ik zal hun <sup class=\"note-marker\" data-note=\"64\">64</sup><span class=\"ov-added\">ten beste</span> gedenken aan het verbond <sup class=\"note-marker\" data-note=\"65\">65</sup>van de voorouders, die Ik uit Egypteland voor de ogen van de heidenen uitgevoerd heb, opdat Ik hun tot een God was; Ik ben JAHWEH!</i></span>",
                     "sv1888": "Maar Ik zal hun ten beste gedenken aan het verbond der voorouderen, die Ik uit Egypteland voor de ogen der heidenen uitgevoerd heb, opdat Ik hun tot een God ware; Ik ben de HEERE!",
                     "notes": [
                         {
@@ -17805,8 +17805,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Maar zo hij armer is, dan uw schatting, zo zal hij zich voor het aangezicht van de priester zetten, opdat de priester hem schat; naar dat de hand van degene die de gelofte gedaan heeft, zal kunnen verkrijgen, zal de priester hem schatten.",
-                    "html": "<span class=\"god-speaks\"><i>Maar zo hij armer is, <sup class=\"note-marker\" data-note=\"7\">7</sup>dan uw schatting, zo zal hij zich voor het aangezicht van de priester zetten, opdat de priester hem schat; naar dat <sup class=\"note-marker\" data-note=\"8\">8</sup>de hand van degene die de gelofte gedaan heeft, zal kunnen verkrijgen, zal de priester hem schatten.</i></span>",
+                    "text": "Maar zo hij armer is, dan uw schatting, zo zal hij zich voor het aangezicht van de priester zetten, opdat de priester hem schat; naar wat de hand van degene die de gelofte gedaan heeft, zal kunnen verkrijgen, zal de priester hem schatten.",
+                    "html": "<span class=\"god-speaks\"><i>Maar zo hij armer is, <sup class=\"note-marker\" data-note=\"7\">7</sup>dan uw schatting, zo zal hij zich voor het aangezicht van de priester zetten, opdat de priester hem schat; naar wat <sup class=\"note-marker\" data-note=\"8\">8</sup>de hand van degene die de gelofte gedaan heeft, zal kunnen verkrijgen, zal de priester hem schatten.</i></span>",
                     "sv1888": "Maar zo hij armer is, dan uw schatting, zo zal hij zich voor het aangezicht des priesters zetten, opdat de priester hem schatte; naar dat de hand desgenen, die de gelofte gedaan heeft, zal kunnen bekomen, zal de priester hem schatten.",
                     "notes": [
                         {
@@ -17888,14 +17888,14 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En de priester zal dat schatten, naar dat het goed of kwaad is; naar uw schatting, priester! zo zal het zijn.",
-                    "html": "<span class=\"god-speaks\"><i>En de priester zal dat schatten, <sup class=\"note-marker\" data-note=\"15\">15</sup>naar dat het goed of kwaad is; naar uw schatting, priester! zo zal het zijn.</i></span>",
+                    "text": "En de priester zal dat schatten, naargelang het goed of kwaad is; naar uw schatting, priester! zo zal het zijn.",
+                    "html": "<span class=\"god-speaks\"><i>En de priester zal dat schatten, <sup class=\"note-marker\" data-note=\"15\">15</sup>naargelang het goed of kwaad is; naar uw schatting, priester! zo zal het zijn.</i></span>",
                     "sv1888": "En de priester zal dat schatten, naar dat het goed of kwaad is; naar uw schatting, priester! zo zal het zijn.",
                     "notes": [
                         {
                             "marker": "15",
                             "kind": "explanatory",
-                            "text": "naar dat het goed of kwaad is: Te weten, om te onderscheiden wat goed, wat kwaad zou zijn, en daarnaar zijn schatting te richten. Hebreeuws, tussen goed en tussen kwaad. Zo onder, vers 14.",
+                            "text": "naargelang het goed of kwaad is: Te weten, om te onderscheiden wat goed, wat kwaad zou zijn, en daarnaar zijn schatting te richten. Hebreeuws, tussen goed en tussen kwaad. Zo onder, vers 14.",
                             "sv1888": "naar dat het goed of kwaad is: Te weten, om te onderscheiden welk goed, welk kwaad zou zijn, en daarnaar zijn schatting te richten. Hebreeuws, tussen goed en tussen kwaad. Alzo onder, vers 14. Leviticus 27:14: En wanneer iemand zijn huis zal geheiligd hebben, dat het den HEERE heilig zij, zo zal de priester dat schatten, naar dat het goed of kwaad is; gelijk als de priester dat geschat zal hebben, zo zal het stand hebben."
                         }
                     ],
@@ -17918,8 +17918,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En wanneer iemand zijn huis zal geheiligd hebben, dat het voor JAHWEH heilig is, zo zal de priester dat schatten, naar dat het goed of kwaad is; zoals de priester dat geschat zal hebben, zo zal het stand hebben.",
-                    "html": "<span class=\"god-speaks\"><i>En wanneer iemand zijn huis zal <sup class=\"note-marker\" data-note=\"17\">17</sup>geheiligd hebben, dat het voor JAHWEH heilig is, zo zal de priester dat schatten, naar dat het goed of kwaad is; zoals de priester dat geschat zal hebben, zo zal het stand hebben.</i></span>",
+                    "text": "En wanneer iemand zijn huis zal geheiligd hebben, dat het voor JAHWEH heilig is, zo zal de priester dat schatten, naargelang het goed of kwaad is; zoals de priester dat geschat zal hebben, zo zal het stand hebben.",
+                    "html": "<span class=\"god-speaks\"><i>En wanneer iemand zijn huis zal <sup class=\"note-marker\" data-note=\"17\">17</sup>geheiligd hebben, dat het voor JAHWEH heilig is, zo zal de priester dat schatten, naargelang het goed of kwaad is; zoals de priester dat geschat zal hebben, zo zal het stand hebben.</i></span>",
                     "sv1888": "En wanneer iemand zijn huis zal geheiligd hebben, dat het den HEERE heilig zij, zo zal de priester dat schatten, naar dat het goed of kwaad is; gelijk als de priester dat geschat zal hebben, zo zal het stand hebben.",
                     "notes": [
                         {
@@ -18218,8 +18218,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Evenwel niets dat verbannen is, dat iemand voor JAHWEH zal verbannen hebben, van al wat hij heeft, van een mens, of van een beest, of van de akker van zijn bezitting, zal verkocht noch gelost worden; al wat verbannen is, zal voor JAHWEH een heiligheid van de heiligheden zijn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>Evenwel niets dat <sup class=\"note-marker\" data-note=\"35\">35</sup>verbannen is, dat iemand voor JAHWEH zal verbannen hebben, van al wat hij heeft, van een mens, of van een beest, of van de akker van zijn bezitting, zal verkocht noch gelost worden; <sup class=\"note-marker\" data-note=\"36\">36</sup>al wat verbannen is, zal voor JAHWEH een <sup class=\"note-marker\" data-note=\"37\">37</sup>heiligheid van de heiligheden zijn.</i></span>",
+                    "text": "Maar niets dat verbannen is, dat iemand voor JAHWEH zal verbannen hebben, van al wat hij heeft, van een mens, of van een beest, of van de akker van zijn bezitting, zal verkocht noch gelost worden; al wat verbannen is, zal voor JAHWEH een heiligheid van de heiligheden zijn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>Maar niets dat <sup class=\"note-marker\" data-note=\"35\">35</sup>verbannen is, dat iemand voor JAHWEH zal verbannen hebben, van al wat hij heeft, van een mens, of van een beest, of van de akker van zijn bezitting, zal verkocht noch gelost worden; <sup class=\"note-marker\" data-note=\"36\">36</sup>al wat verbannen is, zal voor JAHWEH een <sup class=\"note-marker\" data-note=\"37\">37</sup>heiligheid van de heiligheden zijn.</i></span>",
                     "sv1888": "Evenwel niets, dat verbannen is, dat iemand den HEERE zal verbannen hebben, van al hetgeen hij heeft, van een mens, of van een beest, of van den akker zijner bezitting, zal verkocht noch gelost worden; al wat verbannen is, zal den HEERE een heiligheid der heiligheden zijn.",
                     "notes": [
                         {
