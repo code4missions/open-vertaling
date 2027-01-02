@@ -32,9 +32,21 @@
                 {
                     "verse": 1,
                     "text": "Het eerste boek heb ik gemaakt, o Theofilus, van al wat Jezus begonnen heeft zowel te doen als te leren;",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Het eerste boek heb ik gemaakt, o <sup class=\"note-marker\" data-note=\"2\">2</sup>Theofilus, van al wat Jezus begonnen heeft zowel te doen als te leren;",
+                    "html": "<sup class=\"note-marker\" data-note=\"*\">*</sup><sup class=\"note-marker\" data-note=\"†\">†</sup><sup class=\"note-marker\" data-note=\"1\">1</sup>Het eerste boek heb ik gemaakt, o <sup class=\"note-marker\" data-note=\"2\">2</sup>Theofilus, van al wat Jezus begonnen heeft zowel te doen als te leren;",
                     "sv1888": "Het eerste boek heb ik gemaakt, o Theofilus, van al hetgeen Jezus begonnen heeft beide te doen en te leren;",
                     "notes": [
+                        {
+                            "marker": "*",
+                            "kind": "other",
+                            "text": "Bij de titel, Handelingen: Dat wil zeggen: de geschiedenis van wat de heilige apostelen na de hemelvaart van Christus verricht of gedaan hebben, toen zij het Evangelie in de hele wereld predikten en overal uit Joden en heidenen gemeenten bijeenbrachten.",
+                            "sv1888": "Bij den titel, Handelingen: Dat is, de historie van hetgeen de heilige apostelen gehandeld of gedaan hebben na de hemelvaart van Christus, het Evangelie door de gehele wereld predikende, en overal, uit Joden en heidenen, gemeenten vergaderende."
+                        },
+                        {
+                            "marker": "†",
+                            "kind": "other",
+                            "text": "Bij de titel, Lukas: Dat dit boek door de evangelist Lukas geschreven is, blijkt uit het eerste vers van het eerste hoofdstuk. Geen enkele oude of nieuwe uitlegger heeft daar ooit aan getwijfeld.",
+                            "sv1888": "Bij den titel, Lukas: Dat dit boek van den evangelist Lukas geschreven is, blijkt uit het eerste vers des eersten hoofdstuks; en daaraan is nooit van enige oude of nieuwe uitleggers getwijfeld."
+                        },
                         {
                             "marker": "1",
                             "kind": "explanatory",
@@ -1658,8 +1670,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "En Frygië, en Pamfylië, Egypte, en de delen van Libië, dat bij Cyrene ligt, en uitlandse Romeinen, zowel Joden als Jodengenoten;",
-                    "html": "<span class=\"direct-speech\"><i>En Frygië, en Pamfylië, Egypte, en de delen van Libië, dat bij <sup class=\"note-marker\" data-note=\"28\">28</sup>Cyrene ligt, en <sup class=\"note-marker\" data-note=\"29\">29</sup>uitlandse Romeinen, zowel <sup class=\"note-marker\" data-note=\"30\">30</sup>Joden als <sup class=\"note-marker\" data-note=\"31\">31</sup>Jodengenoten;</i></span>",
+                    "text": "En Frygië, en Pamfylië, Egypte, en de delen van Libië, dat bij Cyrene ligt, en uitlandse Romeinen, zowel Joden als bekeerlingen tot het Jodendom;",
+                    "html": "<span class=\"direct-speech\"><i>En Frygië, en Pamfylië, Egypte, en de delen van Libië, dat bij <sup class=\"note-marker\" data-note=\"28\">28</sup>Cyrene ligt, en <sup class=\"note-marker\" data-note=\"29\">29</sup>uitlandse Romeinen, zowel <sup class=\"note-marker\" data-note=\"30\">30</sup>Joden als <sup class=\"note-marker\" data-note=\"31\">31</sup>bekeerlingen tot het Jodendom;</i></span>",
                     "sv1888": "En Frygië, en Pamfylië, Egypte, en de delen van Libye, hetwelk bij Cyrene ligt, en uitlandse Romeinen, beiden Joden en Jodengenoten;",
                     "notes": [
                         {
@@ -6116,8 +6128,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En dit woord behaagde aan al de menigte; en zij kozen Stefanus, een man vol van het geloof en van de Heilige Geest, en Filippus, en Prochorus, en Nicanor, en Timon, en Parmenas, en Nicolaus, een Jodengenoot van Antiochië;",
-                    "html": "En <sup class=\"note-marker\" data-note=\"12\">12</sup>dit woord behaagde <sup class=\"note-marker\" data-note=\"13\">13</sup>aan al de menigte; en <sup class=\"note-marker\" data-note=\"14\">14</sup>zij kozen <sup class=\"note-marker\" data-note=\"15\">15</sup>Stefanus, een man <sup class=\"note-marker\" data-note=\"c\">c</sup>vol <sup class=\"note-marker\" data-note=\"16\">16</sup>van het geloof en van de Heilige <sup class=\"note-marker\" data-note=\"d\">d</sup>Geest, en <sup class=\"note-marker\" data-note=\"17\">17</sup>Filippus, en Prochorus, en Nicanor, en Timon, en Parmenas, en <sup class=\"note-marker\" data-note=\"18\">18</sup>Nicolaus, <sup class=\"note-marker\" data-note=\"19\">19</sup>een Jodengenoot van Antiochië;",
+                    "text": "En dit woord behaagde aan al de menigte; en zij kozen Stefanus, een man vol van het geloof en van de Heilige Geest, en Filippus, en Prochorus, en Nicanor, en Timon, en Parmenas, en Nicolaus, een bekeerling tot het Jodendom uit Antiochië;",
+                    "html": "En <sup class=\"note-marker\" data-note=\"12\">12</sup>dit woord behaagde <sup class=\"note-marker\" data-note=\"13\">13</sup>aan al de menigte; en <sup class=\"note-marker\" data-note=\"14\">14</sup>zij kozen <sup class=\"note-marker\" data-note=\"15\">15</sup>Stefanus, een man <sup class=\"note-marker\" data-note=\"c\">c</sup>vol <sup class=\"note-marker\" data-note=\"16\">16</sup>van het geloof en van de Heilige <sup class=\"note-marker\" data-note=\"d\">d</sup>Geest, en <sup class=\"note-marker\" data-note=\"17\">17</sup>Filippus, en Prochorus, en Nicanor, en Timon, en Parmenas, en <sup class=\"note-marker\" data-note=\"18\">18</sup>Nicolaus, <sup class=\"note-marker\" data-note=\"19\">19</sup>een bekeerling tot het Jodendom uit Antiochië;",
                     "sv1888": "En dit woord behaagde aan al de menigte; en zij verkoren Stefanus, een man vol des geloofs en des Heiligen Geestes, en Filippus, en Prochorus, en Nicanor, en Timon, en Parmenas, en Nicolaus, een Jodengenoot van Antiochië;",
                     "notes": [
                         {
@@ -9433,8 +9445,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Want ik zie, dat u bent in een zeer bittere gal en samenknoping van de ongerechtigheid.",
-                    "html": "<span class=\"direct-speech\"><i>Want ik zie, dat u bent in een zeer <sup class=\"note-marker\" data-note=\"25\">25</sup>bittere gal en samenknoping van de ongerechtigheid.</i></span>",
+                    "text": "Want ik zie, dat u bent in een zeer bittere gal en verstrikking van de ongerechtigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Want ik zie, dat u bent in een zeer <sup class=\"note-marker\" data-note=\"25\">25</sup>bittere gal en verstrikking van de ongerechtigheid.</i></span>",
                     "sv1888": "Want ik zie, dat gij zijt in een gans bittere gal en samenknoping der ongerechtigheid.",
                     "notes": [
                         {
@@ -15332,8 +15344,8 @@
                 },
                 {
                     "verse": 43,
-                    "text": "En toen de synagoge gescheiden was, volgden velen van de Joden en van de godsdienstige Jodengenoten Paulus en Barnabas; die tot hen spraken, en hen vermaanden te blijven bij de genade van God.",
-                    "html": "En toen de synagoge gescheiden was, volgden velen van de Joden en van de godsdienstige Jodengenoten Paulus en Barnabas; die tot hen spraken, <sup class=\"note-marker\" data-note=\"m\">m</sup>en hen vermaanden te blijven <sup class=\"note-marker\" data-note=\"56\">56</sup>bij de genade van God.",
+                    "text": "En toen de synagoge gescheiden was, volgden velen van de Joden en van de godsdienstige bekeerlingen tot het Jodendom Paulus en Barnabas; die tot hen spraken, en hen vermaanden te blijven bij de genade van God.",
+                    "html": "En toen de synagoge gescheiden was, volgden velen van de Joden en van de godsdienstige bekeerlingen tot het Jodendom Paulus en Barnabas; die tot hen spraken, <sup class=\"note-marker\" data-note=\"m\">m</sup>en hen vermaanden te blijven <sup class=\"note-marker\" data-note=\"56\">56</sup>bij de genade van God.",
                     "sv1888": "En als de synagoge gescheiden was, volgden velen van de Joden en van de godsdienstige Jodengenoten Paulus en Barnabas; welke tot hen spraken, en hen vermaanden te blijven bij de genade Gods.",
                     "notes": [
                         {
@@ -17698,7 +17710,7 @@
                 },
                 {
                     "verse": 25,
-                    "title": "De stokbewaarder bekeerd"
+                    "title": "De gevangenbewaarder bekeerd"
                 },
                 {
                     "verse": 35,
@@ -18444,8 +18456,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "En toen zij hun vele slagen gegeven hadden, wierpen zij hen in de gevangenis, en geboden de stokbewaarder, dat hij hen zeker bewaren zou.",
-                    "html": "En toen zij hun vele slagen <sup class=\"note-marker\" data-note=\"57\">57</sup>gegeven hadden, wierpen zij hen in de gevangenis, en geboden de <sup class=\"note-marker\" data-note=\"58\">58</sup>stokbewaarder, dat hij hen <sup class=\"note-marker\" data-note=\"59\">59</sup>zeker bewaren zou.",
+                    "text": "En toen zij hun vele slagen gegeven hadden, wierpen zij hen in de gevangenis, en geboden de gevangenbewaarder, dat hij hen zeker bewaren zou.",
+                    "html": "En toen zij hun vele slagen <sup class=\"note-marker\" data-note=\"57\">57</sup>gegeven hadden, wierpen zij hen in de gevangenis, en geboden de <sup class=\"note-marker\" data-note=\"58\">58</sup>gevangenbewaarder, dat hij hen <sup class=\"note-marker\" data-note=\"59\">59</sup>zeker bewaren zou.",
                     "sv1888": "En als zij hun vele slagen gegeven hadden, wierpen zij hen in de gevangenis, en geboden den stokbewaarder, dat hij hen zekerlijk bewaren zou.",
                     "notes": [
                         {
@@ -18563,8 +18575,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "En toen de stokbewaarder wakker geworden was, en de deuren van de gevangenis geopend zag, trok hij een zwaard, en zou zichzelf omgebracht hebben, omdat hij meende, dat de gevangenen ontvlucht waren.",
-                    "html": "En toen de stokbewaarder wakker geworden was, en de deuren van de gevangenis geopend zag, trok hij een zwaard, en zou zichzelf <sup class=\"note-marker\" data-note=\"65\">65</sup>omgebracht hebben, omdat hij meende, dat de gevangenen ontvlucht waren.",
+                    "text": "En toen de gevangenbewaarder wakker geworden was, en de deuren van de gevangenis geopend zag, trok hij een zwaard, en zou zichzelf omgebracht hebben, omdat hij meende, dat de gevangenen ontvlucht waren.",
+                    "html": "En toen de gevangenbewaarder wakker geworden was, en de deuren van de gevangenis geopend zag, trok hij een zwaard, en zou zichzelf <sup class=\"note-marker\" data-note=\"65\">65</sup>omgebracht hebben, omdat hij meende, dat de gevangenen ontvlucht waren.",
                     "sv1888": "En de stokbewaarder, wakker geworden zijnde, en ziende de deuren der gevangenis geopend, trok een zwaard, en zou zichzelven omgebracht hebben, menende, dat de gevangenen ontvloden waren.",
                     "notes": [
                         {
@@ -18780,8 +18792,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "En de stokbewaarder meldde deze woorden aan Paulus, en zei: De hoofdmannen hebben gezonden, dat u zou losgelaten worden; ga dan nu naar buiten en vertrek in vrede.",
-                    "html": "En de stokbewaarder meldde deze woorden aan Paulus, en zei: <span class=\"direct-speech\"><i>De hoofdmannen hebben gezonden, dat u zou losgelaten worden; ga dan nu naar buiten en vertrek in vrede.</i></span>",
+                    "text": "En de gevangenbewaarder meldde deze woorden aan Paulus, en zei: De hoofdmannen hebben gezonden, dat u zou losgelaten worden; ga dan nu naar buiten en vertrek in vrede.",
+                    "html": "En de gevangenbewaarder meldde deze woorden aan Paulus, en zei: <span class=\"direct-speech\"><i>De hoofdmannen hebben gezonden, dat u zou losgelaten worden; ga dan nu naar buiten en vertrek in vrede.</i></span>",
                     "sv1888": "En de stokbewaarder boodschapte deze woorden aan Paulus, zeggende: De hoofdmannen hebben gezonden, dat gij zoudt losgelaten worden; gaat dan nu uit, en reist heen in vrede.",
                     "notes": [],
                     "references": []
@@ -19752,8 +19764,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Want in Hem leven wij, en bewegen ons, en zijn wij; zoals ook enigen van uw poëten gezegd hebben: Want wij zijn ook Zijn geslacht.",
-                    "html": "<span class=\"direct-speech\"><i>Want <sup class=\"note-marker\" data-note=\"58\">58</sup>in Hem leven wij, en bewegen ons, en <sup class=\"note-marker\" data-note=\"59\">59</sup>zijn wij; zoals ook <sup class=\"note-marker\" data-note=\"60\">60</sup>enigen van uw poëten gezegd hebben: Want wij zijn ook <sup class=\"note-marker\" data-note=\"61\">61</sup>Zijn geslacht.</i></span>",
+                    "text": "Want in Hem leven wij, en bewegen ons, en zijn wij; zoals ook enigen van uw dichters gezegd hebben: Want wij zijn ook Zijn geslacht.",
+                    "html": "<span class=\"direct-speech\"><i>Want <sup class=\"note-marker\" data-note=\"58\">58</sup>in Hem leven wij, en bewegen ons, en <sup class=\"note-marker\" data-note=\"59\">59</sup>zijn wij; zoals ook <sup class=\"note-marker\" data-note=\"60\">60</sup>enigen van uw dichters gezegd hebben: Want wij zijn ook <sup class=\"note-marker\" data-note=\"61\">61</sup>Zijn geslacht.</i></span>",
                     "sv1888": "Want in Hem leven wij, en bewegen ons, en zijn wij; gelijk ook enigen van uw poëten gezegd hebben: Want wij zijn ook Zijn geslacht.",
                     "notes": [
                         {
@@ -19771,7 +19783,7 @@
                         {
                             "marker": "60",
                             "kind": "explanatory",
-                            "text": "enigen van uw poëten: Namelijk Aratus, die in het Grieks geschreven heeft van de loop van de hemel.",
+                            "text": "enigen van uw dichters: Namelijk Aratus, die in het Grieks geschreven heeft van de loop van de hemel.",
                             "sv1888": "enigen van uw poëten: Namelijk Aratus, die in het Grieks geschreven heeft van den loop des hemels."
                         },
                         {
@@ -23680,8 +23692,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "En toen wij te Jeruzalem gekomen waren, ontvingen ons de broeders blijdelijk.",
-                    "html": "En toen wij te Jeruzalem gekomen waren, ontvingen ons de broeders <sup class=\"note-marker\" data-note=\"32\">32</sup>blijdelijk.",
+                    "text": "En toen wij te Jeruzalem gekomen waren, ontvingen ons de broeders met blijdschap.",
+                    "html": "En toen wij te Jeruzalem gekomen waren, ontvingen ons de broeders <sup class=\"note-marker\" data-note=\"32\">32</sup>met blijdschap.",
                     "sv1888": "En als wij te Jeruzalem gekomen waren, ontvingen ons de broeders blijdelijk.",
                     "notes": [
                         {
@@ -25872,8 +25884,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Zei hij: Ik zal u horen, als ook uw beschuldigers hier zullen gekomen zijn. En hij beval, dat hij in het rechthuis van Herodes zou bewaard worden.",
-                    "html": "Zei hij: <span class=\"direct-speech\"><i>Ik zal u <sup class=\"note-marker\" data-note=\"35\">35</sup>horen, als ook uw beschuldigers hier zullen gekomen zijn.</i></span> En hij beval, dat hij in het <sup class=\"note-marker\" data-note=\"36\">36</sup>rechthuis <sup class=\"note-marker\" data-note=\"37\">37</sup>van Herodes zou bewaard worden.",
+                    "text": "Zei hij: Ik zal u horen, als ook uw beschuldigers hier zullen gekomen zijn. En hij beval, dat hij in het gerechtsgebouw van Herodes zou bewaard worden.",
+                    "html": "Zei hij: <span class=\"direct-speech\"><i>Ik zal u <sup class=\"note-marker\" data-note=\"35\">35</sup>horen, als ook uw beschuldigers hier zullen gekomen zijn.</i></span> En hij beval, dat hij in het <sup class=\"note-marker\" data-note=\"36\">36</sup>gerechtsgebouw <sup class=\"note-marker\" data-note=\"37\">37</sup>van Herodes zou bewaard worden.",
                     "sv1888": "Zeide hij: Ik zal u horen, als ook uw beschuldigers hier zullen gekomen zijn. En hij beval, dat hij in het rechthuis van Herodes zou bewaard worden.",
                     "notes": [
                         {
@@ -26997,8 +27009,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Op de volgende dag dan, toen Agrippa gekomen was en Bernice, met grote pracht, en toen zij ingegaan waren in het rechthuis, met de oversten over duizend, en de mannen die de voornaamsten van de stad waren, werd Paulus op bevel van Festus voorgebracht.",
-                    "html": "Op de volgende dag dan, toen Agrippa gekomen was en Bernice, met grote <sup class=\"note-marker\" data-note=\"31\">31</sup>pracht, en toen zij ingegaan waren in het <sup class=\"note-marker\" data-note=\"32\">32</sup>rechthuis, met de oversten over duizend, en de mannen die de voornaamsten van de stad waren, werd Paulus op bevel van Festus voorgebracht.",
+                    "text": "Op de volgende dag dan, toen Agrippa gekomen was en Bernice, met grote pracht, en toen zij ingegaan waren in de gehoorzaal, met de oversten over duizend, en de mannen die de voornaamsten van de stad waren, werd Paulus op bevel van Festus voorgebracht.",
+                    "html": "Op de volgende dag dan, toen Agrippa gekomen was en Bernice, met grote <sup class=\"note-marker\" data-note=\"31\">31</sup>pracht, en toen zij ingegaan waren in <sup class=\"note-marker\" data-note=\"32\">32</sup>de gehoorzaal, met de oversten over duizend, en de mannen die de voornaamsten van de stad waren, werd Paulus op bevel van Festus voorgebracht.",
                     "sv1888": "Des anderen daags dan, als Agrippa gekomen was en Bernice, met grote pracht, en als zij ingegaan waren in het rechthuis, met de oversten over duizend, en de mannen, die de voornaamsten der stad waren, werd Paulus op bevel van Festus voor gebracht.",
                     "notes": [
                         {
@@ -27946,8 +27958,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "En toen het besloten was, dat wij naar Italië zouden afvaren, leverden zij Paulus en enige andere gevangenen, over aan een hoofdman over honderd, met de naam Julius van de keizerlijke legerafdeling.",
-                    "html": "En toen het <sup class=\"note-marker\" data-note=\"1\">1</sup>besloten was, dat <sup class=\"note-marker\" data-note=\"2\">2</sup>wij naar Italië zouden afvaren, leverden zij Paulus en enige andere gevangenen, over aan een hoofdman over honderd, met de naam Julius van de <sup class=\"note-marker\" data-note=\"3\">3</sup>keizerlijke <sup class=\"note-marker\" data-note=\"4\">4</sup>legerafdeling.",
+                    "text": "En toen het besloten was, dat wij naar Italië zouden afvaren, leverden zij Paulus en enige andere gevangenen over aan een hoofdman over honderd, met de naam Julius van de keizerlijke legerafdeling.",
+                    "html": "En toen het <sup class=\"note-marker\" data-note=\"1\">1</sup>besloten was, dat <sup class=\"note-marker\" data-note=\"2\">2</sup>wij naar Italië zouden afvaren, leverden zij Paulus en enige andere gevangenen over aan een hoofdman over honderd, met de naam Julius van de <sup class=\"note-marker\" data-note=\"3\">3</sup>keizerlijke <sup class=\"note-marker\" data-note=\"4\">4</sup>legerafdeling.",
                     "sv1888": "En als het besloten was, dat wij naar Italië zouden afvaren, leverden zij Paulus en enige andere gevangenen, over aan een hoofdman over honderd, met name Julius van de keizerlijke bende.",
                     "notes": [
                         {

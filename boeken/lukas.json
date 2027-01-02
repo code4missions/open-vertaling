@@ -44,9 +44,15 @@
                 {
                     "verse": 1,
                     "text": "Aangezien velen ter hand genomen hebben, om in orde te stellen een verhaal van de dingen die onder ons volkomen zekerheid hebben;",
-                    "html": "Aangezien <sup class=\"note-marker\" data-note=\"1\">1</sup>velen ter hand genomen hebben, om in orde te stellen een verhaal van de dingen die <sup class=\"note-marker\" data-note=\"2\">2</sup>onder ons volkomen zekerheid hebben;",
+                    "html": "<sup class=\"note-marker\" data-note=\"*\">*</sup>Aangezien <sup class=\"note-marker\" data-note=\"1\">1</sup>velen ter hand genomen hebben, om in orde te stellen een verhaal van de dingen die <sup class=\"note-marker\" data-note=\"2\">2</sup>onder ons volkomen zekerheid hebben;",
                     "sv1888": "Nademaal velen ter hand genomen hebben, om in orde te stellen een verhaal van de dingen, die onder ons volkomen zekerheid hebben;",
                     "notes": [
+                        {
+                            "marker": "*",
+                            "kind": "other",
+                            "text": "Bij de titel, Lukas: Lukas was van beroep arts (Kolossenzen 4:14). Hij was een vaste metgezel van de apostel Paulus op zijn reizen, ook toen deze gevangen naar Rome werd gebracht. Dat kan men opmaken uit Handelingen 20:6; 21:15; 27:1; 28:14, 28:16. Sommigen menen ook dat hij degene is over wie de apostel spreekt in 2 Korinthe 8:18-19. Hij wordt ook genoemd in 2 Timotheüs 4:11 en Filemon vers 24. Hij heeft twee boeken geschreven, namelijk dit Evangelie en de Handelingen van de apostelen.",
+                            "sv1888": "Bij den titel, Lukas: Lukas is van stijl of professie geweest een medicijnmeester, Kol. 4:14, en een gedurig metgezel van den apostel Paulus in zijn reizen, ook wanneer hij gevangen naar Rome gebracht werd; gelijk afgenomen kan worden uit Hand. 20:6, Hand. 21:15, Hand. 27:1 en Hand. 28:14, 28:16. Sommigen menen ook dat hij degene is, van welken de apostel spreekt 2 Kor. 8:18, 8:19. Van hem wordt ook vermeld 2 Tim. 4:11 en Filem. 1:24. Hij heeft twee boeken geschreven, namelijk dit Evangelium, en de Handelingen der apostelen. Kolossensen 4:14: U groet Lukas, de medicijnmeester, de geliefde, en Demas. Handelingen 20:6: Wij nu scheepten af van Filippi na de dagen der ongehevelde broden, en kwamen in vijf dagen bij hen te Troas, alwaar wij ons zeven dagen onthielden. Handelingen 21:15: En na die dagen maakten wij ons gereed, en gingen op naar Jeruzalem. Handelingen 27:1: En als het besloten was, dat wij naar Italië zouden afvaren, leverden zij Paulus en enige andere gevangenen, over aan een hoofdman over honderd, met name Julius van de keizerlijke bende. Handelingen 28:14: Alwaar wij broeders vonden, en werden gebeden, zeven dagen bij hen te blijven; en alzo gingen wij naar Rome. Handelingen 28:16: En toen wij te Rome gekomen waren, gaf de hoofdman de gevangenen over aan den overste des legers; maar aan Paulus werd toegelaten op zichzelven te wonen met den krijgsknecht, die hem bewaarde. 2 Korinthiërs 8:18: En wij hebben ook met hem gezonden den broeder, die lof heeft in het Evangelie door al de Gemeenten; 2 Korinthiërs 8:19: En dat niet alleen, maar hij is ook van de Gemeenten verkoren, om met ons te reizen met deze gave, die van ons bediend wordt tot de heerlijkheid des Heeren Zelven, en de volvaardigheid uws gemoeds; 2 Timotheüs 4:11: Lukas is alleen met mij. Neem Markus mede, en breng hem met u; want hij is mij zeer nut tot den dienst. Filemon 1:24: Markus, Aristarchus, Demas, Lukas, mijn medearbeiders."
+                        },
                         {
                             "marker": "1",
                             "kind": "explanatory",
@@ -4569,8 +4575,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "En hij leidde Hem naar Jeruzalem, en plaatste Hem op de tinne van de tempel, en zei tot Hem: Als U de Zoon van God bent, werp Uzelf van hier naar beneden;",
-                    "html": "En hij leidde Hem naar Jeruzalem, en plaatste Hem op de tinne van de tempel, en zei tot Hem: <span class=\"devil-speaks\"><i>Als U de Zoon van God bent, werp Uzelf van hier naar beneden;</i></span>",
+                    "text": "En hij leidde Hem naar Jeruzalem, en plaatste Hem op de rand van het dak van de tempel, en zei tot Hem: Als U de Zoon van God bent, werp Uzelf van hier naar beneden;",
+                    "html": "En hij leidde Hem naar Jeruzalem, en plaatste Hem op de rand van het dak van de tempel, en zei tot Hem: <span class=\"devil-speaks\"><i>Als U de Zoon van God bent, werp Uzelf van hier naar beneden;</i></span>",
                     "sv1888": "En hij leidde Hem naar Jeruzalem, en stelde Hem op de tinne des tempels, en zeide tot Hem: Indien Gij de Zoon Gods zijt, werp Uzelven van hier nederwaarts;",
                     "notes": [],
                     "references": []
@@ -10812,8 +10818,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En Herodes, de viervorst, hoorde al de dingen die door Hem gebeurden; en was twijfelmoedig, omdat door sommigen gezegd werd, dat Johannes van de doden was opgestaan.",
-                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup>En Herodes, de <sup class=\"note-marker\" data-note=\"9\">9</sup>viervorst, hoorde al de dingen die door Hem gebeurden; en was <sup class=\"note-marker\" data-note=\"10\">10</sup>twijfelmoedig, omdat door sommigen gezegd werd, dat Johannes van de doden was opgestaan.",
+                    "text": "En Herodes, de viervorst, hoorde al de dingen die door Hem gebeurden; en was in verwarring, omdat door sommigen gezegd werd, dat Johannes van de doden was opgestaan.",
+                    "html": "<sup class=\"note-marker\" data-note=\"e\">e</sup>En Herodes, de <sup class=\"note-marker\" data-note=\"9\">9</sup>viervorst, hoorde al de dingen die door Hem gebeurden; en was <sup class=\"note-marker\" data-note=\"10\">10</sup>in verwarring, omdat door sommigen gezegd werd, dat Johannes van de doden was opgestaan.",
                     "sv1888": "En Herodes, de viervorst, hoorde al de dingen, die van Hem geschiedden; en was twijfelmoedig, omdat van sommigen gezegd werd, dat Johannes van de doden was opgestaan.",
                     "notes": [
                         {
@@ -16178,8 +16184,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "En u, vraag niet, wat u eten, of wat u drinken zult; en wees niet twijfelmoedig.",
-                    "html": "<span class=\"god-speaks\"><i>En u, <sup class=\"note-marker\" data-note=\"28\">28</sup>vraag niet, wat u eten, of wat u drinken zult; <sup class=\"note-marker\" data-note=\"29\">29</sup>en wees niet twijfelmoedig.</i></span>",
+                    "text": "En u, vraag niet, wat u eten, of wat u drinken zult; en wees niet ongerust.",
+                    "html": "<span class=\"god-speaks\"><i>En u, <sup class=\"note-marker\" data-note=\"28\">28</sup>vraag niet, wat u eten, of wat u drinken zult; <sup class=\"note-marker\" data-note=\"29\">29</sup>en wees niet ongerust.</i></span>",
                     "sv1888": "En gijlieden, vraagt niet, wat gij eten, of wat gij drinken zult; en weest niet wankelmoedig.",
                     "notes": [
                         {
@@ -16191,7 +16197,7 @@
                         {
                             "marker": "29",
                             "kind": "explanatory",
-                            "text": "wees niet twijfelmoedig: Of, wankelmoedig. Grieks, zweeft niet heen en weer; namelijk met uw zorg en gedachten. Een manier van spreken, genomen van de wolken, die omhoog in de lucht heen en weer drijven.",
+                            "text": "wees niet ongerust: Of, wankelmoedig. Grieks, zweeft niet heen en weer; namelijk met uw zorg en gedachten. Een manier van spreken, genomen van de wolken, die omhoog in de lucht heen en weer drijven.",
                             "sv1888": "weest niet wankelmoedig: Of, twijfelmoedig. Grieks zweeft niet herwaarts en derwaarts; namelijk met uwe zorg en gedachten. Ene manier van spreken, genomen van de wolken, die omhoog in de lucht herwaarts en derwaarts drijven."
                         }
                     ],
@@ -17660,8 +17666,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "En Hij zei tot hen: Ga heen, en zeg die vos: Zie, Ik werp demonen uit, en maak gezond, vandaag en morgen, en op de derde dag word Ik voleind.",
-                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Ga heen, en zeg die <sup class=\"note-marker\" data-note=\"26\">26</sup>vos: Zie, Ik werp demonen uit, en <sup class=\"note-marker\" data-note=\"27\">27</sup>maak gezond, <sup class=\"note-marker\" data-note=\"28\">28</sup>vandaag en morgen, en <sup class=\"note-marker\" data-note=\"29\">29</sup>op de derde dag <sup class=\"note-marker\" data-note=\"30\">30</sup>word Ik voleind.</i></span>",
+                    "text": "En Hij zei tot hen: Ga heen, en zeg die vos: Zie, Ik werp demonen uit, en maak gezond, vandaag en morgen, en op de derde dag word Ik volmaakt.",
+                    "html": "En Hij zei tot hen: <span class=\"god-speaks\"><i>Ga heen, en zeg die <sup class=\"note-marker\" data-note=\"26\">26</sup>vos: Zie, Ik werp demonen uit, en <sup class=\"note-marker\" data-note=\"27\">27</sup>maak gezond, <sup class=\"note-marker\" data-note=\"28\">28</sup>vandaag en morgen, en <sup class=\"note-marker\" data-note=\"29\">29</sup>op de derde dag <sup class=\"note-marker\" data-note=\"30\">30</sup>word Ik volmaakt.</i></span>",
                     "sv1888": "En Hij zeide tot hen: Gaat heen, en zegt dien vos: Zie, Ik werp duivelen uit, en maak gezond, heden en morgen, en ten derden dage worde Ik voleindigd.",
                     "notes": [
                         {
@@ -17691,7 +17697,7 @@
                         {
                             "marker": "30",
                             "kind": "explanatory",
-                            "text": "word Ik voleind: Of, word volmaakt, of geheiligd, of opgeofferd; Joh. 17:4, en Joh. 19:30. Zie van de betekenis van dit woord uitvoeriger Hebr. 2:10 en Hebr. 5:9.",
+                            "text": "word Ik volmaakt: Of, word voleindigd, of geheiligd, of opgeofferd; Joh. 17:4, en Joh. 19:30. Zie van de betekenis van dit woord uitvoeriger Hebr. 2:10 en Hebr. 5:9.",
                             "sv1888": "worde Ik voleindigd: Of, worde volmaakt, of geheiligd, of opgeofferd; Joh. 17:4, en Joh. 19:30. Zie van de betekenis van dit woord breder Hebr. 2:10 en Hebr. 5:9. Johannes 17:4: Ik heb U verheerlijkt op de aarde; Ik heb voleindigd het werk, dat Gij Mij gegeven hebt om te doen; Johannes 19:30: Toen Jezus dan den edik genomen had, zeide Hij: Het is volbracht! En het hoofd buigende, gaf den geest. Hebreeën 2:10: Want het betaamde Hem, om Welken alle dingen zijn, en door Welken alle dingen zijn, dat Hij, vele kinderen tot de heerlijkheid leidende, den oversten Leidsman hunner zaligheid door lijden zou heiligen. Hebreeën 5:9: En geheiligd zijnde, is Hij allen, die Hem gehoorzaam zijn, een oorzaak der eeuwige zaligheid geworden;"
                         }
                     ],
@@ -19576,8 +19582,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "En het is gemakkelijker, dat de hemel en de aarde voorbijgaan, dan dat één tittel van de wet wegvalt.",
-                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"god-speaks\"><i>En het is gemakkelijker, dat de hemel en de aarde voorbijgaan, dan dat één <sup class=\"note-marker\" data-note=\"25\">25</sup>tittel van de wet <sup class=\"note-marker\" data-note=\"26\">26</sup>wegvalt.</i></span>",
+                    "text": "En het is gemakkelijker, dat de hemel en de aarde voorbijgaan, dan dat één streepje van de wet wegvalt.",
+                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup><span class=\"god-speaks\"><i>En het is gemakkelijker, dat de hemel en de aarde voorbijgaan, dan dat één <sup class=\"note-marker\" data-note=\"25\">25</sup>streepje van de wet <sup class=\"note-marker\" data-note=\"26\">26</sup>wegvalt.</i></span>",
                     "sv1888": "En het is lichter, dat de hemel en de aarde voorbijgaan, dan dat een tittel der wet valle.",
                     "notes": [
                         {
@@ -19589,7 +19595,7 @@
                         {
                             "marker": "25",
                             "kind": "explanatory",
-                            "text": "tittel van de wet: Zie Matt. 5:18.",
+                            "text": "streepje van de wet: Zie Matt. 5:18.",
                             "sv1888": "tittel der wet: Zie Matth. 5:18. Mattheüs 5:18: Want voorwaar zeg Ik u: Totdat de hemel en de aarde voorbijgaan, zal er niet een jota noch een tittel van de wet voorbijgaan, totdat het alles zal zijn geschied."
                         },
                         {
@@ -24792,8 +24798,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "En er zullen grote aardbevingen wezen in verscheidene plaatsen, en hongersnoden, en pestilentiën; er zullen ook schrikkelijke dingen, en grote tekenen van de hemel gebeuren.",
-                    "html": "<span class=\"god-speaks\"><i>En er zullen grote aardbevingen wezen in verscheidene plaatsen, en hongersnoden, en pestilentiën; er zullen ook <sup class=\"note-marker\" data-note=\"12\">12</sup>schrikkelijke dingen, en grote tekenen van de hemel <sup class=\"note-marker\" data-note=\"13\">13</sup>gebeuren.</i></span>",
+                    "text": "En er zullen grote aardbevingen wezen in verscheidene plaatsen, en hongersnoden, en pestziekten; er zullen ook schrikkelijke dingen, en grote tekenen van de hemel gebeuren.",
+                    "html": "<span class=\"god-speaks\"><i>En er zullen grote aardbevingen wezen in verscheidene plaatsen, en hongersnoden, en pestziekten; er zullen ook <sup class=\"note-marker\" data-note=\"12\">12</sup>schrikkelijke dingen, en grote tekenen van de hemel <sup class=\"note-marker\" data-note=\"13\">13</sup>gebeuren.</i></span>",
                     "sv1888": "En er zullen grote aardbevingen wezen in verscheidene plaatsen, en hongersnoden, en pestilentien; er zullen ook schrikkelijke dingen, en grote tekenen van den hemel geschieden.",
                     "notes": [
                         {
@@ -25325,8 +25331,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "En er zullen tekenen zijn in de zon, en maan, en sterren, en op de aarde benauwdheid van de volken met twijfelmoedigheid, als de zee en watergolven groot geluid zullen geven;",
-                    "html": "<sup class=\"note-marker\" data-note=\"v\">v</sup><span class=\"god-speaks\"><i>En er zullen tekenen zijn in de zon, en maan, en sterren, en op de aarde benauwdheid van de volken met twijfelmoedigheid, als de zee en watergolven <sup class=\"note-marker\" data-note=\"28\">28</sup>groot geluid zullen geven;</i></span>",
+                    "text": "En er zullen tekenen zijn in de zon, en maan, en sterren, en op de aarde benauwdheid van de volken met verwarring, als de zee en watergolven groot geluid zullen geven;",
+                    "html": "<sup class=\"note-marker\" data-note=\"v\">v</sup><span class=\"god-speaks\"><i>En er zullen tekenen zijn in de zon, en maan, en sterren, en op de aarde benauwdheid van de volken met verwarring, als de zee en watergolven <sup class=\"note-marker\" data-note=\"28\">28</sup>groot geluid zullen geven;</i></span>",
                     "sv1888": "En er zullen tekenen zijn in de zon, en maan, en sterren, en op de aarde benauwdheid der volken met twijfelmoedigheid, als de zee en watergolven groot geluid zullen geven;",
                     "notes": [
                         {
@@ -29478,14 +29484,14 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En het gebeurde, terwijl zij daarover twijfelmoedig waren, zie, twee mannen stonden bij hen in blinkende kleren.",
-                    "html": "En het gebeurde, terwijl zij daarover <sup class=\"note-marker\" data-note=\"5\">5</sup>twijfelmoedig waren, zie, twee <sup class=\"note-marker\" data-note=\"6\">6</sup>mannen stonden bij hen in <sup class=\"note-marker\" data-note=\"7\">7</sup>blinkende kleren.",
+                    "text": "En het gebeurde, terwijl zij daarover in verwarring waren, zie, twee mannen stonden bij hen in blinkende kleren.",
+                    "html": "En het gebeurde, terwijl zij daarover <sup class=\"note-marker\" data-note=\"5\">5</sup>in verwarring waren, zie, twee <sup class=\"note-marker\" data-note=\"6\">6</sup>mannen stonden bij hen in <sup class=\"note-marker\" data-note=\"7\">7</sup>blinkende kleren.",
                     "sv1888": "En het geschiedde, als zij daarover twijfelmoedig waren, zie, twee mannen stonden bij haar in blinkende klederen.",
                     "notes": [
                         {
                             "marker": "5",
                             "kind": "explanatory",
-                            "text": "twijfelmoedig waren: Of, zeer bekommerd.",
+                            "text": "in verwarring waren: Of, zeer bekommerd.",
                             "sv1888": "twijfelmoedig waren: Of, zeer bekommerd."
                         },
                         {

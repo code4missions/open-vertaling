@@ -20,9 +20,15 @@
                 {
                     "verse": 1,
                     "text": "Welgelukzalig is de man die niet wandelt in de raad van de goddelozen, noch staat op de weg van de zondaars, noch zit in het gestoelte van de spotters;",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Welgelukzalig is de <sup class=\"note-marker\" data-note=\"2\">2</sup>man <sup class=\"note-marker\" data-note=\"a\">a</sup>die niet wandelt <sup class=\"note-marker\" data-note=\"3\">3</sup>in de raad van <sup class=\"note-marker\" data-note=\"4\">4</sup>de goddelozen, noch staat op de <sup class=\"note-marker\" data-note=\"5\">5</sup>weg van <sup class=\"note-marker\" data-note=\"6\">6</sup>de zondaars, noch zit in <sup class=\"note-marker\" data-note=\"7\">7</sup>het gestoelte van de spotters;",
+                    "html": "<sup class=\"note-marker\" data-note=\"*\">*</sup><sup class=\"note-marker\" data-note=\"1\">1</sup>Welgelukzalig is de <sup class=\"note-marker\" data-note=\"2\">2</sup>man <sup class=\"note-marker\" data-note=\"a\">a</sup>die niet wandelt <sup class=\"note-marker\" data-note=\"3\">3</sup>in de raad van <sup class=\"note-marker\" data-note=\"4\">4</sup>de goddelozen, noch staat op de <sup class=\"note-marker\" data-note=\"5\">5</sup>weg van <sup class=\"note-marker\" data-note=\"6\">6</sup>de zondaars, noch zit in <sup class=\"note-marker\" data-note=\"7\">7</sup>het gestoelte van de spotters;",
                     "sv1888": "Welgelukzalig is de man, die niet wandelt in den raad der goddelozen, noch staat op den weg der zondaren, noch zit in het gestoelte der spotters;",
                     "notes": [
+                        {
+                            "marker": "*",
+                            "kind": "other",
+                            "text": "Bij de titel, Boek: Zo noemt de Heer Christus dit boek in Lukas 20:42, en Petrus in Handelingen 1:20.",
+                            "sv1888": "Bij den titel, Boek: Alzo noemt de Heere Christus dit boek, Luk. 20:42, en Petrus, Hand. 1:20. Lukas 20:42: En David zelf zegt in het boek der psalmen: De Heere heeft gezegd tot mijn Heere: Zit aan Mijn rechterhand, Handelingen 1:20: Want er staat geschreven in het boek der Psalmen; Zijn woonstede worde woest, en er zij niemand die in dezelve wone. En: Een ander neme zijn opzienersambt."
+                        },
                         {
                             "marker": "1",
                             "kind": "explanatory",
@@ -2845,8 +2851,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Want U hebt mijn recht en mijn rechtszaak afgedaan; U hebt gezeten op de troon, o Rechter, van de gerechtigheid.",
-                    "html": "Want U hebt mijn recht en mijn <sup class=\"note-marker\" data-note=\"6\">6</sup>rechtszaak afgedaan; U hebt gezeten op de <sup class=\"note-marker\" data-note=\"7\">7</sup>troon, o <sup class=\"note-marker\" data-note=\"8\">8</sup>Rechter, van de gerechtigheid.",
+                    "text": "Want U hebt mijn recht en mijn rechtszaak afgedaan; U hebt gezeten op de troon, o Rechter van de gerechtigheid.",
+                    "html": "Want U hebt mijn recht en mijn <sup class=\"note-marker\" data-note=\"6\">6</sup>rechtszaak afgedaan; U hebt gezeten op de <sup class=\"note-marker\" data-note=\"7\">7</sup>troon, o <sup class=\"note-marker\" data-note=\"8\">8</sup>Rechter van de gerechtigheid.",
                     "sv1888": "Want Gij hebt mijn recht en mijn rechtszaak afgedaan; Gij hebt gezeten op den troon, o Rechter, der gerechtigheid.",
                     "notes": [
                         {
@@ -9545,8 +9551,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Hoor de stem van mijn smekingen, als ik tot U roep, als ik mijn handen ophef naar de aanspraakplaats van Uw heiligheid.",
-                    "html": "Hoor de stem van mijn smekingen, als ik tot U roep, als ik mijn <sup class=\"note-marker\" data-note=\"3\">3</sup>handen ophef <sup class=\"note-marker\" data-note=\"4\">4</sup>naar de aanspraakplaats van Uw heiligheid.",
+                    "text": "Hoor de stem van mijn smekingen, als ik tot U roep, als ik mijn handen ophef naar Uw binnenste heiligdom.",
+                    "html": "Hoor de stem van mijn smekingen, als ik tot U roep, als ik mijn <sup class=\"note-marker\" data-note=\"3\">3</sup>handen ophef <sup class=\"note-marker\" data-note=\"4\">4</sup>naar Uw binnenste heiligdom.",
                     "sv1888": "Hoor de stem mijner smekingen, als ik tot U roep, als ik mijn handen ophef naar de aanspraakplaats Uwer heiligheid.",
                     "notes": [
                         {
@@ -9558,7 +9564,7 @@
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "naar de aanspraakplaats: Dat is, naar uw heilige aanspraakplaats, waar de ark van het verbond is, een voorbeeld van de Messias. Zie 1 Kon. 6:5.",
+                            "text": "naar Uw binnenste heiligdom: Dat is, naar uw heilige plaats, waar de ark van het verbond is, een voorbeeld van de Messias. Zie 1 Kon. 6:5.",
                             "sv1888": "naar de aanspraakplaats: Dat is, naar uw heilige aanspraakplaats, waar de ark des verbonds is, een voorbeeld van den Messias. Zie 1 Kon. 6:5. 1 Koningen 6:5: En rondom aan den wand van het huis bouwde hij kameren, aan de wanden van het huis rondom, beide van den tempel en van de aanspraakplaats. Alzo maakte hij zijkameren rondom."
                         }
                     ],
@@ -10206,8 +10212,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "U hebt mij mijn weeklacht veranderd in een rei; U hebt mijn zak ontbonden, en mij met blijdschap omgord;",
-                    "html": "<sup class=\"note-marker\" data-note=\"18\">18</sup>U hebt mij mijn weeklacht veranderd in een rei; U hebt mijn <sup class=\"note-marker\" data-note=\"19\">19</sup>zak ontbonden, en mij met blijdschap omgord;",
+                    "text": "U hebt mij mijn weeklacht veranderd in een reidans; U hebt mijn zak ontbonden, en mij met blijdschap omgord;",
+                    "html": "<sup class=\"note-marker\" data-note=\"18\">18</sup>U hebt mij mijn weeklacht veranderd in een reidans; U hebt mijn <sup class=\"note-marker\" data-note=\"19\">19</sup>zak ontbonden, en mij met blijdschap omgord;",
                     "sv1888": "Gij hebt mij mijn weeklage veranderd in een rei; Gij hebt mijn zak ontbonden, en mij met blijdschap omgord;",
                     "notes": [
                         {
@@ -13803,8 +13809,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "De wet van zijn God is in zijn hart; zijn gangen zullen niet slibberen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>De wet van zijn God <span class=\"ov-added\">is</span> in zijn <sup class=\"note-marker\" data-note=\"52\">52</sup>hart; zijn gangen <sup class=\"note-marker\" data-note=\"53\">53</sup>zullen niet slibberen.",
+                    "text": "De wet van zijn God is in zijn hart; zijn gangen zullen niet uitglijden.",
+                    "html": "<sup class=\"note-marker\" data-note=\"d\">d</sup>De wet van zijn God <span class=\"ov-added\">is</span> in zijn <sup class=\"note-marker\" data-note=\"52\">52</sup>hart; zijn gangen <sup class=\"note-marker\" data-note=\"53\">53</sup>zullen niet uitglijden.",
                     "sv1888": "De wet zijns Gods is in zijn hart; zijn gangen zullen niet slibberen.",
                     "notes": [
                         {
@@ -13822,7 +13828,7 @@
                         {
                             "marker": "53",
                             "kind": "explanatory",
-                            "text": "Hebr. zal niet waggelen, of slibberen; dat is, niet een van zijn gangen zal slibberen of wankelen; dat is, hij zal voor misval en verderf, of voor afval van Gods wet behoed worden. Verg. het volgende en voorgaande, vers 30, en vers 32.",
+                            "text": "Hebr. zal niet waggelen, of uitglijden; dat is, niet een van zijn gangen zal uitglijden of wankelen; dat is, hij zal voor misval en verderf, of voor afval van Gods wet behoed worden. Verg. het volgende en voorgaande, vers 30, en vers 32.",
                             "sv1888": "Hebr. zal niet waggelen, of slibberen; dat is, niet een zijner gangen zal slibberen of wankelen; dat is, hij zal voor misval en verderf, of voor afval van Gods wet behoed worden. Verg. het volgende en voorgaande, vers 30, en vers 32. Psalmen 37:30: Pe. De mond des rechtvaardigen vermeldt wijsheid, en zijn tong spreekt het recht. Psalmen 37:32: Tsade. De goddeloze loert op den rechtvaardige, en zoekt hem te doden."
                         }
                     ],
@@ -14441,8 +14447,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Ik zei: Ik zal mijn wegen bewaren, dat ik niet zondig met mijn tong; ik zal mijn mond met een breidel bewaren, terwijl de goddeloze nog tegenover mij is.",
-                    "html": "Ik zei: Ik zal <sup class=\"note-marker\" data-note=\"3\">3</sup>mijn wegen bewaren, dat ik niet zondig met mijn tong; ik zal mijn mond met een <sup class=\"note-marker\" data-note=\"4\">4</sup>breidel bewaren, terwijl de goddeloze nog tegenover mij is.",
+                    "text": "Ik zei: Ik zal mijn wegen bewaren, dat ik niet zondig met mijn tong; ik zal mijn mond met een muilband bewaren, terwijl de goddeloze nog tegenover mij is.",
+                    "html": "Ik zei: Ik zal <sup class=\"note-marker\" data-note=\"3\">3</sup>mijn wegen bewaren, dat ik niet zondig met mijn tong; ik zal mijn mond met een <sup class=\"note-marker\" data-note=\"4\">4</sup>muilband bewaren, terwijl de goddeloze nog tegenover mij is.",
                     "sv1888": "Ik zeide: Ik zal mijn wegen bewaren, dat ik niet zondige met mijn tong; ik zal mijn mond met een breidel bewaren, terwijl de goddeloze nog tegenover mij is.",
                     "notes": [
                         {
@@ -21535,8 +21541,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Opdat zij niet hoort naar de stem van de belezers, van degene die ervaren is met bezweringen om te gaan.",
-                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup>Opdat zij niet hoort naar de stem van <sup class=\"note-marker\" data-note=\"11\">11</sup>de belezers, van degene die <sup class=\"note-marker\" data-note=\"12\">12</sup>ervaren is met <sup class=\"note-marker\" data-note=\"13\">13</sup>bezweringen om te gaan.",
+                    "text": "Opdat zij niet hoort naar de stem van de bezweerders, van degene die ervaren is met bezweringen om te gaan.",
+                    "html": "<sup class=\"note-marker\" data-note=\"10\">10</sup>Opdat zij niet hoort naar de stem van <sup class=\"note-marker\" data-note=\"11\">11</sup>de bezweerders, van degene die <sup class=\"note-marker\" data-note=\"12\">12</sup>ervaren is met <sup class=\"note-marker\" data-note=\"13\">13</sup>bezweringen om te gaan.",
                     "sv1888": "Opdat zij niet hore naar de stem der belezers, desgenen, die ervaren is met bezweringen om te gaan.",
                     "notes": [
                         {
@@ -22376,8 +22382,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "U hebt Uw volk een harde zaak doen zien; U hebt ons zwijmelwijn te drinken gegeven.",
-                    "html": "U hebt Uw volk een <sup class=\"note-marker\" data-note=\"13\">13</sup>harde zaak doen <sup class=\"note-marker\" data-note=\"14\">14</sup>zien; U hebt ons zwijmelwijn te <sup class=\"note-marker\" data-note=\"15\">15</sup>drinken gegeven.",
+                    "text": "U hebt Uw volk een harde zaak doen zien; U hebt ons bedwelmende wijn te drinken gegeven.",
+                    "html": "U hebt Uw volk een <sup class=\"note-marker\" data-note=\"13\">13</sup>harde zaak doen <sup class=\"note-marker\" data-note=\"14\">14</sup>zien; U hebt ons bedwelmende wijn te <sup class=\"note-marker\" data-note=\"15\">15</sup>drinken gegeven.",
                     "sv1888": "Gij hebt Uw volk een harde zaak doen zien; Gij hebt ons gedrenkt met zwijmelwijn.",
                     "notes": [
                         {
@@ -29213,8 +29219,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "De stouthartigen zijn beroofd geworden; zij hebben hun slaap gesluimerd; en geen van de dappere mannen hebben hun handen gevonden.",
-                    "html": "De <sup class=\"note-marker\" data-note=\"9\">9</sup>stouthartigen zijn beroofd geworden; zij hebben hun <sup class=\"note-marker\" data-note=\"10\">10</sup>slaap gesluimerd; en <sup class=\"note-marker\" data-note=\"11\">11</sup>geen van de dappere mannen hebben hun handen gevonden.",
+                    "text": "De stouthartigen zijn beroofd geworden; zij hebben hun slaap gesluimerd; en geen van de dappere mannen heeft zijn handen gevonden.",
+                    "html": "De <sup class=\"note-marker\" data-note=\"9\">9</sup>stouthartigen zijn beroofd geworden; zij hebben hun <sup class=\"note-marker\" data-note=\"10\">10</sup>slaap gesluimerd; en <sup class=\"note-marker\" data-note=\"11\">11</sup>geen van de dappere mannen heeft zijn handen gevonden.",
                     "sv1888": "De stouthartigen zijn beroofd geworden; zij hebben hun slaap gesluimerd; en geen van de dappere mannen hebben hun handen gevonden.",
                     "notes": [
                         {
@@ -43330,8 +43336,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Welgelukzalig zijn zij die het recht onderhouden, die altijd gerechtigheid doet.",
-                    "html": "Welgelukzalig zijn zij <sup class=\"note-marker\" data-note=\"4\">4</sup>die het recht onderhouden, die altijd gerechtigheid doet.",
+                    "text": "Welgelukzalig zijn zij die het recht onderhouden, die altijd gerechtigheid doen.",
+                    "html": "Welgelukzalig zijn zij <sup class=\"note-marker\" data-note=\"4\">4</sup>die het recht onderhouden, die altijd gerechtigheid doen.",
                     "sv1888": "Welgelukzalig zijn zij, die het recht onderhouden, die te aller tijd gerechtigheid doet.",
                     "notes": [
                         {

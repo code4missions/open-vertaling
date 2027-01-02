@@ -9110,8 +9110,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "En Mirjam, de profetes, Aärons zus, nam een trommel in haar hand; en al de vrouwen gingen uit, haar na, met trommels en met reien.",
-                    "html": "En Mirjam, de profetes, <sup class=\"note-marker\" data-note=\"26\">26</sup>Aärons zus, <sup class=\"note-marker\" data-note=\"k\">k</sup>nam een trommel in haar hand; en al de vrouwen gingen uit, haar na, met trommels en <sup class=\"note-marker\" data-note=\"27\">27</sup>met reien.",
+                    "text": "En Mirjam, de profetes, Aärons zus, nam een trommel in haar hand; en al de vrouwen gingen uit, haar na, met trommels en met reidansen.",
+                    "html": "En Mirjam, de profetes, <sup class=\"note-marker\" data-note=\"26\">26</sup>Aärons zus, <sup class=\"note-marker\" data-note=\"k\">k</sup>nam een trommel in haar hand; en al de vrouwen gingen uit, haar na, met trommels en <sup class=\"note-marker\" data-note=\"27\">27</sup>met reidansen.",
                     "sv1888": "En Mirjam, de profetes, Aärons zuster, nam een trommel in haar hand; en al de vrouwen gingen uit, haar na, met trommelen en met reien.",
                     "notes": [
                         {
@@ -9129,7 +9129,7 @@
                         {
                             "marker": "27",
                             "kind": "explanatory",
-                            "text": "met reien: Anders, met fluiten, of, pijpen.",
+                            "text": "met reidansen: Anders, met fluiten, of, pijpen.",
                             "sv1888": "met reien: Anders, met fluiten, of, pijpen."
                         }
                     ],
@@ -16303,8 +16303,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "En maak handbomen van sittimhout, en overtrek ze met goud.",
-                    "html": "<span class=\"god-speaks\"><i>En maak <sup class=\"note-marker\" data-note=\"22\">22</sup>handbomen van sittimhout, en overtrek ze met goud.</i></span>",
+                    "text": "En maak draagbomen van sittimhout, en overtrek ze met goud.",
+                    "html": "<span class=\"god-speaks\"><i>En maak <sup class=\"note-marker\" data-note=\"22\">22</sup>draagbomen van sittimhout, en overtrek ze met goud.</i></span>",
                     "sv1888": "En maak handbomen van sittimhout, en overtrek ze met goud.",
                     "notes": [
                         {
@@ -16318,14 +16318,14 @@
                 },
                 {
                     "verse": 14,
-                    "text": "En steek de handbomen in de ringen, die aan de zijde van de ark zijn, dat men de ark daarmee draagt.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"23\">23</sup>steek de handbomen in de ringen, die aan de zijde van de ark zijn, <sup class=\"note-marker\" data-note=\"24\">24</sup>dat men de ark daarmee draagt.</i></span>",
+                    "text": "En steek de draagbomen in de ringen, die aan de zijde van de ark zijn, dat men de ark daarmee draagt.",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"23\">23</sup>steek de draagbomen in de ringen, die aan de zijde van de ark zijn, <sup class=\"note-marker\" data-note=\"24\">24</sup>dat men de ark daarmee draagt.</i></span>",
                     "sv1888": "En steek de handbomen in de ringen, die aan de zijde der ark zijn, dat men de ark daarmede drage.",
                     "notes": [
                         {
                             "marker": "23",
                             "kind": "explanatory",
-                            "text": "Er waren twee ringen aan de ene zijde, en twee aan de andere zijde van de ark, waardoor men de handbomen stak.",
+                            "text": "Er waren twee ringen aan de ene zijde, en twee aan de andere zijde van de ark, waardoor men de draagbomen stak.",
                             "sv1888": "Er waren twee ringen aan de ene zijde, en twee aan de andere zijde der ark, waardoor men de handbomen stak."
                         },
                         {
@@ -16598,8 +16598,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Tegenover de lijst zullen de ringen zijn, tot plaatsen voor de handbomen, om de tafel te dragen.",
-                    "html": "<span class=\"god-speaks\"><i>Tegenover de lijst zullen de ringen zijn, <sup class=\"note-marker\" data-note=\"32\">32</sup>tot plaatsen voor de handbomen, om de tafel te dragen.</i></span>",
+                    "text": "Tegenover de lijst zullen de ringen zijn, tot plaatsen voor de draagbomen, om de tafel te dragen.",
+                    "html": "<span class=\"god-speaks\"><i>Tegenover de lijst zullen de ringen zijn, <sup class=\"note-marker\" data-note=\"32\">32</sup>tot plaatsen voor de draagbomen, om de tafel te dragen.</i></span>",
                     "sv1888": "Tegenover de lijst zullen de ringen zijn, tot plaatsen voor de handbomen, om de tafel te dragen.",
                     "notes": [
                         {
@@ -16613,8 +16613,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Deze handbomen nu zult u van sittimhout maken, en u zult die met goud overtrekken; en de tafel zal daaraan gedragen worden.",
-                    "html": "<span class=\"god-speaks\"><i>Deze handbomen nu zult u van sittimhout maken, en u zult die met goud overtrekken; en de tafel zal daaraan gedragen worden.</i></span>",
+                    "text": "Deze draagbomen nu zult u van sittimhout maken, en u zult die met goud overtrekken; en de tafel zal daaraan gedragen worden.",
+                    "html": "<span class=\"god-speaks\"><i>Deze draagbomen nu zult u van sittimhout maken, en u zult die met goud overtrekken; en de tafel zal daaraan gedragen worden.</i></span>",
                     "sv1888": "Deze handbomen nu zult gij van sittimhout maken, en gij zult dezelve met goud overtrekken; en de tafel zal daaraan gedragen worden.",
                     "notes": [],
                     "references": []
@@ -16907,8 +16907,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "De tabernakel nu zult u maken van tien tentkleden, van fijn getweernd linnen, en hemelsblauw, en purper, en scharlaken, met cherubim; van het allerkunstelijkste werk zult u ze maken.",
-                    "html": "<span class=\"god-speaks\"><i>De <sup class=\"note-marker\" data-note=\"1\">1</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>tabernakel nu zult u maken van tien tentkleden, van fijn getweernd linnen, en hemelsblauw, en purper, en <sup class=\"note-marker\" data-note=\"2\">2</sup>scharlaken, met cherubim; van <sup class=\"note-marker\" data-note=\"3\">3</sup>het allerkunstelijkste werk zult u ze maken.</i></span>",
+                    "text": "De tabernakel nu zult u maken van tien tentkleden, van fijn getwijnd linnen, en hemelsblauw, en purper, en scharlaken, met cherubim; van zeer kunstig werk zult u ze maken.",
+                    "html": "<span class=\"god-speaks\"><i>De <sup class=\"note-marker\" data-note=\"1\">1</sup><sup class=\"note-marker\" data-note=\"a\">a</sup>tabernakel nu zult u maken van tien tentkleden, van fijn getwijnd linnen, en hemelsblauw, en purper, en <sup class=\"note-marker\" data-note=\"2\">2</sup>scharlaken, met cherubim; van <sup class=\"note-marker\" data-note=\"3\">3</sup>zeer kunstig werk zult u ze maken.</i></span>",
                     "sv1888": "Den tabernakel nu zult gij maken van tien gordijnen, van fijn getweernd linnen, en hemelsblauw, en purper, en scharlaken, met cherubim; van het allerkunstelijkste werk zult gij ze maken.",
                     "notes": [
                         {
@@ -16932,7 +16932,7 @@
                         {
                             "marker": "3",
                             "kind": "explanatory",
-                            "text": "het allerkunstelijkste werk zult u ze maken: Anders, het allervernuftigste werk. Hebreeuws, het werk van een kunstenaar.",
+                            "text": "zeer kunstig werk zult u ze maken: Anders, het allervernuftigste werk. Hebreeuws, het werk van een kunstenaar.",
                             "sv1888": "het allerkunstelijkste werk zult gij ze maken: Anders, het allervernuftigste werk. Hebreeuws, het werk van een kunstenaar."
                         }
                     ],
@@ -17434,8 +17434,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Daarna zult u een voorhangsel maken, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; van het allerkunstelijkste werk zal men het maken, met cherubim.",
-                    "html": "<span class=\"god-speaks\"><i>Daarna zult u <sup class=\"note-marker\" data-note=\"33\">33</sup>een <sup class=\"note-marker\" data-note=\"e\">e</sup>voorhangsel maken, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; van het allerkunstelijkste werk <sup class=\"note-marker\" data-note=\"34\">34</sup>zal men het maken, met <sup class=\"note-marker\" data-note=\"35\">35</sup>cherubim.</i></span>",
+                    "text": "Daarna zult u een voorhangsel maken, van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen; van zeer kunstig werk zal men het maken, met cherubim.",
+                    "html": "<span class=\"god-speaks\"><i>Daarna zult u <sup class=\"note-marker\" data-note=\"33\">33</sup>een <sup class=\"note-marker\" data-note=\"e\">e</sup>voorhangsel maken, van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen; van zeer kunstig werk <sup class=\"note-marker\" data-note=\"34\">34</sup>zal men het maken, met <sup class=\"note-marker\" data-note=\"35\">35</sup>cherubim.</i></span>",
                     "sv1888": "Daarna zult gij een voorhang maken, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; van het allerkunstelijkste werk zal men dien maken, met cherubim.",
                     "notes": [
                         {
@@ -17564,8 +17564,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "U zult ook aan de deur van de tent een bedekking maken, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk.",
-                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>U zult ook aan de deur van de tent <sup class=\"note-marker\" data-note=\"45\">45</sup>een bedekking maken, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk.</i></span>",
+                    "text": "U zult ook aan de deur van de tent een bedekking maken, van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen, geborduurd werk.",
+                    "html": "<sup class=\"note-marker\" data-note=\"f\">f</sup><span class=\"god-speaks\"><i>U zult ook aan de deur van de tent <sup class=\"note-marker\" data-note=\"45\">45</sup>een bedekking maken, van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen, geborduurd werk.</i></span>",
                     "sv1888": "Gij zult ook aan de deur der tent een deksel maken, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk.",
                     "notes": [
                         {
@@ -17740,16 +17740,16 @@
                 },
                 {
                     "verse": 6,
-                    "text": "U zult ook handbomen maken tot het altaar, handbomen van sittimhout; en u zult ze met koper overtrekken.",
-                    "html": "<span class=\"god-speaks\"><i>U zult ook handbomen maken tot het altaar, handbomen van sittimhout; en u zult ze met koper overtrekken.</i></span>",
+                    "text": "U zult ook draagbomen maken tot het altaar, draagbomen van sittimhout; en u zult ze met koper overtrekken.",
+                    "html": "<span class=\"god-speaks\"><i>U zult ook draagbomen maken tot het altaar, draagbomen van sittimhout; en u zult ze met koper overtrekken.</i></span>",
                     "sv1888": "Gij zult ook handbomen maken tot het altaar, handbomen van sittimhout; en gij zult ze met koper overtrekken.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 7,
-                    "text": "En de handbomen zullen in de ringen gedaan worden, zo dat de handbomen zijn aan beide zijden van het altaar, als men het draagt.",
-                    "html": "<span class=\"god-speaks\"><i>En de handbomen zullen in de ringen gedaan worden, zo dat de handbomen zijn aan beide zijden van het altaar, als men het draagt.</i></span>",
+                    "text": "En de draagbomen zullen in de ringen gedaan worden, zo dat de draagbomen zijn aan beide zijden van het altaar, als men het draagt.",
+                    "html": "<span class=\"god-speaks\"><i>En de draagbomen zullen in de ringen gedaan worden, zo dat de draagbomen zijn aan beide zijden van het altaar, als men het draagt.</i></span>",
                     "sv1888": "En de handbomen zullen in de ringen gedaan worden, alzo dat de handbomen zijn aan beide zijden des altaars, als men het draagt.",
                     "notes": [],
                     "references": []
@@ -17777,8 +17777,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "U zult ook de voorhof van de tabernakel maken; aan de zuidhoek naar het zuiden, zullen aan de voorhof behangsels zijn van fijn getweernd linnen; de lengte van een zijde zal honderd ellen zijn.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>U zult ook <sup class=\"note-marker\" data-note=\"12\">12</sup>de voorhof van de tabernakel maken; aan de zuidhoek naar het zuiden, zullen aan de voorhof behangsels zijn van fijn getweernd linnen; de lengte van een zijde zal honderd ellen zijn.</i></span>",
+                    "text": "U zult ook de voorhof van de tabernakel maken; aan de zuidhoek naar het zuiden, zullen aan de voorhof gordijnen zijn van fijn getwijnd linnen; de lengte van een zijde zal honderd ellen zijn.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>U zult ook <sup class=\"note-marker\" data-note=\"12\">12</sup>de voorhof van de tabernakel maken; aan de zuidhoek naar het zuiden, zullen aan de voorhof gordijnen zijn van fijn getwijnd linnen; de lengte van een zijde zal honderd ellen zijn.</i></span>",
                     "sv1888": "Gij zult ook den voorhof des tabernakels maken; aan den zuidhoek zuidwaarts, zullen aan den voorhof behangselen zijn van fijn getweernd linnen; de lengte ener zijde zal honderd ellen zijn.",
                     "notes": [
                         {
@@ -17835,8 +17835,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En in de breedte van de voorhof, aan de westzijde, zullen behangsels zijn van vijftig ellen; hun pilaren tien, en hun voetstukken tien.",
-                    "html": "<span class=\"god-speaks\"><i>En in de breedte van de voorhof, <sup class=\"note-marker\" data-note=\"15\">15</sup>aan de westzijde, zullen behangsels zijn van vijftig ellen; hun pilaren tien, en hun voetstukken tien.</i></span>",
+                    "text": "En in de breedte van de voorhof, aan de westzijde, zullen gordijnen zijn van vijftig ellen; hun pilaren tien, en hun voetstukken tien.",
+                    "html": "<span class=\"god-speaks\"><i>En in de breedte van de voorhof, <sup class=\"note-marker\" data-note=\"15\">15</sup>aan de westzijde, zullen gordijnen zijn van vijftig ellen; hun pilaren tien, en hun voetstukken tien.</i></span>",
                     "sv1888": "En in de breedte des voorhofs, aan den westerhoek, zullen behangselen zijn van vijftig ellen; hun pilaren tien, en derzelver voeten tien.",
                     "notes": [
                         {
@@ -17858,8 +17858,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Zo dat er vijftien ellen van de behangsels op de ene zijde zijn; hun pilaren drie, en hun voetstukken drie;",
-                    "html": "<span class=\"god-speaks\"><i>Zo dat er vijftien ellen van de behangsels op de ene <sup class=\"note-marker\" data-note=\"16\">16</sup>zijde zijn; hun pilaren drie, en hun voetstukken drie;</i></span>",
+                    "text": "Zo dat er vijftien ellen van de gordijnen op de ene zijde zijn; hun pilaren drie, en hun voetstukken drie;",
+                    "html": "<span class=\"god-speaks\"><i>Zo dat er vijftien ellen van de gordijnen op de ene <sup class=\"note-marker\" data-note=\"16\">16</sup>zijde zijn; hun pilaren drie, en hun voetstukken drie;</i></span>",
                     "sv1888": "Alzo dat er vijftien ellen der behangselen op de ene zijde zijn; hun pilaren drie, en hun voeten drie;",
                     "notes": [
                         {
@@ -17873,16 +17873,16 @@
                 },
                 {
                     "verse": 15,
-                    "text": "En vijftien ellen van de behangsels aan de andere zijde; hun pilaren drie, en hun voetstukken drie.",
-                    "html": "<span class=\"god-speaks\"><i>En vijftien ellen van de behangsels aan de andere zijde; hun pilaren drie, en hun voetstukken drie.</i></span>",
+                    "text": "En vijftien ellen van de gordijnen aan de andere zijde; hun pilaren drie, en hun voetstukken drie.",
+                    "html": "<span class=\"god-speaks\"><i>En vijftien ellen van de gordijnen aan de andere zijde; hun pilaren drie, en hun voetstukken drie.</i></span>",
                     "sv1888": "En vijftien ellen der behangselen aan de andere zijde; hun pilaren drie, en hun voeten drie.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 16,
-                    "text": "In de poort nu van de voorhof zal een bedekking zijn van twintig ellen, hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk; hun pilaren vier, en hun voetstukken vier.",
-                    "html": "<span class=\"god-speaks\"><i>In de poort nu van de voorhof zal een bedekking zijn van twintig ellen, hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk; hun pilaren vier, en hun voetstukken vier.</i></span>",
+                    "text": "In de poort nu van de voorhof zal een bedekking zijn van twintig ellen, hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen, geborduurd werk; hun pilaren vier, en hun voetstukken vier.",
+                    "html": "<span class=\"god-speaks\"><i>In de poort nu van de voorhof zal een bedekking zijn van twintig ellen, hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen, geborduurd werk; hun pilaren vier, en hun voetstukken vier.</i></span>",
                     "sv1888": "In de poort nu des voorhofs zal een deksel zijn van twintig ellen, hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk; hun pilaren vier, en hun voeten vier.",
                     "notes": [],
                     "references": []
@@ -17897,8 +17897,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "De lengte van de voorhof zal honderd ellen zijn, en de breedte doorgaans vijftig, en de hoogte vijf ellen, van fijn getweernd linnen; maar hun voetstukken zullen van koper zijn.",
-                    "html": "<span class=\"god-speaks\"><i>De lengte van de voorhof zal honderd ellen zijn, en de breedte <sup class=\"note-marker\" data-note=\"17\">17</sup>doorgaans vijftig, en de hoogte <sup class=\"note-marker\" data-note=\"18\">18</sup>vijf ellen, van fijn getweernd linnen; maar <sup class=\"note-marker\" data-note=\"19\">19</sup>hun voetstukken zullen van koper zijn.</i></span>",
+                    "text": "De lengte van de voorhof zal honderd ellen zijn, en de breedte doorgaans vijftig, en de hoogte vijf ellen, van fijn getwijnd linnen; maar hun voetstukken zullen van koper zijn.",
+                    "html": "<span class=\"god-speaks\"><i>De lengte van de voorhof zal honderd ellen zijn, en de breedte <sup class=\"note-marker\" data-note=\"17\">17</sup>doorgaans vijftig, en de hoogte <sup class=\"note-marker\" data-note=\"18\">18</sup>vijf ellen, van fijn getwijnd linnen; maar <sup class=\"note-marker\" data-note=\"19\">19</sup>hun voetstukken zullen van koper zijn.</i></span>",
                     "sv1888": "De lengte des voorhofs zal honderd ellen zijn, en de breedte doorgaans vijftig, en de hoogte vijf ellen, van fijn getweernd linnen; maar hun voeten zullen van koper zijn.",
                     "notes": [
                         {
@@ -18136,8 +18136,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En zullen de efod maken van goud, hemelsblauw, en purper, scharlaken en fijn getweernd linnen, van het allerkunstelijkste werk.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>En zullen de efod maken van <sup class=\"note-marker\" data-note=\"11\">11</sup>goud, hemelsblauw, en purper, scharlaken en fijn getweernd linnen, van het allerkunstelijkste werk.</i></span>",
+                    "text": "En zullen de efod maken van goud, hemelsblauw, en purper, scharlaken en fijn getwijnd linnen, van zeer kunstig werk.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup><span class=\"god-speaks\"><i>En zullen de efod maken van <sup class=\"note-marker\" data-note=\"11\">11</sup>goud, hemelsblauw, en purper, scharlaken en fijn getwijnd linnen, van zeer kunstig werk.</i></span>",
                     "sv1888": "En zullen den efod maken van goud, hemelsblauw, en purper, scharlaken en fijn getweernd linnen, van het allerkunstelijkste werk.",
                     "notes": [
                         {
@@ -18173,8 +18173,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "En de kunstige riem van zijn efod, die op hem is, zal zijn zoals zijn werk, van hetzelfde, van goud, hemelsblauw en purper, en scharlaken, en fijn getweernd linnen.",
-                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"12\">12</sup>de kunstige riem van zijn efod, die op hem is, zal zijn zoals zijn werk, <sup class=\"note-marker\" data-note=\"13\">13</sup>van hetzelfde, van goud, hemelsblauw en purper, en scharlaken, en fijn getweernd linnen.</i></span>",
+                    "text": "En de kunstige riem van zijn efod, die op hem is, zal zijn zoals zijn werk, van hetzelfde, van goud, hemelsblauw en purper, en scharlaken, en fijn getwijnd linnen.",
+                    "html": "<span class=\"god-speaks\"><i>En <sup class=\"note-marker\" data-note=\"12\">12</sup>de kunstige riem van zijn efod, die op hem is, zal zijn zoals zijn werk, <sup class=\"note-marker\" data-note=\"13\">13</sup>van hetzelfde, van goud, hemelsblauw en purper, en scharlaken, en fijn getwijnd linnen.</i></span>",
                     "sv1888": "En de kunstelijke riem zijns efods, die op hem is, zal zijn gelijk zijn werk, van hetzelfde, van goud, hemelsblauw en purper, en scharlaken, en fijn getweernd linnen.",
                     "notes": [
                         {
@@ -18281,8 +18281,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "U zult ook een borstlap van het gericht maken, van het allerkunstelijkste werk, zoals het werk van de efod zult u hem maken; van goud, hemelsblauw, en purper, en scharlaken, en van fijn getweernd linnen zult u hem maken.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>U zult ook <sup class=\"note-marker\" data-note=\"20\">20</sup>een borstlap van het gericht maken, van het allerkunstelijkste werk, zoals het werk van de efod zult u hem maken; van goud, hemelsblauw, en purper, en scharlaken, en van fijn getweernd linnen zult u hem maken.</i></span>",
+                    "text": "U zult ook een borstlap van het gericht maken, van zeer kunstig werk, zoals het werk van de efod zult u hem maken; van goud, hemelsblauw, en purper, en scharlaken, en van fijn getwijnd linnen zult u hem maken.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup><span class=\"god-speaks\"><i>U zult ook <sup class=\"note-marker\" data-note=\"20\">20</sup>een borstlap van het gericht maken, van zeer kunstig werk, zoals het werk van de efod zult u hem maken; van goud, hemelsblauw, en purper, en scharlaken, en van fijn getwijnd linnen zult u hem maken.</i></span>",
                     "sv1888": "Gij zult ook een borstlap des gerichts maken, van het allerkunstelijkste werk, gelijk het werk des efods zult gij hem maken; van goud, hemelsblauw, en purper, en scharlaken, en van fijn getweernd linnen zult gij hem maken.",
                     "notes": [
                         {
@@ -19586,8 +19586,8 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Met een tiende deel meelbloem, gemengd met een vierendeel van een hin gestoten olie; en tot drankoffer een vierde deel van een hin wijn, tot het ene lam.",
-                    "html": "<span class=\"god-speaks\"><i>Met <sup class=\"note-marker\" data-note=\"49\">49</sup>een tiende deel meelbloem, gemengd met een vierendeel <sup class=\"note-marker\" data-note=\"50\">50</sup>van een hin <sup class=\"note-marker\" data-note=\"51\">51</sup>gestoten olie; en tot drankoffer een vierde deel van een hin wijn, tot het ene lam.</i></span>",
+                    "text": "Met een tiende deel meelbloem, gemengd met een vierde deel van een hin gestoten olie; en tot drankoffer een vierde deel van een hin wijn, tot het ene lam.",
+                    "html": "<span class=\"god-speaks\"><i>Met <sup class=\"note-marker\" data-note=\"49\">49</sup>een tiende deel meelbloem, gemengd met een vierde deel <sup class=\"note-marker\" data-note=\"50\">50</sup>van een hin <sup class=\"note-marker\" data-note=\"51\">51</sup>gestoten olie; en tot drankoffer een vierde deel van een hin wijn, tot het ene lam.</i></span>",
                     "sv1888": "Met een tiende deel meelbloem, gemengd met een vierendeel van een hin gestoten olie; en tot drankoffer een vierde deel van een hin wijn, tot het ene lam.",
                     "notes": [
                         {
@@ -19814,14 +19814,14 @@
                 },
                 {
                     "verse": 4,
-                    "text": "U zult ook twee gouden ringen daaraan maken, onder zijn krans; aan zijn twee zijden zult u die maken, aan zijn beide zijden; en zij zullen zijn tot plaatsen voor de handbomen, dat men het daarmee draagt.",
-                    "html": "<span class=\"god-speaks\"><i>U zult ook twee gouden ringen daaraan maken, onder zijn krans; aan zijn twee zijden zult u die maken, aan zijn beide zijden; en zij zullen zijn <sup class=\"note-marker\" data-note=\"4\">4</sup>tot plaatsen voor de handbomen, dat <sup class=\"note-marker\" data-note=\"5\">5</sup>men het daarmee draagt.</i></span>",
+                    "text": "U zult ook twee gouden ringen daaraan maken, onder zijn krans; aan zijn twee zijden zult u die maken, aan zijn beide zijden; en zij zullen zijn tot plaatsen voor de draagbomen, dat men het daarmee draagt.",
+                    "html": "<span class=\"god-speaks\"><i>U zult ook twee gouden ringen daaraan maken, onder zijn krans; aan zijn twee zijden zult u die maken, aan zijn beide zijden; en zij zullen zijn <sup class=\"note-marker\" data-note=\"4\">4</sup>tot plaatsen voor de draagbomen, dat <sup class=\"note-marker\" data-note=\"5\">5</sup>men het daarmee draagt.</i></span>",
                     "sv1888": "Gij zult ook twee gouden ringen daaraan maken, onder zijn krans; aan zijn twee zijden zult gij dezelve maken, aan zijn beide zijden; en zij zullen zijn tot plaatsen voor de handbomen, dat men het daarmede drage.",
                     "notes": [
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "tot plaatsen voor de handbomen: Dat is, om de handbomen daarin te steken; te weten, wanneer de tabernakel zal weggedragen of op een andere plaats zal gebracht worden; Num. 4:5, 4:11, 4:15.",
+                            "text": "tot plaatsen voor de draagbomen: Dat is, om de draagbomen daarin te steken; te weten, wanneer de tabernakel zal weggedragen of op een andere plaats zal gebracht worden; Num. 4:5, 4:11, 4:15.",
                             "sv1888": "tot plaatsen voor de handbomen: Dat is, om de handbomen daarin te steken; te weten, wanneer de tabernakel zal verdragen of op een andere plaats zal gebracht worden; Num. 4:5, 4:11, 4:15. Numeri 4:5: In het optrekken des legers, zo zullen Aäron en zijn zonen komen, en den voorhang des deksels afnemen, en zullen daarmede de ark der getuigenis bedekken. Numeri 4:11: En over het gouden altaar zullen zij een kleed van hemelsblauw uitspreiden, en zullen dat met een deksel van dassenvellen bedekken; en zij zullen deszelfs handbomen aanleggen. Numeri 4:15: Als nu Aäron en zijn zonen, het dekken van het heiligdom, en van alle gereedschap des heiligdoms, in het optrekken des legers, zullen voleind hebben, zo zullen daarna de zonen van Kohath komen om te dragen; maar zij zullen dat heilige niet aanroeren, dat zij niet sterven. Dit is de last der zonen van Kohath, in de tent der samenkomst."
                         },
                         {
@@ -21467,8 +21467,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "En het gebeurde, toen hij aan het leger naderde, en het kalf, en de reien zag, dat de toorn van Mozes ontbrandde, en dat hij de tafels uit zijn handen wierp, en die beneden aan de berg verbrak.",
-                    "html": "En het gebeurde, toen hij aan het leger naderde, en het kalf, en <sup class=\"note-marker\" data-note=\"33\">33</sup>de <sup class=\"note-marker\" data-note=\"k\">k</sup>reien zag, dat de toorn van Mozes ontbrandde, en dat hij de tafels uit zijn handen wierp, en die beneden aan de berg <sup class=\"note-marker\" data-note=\"34\">34</sup>verbrak.",
+                    "text": "En het gebeurde, toen hij aan het leger naderde, en het kalf, en de reidansen zag, dat de toorn van Mozes ontbrandde, en dat hij de tafels uit zijn handen wierp, en die beneden aan de berg verbrak.",
+                    "html": "En het gebeurde, toen hij aan het leger naderde, en het kalf, en <sup class=\"note-marker\" data-note=\"33\">33</sup>de <sup class=\"note-marker\" data-note=\"k\">k</sup>reidansen zag, dat de toorn van Mozes ontbrandde, en dat hij de tafels uit zijn handen wierp, en die beneden aan de berg <sup class=\"note-marker\" data-note=\"34\">34</sup>verbrak.",
                     "sv1888": "En het geschiedde, als hij aan het leger naderde, en het kalf, en de reien zag, dat de toorn van Mozes ontstak, en dat hij de tafelen uit zijn handen wierp, en dezelve beneden aan den berg verbrak.",
                     "notes": [
                         {
@@ -21480,7 +21480,7 @@
                         {
                             "marker": "33",
                             "kind": "explanatory",
-                            "text": "de reien zag: Versta, zulke reien, waarbij gefluit en gespeeld werd, naar de wijze van de heidenen.",
+                            "text": "de reidansen zag: Versta, zulke reidansen, waarbij gefluit en gespeeld werd, naar de wijze van de heidenen.",
                             "sv1888": "de reien zag: Versta, zodanige reien, waarbij gefluit en gespeeld werd, naar de wijze der heidenen."
                         },
                         {
@@ -23802,8 +23802,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "De ark en haar handbomen, het verzoendeksel en het voorhangsel van de bedekking;",
-                    "html": "<span class=\"direct-speech\"><i>De ark en haar <sup class=\"note-marker\" data-note=\"7\">7</sup>handbomen, het verzoendeksel en het voorhangsel <sup class=\"note-marker\" data-note=\"8\">8</sup>van de bedekking;</i></span>",
+                    "text": "De ark en haar draagbomen, het verzoendeksel en het voorhangsel van de bedekking;",
+                    "html": "<span class=\"direct-speech\"><i>De ark en haar <sup class=\"note-marker\" data-note=\"7\">7</sup>draagbomen, het verzoendeksel en het voorhangsel <sup class=\"note-marker\" data-note=\"8\">8</sup>van de bedekking;</i></span>",
                     "sv1888": "De ark en haar handbomen, het verzoendeksel en den voorhang des deksels;",
                     "notes": [
                         {
@@ -23823,8 +23823,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "De tafel en haar handbomen, en al haar gereedschap, en de toonbroden;",
-                    "html": "<span class=\"direct-speech\"><i>De <sup class=\"note-marker\" data-note=\"k\">k</sup>tafel en haar handbomen, en al haar gereedschap, en <sup class=\"note-marker\" data-note=\"9\">9</sup><sup class=\"note-marker\" data-note=\"l\">l</sup>de toonbroden;</i></span>",
+                    "text": "De tafel en haar draagbomen, en al haar gereedschap, en de toonbroden;",
+                    "html": "<span class=\"direct-speech\"><i>De <sup class=\"note-marker\" data-note=\"k\">k</sup>tafel en haar draagbomen, en al haar gereedschap, en <sup class=\"note-marker\" data-note=\"9\">9</sup><sup class=\"note-marker\" data-note=\"l\">l</sup>de toonbroden;</i></span>",
                     "sv1888": "De tafel en haar handbomen, en al haar gereedschap, en de toonbroden;",
                     "notes": [
                         {
@@ -23880,8 +23880,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "En het reukaltaar, en zijn handbomen, en de zalfolie, en het reukwerk van geurige specerijen; en de bedekking van de deur aan de deur van de tabernakel;",
-                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"direct-speech\"><i>En het <sup class=\"note-marker\" data-note=\"11\">11</sup>reukaltaar, en zijn handbomen, en de zalfolie, <sup class=\"note-marker\" data-note=\"n\">n</sup>en het reukwerk van geurige specerijen; en <sup class=\"note-marker\" data-note=\"o\">o</sup>de bedekking van de deur aan de deur van de tabernakel;</i></span>",
+                    "text": "En het reukaltaar, en zijn draagbomen, en de zalfolie, en het reukwerk van geurige specerijen; en de bedekking van de deur aan de deur van de tabernakel;",
+                    "html": "<sup class=\"note-marker\" data-note=\"m\">m</sup><span class=\"direct-speech\"><i>En het <sup class=\"note-marker\" data-note=\"11\">11</sup>reukaltaar, en zijn draagbomen, en de zalfolie, <sup class=\"note-marker\" data-note=\"n\">n</sup>en het reukwerk van geurige specerijen; en <sup class=\"note-marker\" data-note=\"o\">o</sup>de bedekking van de deur aan de deur van de tabernakel;</i></span>",
                     "sv1888": "En het reukaltaar, en zijn handbomen, en de zalfolie, en het reukwerk van welriekende specerijen; en het deksel der deur aan de deur des tabernakels;",
                     "notes": [
                         {
@@ -23935,8 +23935,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Het altaar van het brandoffer, en de koperen rooster, die het hebben zal, zijn handbomen, en al zijn gereedschappen; het wasvat en zijn voet.",
-                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup><span class=\"direct-speech\"><i>Het altaar van het brandoffer, en de koperen rooster, die het hebben zal, zijn handbomen, en al zijn gereedschappen; <sup class=\"note-marker\" data-note=\"q\">q</sup>het wasvat en zijn voet.</i></span>",
+                    "text": "Het altaar van het brandoffer, en de koperen rooster, die het hebben zal, zijn draagbomen, en al zijn gereedschappen; het wasvat en zijn voet.",
+                    "html": "<sup class=\"note-marker\" data-note=\"p\">p</sup><span class=\"direct-speech\"><i>Het altaar van het brandoffer, en de koperen rooster, die het hebben zal, zijn draagbomen, en al zijn gereedschappen; <sup class=\"note-marker\" data-note=\"q\">q</sup>het wasvat en zijn voet.</i></span>",
                     "sv1888": "Het altaar des brandoffers, en den koperen rooster, dien het hebben zal, zijn handbomen, en al zijn gereedschappen; het wasvat en zijn voet.",
                     "notes": [
                         {
@@ -23971,8 +23971,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "De behangsels van de voorhof, zijn pilaren en zijn voetstukken; en de bedekking van de poort van de voorhof;",
-                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup><span class=\"direct-speech\"><i>De behangsels van de voorhof, zijn pilaren en zijn voetstukken; en <sup class=\"note-marker\" data-note=\"s\">s</sup>de bedekking van de poort van de voorhof;</i></span>",
+                    "text": "De gordijnen van de voorhof, zijn pilaren en zijn voetstukken; en de bedekking van de poort van de voorhof;",
+                    "html": "<sup class=\"note-marker\" data-note=\"r\">r</sup><span class=\"direct-speech\"><i>De gordijnen van de voorhof, zijn pilaren en zijn voetstukken; en <sup class=\"note-marker\" data-note=\"s\">s</sup>de bedekking van de poort van de voorhof;</i></span>",
                     "sv1888": "De behangselen des voorhofs, zijn pilaren en zijn voeten; en het deksel van de poort des voorhofs;",
                     "notes": [
                         {
@@ -24493,8 +24493,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Zo maakte een ieder die kundig was, onder degenen die het werk maakten, de tabernakel van tien tentkleden, van getweernd fijn linnen, en hemelsblauw, en purper, en scharlaken met cherubim; van het allerkunstelijkste werk maakte hij ze.",
-                    "html": "Zo maakte een ieder die kundig was, onder degenen die het werk maakten, de <sup class=\"note-marker\" data-note=\"9\">9</sup>tabernakel van tien tentkleden, van getweernd fijn linnen, en hemelsblauw, en purper, en scharlaken met cherubim; van het allerkunstelijkste werk maakte hij ze.",
+                    "text": "Zo maakte een ieder die kundig was, onder degenen die het werk maakten, de tabernakel van tien tentkleden, van getwijnd fijn linnen, en hemelsblauw, en purper, en scharlaken met cherubim; van zeer kunstig werk maakte hij ze.",
+                    "html": "Zo maakte een ieder die kundig was, onder degenen die het werk maakten, de <sup class=\"note-marker\" data-note=\"9\">9</sup>tabernakel van tien tentkleden, van getwijnd fijn linnen, en hemelsblauw, en purper, en scharlaken met cherubim; van zeer kunstig werk maakte hij ze.",
                     "sv1888": "Alzo maakte een ieder wijze van hart, onder degenen, die het werk maakten, den tabernakel van tien gordijnen, van getweernd fijn linnen, en hemelsblauw, en purper, en scharlaken met cherubim; van het allerkunstelijkste werk maakte hij ze.",
                     "notes": [
                         {
@@ -25069,8 +25069,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Daarna maakte hij een voorhangsel van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; van het allerkunstelijkste werk maakte hij het, met cherubim.",
-                    "html": "Daarna <sup class=\"note-marker\" data-note=\"z\">z</sup>maakte hij <sup class=\"note-marker\" data-note=\"14\">14</sup>een voorhangsel van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; van het allerkunstelijkste werk maakte hij het, met cherubim.",
+                    "text": "Daarna maakte hij een voorhangsel van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen; van zeer kunstig werk maakte hij het, met cherubim.",
+                    "html": "Daarna <sup class=\"note-marker\" data-note=\"z\">z</sup>maakte hij <sup class=\"note-marker\" data-note=\"14\">14</sup>een voorhangsel van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen; van zeer kunstig werk maakte hij het, met cherubim.",
                     "sv1888": "Daarna maakte hij een voorhang van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; van het allerkunstelijkste werk maakte hij denzelven, met cherubim.",
                     "notes": [
                         {
@@ -25121,8 +25121,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Hij maakte ook aan de deur van de tent een bedekking van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk;",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Hij maakte ook aan de deur van de tent <sup class=\"note-marker\" data-note=\"15\">15</sup>een bedekking van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk;",
+                    "text": "Hij maakte ook aan de deur van de tent een bedekking van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen, geborduurd werk;",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Hij maakte ook aan de deur van de tent <sup class=\"note-marker\" data-note=\"15\">15</sup>een bedekking van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen, geborduurd werk;",
                     "sv1888": "Hij maakte ook aan de deur der tent een deksel van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, geborduurd werk;",
                     "notes": [
                         {
@@ -25228,16 +25228,16 @@
                 },
                 {
                     "verse": 4,
-                    "text": "En hij maakte handbomen van sittimhout, en hij overtrok ze met goud.",
-                    "html": "En hij maakte handbomen van sittimhout, en hij overtrok ze met goud.",
+                    "text": "En hij maakte draagbomen van sittimhout, en hij overtrok ze met goud.",
+                    "html": "En hij maakte draagbomen van sittimhout, en hij overtrok ze met goud.",
                     "sv1888": "En hij maakte handbomen van sittimhout, en hij overtrok ze met goud.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 5,
-                    "text": "En hij stak de handbomen in de ringen, aan de zijden van de ark, om de ark te dragen.",
-                    "html": "En hij stak de handbomen in de ringen, aan de zijden van de ark, om de ark te dragen.",
+                    "text": "En hij stak de draagbomen in de ringen, aan de zijden van de ark, om de ark te dragen.",
+                    "html": "En hij stak de draagbomen in de ringen, aan de zijden van de ark, om de ark te dragen.",
                     "sv1888": "En hij stak de handbomen in de ringen, aan de zijden der ark, om de ark te dragen.",
                     "notes": [],
                     "references": []
@@ -25398,8 +25398,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Tegenover de lijst waren de ringen tot plaatsen voor de handbomen, om de tafel te dragen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup>Tegenover de lijst waren de ringen tot <sup class=\"note-marker\" data-note=\"1\">1</sup>plaatsen voor de handbomen, om de tafel te dragen.",
+                    "text": "Tegenover de lijst waren de ringen tot plaatsen voor de draagbomen, om de tafel te dragen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"h\">h</sup>Tegenover de lijst waren de ringen tot <sup class=\"note-marker\" data-note=\"1\">1</sup>plaatsen voor de draagbomen, om de tafel te dragen.",
                     "sv1888": "Tegenover de lijst waren de ringen tot plaatsen voor de handbomen, om de tafel te dragen.",
                     "notes": [
                         {
@@ -25411,7 +25411,7 @@
                         {
                             "marker": "1",
                             "kind": "explanatory",
-                            "text": "Dat is, waarin men de handbomen stak.",
+                            "text": "Dat is, waarin men de draagbomen stak.",
                             "sv1888": "Dat is, waarin men de handbomen stak."
                         }
                     ],
@@ -25427,8 +25427,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Hij maakte ook de handbomen van sittimhout; en hij overtrok ze met goud, om de tafel te dragen.",
-                    "html": "Hij maakte ook de handbomen van sittimhout; en hij overtrok ze met goud, om de tafel te dragen.",
+                    "text": "Hij maakte ook de draagbomen van sittimhout; en hij overtrok ze met goud, om de tafel te dragen.",
+                    "html": "Hij maakte ook de draagbomen van sittimhout; en hij overtrok ze met goud, om de tafel te dragen.",
                     "sv1888": "Hij maakte ook de handbomen van sittimhout; en hij overtrok ze met goud, om de tafel te dragen.",
                     "notes": [],
                     "references": []
@@ -25694,8 +25694,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Hij maakte ook twee gouden ringen daaraan, onder zijn krans, aan zijn twee hoeken, aan zijn beide zijden, tot plaatsen voor de handbomen, dat men het daarmee droeg.",
-                    "html": "<sup class=\"note-marker\" data-note=\"t\">t</sup>Hij maakte ook twee gouden ringen daaraan, onder zijn krans, aan zijn twee hoeken, aan zijn beide zijden, tot plaatsen voor de handbomen, dat men het daarmee droeg.",
+                    "text": "Hij maakte ook twee gouden ringen daaraan, onder zijn krans, aan zijn twee hoeken, aan zijn beide zijden, tot plaatsen voor de draagbomen, dat men het daarmee droeg.",
+                    "html": "<sup class=\"note-marker\" data-note=\"t\">t</sup>Hij maakte ook twee gouden ringen daaraan, onder zijn krans, aan zijn twee hoeken, aan zijn beide zijden, tot plaatsen voor de draagbomen, dat men het daarmee droeg.",
                     "sv1888": "Hij maakte ook twee gouden ringen daaraan, onder zijn krans, aan zijn twee hoeken, aan zijn beide zijden, tot plaatsen voor de handbomen, dat men het daarmede droeg.",
                     "notes": [
                         {
@@ -25717,8 +25717,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "En hij maakte de handbomen van sittimhout, en hij overtrok ze met goud.",
-                    "html": "<sup class=\"note-marker\" data-note=\"v\">v</sup>En hij maakte de handbomen van sittimhout, en hij overtrok ze met goud.",
+                    "text": "En hij maakte de draagbomen van sittimhout, en hij overtrok ze met goud.",
+                    "html": "<sup class=\"note-marker\" data-note=\"v\">v</sup>En hij maakte de draagbomen van sittimhout, en hij overtrok ze met goud.",
                     "sv1888": "En hij maakte de handbomen van sittimhout, en hij overtrok ze met goud.",
                     "notes": [
                         {
@@ -25772,7 +25772,7 @@
         },
         {
             "chapter": 38,
-            "summary": "Het brandofferaltaar wordt gemaakt van sittimhout, vers 1 enz. Alsook het gereedschap daarvan, 3; het koperen wasvat, met het voetstuk, 8; de voorhof en de behangsels, 9; de koperen pinnen, 20. Bezaleël en Aholiab bereiden alles, 22. Het totaal van wat het volk gebracht heeft, zowel aan goud en zilver als aan koper, en wat daarvan gemaakt is, 24 enz.",
+            "summary": "Het brandofferaltaar wordt gemaakt van sittimhout, vers 1 enz. Alsook het gereedschap daarvan, 3; het koperen wasvat, met het voetstuk, 8; de voorhof en de gordijnen, 9; de koperen pinnen, 20. Bezaleël en Aholiab bereiden alles, 22. Het totaal van wat het volk gebracht heeft, zowel aan goud en zilver als aan koper, en wat daarvan gemaakt is, 24 enz.",
             "headings": [
                 {
                     "verse": 1,
@@ -25889,24 +25889,24 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En hij goot vier ringen aan de vier einden van de koperen rooster, tot plaatsen voor de handbomen.",
-                    "html": "En hij goot vier ringen aan de vier einden van de koperen rooster, tot plaatsen voor de handbomen.",
+                    "text": "En hij goot vier ringen aan de vier einden van de koperen rooster, tot plaatsen voor de draagbomen.",
+                    "html": "En hij goot vier ringen aan de vier einden van de koperen rooster, tot plaatsen voor de draagbomen.",
                     "sv1888": "En hij goot vier ringen aan de vier einden des koperen roosters, tot plaatsen voor de handbomen.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 6,
-                    "text": "En hij maakte de handbomen van sittimhout, en hij overtrok ze met koper.",
-                    "html": "En hij maakte de handbomen van sittimhout, en hij overtrok ze met koper.",
+                    "text": "En hij maakte de draagbomen van sittimhout, en hij overtrok ze met koper.",
+                    "html": "En hij maakte de draagbomen van sittimhout, en hij overtrok ze met koper.",
                     "sv1888": "En hij maakte de handbomen van sittimhout, en hij overtrok ze met koper.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 7,
-                    "text": "En hij deed de handbomen in de ringen, aan de zijden van het altaar, dat men het daarmee droeg; hij maakte het hol van planken.",
-                    "html": "En hij deed <sup class=\"note-marker\" data-note=\"e\">e</sup>de handbomen in de ringen, aan de zijden van het altaar, dat men het daarmee droeg; hij maakte het hol van planken.",
+                    "text": "En hij deed de draagbomen in de ringen, aan de zijden van het altaar, dat men het daarmee droeg; hij maakte het hol van planken.",
+                    "html": "En hij deed <sup class=\"note-marker\" data-note=\"e\">e</sup>de draagbomen in de ringen, aan de zijden van het altaar, dat men het daarmee droeg; hij maakte het hol van planken.",
                     "sv1888": "En hij deed de handbomen in de ringen, aan de zijden des altaars, dat men het met dezelve droeg; hij maakte hetzelve hol van planken.",
                     "notes": [
                         {
@@ -25957,8 +25957,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Hij maakte ook de voorhof, aan de zuidhoek naar het zuiden; de behangsels tot de voorhof waren van fijn getweernd linnen, van honderd ellen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Hij maakte ook de voorhof, aan de zuidhoek naar het zuiden; de behangsels tot de voorhof waren van fijn getweernd linnen, van honderd ellen.",
+                    "text": "Hij maakte ook de voorhof, aan de zuidhoek naar het zuiden; de gordijnen tot de voorhof waren van fijn getwijnd linnen, van honderd ellen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Hij maakte ook de voorhof, aan de zuidhoek naar het zuiden; de gordijnen tot de voorhof waren van fijn getwijnd linnen, van honderd ellen.",
                     "sv1888": "Hij maakte ook den voorhof, aan den zuidhoek zuidwaarts; de behangselen tot den voorhof waren van fijn getweernd linnen, van honderd ellen.",
                     "notes": [
                         {
@@ -26003,8 +26003,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "En aan de westzijde waren behangsels van vijftig ellen, hun pilaren tien en hun voetstukken tien; de haken van de pilaren en hun banden waren van zilver.",
-                    "html": "En aan de westzijde waren behangsels van vijftig ellen, hun pilaren tien en hun voetstukken tien; de haken van de pilaren en hun banden waren van zilver.",
+                    "text": "En aan de westzijde waren gordijnen van vijftig ellen, hun pilaren tien en hun voetstukken tien; de haken van de pilaren en hun banden waren van zilver.",
+                    "html": "En aan de westzijde waren gordijnen van vijftig ellen, hun pilaren tien en hun voetstukken tien; de haken van de pilaren en hun banden waren van zilver.",
                     "sv1888": "En aan den westerhoek waren behangselen van vijftig ellen, hun pilaren tien en derzelver voeten tien; de haken der pilaren en hun banden waren van zilver.",
                     "notes": [],
                     "references": []
@@ -26019,16 +26019,16 @@
                 },
                 {
                     "verse": 14,
-                    "text": "De behangsels aan deze zijde waren vijftien ellen, hun pilaren drie en hun voetstukken drie.",
-                    "html": "De behangsels aan deze zijde waren vijftien ellen, hun pilaren drie en hun voetstukken drie.",
+                    "text": "De gordijnen aan deze zijde waren vijftien ellen, hun pilaren drie en hun voetstukken drie.",
+                    "html": "De gordijnen aan deze zijde waren vijftien ellen, hun pilaren drie en hun voetstukken drie.",
                     "sv1888": "De behangselen aan deze zijde waren vijftien ellen, derzelver pilaren drie en hun voeten drie.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 15,
-                    "text": "En aan de andere zijde van de deur van de voorhof, van hier en van daar, waren behangsels van vijftien ellen; hun pilaren drie en hun voetstukken drie.",
-                    "html": "En aan de andere zijde van de deur van de voorhof, <sup class=\"note-marker\" data-note=\"3\">3</sup>van hier en van daar, waren behangsels van vijftien ellen; hun pilaren drie en hun voetstukken drie.",
+                    "text": "En aan de andere zijde van de deur van de voorhof, van hier en van daar, waren gordijnen van vijftien ellen; hun pilaren drie en hun voetstukken drie.",
+                    "html": "En aan de andere zijde van de deur van de voorhof, <sup class=\"note-marker\" data-note=\"3\">3</sup>van hier en van daar, waren gordijnen van vijftien ellen; hun pilaren drie en hun voetstukken drie.",
                     "sv1888": "En aan de andere zijde van de deur des voorhofs, van hier en van daar, waren behangselen van vijftien ellen; hun pilaren drie en derzelver voeten drie.",
                     "notes": [
                         {
@@ -26042,8 +26042,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Al de behangsels van de voorhof waren rondom van fijn getweernd linnen.",
-                    "html": "Al de behangsels van de voorhof waren rondom van fijn getweernd linnen.",
+                    "text": "Al de gordijnen van de voorhof waren rondom van fijn getwijnd linnen.",
+                    "html": "Al de gordijnen van de voorhof waren rondom van fijn getwijnd linnen.",
                     "sv1888": "Al de behangselen des voorhofs waren rondom van fijn getweernd linnen.",
                     "notes": [],
                     "references": []
@@ -26058,8 +26058,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En de bedekking van de poort van de voorhof was van geborduurd werk, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; en twintig ellen was de lengte, en de hoogte in de breedte was vijf ellen, tegenover de behangsels van de voorhof.",
-                    "html": "En de bedekking van de poort van de voorhof was van geborduurd werk, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; en twintig ellen was de lengte, en de hoogte in de breedte was vijf ellen, <sup class=\"note-marker\" data-note=\"4\">4</sup>tegenover de behangsels van de voorhof.",
+                    "text": "En de bedekking van de poort van de voorhof was van geborduurd werk, van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen; en twintig ellen was de lengte, en de hoogte in de breedte was vijf ellen, tegenover de gordijnen van de voorhof.",
+                    "html": "En de bedekking van de poort van de voorhof was van geborduurd werk, van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen; en twintig ellen was de lengte, en de hoogte in de breedte was vijf ellen, <sup class=\"note-marker\" data-note=\"4\">4</sup>tegenover de gordijnen van de voorhof.",
                     "sv1888": "En het deksel van de poort des voorhofs was van geborduurd werk, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; en twintig ellen was de lengte, en de hoogte in de breedte was vijf ellen, tegenover de behangselen des voorhofs.",
                     "notes": [
                         {
@@ -26289,8 +26289,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zo maakte hij de efod, van goud, hemelsblauw en purper, en scharlaken, en fijn getweernd linnen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Zo maakte hij de efod, van goud, hemelsblauw en purper, en scharlaken, en fijn getweernd linnen.",
+                    "text": "Zo maakte hij de efod, van goud, hemelsblauw en purper, en scharlaken, en fijn getwijnd linnen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"b\">b</sup>Zo maakte hij de efod, van goud, hemelsblauw en purper, en scharlaken, en fijn getwijnd linnen.",
                     "sv1888": "Aldus maakte hij den efod, van goud, hemelsblauw en purper, en scharlaken, en fijn getweernd linnen.",
                     "notes": [
                         {
@@ -26312,8 +26312,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "En zij rekten uit de dunne platen van goud, en sneden het tot draden, om te doen in het midden van het hemelsblauw, en in het midden van het purper, en in het midden van het scharlaken, en in het midden van het fijn linnen, van het allerkunstelijkste werk.",
-                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>En zij rekten uit de dunne platen van goud, en sneden het tot draden, om te doen in het midden van het hemelsblauw, en in het midden van het purper, en in het midden van het scharlaken, en in het midden van het fijn linnen, van het allerkunstelijkste werk.",
+                    "text": "En zij rekten uit de dunne platen van goud, en sneden het tot draden, om te doen in het midden van het hemelsblauw, en in het midden van het purper, en in het midden van het scharlaken, en in het midden van het fijn linnen, van zeer kunstig werk.",
+                    "html": "<sup class=\"note-marker\" data-note=\"c\">c</sup>En zij rekten uit de dunne platen van goud, en sneden het tot draden, om te doen in het midden van het hemelsblauw, en in het midden van het purper, en in het midden van het scharlaken, en in het midden van het fijn linnen, van zeer kunstig werk.",
                     "sv1888": "En zij rekten uit de dunne platen van goud, en sneden het tot draden, om te doen in het midden van het hemelsblauw, en in het midden van het purper, en in het midden van het scharlaken, en in het midden van het fijn linnen, van het allerkunstelijkste werk.",
                     "notes": [
                         {
@@ -26350,8 +26350,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En de kunstige riem van zijn efod, die daarop was, was zoals zijn werk, van hetzelfde, van goud, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, zoals JAHWEH aan Mozes bevolen had.",
-                    "html": "En <sup class=\"note-marker\" data-note=\"d\">d</sup>de kunstige riem van zijn efod, die daarop was, was zoals zijn werk, van hetzelfde, van goud, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, zoals JAHWEH aan Mozes bevolen had.",
+                    "text": "En de kunstige riem van zijn efod, die daarop was, was zoals zijn werk, van hetzelfde, van goud, van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen, zoals JAHWEH aan Mozes bevolen had.",
+                    "html": "En <sup class=\"note-marker\" data-note=\"d\">d</sup>de kunstige riem van zijn efod, die daarop was, was zoals zijn werk, van hetzelfde, van goud, van hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen, zoals JAHWEH aan Mozes bevolen had.",
                     "sv1888": "En de kunstelijke riem zijns efods, die daarop was, was gelijk zijn werk, van hetzelfde, van goud, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen, gelijk als de HEERE aan Mozes bevolen had.",
                     "notes": [
                         {
@@ -26439,8 +26439,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Hij maakte ook de borstlap van het allerkunstelijkste werk, zoals het werk van de efod, van goud, hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen.",
-                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Hij maakte ook de borstlap van het allerkunstelijkste werk, zoals het werk van de efod, van goud, hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen.",
+                    "text": "Hij maakte ook de borstlap van zeer kunstig werk, zoals het werk van de efod, van goud, hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen.",
+                    "html": "<sup class=\"note-marker\" data-note=\"g\">g</sup>Hij maakte ook de borstlap van zeer kunstig werk, zoals het werk van de efod, van goud, hemelsblauw, en purper, en scharlaken, en fijn getwijnd linnen.",
                     "sv1888": "Hij maakte ook den borstlap van het allerkunstelijkste werk, gelijk het werk des efods, van goud, hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen.",
                     "notes": [
                         {
@@ -26640,8 +26640,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "En aan de zomen van de mantel maakten zij granaatappels van hemelsblauw, en purper, en scharlaken, getweernd.",
-                    "html": "En aan de zomen van de mantel maakten zij granaatappels van hemelsblauw, en purper, en scharlaken, getweernd.",
+                    "text": "En aan de zomen van de mantel maakten zij granaatappels van hemelsblauw, en purper, en scharlaken, getwijnd.",
+                    "html": "En aan de zomen van de mantel maakten zij granaatappels van hemelsblauw, en purper, en scharlaken, getwijnd.",
                     "sv1888": "En aan de zomen des mantels maakten zij granaatappelen van hemelsblauw, en purper, en scharlaken, getweernd.",
                     "notes": [],
                     "references": []
@@ -26687,8 +26687,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "En de tulband van fijn linnen, en de sierlijke hoofddeksels van fijn linnen, en de linnen onderbroeken van fijn getweernd linnen;",
-                    "html": "En de tulband van fijn linnen, en de sierlijke hoofddeksels van fijn linnen, <sup class=\"note-marker\" data-note=\"m\">m</sup>en de linnen onderbroeken van fijn getweernd linnen;",
+                    "text": "En de tulband van fijn linnen, en de sierlijke hoofddeksels van fijn linnen, en de linnen onderbroeken van fijn getwijnd linnen;",
+                    "html": "En de tulband van fijn linnen, en de sierlijke hoofddeksels van fijn linnen, <sup class=\"note-marker\" data-note=\"m\">m</sup>en de linnen onderbroeken van fijn getwijnd linnen;",
                     "sv1888": "En den hoed van fijn linnen, en de sierlijke mutsen van fijn linnen, en de linnen onderbroeken van fijn getweernd linnen;",
                     "notes": [
                         {
@@ -26710,8 +26710,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "En de gordel van fijn getweernd linnen, en van hemelsblauw, en purper, en scharlaken, van geborduurd werk, zoals JAHWEH aan Mozes geboden had.",
-                    "html": "En de gordel van fijn getweernd linnen, en van hemelsblauw, en purper, en scharlaken, van geborduurd werk, zoals JAHWEH aan Mozes geboden had.",
+                    "text": "En de gordel van fijn getwijnd linnen, en van hemelsblauw, en purper, en scharlaken, van geborduurd werk, zoals JAHWEH aan Mozes geboden had.",
+                    "html": "En de gordel van fijn getwijnd linnen, en van hemelsblauw, en purper, en scharlaken, van geborduurd werk, zoals JAHWEH aan Mozes geboden had.",
                     "sv1888": "En den gordel van fijn getweernd linnen, en van hemelsblauw, en purper, en scharlaken, van geborduurd werk, gelijk als de HEERE aan Mozes geboden had.",
                     "notes": [],
                     "references": []
@@ -26810,8 +26810,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "De ark van het getuigenis, en haar handbomen, en het verzoendeksel;",
-                    "html": "De ark van het getuigenis, en haar handbomen, en het verzoendeksel;",
+                    "text": "De ark van het getuigenis, en haar draagbomen, en het verzoendeksel;",
+                    "html": "De ark van het getuigenis, en haar draagbomen, en het verzoendeksel;",
                     "sv1888": "De ark der getuigenis, en haar handbomen, en het verzoendeksel;",
                     "notes": [],
                     "references": []
@@ -26864,16 +26864,16 @@
                 },
                 {
                     "verse": 39,
-                    "text": "Het koperen altaar, en de koperen rooster, die het heeft, zijn handbomen, en al zijn gereedschap; het wasvat en zijn voet;",
-                    "html": "Het koperen altaar, en de koperen rooster, die het heeft, zijn handbomen, en al zijn gereedschap; het wasvat en zijn voet;",
+                    "text": "Het koperen altaar, en de koperen rooster, die het heeft, zijn draagbomen, en al zijn gereedschap; het wasvat en zijn voet;",
+                    "html": "Het koperen altaar, en de koperen rooster, die het heeft, zijn draagbomen, en al zijn gereedschap; het wasvat en zijn voet;",
                     "sv1888": "Het koperen altaar, en den koperen rooster, dien het heeft, deszelfs handbomen, en al zijn gereedschap; het wasvat en zijn voet;",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 40,
-                    "text": "De behangsels van de voorhof, zijn pilaren en zijn voetstukken, en de bedekking van de poort van de voorhof, zijn touwen, en zijn pennen, en al het gereedschap van de dienst van de tabernakel, tot de tent van de samenkomst;",
-                    "html": "De behangsels van de voorhof, zijn pilaren en zijn voetstukken, en de bedekking van de poort van de voorhof, zijn touwen, en zijn pennen, en al het gereedschap van de dienst van de tabernakel, tot de tent van de samenkomst;",
+                    "text": "De gordijnen van de voorhof, zijn pilaren en zijn voetstukken, en de bedekking van de poort van de voorhof, zijn touwen, en zijn pennen, en al het gereedschap van de dienst van de tabernakel, tot de tent van de samenkomst;",
+                    "html": "De gordijnen van de voorhof, zijn pilaren en zijn voetstukken, en de bedekking van de poort van de voorhof, zijn touwen, en zijn pennen, en al het gereedschap van de dienst van de tabernakel, tot de tent van de samenkomst;",
                     "sv1888": "De behangselen des voorhofs, zijn pilaren en zijn voeten, en het deksel van de poort des voorhofs, zijn zelen, en zijn pennen, en al het gereedschap van den dienst des tabernakels, tot de tent der samenkomst;",
                     "notes": [],
                     "references": []
@@ -27226,8 +27226,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Verder nam hij, en legde het getuigenis in de ark, en deed de handbomen aan de ark, en hij zette het verzoendeksel boven op de ark.",
-                    "html": "Verder nam hij, en legde <sup class=\"note-marker\" data-note=\"7\">7</sup>het getuigenis in de ark, en deed de handbomen aan de ark, en hij zette het verzoendeksel boven op de ark.",
+                    "text": "Verder nam hij, en legde het getuigenis in de ark, en deed de draagbomen aan de ark, en hij zette het verzoendeksel boven op de ark.",
+                    "html": "Verder nam hij, en legde <sup class=\"note-marker\" data-note=\"7\">7</sup>het getuigenis in de ark, en deed de draagbomen aan de ark, en hij zette het verzoendeksel boven op de ark.",
                     "sv1888": "Voorts nam hij, en leide de getuigenis in de ark, en deed de handbomen aan de ark, en hij zette het verzoendeksel boven op de ark.",
                     "notes": [
                         {

@@ -2441,8 +2441,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Als die in alles verdrukt worden, maar niet benauwd; twijfelmoedig, maar niet mismoedig;",
-                    "html": "Als die in alles verdrukt worden, maar niet <sup class=\"note-marker\" data-note=\"19\">19</sup>benauwd; twijfelmoedig, maar niet mismoedig;",
+                    "text": "Als die in alles verdrukt worden, maar niet benauwd; in twijfel, maar niet mismoedig;",
+                    "html": "Als die in alles verdrukt worden, maar niet <sup class=\"note-marker\" data-note=\"19\">19</sup>benauwd; in twijfel, maar niet mismoedig;",
                     "sv1888": "Als die in alles verdrukt worden, doch niet benauwd; twijfelmoedig, doch niet mismoedig;",
                     "notes": [
                         {
@@ -6736,8 +6736,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Och, of u mij een weinig verdroeg in de onwijsheid; ja ook, verdraagt mij!",
-                    "html": "Och, of u mij een weinig verdroeg <sup class=\"note-marker\" data-note=\"1\">1</sup>in de onwijsheid; <sup class=\"note-marker\" data-note=\"2\">2</sup>ja ook, verdraagt mij!",
+                    "text": "Och, of u mij een weinig verdroeg in de onwijsheid; ja ook, verdraag mij!",
+                    "html": "Och, of u mij een weinig verdroeg <sup class=\"note-marker\" data-note=\"1\">1</sup>in de onwijsheid; <sup class=\"note-marker\" data-note=\"2\">2</sup>ja ook, verdraag mij!",
                     "sv1888": "Och, of gij mij een weinig verdroegt in de onwijsheid; ja ook, verdraagt mij!",
                     "notes": [
                         {
@@ -6749,7 +6749,7 @@
                         {
                             "marker": "2",
                             "kind": "explanatory",
-                            "text": "ja ook, verdraagt mij: Of, maar u verdraagt mij ook.",
+                            "text": "ja ook, verdraag mij: Of, maar u verdraagt mij ook.",
                             "sv1888": "2 ja ook, verdraagt mij: Of, maar gij verdraagt mij ook."
                         }
                     ],

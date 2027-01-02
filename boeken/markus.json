@@ -36,9 +36,15 @@
                 {
                     "verse": 1,
                     "text": "Het begin van het Evangelie van JEZUS CHRISTUS, de Zoon van God.",
-                    "html": "<sup class=\"note-marker\" data-note=\"1\">1</sup>Het begin van het Evangelie van JEZUS CHRISTUS, de Zoon van God.",
+                    "html": "<sup class=\"note-marker\" data-note=\"*\">*</sup><sup class=\"note-marker\" data-note=\"1\">1</sup>Het begin van het Evangelie van JEZUS CHRISTUS, de Zoon van God.",
                     "sv1888": "Het begin des Evangelies van JEZUS CHRISTUS, den Zoon van God.",
                     "notes": [
+                        {
+                            "marker": "*",
+                            "kind": "other",
+                            "text": "Bij de titel, Markus: Men neemt aan dat deze Markus dezelfde is als die over wie men leest in Handelingen 12:12, 12:25 en 15:37, 15:39. Hij was een neef van Barnabas (Kolossenzen 4:10), en in het huis van zijn moeder kwamen de apostelen bijeen (Handelingen 12:12). Hij was een metgezel van Paulus en Barnabas (Handelingen 12:25), en om hem ontstond er enige verbittering tussen Paulus en Barnabas (Handelingen 15:37, 15:39). Later is hij toch weer bij Paulus gekomen, zoals men kan opmaken uit Kolossenzen 4:10; 2 Timotheüs 4:11; Filemon vers 24. Ook is hij een trouwe leerling van de heilige apostel Petrus geweest, die hem zijn zoon noemt (1 Petrus 5:13). Sommigen menen echter dat dit twee verschillende personen geweest zijn, en dat dit Evangelie geschreven is door degene die Petrus zijn zoon noemt. De oude leraars getuigen dat hij daarna het Evangelie onderwezen heeft in de school van Alexandrië in Egypte. Zie Eusebius, Kerkgeschiedenis, boek 2, hoofdstuk 15; Hieronymus, voorrede op Markus.",
+                            "sv1888": "Bij den titel, Markus: Deze Markus wordt gemeend geweest te zijn dezelfde, van wien men leest Hand. 12:12, 12:25 en Hand. 15:37, 15:39, een neef van Barnabas, Kol. 4:10, in wiens moeders huis de apostelen vergaderden, Hand. 12:12, een medegezel van Paulus en Barnabas, Hand. 12:25, om wiens wil tussen Paulus en Barnabas enige verbittering ontstond, Hand. 15:37, 15:39; doch die daarna wederom bij Paulus is gekomen, gelijk men kan afnemen uit Kol. 4:10; 2 Tim. 4:11; Filem. 1:24; en is ook een getrouw discipel van den heiligen apostel Petrus geweest, die hem zijn zoon noemt, 1 Petr. 5:13. Hoewel sommigen menen dat dezen zijn twee verscheidene personen geweest, en dat dit Evangelium zou geschreven zijn van dengene dien Petrus zijn zoon noemt. De oude leraars getuigen dat hij daarna het Evangelie geleerd heeft in de school te Alexandrië in Egypte. Zie Euseb. Histor. Eccles. lib. 2, capit. 15; Hieronym. praefat. in Marc. Handelingen 12:12: En als hij alles overlegd had, ging hij naar het huis van Maria, de moeder van Johannes, die toegenaamd was Markus, alwaar velen samenvergaderd en biddende waren. Handelingen 12:25: Barnabas nu en Saulus keerden wederom van Jeruzalem, als zij den dienst volbracht hadden, medegenomen hebbende ook Johannes, die toegenaamd werd Markus. Handelingen 15:37: En Barnabas ried, dat zij Johannes, die genaamd is Markus, zouden medenemen. Handelingen 15:39: Er ontstond dan een verbittering, alzo dat zij van elkander gescheiden zijn, en dat Barnabas Markus medenam, en naar Cyprus afscheepte; Kolossensen 4:10: U groet Aristarchus, mijn medegevangene; en Markus, de neef van Barnabas, aangaande welken gij bevelen ontvangen hebt; zo hij tot u komt, ontvangt hem; Handelingen 12:12: En als hij alles overlegd had, ging hij naar het huis van Maria, de moeder van Johannes, die toegenaamd was Markus, alwaar velen samenvergaderd en biddende waren. Handelingen 12:25: Barnabas nu en Saulus keerden wederom van Jeruzalem, als zij den dienst volbracht hadden, medegenomen hebbende ook Johannes, die toegenaamd werd Markus. Handelingen 15:37: En Barnabas ried, dat zij Johannes, die genaamd is Markus, zouden medenemen. Handelingen 15:39: Er ontstond dan een verbittering, alzo dat zij van elkander gescheiden zijn, en dat Barnabas Markus medenam, en naar Cyprus afscheepte; Kolossensen 4:10: U groet Aristarchus, mijn medegevangene; en Markus, de neef van Barnabas, aangaande welken gij bevelen ontvangen hebt; zo hij tot u komt, ontvangt hem; 2 Timotheüs 4:11: Lukas is alleen met mij. Neem Markus mede, en breng hem met u; want hij is mij zeer nut tot den dienst. Filemon 1:24: Markus, Aristarchus, Demas, Lukas, mijn medearbeiders. 1 Petrus 5:13: U groet de medeuitverkorene Gemeente, die in Babylon is, en Markus, mijn zoon."
+                        },
                         {
                             "marker": "1",
                             "kind": "explanatory",
@@ -5476,8 +5482,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "En de koning zond meteen een scherprechter, en gebood zijn hoofd te brengen. Deze nu ging heen, en onthoofdde hem in de gevangenis;",
-                    "html": "<sup class=\"note-marker\" data-note=\"s\">s</sup>En de koning zond meteen een <sup class=\"note-marker\" data-note=\"26\">26</sup>scherprechter, en gebood zijn hoofd te brengen. Deze nu ging heen, en onthoofdde hem in de gevangenis;",
+                    "text": "En de koning zond meteen een beul, en gebood zijn hoofd te brengen. Deze nu ging heen, en onthoofdde hem in de gevangenis;",
+                    "html": "<sup class=\"note-marker\" data-note=\"s\">s</sup>En de koning zond meteen een <sup class=\"note-marker\" data-note=\"26\">26</sup>beul, en gebood zijn hoofd te brengen. Deze nu ging heen, en onthoofdde hem in de gevangenis;",
                     "sv1888": "En de koning zond terstond een scherprechter, en gebood zijn hoofd daar te brengen. Deze nu ging heen, en onthoofdde hem in de gevangenis;",
                     "notes": [
                         {
@@ -6099,8 +6105,8 @@
                 },
                 {
                     "verse": 53,
-                    "text": "En toen zij overgevaren waren, kwamen zij in het land Gennesareth, en havenden daar.",
-                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>En toen zij overgevaren waren, kwamen zij in het land Gennesareth, en havenden daar.",
+                    "text": "En toen zij overgevaren waren, kwamen zij in het land Gennesareth, en legden daar aan.",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>En toen zij overgevaren waren, kwamen zij in het land Gennesareth, en legden daar aan.",
                     "sv1888": "En als zij overgevaren waren, kwamen zij in het land Gennesareth, en havenden aldaar.",
                     "notes": [
                         {
@@ -6715,8 +6721,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Want het gaat niet in zijn hart, maar in de buik, en gaat in de heimelijkheid uit, en reinigt al de spijzen.",
-                    "html": "<span class=\"god-speaks\"><i>Want het gaat niet in zijn hart, maar in de buik, en gaat in de heimelijkheid uit, en <sup class=\"note-marker\" data-note=\"25\">25</sup>reinigt al de spijzen.</i></span>",
+                    "text": "Want het gaat niet in zijn hart, maar in de buik, en gaat in de latrine uit, en reinigt al de spijzen.",
+                    "html": "<span class=\"god-speaks\"><i>Want het gaat niet in zijn hart, maar in de buik, en gaat in de latrine uit, en <sup class=\"note-marker\" data-note=\"25\">25</sup>reinigt al de spijzen.</i></span>",
                     "sv1888": "Want het gaat niet in zijn hart, maar in den buik, en gaat in de heimelijkheid uit, reinigende al de spijzen.",
                     "notes": [
                         {
@@ -13000,8 +13006,8 @@
                 },
                 {
                     "verse": 44,
-                    "text": "Want zij allen hebben van hun overvloed daarin geworpen; maar deze heeft van haar gebrek, al wat zij had, daarin geworpen, haar ganse levensonderhoud.",
-                    "html": "<span class=\"god-speaks\"><i>Want zij allen hebben van hun overvloed daarin geworpen; maar deze heeft van <sup class=\"note-marker\" data-note=\"43\">43</sup>haar gebrek, al wat zij had, daarin geworpen, haar ganse <sup class=\"note-marker\" data-note=\"44\">44</sup>levensonderhoud.</i></span>",
+                    "text": "Want zij allen hebben van hun overvloed daarin geworpen; maar deze heeft van haar gebrek, al wat zij had, daarin geworpen, haar hele levensonderhoud.",
+                    "html": "<span class=\"god-speaks\"><i>Want zij allen hebben van hun overvloed daarin geworpen; maar deze heeft van <sup class=\"note-marker\" data-note=\"43\">43</sup>haar gebrek, al wat zij had, daarin geworpen, haar hele <sup class=\"note-marker\" data-note=\"44\">44</sup>levensonderhoud.</i></span>",
                     "sv1888": "Want zij allen hebben van hun overvloed daarin geworpen; maar deze heeft van haar gebrek, al wat zij had, daarin geworpen, haar gansen leeftocht.",
                     "notes": [
                         {
@@ -16488,8 +16494,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En de soldaten leidden Hem binnen in de zaal, die is het rechthuis, en riepen de hele legerafdeling samen;",
-                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>En de soldaten leidden Hem binnen in de zaal, die is <sup class=\"note-marker\" data-note=\"7\">7</sup>het rechthuis, en riepen de hele legerafdeling samen;",
+                    "text": "En de soldaten leidden Hem binnen in de zaal, die is het gerechtsgebouw, en riepen de hele legerafdeling samen;",
+                    "html": "<sup class=\"note-marker\" data-note=\"i\">i</sup>En de soldaten leidden Hem binnen in de zaal, die is <sup class=\"note-marker\" data-note=\"7\">7</sup>het gerechtsgebouw, en riepen de hele legerafdeling samen;",
                     "sv1888": "En de krijgsknechten leidden Hem binnen in de zaal, welke is het rechthuis, en riepen de ganse bende samen;",
                     "notes": [
                         {

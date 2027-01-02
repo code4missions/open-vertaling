@@ -83,8 +83,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Naar het voorschrift van David; de koning van Israël, en naar de heerlijke instelling van Salomo, zijn zoon; en sta in het heiligdom naar de verdeling van de oversten van uw vaders, de Levieten, die voor uw broers de Israëlieten dienen.",
-                    "html": "<span class=\"direct-speech\"><i>Naar het voorschrift van David; de koning van Israël, en naar de heerlijke instelling van Salomo, zijn zoon; en sta in het heiligdom naar de verdeling van de oversten van uw vaders, de Levieten, die voor uw broers de Israëlieten dienen.</i></span>",
+                    "text": "Naar het voorschrift van David, de koning van Israël, en naar de heerlijke instelling van Salomo, zijn zoon; en sta in het heiligdom naar de verdeling van de oversten van uw vaders, de Levieten, die voor uw broers de Israëlieten dienen.",
+                    "html": "<span class=\"direct-speech\"><i>Naar het voorschrift van David, de koning van Israël, en naar de heerlijke instelling van Salomo, zijn zoon; en sta in het heiligdom naar de verdeling van de oversten van uw vaders, de Levieten, die voor uw broers de Israëlieten dienen.</i></span>",
                     "sv1888": "Naar het voorschrift Davids; de koning Israëls, en naar de heerlijke instelling Salomo's, zijn zoon; en staat in het heiligdom naar de verdeling der oversten uwer vaderen, de Levieten, die voor uw broederen de kinderen Israëls dienen.",
                     "notes": [],
                     "references": []
@@ -1279,16 +1279,16 @@
                 },
                 {
                     "verse": 31,
-                    "text": "En bovendien zag haar de koning met open mond aan, en als zij hem aanlachte, zo lachte hij ook; en als zij op hem gram werd, zo liefkoosde hij haar, opdat zij met hem verzoend zou worden.",
-                    "html": "<span class=\"direct-speech\"><i>En bovendien zag haar de koning met open mond aan, en als zij hem aanlachte, zo lachte hij ook; en als zij op hem gram werd, zo liefkoosde hij haar, opdat zij met hem verzoend zou worden.</i></span>",
+                    "text": "En bovendien zag haar de koning met open mond aan, en als zij hem aanlachte, zo lachte hij ook; en als zij op hem boos werd, zo liefkoosde hij haar, opdat zij met hem verzoend zou worden.",
+                    "html": "<span class=\"direct-speech\"><i>En bovendien zag haar de koning met open mond aan, en als zij hem aanlachte, zo lachte hij ook; en als zij op hem boos werd, zo liefkoosde hij haar, opdat zij met hem verzoend zou worden.</i></span>",
                     "sv1888": "En bovendien zag haar de koning met open mond aan, en indien zij hem aanlachte, zo lachte hij ook; en indien zij op hem gram werd, zo liefkoosde hij haar, opdat zij met hem verzoend zou worden.",
                     "notes": [],
                     "references": []
                 },
                 {
                     "verse": 32,
-                    "text": "O mannen, hoe zijn dan de vrouwen niet sterk, omdat zij, zo doen?",
-                    "html": "<span class=\"direct-speech\"><i>O mannen, hoe zijn dan de vrouwen niet sterk, omdat zij, zo doen?</i></span>",
+                    "text": "O mannen, hoe zijn dan de vrouwen niet sterk, omdat zij zo doen?",
+                    "html": "<span class=\"direct-speech\"><i>O mannen, hoe zijn dan de vrouwen niet sterk, omdat zij zo doen?</i></span>",
                     "sv1888": "O mannen, hoe zijn dan de vrouwen niet sterk, dewijl zij, zo doen?",
                     "notes": [],
                     "references": []
@@ -1991,8 +1991,8 @@
                 },
                 {
                     "verse": 51,
-                    "text": "Want al de volken, die op de aarde waren, versterkten zich. En zij offerden offergaven naar de tijd, en brandoffers voor de Heere, namelijk het vroegoffer en het spade-offer.",
-                    "html": "Want al de volken, die op de aarde waren, versterkten zich. En zij offerden offergaven naar de tijd, en brandoffers voor de Heere, namelijk het vroegoffer en het spade-offer.",
+                    "text": "Want al de volken, die op de aarde waren, versterkten zich. En zij offerden offergaven naar de tijd, en brandoffers voor de Heere, namelijk het morgenoffer en het avondoffer.",
+                    "html": "Want al de volken, die op de aarde waren, versterkten zich. En zij offerden offergaven naar de tijd, en brandoffers voor de Heere, namelijk het morgenoffer en het avondoffer.",
                     "sv1888": "Want al de volken, die op de aarde waren, versterkten zich. En zij offerden offeranden naar de tijd, en brandofferen voor de Here, namelijk het vroeg-offer en het spade-offer.",
                     "notes": [],
                     "references": []
@@ -2367,8 +2367,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Nu dan, als het u goeddunkt heer koning, zo laat onderzocht worden in de koninklijke boekkassen van Cyrus;",
-                    "html": "<span class=\"direct-speech\"><i>Nu dan, als het u goeddunkt heer koning, zo laat onderzocht worden in de koninklijke boekkassen van Cyrus;</i></span>",
+                    "text": "Nu dan, als het u goeddunkt heer koning, zo laat onderzocht worden in de koninklijke archieven van Cyrus;",
+                    "html": "<span class=\"direct-speech\"><i>Nu dan, als het u goeddunkt heer koning, zo laat onderzocht worden in de koninklijke archieven van Cyrus;</i></span>",
                     "sv1888": "Nu dan, indien het u goeddunkt heer koning, zo laat onderzocht worden in de koninklijke boekkassen van Cyrus;",
                     "notes": [],
                     "references": []
@@ -2383,8 +2383,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Toen heeft de koning Darius bevolen, dat men zou onderzoeken in de boekkassen die te Babylon zijn; en daar is bevonden, te Ekbatana in de stad, die in het land van Medië is, een zekere plaats, waarin deze dingen geschreven waren;",
-                    "html": "Toen heeft de koning Darius bevolen, dat men zou onderzoeken in de boekkassen die te Babylon zijn; en daar is bevonden, te Ekbatana in de stad, die in het land van Medië is, een zekere plaats, waarin deze dingen geschreven waren;",
+                    "text": "Toen heeft de koning Darius bevolen, dat men zou onderzoeken in de archieven die te Babylon zijn; en daar is bevonden, te Ekbatana in de stad, die in het land van Medië is, een zekere plaats, waarin deze dingen geschreven waren;",
+                    "html": "Toen heeft de koning Darius bevolen, dat men zou onderzoeken in de archieven die te Babylon zijn; en daar is bevonden, te Ekbatana in de stad, die in het land van Medië is, een zekere plaats, waarin deze dingen geschreven waren;",
                     "sv1888": "Toen heeft de koning Darius bevolen, dat men zou onderzoeken in de boekkassen die te Babylon zijn; en daar is bevonden, te Ekbatana in de stad, die in het land van Medië is, een zekere plaats, waarin deze dingen geschreven waren;",
                     "notes": [],
                     "references": []
